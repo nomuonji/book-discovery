@@ -392,8 +392,8 @@
         "小説",
         "SF"
       ],
-      "descriptionJa": "核戦争後の地球。賞金稼ぎのリックは、逃亡アンドロイドを「退役」させるため、感情を検出するテストを駆使する。映画『ブレードランナー』の原作。人間と機械の境界、記憶と共感の意味を問う、SFの金字塔。",
-      "whyReadJa": "「人間らしさ」とは何か——AI時代の私たちが読むべき、先見の明を持つ一冊。",
+      "descriptionJa": "核戦争で生きた動物が希少になった地球。人工の羊を飼う賞金稼ぎリック・デッカードは、本物の動物を手に入れる資金のため、逃亡したアンドロイドを追う。相手が人間かどうかを判断する共感テストは、仕事の手段であると同時に、誰に共感するのかという問いを主人公に突きつける。1968年刊行の小説で、映画『ブレードランナー』の原作。",
+      "whyReadJa": "AIの性能予測よりも、人間らしさを認定する側の社会や制度に興味がある人に向く。生きた動物を持つことが地位の証となる世界で、動物への共感とアンドロイドへの扱いを並べて読むと、単なる人間対機械の物語とは違う問いが立ち上がる。映画を観た人にも、原作で動物が占める位置を比較する読み方がある。",
       "tags": [
         "SF",
         "アンドロイド",
@@ -401,11 +401,47 @@
         "記憶"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/207515-L.jpg",
-      "selectionReasonJa": "人間と機械の境界を問う、映画『ブレードランナー』の原作。",
+      "selectionReasonJa": "動物の所有と共感の判定を通じ、人間性が社会的にどう認められるかを問うSF。",
       "titleEn": "Do Androids Dream of Electric Sheep?",
-      "descriptionEn": "After a nuclear war has nearly emptied the Earth, bounty hunter Rick hunts down escaped androids, using an empathy test to expose them. The novel behind the film Blade Runner, it is a cornerstone of science fiction that asks where the line between human and machine lies—and what memory, empathy, and compassion really mean.",
-      "whyReadEn": "What does it mean to be human? A prescient novel for our age of AI, asking questions that only grow more urgent. One of SF's essential texts.",
-      "asin": "B0GX2T4L7Q"
+      "descriptionEn": "Rick Deckard owns an electric sheep, but his neighbours value living animals, which have become rare after nuclear war. His bounty-hunting assignment offers a way to afford a real one. To identify fugitive androids, he administers an empathy test. Dick places these two ways of valuing life—animal ownership and the test—at the centre of his 1968 novel, adapted as Blade Runner.",
+      "whyReadEn": "Start with the sheep rather than the androids. Rick wants something his artificial animal cannot give him: the social standing of keeping a living creature. His job, meanwhile, depends on deciding which beings deserve to be treated as human. Watch how those two concerns intersect. If you know the film, the animal economy is a useful reason to read the novel rather than simply revisit its plot.",
+      "asin": "B0GX2T4L7Q",
+      "sources": [
+        {
+          "label": "Penguin Random House: Do Androids Dream of Electric Sheep?",
+          "url": "https://www.penguinrandomhouse.com/books/40617/do-androids-dream-of-electric-sheep-by-philip-k-dick/"
+        },
+        {
+          "label": "Hachette UK: Do Androids Dream of Electric Sheep?",
+          "url": "https://www.hachette.co.uk/titles/philip-k-dick/do-androids-dream-of-electric-sheep/9781399607742/"
+        },
+        {
+          "label": "早川書房：浅倉久志訳・ハヤカワ文庫",
+          "url": "https://www.hayakawa-online.co.jp/shop/g/g0000010229/"
+        },
+        {
+          "label": "早川書房：Deluxe Edition",
+          "url": "https://www.hayakawa-online.co.jp/shop/g/g0005210453/"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "読むときに追いたいのは、動物を所有することと共感によって人間を識別することが、なぜ同じ社会で重要になるのか。以下は原作の設定に基づく読書のための提案。",
+        "spoilerScope": "冒頭の世界設定と主人公の職業・動機に限定。結末や後半の展開は明かさない。",
+        "sections": [
+          {
+            "heading": "なぜ電気羊では足りないのか",
+            "body": "リックが本物の動物を求める動機から始めたい。動物が希少な世界では、その所有が単なる趣味にとどまらない。動物を大切にすることと、所有を通じて他人から認められることを分けて考えると、主人公の仕事を引き受ける理由が見えてくる。"
+          },
+          {
+            "heading": "共感を測る側に注目する",
+            "body": "共感テストの場面では、回答する側だけでなく、質問する人間が何を当然とみなしているかにも注目する。測定の結果が、その相手をどう扱ってよいかという判断につながる。この関係を手がかりに読むと、技術が精巧になれば問題が解決するという読み方から離れられる。"
+          },
+          {
+            "heading": "映画を観た人・日本語で読む人へ",
+            "body": "映画の筋を確認する目的だけでなく、原作の動物所有が物語をどう動かすかを追うと違いを楽しめる。日本語版は浅倉久志訳。早川書房の文庫版と豪華函入りのDeluxe Editionは別の版なので、購入前に版型・価格・内容を出版社の商品案内で確認したい。"
+          }
+        ]
+      }
     },
     {
       "slug": "solaris",

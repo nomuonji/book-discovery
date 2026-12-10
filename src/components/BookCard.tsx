@@ -2,10 +2,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { FilterNavButton } from "@/components/FilterNavButton";
 import { Book } from "@/types";
-import { getAmazonLink,getAmazonSearchLink,getAmazonComSearchLink } from "@/lib/amazon";
+import { getBookPurchaseLinks } from "@/lib/amazon";
 interface BookCardProps {book:Book; reason?:string; showAmazon?:boolean}
 function authorSlug(author:string){return author.toLowerCase().replace(/\s+/g,"-").replace(/[^a-z0-9-]/g,"")}
 export function BookCard({book,reason,showAmazon=true}:BookCardProps){
+ const purchaseLinks=getBookPurchaseLinks(book);
  return <article className="reading-entry-card group">
    <div className="reading-entry-main">
      <Link href={"/books/"+book.slug+"/"} className="reading-entry-cover" aria-label={book.titleJa+"の詳細"}>
@@ -22,8 +23,8 @@ export function BookCard({book,reason,showAmazon=true}:BookCardProps){
      </div>
    </div>
    {showAmazon&&<div className="reading-entry-shop">
-     <a href={book.asin?getAmazonLink(book.asin):getAmazonSearchLink(book.title,book.author,book.titleJa,book.authorJa)} target="_blank" rel="noopener noreferrer">{book.editionNoteJa?"英語版を国内で探す ↗":"日本語版・国内で探す ↗"}</a>
-     <a href={getAmazonComSearchLink(book.titleEn||book.title,book.author)} target="_blank" rel="noopener noreferrer">原書を探す ↗</a>
+     <a href={purchaseLinks.domestic.href} target="_blank" rel="sponsored noopener noreferrer">{purchaseLinks.domestic.label} ↗</a>
+     <a href={purchaseLinks.international.href} target="_blank" rel="noopener noreferrer">{purchaseLinks.international.label} ↗</a>
    </div>}
  </article>
 }

@@ -7,16 +7,10 @@ import { FilterNavButton } from "@/components/FilterNavButton";
 import { JsonLd } from "@/components/JsonLd";
 import { getBookBySlug, getRecommendationsFrom, getPathsContainingBook, getAllBooks } from "@/lib/data";
 import { bookPageDescription } from "@/lib/descriptions";
-import { getAmazonLink, getAmazonSearchLink, getAmazonComSearchLink, AMAZON_DISCLAIMER } from "@/lib/amazon";
+import { getBookPurchaseLinks, hasOfficialJapaneseTitle, AMAZON_DISCLAIMER } from "@/lib/amazon";
 import { breadcrumbListNode } from "@/lib/jsonld";
 import { buildMetadata } from "@/lib/seo";
 import { ReadingPath, Book } from "@/types";
-
-function hasOfficialJapaneseTitle(book: Pick<Book, "slug" | "titleJa" | "editionNoteJa">) {
-  // Only this NDL-verified Japanese edition is eligible; other books keep the
-  // existing edition-note fallback until their bibliographic match is checked.
-  return book.slug === "when-breath-becomes-air" && Boolean(book.editionNoteJa) && !book.titleJa.includes("未確認");
-}
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -57,6 +51,7 @@ export default async function BookDetailPage({ params }: PageProps) {
   const paths = getPathsContainingBook(slug);
   const officialJapaneseTitle = hasOfficialJapaneseTitle(book);
   const structuredName = book.editionNoteJa && !officialJapaneseTitle ? book.title : book.titleJa;
+  const purchaseLinks = getBookPurchaseLinks(book);
 
   const bookJsonLd = {
     "@context": "https://schema.org",
@@ -163,24 +158,20 @@ export default async function BookDetailPage({ params }: PageProps) {
 
               <div className="pt-3 mt-3 border-t border-[var(--border)]">
                 <a
-                  href={
-                    book.asin
-                      ? getAmazonLink(book.asin)
-                      : getAmazonSearchLink(book.title, book.author, book.titleJa, book.authorJa)
-                  }
+                  href={purchaseLinks.domestic.href}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="sponsored noopener noreferrer"
                   className="block w-full text-center text-sm py-2.5 rounded-lg bg-amber-500 hover:bg-amber-600 text-amber-950 font-medium transition-colors"
                 >
-                  {book.editionNoteJa && !officialJapaneseTitle ? "🛒 Amazon.co.jpで英語版を探す" : "🛒 Amazonで見る（日本語版）"}
+                  🛒 {purchaseLinks.domestic.label}
                 </a>
                 <a
-                  href={getAmazonComSearchLink(book.titleEn || book.title, book.author)}
+                  href={purchaseLinks.international.href}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block w-full text-center text-sm py-2.5 mt-2 rounded-lg border border-[var(--border)] hover:border-[var(--accent)] hover:text-[var(--accent)] text-[var(--muted)] font-medium transition-colors"
                 >
-                  🌐 原書をAmazon.comで探す（英語版）
+                  🌐 {purchaseLinks.international.label}
                 </a>
                 <p className="text-[10px] text-[var(--muted)] mt-2 leading-relaxed">
                   {AMAZON_DISCLAIMER}

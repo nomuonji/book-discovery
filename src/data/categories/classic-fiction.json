@@ -1985,9 +1985,9 @@
         "小説",
         "歴史"
       ],
-      "descriptionJa": "ケニア独立前夜。マウマウ闘争の英雄とされた男の帰還をめぐり、村の人々の記憶と裏切りが交錯する。アフリカ文学の巨匠ングギが、独立の理想と現実を描いた傑作。",
-      "whyReadJa": "アフリカ文学の最重要作家ングギの代表作。ケニア独立史を、個人の視点から描く。",
-      "selectionReasonJa": "アフリカ文学の巨匠ングギの代表作。ケニア文学の金字塔。",
+      "descriptionJa": "1963年、ケニアの独立を目前にした村タバイ。反植民地闘争の指導者キヒカはすでに死んでおり、収容所を生き延びたムゴが村の英雄と見なされている。独立の祝典に向けて、ムゴの秘密と、投獄によって隔てられたギコニョとムンビの関係が、過去の記憶を通じて浮かび上がる。",
+      "whyReadJa": "独立という集団の達成と、個人が背負う記憶や責任が一致しないところに関心がある読者へ。英雄と裏切り者という二分法が、人物ごとの回想によって揺らいでいく構成に注目したい。",
+      "selectionReasonJa": "ケニアの独立を、村の人々の記憶と個人の責任から描く小説。",
       "tags": [
         "ケニア",
         "アフリカ",
@@ -1995,9 +1995,37 @@
         "歴史"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/14342094-L.jpg",
-      "descriptionEn": "On the eve of Kenyan independence. Around the return of a man hailed as a hero of the Mau Mau struggle, the memories and betrayals of the villagers interweave. Ngũgĩ, a giant of African literature, portrays the ideal and the reality of independence.",
-      "whyReadEn": "The representative work of Ngũgĩ, the most important writer in African literature. Kenyan independence history told from an individual perspective.",
-      "asin": "4884746902"
+      "descriptionEn": "In 1963, as Kenya approaches independence, the village of Thabai prepares to celebrate. The resistance leader Kihika is dead; Mugo, a survivor of detention, is regarded as a village hero. Memories of the struggle bring Mugo's secret and the strained relationship between Gikonyo and Mumbi into focus.",
+      "whyReadEn": "Read it for the tension between a collective achievement and the private responsibilities of those who lived through the struggle. As memories surface, apparently simple distinctions between heroes and betrayers become harder to sustain.",
+      "asin": "4884746902",
+      "sources": [
+        {
+          "label": "Penguin: A Grain of Wheat (publisher synopsis)",
+          "url": "https://www.penguin.co.uk/books/57425/a-grain-of-wheat-by-ngugi-wa-thiongo-intro-abdulrazak-gurnah/9780141186993"
+        },
+        {
+          "label": "EBSCO Research Starters: A Grain of Wheat（結末を含む解説）",
+          "url": "https://www.ebsco.com/research-starters/literature-and-writing/grain-wheat-ngugi-wa-thiongo"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "独立運動の歴史を追うだけでなく、同じ出来事が誰の記憶として語られているかを意識すると、人物の評価が変化する仕組みを読み取りやすい。",
+        "spoilerScope": "序盤の人物関係と物語の前提に触れる。秘密の内容と結末は明かさない。参考資料のEBSCO解説は結末を含む。",
+        "sections": [
+          {
+            "heading": "人物を三つの関係から整理する",
+            "body": "キヒカはすでに死んだ抵抗運動の指導者。ムゴは収容所から生還し、村の期待を集める人物。ギコニョとムンビは投獄による離別を経験した夫婦である。まずこの違いを押さえ、カランジャが夫婦や植民地支配とどう関わるかを追う。"
+          },
+          {
+            "heading": "祝典の現在と回想の過去を分ける",
+            "body": "独立を迎える1963年の場面と、それ以前の闘争・収容所の記憶が交錯する。読み進めながら、誰が何を知っているか、何を他人に語らないかを区別すると、単なる事件の時系列以上の意味が見える。"
+          },
+          {
+            "heading": "独立の喜びと個人の責任は一致するか",
+            "body": "村全体が祝うべき政治的な達成があっても、個々の人間関係や過去の選択がそれだけで解決するわけではない。独立を歴史的背景ではなく、人物が自分の過去と向き合う契機として読むことができる。"
+          }
+        ]
+      }
     },
     {
       "slug": "the-bone-people",

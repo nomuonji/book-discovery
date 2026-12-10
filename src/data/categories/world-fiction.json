@@ -617,8 +617,8 @@
       "genre": [
         "小説"
       ],
-      "descriptionJa": "一人の男が信号待ちの車の中で突然「白い闇」に包まれる。失明の流行病が都市を飲み込んでいく。文明が剥がれ落ちたとき、人間の尊厳はどこに残るのか——ノーベル文学賞受賞作家サラマーゴによる、恐ろしくも美しい寓話。",
-      "whyReadJa": "パンデミックを描いた「予言の書」。人間の本質をこれほどえぐる文学は稀。ポルトガル語文学の最高峰。",
+      "descriptionJa": "信号待ちの男が突然、視界を白一色に奪われる。原因不明の失明が広がり、当局は感染者と接触者を隔離する。眼科医の妻だけは視力を保ったまま夫に付き添う。食料や衛生をめぐる秩序が崩れる中で、他者と生き延びるための責任を問う寓話。",
+      "whyReadJa": "災害時の制度や人間関係を考えたい読者へ。視力を持つ者が何を引き受けるのか、食料を管理する者がどんな権力を持つのかに注目すると、単なる感染症小説とは異なる読み方ができる。",
       "tags": [
         "ポルトガル文学",
         "寓話",
@@ -626,11 +626,39 @@
         "ノーベル賞"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/10482411-L.jpg",
-      "selectionReasonJa": "パンデミックを描いた「予言の書」。ノーベル賞作家サラマーゴの寓話。",
+      "selectionReasonJa": "原因不明の失明を通して、共同生活の秩序、権力、連帯を問い直す寓話。",
       "titleEn": "Blindness",
-      "descriptionEn": "A man waiting at a traffic light is suddenly engulfed in a \"white darkness.\" Soon an epidemic of blindness is swallowing the entire city, and society begins to come apart. When civilization peels away, where does human dignity remain? Nobel laureate Saramago's allegory is at once terrifying and beautiful, and impossible to put down.",
-      "whyReadEn": "A \"book of prophecy\" written years before the pandemic—literature rarely exposes human nature so mercilessly. The highest peak of Portuguese-language fiction, and an allegory that somehow reads like a thriller.",
-      "asin": "4309467113"
+      "descriptionEn": "A driver waiting at a traffic light suddenly loses his sight in a field of whiteness. As the unexplained blindness spreads, the authorities quarantine those affected and their contacts. The ophthalmologist's wife, who can still see, accompanies her husband. The struggle over food, hygiene and order raises questions about responsibility toward others.",
+      "whyReadEn": "Read it to explore the workings of institutions and relationships under extreme pressure. Pay attention to the responsibilities of the person who can still see, and to the power acquired by those who control access to food.",
+      "asin": "4309467113",
+      "sources": [
+        {
+          "label": "José Saramago Foundation: Essay on Blindness",
+          "url": "https://www.josesaramago.org/en/book/blindness-essay/"
+        },
+        {
+          "label": "University of Münster: Seeing through blindness（結末を含む文学研究者の解説）",
+          "url": "https://www.uni-muenster.de/Religion-und-Politik/en/aktuelles/schwerpunkte/epidemien/04_Thema_Vorkehrungen_Regeln.shtml"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "感染症の原因を解き明かす小説としてではなく、日常の制度が機能しなくなったときに共同生活を支えるものは何か、という問いから読める。",
+        "spoilerScope": "序盤の設定と隔離生活に触れる。終盤の展開は明かさない。ミュンスター大学の参考解説は結末を含む。作中には性暴力や過酷な描写がある。",
+        "sections": [
+          {
+            "heading": "名前ではなく関係を手がかりにする",
+            "body": "登場人物は固有名ではなく眼科医、その妻などの呼称で区別され、都市にも名前が与えられない。人物の役割や関係を意識して追うと、匿名性が特定の国だけに閉じない寓話性につながっていることを考えられる。"
+          },
+          {
+            "heading": "視力があることと責任を負うこと",
+            "body": "眼科医の妻は周囲の状況を目で確認できる。彼女が知っていることと、周囲の人々が知り得ることの差に注意したい。情報を独占できる立場は、他人を支える力にも、支配する力にもなりうる。"
+          },
+          {
+            "heading": "隔離施設を小さな社会として読む",
+            "body": "当初の行政の規則と、施設内部で生まれる秩序を区別する。食料の分配や衛生の維持は誰が引き受け、誰が決めるのか。生存に必要な資源をめぐる関係に着目すると、暴力だけでなく連帯の意味も読み取りやすい。"
+          }
+        ]
+      }
     },
     {
       "slug": "death-with-interruptions",

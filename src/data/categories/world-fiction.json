@@ -386,8 +386,8 @@
       "genre": [
         "小説"
       ],
-      "descriptionJa": "ラゴスからアメリカに留学し、人種という概念を初めて「体感」することになるイフェメル。10年後、故郷に戻った彼女が、アメリカでの経験とナイジェリアでの再出発、そして初恋の男との再会を語る。移民の目を通した人種とアイデンティティの物語。",
-      "whyReadJa": "「人種」を外から見るとはどういうことか——アフリカ人の目線でアメリカが描かれる。多様性論の最良の文学的回答。",
+      "descriptionJa": "ナイジェリアで恋人同士だったイフェメルとオビンゼは、それぞれ異なる移住を経験する。米国へ留学したイフェメルは人種をめぐる社会的な分類に直面し、ブログでその経験を発信する。一方、オビンゼは英国で在留資格のない生活を経験する。米国で13年を過ごしたイフェメルが帰郷を決意するところから、恋愛と移住、故郷への帰属をめぐる物語が展開する。",
+      "whyReadJa": "同じ国から出発しても、移住先や在留資格によって経験がどう変わるのかを考えたい読者へ。イフェメルの人種に関するブログと、オビンゼの英国での生活を比較しながら読むと、移民を一つの経験に還元しない構成が見える。",
       "tags": [
         "移民",
         "人種",
@@ -395,11 +395,39 @@
         "現代文学"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/8474037-L.jpg",
-      "selectionReasonJa": "移民の目線から人種を問う、現代の最重要文学の一つ。",
+      "selectionReasonJa": "米国と英国への移住、ナイジェリアへの帰郷を二人の経験から描く小説。",
       "titleEn": "Americanah",
-      "descriptionEn": "Ifemelu leaves Lagos to study in America, where for the first time in her life she experiences race as a lived, bodily reality. A decade later she returns home, narrating her American years, her new beginning in Nigeria, and her reunion with Obinze, her first love. A story of race and identity seen entirely through the eyes of an immigrant.",
-      "whyReadEn": "What does it mean to see \"race\" from the outside? America rendered through an African gaze—arguably the best literary answer yet to debates about diversity.",
-      "asin": "B0GX31M2JQ"
+      "descriptionEn": "Ifemelu and Obinze fall in love in Nigeria before taking very different paths abroad. Ifemelu studies in the United States, encounters American racial categories, and writes about them in a blog. Obinze experiences life without legal immigration status in Britain. Ifemelu's decision to return home after thirteen years in America frames a story about migration, love, and belonging.",
+      "whyReadEn": "Read it to examine how migrants from the same country can encounter different conditions depending on their destinations and legal status. Compare Ifemelu's writing about race in America with Obinze's experience in Britain and their perspectives on returning home.",
+      "asin": "B0GX31M2JQ",
+      "sources": [
+        {
+          "label": "Penguin Random House: Americanah",
+          "url": "https://www.penguinrandomhouse.com/books/878/americanah-by-chimamanda-ngozi-adichie/"
+        },
+        {
+          "label": "Penguin Random House: Reader’s Guide（結末に触れる）",
+          "url": "https://www.penguinrandomhouse.com/books/878/americanah-bychimamanda-ngozi-adichie/9780307455925/readers-guide/"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "米国の人種問題だけでなく、移住先によって異なる生活条件と、帰郷したときの変化を追う。",
+        "spoilerScope": "序盤の設定と登場人物の移住先に触れる。恋愛の結末は明かさない。出版社の読書ガイドには結末に関する問いもある。",
+        "sections": [
+          {
+            "heading": "髪を編む場面から過去へ",
+            "body": "冒頭では帰国を控えたイフェメルが髪を編んでもらうためサロンに向かう。身近な身体の手入れを入口に、居住地や人種、社会的な立場に関する記憶が語られる。回想の始まる場所と回想の内容を区別して読むと、長い物語の時間構造を追いやすい。"
+          },
+          {
+            "heading": "米国と英国の経験を並べる",
+            "body": "米国で留学と人種に関する執筆を経験するイフェメルと、英国で在留資格の問題に直面するオビンゼを比較する。二人が得られる仕事や人間関係の違いに注目すると、移住の結果を本人の努力だけで説明できないことが見えてくる。"
+          },
+          {
+            "heading": "故郷はそのままの場所なのか",
+            "body": "帰郷は出発前の生活を再開することと同じではない。本人も故郷も変わっている。移動の過程を架空の扉で短縮する『西への出口』と比べると、本書が長い滞在と帰郷の時間に重きを置くことが分かる。"
+          }
+        ]
+      }
     },
     {
       "slug": "pedro-paramo",

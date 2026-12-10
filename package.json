@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "tsx scripts/verify-purchase-links.ts && next build",
     "start": "next start",
     "lint": "eslint",
     "verify:seo": "node scripts/verify-seo.mjs",

@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { BookCard } from "@/components/BookCard";
 import { FilterNavButton } from "@/components/FilterNavButton";
 import { JsonLd } from "@/components/JsonLd";
-import { getBookBySlug, getRecommendationsFrom, getPathsContainingBook, getAllBooks } from "@/lib/data";
+import { getBookBySlug, getRecommendationsFrom, getPathsContainingBook, getAllBooks, getAuthorBySlug, getAllTags, isIndexableAuthor, isIndexableTag } from "@/lib/data";
 import { bookPageDescription } from "@/lib/descriptions";
 import { getBookPurchaseLinks, hasOfficialJapaneseTitle, AMAZON_DISCLAIMER } from "@/lib/amazon";
 import { breadcrumbListNode } from "@/lib/jsonld";
@@ -52,6 +52,9 @@ export default async function BookDetailPage({ params }: PageProps) {
   const officialJapaneseTitle = hasOfficialJapaneseTitle(book);
   const structuredName = book.editionNoteJa && !officialJapaneseTitle ? book.title : book.titleJa;
   const purchaseLinks = getBookPurchaseLinks(book);
+  const authorSlug = book.author.toLowerCase().replace(/\s+/g, "-").replace(/[^a-z0-9-]/g, "");
+  const author = getAuthorBySlug(authorSlug);
+  const indexableTags = new Set(getAllTags().filter(isIndexableTag).map((tag) => tag.slug));
 
   const bookJsonLd = {
     "@context": "https://schema.org",
@@ -119,7 +122,9 @@ export default async function BookDetailPage({ params }: PageProps) {
               <div>
                 <span className="text-[var(--muted)] text-xs">著者</span>
                 <p className="font-medium">
-                  {book.authorJa}
+                  {author && isIndexableAuthor(author) ? (
+                    <Link data-reading-discovery="author" href={`/authors/${author.slug}/`} className="underline underline-offset-2 hover:text-[var(--accent)]">{book.authorJa}</Link>
+                  ) : book.authorJa}
                   <span className="text-[var(--muted)] ml-1">({book.author})</span>
                 </p>
               </div>
@@ -145,13 +150,15 @@ export default async function BookDetailPage({ params }: PageProps) {
               <div>
                 <span className="text-[var(--muted)] text-xs">テーマ</span>
                 <div className="flex flex-wrap gap-1 mt-1">
-                  {book.tags.map((t) => (
-                    <span
+                  {book.tags.map((t) => indexableTags.has(t) ? (
+                    <Link
                       key={t}
-                      className="text-xs px-2 py-0.5 rounded-full bg-[var(--border)]/30 text-[var(--muted)]"
-                    >
-                      {t}
-                    </span>
+                      data-reading-discovery="tag"
+                      href={`/tags/${encodeURIComponent(t)}/`}
+                      className="text-xs px-2 py-0.5 rounded-full bg-[var(--border)]/30 text-[var(--muted)] underline underline-offset-2 hover:text-[var(--accent)]"
+                    >{t}</Link>
+                  ) : (
+                    <span key={t} className="text-xs px-2 py-0.5 rounded-full bg-[var(--border)]/30 text-[var(--muted)]">{t}</span>
                   ))}
                 </div>
               </div>

@@ -529,8 +529,8 @@
       "genre": [
         "哲学"
       ],
-      "descriptionJa": "サルトル実存主義の理論的総体。自由、他者のまなざし、自己欺瞞（マウヴェ・フォワ）といった概念を体系化し、「人間は自由の刑に処せられている」というテーゼに至る。20世紀フランス哲学の最重要テクストの一つ。",
-      "whyReadJa": "『嘔吐』や『実存主義とは何か』で興味を持ったら、この本格的な理論に挑戦できる。ハイデガー以降の現象学の流れを掴む鍵。",
+      "descriptionJa": "サルトルは意識を固定した物のような存在と区別し、人間が自分の現状や過去に尽きない可能性をもつことから、自由と無を論じる。自己欺瞞（マウヴェ・フォワ）、他者のまなざし、身体、具体的な他者との関係を通じて、自由がどのような状況で経験されるかを分析する。",
+      "whyReadJa": "『嘔吐』や『実存主義とは何か』から進むなら、自己欺瞞と他者のまなざしを扱う箇所を手がかりにする。自由を何でも実現できる能力と混同せず、自分に与えられた条件と、それに対して取る態度の違いを考えたい読者に向く。",
       "tags": [
         "実存主義",
         "フランス哲学",
@@ -538,10 +538,38 @@
         "現象学"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/10847649-L.jpg",
-      "selectionReasonJa": "サルトル実存主義の理論的総体。20世紀フランス哲学の最重要テクスト。",
+      "selectionReasonJa": "自由、自己欺瞞、他者との関係を現象学的に分析するサルトルの主著。",
       "titleEn": "Being and Nothingness",
-      "descriptionEn": "The theoretical summa of Sartrean existentialism. Systematizing concepts such as freedom, the look of the other, bad faith, and the project of self-making, it arrives at the thesis that man is condemned to be free. One of the most important texts of twentieth-century French philosophy, it remains the clearest and most ambitious statement of what it means to take responsibility for one's own existence.",
-      "whyReadEn": "Once Nausea or Existentialism Is a Humanism has sparked your interest, this is where you can take on the full theory. It is also a key to grasping the current of phenomenology that flows from Heidegger. Demanding, but the payoff is enormous."
+      "descriptionEn": "Sartre distinguishes consciousness from the fixed being of things and investigates nothingness and freedom through the possibilities that exceed a person's present circumstances. His analyses of bad faith, the look of the other, the body and concrete relations ask how freedom is lived within situations.",
+      "whyReadEn": "If you have read Nausea or Existentialism Is a Humanism, the discussions of bad faith and the look offer a useful entry into the longer argument. Read it to examine the difference between the conditions you inherit and the stance you take toward them, rather than treating freedom as unlimited practical power.",
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy: Jean-Paul Sartre",
+          "url": "https://plato.stanford.edu/archives/spr2024/entries/sartre/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy: Existentialism",
+          "url": "https://plato.stanford.edu/entries/existentialism/"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "抽象的な存在論と具体的な経験の分析がどう結びつくかを意識して読む。以下の場面は公式の本文引用ではなく、論点を整理するための編集上の例。",
+        "spoilerScope": "自己欺瞞・他者・自由をめぐる中心概念に触れる。",
+        "sections": [
+          {
+            "heading": "自己欺瞞：役割と選択を分ける",
+            "body": "職場の役割を果たす人が、自分は役割そのものだから何も選べないと考える場面を想像する。逆に、現実の責任や制約を無視して自分は何者にでもなれると言い張る場合も考える。与えられた条件（事実性）と可能性（超越）のどちらか一方だけで自己を説明する問題を追う。"
+          },
+          {
+            "heading": "他者のまなざし：自分が対象になる経験",
+            "body": "一人でしていた行為を誰かに見られ、急にその行為がどう評価されるか気になる場面を思い浮かべる。単なる他人の意見ではなく、自分が他者にとっての対象として経験されることが何を変えるかを考えながら読む。"
+          },
+          {
+            "heading": "自由は万能という意味ではない",
+            "body": "貧困や身体の状態などの条件を消す力が自由なのではない。条件のもとでどのような可能性を意識し、態度を取るのかという問題と区別して読む。サルトルの後年の社会的・歴史的な条件への関心も、別の著作へ進むときの比較点になる。"
+          }
+        ]
+      }
     },
     {
       "slug": "the-protestant-ethic",
@@ -793,8 +821,8 @@
       "genre": [
         "哲学"
       ],
-      "descriptionJa": "20世紀哲学の金字塔。ハイデガーは人間のあり方（現存在）を「世界内存在」として捉え直し、不安、死への先駆、時間性といった概念から「存在の問い」に挑む。サルトル、メルロ=ポンティ、デリダまで、その後の大陸哲学はすべてこの一冊への応答である。",
-      "whyReadJa": "難解さで知られるが、実存哲学の最深部に触れる唯一の道。サルトルやフーコーを本気で読みたい人に、挑戦する価値のある一冊。",
+      "descriptionJa": "ハイデガーは、世界の外から対象を観察する主体を出発点にせず、すでに道具や他者との関わりの中にいる現存在（Dasein）から存在の問いを立て直す。1927年刊行の本文は当初の計画の一部で、第一篇は日常的な世界内存在、第二篇は有限性・時間性を中心に論じる。",
+      "whyReadJa": "人間を孤立した意識として考えることに違和感があるなら第一篇から。道具が壊れたときに普段の関わりが露わになる、という身近な場面を手がかりにできる。自由や自己欺瞞そのものに関心があるならサルトルの『存在と無』も候補になる。",
       "tags": [
         "現象学",
         "存在論",
@@ -802,11 +830,39 @@
         "現代思想"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/15221434-L.jpg",
-      "selectionReasonJa": "20世紀哲学の金字塔。存在の問いに挑んだハイデガーの主著。",
+      "selectionReasonJa": "日常的な実践から存在の問いを立て直す、20世紀現象学の重要な著作。",
       "titleEn": "Being and Time",
-      "descriptionEn": "A pinnacle of twentieth-century philosophy. Heidegger reconceives the human way of being as being-in-the-world, and approaches the question of Being through anxiety, being-toward-death, and temporality. From Sartre and Merleau-Ponty to Derrida and beyond, all subsequent continental philosophy is in some sense a response to this one book, which remains as difficult and as generative as when it appeared. Notoriously difficult, yet unavoidable for anyone serious about philosophy.",
-      "whyReadEn": "Notoriously difficult, yet the only road to the deepest recesses of existential philosophy. A challenge worth taking for anyone who wants to seriously read Sartre, Foucault, or Derrida. Go slowly; every paragraph repays the effort.",
-      "asin": "B0GDN3Z761"
+      "descriptionEn": "Heidegger approaches the question of being through Dasein, a kind of existence already involved in a world of tools, practices and other people. The published 1927 text is an unfinished part of his original plan: Division I examines everyday being-in-the-world, while Division II develops the analysis of finitude and temporality.",
+      "whyReadEn": "Begin with Division I if you want to examine the assumption that people are detached observers of the world. The experience of a familiar tool breaking offers a concrete entry point. If your main interest is freedom and self-deception, Sartre's Being and Nothingness offers a different route.",
+      "asin": "B0GDN3Z761",
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy: Martin Heidegger",
+          "url": "https://plato.stanford.edu/entries/heidegger/"
+        },
+        {
+          "label": "Bloomsbury: William Blattner, Heidegger’s Being and Time: A Reader’s Guide",
+          "url": "https://www.bloomsbury.com/us/heideggers-being-and-time-9781350328112/"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "最初から哲学用語の定義を暗記するより、何を問い直そうとしているのかを一篇ずつ確認すると、読書の負荷を分けられる。以下は読書のための編集上の提案。",
+        "spoilerScope": "哲学書の構成と中心概念に触れる。",
+        "sections": [
+          {
+            "heading": "第一篇：道具を使う場面から読む",
+            "body": "机に向かう人を想像する。書いている最中はペンを物体として分析していないが、インクが出なくなるとペンに注意が向く。こうした使い方と不具合の差を念頭に、世界内存在と道具の分析を読む。世界が単に物体の集まりではないという問いが見えてくる。"
+          },
+          {
+            "heading": "第二篇：時計の時間と有限性を分ける",
+            "body": "第二篇では死への先駆や時間性が問題になる。予定表の時刻を測ることと、自分の未来の可能性に向かって現在の行為を選ぶことは同じではない。この区別を手がかりに、第一篇とのつながりを追う。刊行された本文だけでは当初の計画全体が完結しない点にも注意したい。"
+          },
+          {
+            "heading": "サルトルとどちらを先に読むか",
+            "body": "世界との実践的な関わりや存在の意味に関心があれば本書から。他者に見られる経験や自己欺瞞、選択の問題を中心に読みたいなら『存在と無』から始めてもよい。両者を単一の思想として読まず、問いの違いを意識する。"
+          }
+        ]
+      }
     },
     {
       "slug": "the-prince",

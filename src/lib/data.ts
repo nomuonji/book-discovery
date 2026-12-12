@@ -234,11 +234,12 @@ export function getBooksByDecade(decade: number): Book[] {
 export function searchBooks(query: string): Book[] {
   const normalizeSearchText = (value: string) =>
     value.normalize("NFKC").toLowerCase();
-  const q = normalizeSearchText(query.trim());
+  const q = normalizeSearchText(query).trim();
   if (!q) return getAllBooks();
 
-  return getAllBooks().filter((b) =>
-    [
+  const tokens = q.split(/\s+/);
+  return getAllBooks().filter((b) => {
+    const fields = [
       b.title,
       b.titleJa,
       b.author,
@@ -247,8 +248,9 @@ export function searchBooks(query: string): Book[] {
       ...b.genre,
       b.country,
       b.descriptionJa,
-    ].some((value) => normalizeSearchText(value).includes(q))
-  );
+    ].map(normalizeSearchText);
+    return tokens.every((token) => fields.some((field) => field.includes(token)));
+  });
 }
 
 export interface CategoryInfo {

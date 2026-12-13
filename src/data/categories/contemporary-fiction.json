@@ -1892,9 +1892,9 @@
         "小説",
         "SF"
       ],
-      "descriptionJa": "戦火の中、二人の若者ナディアとサイードは、突然現れる「扉」を通って別の都市へ移動する。難民の移動をSF的な仕掛けで描き、ブッカー賞最終候補となった、現代の寓話。",
-      "whyReadJa": "難民問題を文学として最も新しく描いた作品。ドア越しに別の世界へ——移民の本質を捉える傑作。",
-      "selectionReasonJa": "ブッカー賞最終候補。難民をめぐる現代の寓話として、世界中で読まれた。",
+      "descriptionJa": "内戦へと傾いていく名もない都市で出会ったナディアとサイード。二人は別の土地へ通じる不思議な扉を使い、故郷を離れる。ミコノス島、ロンドン、カリフォルニアへと舞台が移る中で、故郷とのつながりや新しい生活に対する二人の考え方の違いが浮かび上がる。2017年ブッカー賞最終候補作。",
+      "whyReadJa": "移民を描く物語のうち、移動の危険だけでなく移住後の生活や親密な関係の変化に関心がある読者へ。扉によって移動の過程が短縮されても、住居や居場所の問題は消えないという構成に注目したい。",
+      "selectionReasonJa": "2017年ブッカー賞最終候補。移住後の生活と二人の関係の変化を、扉という架空の設定から描く。",
       "tags": [
         "パキスタン",
         "難民",
@@ -1902,8 +1902,40 @@
         "現代文学"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/7909066-L.jpg",
-      "descriptionEn": "Somewhere in a city falling apart under civil war, two young people, Nadia and Saeed, fall in love. Then the doors appear: magical doors that open onto other cities—Mykonos, London, Marin, other worlds—and the pair join the vast migration of people passing through them in search of safety. A love story, a refugee story, and an allegory of the movement of peoples in our century, told with Hamid's characteristic spare brilliance. A Booker Prize finalist, it renders the essence of migration with an invention no one else has attempted.",
-      "whyReadEn": "The newest and most inventive literary treatment of the refugee crisis—a love story in which the door to another world stands in for borders, boats, and the terrifying act of leaving everything behind. A short, beautiful, essential novel about what it means to have to start over."
+      "descriptionEn": "Nadia and Saeed meet in an unnamed city sliding into civil war. Strange doors allow them to leave their home for distant places, from Mykonos and London to California. As they try to rebuild their lives, their differing relationships to the past and the future emerge. Shortlisted for the 2017 Booker Prize.",
+      "whyReadEn": "Choose this novel if you are interested in life after crossing a border as well as the experience of departure. The doors compress the journey without resolving questions about housing, belonging, or intimate relationships.",
+      "sources": [
+        {
+          "label": "The Booker Prizes: Exit West",
+          "url": "https://thebookerprizes.com/the-booker-library/books/exit-west"
+        },
+        {
+          "label": "Penguin Random House: Reader’s Guide（結末に触れる）",
+          "url": "https://www.penguinrandomhouse.com/books/549017/exit-west-by-mohsin-hamid/9780735212206/readers-guide/"
+        },
+        {
+          "label": "UC Berkeley: Mohsin Hamid interview（物語後半に触れる）",
+          "url": "https://news.berkeley.edu/2020/09/01/on-the-same-page-exit-west-mohsin-hamid/"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "扉の仕組みを解明するSFというより、移動が容易になった世界で残る問題に注目して読む。",
+        "spoilerScope": "序盤の設定と移住先に触れる。二人の関係の結末は明かさない。参考資料には後半の展開が含まれる。",
+        "sections": [
+          {
+            "heading": "扉を抜けても終わらない移住",
+            "body": "移動にかかる距離や時間を短縮する扉があっても、到着後に住む場所を見つけ、周囲との関係を作る必要は残る。扉の前後で何が変わり、何が変わらないかを整理しながら読むと、作品が置く問いが明確になる。"
+          },
+          {
+            "heading": "二人が失いたくないものの違い",
+            "body": "サイードは過去の生活や故郷とのつながりを重んじ、ナディアは自分で選べる未来を求める傾向がある。作者自身もこの対比を語っている。ただし一人を伝統、もう一人を自由の象徴と固定せず、移住の過程で両者の態度がどう変わるかを見る。"
+          },
+          {
+            "heading": "『アメリカーナ』との選び分け",
+            "body": "国境を越える仕組みを変えた架空の世界で関係の変化を追うなら本書。米国・英国・ナイジェリアの具体的な社会や、帰郷後の違和感を長い時間軸で読みたいなら『アメリカーナ』が候補になる。"
+          }
+        ]
+      }
     },
     {
       "slug": "a-fine-balance",

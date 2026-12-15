@@ -1163,8 +1163,8 @@
         "哲学",
         "倫理学"
       ],
-      "descriptionJa": "人間は「世界の中で自由」でありながら「世界によって制限」される——その曖昧さの中でどう倫理的に生きるか。ボーヴォワールがサルトル哲学を実践の倫理として体系化した、実存主義倫理学の金字塔。",
-      "whyReadJa": "『第二の性』の土台にある哲学。自由と責任を本気で考えたい人への、実存主義の実践編。",
+      "descriptionJa": "1947年刊のボーヴォワールの哲学的著作。人間は与えられた状況の中で意味を作ろうとしながら、自らの行為の結果を完全には支配できない。こうした曖昧な存在の条件から、自由と責任、他者の自由、政治的な行為の手段と目的を考える。",
+      "whyReadJa": "自分の自由と他者の自由の関係を考えたい人へ。サルトル哲学の実用版ではなく、ボーヴォワール自身の倫理的な問いを追う。後年の『第二の性』との関係にも注目できる。",
       "tags": [
         "実存主義",
         "倫理学",
@@ -1172,10 +1172,38 @@
         "フランス哲学"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/14956458-L.jpg",
-      "selectionReasonJa": "自由と責任の実存倫理を体系化した、ボーヴォワールの主著。",
+      "selectionReasonJa": "自由と他者への責任、未来の目的と現在の行為の関係を考える倫理学。",
       "titleEn": "The Ethics of Ambiguity",
-      "descriptionEn": "Human beings are free in the world yet limited by the world. How can we live ethically within that ambiguity, neither escaping into bad faith nor despairing of our situation? Beauvoir systematizes Sartre's philosophy into an ethics of practice, arguing that freedom is realized only in relation to the freedom of others. A pinnacle of existentialist ethics and a sustained defense of human responsibility.",
-      "whyReadEn": "The philosophy underlying The Second Sex, and the practical arm of existentialism for anyone who seriously wants to think about freedom and responsibility. More accessible than Sartre's treatises, it is the best place to start with existentialist ethics."
+      "descriptionEn": "Beauvoir's 1947 philosophical work examines freedom and responsibility under conditions in which human beings cannot fully control the meaning or consequences of their actions. It asks how one's freedom relates to the freedom of others and how ethical ends relate to political means.",
+      "whyReadEn": "For readers interested in Beauvoir's own account of existential ethics, rather than a simplified application of Sartre. Compare its arguments with the more socially situated analysis in The Second Sex.",
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy：ボーヴォワール第5節",
+          "url": "https://plato.stanford.edu/entries/beauvoir/"
+        },
+        {
+          "label": "Open Road Media：書籍紹介",
+          "url": "https://openroadmedia.com/ebook/the-ethics-of-ambiguity/9781504054225"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "自分の自由と他者の自由の関係を、選択の条件・他者との関わり・行為の責任に分けて読む。",
+        "spoilerScope": "倫理学上の論点と読書の問い。",
+        "sections": [
+          {
+            "heading": "自由は何からも独立したものか",
+            "body": "まず、人間が既に意味の与えられた世界に生まれ、そこから新たな意味を作るという議論を追う。選ぶ能力があることと、誰もが同じ選択条件を持つことを区別する。"
+          },
+          {
+            "heading": "他者を自分の目的の道具にしない",
+            "body": "自分の企てを実現することと、他者が自分の企てを持つことの関係を考える。架空の例として、共同作業で協力を求めることと、拒否できない条件を押しつけることを比較してみる。この例は編集部による読書用の問いである。"
+          },
+          {
+            "heading": "未来の目的は現在の手段を正当化するか",
+            "body": "理想的な未来を理由に現在の人間を犠牲にすることへの批判を読む。著者自身が後年この本の抽象性を振り返ったことを踏まえ、『第二の性』では社会的な状況がどう具体化されるかを比較する。"
+          }
+        ]
+      }
     },
     {
       "slug": "the-critique-of-practical-reason",
@@ -1927,8 +1955,8 @@
         "哲学",
         "歴史"
       ],
-      "descriptionJa": "狂気は「自然の病」ではなく、近代が作り出した排除のカテゴリーである。精神病院の誕生とともに、理性と非理性の境界がどう引かれたかを歴史的に追う。フーコーを一躍有名にした問題作。",
-      "whyReadJa": "「排除」を制度の歴史として描いた古典。精神病・障害・マイノリティを考えるための思想的地平。",
+      "descriptionJa": "1961年に刊行されたフーコーの歴史的研究。ヨーロッパで狂気がどう理解され、隔離や収容、精神医学の対象となってきたかを検討する。近代精神医学の成立を自明の進歩として扱う歴史観への批判であり、精神疾患が存在しないことを医学的に証明した研究ではない。",
+      "whyReadJa": "精神医学をめぐる制度、知識、歴史的な分類の変化に関心がある人へ。著者の歴史的論証と現在の臨床上の判断は別の問題として読む。英語の抄訳と完全版を区別することも重要。",
       "tags": [
         "フランス現代思想",
         "狂気",
@@ -1936,11 +1964,43 @@
         "歴史"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/1212372-L.jpg",
-      "selectionReasonJa": "「狂気」を排除の制度として描いた、フーコーの問題作。",
+      "selectionReasonJa": "狂気をめぐる歴史的な知識・制度の変化と、その記述の根拠を考える一冊。",
       "titleEn": "Madness and Civilization",
-      "descriptionEn": "Madness is not a natural disease but a category of exclusion created by modernity. Foucault traces historically how the boundary between reason and unreason was drawn and redrawn, from the ship of fools to the birth of the asylum and the medicalization of the mad. The problematizing work that made Foucault famous, it remains a foundational text for thinking about psychiatry, disability, exclusion, and the politics of normality.",
-      "whyReadEn": "A classic that recounts exclusion as a history of institutions, and an intellectual horizon for thinking about mental illness, disability, and minorities. Sometimes criticized for its historical accuracy, but indispensable as a provocation. The essential entry point to Foucault.",
-      "asin": "B0GDN43GBG"
+      "descriptionEn": "Foucault's 1961 historical study examines changing European understandings of madness, confinement and the emergence of psychiatric knowledge. It challenges a straightforward narrative of medical progress; it is not clinical evidence that mental illness does not exist.",
+      "whyReadEn": "For readers interested in the historical relationship between knowledge, classification and institutions. Distinguish Foucault's historical argument from contemporary clinical judgment, and the abridged English version from the complete translation.",
+      "asin": "B0GDN43GBG",
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy：フーコー第3.1節",
+          "url": "https://plato.stanford.edu/entries/foucault/"
+        },
+        {
+          "label": "Routledge：完全英訳 History of Madness",
+          "url": "https://www.routledge.com/History-of-Madness/Foucault/p/book/9780415477260"
+        },
+        {
+          "label": "British Journal of Psychiatry：英訳史の書評",
+          "url": "https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/on-madness-and-civilisation-a-history-of-insanity-in-the-age-of-reason-1961-by-michel-foucault/2ADD2349B7A2408542C167653EE701D4"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "英語の抄訳と完全版を区別する。歴史資料、著者の解釈、現在の医学的判断という三つの層を混同しない。",
+        "spoilerScope": "版の違いと歴史的な問題設定。",
+        "sections": [
+          {
+            "heading": "読む版を確認する",
+            "body": "1961年のフランス語原著と、Madness and Civilizationという題名の英語抄訳、2006年の完全英訳History of Madnessは同じ範囲のテキストではない。完全版の出版社は序文や付録も収録すると案内している。購入・引用する際には訳者と収録範囲を確認する。"
+          },
+          {
+            "heading": "制度の変化と著者の評価を分ける",
+            "body": "収容や治療をめぐる歴史的変化について、フーコーは解放や進歩という通常の理解に疑問を投げかける。どの事例を根拠にどんな解釈をしているのか、引用資料と著者の評価を分けて読む。"
+          },
+          {
+            "heading": "臨床医学の誕生との比較",
+            "body": "『臨床医学の誕生』では医学的観察や言語の変化も中心になる。両著作を同じ排除の説明にまとめず、扱う対象と研究上の問いを比べる。現在の精神疾患の診断や治療の必要性を、この歴史研究だけから判断しない。"
+          }
+        ]
+      }
     },
     {
       "slug": "the-order-of-the-signs",
@@ -2166,13 +2226,41 @@
         "古代ギリシア哲学"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/12593945-L.jpg",
-      "descriptionJa": "「幸福（エウダイモニア）」とは何か。アリストテレスが人間の善き生の全体を体系的に考察した倫理学の始祖にして最高峰。徳、友愛、快楽、実践知——「人はいかに生きるべきか」という問いへの、二千四百年を経ても色褪せない古典的回答がここにある。",
-      "whyReadJa": "「よい人生とは何か」を最澄な形で論じた書。幸福論の古典として、人生の羅針盤を手に入れるための入門書。",
-      "selectionReasonJa": "西洋倫理学の始祖にして最高傑作。善き生と幸福をめぐる問いの、すべての出発点として選んだ。",
-      "descriptionEn": "What is eudaimonia—the good life, human flourishing? In this foundational and still unsurpassed work of ethics, Aristotle systematically examines the whole of a human being's good life. Virtue, friendship, pleasure, practical wisdom: his classical answer to the question 'How should one live?' has lost none of its power in twenty-four hundred years. It offers not abstract rules but a practical ethics for living, and its account of happiness as activity in accordance with virtue remains the most influential in Western thought.",
-      "whyReadEn": "The most rigorous treatise on what makes a good life. A classic of eudaimonia and practical wisdom, it is the essential introduction to getting your bearings in the art of living.",
+      "descriptionJa": "古代ギリシアのアリストテレスによる倫理学の著作。人間にとっての善を問い、幸福（エウダイモニア）を徳に即した活動との関係で論じる。全十巻で徳、選択、正義、実践知、友愛、快楽などを検討し、最終巻で幸福と観想的な生活の問題に戻る。",
+      "whyReadJa": "幸福を一時的な気分ではなく活動として考える哲学に関心がある人へ。現代の幸福度調査や万能な意思決定の公式ではない。古代の社会的前提と、議論の構造を区別して読む。",
+      "selectionReasonJa": "幸福・徳・実践知・友愛の結びつきを十巻の構成に沿って考える倫理学。",
+      "descriptionEn": "Aristotle's Nicomachean Ethics asks what constitutes the human good and develops an account of eudaimonia in relation to activity in accordance with virtue. Across ten books it examines character, choice, justice, practical wisdom, friendship and pleasure, returning to happiness and contemplation in Book X.",
+      "whyReadEn": "For readers interested in the structure of a good life rather than a measure of momentary satisfaction. Read the arguments in their ancient context, not as a universal decision algorithm.",
       "titleEn": "Nicomachean Ethics",
-      "asin": "4000073478"
+      "asin": "4000073478",
+      "sources": [
+        {
+          "label": "MIT Internet Classics Archive：W. D. Ross英訳・全十巻目次",
+          "url": "https://classics.mit.edu/Aristotle/nicomachaen.html"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy：アリストテレスの倫理学",
+          "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "幸福を一時的な気分ではなく活動として考える。第一巻の問いを起点に、徳・実践知・友愛と最終巻を結びつける。",
+        "spoilerScope": "巻ごとの論点と概念。",
+        "sections": [
+          {
+            "heading": "第一巻：何を最終的な善とするのか",
+            "body": "第一巻第七章の人間の働きについての議論を読む。何かを持っていることと、持っている能力をよく働かせることを区別する。また第一巻では外的な財や運も幸福の条件として問題になる。"
+          },
+          {
+            "heading": "第二・六巻：中庸と実践知",
+            "body": "中庸は二つの選択肢の機械的な平均ではない。第二巻の習慣と性格の徳、第六巻の実践知を照合し、一般的な規則を覚えることと個別の場面で判断することの違いを読む。"
+          },
+          {
+            "heading": "第八・九・十巻：他者と生きること",
+            "body": "第八・九巻の友愛と、第十巻の快楽・幸福・観想を読み比べる。友愛を単に個人の幸福を増やす手段と理解してよいか、第一巻の人間の善についての問いに戻って考える。"
+          }
+        ]
+      }
     },
     {
       "slug": "leviathan",

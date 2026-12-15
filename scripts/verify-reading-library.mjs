@@ -17,8 +17,14 @@ function claimAuditReport(b){
  const valid=[],stale=[],legacy=[],pending=[];
  for(const r of a.records){
    assert(claims.has(r.claimId),"Unknown audit claim "+r.claimId);
-   assert(r.status==="revised_after_primary_check"&&r.reviewedAt&&r.locator&&r.finding&&r.snapshot,"Incomplete audit record");
-   assert(["primary_check","legacy_text_record_plus_current_metadata_baseline"].includes(r.snapshotBasis),"Unknown audit basis");
+   assert(["revised_after_primary_check","revised_after_research_check"].includes(r.status)&&r.reviewedAt&&r.locator&&r.finding&&r.snapshot,"Incomplete audit record");
+   assert(["primary_check","legacy_text_record_plus_current_metadata_baseline","research_scope_check"].includes(r.snapshotBasis),"Unknown audit basis");
+   if(r.status==="revised_after_research_check"){
+     assert.equal(r.snapshotBasis,"research_scope_check");
+     assert(Array.isArray(r.evidenceScopes)&&r.evidenceScopes.length===r.refs.length,"Research audit requires explicit access scope");
+     assert.deepEqual([...unique(r.evidenceScopes,"id")].sort(),[...r.refs].sort(),"Research evidence scope mismatch");
+     assert(r.evidenceScopes.every(e=>["institutional_catalogue","abstract_only","article_passage"].includes(e.scope)),"Unknown research access scope");
+   }else{assert.notEqual(r.snapshotBasis,"research_scope_check");}
    assert(Array.isArray(r.refs)&&r.refs.length>0&&r.refs.every(id=>b.sources.some(s=>s.id===id)),"Missing audit source");
    assert.equal(r.reviewedClaim,r.snapshot.claim,"Audit snapshot inconsistent");assert.equal(r.reviewedBody,r.snapshot.body,"Audit snapshot inconsistent");
    const current=claimSnapshot(b,r.claimId);
@@ -46,8 +52,9 @@ function checkAuditRegression(b){
  test(x=>{section(x).body+=" changed";});
  test(x=>{section(x).heading+=" changed";});
  test(x=>{x.sources.find(s=>s.id===r.snapshot.sources[0].id).url="https://example.invalid/changed";});
- const incomplete=structuredClone(b);incomplete.status="accepted";
- if(claimAuditReport(incomplete).valid.length<incomplete.claimEvidence.length)assert.throws(()=>enforceClaimAudit(incomplete,claimAuditReport(incomplete)),/Claim audit incomplete/);
+ const incomplete=structuredClone(b);incomplete.status="accepted";incomplete.claimAudit.records.pop();
+ assert.throws(()=>enforceClaimAudit(incomplete,claimAuditReport(incomplete)),/Claim audit incomplete/);
+ const research=b.claimAudit.records.find(x=>x.status==="revised_after_research_check");if(research){const copy=structuredClone(b);delete copy.claimAudit.records.find(x=>x.claimId===research.claimId).evidenceScopes;assert.throws(()=>claimAuditReport(copy),/Research audit requires explicit access scope/);}
 }
 
 function validate(b){

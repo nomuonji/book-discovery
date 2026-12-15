@@ -1,0 +1,43 @@
+name: Reading library dependency candidate
+on:
+  push:
+    branches: [reading-library-dependency-audit]
+    paths: ['.github/workflows/reading-library-dependency-candidate.yml']
+permissions:
+  contents: read
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Generate bounded update
+        run: |
+          npm install --save-exact --package-lock-only --ignore-scripts next@16.5.1
+          npm install --save-dev --save-exact --package-lock-only --ignore-scripts eslint-config-next@16.5.1
+          npm audit fix --package-lock-only --ignore-scripts || true
+          npm ci
+          mkdir -p candidate
+          cp package.json package-lock.json candidate/
+          git diff -- package.json package-lock.json > candidate/dependency.patch
+          npm audit --json > candidate/audit-all.json || true
+          npm audit --omit=dev --json > candidate/audit-production.json || true
+          node -e 'for(const f of ["audit-all","audit-production"]){const a=require("./candidate/"+f+".json");if(a.error||!a.metadata)throw Error("Audit unavailable");console.log(f,JSON.stringify(a.metadata.vulnerabilities));for(const [n,v] of Object.entries(a.vulnerabilities||{}))console.log(n,v.severity,JSON.stringify(v.fixAvailable));}'
+      - run: npm run build
+      - run: npm run verify:seo
+      - run: npm run verify:descriptions
+      - run: npm install --no-save --package-lock=false playwright
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/verify-reading-library-browser.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dependency-candidate
+          path: |
+            candidate/
+            reading-library-check/
+          if-no-files-found: error

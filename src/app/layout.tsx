@@ -131,6 +131,7 @@ function Footer() {
             <h3 className="text-sm font-semibold mb-2">順番に読む</h3>
             <ul className="space-y-1 text-xs text-[var(--muted)]">
               <li><Link href="/paths/" className="hover:text-[var(--accent)] transition-colors">すべてのパス</Link></li>
+              {hasReadingLibrary&&<li><Link href="/library/" className="hover:text-[var(--accent)] transition-colors">書籍解説</Link></li>}
               <li><Link href="/recommend/" className="hover:text-[var(--accent)] transition-colors">おすすめを探す</Link></li>
             </ul>
           </div>

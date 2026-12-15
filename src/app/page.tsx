@@ -1,5 +1,8 @@
 import Link from "next/link";
 import { BookGrid } from "@/components/BookGrid";
+import { readingLibrary } from "@/lib/reading-library";
+import { LibraryBookCard } from "@/components/LibraryBookCard";
+import "./library/library.css";
 import { CategoryNav } from "@/components/CategoryNav";
 import { JsonLd } from "@/components/JsonLd";
 import { getAllPaths, getBookBySlug, getStats } from "@/lib/data";
@@ -94,6 +97,7 @@ export default function HomePage() {
             <span className="reading-entrance-body"><strong>何冊か続けて読んでみたい</strong><small>哲学や小説を、一本の道として読み進める。</small></span>
             <span className="reading-entrance-arrow" aria-hidden="true">↗</span>
           </Link>
+          {readingLibrary.length>0&&<Link href="/library/" className="reading-entrance"><span className="reading-entrance-no">D</span><span className="reading-entrance-body"><strong>気になる本の内容を知りたい</strong><small>未読でも大筋をつかめる書籍解説から、もっと深い読解へ。</small></span><span className="reading-entrance-arrow" aria-hidden="true">↗</span></Link>}
         </div>
       </section>
 
@@ -156,9 +160,10 @@ export default function HomePage() {
         <div className="reading-bookshelf-grid"><BookGrid books={picks} /></div>
       </section>
 
+      {readingLibrary.length>0&&<section className="reading-container library-home-section" aria-labelledby="home-library-title"><div className="reading-section-header reading-section-header-row"><div><span className="reading-section-index">05 / READ DEEPER</span><h2 id="home-library-title">一冊の、奥へ。</h2><p>あらすじ・要旨から、気になる論点や根拠まで。</p></div><Link href="/library/" className="reading-inline-link">全{readingLibrary.length}作品の書籍解説 ↗</Link></div><div className="library-shelf-grid">{[...readingLibrary].reverse().slice(0,4).map(book=><LibraryBookCard key={book.slug} book={book}/>)}</div></section>}
       <section className="reading-catalog reading-container" aria-labelledby="reading-catalog-title">
         <div className="reading-catalog-heading">
-          <span className="reading-section-index">05 / THE INDEX</span>
+          <span className="reading-section-index">06 / THE INDEX</span>
           <h2 id="reading-catalog-title">あてもなく、書棚を歩く。</h2>
           <p>本を探す日は、いつも目的があるとは限りません。</p>
           <Link href="/books/" className="reading-inline-link">全{stats.totalBooks}冊から探す <span aria-hidden="true">↗</span></Link>

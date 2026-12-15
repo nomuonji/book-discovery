@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BookCard } from "@/components/BookCard";
+import { dossiersForCatalogBook } from "@/lib/reading-library-catalog";
 import { FilterNavButton } from "@/components/FilterNavButton";
 import { JsonLd } from "@/components/JsonLd";
 import { getBookBySlug, getRecommendationsFrom, getPathsContainingBook, getAllBooks, getAuthorBySlug, getAllTags, isIndexableAuthor, isIndexableTag } from "@/lib/data";
@@ -47,6 +48,7 @@ export default async function BookDetailPage({ params }: PageProps) {
   const book = getBookBySlug(slug);
   if (!book) notFound();
 
+  const readingGuides = dossiersForCatalogBook(slug);
   const recommendations = getRecommendationsFrom(slug);
   const paths = getPathsContainingBook(slug);
   const officialJapaneseTitle = hasOfficialJapaneseTitle(book);
@@ -200,6 +202,7 @@ export default async function BookDetailPage({ params }: PageProps) {
             </p>
           </div>
 
+          {readingGuides.length > 0 && <section className="reading-guide-bridge"><span className="reading-interior-kicker">READ DEEPER / 書籍解説</span><h2>この一冊を、もう少し深く。</h2><p>未読でも大筋をつかめる解説から、登場人物・論点・出典まで。</p>{readingGuides.map(guide=><Link key={guide.slug} data-guide-link href={"/library/"+guide.slug+"/"} className="reading-inline-link">{guide.title}の解説を読む →</Link>)}</section>}
           {book.editionNoteJa && (
             <section className="border-l-4 border-[var(--accent)] bg-[var(--card)] rounded-r-lg px-4 py-3">
               <h2 className="text-xs font-bold text-[var(--accent)] mb-1">日本語版の有無</h2>

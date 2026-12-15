@@ -45,6 +45,8 @@ try {
       }
       await page.goto(base+"/library/");
     }
+    assert.equal(await page.locator("[data-library-card]").count(),dossiers.size);
+    assert.equal(await page.locator("[data-library-card] [data-library-cover]").count(),dossiers.size);
     const links=await page.locator('main a[href^="/library/"]').evaluateAll(anchors=>[...new Set(anchors.map(a=>a.getAttribute("href")).filter(h=>/^\/library\/[a-z0-9-]+\/$/.test(h)))]);
     assert.deepEqual([...links].sort(),[...dossiers.keys()].map(slug=>"/library/"+slug+"/").sort(),"Library links must match all registered dossiers");
     for(const href of links){
@@ -59,6 +61,10 @@ try {
       const seo=dossiers.get(slug);assert(seo,"Missing dossier for "+slug);
       assert((await page.title()).includes(seo.seo.title));
       assert.equal(await page.locator('meta[name="description"]').getAttribute("content"),seo.seo.description);
+      assert.equal(await page.locator(".library-book-hero [data-library-cover]").count(),1);
+      assert((await page.locator(".library-book-facts").textContent()).includes(seo.edition));
+      const catalogLink=page.locator(".library-book-hero [data-catalog-link]");
+      if(await catalogLink.count()){const target=await catalogLink.getAttribute("href");const response=await page.request.get(base+target);assert.equal(response.status(),200);assert((await response.text()).includes(`href="${href}"`),"Missing reciprocal guide link: "+target);}
       const keywords=await page.locator('meta[name="keywords"]').getAttribute("content");assert(keywords.includes(seo.seo.primaryKeyword));
       assert.equal((await page.locator('meta[name="robots"]').getAttribute("content")).includes("noindex"),seo.status==="draft");
       for(const target of seo.seo.targets)assert.equal(await page.locator("[id="+JSON.stringify(target.anchor)+"]").count(),1,"SEO target missing "+target.anchor);

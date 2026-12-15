@@ -7,6 +7,9 @@ import { webPageNode, breadcrumbListNode } from "@/lib/jsonld";
 import "../library.css";
 import { quickOverviews } from "@/lib/reading-quick-overviews";
 import { LibraryHashNavigation } from "../LibraryHashNavigation";
+import { ReadingBookCover } from "@/components/ReadingBookCover";
+import { dossierBookRecord } from "@/lib/reading-library-catalog";
+import { getAmazonSearchLink, AMAZON_DISCLAIMER } from "@/lib/amazon";
 
 type Props = {params: Promise<{slug:string}>};
 export function generateStaticParams(){return readingLibrary.length ? readingLibrary.map(book=>({slug:book.slug})) : [{slug:EMPTY_LIBRARY_SLUG}];}
@@ -23,6 +26,7 @@ export default async function ReadingPage({params}:Props) {
   const slug=(await params).slug;
   const book=findReadingDossier(slug);
   if(!book){if(slug===EMPTY_LIBRARY_SLUG && !readingLibrary.length)return <article className="library-shell"><h1>公開準備中</h1><Link href="/library/">ライブラリへ戻る</Link></article>;notFound();}
+  const {catalog,isbn,editionCover,bibliography}=dossierBookRecord(book);
   const workScope=book.workScope;
   const frontMatter=book.frontMatterReading;
   const chapterCard=(ch:ReadingDossier["chapterCoverage"][number])=><details className="library-card" key={ch.part} data-chapter={ch.part} data-state={ch.state}><summary className="cursor-pointer"><span className="library-kicker block">{ch.part} / {ch.state==="partial"?"部分解説":ch.state==="verified"?"確認済":"未確認"}</span><strong className="block mt-1">{ch.title}</strong></summary><p>{ch.note}<Sources book={book} refs={ch.refs}/></p>{ch.sectionIds.length>0&&<ul>{ch.sectionIds.map(id=><li key={id}><a className="library-link" href={"#section-"+id}>{book.sections.find(s=>s.id===id)?.heading}</a></li>)}</ul>}</details>;
@@ -82,14 +86,22 @@ export default async function ReadingPage({params}:Props) {
   </>;
   const entryNav = themes.length>0&&<nav className="library-entry-nav" aria-label="目的別の読み始め方">{timeline.length>0?<a href="#timeline">{isCollection?"短編の順から":"あらすじから"}</a>:<a href="#reasoning">読み比べから</a>}<a href="#reading-routes">テーマから</a><a href="#chapters">章別に読む</a><a href="#claim-evidence">根拠を調べる</a>{isFiction&&<small>リンク先には結末を含む解説があります。</small>}</nav>;
   const detailedRead = overview ? <details className="library-fold" data-reading-details><summary>詳しい解説・図解・出典を見る</summary>{entryNav}{readingContent}</details> : readingContent;
-  return <article className="library-shell library-article">
+  return <article className="library-shell reading-interior library-article">
     <LibraryHashNavigation />
     <JsonLd data={[{...webPageNode({name:heading,description:book.seo.description,path}),about:{"@type":"Book",name:book.title,isbn:workScope?workScope.volumes.map(v=>v.isbn):book.isbn,author:{"@type":"Person",name:book.author}},keywords:book.seo.keywords.filter(k=>k.role==="primary"||k.role==="secondary").map(k=>k.keyword)},breadcrumbListNode([{name:"ホーム",path:"/"},{name:"書籍理解ライブラリ",path:"/library"},{name:book.title,path}])]} />
     <nav className="library-breadcrumb"><Link href="/">ホーム</Link> / <Link href="/library/">書籍理解ライブラリ</Link></nav>
-    <header className="library-hero"><span className="library-kicker">READING DOSSIER / {book.status === "accepted" ? "確認済" : book.status === "published" ? "公開版・確認範囲あり" : "制作中"}</span><h1>{workScope||overview?book.title:heading}</h1>{workScope&&<p className="library-hero-subtitle">あらすじ・登場人物・考察</p>}{overview&&<p data-quick-lead className="text-xl font-bold leading-relaxed">{isFiction?book.seo.intro:overview[0]}</p>}<p>{book.author}{!overview&&<> ／ {book.edition} ／ {workScope?"巻別ISBNは章別案内":`ISBN ${book.isbn}`}</>}</p>{!overview&&<><h2>{book.question}</h2>{!isFiction&&thesis}<p>{book.seo.intro}</p></>}</header>
+    <header className="library-hero library-book-hero">
+      <div className="library-book-jacket"><ReadingBookCover title={book.title} author={book.author} editionCover={editionCover} catalogCover={catalog?.coverUrl}/><p>書影は別版の場合があります。未取得時は題名を表示。</p></div>
+      <div className="library-book-heading"><span className="reading-interior-kicker">BOOK GUIDE / {book.kind==="fiction"?"物語・文学":"思想・歴史・実用"}{book.status==="draft"?" / 制作中":""}</span><h1>{workScope||overview?book.title:heading}</h1>{workScope&&<p className="library-hero-subtitle">あらすじ・登場人物・考察</p>}
+      <p className="library-book-byline">{book.author}{catalog&&<> ／ {catalog.country} ／ {catalog.year}年</>}</p>
+      <dl className="library-book-facts"><div><dt>参照した版</dt><dd>{book.edition}</dd></div><div><dt>{workScope?"代表巻ISBN":"ISBN"}</dt><dd>{isbn}</dd></div>{catalog&&<div><dt>原題</dt><dd>{catalog.title}</dd></div>}</dl>
+      <div className="library-card-actions library-book-actions">{catalog&&<Link className="library-primary-link" href={"/books/"+catalog.slug+"/"} data-catalog-link>作品案内・次に読む本 ↗</Link>}<a href={bibliography} target="_blank" rel="noopener noreferrer">書誌・所蔵を調べる ↗</a><a href={getAmazonSearchLink(isbn,book.author)} target="_blank" rel="sponsored noopener noreferrer">Amazonで版を探す ↗</a></div>
+      <small className="library-book-disclaimer">{AMAZON_DISCLAIMER}</small>
+      {overview&&<p data-quick-lead className="library-book-lead">{isFiction?book.seo.intro:overview[0]}</p>}{!overview&&<><h2>{book.question}</h2>{!isFiction&&thesis}<p>{book.seo.intro}</p></>}</div>
+    </header>
     {workScope?<aside className="library-note library-scope" aria-label="調査範囲"><p><strong>調査範囲：</strong>全{workScope.volumes.length}巻・{workScope.parts.reduce((n,p)=>n+p.chapters,0)}章。{book.status!=="accepted"?"確認できた資料に基づく読解ガイドです。未確認範囲を以下に明示します。":"確認資料に基づく読解ガイドです。"} 原著の代替ではありません。</p><details className="library-scope-details"><summary>詳細な調査範囲と未確認事項</summary><p data-reading-scope>{book.scope}</p>{overview&&<p>{book.edition} ／ 巻別ISBNは章別案内</p>}</details></aside>:<aside className="library-note"><details className="library-scope-details"><summary>調査範囲・原著との違い</summary>{overview&&<p>{book.edition} ／ ISBN {book.isbn}</p>}<p>{book.scope} 原著の代替ではなく、確認できた資料に基づく理解の手引きです。</p></details></aside>}
     {!overview&&entryNav}
     {isFiction ? <details className="library-spoiler"><summary>あらすじ・重要ポイントを読む（結末のネタバレあり）</summary>{quickRead}{detailedRead}</details> : <>{quickRead}{detailedRead}</>}
-    <Link className="library-link" href="/library/">← ライブラリへ戻る</Link>
+    <nav className="library-end-nav" aria-label="次の読書へ"><Link href="/library/">← ほかの書籍解説</Link>{catalog&&<Link href={"/books/"+catalog.slug+"/"}>この作品から次の本を探す →</Link>}<Link href="/paths/">読書パスを見る →</Link></nav>
   </article>;
 }

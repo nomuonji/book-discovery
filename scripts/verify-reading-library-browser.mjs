@@ -175,6 +175,18 @@ try {
       });
       assert(result.width<=result.viewport+1,JSON.stringify(result));
       assert.deepEqual(result.broken,[]);
+      if(seo.quiz.some(q=>q.level)){
+        const levels=["foundation","compare","synthesis"];
+        assert.equal(await page.locator("#quiz details.library-question").count(),seo.quiz.length);
+        for(const level of levels){const group=page.locator('[data-quiz-level="'+level+'"]');const questions=seo.quiz.filter(q=>q.level===level);assert.deepEqual(await group.locator("details").evaluateAll(els=>els.map(el=>el.id)),questions.map(q=>"quiz-"+q.id));}
+        assert.equal(await page.locator("#quiz details[open]").count(),0);
+        const question=seo.quiz.find(q=>q.level==="synthesis");const target=page.locator("#quiz-"+question.id);
+        await page.locator('#quiz a[href="#quiz-level-synthesis"]').click();assert.equal(new URL(page.url()).hash,"#quiz-level-synthesis");
+        assert.equal(await target.locator("p").isVisible(),false);await target.locator("summary").click();assert.equal(await target.locator("p").isVisible(),true);
+        for(const q of seo.quiz){for(const id of q.sectionIds){assert.equal(await page.locator('#quiz-'+q.id+' a[href="#section-'+id+'"]').count(),1);}}
+        const section="#section-"+question.sectionIds[0];await target.locator('a[href="'+section+'"]').click();assert.equal(new URL(page.url()).hash,section);
+        await target.locator("summary").click();assert.equal(await target.getAttribute("open"),null);
+      }
       const details=page.locator("#quiz details").first();
       await details.locator("summary").click();
       assert.equal(await details.getAttribute("open"),"");

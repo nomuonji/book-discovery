@@ -6,9 +6,9 @@
   "edition": "三笠書房・2020年新版 上下（渡部昇一 訳・解説／佐々木毅 新版解説）",
   "kind": "nonfiction",
   "status": "published",
-  "scope": "日本語新版上下（上9784837958000／下9784837958017）を一作品として扱い、原著全5部31章と両巻の目次を照合。本文の読解はPenguin英語版（2020年）の正規試し読み、著者序論 pp. xi–xxiii、第1章 pp. 3–12、第2章 pp. 13–21の掲載部分に基づく。第3〜31章は、著者が序論で予告する論点と目次から案内し、該当章の本文を読んだとは扱わない。2021年公刊講演と2026年の発言は後年の説明として区別する。日本語訳の文面・解説は未確認。",
+  "scope": "日本語新版上下（上9784837958000／下9784837958017）を一作品として扱い、原著全5部31章と両巻の目次を照合。本文の読解はPenguin英語版（2020年）の抜粋（著者序論 pp. xi–xxiii、第1章 pp. 3–12、第2章 p. 13からp. 21の途中まで）に基づく。第3〜31章は、著者が序論で予告する論点と目次から案内し、該当章の本文を読んだとは扱わない。2021年公刊講演と2026年の発言は後年の説明として区別する。日本語訳の文面・解説は未確認。",
   "question": "豊かになれば民主主義に向かうのか。向かったとして、人はそこで満足するのか。",
-  "thesis": "本書には二つの段差がある。豊かで教育の行き届いた国になっても、市民が自由に統治へ参加できるとは限らない。自由と平等を制度にしても、人が対等であることだけで満足するとは限らない。下巻まで読むと、どちらの段差も飛び越えていないことが分かる。",
+  "thesis": "本書には二つの段差がある。豊かで教育の行き届いた国になっても、市民が自由に統治へ参加できるとは限らない。自由と平等を制度にしても、人が対等であることだけで満足するとは限らない。著者の序論後半では、どちらの段差も飛び越えていない。",
   "thesisRefs": [
     "intro",
     "last"
@@ -57,42 +57,42 @@
     {
       "id": "toc",
       "title": "The End of History and the Last Man｜目次",
-      "publisher": "Penguin Books／FNAC提供試し読み",
-      "url": "https://static.fnac-static.com/multimedia/PT/pdf/9780241991039.pdf#page=8",
-      "type": "英語版の目次",
+      "publisher": "Penguin Books",
+      "url": "https://www.penguin.co.uk/books/13399/the-end-of-history-and-the-last-man-by-fukuyama-francis/9780241991039",
+      "type": "英語版の目次の参照位置",
       "checked": "2026-12-16",
-      "evidenceClass": "本文の前付",
-      "accessNote": "2020年Penguin版（ISBN 9780241991039）の試し読みPDFを版元書誌と照合。pp. vii–viiiで全31章の部・章と開始ページを確認。"
+      "evidenceClass": "版元書誌（該当本文非掲載）",
+      "accessNote": "2020年Penguin版（ISBN 9780241991039）の試し読みPDFを版元書誌と照合。pp. vii–viiiで全31章の部・章と開始ページを確認。 リンク先は英語版の版元書誌。該当箇所への直接リンクではない。"
     },
     {
       "id": "intro",
       "title": "By Way of an Introduction｜歴史・近代科学・承認",
-      "publisher": "Penguin Books／FNAC提供試し読み",
-      "url": "https://static.fnac-static.com/multimedia/PT/pdf/9780241991039.pdf#page=12",
-      "type": "英語版の序論（前半）",
+      "publisher": "Penguin Books",
+      "url": "https://www.penguin.co.uk/books/13399/the-end-of-history-and-the-last-man-by-fukuyama-francis/9780241991039",
+      "type": "英語版の序論（前半）の参照位置",
       "checked": "2026-12-16",
-      "evidenceClass": "一次資料",
-      "accessNote": "pp. xi–xviii。出来事と大文字の歴史、歴史の二つの駆動力。原著の後半はこの前付と個別章を区別。"
+      "evidenceClass": "版元書誌（該当本文非掲載）",
+      "accessNote": "pp. xi–xviii。出来事と大文字の歴史、歴史の二つの駆動力。原著の後半はこの前付と個別章を区別。 リンク先は英語版の版元書誌。該当箇所への直接リンクではない。"
     },
     {
       "id": "last",
       "title": "By Way of an Introduction｜共同体と最後の人間",
-      "publisher": "Penguin Books／FNAC提供試し読み",
-      "url": "https://static.fnac-static.com/multimedia/PT/pdf/9780241991039.pdf#page=20",
-      "type": "英語版の序論（後半）",
+      "publisher": "Penguin Books",
+      "url": "https://www.penguin.co.uk/books/13399/the-end-of-history-and-the-last-man-by-fukuyama-francis/9780241991039",
+      "type": "英語版の序論（後半）の参照位置",
       "checked": "2026-12-16",
-      "evidenceClass": "一次資料",
-      "accessNote": "pp. xix–xxiii。著者自身による第IV部と第V部の問題提起。第IV・V部本文の照合とは異なる。"
+      "evidenceClass": "版元書誌（該当本文非掲載）",
+      "accessNote": "pp. xix–xxiii。著者自身による第IV部と第V部の問題提起。第IV・V部本文の照合とは異なる。 リンク先は英語版の版元書誌。該当箇所への直接リンクではない。"
     },
     {
       "id": "opening",
       "title": "Our Pessimism / The Weakness of Strong States I｜公開範囲",
-      "publisher": "Penguin Books／FNAC提供試し読み",
-      "url": "https://static.fnac-static.com/multimedia/PT/pdf/9780241991039.pdf#page=28",
-      "type": "英語版・第1章と第2章の掲載部分",
+      "publisher": "Penguin Books",
+      "url": "https://www.penguin.co.uk/books/13399/the-end-of-history-and-the-last-man-by-fukuyama-francis/9780241991039",
+      "type": "英語版・第1章と第2章の掲載部分の参照位置",
       "checked": "2026-12-16",
-      "evidenceClass": "一次資料",
-      "accessNote": "第1章 pp. 3–12、続く第2章 pp. 13–21の公開部分。PDFはp. 21の途中で終わる。ここから先の章は未確認。"
+      "evidenceClass": "版元書誌（該当本文非掲載）",
+      "accessNote": "第1章 pp. 3–12、続く第2章 pp. 13–21の公開部分。PDFはp. 21の途中で終わる。ここから先の章は未確認。 リンク先は英語版の版元書誌。該当箇所への直接リンクではない。"
     },
     {
       "id": "article",
@@ -1601,7 +1601,7 @@
   ],
   "seo": {
     "title": "フクヤマ『歴史の終わり』上下の要約と解説｜承認・最後の人間・反証",
-    "description": "フランシス・フクヤマ『歴史の終わり』新版上下を、原著序論と公式試し読みから解説。近代化しても民主主義になるとは限らない理由、承認と最後の人間、仮説の反証条件を、確認範囲とともにたどる。",
+    "description": "フランシス・フクヤマ『歴史の終わり』新版上下を、確認した原著序論と第1・2章の抜粋から解説。近代化しても民主主義になるとは限らない理由、承認と最後の人間、仮説の反証条件を、確認範囲とともにたどる。",
     "primaryKeyword": "フランシス フクヤマ 歴史の終わり",
     "intro": "経済の発展と民主主義を、一つの矢印でつながない。何を歴史の終わりと呼んだか、後半の「最後の人間」はどんな危うさを示すかを、二つの問いから読みます。上下の境目は第III部の途中です。",
     "checkedAt": "2026-12-16",

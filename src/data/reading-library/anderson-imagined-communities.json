@@ -6,7 +6,7 @@
   "edition": "書籍工房早山・白石隆／白石さや訳（原著2006年版に対応）",
   "kind": "nonfiction",
   "status": "published",
-  "scope": "英語原著の第1〜11章から、新聞、出版、役人の移動、学校、地図、記憶に関する箇所を抜粋照合。1891年の人口調査の記入見本とチャタジーの批判も別に読む。邦訳の全編と巻末増補の本文は未照合。",
+  "scope": "英語原著はVersoが公式公開する第1章・第3章と、別途参照した第2・4〜11章の抜粋箇所を区別した。後者のリンク先は版の書誌で、本文は掲載されない。1891年人口調査の記入見本とチャタジーの批判も別に扱う。邦訳の全編と巻末増補の本文は未照合。",
   "question": "同じ朝刊を読んでいる二人が、載っている記事に一つも同意しない。それでも二人のあいだに「われわれ」は生まれるだろうか。",
   "thesis": "記事の意見が一致しなくても、日付が同じなら、遠くで起きた別々の出来事を一つの「今日」に置ける。顔を知らない大勢も、今朝これを開いているだろう。アンダーソンがまず説明したいのは、会えない人まで仲間として思い浮かべられる仕組みだ。では、なぜ同じ言葉で読む全員が一つの国民にならないのか。",
   "thesisRefs": [
@@ -80,9 +80,9 @@
       "title": "Benedict Anderson, Imagined Communities（Verso, 2006）",
       "publisher": "国立情報学研究所・CiNii Books",
       "url": "https://ci.nii.ac.jp/ncid/BA79169381",
-      "type": "英語原著の目次と本文該当箇所",
+      "type": "英語原著の書誌（第2・4〜9章の参照版）",
       "checked": "2026-12-16",
-      "evidenceClass": "原著本文（英語）",
+      "evidenceClass": "参照版書誌（本文非掲載）",
       "accessNote": "Verso 2006年版の書誌。第2章（pp.9–36）、第4〜9章（pp.47–162）から、各解説に記した箇所を照合。書誌ページ自体に本文の掲載はない。"
     },
     {
@@ -90,9 +90,9 @@
       "title": "Census, Map, Museum",
       "publisher": "国立情報学研究所・CiNii Books",
       "url": "https://ci.nii.ac.jp/ncid/BA1329435X",
-      "type": "第10章の英語抜粋",
+      "type": "英語原著の書誌（第10章の参照版）",
       "checked": "2026-12-16",
-      "evidenceClass": "原著本文（英語）",
+      "evidenceClass": "参照版書誌（本文非掲載）",
       "accessNote": "Verso 1991年改訂版の書誌。第10章（pp.163–186）から、英領マラヤの分類、地図のロゴ、インドネシアの記念物を照合。2006年版との逐語比較はしていない。"
     },
     {
@@ -100,9 +100,9 @@
       "title": "E. M. Merewether, Report on the Census of the Straits Settlements, taken on the 5th April 1891",
       "publisher": "シンガポール政府印刷局／CiNii Books",
       "url": "https://ci.nii.ac.jp/ncid/BA2650431X",
-      "type": "当時の調査報告書・巻末記入見本",
+      "type": "調査報告書の複製版書誌（記入見本非掲載）",
       "checked": "2026-12-16",
-      "evidenceClass": "同時代の史料",
+      "evidenceClass": "同時代史料の書誌",
       "accessNote": "1892年刊の複製版書誌。記入見本Bの第7・8欄は原資料の検索用テキストで確認し、画像との対照はできていない。著者の事例とは別に、本ガイドで追加した史料。"
     },
     {
@@ -110,9 +110,9 @@
       "title": "Memory and Forgetting",
       "publisher": "Verso Books",
       "url": "https://www.versobooks.com/products/1126-imagined-communities",
-      "type": "英語原著・第11章",
+      "type": "出版社の商品案内（第11章の参照版）",
       "checked": "2026-12-16",
-      "evidenceClass": "原著本文（英語）",
+      "evidenceClass": "参照版書誌（本文非掲載）",
       "accessNote": "出版社の書籍案内。参照した第11章は改訂版のpp.187–206。ルナンの表現と、事件の名前を覚えながら忘れるという逆説を扱う節を照合。"
     },
     {

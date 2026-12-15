@@ -1,0 +1,36 @@
+name: Reading library verification
+on:
+  pull_request:
+    paths:
+      - 'src/app/library/**'
+      - 'src/data/reading-library/**'
+      - 'src/lib/reading-library.ts'
+      - 'scripts/verify-reading-library.mjs'
+      - 'scripts/verify-reading-library-browser.mjs'
+      - '.github/workflows/reading-library-check.yml'
+permissions:
+  contents: read
+concurrency:
+  group: reading-library-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm install --no-save --package-lock=false playwright
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/verify-reading-library-browser.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reading-library-browser
+          path: reading-library-check/
+          if-no-files-found: ignore

@@ -106,10 +106,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   }
 
-  const accepted = readingLibrary.filter(book => book.status === "accepted");
-  if (accepted.length) {
+  const published = readingLibrary.filter(book => book.status !== "draft");
+  if (published.length) {
     routes.push({url:siteUrl("/library"),changeFrequency:"weekly",priority:0.7});
-    for (const book of accepted) routes.push({url:siteUrl("/library/"+book.slug),changeFrequency:"monthly",priority:0.6});
+    for (const book of published) routes.push({url:siteUrl("/library/"+book.slug),changeFrequency:"monthly",priority:0.6});
   }
   return routes;
 }

@@ -147,6 +147,9 @@ function enforceAcceptance(b){
 function checkAcceptancePolicy(){
  const fixture={status:"accepted",chapterCoverage:[{state:"verified"}],acceptance:{evidence:"fixture",reviewedAt:"2026-12-16",reviewMethod:"production_self_review",reviewEvidence:"fixture review",axes:[4.5,4.5,4.5,4.5,4.5],components:[{name:"fixture",evidence:"fixture evidence",score:4.5}],gates:Object.fromEntries(["claims","coverage","rights","build","links","mobile","desktop"].map(k=>[k,true]))}};
  assert.doesNotThrow(()=>enforceAcceptance(fixture));
+ const editorial={status:"published",chapterCoverage:[{state:"partial"}]};
+ assert.doesNotThrow(()=>enforceAcceptance(editorial));
+ assert.throws(()=>enforceAcceptance({...editorial,status:"accepted"}),/Core coverage remains incomplete/);
  const reject=(mutate,pattern)=>{const b=structuredClone(fixture);mutate(b);assert.throws(()=>enforceAcceptance(b),pattern);};
  reject(b=>{delete b.acceptance.reviewEvidence;},/Acceptance evidence required/);
  reject(b=>{b.acceptance.axes=[4.4,4.4,4.4,4.4,4.4];},/Total score below 90/);
@@ -167,7 +170,7 @@ function validate(b){
  assert.match(b.slug,/^[a-z0-9-]+$/);assert.notEqual(b.slug,"unpublished-library","Reserved slug"); assert(!seen.has(b.slug));seen.add(b.slug);
  assert.match(b.isbn,/^\d{13}$/);assert(!isbns.has(b.isbn));isbns.add(b.isbn);
  assert.equal([...b.isbn].reduce((sum,d,i)=>sum+Number(d)*(i%2?3:1),0)%10,0,"Invalid ISBN checksum");
- assert(["draft","accepted"].includes(b.status));assert(b.scope&&b.question&&b.thesis);
+ assert(["draft","published","accepted"].includes(b.status));assert(b.scope&&b.question&&b.thesis);
  const sources=unique(b.sources,"id"),nodes=unique(b.concepts,"id"),sections=unique(b.sections,"id");
  unique(b.chapterCoverage,"part");unique(b.arguments,"id");
  // A registered work is one unit even when its edition has multiple volumes.
@@ -238,7 +241,7 @@ function validate(b){
  for(const g of b.relationGroups??[]){assert(nodes.has(g.center)&&g.members.length>0);for(const m of g.members)assert(nodes.has(m)&&b.relations.some(r=>(r.from===g.center&&r.to===m)||(r.to===g.center&&r.from===m)),"Group edge missing");}
  for(const arg of b.arguments){assert(arg.steps.length>=3&&arg.limit);assert(arg.steps.every(s=>s.label&&s.text));}
  enforceAcceptance(b);
- if(b.status==="draft")assert(b.gaps.length>0,"Draft must disclose unresolved work");
+ if(b.status!=="accepted")assert(b.gaps.length>0,"Unverified dossier must disclose unresolved work");
 }
 for(const filename of readdirSync(dir).filter(f=>f.endsWith(".json"))){const book=JSON.parse(readFileSync(new URL(filename,dir),"utf8"));validate(book);if(process.argv.includes("--seo-report")){console.log("\n"+book.title+" ["+book.status+"] /library/"+book.slug+"/");console.log(book.seo.title+"\n"+book.seo.description+"\n"+book.seo.angle+"\n"+book.seo.competitionNote);console.table(book.seo.keywords.map(({keyword,monthlySearches,adsCompetitionIndex,suggestHits,role})=>({keyword,monthlySearches,adsCompetitionIndex,suggestHits,role})));console.table(book.seo.targets.map(({anchor,keyword,evidence})=>({anchor,keyword,evidence})));}}
 assert(seen.size>0);

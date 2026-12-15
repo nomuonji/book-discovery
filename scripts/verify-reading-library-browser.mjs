@@ -28,29 +28,40 @@ try {
     const errors=[];page.on("pageerror",e=>errors.push(e.message));
     const listing=await page.goto(base+"/library/");
     assert.equal(listing.status(),200);
-    const link=page.locator('main a[href^="/library/"]').first();
-    const href=await link.getAttribute("href");
-    assert(href&&/^\/library\/[a-z0-9-]+\/$/.test(href),"Expected canonical static dossier link: "+href);
-    const direct=await page.request.get(base+href);assert.equal(direct.status(),200);
-    const noSlash=await page.request.get(base+href.slice(0,-1),{maxRedirects:0});assert.equal(noSlash.status(),308);assert.equal(noSlash.headers().location,href);
-    await link.click();
-    await page.waitForURL(url=>url.pathname.replace(/\/$/,"")===href.replace(/\/$/,""));
-    await page.locator("main h1").waitFor();
-    await page.locator("#sources").waitFor();
-    assert.equal(await page.locator('link[rel="canonical"]').getAttribute("href"),"https://books.antonbase.com"+href);
-    assert.match(await page.locator("main h1").textContent(),/世界史の構造/);
-    await page.screenshot({path:"reading-library-check/"+width+"-initial.png",fullPage:true});
-    const result=await page.evaluate(()=>{
-      const anchors=[...document.querySelectorAll('main a[href^="#"]')];
-      return {width:document.documentElement.scrollWidth,viewport:innerWidth,broken:anchors.filter(a=>!document.getElementById(decodeURIComponent(a.hash.slice(1)))).map(a=>a.hash)};
-    });
-    assert(result.width<=result.viewport+1,JSON.stringify(result));
-    assert.deepEqual(result.broken,[]);
-    const details=page.locator("main details").first();
-    await details.locator("summary").click();
-    assert.equal(await details.getAttribute("open"),"");
-    assert.deepEqual(errors,[]);
-    await page.screenshot({path:"reading-library-check/"+width+".png",fullPage:true});
+    const links=await page.locator('main a[href^="/library/"]').evaluateAll(anchors=>[...new Set(anchors.map(a=>a.getAttribute("href")).filter(h=>/^\/library\/[a-z0-9-]+\/$/.test(h)))]);
+    assert(links.includes("/library/karatani-structure-of-world-history/") || links.some(h=>h.includes("karatani")),"Missing Karatani dossier");
+    assert(links.includes("/library/capek-rur/"),"Missing RUR dossier");
+    for(const href of links){
+      await page.goto(base+"/library/");
+      const direct=await page.request.get(base+href);assert.equal(direct.status(),200);
+      const noSlash=await page.request.get(base+href.slice(0,-1),{maxRedirects:0});assert.equal(noSlash.status(),308);assert.equal(noSlash.headers().location,href);
+      await page.locator('main a[href="'+href+'"]').first().click();
+      await page.waitForURL(url=>url.pathname.replace(/\/$/,"")===href.replace(/\/$/,""));
+      await page.locator("main h1").waitFor();
+      assert.equal(await page.locator('link[rel="canonical"]').getAttribute("href"),"https://books.antonbase.com"+href);
+      const slug=href.split("/").filter(Boolean).at(-1);
+      const spoiler=page.locator("details.library-spoiler");
+      if(slug==="capek-rur"){
+        assert.match(await page.locator("main h1").textContent(),/ロボット/);
+        assert.equal(await spoiler.getAttribute("open"),null);
+        assert.equal(await page.locator("#sources").isVisible(),false);
+        await spoiler.locator(":scope > summary").click();
+        assert.equal(await spoiler.getAttribute("open"),"");
+      }else{assert.equal(await spoiler.count(),0);}
+      await page.locator("#sources").waitFor();
+      await page.screenshot({path:"reading-library-check/"+slug+"-"+width+"-initial.png",fullPage:true});
+      const result=await page.evaluate(()=>{
+        const anchors=[...document.querySelectorAll('main a[href^="#"]')];
+        return {width:document.documentElement.scrollWidth,viewport:innerWidth,broken:anchors.filter(a=>!document.getElementById(decodeURIComponent(a.hash.slice(1)))).map(a=>a.hash)};
+      });
+      assert(result.width<=result.viewport+1,JSON.stringify(result));
+      assert.deepEqual(result.broken,[]);
+      const details=page.locator("#quiz details").first();
+      await details.locator("summary").click();
+      assert.equal(await details.getAttribute("open"),"");
+      assert.deepEqual(errors,[]);
+      await page.screenshot({path:"reading-library-check/"+slug+"-"+width+".png",fullPage:true});
+    }
     await page.close();
   }
   console.log("Verified static routes, navigation, anchors, quiz interaction and viewport overflow");

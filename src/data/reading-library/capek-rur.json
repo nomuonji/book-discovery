@@ -225,10 +225,10 @@
     },
     {
       "id": "primus",
-      "name": "プリムスとロボットのヘレナ",
-      "label": "交換可能な労働者ではない存在",
-      "explanation": "相手をかけがえのない個体として扱う二人。人間の価値を生産性だけで測る発想への対照となる。",
-      "example": "終幕のアルクイストとの対話。",
+      "name": "プリムス",
+      "label": "相手を代替不能な存在とみなす",
+      "explanation": "ロボットのヘレナを守ろうとする行動によって、機能の等価性だけでは説明できない他者との関係を示す。",
+      "example": "原文第三幕のアルクイストとの対話。",
       "refs": [
         "finale",
         "cz-three"
@@ -264,6 +264,39 @@
       "refs": [
         "act2",
         "cz-one"
+      ]
+    },
+    {
+      "id": "robot-helena",
+      "name": "ロボットのヘレナ",
+      "label": "互いへの配慮を示すもう一人",
+      "explanation": "人間のヘレナとは別の人物。終盤ではプリムスへの配慮を示し、二人の関係が生命の価値を考える鍵となる。",
+      "example": "原文第三幕の二人とアルクイストの対話。",
+      "refs": [
+        "cz-three",
+        "finale"
+      ]
+    },
+    {
+      "id": "fabry",
+      "name": "ファブリ技師",
+      "label": "技術と事業を成立させる立場",
+      "explanation": "製造事業の技術責任者。ドミンらと事業を支え、危機に際して経営陣の判断に関わる。",
+      "example": "原文第二幕の経営陣の討論。",
+      "refs": [
+        "cz-pre",
+        "cz-two"
+      ]
+    },
+    {
+      "id": "halle",
+      "name": "ハレマイヤ博士",
+      "label": "ロボットの心理・教育を担う研究者",
+      "explanation": "企業の研究側に属する人物。原文の責任論ではロボットの変化を個人の罪として扱うことに異議を唱える。",
+      "example": "原文第二幕のアルクイストとの討論。",
+      "refs": [
+        "cz-pre",
+        "cz-two"
       ]
     }
   ],
@@ -342,6 +375,41 @@
       "refs": [
         "cz-two",
         "cz-three"
+      ]
+    },
+    {
+      "from": "primus",
+      "to": "robot-helena",
+      "label": "互いを守る関係",
+      "refs": [
+        "cz-three",
+        "finale"
+      ]
+    },
+    {
+      "from": "robot-helena",
+      "to": "primus",
+      "label": "相手を代替不能とみなす",
+      "refs": [
+        "cz-three",
+        "finale"
+      ]
+    },
+    {
+      "from": "fabry",
+      "to": "domin",
+      "label": "技術と経営の協力",
+      "refs": [
+        "cz-pre",
+        "cz-two"
+      ]
+    },
+    {
+      "from": "halle",
+      "to": "alquist",
+      "label": "責任の所在をめぐる対立",
+      "refs": [
+        "cz-two"
       ]
     }
   ],

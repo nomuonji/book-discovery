@@ -1,0 +1,2010 @@
+{
+  "slug": "achebe-things-fall-apart",
+  "title": "崩れゆく絆",
+  "author": "チヌア・アチェベ",
+  "isbn": "9784334752828",
+  "edition": "粟飯原文子訳・光文社古典新訳文庫（2013年）／関連作は英語版の書誌・研究による",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "結末に触れます。英語の第1章冒頭と、光文社のコラム・研究論文中の短い引用を照合。粟飯原訳の全編は未読。三部作の残る二作は関連作として、版元の案内と批評で世代・結末のつながりをたどった。",
+  "question": "オコンクウォは父を恥じている。では、なぜよその村の人たちは、その父を招いてまで曲を教わりたかったのか。",
+  "thesis": "息子が勝った取り組みには、太鼓と笛が鳴っていた。借金だらけの父ウノカは、ほかの村からも頼りにされる笛の名手だった。父に似まいとする息子の見方だけでこの家を語ると、真っ先に消えるのはその音だ。では、息子自身の生涯が、最後に他人の手で一段落に縮められたらどうなるか。",
+  "thesisRefs": [
+    "opening",
+    "flute",
+    "sides"
+  ],
+  "sources": [
+    {
+      "id": "jp",
+      "title": "崩れゆく絆　チヌア・アチェベ／粟飯原文子訳",
+      "publisher": "光文社古典新訳文庫",
+      "url": "https://www.kotensinyaku.jp/books/book180/",
+      "type": "対象版",
+      "evidenceClass": "日本語版元の書誌",
+      "accessNote": "ISBN 9784334752828、2013年12月5日発売。原著1958年刊、関連作の邦題と作品紹介を確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "cast",
+      "title": "『崩れゆく絆』おもな登場人物しおり",
+      "publisher": "光文社古典新訳文庫",
+      "url": "https://data.kotensinyaku.jp/wp/uploads/20221120195015/shiori_180.pdf",
+      "type": "日本語版の付属資料",
+      "evidenceClass": "版元公開の人物案内",
+      "accessNote": "表裏を収めた一枚の図を確認。PDFの書類名とは別に、紙面の表題と版元書誌から同定。ここでは人名の表記、親族関係と出身地を参照。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "opening",
+      "title": "Chinua Achebe, Things Fall Apart（第1章冒頭）",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/books/2007/jun/13/chinuaachebe1",
+      "type": "原著抜粋",
+      "evidenceClass": "英語本文の公開部分",
+      "accessNote": "2007年6月掲載。冒頭の取り組みから、父の楽団と乾期の風が語られるところまで。第1章全部ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "translator",
+      "title": "『崩れゆく絆』訳者・粟飯原文子さんに聞く",
+      "publisher": "光文社古典新訳文庫",
+      "url": "https://www.kotensinyaku.jp/column/2014/06/006377/",
+      "type": "訳者インタビュー",
+      "evidenceClass": "訳注についての訳者本人の説明",
+      "accessNote": "訳注48の例と、聞き取りを使った注釈の作り方に着目。引用されたページ番号は訳者への取材記事に基づく。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "column",
+      "title": "渡邉裕之「新・古典座」通い vol.22『崩れゆく絆』",
+      "publisher": "光文社古典新訳文庫",
+      "url": "https://www.kotensinyaku.jp/column/2014/03/006339/",
+      "type": "邦訳を用いた批評",
+      "evidenceClass": "日本語版元の書評・部分引用",
+      "accessNote": "父の恐れ、村の慣習、讃美歌と入信について、書評の解釈と引用される邦訳の範囲を区別して参照。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "guide",
+      "title": "Things Fall Apart: Teacher’s Guide",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/565351/things-fall-apart-by-chinua-achebe/teachers-guide/",
+      "type": "米国版の読書案内",
+      "evidenceClass": "英語版元の概説・設問",
+      "accessNote": "長老の忠告と追放を比較する設問、親友の立場、第20章の発言、結末と二つの関連作を確認。案内文は章本文として扱わない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "flute",
+      "title": "C. P. Sarvan, The Flute and the Matchet",
+      "publisher": "International Fiction Review 4巻2号（1977）",
+      "url": "https://journals.lib.unb.ca/index.php/IFR/article/view/13251",
+      "type": "ウノカをめぐる批評",
+      "evidenceClass": "学術誌掲載の論考",
+      "accessNote": "誌面冒頭、主人公の価値判断と小説家の判断の混同を戒め、父の描写を読み直す段落を参照。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "irele",
+      "title": "F. Abiola Irele, The Crisis of Cultural Memory in Chinua Achebe’s Things Fall Apart",
+      "publisher": "フロリダ大学アフリカ研究センター・African Studies Quarterly 4巻3号（2000）",
+      "url": "https://asq.africa.ufl.edu/wp-content/uploads/sites/168/ASQ-Vol-4-Issue-3-Irele.pdf",
+      "type": "家族・改宗・語りの分析",
+      "evidenceClass": "発行元公開の研究論文",
+      "accessNote": "ウノカ、母方への追放、改宗とイケメフナについての論述と、引用された範囲を参照。発行大学の誌面（個人利用向け）。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "sides",
+      "title": "Kirk B. Sides, Narratives of Modernity: Creolization and Early Postcolonial Style in Thomas Mofolo’s Chaka",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/journals/cambridge-journal-of-postcolonial-literary-inquiry/article/narratives-of-modernity-creolization-and-early-postcolonial-style-in-thomas-mofolos-chaka/0ACBC178C94ACA6045492522E6E0E935",
+      "type": "終幕に関する比較研究",
+      "evidenceClass": "学術誌掲載の論文と原著の一部",
+      "accessNote": "Cambridge Journal of Postcolonial Literary Inquiry 5巻2号、2018年、pp.158–175。『崩れゆく絆』の冒頭と終幕を比べる部分を参照。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "trilogy",
+      "title": "The African Trilogy",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/series/TFI/the-african-trilogy/",
+      "type": "シリーズの対象範囲",
+      "evidenceClass": "版元による三作の案内",
+      "accessNote": "最初の舞台ウムオフィア、Umuaroの祭司、主人公の孫オビに至る歴史上の順序と、各作の主人公を確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "dates",
+      "title": "Nicholas Wroe, Chinua Achebe: A life in writing",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/culture/2010/dec/13/chinua-achebe-life-in-writing",
+      "type": "刊行順と時代の対照",
+      "evidenceClass": "取材記事の作品紹介",
+      "accessNote": "1960年刊の孫の物語と、1964年刊で時代をさかのぼる祭司の物語を照合。作中の年代は作品の刊行年と区別した。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "arrow",
+      "title": "Catherine Lynnette Innes, Religion and power in Africa: Arrow of God",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/books/abs/chinua-achebe/religion-and-power-in-africa-arrow-of-god/403261F8A985C214DDC60156C5E50151",
+      "type": "『神の矢』の筋と結末",
+      "evidenceClass": "研究書の公開要旨",
+      "accessNote": "Chinua Achebe（1990）第4章、pp.64–82。公開部分で祭司の拘束、新しいヤムの祭りが遅れる経緯と結末を確認。小説の本文は未照合。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "court",
+      "title": "Catherine Lynnette Innes, ‘The best lack all conviction’: No Longer at Ease",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/books/abs/chinua-achebe/best-lack-all-conviction-no-longer-at-ease/843C8E0AEC50C94CDF1FB15F0D716939",
+      "type": "『もう安らぎはえられない』の構成",
+      "evidenceClass": "研究書の公開要旨",
+      "accessNote": "同書第3章、pp.42–63。裁判を先に見せ、原因を問わせる構成と、終わりにも問いが残るという解釈を参照。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "family",
+      "title": "Liam Kruger, Literary Setting and the Postcolonial City in No Longer at Ease",
+      "publisher": "Indiana University Press・Research in African Literatures 52巻3号（2021）",
+      "url": "https://muse.jhu.edu/pub/3/article/856776",
+      "type": "父子をつなぐ場面",
+      "evidenceClass": "学術誌の論文と作中の回想の引用",
+      "accessNote": "pp.62–86のうち、とくにpp.72–74で論者が対照するイケメフナの記憶と、アイザックがオビに語る場面。Project MUSEの掲載記録。全文の利用条件は所蔵機関による。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "union",
+      "title": "Chxta, Chinua Achebe peered deep into the Nigerian psyche",
+      "publisher": "The Guardian Africa Network",
+      "url": "https://www.theguardian.com/books/2013/mar/22/chinua-achebe-dead-nigeria",
+      "type": "オビの裁判を取り巻く人々",
+      "evidenceClass": "批評中の引用と論者の読解",
+      "accessNote": "オビの収賄をめぐる同郷者たちの発言と批評を参照。作中の一人の発言を社会全体の性質と決めつけない。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "sections": [
+    {
+      "id": "drum",
+      "heading": "勝負がつくまで、だれが息を止めたか",
+      "stance": "第1章冒頭",
+      "body": "十八歳のオコンクウォが名高い力士を倒す。勝ったのは一人だ。けれど、太鼓と笛が鳴り、見物人が一斉に息を詰める様子が先に書かれる。さらに年長者たちは、その取り組みを村の始祖にまつわる話と比べてまで語りたがる。勝ち負けなら一行で済む。村の記憶に残る強さというものは、見物する人、比べる人、言い伝える人まで集まって、やっと出来上がる。",
+      "refs": [
+        "opening"
+      ]
+    },
+    {
+      "id": "breath",
+      "heading": "静かになったのに、家族には聞こえる",
+      "stance": "第1章の読み比べ",
+      "body": "勝負の日に息を詰めたのは見物人だ。話が二十年以上先に移ると、今度は眠っているオコンクウォの息が、離れた家族にも聞こえるという。村の英雄がどれほど大きいかを語る、愉快なほら話のようでもある。ところが、そのすぐあとには、この男が腹を立て、うまく言葉が出ないと手を出すことが記される。家族にとって、彼が近くにいると音でわかるのはどんな夜だろう。",
+      "refs": [
+        "opening",
+        "column"
+      ]
+    },
+    {
+      "id": "flute",
+      "heading": "父がよその村に渡せたもの",
+      "stance": "人物評の読み直し",
+      "body": "ウノカの借りは近所じゅうにある。金が入れば人を呼んで使ってしまう。ところが、収穫が済むと彼にはよその村からもお呼びがかかる。楽団を招き、曲を教えてほしいというのだ。借金の帳尻を合わせるのに役立つとは書かれない。それでも、父は別の村にまで残りうるものを持っていた。サーヴァンが注意するように、主人公の父親評を、そのまま小説の判決として読んでしまうと、この場面が余る。",
+      "refs": [
+        "opening",
+        "flute"
+      ]
+    },
+    {
+      "id": "father",
+      "heading": "「父さん」と呼ばれたら、手を引くのが臆病か",
+      "stance": "結末までの重要な出来事",
+      "body": "別の村から引き渡された少年イケメフナは、オコンクウォを父として慕う。少年の命を奪う決定が下ったとき、長老はオコンクウォ本人には加わらないようにと忠告した。それでも彼は加わってしまう。ここには村の決定と、誰がそれを実行するかという二つの問題がある。「村の掟だから」とまとめると、父と呼ばれた彼だけには、退いてよいという別の声も届いていた事実が消える。",
+      "refs": [
+        "cast",
+        "guide",
+        "flute"
+      ]
+    },
+    {
+      "id": "story",
+      "heading": "長男の好きだった鳥の話を、訳注から拾う",
+      "stance": "訳者の証言",
+      "body": "父から見れば、長男ンウォイェには強さが足りない。一方、本人が好んだものの中には、鳥のエネケをめぐる昔話がある。訳者の粟飯原文子は、この話につけた注を例に挙げ、土地の事情をよく知る人たちからも話を聞いたと説明する。父の期待にどれだけ足りないかを見るより、一度この子の好きな話に耳を貸す。そのためにも、そのページで立ち止まって読みたい注だ。",
+      "refs": [
+        "translator",
+        "column",
+        "cast"
+      ]
+    },
+    {
+      "id": "friend",
+      "heading": "親友の家を壊す列に、親友がいる",
+      "stance": "制度と友情",
+      "body": "オコンクウォは、少年の一件とは別の事故で同じ共同体の人を死なせ、母方の土地に身を寄せる。残された家を壊す人の中には、彼の友人オビエリカもいた。親友ではなかったのか。土地を清めるための行為に加わることと、追放された友を案じることが、この人物の中では両立する。あの長老の忠告も思い出そう。同じ村で暮らす人たちが、決まりと身近な人への情をいつも同じように扱うわけではない。",
+      "refs": [
+        "guide",
+        "irele",
+        "cast"
+      ]
+    },
+    {
+      "id": "hymn",
+      "heading": "教えがわかる前に、歌が届く",
+      "stance": "改宗への二つの道",
+      "body": "宣教師の話のどこにンウォイェは引かれたのか。論文に引かれた原文で、彼を動かすのは、難しい教義を理解したという手応えではない。捨てられた双子の泣き声とイケメフナの死。うまく問いにさえできずにいたことに、讃美歌が答えてくれるように響く。一方、何度も双子を失った女性も教会へ向かう。信者が二人増えた、と数えるだけでは、聞いていた音も、それ以前に失ったものも見えない。",
+      "refs": [
+        "irele",
+        "column"
+      ]
+    },
+    {
+      "id": "name",
+      "heading": "家を離れる。父を捨てる。どちらが本人の言葉か",
+      "stance": "批評を手掛かりに",
+      "body": "教会に行ったことが父に知れ、ひどい目にあったンウォイェは家を離れる。渡邉裕之の読みでは、宣教師はこの出来事を自分たちの教えに合う親との決別として受け取る。歌によって救われることと、外から来た人がその事情を説明し尽くすことは違う。一人の経験が、父には弱さ、宣教師には信仰の証しと映る。では、本人が大人になって自分の言葉で語り直したらどうなるのか。",
+      "refs": [
+        "column",
+        "irele",
+        "family"
+      ]
+    },
+    {
+      "id": "divide",
+      "heading": "敵はよそ者だ、と言えなくなる",
+      "stance": "帰郷後",
+      "body": "追放から戻ったオコンクウォが相手にするのは、外から来た人間だけではない。親友オビエリカは、いまや仲間の側に改宗した人がいるため、一緒に行動できなくなったと説明する。ここで長男のことが効いてくる。父にとって家の中で起きた最も受け入れがたい決裂が、ほかの家でも別の事情で起きている。変わる前の村に全員で戻ろうと呼びかけたら、戻りたくない長男はその「全員」に入るだろうか。",
+      "refs": [
+        "guide",
+        "irele",
+        "column"
+      ]
+    },
+    {
+      "id": "page",
+      "heading": "一章分の人生が、一段落になる",
+      "stance": "結末のネタバレ",
+      "body": "オコンクウォは自ら命を絶つ。物語の最後で、彼をどう書き残そうかと考えているのは英国の植民地行政官だ。自分の著書なら、この男に一章を割けるかもしれない。いや、一段落でよい。ここで読むのは、まだ書かれてもいない本の、削られていく分量だ。冒頭では村の年長者たちが若者の一勝を始祖にまでさかのぼって大きく語った。終幕ではその一生を、村を治める側の男が小さく見積もる。",
+      "refs": [
+        "sides",
+        "guide",
+        "opening",
+        "irele"
+      ]
+    },
+    {
+      "id": "cut",
+      "heading": "一段落でも消したくないことを一つ選ぶ",
+      "stance": "この解説も試してみる",
+      "body": "たとえば「父のようになるまいと成功した男が、新しい支配に抗して破滅した」と書く。大筋は通る。だが、父が教えた曲は消え、長男の耳に届いた歌も消えた。代わりに「音楽を人に教えた父と、歌に救われた息子の間で、一人の男が強さを追った」と書けば、今度は支配する側の力が見えない。どちらも一文で済む。何を残したらよいか迷う時間を、最後の行政官はどれだけ取っただろう。",
+      "refs": [
+        "opening",
+        "irele",
+        "sides"
+      ]
+    },
+    {
+      "id": "orders",
+      "heading": "孫の時代に跳ぶか、別の村へ移るか",
+      "stance": "三部作の道案内",
+      "body": "刊行順なら、1958年の『崩れゆく絆』の次は1960年の『もう安らぎはえられない』。オコンクウォの孫オビの時代に一気に進む。1964年の『神の矢』で、時計はいったん巻き戻される。英語版元が三部作の二作目に置くのは、後から書かれたこの『神の矢』だ。祖父と孫の間の時代に、別の土地の祭司は何を守ろうとしたのか。家系を追う読み方と、時代を追う読み方で、次に開く本が違う。",
+      "refs": [
+        "jp",
+        "dates",
+        "trilogy"
+      ]
+    },
+    {
+      "id": "harvest",
+      "heading": "『神の矢』　役人の数週間は、村の何を遅らせるか",
+      "stance": "関連作の結末に触れる",
+      "body": "Umuaroの六つの村がまつる神に仕える祭司エゼウルは、植民地当局から持ちかけられた役職を断り、拘束される。そのあいだ新月を告げられず、新しいヤムを祝う祭りが遅れる。手持ちの食べ物が尽きていくと、一部の村人はキリスト教の収穫祭に別の道を探す。やがて愛する息子を失った祭司は孤立する。『崩れゆく絆』で長男の耳を捉えたのは歌だった。こちらでまず気になるのは、収穫をいつまで待てるかだ。",
+      "refs": [
+        "trilogy",
+        "arrow",
+        "irele"
+      ]
+    },
+    {
+      "id": "isaac",
+      "heading": "『もう安らぎはえられない』　あの長男が父として口を開く",
+      "stance": "関連作の場面",
+      "body": "アイザックという名で登場するオビの父は、あのンウォイェだ。息子オビがクララとの結婚をめぐって父に掛け合うと、父は若いころの自分とイケメフナの話をする。クルーガーの論文が並べて見せるこの二つの時代には、意外なねじれがある。父の価値観に従えずに家を出た子が、今は息子から古い区別に縛られないでほしいと迫られる立場にいる。いまも残っている少年の記憶は、息子の望む答えを保証しない。",
+      "refs": [
+        "family",
+        "irele",
+        "trilogy"
+      ]
+    },
+    {
+      "id": "trial",
+      "heading": "祖父の本は行政官で閉じ、孫の本は裁判官から始まる",
+      "stance": "三作の出口",
+      "body": "英国から帰ったオビは、やがて収賄をめぐり裁かれる。その裁判を小説は最初に出す。見込みのあった青年がなぜ、と問う裁判官。イネスによれば、儀礼的に投げかけられたその問いを、本気で引き受けるのはむしろ読者だ。同郷者の一人は、受け取ったことよりも、受け取り方のまずさを問題にする。本人の説明も周囲の説明も、それだけでは足りない。祖父の話が一段落に削られたところから、孫の話はもう一度、長くなる。",
+      "refs": [
+        "court",
+        "union",
+        "trilogy",
+        "sides"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "drum",
+      "sectionId": "drum",
+      "claim": "十八歳の勝利を、観客の反応と年長者の語りが村の出来事にする。",
+      "locator": "第1章冒頭、無敗の相手、始祖の故事、演奏と観衆。名声をつくる人々という整理は本ガイドの読み。",
+      "refs": [
+        "opening"
+      ]
+    },
+    {
+      "id": "breath",
+      "sectionId": "breath",
+      "claim": "勝負の観衆と、眠る主人公の家族とでは、強さに接する距離が違う。",
+      "locator": "第1章の時の飛躍から、寝息の評判・怒ったときのふるまいまで。夜の受け止め方は本文の断定ではない。",
+      "refs": [
+        "opening",
+        "column"
+      ]
+    },
+    {
+      "id": "flute",
+      "sectionId": "flute",
+      "claim": "借金の多さと、他村に曲を伝える笛の技量は両立する。",
+      "locator": "第1章冒頭に続く父の紹介と、Sarvan論文冒頭の判断主体の区別。曲がどれだけ残ったかや演奏の報酬は不明。",
+      "refs": [
+        "opening",
+        "flute"
+      ]
+    },
+    {
+      "id": "father",
+      "sectionId": "father",
+      "claim": "少年に対する共同体の決定から、主人公自身の参加が必然だったとは言えない。",
+      "locator": "光文社しおりの少年の続柄、英語版読書案内の長老の忠告に関する設問、Sarvanの論考。",
+      "refs": [
+        "cast",
+        "guide",
+        "flute"
+      ]
+    },
+    {
+      "id": "story",
+      "sectionId": "story",
+      "claim": "翻訳者の証言には、長男の好んだ話を知る具体的な手掛かりがある。",
+      "locator": "光文社インタビュー「訳注付けの作業」中の91ページ・訳注48への言及。注そのものを実見したとの意味ではない。",
+      "refs": [
+        "translator",
+        "column",
+        "cast"
+      ]
+    },
+    {
+      "id": "friend",
+      "sectionId": "friend",
+      "claim": "親友は共同体の行為に参加しながら、主人公の境遇を憂える。",
+      "locator": "版元読書案内の追放・友人・家の破壊に関する設問と、Ireleの論考中、オビエリカが友の家を清める行為に加わる箇所。",
+      "refs": [
+        "guide",
+        "irele",
+        "cast"
+      ]
+    },
+    {
+      "id": "hymn",
+      "sectionId": "hymn",
+      "claim": "長男の改宗では、教義の理解よりも、過去の痛みと歌の響きが結びつく。",
+      "locator": "Irele論文p.14の改宗場面の引用と、渡邉裕之の書評が取り上げる女性と長男。二人が同時に入信したという主張ではない。",
+      "refs": [
+        "irele",
+        "column"
+      ]
+    },
+    {
+      "id": "name",
+      "sectionId": "name",
+      "claim": "長男の離家を宣教師がどう解したかと、本人が歌を必要とした事情を分ける。",
+      "locator": "渡邉「キリスト教への入信と『弱さ』ということ」の後半と、Ireleの改宗論。次作の父の言葉へつなぐのは本ガイドの構成。",
+      "refs": [
+        "column",
+        "irele",
+        "family"
+      ]
+    },
+    {
+      "id": "divide",
+      "sectionId": "divide",
+      "claim": "帰郷後に一枚岩の抵抗が難しい理由を、友人は仲間の内部に見ている。",
+      "locator": "英語版読書案内の第20章末への言及、Ireleの帰郷論と光文社の改宗に関する書評。「全員」の問いは読解上の仮定。",
+      "refs": [
+        "guide",
+        "irele",
+        "column"
+      ]
+    },
+    {
+      "id": "page",
+      "sectionId": "page",
+      "claim": "終幕の行政官は、構想中の本で主人公に割く分量を一章から一段落へ縮める。",
+      "locator": "Sides論文、終幕の引用とその前後。自死については英語版読書案内とIreleの論考も照合。冒頭との対照は本ガイドの読み。",
+      "refs": [
+        "sides",
+        "guide",
+        "opening",
+        "irele"
+      ]
+    },
+    {
+      "id": "cut",
+      "sectionId": "cut",
+      "claim": "違う要約を試すと、主人公を取り囲む人々と植民地支配のどちらが省かれやすいかを比べられる。",
+      "locator": "二つの短文はいずれも本ガイドの作例で、作中の本や既存の訳の文言ではない。取り上げた要素は冒頭、改宗と終幕から。",
+      "refs": [
+        "opening",
+        "irele",
+        "sides"
+      ]
+    },
+    {
+      "id": "orders",
+      "sectionId": "orders",
+      "claim": "刊行順の二作目と、英語版元が物語の時代に沿って示す二作目は異なる。",
+      "locator": "光文社の著者紹介、Wroeの記事にある刊行年と物語の年代、Penguin Random Houseの三作紹介を突き合わせた。",
+      "refs": [
+        "jp",
+        "dates",
+        "trilogy"
+      ]
+    },
+    {
+      "id": "harvest",
+      "sectionId": "harvest",
+      "claim": "祭司の職務を妨げた拘束が祭りと食料の問題に及び、別の信仰を選ぶ動きが起きる。",
+      "locator": "英語版元のUmuaroと祭司の紹介、Innes第4章の要旨と結末。役職拒否だけをすべての出来事の原因とはみなしていない。",
+      "refs": [
+        "trilogy",
+        "arrow",
+        "irele"
+      ]
+    },
+    {
+      "id": "isaac",
+      "sectionId": "isaac",
+      "claim": "前作の長男がここでは父になり、自身の経験を息子の結婚問題への応答として語る。",
+      "locator": "Kruger論文pp.72–74、NwoyeからIsaacへという名の変化と、クララとの結婚をめぐる父子のやりとり。",
+      "refs": [
+        "family",
+        "irele",
+        "trilogy"
+      ]
+    },
+    {
+      "id": "trial",
+      "sectionId": "trial",
+      "claim": "孫の小説では裁判が発端になり、なぜそこへ至ったのかが問われ続ける。",
+      "locator": "Innes第3章公開要旨、Chxtaの批評に引かれた同郷者の発言、英語版元が紹介するオビの帰国。最後の祖父との対比は本ガイドの考察。",
+      "refs": [
+        "court",
+        "union",
+        "trilogy",
+        "sides"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "okonkwo",
+      "name": "オコンクウォ",
+      "label": "父のようにはなるまい",
+      "explanation": "ウムオフィアの力自慢。父を恥じて強くあろうとし、弱く見られることを恐れる。",
+      "example": "勝負のあとに語られる寝息。村の名声と家庭の空気を聞き比べる。",
+      "refs": [
+        "opening",
+        "column",
+        "cast"
+      ],
+      "sectionIds": [
+        "drum",
+        "breath",
+        "father",
+        "divide",
+        "page"
+      ]
+    },
+    {
+      "id": "unoka",
+      "name": "ウノカ",
+      "label": "笛で人を集める父",
+      "explanation": "オコンクウォの父。借金を重ね、手に入れたお金は周りの人たちとの楽しみに使う。",
+      "example": "収穫のあと、楽団ごと招かれ、別の村で曲を教える。",
+      "refs": [
+        "opening",
+        "cast",
+        "flute"
+      ],
+      "sectionIds": [
+        "flute",
+        "cut"
+      ]
+    },
+    {
+      "id": "boy",
+      "name": "イケメフナ",
+      "label": "父と慕った人の選択",
+      "explanation": "ムバイノから引き渡された少年。オコンクウォのもとで暮らす。",
+      "example": "彼の死のことを、成長したンウォイェが次の世代に話す。",
+      "refs": [
+        "cast",
+        "guide",
+        "family"
+      ],
+      "sectionIds": [
+        "father",
+        "hymn",
+        "isaac"
+      ]
+    },
+    {
+      "id": "nwoye",
+      "name": "ンウォイェ",
+      "label": "父の望みと違うものを聞く",
+      "explanation": "オコンクウォの長男。家で求められる強さよりも、他の人が語る物語や教会の歌に引かれる。",
+      "example": "彼に説かれた内容と、歌を聞いて彼が思い出したことを分けて読む。",
+      "refs": [
+        "cast",
+        "irele",
+        "translator"
+      ],
+      "sectionIds": [
+        "story",
+        "hymn",
+        "name",
+        "isaac"
+      ]
+    },
+    {
+      "id": "elder",
+      "name": "長老の忠告",
+      "label": "父と呼ばれる人への忠告",
+      "explanation": "共同体が下した決定と、オコンクウォ本人が参加するかどうかの違いを示す声。",
+      "example": "少年に父と呼ばれた彼に、関わらないよう伝える。",
+      "refs": [
+        "guide",
+        "cast"
+      ],
+      "sectionIds": [
+        "father",
+        "friend"
+      ]
+    },
+    {
+      "id": "obierika",
+      "name": "オビエリカ",
+      "label": "友を思いながら慣習に加わる",
+      "explanation": "オコンクウォの友人。共同体が分かれてしまった事情を、帰郷した彼に伝える。",
+      "example": "友人の家を壊す列にいる。その場の行為だけなら敵だと取り違えそうだ。",
+      "refs": [
+        "guide",
+        "cast",
+        "irele"
+      ],
+      "sectionIds": [
+        "friend",
+        "divide"
+      ]
+    },
+    {
+      "id": "church",
+      "name": "教会",
+      "label": "家から離れた先",
+      "explanation": "新しい宗教が持ち込まれる場所。同じ建物に向かう人にも、それぞれ違う経緯がある。",
+      "example": "双子を失った女性と、讃美歌に心を動かされた長男。",
+      "refs": [
+        "irele",
+        "column"
+      ],
+      "sectionIds": [
+        "hymn",
+        "name",
+        "divide"
+      ]
+    },
+    {
+      "id": "speaker",
+      "name": "英国の行政官",
+      "label": "紙幅を決める側",
+      "explanation": "主人公の死を、自分が書くつもりの本の題材として考える。",
+      "example": "終幕で、主人公一人にどれほどの文章を割くのかを考え直す。",
+      "refs": [
+        "guide",
+        "sides"
+      ],
+      "sectionIds": [
+        "page",
+        "cut",
+        "trial"
+      ]
+    },
+    {
+      "id": "isaac",
+      "name": "アイザック",
+      "label": "成長したンウォイェ",
+      "explanation": "『もう安らぎはえられない』での名。かつて父のもとを離れた本人が、息子と向き合う父になっている。",
+      "example": "結婚の話をしに来た息子に、過去の出来事を語る。",
+      "refs": [
+        "family",
+        "irele"
+      ],
+      "sectionIds": [
+        "name",
+        "isaac"
+      ]
+    },
+    {
+      "id": "obi",
+      "name": "オビ",
+      "label": "オコンクウォの孫",
+      "explanation": "英国から戻り、ナイジェリアの役所に勤める。父とは結婚をめぐって意見が食い違う。",
+      "example": "収賄をめぐる裁判から彼の物語が始まる。",
+      "refs": [
+        "trilogy",
+        "court",
+        "family",
+        "union",
+        "dates"
+      ],
+      "sectionIds": [
+        "isaac",
+        "trial",
+        "orders"
+      ]
+    },
+    {
+      "id": "priest",
+      "name": "エゼウル",
+      "label": "別の六つの村を結ぶ祭司",
+      "explanation": "『神の矢』の主人公。オコンクウォの家系から舞台を移し、Umuaroの六つの村がまつる神に仕える彼を追う。",
+      "example": "拘束されて新月を告げられない時間を、村人たちは食料の残りで測ることになる。",
+      "refs": [
+        "trilogy",
+        "arrow"
+      ],
+      "sectionIds": [
+        "harvest",
+        "orders"
+      ]
+    },
+    {
+      "id": "festival",
+      "name": "新しいヤムの祭り",
+      "label": "収穫と信仰が重なる日",
+      "explanation": "『神の矢』で祭司を待つ人々が、別の道を考え始めるきっかけ。",
+      "example": "古い蓄えが減るなかで、一部の人は教会の収穫祭に目を向ける。",
+      "refs": [
+        "arrow"
+      ],
+      "sectionIds": [
+        "harvest"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "unoka",
+      "to": "okonkwo",
+      "label": "息子の恐れる生き方を体現する",
+      "refs": [
+        "opening",
+        "column"
+      ]
+    },
+    {
+      "from": "okonkwo",
+      "to": "boy",
+      "label": "少年に父と慕われる",
+      "refs": [
+        "cast",
+        "guide"
+      ]
+    },
+    {
+      "from": "elder",
+      "to": "okonkwo",
+      "label": "参加を思いとどまらせようとする",
+      "refs": [
+        "guide"
+      ]
+    },
+    {
+      "from": "okonkwo",
+      "to": "nwoye",
+      "label": "父の期待が長男を追い詰める",
+      "refs": [
+        "column",
+        "guide"
+      ]
+    },
+    {
+      "from": "okonkwo",
+      "to": "obierika",
+      "label": "決まりと友情をめぐり立場が違う",
+      "refs": [
+        "cast",
+        "irele",
+        "guide"
+      ]
+    },
+    {
+      "from": "speaker",
+      "to": "okonkwo",
+      "label": "自分の著書に取り上げようとする",
+      "refs": [
+        "sides",
+        "guide"
+      ]
+    },
+    {
+      "from": "boy",
+      "to": "nwoye",
+      "label": "死が心に残り、歌を聞くとよみがえる",
+      "refs": [
+        "irele"
+      ]
+    },
+    {
+      "from": "church",
+      "to": "nwoye",
+      "label": "歌に引かれ、やがて家を離れる",
+      "refs": [
+        "column",
+        "irele"
+      ]
+    },
+    {
+      "from": "obierika",
+      "to": "church",
+      "label": "共同体の内側で人が分かれたと語る",
+      "refs": [
+        "guide",
+        "column"
+      ]
+    },
+    {
+      "from": "nwoye",
+      "to": "isaac",
+      "label": "別人ではなく、後の作品での名",
+      "refs": [
+        "irele",
+        "family"
+      ]
+    },
+    {
+      "from": "isaac",
+      "to": "obi",
+      "label": "父子。結婚問題に幼い日の話で応じる",
+      "refs": [
+        "family"
+      ]
+    },
+    {
+      "from": "isaac",
+      "to": "boy",
+      "label": "自らが父になっても忘れられない",
+      "refs": [
+        "family"
+      ]
+    },
+    {
+      "from": "okonkwo",
+      "to": "obi",
+      "label": "祖父と孫。二人の小説を裁く側の声が結ぶ",
+      "refs": [
+        "trilogy",
+        "court",
+        "sides"
+      ]
+    },
+    {
+      "from": "priest",
+      "to": "festival",
+      "label": "新月を告げられず祭りが遅れる",
+      "refs": [
+        "arrow"
+      ]
+    },
+    {
+      "from": "festival",
+      "to": "church",
+      "label": "別の土地でも信仰の選択が迫られる",
+      "refs": [
+        "arrow",
+        "column"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "house",
+      "title": "主人公が決めようとしたこと",
+      "center": "okonkwo",
+      "members": [
+        "unoka",
+        "boy",
+        "elder",
+        "nwoye",
+        "obierika",
+        "speaker"
+      ],
+      "note": "父を評価する側だった男が、最後には他人から評価される。"
+    },
+    {
+      "id": "memory",
+      "title": "長男から見た家と教会",
+      "center": "nwoye",
+      "members": [
+        "okonkwo",
+        "boy",
+        "church",
+        "isaac"
+      ],
+      "note": "同じ人を、物語を聞く少年と、物語を語る父の両方から見る。"
+    },
+    {
+      "id": "echo",
+      "title": "世代をまたぐ記憶",
+      "center": "isaac",
+      "members": [
+        "nwoye",
+        "boy",
+        "obi"
+      ],
+      "note": "結婚をめぐって話す息子、語り出す父、その記憶にいる少年。"
+    },
+    {
+      "id": "elsewhere",
+      "title": "別の土地の時間",
+      "center": "festival",
+      "members": [
+        "priest",
+        "church"
+      ],
+      "note": "『神の矢』の祭りと第一作の教会は異なる土地の出来事。人物の面識を示す線ではない。"
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "music",
+      "title": "村の音から家の音へ",
+      "summary": "太鼓、寝息、笛。父と息子の評価を、耳に聞こえる順で見直す。",
+      "sectionIds": [
+        "drum",
+        "breath",
+        "flute"
+      ],
+      "refs": [
+        "opening",
+        "flute"
+      ]
+    },
+    {
+      "id": "choices",
+      "title": "村の決定と一人の選択",
+      "summary": "少年に父と慕われた人、父に失望する子、親友の家を壊す友の立場を比べる。",
+      "sectionIds": [
+        "father",
+        "story",
+        "friend"
+      ],
+      "refs": [
+        "guide",
+        "translator",
+        "cast"
+      ]
+    },
+    {
+      "id": "sing",
+      "title": "長男が聞いたもの",
+      "summary": "教えの説明に向かう前に、歌を待っていた理由を探す。",
+      "sectionIds": [
+        "hymn",
+        "name",
+        "divide"
+      ],
+      "refs": [
+        "column",
+        "irele",
+        "guide"
+      ]
+    },
+    {
+      "id": "last",
+      "title": "結末で縮む一生",
+      "summary": "書かれなかった一冊と、この解説自身の要約を比べる。",
+      "sectionIds": [
+        "page",
+        "cut"
+      ],
+      "refs": [
+        "guide",
+        "sides"
+      ]
+    },
+    {
+      "id": "wider",
+      "title": "関連する二作へ",
+      "summary": "家系と時代の順を分けてから、同じ少年が父として何を語るかを読む。",
+      "sectionIds": [
+        "orders",
+        "harvest",
+        "isaac",
+        "trial"
+      ],
+      "refs": [
+        "trilogy",
+        "arrow",
+        "family",
+        "court"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "wrestle",
+      "when": "主人公の若いころ",
+      "event": "取り組みで勝ち、村を越えて名を知られる。",
+      "meaning": "父のようになりたくない息子は、強さという尺度を手にする。",
+      "refs": [
+        "opening",
+        "column"
+      ]
+    },
+    {
+      "id": "boy",
+      "when": "少年と暮らした家",
+      "event": "イケメフナの死にオコンクウォ自身が関わる。",
+      "meaning": "父としての行為が、もう一人の息子の記憶に残る。",
+      "refs": [
+        "guide",
+        "cast",
+        "irele"
+      ]
+    },
+    {
+      "id": "exile",
+      "when": "母方の土地へ",
+      "event": "別の事故で追放され、母の親族のもとで暮らす。",
+      "meaning": "友が決まりに従いながら彼を案じる。",
+      "refs": [
+        "irele",
+        "guide"
+      ]
+    },
+    {
+      "id": "faith",
+      "when": "離れた家族",
+      "event": "ンウォイェは教会の歌に引かれ、新しい信仰に向かう。",
+      "meaning": "父と息子には、以前の暮らしに戻ることの意味が違ってくる。",
+      "refs": [
+        "column",
+        "irele"
+      ]
+    },
+    {
+      "id": "return",
+      "when": "帰郷",
+      "event": "オビエリカが、かつての仲間が同じ行動を選べなくなった事情を語る。",
+      "meaning": "家庭での断絶と、村の内側の変化が重なる。",
+      "refs": [
+        "guide",
+        "irele"
+      ]
+    },
+    {
+      "id": "end",
+      "when": "第一作の結末",
+      "event": "オコンクウォは死に、行政官は彼の話を自身の本に使おうと考える。",
+      "meaning": "だれが語り、どれだけのことを残すのかが、最後の問題になる。",
+      "refs": [
+        "guide",
+        "sides"
+      ]
+    },
+    {
+      "id": "arrow",
+      "when": "関連作・別の村の時代",
+      "event": "『神の矢』では祭司の拘束が収穫の暦に響く。",
+      "meaning": "家庭の話から、村の日を決める権限に視点を移す。",
+      "refs": [
+        "trilogy",
+        "arrow",
+        "dates"
+      ]
+    },
+    {
+      "id": "court",
+      "when": "関連作・1950年代",
+      "event": "『もう安らぎはえられない』の主人公は、オコンクウォの孫オビだ。",
+      "meaning": "祖父に起きたことが、父を通して孫の耳にも届く。",
+      "refs": [
+        "trilogy",
+        "dates",
+        "family"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "sound",
+      "title": "なぜ最初に父の笛を思い出したいか",
+      "steps": [
+        {
+          "label": "村",
+          "text": "若者の勝負を音楽が盛り上げ、年長者が昔の物語に結びつける。",
+          "refs": [
+            "opening"
+          ]
+        },
+        {
+          "label": "家",
+          "text": "勝者の寝息は家族にまで届き、そのすぐあとに怒りを抑えられない姿が続く。",
+          "refs": [
+            "opening"
+          ]
+        },
+        {
+          "label": "別の村",
+          "text": "父は息子から失敗した人間と見られる。一方で、父の楽団を招いて曲を教わりたい人々がいる。",
+          "refs": [
+            "opening",
+            "flute"
+          ]
+        },
+        {
+          "label": "問い",
+          "text": "息子と父を別の村の人が覚えていたとしたら、強いか弱いかだけが二人を分ける物差しになるだろうか。",
+          "refs": [
+            "flute",
+            "opening"
+          ]
+        }
+      ],
+      "limit": "冒頭の取り組みで父本人が演奏したとは書かれていない。笛という手掛かりが二つの場面にあることを比べた。",
+      "refs": [
+        "opening",
+        "flute"
+      ]
+    },
+    {
+      "id": "why",
+      "title": "なぜ宣教師の話を聞く前から、長男の話が必要なのか",
+      "steps": [
+        {
+          "label": "以前",
+          "text": "長男に残った問いは、身近な少年の死をめぐるものでもあった。",
+          "refs": [
+            "irele"
+          ]
+        },
+        {
+          "label": "出会い",
+          "text": "歌は、言葉にしにくかったその問いに応えてくれるように響く。",
+          "refs": [
+            "irele",
+            "column"
+          ]
+        },
+        {
+          "label": "別の説明",
+          "text": "父と暮らせなくなる事情と、宣教師が離家に与えた意味にはずれがある。",
+          "refs": [
+            "column"
+          ]
+        },
+        {
+          "label": "後年",
+          "text": "自分が父になったとき、少年の日の記憶を息子に語り直す。",
+          "refs": [
+            "family"
+          ]
+        }
+      ],
+      "limit": "これは長男一人の経路。改宗した村人が同じ考えだったとは言えない。",
+      "refs": [
+        "irele",
+        "column",
+        "family"
+      ]
+    },
+    {
+      "id": "measure",
+      "title": "行政官は短く考え、裁判官は短く問う",
+      "steps": [
+        {
+          "label": "第一作の終点",
+          "text": "行政官は、死者を何行で描けるか考える。",
+          "refs": [
+            "sides"
+          ]
+        },
+        {
+          "label": "孫の物語の起点",
+          "text": "一方、孫の小説では最初から裁判があり、なぜこうなったかが問われる。",
+          "refs": [
+            "court"
+          ]
+        },
+        {
+          "label": "読み手",
+          "text": "一段落では読者がすでに知る記憶が失われる。裁判の短い問いには、これから読む時間が必要になる。",
+          "refs": [
+            "court",
+            "sides"
+          ]
+        }
+      ],
+      "limit": "祖父と孫を結ぶ本ガイドの読み方であり、二人の役人が同一人物だという意味ではない。",
+      "refs": [
+        "court",
+        "trilogy",
+        "sides"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "value",
+      "title": "ウノカの何を勘定に入れるか",
+      "context": "父を紹介する短い文章を書くなら、どちらの帳簿に頼るか。",
+      "sides": [
+        {
+          "label": "借りたお金",
+          "support": "家族の暮らしを考えれば、金を残さない父に息子が怒る理由はある。",
+          "limit": "借金の額だけでは、父のもとに人が集まる理由はわからない。",
+          "refs": [
+            "opening",
+            "flute"
+          ]
+        },
+        {
+          "label": "教えた曲",
+          "support": "よその村にも招かれる人だったことがわかる。",
+          "limit": "父が音楽に秀でていたとしても、家の苦しさが消えるわけではない。",
+          "refs": [
+            "opening",
+            "flute"
+          ]
+        }
+      ],
+      "synthesis": "一方を選んで父の評価を逆転させる必要はない。息子の尺度からは、もう一方がこぼれ落ちる。",
+      "refs": [
+        "opening",
+        "flute"
+      ],
+      "sectionIds": [
+        "drum",
+        "flute",
+        "cut"
+      ]
+    },
+    {
+      "id": "hand",
+      "title": "決まりに従った、とだけ書いてよいか",
+      "context": "大切な人の不利益になることを、二人の男はどう引き受けたか。",
+      "sides": [
+        {
+          "label": "オコンクウォ",
+          "support": "少年の命に関する共同体の決定に従おうとする。",
+          "limit": "父と呼ばれる本人は参加しないよう、長老の忠告があった。",
+          "refs": [
+            "cast",
+            "guide"
+          ]
+        },
+        {
+          "label": "オビエリカ",
+          "support": "追放された友人の家を壊す側に加わる。",
+          "limit": "共同体の一員としての行動から、友人への憎しみは証明できない。",
+          "refs": [
+            "guide",
+            "irele"
+          ]
+        }
+      ],
+      "synthesis": "決まりがあったこと、本人が関わった事情、相手に抱く感情は、別の問いとして読む。",
+      "refs": [
+        "guide",
+        "irele"
+      ],
+      "sectionIds": [
+        "father",
+        "friend"
+      ]
+    },
+    {
+      "id": "sequence",
+      "title": "三部作はどの順で読むか",
+      "context": "英語版元のシリーズ順と、発表された順序では、第一作の次に進む先が違う。",
+      "sides": [
+        {
+          "label": "同じ家を追う",
+          "support": "刊行順は『崩れゆく絆』→『もう安らぎはえられない』→『神の矢』。少年だった長男を次の本で父として見つけられる。",
+          "limit": "最初の二作の間で時代が大きく飛ぶ。",
+          "refs": [
+            "jp",
+            "dates",
+            "family"
+          ]
+        },
+        {
+          "label": "時代を追う",
+          "support": "英語版元が付ける番号順は『崩れゆく絆』→『神の矢』→『もう安らぎはえられない』。植民地支配を異なる時代で見られる。",
+          "limit": "二作目は舞台も中心人物も別。主人公の子供たちの続きとは違う。",
+          "refs": [
+            "trilogy",
+            "arrow"
+          ]
+        }
+      ],
+      "synthesis": "長男のその後が気になるなら家系を、村に誰が命令できるようになったかが気になるなら時代を追ってみたい。",
+      "refs": [
+        "trilogy",
+        "family",
+        "dates"
+      ],
+      "sectionIds": [
+        "orders",
+        "harvest",
+        "isaac",
+        "trial"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "drum",
+      "level": "foundation",
+      "q": "オコンクウォの一勝を村の長い記憶に結びつけたのは誰？",
+      "a": "年長者たち。自分たちの村の始祖をめぐる出来事と、若者の勝負を比べて語る。",
+      "refs": [
+        "opening"
+      ],
+      "sectionIds": [
+        "drum"
+      ]
+    },
+    {
+      "id": "music",
+      "level": "foundation",
+      "q": "ウノカは何のためによその村に招かれた？",
+      "a": "楽団がほかの村から呼ばれ、曲を教えるために出向いた。息子の名は勝負で、父の音楽は演奏と伝授で広がる。",
+      "refs": [
+        "opening"
+      ],
+      "sectionIds": [
+        "flute",
+        "drum"
+      ]
+    },
+    {
+      "id": "boy",
+      "level": "foundation",
+      "q": "イケメフナをオコンクウォの実の長男とすると、何が混ざってしまう？",
+      "a": "別の村から来て父と慕ったのがイケメフナ。彼の死を心に残す長男がンウォイェだ。",
+      "refs": [
+        "cast",
+        "irele"
+      ],
+      "sectionIds": [
+        "father",
+        "hymn"
+      ]
+    },
+    {
+      "id": "air",
+      "level": "compare",
+      "q": "見物人が息を詰める場面と、家族に寝息が聞こえる場面では、強さの何が変わった？",
+      "a": "公の場の一度の勝負から、毎日の暮らしへ視点が移る。同じ強さが家にいる人にも喜ばしいとは限らない。",
+      "refs": [
+        "opening",
+        "column"
+      ],
+      "sectionIds": [
+        "drum",
+        "breath"
+      ]
+    },
+    {
+      "id": "order",
+      "level": "compare",
+      "q": "少年の死と主人公の追放はどうつながる？",
+      "a": "少年の死への直接の罰として追放されたのではない。別の事故が追放のきっかけで、少年の記憶は長男のその後に響く。",
+      "refs": [
+        "guide",
+        "irele"
+      ],
+      "sectionIds": [
+        "father",
+        "friend",
+        "hymn"
+      ]
+    },
+    {
+      "id": "sing",
+      "level": "compare",
+      "q": "ンウォイェと『神の矢』の一部の村人は、同じ理由で教会に向かった？",
+      "a": "長男には過去の問いに響く歌があった。別の村人たちには食べ物が尽き、収穫祭をいつまで待てるかという事情があった。",
+      "refs": [
+        "irele",
+        "arrow"
+      ],
+      "sectionIds": [
+        "hymn",
+        "harvest"
+      ]
+    },
+    {
+      "id": "aid",
+      "level": "synthesis",
+      "q": "「友人の家を壊した」との一文に、どんな補足があれば判断が変わる？",
+      "a": "友が村の慣習に従って土地を清めるために参加し、同時に追放された友人の境遇を案じていたこと。",
+      "refs": [
+        "guide",
+        "irele"
+      ],
+      "sectionIds": [
+        "friend",
+        "cut"
+      ]
+    },
+    {
+      "id": "grown",
+      "level": "synthesis",
+      "q": "第一作の長男を次の世代の物語で見つけるには、誰の名を探す？",
+      "a": "アイザック。結婚の話で訪ねてきた息子オビを前に、かつて自分が失った少年について語る父になっている。",
+      "refs": [
+        "family"
+      ],
+      "sectionIds": [
+        "name",
+        "isaac"
+      ]
+    },
+    {
+      "id": "desk",
+      "level": "synthesis",
+      "q": "冒頭の年長者たちと、最後の行政官では、語ろうとする時間の幅がどう違う？",
+      "a": "年長者は一勝を始祖にまでさかのぼって語る。行政官は反対に主人公の一生を一段落にしようとする。同じ人生の長さが、語り手の関心で変わる。",
+      "refs": [
+        "opening",
+        "sides"
+      ],
+      "sectionIds": [
+        "drum",
+        "page",
+        "cut"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "『崩れゆく絆』第1章冒頭",
+      "title": "勝負と父の楽団",
+      "state": "partial",
+      "note": "英語本文の公開抜粋。取り組みから乾期の回想まで。章の残りは含まない。",
+      "sectionIds": [
+        "drum",
+        "breath",
+        "flute"
+      ],
+      "refs": [
+        "opening",
+        "flute"
+      ]
+    },
+    {
+      "part": "同作・第1部のほかの場面",
+      "title": "少年と長男、友人",
+      "state": "partial",
+      "note": "邦訳を引く書評、英語版元の案内と論文中の引用。全章の本文は未照合。",
+      "sectionIds": [
+        "father",
+        "story",
+        "friend"
+      ],
+      "refs": [
+        "cast",
+        "column",
+        "translator",
+        "guide",
+        "irele"
+      ]
+    },
+    {
+      "part": "同作・第2部",
+      "title": "母方での暮らしと離家",
+      "state": "partial",
+      "note": "英語の改宗場面と邦訳書評の短い引用、および追放をめぐる研究。章本文全体との対照は未実施。",
+      "sectionIds": [
+        "friend",
+        "hymn",
+        "name"
+      ],
+      "refs": [
+        "irele",
+        "column",
+        "guide"
+      ]
+    },
+    {
+      "part": "同作・第3部",
+      "title": "帰郷と村の内部の変化",
+      "state": "partial",
+      "note": "英語版読書案内にある第20章末の言葉と帰郷を論じる批評を参照。",
+      "sectionIds": [
+        "divide"
+      ],
+      "refs": [
+        "guide",
+        "irele"
+      ]
+    },
+    {
+      "part": "同作・結末",
+      "title": "書く人のほうを見る",
+      "state": "partial",
+      "note": "研究論文が取り上げた結びの英語と、版元が確認する顛末。最終章の全部ではない。",
+      "sectionIds": [
+        "page",
+        "cut"
+      ],
+      "refs": [
+        "sides",
+        "guide"
+      ]
+    },
+    {
+      "part": "同作・本文未照合分",
+      "title": "抜粋以外の本文",
+      "state": "missing",
+      "note": "第1章の後続部分や、ほかの章の未引用部分を通して読む作業は残っている。上の見出しは読みどころで、訳本の章題ではない。",
+      "sectionIds": [],
+      "refs": [
+        "jp",
+        "opening"
+      ]
+    },
+    {
+      "part": "関連作『神の矢』",
+      "title": "祭司が不在になった村",
+      "state": "missing",
+      "note": "版元解説と研究書の公開要旨だけ。筋と結末を扱うが、作品本文は未照合。",
+      "sectionIds": [
+        "orders",
+        "harvest"
+      ],
+      "refs": [
+        "trilogy",
+        "arrow"
+      ]
+    },
+    {
+      "part": "関連作『もう安らぎはえられない』",
+      "title": "息子が父になるまで",
+      "state": "partial",
+      "note": "研究・批評に引かれた父の回想と同郷者の言葉のみ。裁判を置く構成は研究書の要旨に基づき、作品全体は未照合。",
+      "sectionIds": [
+        "orders",
+        "isaac",
+        "trial"
+      ],
+      "refs": [
+        "trilogy",
+        "family",
+        "court",
+        "union"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "対象作の入口",
+      "question": "父と息子に村を越える名を与えたのは何か。",
+      "state": "第1章冒頭・英語公開抜粋",
+      "refs": [
+        "opening"
+      ]
+    },
+    {
+      "label": "家庭から村の決裂へ",
+      "question": "なぜ息子にとって歌が大切になったか。",
+      "state": "光文社の訳者取材・書評、英語版の読書案内と研究中の引用",
+      "refs": [
+        "translator",
+        "column",
+        "guide",
+        "irele"
+      ]
+    },
+    {
+      "label": "結末",
+      "question": "行政官は何を一段落で済ませようとしたか。",
+      "state": "英語の結びを引く学術論文を照合",
+      "refs": [
+        "sides"
+      ]
+    },
+    {
+      "label": "関連する二作品",
+      "question": "孫の物語と、別の土地の祭司の物語のどちらが先か。",
+      "state": "英語版のシリーズ案内、研究の要旨と一部の引用。二作品の邦訳本文は未照合",
+      "refs": [
+        "trilogy",
+        "family",
+        "arrow",
+        "court"
+      ]
+    }
+  ],
+  "gaps": [
+    "光文社古典新訳文庫の本文全編および訳注48そのものは未照合。人名は同版のしおりに従い、関連作の人物は英語の資料から表記した。",
+    "原著の冒頭は公開抜粋、以降は研究・書評などで引かれた範囲に限る。場面を分類した見出しや問いは、このガイドが付けたもの。",
+    "The African Trilogyの他の二作品は、主人公の家族と時代のつながりを知るための補助線。各章・異版の本文対照は残っている。"
+  ],
+  "seo": {
+    "title": "アチェベ『崩れゆく絆』のあらすじと人物相関図｜父の笛と最後の一段落",
+    "description": "チヌア・アチェベ『崩れゆく絆』のあらすじと人物相関図。オコンクウォが恥じた父の笛、長男を動かす歌、結末で一生を縮める行政官をたどり、三部作の読む順も比べます。",
+    "primaryKeyword": "崩れゆく絆",
+    "intro": "勝者の息遣いと父の笛を聞き分けると、植民地の行政官が見落とすものがわかる。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads 月間検索数、JP・日本語、2025-12〜2026-11",
+    "suggestSource": "Google検索候補。5つの種語・10リクエスト成功。空白、英字の大小を除き一致した候補の出現数。",
+    "competitionNote": "広告競合指数は自然検索の順位の予測ではない。人名単独は同名の他者を含むため主語にしない。",
+    "keywords": [
+      {
+        "keyword": "崩れゆく絆",
+        "normalized": "崩れ ゆく 絆",
+        "monthlySearches": 320,
+        "adsCompetitionIndex": 6,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "対象作の主題"
+      },
+      {
+        "keyword": "崩れゆく絆 あらすじ",
+        "normalized": "崩れ ゆく 絆 あらすじ",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "物語の流れを時系列に"
+      },
+      {
+        "keyword": "崩れゆく絆 登場人物",
+        "normalized": "崩れ ゆく 絆 登場 人物",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "しおりと人物図に対応"
+      },
+      {
+        "keyword": "チヌア アチェベ",
+        "normalized": "チヌア アチェベ",
+        "monthlySearches": 140,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "作家と作品の関係"
+      },
+      {
+        "keyword": "アチェベ 崩れゆく絆",
+        "normalized": "アチェベ 崩れ ゆく 絆",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "著者と作品の同定"
+      },
+      {
+        "keyword": "崩れゆく絆 解説",
+        "normalized": "崩れ ゆく 絆 解説",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "冒頭と結末の対照"
+      },
+      {
+        "keyword": "崩れゆく絆 光文社",
+        "normalized": "崩れ ゆく 絆 光文社",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "翻訳の特定"
+      },
+      {
+        "keyword": "オコンクウォ",
+        "normalized": "オコンクウォ",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "同名のスポーツ選手など別の意図が混じる"
+      },
+      {
+        "keyword": "崩れゆく絆 ネタバレ",
+        "normalized": "崩れ ゆく 絆 ネタバレ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "結末の開示を明記"
+      },
+      {
+        "keyword": "崩れゆく絆 感想",
+        "normalized": "崩れ ゆく 絆 感想",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "rejected",
+        "reason": "個人の感想を代筆しない"
+      },
+      {
+        "keyword": "崩れゆく絆 考察",
+        "normalized": "崩れ ゆく 絆 考察",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "語りの長さを比較"
+      },
+      {
+        "keyword": "崩れゆく絆 粟飯原文子",
+        "normalized": "崩れ ゆく 絆 粟飯原 文子",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "訳注の背景"
+      },
+      {
+        "keyword": "Things Fall Apart あらすじ",
+        "normalized": "things fall apart あらすじ",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "英語題からの導線"
+      },
+      {
+        "keyword": "崩れゆく絆 PDF",
+        "normalized": "崩れ ゆく 絆 pdf",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "作品本文の提供ではない"
+      },
+      {
+        "keyword": "崩れゆく絆 翻訳",
+        "normalized": "崩れ ゆく 絆 翻訳",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "邦訳者の説明を紹介"
+      },
+      {
+        "keyword": "崩れゆく絆 ことわざ",
+        "normalized": "崩れ ゆく 絆 ことわざ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "ことわざ集や一覧は未制作"
+      },
+      {
+        "keyword": "崩れゆく絆 イボ",
+        "normalized": "崩れ ゆく 絆 イボ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "作品の地域・歴史的な背景"
+      },
+      {
+        "keyword": "崩れゆく絆 アチェベ",
+        "normalized": "崩れ ゆく 絆 アチェベ",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 2,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "作者を含む表記"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "崩れゆく絆 解説",
+        "intent": "物語の入口から主題へ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "崩れゆく絆 登場人物",
+        "intent": "家族と同一人物の別の名を区別する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "崩れゆく絆 人物相関図",
+        "intent": "四世代の家族と友人をたどる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "崩れゆく絆 あらすじ",
+        "intent": "主な転機と関連作の時代を確認する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "崩れゆく絆 考察",
+        "intent": "父と子の選択を比べる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "崩れゆく絆 理解確認",
+        "intent": "場面の違いを自分で説明する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "崩れゆく絆 光文社",
+        "intent": "版と確認した資料を区別する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "Things Fall Apart あらすじ",
+        "intent": "抜粋と批評の範囲を把握する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "チヌア アチェベ",
+        "intent": "出版社と翻訳者の説明に戻る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "崩れゆく絆 三部作 順番",
+        "intent": "家系順と時代順を比べる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "アチェベ 崩れゆく絆",
+        "intent": "解説の根拠をたどる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-drum",
+        "keyword": "崩れゆく絆 オコンクウォ",
+        "intent": "勝負がつくまで、だれが息を止めたか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-breath",
+        "keyword": "崩れゆく絆 強さ",
+        "intent": "静かになったのに、家族には聞こえる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-flute",
+        "keyword": "崩れゆく絆 ウノカ",
+        "intent": "父がよその村に渡せたもの",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-father",
+        "keyword": "崩れゆく絆 イケメフナ",
+        "intent": "「父さん」と呼ばれたら、手を引くのが臆病か",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-story",
+        "keyword": "崩れゆく絆 粟飯原文子",
+        "intent": "長男の好きだった鳥の話を、訳注から拾う",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-friend",
+        "keyword": "崩れゆく絆 オビエリカ",
+        "intent": "親友の家を壊す列に、親友がいる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-hymn",
+        "keyword": "崩れゆく絆 讃美歌",
+        "intent": "教えがわかる前に、歌が届く",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-name",
+        "keyword": "崩れゆく絆 改宗",
+        "intent": "家を離れる。父を捨てる。どちらが本人の言葉か",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-divide",
+        "keyword": "崩れゆく絆 イボ",
+        "intent": "敵はよそ者だ、と言えなくなる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-page",
+        "keyword": "崩れゆく絆 ネタバレ",
+        "intent": "一章分の人生が、一段落になる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-cut",
+        "keyword": "崩れゆく絆 考察",
+        "intent": "一段落でも消したくないことを一つ選ぶ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-orders",
+        "keyword": "崩れゆく絆 三部作",
+        "intent": "孫の時代に跳ぶか、別の村へ移るか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-harvest",
+        "keyword": "崩れゆく絆 神の矢",
+        "intent": "『神の矢』　役人の数週間は、村の何を遅らせるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-isaac",
+        "keyword": "崩れゆく絆 ンウォイェ",
+        "intent": "『もう安らぎはえられない』　あの長男が父として口を開く",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-trial",
+        "keyword": "崩れゆく絆 もう安らぎはえられない",
+        "intent": "祖父の本は行政官で閉じ、孫の本は裁判官から始まる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-okonkwo",
+        "keyword": "崩れゆく絆 オコンクウォ",
+        "intent": "父のようにはなるまい",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-unoka",
+        "keyword": "崩れゆく絆 ウノカ",
+        "intent": "笛で人を集める父",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-boy",
+        "keyword": "崩れゆく絆 イケメフナ",
+        "intent": "父と慕った人の選択",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-nwoye",
+        "keyword": "崩れゆく絆 ンウォイェ",
+        "intent": "父の望みと違うものを聞く",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-elder",
+        "keyword": "崩れゆく絆 長老の忠告",
+        "intent": "父と呼ばれる人への忠告",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-obierika",
+        "keyword": "崩れゆく絆 オビエリカ",
+        "intent": "友を思いながら慣習に加わる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-church",
+        "keyword": "崩れゆく絆 教会",
+        "intent": "家から離れた先",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-speaker",
+        "keyword": "崩れゆく絆 英国の行政官",
+        "intent": "紙幅を決める側",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-isaac",
+        "keyword": "崩れゆく絆 アイザック",
+        "intent": "成長したンウォイェ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-obi",
+        "keyword": "崩れゆく絆 オビ",
+        "intent": "オコンクウォの孫",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-priest",
+        "keyword": "崩れゆく絆 エゼウル",
+        "intent": "別の六つの村を結ぶ祭司",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-festival",
+        "keyword": "崩れゆく絆 新しいヤムの祭り",
+        "intent": "収穫と信仰が重なる日",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-music",
+        "keyword": "崩れゆく絆 村の音から家の音へ",
+        "intent": "太鼓、寝息、笛。父と息子の評価を、耳に聞こえる順で見直す。",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-choices",
+        "keyword": "崩れゆく絆 村の決定と一人の選択",
+        "intent": "少年に父と慕われた人、父に失望する子、親友の家を壊す友の立場を比べる。",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-sing",
+        "keyword": "崩れゆく絆 長男が聞いたもの",
+        "intent": "教えの説明に向かう前に、歌を待っていた理由を探す。",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-last",
+        "keyword": "崩れゆく絆 結末で縮む一生",
+        "intent": "書かれなかった一冊と、この解説自身の要約を比べる。",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-wider",
+        "keyword": "崩れゆく絆 関連する二作へ",
+        "intent": "家系と時代の順を分けてから、同じ少年が父として何を語るかを読む。",
+        "evidence": "editorial_candidate"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.kotensinyaku.jp/books/book180/",
+        "note": "邦訳版と著者の確認"
+      },
+      {
+        "url": "https://www.kotensinyaku.jp/column/2014/06/006377/",
+        "note": "長男の民話を取り上げる注の作り方"
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/books/565351/things-fall-apart-by-chinua-achebe/teachers-guide/",
+        "note": "英語版の授業用設問と読解の観点"
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/series/TFI/the-african-trilogy/",
+        "note": "三作品の時代の並び"
+      }
+    ],
+    "angle": "取り組みの笛と父が教える曲を聞き、最後の行政官の短い記録で消えてしまうものを自分で確かめる。"
+  }
+}

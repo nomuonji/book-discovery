@@ -12,6 +12,7 @@ function validate(b){
  unique(b.chapterCoverage,"part");unique(b.arguments,"id");
  const seo=b.seo;assert(seo&&seo.title&&seo.description&&seo.primaryKeyword&&seo.intro&&seo.checkedAt&&seo.angle,"Missing SEO plan");
  assert(seo.title.includes(b.author.split("・").at(-1))||seo.title.includes(b.author),"SEO title must identify the author");
+ const descLength=[...seo.description].length;assert(descLength>=60&&descLength<=135,"Description length must follow site-wide standard");
  assert(!primaryKeywords.has(seo.primaryKeyword),"Duplicate primary keyword");primaryKeywords.add(seo.primaryKeyword);
  unique(seo.keywords,"keyword");assert(seo.keywords.some(k=>k.keyword===seo.primaryKeyword&&k.role==="primary"));
  for(const k of seo.keywords){assert(["primary","secondary","support","rejected"].includes(k.role));assert(k.reason&&k.normalized);assert(k.monthlySearches>=0&&Number.isInteger(k.monthlySearches));assert(k.adsCompetitionIndex>=0&&k.adsCompetitionIndex<=100);}

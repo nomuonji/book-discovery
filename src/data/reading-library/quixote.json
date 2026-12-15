@@ -87,7 +87,7 @@
       }
     ]
   },
-  "scope": "全作品（前篇52章、後篇74章、各序文）が完成対象。80章と両篇序文に重点箇所の部分確認記録。今回取得した原文位置と以前の記録を区別し、過去の根拠全件の再照合は未完。牛島訳本文と全巻の正式検収は未完。",
+  "scope": "全作品（前篇52章、後篇74章、各序文）が完成対象。92章と両篇序文に重点箇所の部分確認記録。今回取得した原文位置と以前の記録を区別し、過去の根拠全件の再照合は未完。牛島訳本文と全巻の正式検収は未完。",
   "question": "人は物語によって生き方を作るとき、他者の現実や自分の名声とどう向き合うのか。",
   "thesis": "騎士道物語を現実へ持ち込む読者の冒険は、後篇で自分自身が読まれる物語の主人公の冒険へ変わる。善意と結果、認識と他者の判断、名声と自己像の緊張が全作品を理解する入口になる。現時点の編集上の仮説であり、全章の検収を経て確定する。",
   "thesisRefs": [
@@ -587,6 +587,56 @@
       "checked": "2026-12-15",
       "evidenceClass": "同一原典の章別参照",
       "accessNote": "今回取得した抽出本文：22章8–12・33–58・59–74行、23章95–98・138–173行、24章188–191行。章全体の精読ではない。"
+    },
+    {
+      "id": "p2-puppet",
+      "title": "後篇25〜27章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_102.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回閲覧した抽出本文：25章307–321行、26章398–413行、27章448–456・475–485行。全章精読ではない。"
+    },
+    {
+      "id": "p2-retreat-wage",
+      "title": "後篇28・29章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_103.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回閲覧した抽出本文：28章10–40行、29章103–116行。全章精読ではない。"
+    },
+    {
+      "id": "p2-ducal-entry",
+      "title": "後篇30〜32章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_103.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回閲覧した抽出本文：30章137–145行、31章174–181行、32章290–305行。全章精読ではない。"
+    },
+    {
+      "id": "p2-duchess",
+      "title": "後篇33・34章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_104.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回閲覧した抽出本文：33章10–36・62行、34章66行。全章精読ではない。"
+    },
+    {
+      "id": "p2-penance",
+      "title": "後篇35・36章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_104.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回閲覧した抽出本文：35章223–246・249行、36章254–256・264–280行。全章精読ではない。"
     }
   ],
   "concepts": [
@@ -1535,6 +1585,102 @@
       "refs": [
         "p2-cave"
       ]
+    },
+    {
+      "id": "monkey-knowledge",
+      "heading": "予言する猿はなぜ信用されるのか",
+      "stance": "後篇25・27章",
+      "body": "猿の正答らしきものを見た主人公は、見聞を知識と結びつけながら、その能力の由来を悪魔との契約で説明する。しかし後から明かされるのは、芸人が情報を得て、猿の言葉を代弁するという仕組みである。前篇の囚人ヒネスの再登場によって、読者には主人公の知らない因果が見える。観察が正確でも、観察から導く説明が正しいとは限らない。洞窟の体験談と比較すると、証言を裏付ける情報が何かを問い直せる。",
+      "refs": [
+        "p2-puppet",
+        "p2-cave"
+      ]
+    },
+    {
+      "id": "puppet-liability",
+      "heading": "人形芝居を壊した騎士はなぜ弁償するのか",
+      "stance": "後篇26章",
+      "body": "救援の物語を見て介入した主人公は、人形の破損を指摘されると魔法による変化という説明を繰り返す。しかし、悪意はなかったとしながらも弁償を申し出る。認識の誤りを認めることと、結果への責任を引き受けることは別の問題であり、この場面では後者が部分的に成立している。前篇の救済の失敗や後篇の演劇についての対話と並べると、フィクションに感動することと介入の妥当性を見極めることの違いが分かる。",
+      "refs": [
+        "p2-puppet",
+        "p2-theatre"
+      ]
+    },
+    {
+      "id": "collective-insult",
+      "heading": "一人への侮辱は集団全体の侮辱になるのか",
+      "stance": "後篇27章",
+      "body": "主人公は村同士の争いを、個人に向けられた侮辱を共同体の名誉の問題とする誤りとして批判する。宗教や決闘の規範を根拠に、争いに値する理由と些細な嘲笑を分ける。これは全面的な非暴力の主張ではない。しかも仲裁に協力するサンチョ自身の発言が事態を悪化させる。正しい一般論を述べる能力と、対立の場をうまく収める能力の差が見える。",
+      "refs": [
+        "p2-puppet",
+        "p2-retreat-wage"
+      ]
+    },
+    {
+      "id": "retreat-standards",
+      "heading": "獅子に挑んだ騎士が逃げたとき、勇気の基準はどう変わるか",
+      "stance": "後篇28章",
+      "body": "従者を置いて退いた主人公は、慎重さに基づかない勇気を無謀と呼ぶ。獅子への挑戦時にディエゴが示した批判と比較すると、主人公自身が状況に応じて同種の規範を使うことが分かる。一方サンチョは抽象的な正当化より身体の苦痛と労働条件を問題にする。ここでの対立は、勇気の理念だけでなく、その理念による損失を誰が負うかにある。",
+      "refs": [
+        "p2-retreat-wage",
+        "p2-lions"
+      ]
+    },
+    {
+      "id": "wage-promise",
+      "heading": "冒険への報酬と将来の約束をどう精算するか",
+      "stance": "後篇28章",
+      "body": "サンチョは以前の雇用と比較して月給を求め、島の統治の約束にも金額を付けようとする。主人公は労働の苦労を認める一方で、約束の時期と騎士道の慣習をめぐり反発する。将来の成功を信じる共同事業と、すでに行った労働の対価という二種類の評価が混在する。従者の金銭的欲望だけでなく、本人が冒険の費用と不確実性を負担している点を読む必要がある。",
+      "refs": [
+        "p2-retreat-wage"
+      ]
+    },
+    {
+      "id": "boat-rescue",
+      "heading": "救おうとする人間が救われる側になる逆転",
+      "stance": "後篇29章",
+      "body": "川の冒険では、主人公が救援すべきだと考えた場所の働き手が、逆に二人を助ける。主人公は想定した救出対象を手放し切れず、魔法による説明を続ける。人形芝居と共通するのは、事実認識に反する結果を自分の物語に組み込むことだが、こちらでは助ける側と助けられる側が逆転する。サンチョの出費への不満も、幻想を維持する費用を考えさせる。",
+      "refs": [
+        "p2-retreat-wage"
+      ]
+    },
+    {
+      "id": "ducal-stage",
+      "heading": "公爵夫妻の歓迎によって騎士の幻想はどう変わるか",
+      "stance": "後篇30・31章",
+      "body": "前篇を読んだ公爵夫妻は、二人の性格を知ったうえで騎士道物語の慣習に沿う歓迎を計画する。これまで主人公自身が宿を城と見なしていたのに対し、今回は周囲が物語に合わせて現実の環境を作る。本人は儀礼を証拠に自分が本物の騎士だと強く信じる。誤認が一人の内面だけではなく社会的な承認によって支えられるという変化が、後篇の特徴である。",
+      "refs": [
+        "p2-ducal-entry"
+      ]
+    },
+    {
+      "id": "priest-complicity",
+      "heading": "正しい批判と他人の狂気への加担",
+      "stance": "後篇32章",
+      "body": "聖職者による公の非難に対し、主人公は諫言の仕方と動機への理解を求め、自分の善意を弁護する。一方、聖職者は統治を約束する公爵も狂気を承認していると批判する。主人公への非難だけでは、この場面の責任関係を把握できない。悪意を持たないことと害を与えないこと、礼儀正しい対応と相手を欺かないことも同じではない。",
+      "refs": [
+        "p2-ducal-entry"
+      ]
+    },
+    {
+      "id": "duchess-feedback",
+      "heading": "嘘を作ったサンチョがなぜ自分の嘘を信じ始めるのか",
+      "stance": "後篇33・34章",
+      "body": "公爵夫人はサンチョがドルシネーアについて作った話を聞き、彼自身も魔法に欺かれていたという説明に置き換える。夫妻は洞窟の語りを利用して次の演出を準備する。前篇の出版物から得た知識、現在の告白、今後の演出が連鎖していく。情報の出所を知っている当事者でも、権威を持つ他者から説明を与えられると解釈が揺らぐ。ここではサンチョの忠誠心をからかう側の権力も読む必要がある。",
+      "refs": [
+        "p2-duchess",
+        "p2-cave"
+      ]
+    },
+    {
+      "id": "coerced-consent",
+      "heading": "自発的な犠牲と権力による強制をどう見分けるか",
+      "stance": "後篇35・36章",
+      "body": "ドルシネーアを救うためという名目で犠牲を求められたサンチョは反発する。公爵は統治の約束を条件に承諾を迫り、サンチョは自分で条件を決めようとする。後に夫人宛ての手紙でも出世と負担を結び付けている。本人が承諾したという事実だけで、自由な選択だったとは判断できない。さらに語り手は演出を作った人物を明かすため、救済の名目と娯楽を求める側の目的の違いがはっきりする。",
+      "refs": [
+        "p2-penance",
+        "p2-duchess"
+      ]
     }
   ],
   "arguments": [
@@ -1734,6 +1880,21 @@
       "refs": [
         "p2-cave"
       ]
+    },
+    {
+      "q": "猿の予言と公爵夫妻の歓迎では、主人公の認識に何が共通して作用しているか。",
+      "a": "本人に見えている証拠の背後に、相手が持つ情報と意図的な演出がある。経験の存在だけでは本人の因果解釈が正しいとは言えない。",
+      "refs": [
+        "p2-puppet",
+        "p2-ducal-entry"
+      ]
+    },
+    {
+      "q": "サンチョの苦行への同意が、そのまま自由意思の証明にならないのはなぜか。",
+      "a": "統治の約束を失うという圧力があり、本人は不本意な選択に条件を付けているため。",
+      "refs": [
+        "p2-penance"
+      ]
     }
   ],
   "coverage": [
@@ -1776,7 +1937,7 @@
     {
       "label": "後篇二",
       "question": "後篇第25〜49章の問い・論点を全作品の主題に接続する。",
-      "state": "重点箇所の部分確認 0/25章（正式検収前）",
+      "state": "重点箇所の部分確認 12/25章（正式検収前）",
       "refs": [
         "v5",
         "catalog"
@@ -2868,122 +3029,157 @@
     },
     {
       "part": "後篇 第25章",
-      "title": "第25章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "予言する猿はなぜ信用されるのか",
+      "sectionIds": [
+        "monkey-knowledge"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-puppet",
+        "p2-cave"
       ]
     },
     {
       "part": "後篇 第26章",
-      "title": "第26章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "人形芝居を壊した騎士はなぜ弁償するのか",
+      "sectionIds": [
+        "puppet-liability"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-puppet",
+        "p2-theatre"
       ]
     },
     {
       "part": "後篇 第27章",
-      "title": "第27章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "予言する猿はなぜ信用されるのか",
+      "sectionIds": [
+        "monkey-knowledge",
+        "collective-insult"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-puppet",
+        "p2-cave",
+        "p2-retreat-wage"
       ]
     },
     {
       "part": "後篇 第28章",
-      "title": "第28章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "獅子に挑んだ騎士が逃げたとき、勇気の基準はどう変わるか",
+      "sectionIds": [
+        "retreat-standards",
+        "wage-promise"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-retreat-wage",
+        "p2-lions"
       ]
     },
     {
       "part": "後篇 第29章",
-      "title": "第29章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "救おうとする人間が救われる側になる逆転",
+      "sectionIds": [
+        "boat-rescue"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-retreat-wage"
       ]
     },
     {
       "part": "後篇 第30章",
-      "title": "第30章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "公爵夫妻の歓迎によって騎士の幻想はどう変わるか",
+      "sectionIds": [
+        "ducal-stage"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-ducal-entry"
       ]
     },
     {
       "part": "後篇 第31章",
-      "title": "第31章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "公爵夫妻の歓迎によって騎士の幻想はどう変わるか",
+      "sectionIds": [
+        "ducal-stage"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-ducal-entry"
       ]
     },
     {
       "part": "後篇 第32章",
-      "title": "第32章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "正しい批判と他人の狂気への加担",
+      "sectionIds": [
+        "priest-complicity"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-ducal-entry"
       ]
     },
     {
       "part": "後篇 第33章",
-      "title": "第33章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "嘘を作ったサンチョがなぜ自分の嘘を信じ始めるのか",
+      "sectionIds": [
+        "duchess-feedback"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-duchess",
+        "p2-cave"
       ]
     },
     {
       "part": "後篇 第34章",
-      "title": "第34章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "嘘を作ったサンチョがなぜ自分の嘘を信じ始めるのか",
+      "sectionIds": [
+        "duchess-feedback"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-duchess",
+        "p2-cave"
       ]
     },
     {
       "part": "後篇 第35章",
-      "title": "第35章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "自発的な犠牲と権力による強制をどう見分けるか",
+      "sectionIds": [
+        "coerced-consent"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-penance",
+        "p2-duchess"
       ]
     },
     {
       "part": "後篇 第36章",
-      "title": "第36章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "自発的な犠牲と権力による強制をどう見分けるか",
+      "sectionIds": [
+        "coerced-consent"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-penance",
+        "p2-duchess"
       ]
     },
     {
@@ -3383,9 +3579,9 @@
     }
   ],
   "gaps": [
-    "全126章中80章の部分確認記録と両篇序文。残り46章は未確認。全作品の精読・重要claim監査・合格ではない。",
-    "牛島訳本文、研究批評・歴史資料、独立視点の全重要主張査読、改訂稿の実画面、SEO競合調査は未完。次は後篇25章以降の公爵夫妻・統治・敗北等の中核を優先する。",
-    "今回追加した後篇16〜24章の4資料カードの指定位置は原語公開本文の抽出結果で直接照合した。以前の出典記録の全件再検証ではない。制作と分離した反証・照合の工程を行う。"
+    "全126章中92章の部分確認記録と両篇序文。残り34章は未確認。全作品の精読・重要claim監査・合格ではない。",
+    "牛島訳本文、研究批評・歴史資料、独立視点の全重要主張査読、改訂稿の実画面、SEO競合調査は未完。次は後篇37〜49章の統治と公爵夫妻の演出を優先する。",
+    "今回追加した後篇25〜36章の5資料カードの指定位置は原語公開本文の抽出結果を直接閲覧した。以前の出典全件の再検証ではない。制作と分離した反証・照合を行う。"
   ],
   "timeline": [
     {
@@ -4251,6 +4447,102 @@
       "refs": [
         "p2-cave"
       ]
+    },
+    {
+      "id": "monkey-knowledge",
+      "claim": "猿は過去と現在に答えると宣伝されるが、後章で芸人の正体と事前の情報収集が明かされる。",
+      "sectionId": "monkey-knowledge",
+      "locator": "後篇25章307–321行、27章448–456行。",
+      "refs": [
+        "p2-puppet",
+        "p2-cave"
+      ]
+    },
+    {
+      "id": "puppet-liability",
+      "claim": "主人公は舞台上の出来事を現実と受け取り、魔法に原因を帰しながらも、破損した人形の弁償を申し出る。",
+      "sectionId": "puppet-liability",
+      "locator": "後篇26章398–413行。",
+      "refs": [
+        "p2-puppet",
+        "p2-theatre"
+      ]
+    },
+    {
+      "id": "collective-insult",
+      "claim": "主人公は集団への侮辱の成立を限定し、些細な嘲笑を理由とする復讐に反対する。",
+      "sectionId": "collective-insult",
+      "locator": "後篇27章475–485行（直後の結果は28章10–13行）。",
+      "refs": [
+        "p2-puppet",
+        "p2-retreat-wage"
+      ]
+    },
+    {
+      "id": "retreat-standards",
+      "claim": "主人公は退却を慎重さで正当化し、サンチョは放置されたことと生活条件を訴える。",
+      "sectionId": "retreat-standards",
+      "locator": "後篇28章10–29行、17章45–66行（前回取得箇所）。",
+      "refs": [
+        "p2-retreat-wage",
+        "p2-lions"
+      ]
+    },
+    {
+      "id": "wage-promise",
+      "claim": "サンチョは過去の雇用条件と比較して月給を求め、島の約束を理由とする追加報酬も要求する。",
+      "sectionId": "wage-promise",
+      "locator": "後篇28章24–40行。",
+      "refs": [
+        "p2-retreat-wage"
+      ]
+    },
+    {
+      "id": "boat-rescue",
+      "claim": "粉ひき場の人々が二人を救助し、主人公はなお架空の救援対象について問い、船の代金を支払う。",
+      "sectionId": "boat-rescue",
+      "locator": "後篇29章103–116行。",
+      "refs": [
+        "p2-retreat-wage"
+      ]
+    },
+    {
+      "id": "ducal-stage",
+      "claim": "前篇の読者である夫妻が騎士道式の歓迎を準備し、主人公はそれによって自分が本物の騎士だと確信する。",
+      "sectionId": "ducal-stage",
+      "locator": "後篇30章137–145行、31章174–181行。",
+      "refs": [
+        "p2-ducal-entry"
+      ]
+    },
+    {
+      "id": "priest-complicity",
+      "claim": "主人公は公の非難と善意への誤解に反論し、聖職者は公爵が二人の狂気を承認することを批判する。",
+      "sectionId": "priest-complicity",
+      "locator": "後篇32章290–305行。",
+      "refs": [
+        "p2-ducal-entry"
+      ]
+    },
+    {
+      "id": "duchess-feedback",
+      "claim": "公爵夫人はサンチョの告白を聞いて彼も欺かれたのだと説き、夫妻は洞窟の話を基に演出を企てる。",
+      "sectionId": "duchess-feedback",
+      "locator": "後篇33章10–23・36・62行、34章66行。",
+      "refs": [
+        "p2-duchess",
+        "p2-cave"
+      ]
+    },
+    {
+      "id": "coerced-consent",
+      "claim": "公爵は統治と苦行を結び付け、サンチョは条件付きで承諾し、次章で仕掛け人と手紙が示される。",
+      "sectionId": "coerced-consent",
+      "locator": "後篇35章223–246行、36章254–256・264–280行。",
+      "refs": [
+        "p2-penance",
+        "p2-duchess"
+      ]
     }
   ],
   "relationGroups": [
@@ -4927,6 +5219,66 @@
         "anchor": "section-cave-testimony",
         "keyword": "ドンキホーテ モンテシーノスの洞窟 意味",
         "intent": "モンテシーノスの洞窟で何が本当に起きたのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-monkey-knowledge",
+        "keyword": "ドンキホーテ 予言する猿 ヒネス",
+        "intent": "予言する猿はなぜ信用されるのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-puppet-liability",
+        "keyword": "ドンキホーテ 人形芝居 弁償",
+        "intent": "人形芝居を壊した騎士はなぜ弁償するのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-collective-insult",
+        "keyword": "ドンキホーテ 村 名誉 復讐",
+        "intent": "一人への侮辱は集団全体の侮辱になるのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-retreat-standards",
+        "keyword": "ドンキホーテ 退却 勇気 サンチョ",
+        "intent": "獅子に挑んだ騎士が逃げたとき、勇気の基準はどう変わるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-wage-promise",
+        "keyword": "ドンキホーテ サンチョ 給料 島",
+        "intent": "冒険への報酬と将来の約束をどう精算するか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-boat-rescue",
+        "keyword": "ドンキホーテ 魔法の船 粉ひき場",
+        "intent": "救おうとする人間が救われる側になる逆転",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-ducal-stage",
+        "keyword": "ドンキホーテ 公爵夫妻 前篇 読者",
+        "intent": "公爵夫妻の歓迎によって騎士の幻想はどう変わるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-priest-complicity",
+        "keyword": "ドンキホーテ 聖職者 公爵 批判",
+        "intent": "正しい批判と他人の狂気への加担",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-duchess-feedback",
+        "keyword": "ドンキホーテ 公爵夫人 ドルシネーア 魔法",
+        "intent": "嘘を作ったサンチョがなぜ自分の嘘を信じ始めるのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-coerced-consent",
+        "keyword": "ドンキホーテ サンチョ メルリン 統治",
+        "intent": "自発的な犠牲と権力による強制をどう見分けるか",
         "evidence": "editorial_candidate"
       }
     ],

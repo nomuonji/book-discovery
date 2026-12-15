@@ -87,7 +87,7 @@
       }
     ]
   },
-  "scope": "全作品（前篇52章、後篇74章、各序文）を完成対象とする。前篇全52章と後篇7章、前篇序文の重点箇所の部分確認記録を保持。今回の取得箇所と以前の記録を区別し、過去の根拠の全件再照合は未完。全巻本文の精読・牛島訳固有の表現・独立視点による全重要主張の査読は未完。ISBNは第1巻を代表値として登録、全6巻の対応は巻別構成に記載。",
+  "scope": "全作品（前篇52章、後篇74章、各序文）が完成対象。71章と両篇序文に重点箇所の部分確認記録。今回取得した原文の位置と以前の記録を区別し、過去の根拠全件の再照合は未完。牛島訳本文と全巻の正式検収は未完。",
   "question": "人は物語によって生き方を作るとき、他者の現実や自分の名声とどう向き合うのか。",
   "thesis": "騎士道物語を現実へ持ち込む読者の冒険は、後篇で自分自身が読まれる物語の主人公の冒険へ変わる。善意と結果、認識と他者の判断、名声と自己像の緊張が全作品を理解する入口になる。現時点の編集上の仮説であり、全章の検収を経て確定する。",
   "thesisRefs": [
@@ -507,6 +507,46 @@
       "checked": "2026-12-15",
       "evidenceClass": "同一原典の章別参照",
       "accessNote": "2026-12-15に取得し閲覧した該当箇所：50章117–122行。 抽出行番号は取得時点のもの。章全体の精読を意味しない。"
+    },
+    {
+      "id": "p2-preface",
+      "title": "後篇序文・1章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_98.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回取得した抽出本文：序文62–65、71–85行、1章125–141行。 章全体の精読ではない。"
+    },
+    {
+      "id": "p2-revision",
+      "title": "後篇4〜7章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_98.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回取得した抽出本文：4章377–391行、5章416–426・445–450行、6章488–494行、7章541–555・559–579行。 章全体の精読ではない。"
+    },
+    {
+      "id": "p2-theatre",
+      "title": "後篇8・9・11・12章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_99.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回取得した抽出本文：8章21–29・32–57行、9章81–96行、11章250–264行、12章274–285行。 章全体の精読ではない。"
+    },
+    {
+      "id": "p2-mirrors",
+      "title": "後篇13〜15章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_100.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回取得した抽出本文：13章10–21・33–43行、14章173–184行、15章185–190・193–203行。 章全体の精読ではない。"
     }
   ],
   "concepts": [
@@ -560,10 +600,11 @@
       "id": "carrasco",
       "name": "サンソン・カラスコ",
       "label": "既刊本の情報をもたらす人物",
-      "explanation": "主人公に印刷された冒険と評判について知らせる。",
+      "explanation": "主人公に印刷された冒険と評判について知らせる。 さらに鏡の騎士を演じて帰郷を促そうとするが、敗北後に復讐を目的とする。",
       "example": "後篇3章。",
       "refs": [
-        "p2-book"
+        "p2-book",
+        "p2-mirrors"
       ]
     },
     {
@@ -678,6 +719,16 @@
       "refs": [
         "p1-reunion",
         "p1-vote"
+      ]
+    },
+    {
+      "id": "teresa",
+      "name": "テレサ・パンサ",
+      "label": "家族の生活から出世を評価する人物",
+      "explanation": "娘の身分上昇に懸念を持ち、自分の名前と村の生活を重視する。",
+      "example": "後篇5章の夫との対話。",
+      "refs": [
+        "p2-revision"
       ]
     }
   ],
@@ -814,6 +865,14 @@
       "refs": [
         "p1-reunion",
         "p1-vote"
+      ]
+    },
+    {
+      "from": "teresa",
+      "to": "sancho",
+      "label": "出世への期待と家庭生活の対立",
+      "refs": [
+        "p2-revision"
       ]
     }
   ],
@@ -1256,6 +1315,123 @@
         "p1-canon",
         "p1-prison"
       ]
+    },
+    {
+      "id": "sequel-preface",
+      "heading": "後篇の序文：物語を終わらせる権限",
+      "stance": "後篇序文と既存の結末解説の接続",
+      "body": "序文の語り手は別作者による続篇への反発を表明し、主人公の死までを描くと予告する。前篇では読者の評価をどう得るかが問題だったが、後篇では作品が作者の手を離れて別の書き手に利用されることも問題になる。小説の終了は単なる出来事の終わりではなく、誰が続きを作れるのかという文学的な境界にも関わる。序文の自己説明と実際の成立過程は区別する。",
+      "refs": [
+        "p2-preface",
+        "p2-end",
+        "p1-prologue"
+      ]
+    },
+    {
+      "id": "public-affairs",
+      "heading": "騎士道の知識は公共の問題を解けるのか",
+      "stance": "後篇1章",
+      "body": "主人公は国の防衛を騎士道物語の英雄の活躍で説明する。現実の政治的課題について語る能力と、その解決策が成立することは別である。聞き手の側も、主人公の話から冒険を再開する意思を読み取る。前篇の個々の救済失敗と同様、確信が向かう目的の大きさだけでは手段の妥当性を評価できない。",
+      "refs": [
+        "p2-preface",
+        "p1-early"
+      ]
+    },
+    {
+      "id": "reader-corrections",
+      "heading": "読者の指摘に登場人物が答える",
+      "stance": "後篇4章",
+      "body": "サンチョは前篇での金の使い道について説明し、カラスコは再版時に補足すべきだと述べる。次いで続篇の需要と商業的動機が話題になる。物語の内部に読者からの指摘、修正、次作への期待が持ち込まれている。サンチョは利益を目的とした急ぎの制作には品質の懸念があると指摘する。実際の出版部数や編集過程についての史料ではなく、作品内の対話として読む。",
+      "refs": [
+        "p2-revision"
+      ]
+    },
+    {
+      "id": "household",
+      "heading": "サンチョの出世は家族全員の希望なのか",
+      "stance": "後篇5章",
+      "body": "サンチョは家計の必要と離別の寂しさを同時に語る。妻テレサは娘の身分上昇を当然の幸福とは考えず、自分の名前と村での生活を重視する。冒険の報酬は従者個人の成功だけでなく家族の生活を変えるため、評価する立場によって価値が異なる。なお翻訳者はこの章のサンチョの話し方を不自然と判断しており、人物像を誰が定義するかも問われている。",
+      "refs": [
+        "p2-revision"
+      ]
+    },
+    {
+      "id": "virtue-rank",
+      "heading": "身分より行為を評価する騎士が、なぜ姪を見下すのか",
+      "stance": "後篇6章",
+      "body": "主人公は騎士という名称だけで真の騎士かどうかは決まらないと論じる。しかし騎士道物語を虚構と指摘した姪には、年齢や知識を理由に強く反発する。形式的な身分と実際の徳を分ける彼の判断を、身近な批判者にも適用できるかが問題になる。正しい一般原則を語ることと、その原則を自分の関係に適用することの差である。",
+      "refs": [
+        "p2-revision"
+      ]
+    },
+    {
+      "id": "wages",
+      "heading": "報酬の約束と月給：冒険の経済的リスクを誰が負うか",
+      "stance": "後篇7章と前篇7章の比較",
+      "body": "サンチョは不確実な褒賞ではなく一定の月給を求める。主人公は騎士道物語に前例がないとして拒否し、別の従者を雇えると告げる。従者が期待する生活の安定と主人公が守る文学的慣習が衝突している。契約の具体性は幻想を現実から引き離すのではなく、冒険を支える労働と費用を見えるようにする。",
+      "refs": [
+        "p2-revision",
+        "p1-books"
+      ]
+    },
+    {
+      "id": "fame",
+      "heading": "名声の大きさと、その価値は同じか",
+      "stance": "後篇8章",
+      "body": "主人公は悪名を望む者もいると例示し、現世の名声より宗教的な徳を重視すると語る。サンチョはその理屈から、騎士になるより聖人を目指す方がよいのではないかと問い返す。主人の原則を受け入れた従者が、そこから別の結論を引き出す場面である。登場人物の宗教観と歴史上の事実を混同しない。",
+      "refs": [
+        "p2-theatre"
+      ]
+    },
+    {
+      "id": "unseen",
+      "heading": "一度も見たことのない女性の宮殿をどう探すのか",
+      "stance": "後篇9章と前篇31章の接続",
+      "body": "トボソの夜、主人公が宮殿と思った建物は教会だと分かる。二人の話を追うと、理想の女性の住まいについて確かな情報を持つ者がいないことが表れる。前篇の報告の曖昧さが現地での探索の困難になる。次章のサンチョによる演出は、この情報の欠如から生まれる問題への対応として読める。",
+      "refs": [
+        "p2-theatre",
+        "p1-audience",
+        "p2-dulcinea"
+      ]
+    },
+    {
+      "id": "stage-peace",
+      "heading": "役者と騎士の衝突が、なぜ平和に終わるのか",
+      "stance": "後篇11章",
+      "body": "役者への報復を企てる主人公に対して、サンチョは相手が騎士ではないことを指摘し、主人の規則を利用して介入を止める。従者は自分で報復することも拒む。前篇の報復や救済の失敗とは異なり、相手の信じる規則を利用することで衝突の回避につながる。幻想が常に害をもたらすのではなく、使われ方によって結果が異なる。",
+      "refs": [
+        "p2-theatre"
+      ]
+    },
+    {
+      "id": "stage-equality",
+      "heading": "演劇が終わると役者はなぜ等しくなるのか",
+      "stance": "後篇12章",
+      "body": "主人公は演劇の装飾が偽物であることを認め、その価値は人生の姿を映すことにあると述べる。舞台上の役割は終演とともに消えるという説明を、サンチョはチェスの駒に置き換えて応答する。虚構を事実として信じる主人公にも、虚構を比喩として理解する力がある。二人の対話は従者の学びにもなっている。",
+      "refs": [
+        "p2-theatre",
+        "p1-defense"
+      ]
+    },
+    {
+      "id": "squire-affection",
+      "heading": "サンチョは利益だけのために主人に仕えているのか",
+      "stance": "後篇13章",
+      "body": "別の従者との会話でサンチョは生活上の苦労と報酬への期待を認める一方、主人の悪意のなさを理由に愛情を表明する。これは利益への期待を否定するものではない。本人の語る動機が一つに還元できないことを示す。終幕の別れに先立ち、主従の関係が雇用と友情の両方を含むと理解できる。",
+      "refs": [
+        "p2-mirrors",
+        "p2-end"
+      ]
+    },
+    {
+      "id": "carrasco-reversal",
+      "heading": "主人公を治そうとする計画が復讐へ変わる",
+      "stance": "後篇14・15章",
+      "body": "鏡の騎士の正体はカラスコであるが、主人公は魔法による変化と理解し、サンチョにもその解釈が影響する。次章ではカラスコが帰郷させるために騎士道の形式を利用した経緯が明かされる。失敗後、本人は目的が復讐に変わったと述べる。他者を救おうとする側も、計画への執着によって自分の目的を変えてしまう。",
+      "refs": [
+        "p2-mirrors",
+        "p2-revision"
+      ]
     }
   ],
   "arguments": [
@@ -1426,6 +1602,20 @@
       "a": "読者の支持や魅力的な描写は読書の価値を示し得るが、それだけでは内容の事実性を証明しない。",
       "refs": [
         "p1-defense"
+      ]
+    },
+    {
+      "q": "サンチョが月給を求めることは何を明らかにするか。",
+      "a": "冒険の褒賞は不確実であり、従者にも生活費が必要であること。",
+      "refs": [
+        "p2-revision"
+      ]
+    },
+    {
+      "q": "カラスコの計画の失敗は何を示すか。",
+      "a": "救済を意図する人物も、自分の名誉や復讐を優先して目的を変えることがある。",
+      "refs": [
+        "p2-mirrors"
       ]
     }
   ],
@@ -2233,22 +2423,31 @@
     },
     {
       "part": "後篇 序文",
-      "title": "序文",
-      "sectionIds": [],
-      "note": "目次で存在を確認。序文の論証・風刺・出版文脈は今後の直接照合。",
-      "state": "missing",
+      "title": "後篇の序文：物語を終わらせる権限",
+      "sectionIds": [
+        "sequel-preface"
+      ],
+      "note": "今回取得した原語本文の重点箇所を確認し解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "toc2",
+        "p2-preface",
+        "p2-end",
+        "p1-prologue"
       ]
     },
     {
       "part": "後篇 第1章",
-      "title": "第1章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "騎士道の知識は公共の問題を解けるのか",
+      "sectionIds": [
+        "public-affairs"
+      ],
+      "note": "今回取得した原語本文の重点箇所を確認し解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "toc2",
+        "p2-preface",
+        "p1-early"
       ]
     },
     {
@@ -2280,62 +2479,83 @@
     },
     {
       "part": "後篇 第4章",
-      "title": "第4章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "読者の指摘に登場人物が答える",
+      "sectionIds": [
+        "reader-corrections"
+      ],
+      "note": "今回取得した原語本文の重点箇所を確認し解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "toc2",
+        "p2-revision"
       ]
     },
     {
       "part": "後篇 第5章",
-      "title": "第5章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "サンチョの出世は家族全員の希望なのか",
+      "sectionIds": [
+        "household"
+      ],
+      "note": "今回取得した原語本文の重点箇所を確認し解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "toc2",
+        "p2-revision"
       ]
     },
     {
       "part": "後篇 第6章",
-      "title": "第6章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "身分より行為を評価する騎士が、なぜ姪を見下すのか",
+      "sectionIds": [
+        "virtue-rank"
+      ],
+      "note": "今回取得した原語本文の重点箇所を確認し解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "toc2",
+        "p2-revision"
       ]
     },
     {
       "part": "後篇 第7章",
-      "title": "第7章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "報酬の約束と月給：冒険の経済的リスクを誰が負うか",
+      "sectionIds": [
+        "wages"
+      ],
+      "note": "今回取得した原語本文の重点箇所を確認し解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "toc2",
+        "p2-revision",
+        "p1-books"
       ]
     },
     {
       "part": "後篇 第8章",
-      "title": "第8章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "名声の大きさと、その価値は同じか",
+      "sectionIds": [
+        "fame"
+      ],
+      "note": "今回取得した原語本文の重点箇所を確認し解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "toc2",
+        "p2-theatre"
       ]
     },
     {
       "part": "後篇 第9章",
-      "title": "第9章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "一度も見たことのない女性の宮殿をどう探すのか",
+      "sectionIds": [
+        "unseen"
+      ],
+      "note": "今回取得した原語本文の重点箇所を確認し解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "toc2",
+        "p2-theatre",
+        "p1-audience",
+        "p2-dulcinea"
       ]
     },
     {
@@ -2354,52 +2574,71 @@
     },
     {
       "part": "後篇 第11章",
-      "title": "第11章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "役者と騎士の衝突が、なぜ平和に終わるのか",
+      "sectionIds": [
+        "stage-peace"
+      ],
+      "note": "今回取得した原語本文の重点箇所を確認し解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "toc2",
+        "p2-theatre"
       ]
     },
     {
       "part": "後篇 第12章",
-      "title": "第12章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "演劇が終わると役者はなぜ等しくなるのか",
+      "sectionIds": [
+        "stage-equality"
+      ],
+      "note": "今回取得した原語本文の重点箇所を確認し解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "toc2",
+        "p2-theatre",
+        "p1-defense"
       ]
     },
     {
       "part": "後篇 第13章",
-      "title": "第13章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "サンチョは利益だけのために主人に仕えているのか",
+      "sectionIds": [
+        "squire-affection"
+      ],
+      "note": "今回取得した原語本文の重点箇所を確認し解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "toc2",
+        "p2-mirrors",
+        "p2-end"
       ]
     },
     {
       "part": "後篇 第14章",
-      "title": "第14章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "主人公を治そうとする計画が復讐へ変わる",
+      "sectionIds": [
+        "carrasco-reversal"
+      ],
+      "note": "今回取得した原語本文の重点箇所を確認し解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "toc2",
+        "p2-mirrors",
+        "p2-revision"
       ]
     },
     {
       "part": "後篇 第15章",
-      "title": "第15章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "主人公を治そうとする計画が復讐へ変わる",
+      "sectionIds": [
+        "carrasco-reversal"
+      ],
+      "note": "今回取得した原語本文の重点箇所を確認し解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "toc2",
+        "p2-mirrors",
+        "p2-revision"
       ]
     },
     {
@@ -3009,9 +3248,9 @@
     }
   ],
   "gaps": [
-    "全126章中、59章（前篇52、後篇7）の重点箇所の部分確認記録。前篇序文も部分確認記録あり。後篇67章と後篇序文は本文未精査。前篇全章の精読・全重要主張の根拠監査は未完。全体完成・合格ではない。",
+    "全126章中71章の部分確認記録と両篇序文。残り55章は未確認。全作品の精読・重要claim監査・合格ではない。",
     "牛島訳本文、研究批評・歴史資料、独立視点の全重要主張査読、改訂稿の実画面、SEO競合調査は未完。次は後篇の公爵夫妻・統治・敗北等の中核を優先し、全章の解説を補う。",
-    "今回の追加5資料カードは原語版の取得した実本文の該当箇所を確認した。以前の記録にある出典位置の全件は今回再確認していない。制作と分離した反証・照合の工程を行い、未確認箇所を確認済みと扱わない。"
+    "今回追加した後篇4資料カードの指定位置は原語公開本文の抽出結果で直接照合した。以前の出典記録の全件再検証ではない。制作と分離した反証・照合の工程を行う。"
   ],
   "timeline": [
     {
@@ -3226,6 +3465,35 @@
         "p1-canon",
         "p1-prison",
         "p1-defense"
+      ]
+    },
+    {
+      "id": "reward",
+      "title": "島という褒賞と、生活を支える月給",
+      "context": "後篇5・7章を比較。",
+      "sides": [
+        {
+          "label": "不確実な褒賞",
+          "support": "主人公は騎士道の慣習を維持しようとする。",
+          "limit": "従者の家計を安定させるとは限らない。",
+          "refs": [
+            "p2-revision"
+          ]
+        },
+        {
+          "label": "一定の給与",
+          "support": "サンチョは働いた対価を明確にしたいと語る。",
+          "limit": "主人公との関係を利益だけで説明することはできない。",
+          "refs": [
+            "p2-revision",
+            "p2-mirrors"
+          ]
+        }
+      ],
+      "synthesis": "冒険を可能にする生活条件と人間関係は異なる視点から評価する必要がある。",
+      "refs": [
+        "p2-revision",
+        "p2-mirrors"
       ]
     }
   ],
@@ -3667,6 +3935,123 @@
         "p1-defense",
         "p1-canon",
         "p1-prison"
+      ]
+    },
+    {
+      "id": "sequel-preface",
+      "claim": "後篇序文は別作者による続篇に言及し、主人公の死と埋葬を予告する。",
+      "sectionId": "sequel-preface",
+      "locator": "後篇序文62–65、82–85行。",
+      "refs": [
+        "p2-preface",
+        "p2-end",
+        "p1-prologue"
+      ]
+    },
+    {
+      "id": "public-affairs",
+      "claim": "主人公は騎士を集めて敵に対抗する提案をし、姪は再出発の意思を読み取る。",
+      "sectionId": "public-affairs",
+      "locator": "後篇1章135–141行。",
+      "refs": [
+        "p2-preface",
+        "p1-early"
+      ]
+    },
+    {
+      "id": "reader-corrections",
+      "claim": "サンチョは金の使用を説明し、カラスコは再版時の補足を提案する。サンチョは急いで作る作品の質を懸念する。",
+      "sectionId": "reader-corrections",
+      "locator": "後篇4章377–391行。",
+      "refs": [
+        "p2-revision"
+      ]
+    },
+    {
+      "id": "household",
+      "claim": "サンチョは生活の必要と家族との別れを述べ、テレサは娘の出世に反対する。翻訳者はこの章の語り口を疑う。",
+      "sectionId": "household",
+      "locator": "後篇5章416–426、445–450行。",
+      "refs": [
+        "p2-revision"
+      ]
+    },
+    {
+      "id": "virtue-rank",
+      "claim": "主人公は姪の批評を退けながら、騎士という名称と行為の質の違いを語る。",
+      "sectionId": "virtue-rank",
+      "locator": "後篇6章490–494行。",
+      "refs": [
+        "p2-revision"
+      ]
+    },
+    {
+      "id": "wages",
+      "claim": "サンチョは月給を要求し、主人公は騎士道物語に給与の前例がないと答える。",
+      "sectionId": "wages",
+      "locator": "後篇7章563–573行。",
+      "refs": [
+        "p2-revision",
+        "p1-books"
+      ]
+    },
+    {
+      "id": "fame",
+      "claim": "主人公は名声について語り、サンチョはその論理から聖人を目指すことを提案する。",
+      "sectionId": "fame",
+      "locator": "後篇8章27–29、32–57行。",
+      "refs": [
+        "p2-theatre"
+      ]
+    },
+    {
+      "id": "unseen",
+      "claim": "建物が教会だと分かった後、主人公はドゥルシネーアを見たことがないと語り、サンチョも自身の報告を曖昧にする。",
+      "sectionId": "unseen",
+      "locator": "後篇9章81–96行。",
+      "refs": [
+        "p2-theatre",
+        "p1-audience",
+        "p2-dulcinea"
+      ]
+    },
+    {
+      "id": "stage-peace",
+      "claim": "サンチョは相手が騎士ではないと説明して主人の攻撃を止め、自分も報復を拒否する。",
+      "sectionId": "stage-peace",
+      "locator": "後篇11章258–264行。",
+      "refs": [
+        "p2-theatre"
+      ]
+    },
+    {
+      "id": "stage-equality",
+      "claim": "主人公は演劇の虚構性を認めつつ社会の鏡と評価する。サンチョはチェスの比喩で死による平等を説明する。",
+      "sectionId": "stage-equality",
+      "locator": "後篇12章274–285行。",
+      "refs": [
+        "p2-theatre",
+        "p1-defense"
+      ]
+    },
+    {
+      "id": "squire-affection",
+      "claim": "サンチョは金銭への期待と主人の判断への疑いを語りながら、主人への愛情と離れ難さも述べる。",
+      "sectionId": "squire-affection",
+      "locator": "後篇13章10–21、33–43行。",
+      "refs": [
+        "p2-mirrors",
+        "p2-end"
+      ]
+    },
+    {
+      "id": "carrasco-reversal",
+      "claim": "主人公はカラスコの姿を魔法の結果とみなし、カラスコは帰郷させる目的で始めた計画が復讐に変わったと語る。",
+      "sectionId": "carrasco-reversal",
+      "locator": "後篇14章173–184行、15章190・193–203行。",
+      "refs": [
+        "p2-mirrors",
+        "p2-revision"
       ]
     }
   ],
@@ -4224,6 +4609,84 @@
         "anchor": "concept-fernando",
         "keyword": "ドンキホーテ ドン・フェルナンド",
         "intent": "約束・仲裁・社会的関係",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-sequel-preface",
+        "keyword": "ドンキホーテ 後篇 序文 贋作",
+        "intent": "後篇の序文：物語を終わらせる権限",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-public-affairs",
+        "keyword": "ドンキホーテ 騎士道 政治",
+        "intent": "騎士道の知識は公共の問題を解けるのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-reader-corrections",
+        "keyword": "ドンキホーテ 前篇 読者 訂正",
+        "intent": "読者の指摘に登場人物が答える",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-household",
+        "keyword": "ドンキホーテ テレサ パンサ 出世",
+        "intent": "サンチョの出世は家族全員の希望なのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-virtue-rank",
+        "keyword": "ドンキホーテ 騎士 身分 徳",
+        "intent": "身分より行為を評価する騎士が、なぜ姪を見下すのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-wages",
+        "keyword": "ドンキホーテ サンチョ 給料",
+        "intent": "報酬の約束と月給：冒険の経済的リスクを誰が負うか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-fame",
+        "keyword": "ドンキホーテ 名声 聖人",
+        "intent": "名声の大きさと、その価値は同じか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-unseen",
+        "keyword": "ドンキホーテ トボソ 教会",
+        "intent": "一度も見たことのない女性の宮殿をどう探すのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-stage-peace",
+        "keyword": "ドンキホーテ 死の劇団 サンチョ",
+        "intent": "役者と騎士の衝突が、なぜ平和に終わるのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-stage-equality",
+        "keyword": "ドンキホーテ 演劇 チェス 平等",
+        "intent": "演劇が終わると役者はなぜ等しくなるのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-squire-affection",
+        "keyword": "ドンキホーテ サンチョ 友情",
+        "intent": "サンチョは利益だけのために主人に仕えているのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-carrasco-reversal",
+        "keyword": "ドンキホーテ 鏡の騎士 カラスコ",
+        "intent": "主人公を治そうとする計画が復讐へ変わる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-teresa",
+        "keyword": "ドンキホーテ テレサ パンサ",
+        "intent": "家族の生活から出世を評価する人物",
         "evidence": "editorial_candidate"
       }
     ],

@@ -25,3 +25,13 @@
 /* The optional deep-reading toggle frames its control, not the chapter/figure layout. */
 .library-fold[data-reading-details]{border:0;padding:0}
 .library-fold[data-reading-details]>summary{padding:12px 16px;border:1px solid var(--border);background:var(--card)}
+
+/* Long citation groups must fit after opening the detailed reading panel. */
+.library-cites{max-width:calc(100% - .4em);flex-wrap:wrap;vertical-align:baseline}
+
+/* The collection is a reading shelf: distinguish the paths before listing titles. */
+.library-shelf-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 26px}
+.library-shelf-nav a{display:grid;gap:2px;min-width:0;padding:13px 12px;border:1px solid var(--border);border-top:3px solid var(--accent);background:var(--card);color:var(--foreground);text-underline-offset:3px}
+.library-shelf-nav a span{font-size:.8rem;line-height:1.45;color:var(--muted)}
+.library-shelf-card h3{margin-top:0}
+.library-shelf-card p:last-child{margin-bottom:0}

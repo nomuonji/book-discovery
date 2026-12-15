@@ -1,0 +1,1623 @@
+{
+  "slug": "weir-the-martian",
+  "title": "火星の人〔新版〕",
+  "author": "アンディ・ウィアー",
+  "isbn": "9784150120436",
+  "edition": "小野田和子訳・早川書房 ハヤカワ文庫SF（2015年、上下巻）",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "新版の上下巻（上 9784150120436、下 9784150120443）を一作として扱います。英語の第1章の公開抜粋を読み、全体の筋は英語版の読書ガイドと章別解説、版による違いは本文を比較した論文で確認。日本語訳の全文や上下巻の区切りは未照合です。",
+  "question": "火星から声が届く前に、地球の人はどうして生きているとわかったのか。",
+  "thesis": "火星にいる男が太陽電池の砂を払う。地球にいる人が探査機のカメラを動かす。一方では掃除の跡が、もう一方ではレンズの向きが、人間のいる証拠になる。人と会えない小説で、相手の仕事ぶりが見えたときに、どれだけ心が動くかを追ってみよう。",
+  "thesisRefs": [
+    "ch6",
+    "ch11",
+    "reader"
+  ],
+  "sources": [
+    {
+      "id": "jp1",
+      "title": "火星の人〔新版〕 上",
+      "publisher": "早川書房",
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0000012043/",
+      "type": "日本語版・上巻",
+      "evidenceClass": "出版社の書誌と内容紹介",
+      "accessNote": "小野田和子訳、2015年12月8日刊、ISBN 9784150120436。事故の発端と映画『オデッセイ』の原作であることを確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "jp2",
+      "title": "火星の人〔新版〕 下",
+      "publisher": "早川書房",
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0000012044/",
+      "type": "日本語版・下巻",
+      "evidenceClass": "出版社の書誌と内容紹介",
+      "accessNote": "同訳者、同日刊、ISBN 9784150120443。食料の不足と次の探査までの年数、植物栽培と地上の救助計画を確認。紹介文を下巻だけの筋とはしない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "ndl",
+      "title": "火星の人 下 新版（ハヤカワ文庫 SF 2044）",
+      "publisher": "国立国会図書館サーチ",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I026949059",
+      "type": "日本語版の照合",
+      "evidenceClass": "全国書誌の一般注記",
+      "accessNote": "旧版と新版の関係、原題、巻次、刊行年を確認。個々の訳文の異同を示す資料ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "excerpt",
+      "title": "The Martian｜Andy Weir・第1章公開抜粋",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/234102/the-martian-by-andy-weir/",
+      "type": "英語本文の一部",
+      "evidenceClass": "原書版元の試し読み",
+      "accessNote": "第1章、火星の第6日。読者の想定、仲間への呼びかけ、事前に届く物資、緊急離陸と覚醒のくだりを確認。公開抜粋は章全体ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "reader",
+      "title": "The Martian Reader’s Guide",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/234102/the-martian-by-andy-weir/readers-guide/",
+      "type": "英語版の読書ガイド",
+      "evidenceClass": "版元による紹介と設問",
+      "accessNote": "冒頭の解説と設問7〜9、13〜18。ユーモア、日誌、視点の切替、時間と距離、仲間の動機を考えるための資料。設問は正解や作者の証言ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "log",
+      "title": "Interview: Andy Weir Spins a Riveting Tale of Survival and Space Travel in The Martian",
+      "publisher": "In Flight USA／S. Mark Rhodes",
+      "url": "https://inflightusa.squarespace.com/articles/2014-6-16-interview-andy-weir-spins-a-riveting-tale-of-survival-and-sp-html-2ld7f",
+      "type": "著者インタビュー",
+      "evidenceClass": "創作時の狙いについての本人の発言",
+      "accessNote": "日誌を選んだ理由と、地球や母船に視点を移す難しさに関する応答。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "math",
+      "title": "‘The Martian’ Is Full of Math Word Problems, Says Author Andy Weir",
+      "publisher": "Education Week",
+      "url": "https://www.edweek.org/teaching-learning/the-martian-is-full-of-math-word-problems-says-author-andy-weir/2015/10",
+      "type": "著者インタビュー",
+      "evidenceClass": "着想についての本人の発言",
+      "accessNote": "食料を消費と生産の両方から考える説明、作付面積を考えて水の問題に突き当たったという応答。現実の火星での実証資料ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "kirkus",
+      "title": "Andy Weir, Author of The Martian, on the Story’s Origins, Publishing, and the Upcoming Film",
+      "publisher": "Kirkus Reviews",
+      "url": "https://www.kirkusreviews.com/news-and-features/articles/andy-weir-author-i-martiani-storys-origins-publish/",
+      "type": "著者インタビュー",
+      "evidenceClass": "人物設定についての本人の発言",
+      "accessNote": "主人公が危機にあっても楽観的なのはなぜか、という問いへの返答。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "overview",
+      "title": "The Martian｜Plot Summary",
+      "publisher": "LitCharts",
+      "url": "https://www.litcharts.com/lit/the-martian/summary",
+      "type": "小説全体のあらすじ",
+      "evidenceClass": "英語版の二次資料",
+      "accessNote": "作物を失った後の救助計画、母船と火星の動き、走行距離、通信の中断と再開などの前後関係を確認。以下の同サイトの章解説と共通の資料として扱う。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "ch6",
+      "title": "The Martian｜Chapter 6",
+      "publisher": "LitCharts",
+      "url": "https://www.litcharts.com/lit/the-martian/chapter-6",
+      "type": "英語版・第6章の解説",
+      "evidenceClass": "同サイトによる章の要約",
+      "accessNote": "追悼の場面、衛星担当ミンディの観察と、乗組員への連絡をいったん見送る判断。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "ch11",
+      "title": "The Martian｜Chapter 11",
+      "publisher": "LitCharts",
+      "url": "https://www.litcharts.com/lit/the-martian/chapter-11",
+      "type": "英語版・第11章の解説",
+      "evidenceClass": "同サイトによる章の要約",
+      "accessNote": "探査機の向きの変化、紙の札とカメラ、仲間の責任を否定するワトニーの連絡。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "ch12",
+      "title": "The Martian｜Chapter 12",
+      "publisher": "LitCharts",
+      "url": "https://www.litcharts.com/lit/the-martian/chapter-12",
+      "type": "英語版・第12章の解説",
+      "evidenceClass": "同サイトによる章の要約",
+      "accessNote": "第6日を仲間の視点から示す回想。ルイスが捜索した後、離陸を命じる経緯。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "ch15",
+      "title": "The Martian｜Chapter 15",
+      "publisher": "LitCharts",
+      "url": "https://www.litcharts.com/lit/the-martian/chapter-15",
+      "type": "英語版・第15章の解説",
+      "evidenceClass": "同サイトによる章の要約",
+      "accessNote": "食料を送るために打ち上げを急ぎ、最初の補給計画が失敗するまで。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "ch16",
+      "title": "The Martian｜Chapter 16",
+      "publisher": "LitCharts",
+      "url": "https://www.litcharts.com/lit/the-martian/chapter-16",
+      "type": "英語版・第16章の解説",
+      "evidenceClass": "同サイトによる章の要約",
+      "accessNote": "中国の協力、パーネルの航路、NASA側の二つの立場、母船に判断の機会が渡る経緯。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "endcross",
+      "title": "The Martian｜Chapters 22–26",
+      "publisher": "GradeSaver",
+      "url": "https://www.gradesaver.com/the-martian/study-guide/summary-chapters-22-26",
+      "type": "英語版・終盤の解説",
+      "evidenceClass": "LitChartsとは別の作品解説",
+      "accessNote": "砂嵐を把握できる人の違い、合流点のずれ、ベックの救助とルイスの報告、救助の代償という読みを確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "edits",
+      "title": "英語版3種の本文比較｜Ketzan・Schöch（2021）",
+      "publisher": "Digital Humanities Quarterly 15巻4号",
+      "url": "https://dhq-static.digitalhumanities.org/pdf/000579.pdf",
+      "type": "論文・掲載誌の公開PDF",
+      "evidenceClass": "英語版の異同を調べた研究",
+      "accessNote": "Classifying and Contextualizing Edits in Variants with Coleto: Three Versions of Andy Weir’s The Martian。版の区分と6.4節（段落35〜39）の末尾比較・引用部分を確認。日本語版を比較した研究ではない。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "sections": [
+    {
+      "id": "voice",
+      "heading": "読者は何年後に来るだろう",
+      "stance": "英語第1章・作者の話",
+      "body": "ワトニーが書き始めた日誌を、いったい誰が読むのか。本人は、百年後に誰かが拾うかもしれないと考える。ところがすぐ、置いていった仲間に向かって、その判断を責めていないと伝え始める。書いている今は、誰からも返事は来ない。読者だけが、仲間より先に彼の無事と、その伝言の両方を知る。作者によれば、日誌なら本人の軽口を聞かせながら、次も本人が話せるかどうかを伏せておける。",
+      "refs": [
+        "excerpt",
+        "log"
+      ]
+    },
+    {
+      "id": "departure",
+      "heading": "助けに戻る隊長は、なぜ最初に飛び立ったか",
+      "stance": "違う場所から見た同じ6日目",
+      "body": "残された本人は、自分の側から覚えていることを書ける。だが、意識を失っていた間のことは書けない。後になって同じ日を仲間の側から見ると、ルイス隊長は捜しに出ている。宇宙服の異常を知らせた通信は途切れ、残る5人を乗せる機体まで危うい。もう少し捜すとは、ほかの5人が帰れなくなるかもしれない時間を使うことだ。生きていると知っている読者の判断と、彼女の判断の条件は違う。",
+      "refs": [
+        "excerpt",
+        "ch12",
+        "reader"
+      ]
+    },
+    {
+      "id": "deadline",
+      "heading": "食べてしまえば、今日の一食。植えれば？",
+      "stance": "食料と時間",
+      "body": "食事を一回減らせば、残量が尽きる日を少し後ろへずらせる。ジャガイモを育てると計算はもう一段変わる。食べて減る一方だった在庫に、収穫という足し算が入るからだ。ただし収穫は毎日ではない。畑を失えば、貯めた分は食べられても、その先に見込んでいた分が消える。基地の事故が怖いのは、今日の夕食よりずっと先の日付が変わることにある。",
+      "refs": [
+        "jp2",
+        "math",
+        "overview"
+      ]
+    },
+    {
+      "id": "optimism",
+      "heading": "へこたれない性格だけが彼を助けたのか",
+      "stance": "人物の読み方",
+      "body": "ワトニーの冗談を読んで、これなら大丈夫だと思ったら、日誌の読み方を少し変えてみたい。書かれているのは、彼が誰かに読ませようとした言葉だ。実際、探査機が応じたとき、彼は涙を流す。作者は、孤独で人が追い詰められる話より問題を解く話にしたかったと説明している。本人が感じた苦しみの量を、冗談の数から測ることはできない。",
+      "refs": [
+        "kirkus",
+        "ch11",
+        "reader"
+      ]
+    },
+    {
+      "id": "photograph",
+      "heading": "火星の写真に、肝心の人は写っていない",
+      "stance": "地球から火星を見る",
+      "body": "地球ではすでにワトニーの死を悼む式が済んだ。衛星画像を調べるミンディ・パークは、予想した場所に遺体が見当たらないことに気づく。見当たらないだけなら、砂に隠れたとも考えられる。けれど、探査車用のテントが並べられ、太陽電池の砂も取り除かれている。死んだはずの人の行方を、暮らしを続けるための家事が教えている。",
+      "refs": [
+        "ch6",
+        "overview"
+      ]
+    },
+    {
+      "id": "answer",
+      "heading": "声よりも先に、レンズがうなずく",
+      "stance": "火星から地球を見る",
+      "body": "地球が生存を知っただけでは、ワトニーはそのことすら知らない。彼はかつて火星に送られた探査機パスファインダーを探し出す。まずアンテナの角度が変わる。次に、地球から文字が読めるかを確かめるために彼が用意した札のほうへ、カメラが向く。風で動いたのではない。彼の問いを読んだ誰かが、その問いに合う動かし方をした。声は一言も届かないのに、これはもう会話だ。",
+      "refs": [
+        "ch11",
+        "overview"
+      ]
+    },
+    {
+      "id": "distance",
+      "heading": "見えているからこそ、もどかしい",
+      "stance": "もう一度途切れる通信",
+      "body": "通信が再び途切れ、探査車で遠くへ向かうワトニーの前方に砂嵐が迫る。火星を広く見渡せる地球の人たちには、その危険が本人より早くわかる。車の中で彼が頼りにできるのは、いつもより充電が進まないという身近な変化だ。人間の目が届く範囲と言葉の届く範囲が、またずれてしまう。今度は、見守る側の気持ちで一人旅を読むことになる。",
+      "refs": [
+        "overview",
+        "endcross"
+      ]
+    },
+    {
+      "id": "address",
+      "heading": "食料の送り先を、一人から五人へ",
+      "stance": "救助案の違い",
+      "body": "最初の補給の打ち上げが失敗する。中国側から力を貸せるという話が届いても、食料を火星に運んで間に合うかは厳しい。そこで、航路を計算するリッチ・パーネルの発想が効いてくる。補給する相手を、火星で待つ一人から、帰り道にいる五人へ変えるのだ。長旅を続けられるようになった仲間が、もう一度火星のそばを通れる。食料を待つ時間の勝負が、双方が動いて出会う約束に変わる。",
+      "refs": [
+        "ch15",
+        "ch16",
+        "overview"
+      ]
+    },
+    {
+      "id": "consent",
+      "heading": "誰が、五人の危険を引き受けていいのか",
+      "stance": "NASA内部の対立",
+      "body": "長官のサンダースは火星へ食料を送る案を選ぶ。助けに向かう五人まで失うおそれを避けたいからだ。管制のヘンダーソンは、その危険を負うかどうかは五人が決めるべきだと考え、母船にもう一つの案を知らせる。長官の案でもワトニーを見捨てるわけではない。そこを押さえると、仲間が命令を破って引き返す場面は、人助けの美談であると同時に、組織が守るべき人を誰が代表できるかという問いになる。",
+      "refs": [
+        "ch16",
+        "overview",
+        "reader"
+      ]
+    },
+    {
+      "id": "catch",
+      "heading": "迎えに来るのに、なぜ3200キロも走るのか",
+      "stance": "二方向からの合流",
+      "body": "仲間の乗った母船は、家の前に止まってくれる車ではない。火星のそばを通過する。そこで、次の隊が火星から飛び立つための機体が、ワトニーにとって宇宙への乗り継ぎ口になる。その場所まで約3200キロ。そこへ着いて飛び立っても、互いの位置や速さが合わなければすれ違う。最後に間隔を詰めるのは、船外へ出たベックだ。自分で解決してきた男の命が、今度は伸びてくる他人の手にかかる。",
+      "refs": [
+        "overview",
+        "endcross"
+      ]
+    },
+    {
+      "id": "final",
+      "heading": "最初は仲間の弁護、最後は人間の弁護",
+      "stance": "英語商業版の結末",
+      "body": "冒頭、ワトニーは自分を置いていった人たちに、あの判断は仕方なかったと伝えようとする。結末では逆に、一人を迎えに来るために多くの人が払った労力や費用を考える。彼の答えは、困っている誰かに手を貸したくなる人間の性質に向かう。離れるという結論も、引き返すという結論も、彼は人を守ろうとした決断として受け取れる。ここに最初と最後の記録を並べる面白さがある。",
+      "refs": [
+        "excerpt",
+        "edits",
+        "endcross"
+      ]
+    },
+    {
+      "id": "editions",
+      "heading": "上下巻に分かれたのは日本、結末が変わったのは英語版",
+      "stance": "書誌と本文研究",
+      "body": "日本の文庫の話なら、2015年の新版は2014年刊の一作を上下巻に分けたもの。下巻は続編ではない。一方、英語の自主出版版と商業版のあいだには、結び方の違いがある。2011年の自主出版版には、帰還後に少年からまた火星へ行きたいかと尋ねられる後日談があった。2014年の商業版ではそこが削られ、助けに来た人たちへの思いが厚くなった。この英語版どうしの違いを、そのまま日本の旧版と新版の違いにはできない。",
+      "refs": [
+        "ndl",
+        "edits",
+        "jp1",
+        "jp2"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "voice",
+      "sectionId": "voice",
+      "claim": "日誌を読む側は生存を知るが、次の記録まで続く保証はない。",
+      "locator": "英語版第1章の初日の記録。作者への取材では日誌と事後の一人称回想の違いを確認。",
+      "refs": [
+        "excerpt",
+        "log"
+      ]
+    },
+    {
+      "id": "departure",
+      "sectionId": "departure",
+      "claim": "最初の撤退は、ワトニーの生存がわかっている段階での決定ではない。",
+      "locator": "英語抜粋でワトニー自身による説明、第12章解説で同じ日の捜索と緊急離陸を照合。",
+      "refs": [
+        "excerpt",
+        "ch12",
+        "reader"
+      ]
+    },
+    {
+      "id": "deadline",
+      "sectionId": "deadline",
+      "claim": "栽培が止まると、次の収穫を見込んだ救助までの計算をやり直すことになる。",
+      "locator": "早川書房の下巻紹介と、食べる速さ・増える速さを説明する著者の応答、英語版あらすじの基地事故後を参照。",
+      "refs": [
+        "jp2",
+        "math",
+        "overview"
+      ]
+    },
+    {
+      "id": "optimism",
+      "sectionId": "optimism",
+      "claim": "主人公の楽観的な語りは、孤独を感じていないことの証明にはならない。",
+      "locator": "Kirkusの楽観性への回答と、英語第11章解説の応答時の涙。記録を誰かに見せる言葉として読むのは本ガイドの解釈。",
+      "refs": [
+        "kirkus",
+        "ch11",
+        "reader"
+      ]
+    },
+    {
+      "id": "photograph",
+      "sectionId": "photograph",
+      "claim": "人工物に残る作業の跡から、地球の側が生存に気づく。",
+      "locator": "英語第6章解説、ミンディが画像の異常を報告する場面。単なる不在と人の作業との対比は編集上の整理。",
+      "refs": [
+        "ch6",
+        "overview"
+      ]
+    },
+    {
+      "id": "answer",
+      "sectionId": "answer",
+      "claim": "生存が見つかることと、こちらの言葉が届いたと本人が知ることは異なる。",
+      "locator": "英語第11章解説、アンテナの変化と、問いに答えてカメラの向きを変える二つの場面。",
+      "refs": [
+        "ch11",
+        "overview"
+      ]
+    },
+    {
+      "id": "distance",
+      "sectionId": "distance",
+      "claim": "衛星で移動を追えても、危険を本人に知らせられるとは限らない。",
+      "locator": "英語版終盤の移動場面を二つの読解資料で照合。最初の撤退を引き起こす嵐とは別の出来事。",
+      "refs": [
+        "overview",
+        "endcross"
+      ]
+    },
+    {
+      "id": "address",
+      "sectionId": "address",
+      "claim": "代替案では地球に帰りかけた母船に物資を送り、火星に戻れるようにする。",
+      "locator": "第15章の打ち上げ失敗と第16章の別航路の提案。補給の宛先に着目したのは本ガイドの整理。",
+      "refs": [
+        "ch15",
+        "ch16",
+        "overview"
+      ]
+    },
+    {
+      "id": "consent",
+      "sectionId": "consent",
+      "claim": "責任者も現場も救助を求めるが、危険を負う主体の決定権で対立する。",
+      "locator": "第16章の会議と乗組員の協議に基づく。長官が救助自体に反対したとは読まない。",
+      "refs": [
+        "ch16",
+        "overview",
+        "reader"
+      ]
+    },
+    {
+      "id": "catch",
+      "sectionId": "catch",
+      "claim": "救助の成否は、母船が戻ることと地上の本人が合流場所へ行くことの両方にかかる。",
+      "locator": "英語版の全体解説で目的地と距離、第22〜26章解説で合流のずれと船外での救助を確認。",
+      "refs": [
+        "overview",
+        "endcross"
+      ]
+    },
+    {
+      "id": "final",
+      "sectionId": "final",
+      "claim": "主人公は初めに仲間の選択をかばい、末尾で人を助けようとする気持ちに目を向ける。",
+      "locator": "第1章の乗員への伝言と、比較論文6.4節の2014年版の末尾を対照。二つを弁護と捉えるのは本ガイドの読み。",
+      "refs": [
+        "excerpt",
+        "edits",
+        "endcross"
+      ]
+    },
+    {
+      "id": "editions",
+      "sectionId": "editions",
+      "claim": "日本語版の二分冊と英語版の末尾の改稿は別の出来事。",
+      "locator": "国会図書館の一般注記と、英語3版を比較した論文の版の説明・6.4節。訳文の追加や削除までは国会図書館の注記から判断できない。",
+      "refs": [
+        "ndl",
+        "edits",
+        "jp1",
+        "jp2"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "voice",
+      "title": "返事のない日誌",
+      "summary": "どうして冗談を読んでいるのに、次のページが心配になるのか。",
+      "sectionIds": [
+        "voice",
+        "departure",
+        "optimism"
+      ],
+      "refs": [
+        "excerpt",
+        "log",
+        "kirkus"
+      ]
+    },
+    {
+      "id": "signal",
+      "title": "地球が見たもの、火星で見えたもの",
+      "summary": "太陽電池、カメラ、遠くの砂嵐。見ている人を入れ替えると、同じ景色の意味が変わる。",
+      "sectionIds": [
+        "photograph",
+        "answer",
+        "distance"
+      ],
+      "refs": [
+        "ch6",
+        "ch11",
+        "endcross"
+      ]
+    },
+    {
+      "id": "meeting",
+      "title": "食料を増やすか、迎えを早めるか",
+      "summary": "畑の事故から二つの救助案へ。最後は、待っていた人も迎えに行く。",
+      "sectionIds": [
+        "deadline",
+        "address",
+        "consent",
+        "catch"
+      ],
+      "refs": [
+        "math",
+        "ch16",
+        "endcross"
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "どこで話を終えるか",
+      "summary": "最初の日誌と結末を読み比べる。日本語の上下巻と、英語の二つの結末を混同しない。",
+      "sectionIds": [
+        "final",
+        "editions"
+      ],
+      "refs": [
+        "excerpt",
+        "edits",
+        "ndl"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "mark",
+      "name": "マーク・ワトニー",
+      "label": "火星に取り残された植物学者",
+      "explanation": "探査隊員。工学にも強く、日誌にまだ顔の見えない相手を想定して語りかける。",
+      "example": "食材のジャガイモを、これから食べ物を育てるための種として見直す。",
+      "refs": [
+        "excerpt",
+        "math",
+        "reader"
+      ],
+      "sectionIds": [
+        "voice",
+        "deadline",
+        "answer",
+        "catch",
+        "final"
+      ]
+    },
+    {
+      "id": "lewis",
+      "name": "ルイス隊長",
+      "label": "捜す人、撤退を決める人",
+      "explanation": "探査隊の指揮を執る。いなくなった一人を捜しながら、ほかの仲間の帰路も守らなければならない。",
+      "example": "最初の嵐では出発を命じ、後には仲間と再び火星に向かう。",
+      "refs": [
+        "ch12",
+        "ch16",
+        "overview"
+      ],
+      "sectionIds": [
+        "departure",
+        "consent"
+      ]
+    },
+    {
+      "id": "mindy",
+      "name": "ミンディ・パーク",
+      "label": "地球で火星の生活を見抜く",
+      "explanation": "衛星画像を調べるNASAの職員。写っていないものだけでなく、誰かが片づけたものにも気づく。",
+      "example": "砂嵐の後なのに、太陽電池からは砂が取り除かれている。",
+      "refs": [
+        "ch6"
+      ],
+      "sectionIds": [
+        "photograph"
+      ]
+    },
+    {
+      "id": "rich",
+      "name": "リッチ・パーネル",
+      "label": "物資の送り先を変える",
+      "explanation": "NASAで宇宙船の航路を計算する。地球に戻りかけた母船に、もう一度火星のそばを通る道があると示す。",
+      "example": "食料が必要なワトニーではなく、迎えに行ける船に補給する案を出す。",
+      "refs": [
+        "ch16",
+        "overview"
+      ],
+      "sectionIds": [
+        "address"
+      ]
+    },
+    {
+      "id": "teddy",
+      "name": "テディ・サンダース",
+      "label": "帰れる五人の安全も負う",
+      "explanation": "NASAの長官。一人に物資を届けることと、ほかの乗組員の命まで賭けることを区別する。",
+      "example": "仲間が引き返す案には反対するが、火星への補給をやめるつもりはない。",
+      "refs": [
+        "ch16"
+      ],
+      "sectionIds": [
+        "consent",
+        "address"
+      ]
+    },
+    {
+      "id": "mitch",
+      "name": "ミッチ・ヘンダーソン",
+      "label": "当事者に情報を渡す",
+      "explanation": "NASAの飛行管制責任者。何ができるのかを知った上で、乗組員自身が判断することを重く見る。",
+      "example": "上層部が退けた航路の案を、母船の側に知らせる。",
+      "refs": [
+        "overview",
+        "ch16"
+      ],
+      "sectionIds": [
+        "consent"
+      ]
+    },
+    {
+      "id": "beck",
+      "name": "ベック",
+      "label": "最後の距離を埋める",
+      "explanation": "母船に乗る探査隊の一員。二つの機体が十分近づけたところで、船外に出てワトニーのもとに向かう。",
+      "example": "母船が火星へ戻ってきた後にも、人が手を伸ばさなければ埋まらない距離が残る。",
+      "refs": [
+        "endcross",
+        "overview"
+      ],
+      "sectionIds": [
+        "catch"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "mindy",
+      "to": "mark",
+      "label": "地球から生存の痕跡を見つける",
+      "refs": [
+        "ch6"
+      ]
+    },
+    {
+      "from": "lewis",
+      "to": "mark",
+      "label": "嵐の中で捜し、後に迎えに向かう",
+      "refs": [
+        "ch12",
+        "overview"
+      ]
+    },
+    {
+      "from": "mark",
+      "to": "lewis",
+      "label": "撤退の責任を負わせまいとする",
+      "refs": [
+        "excerpt",
+        "ch11"
+      ]
+    },
+    {
+      "from": "beck",
+      "to": "mark",
+      "label": "宇宙で助け上げる",
+      "refs": [
+        "endcross"
+      ]
+    },
+    {
+      "from": "rich",
+      "to": "lewis",
+      "label": "母船で戻れる航路を見つける",
+      "refs": [
+        "ch16"
+      ]
+    },
+    {
+      "from": "teddy",
+      "to": "lewis",
+      "label": "乗員を危険にさらす案を退ける",
+      "refs": [
+        "ch16"
+      ]
+    },
+    {
+      "from": "mitch",
+      "to": "lewis",
+      "label": "母船の乗組員にも選択の機会を渡す",
+      "refs": [
+        "ch16",
+        "overview"
+      ]
+    },
+    {
+      "from": "mitch",
+      "to": "teddy",
+      "label": "判断を誰に委ねるかで対立する",
+      "refs": [
+        "ch16"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "reach",
+      "title": "ワトニーに届く三つの助け",
+      "center": "mark",
+      "members": [
+        "mindy",
+        "lewis",
+        "beck"
+      ],
+      "note": "地球で見つける人、母船で引き返す人、船の外まで出る人。"
+    },
+    {
+      "id": "decide",
+      "title": "母船の行き先をめぐる三つの立場",
+      "center": "lewis",
+      "members": [
+        "rich",
+        "teddy",
+        "mitch"
+      ],
+      "note": "戻れるかを計算する人、戻ることに反対する人、隊長たちに選ばせたい人。"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "loss",
+      "when": "火星の6日目",
+      "event": "砂嵐で任務を中止し、ワトニーの生存を確認できないまま仲間は離陸する。",
+      "meaning": "本人は意識を取り戻したが、地球はまだそのことを知らない。",
+      "refs": [
+        "jp1",
+        "excerpt",
+        "ch12"
+      ]
+    },
+    {
+      "id": "field",
+      "when": "基地での暮らし",
+      "event": "食料が足りない。ワトニーは基地の中でジャガイモを育てる。",
+      "meaning": "いつまで待てるかは、何日分の食料を増やせるかで変わる。",
+      "refs": [
+        "jp2",
+        "math"
+      ]
+    },
+    {
+      "id": "signal",
+      "when": "二つの星で",
+      "event": "地球は掃除の跡で生存に気づく。遅れてワトニーも、古い探査機を介して地球から返事を受け取る。",
+      "meaning": "見つけてもらえたと知るまでには、もう一段階ある。",
+      "refs": [
+        "ch6",
+        "ch11"
+      ]
+    },
+    {
+      "id": "setback",
+      "when": "計算が崩れる",
+      "event": "基地の事故で作物が育たなくなり、食料を送るための打ち上げも失敗する。",
+      "meaning": "生き延びられる時間を増やす二つの策が、相次いで行き詰まる。",
+      "refs": [
+        "overview",
+        "ch15"
+      ]
+    },
+    {
+      "id": "turn",
+      "when": "帰路の母船",
+      "event": "地球に向かう仲間が、当初の命令に背いて火星へ戻ることを決める。中国が協力した補給を母船が受ける。",
+      "meaning": "今度は、迎えに来る側が到着する日を早める。",
+      "refs": [
+        "ch16",
+        "overview"
+      ]
+    },
+    {
+      "id": "drive",
+      "when": "火星の長距離移動",
+      "event": "ワトニーは通信の途切れた状態で、次の隊のために運ばれていた機体のもとへ走る。",
+      "meaning": "助けを待つ側も、待ち合わせに間に合わなければならない。",
+      "refs": [
+        "endcross",
+        "overview"
+      ]
+    },
+    {
+      "id": "meet",
+      "when": "火星上空から母船へ",
+      "event": "飛び立ったワトニーと母船の間にずれが生じるが、ベックが彼を連れ戻す。",
+      "meaning": "2014年の英語商業版は、地球のその後よりも、迎えに来た人たちをどう受け止めるかに重心を置いて終わる。",
+      "refs": [
+        "endcross",
+        "edits"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "mirror",
+      "title": "太陽電池とカメラを並べてみる",
+      "steps": [
+        {
+          "label": "地球で見えるもの",
+          "text": "砂の消えた太陽電池。片づける人の顔は見えなくても、誰かが働いたことはわかる。",
+          "refs": [
+            "ch6"
+          ]
+        },
+        {
+          "label": "火星で見えるもの",
+          "text": "札のほうを向いたカメラ。動かす人の顔は見えなくても、問いを読んでくれたことはわかる。",
+          "refs": [
+            "ch11"
+          ]
+        },
+        {
+          "label": "読者には両方が見える",
+          "text": "日誌と地球側の描写を行き来する読者は、一人の生活が、遠い誰かへの合図に変わる瞬間に立ち会う。",
+          "refs": [
+            "reader",
+            "log"
+          ]
+        }
+      ],
+      "limit": "ここには一つ違いがある。掃除は日々の作業がたまたま合図になった。カメラの動きは初めから相手への返事だ。",
+      "refs": [
+        "ch6",
+        "ch11"
+      ]
+    },
+    {
+      "id": "two-clocks",
+      "title": "待てる日と、迎えに来られる日",
+      "steps": [
+        {
+          "label": "火星では期限を延ばす",
+          "text": "次の探査隊を待つには食料が足りない。作物が育てば食料が尽きる日を遅らせられる。",
+          "refs": [
+            "jp2",
+            "math"
+          ]
+        },
+        {
+          "label": "地球では到着を早める",
+          "text": "畑と補給計画が相次いで失われる。帰る途中の船に補給すれば、次の隊より早く仲間が接近できる。",
+          "refs": [
+            "ch15",
+            "ch16"
+          ]
+        },
+        {
+          "label": "両方が動く",
+          "text": "迎えは火星のそばを通るだけ。本人も別の場所から飛び立つ必要があり、今度はどこで会えるかが問題になる。",
+          "refs": [
+            "overview",
+            "endcross"
+          ]
+        }
+      ],
+      "limit": "日付が合っても、位置と速さまで合うとは限らない。そこが最後の難関になる。",
+      "refs": [
+        "endcross"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "both",
+      "title": "同じ仲間が、離れるときと戻るとき",
+      "context": "隊長は心変わりしたのか。二度の判断の前に、何を知っていたかを比べる。",
+      "sides": [
+        {
+          "label": "最初の撤退",
+          "support": "生存の手掛かりが途絶え、捜索の間に帰りの機体も危うくなる。",
+          "limit": "地上に人が残っていないと確かめきれたわけではない。",
+          "refs": [
+            "ch12"
+          ]
+        },
+        {
+          "label": "引き返す決定",
+          "support": "本人の生存がわかり、母船が火星へ近づける航路も出てきた。",
+          "limit": "地球に帰れるはずだった仲間も、新たな危険を負う。",
+          "refs": [
+            "ch16",
+            "overview"
+          ]
+        }
+      ],
+      "synthesis": "二つの決定は逆向きでも、仲間を守ろうとした点でつながる。後から知ったことを、最初から知っていたかのように扱うと見えなくなる。",
+      "refs": [
+        "ch12",
+        "ch16"
+      ],
+      "sectionIds": [
+        "departure",
+        "consent"
+      ]
+    },
+    {
+      "id": "last",
+      "title": "もし地球の後日談が残っていたら",
+      "context": "英語の二つの版は、同じ救助の先に違う余韻を残す。",
+      "sides": [
+        {
+          "label": "2011年の自主出版版",
+          "support": "地球での少年とのやりとりから、大冒険の後も続く本人のぶっきらぼうさが見えてくる。",
+          "limit": "後日談があるからといって、救助への感謝がなかったとは言えない。",
+          "refs": [
+            "edits"
+          ]
+        },
+        {
+          "label": "2014年の商業版",
+          "support": "後日談を外し、一人にそこまで力を貸すのはなぜかという問いに、本人が答える部分が膨らむ。",
+          "limit": "この人物の答えを、人間は常に他者を助けるという実証結果にはできない。",
+          "refs": [
+            "edits",
+            "endcross"
+          ]
+        }
+      ],
+      "synthesis": "再び火星へ行きたいか。なぜ人はわざわざ助けに来るのか。読後に残りやすい問いは、どこに終止符を打つかで変わる。",
+      "refs": [
+        "edits"
+      ],
+      "sectionIds": [
+        "final",
+        "editions"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "dust",
+      "level": "foundation",
+      "q": "ワトニーの顔が写っていないのに、ミンディは何に気づいた？",
+      "a": "太陽電池から砂が払われ、テントも並んでいる。人が姿を見せなくても、そこで誰かが働いた形跡がある。",
+      "refs": [
+        "ch6"
+      ],
+      "sectionIds": [
+        "photograph"
+      ]
+    },
+    {
+      "id": "food",
+      "level": "foundation",
+      "q": "ジャガイモの畑を失って、今ある食料のほかに何を数え直す必要が出た？",
+      "a": "今後の収穫分を見込めなくなったので、手元の食料だけでいつまで生き延びられるかを計算し直す必要が出た。",
+      "refs": [
+        "math",
+        "overview"
+      ],
+      "sectionIds": [
+        "deadline"
+      ]
+    },
+    {
+      "id": "reply",
+      "level": "compare",
+      "q": "太陽電池とカメラは両方とも人の存在を伝える。どちらが返事だと言える？",
+      "a": "カメラのほう。ワトニーの問いに合わせて地球の人が向きを変えた。太陽電池の掃除は、地球に向けたメッセージでなくても生存の手掛かりになった。",
+      "refs": [
+        "ch6",
+        "ch11"
+      ],
+      "sectionIds": [
+        "photograph",
+        "answer"
+      ]
+    },
+    {
+      "id": "which",
+      "level": "compare",
+      "q": "なぜ火星に食料を送らず、地球に戻る船に届けるの？",
+      "a": "母船が補給を受ければ、仲間が旅を延長して火星に戻れる。ただし、本人も火星から飛び立てる場所へ移動しないと合流できない。",
+      "refs": [
+        "ch16",
+        "overview",
+        "endcross"
+      ],
+      "sectionIds": [
+        "address",
+        "catch"
+      ]
+    },
+    {
+      "id": "risk",
+      "level": "synthesis",
+      "q": "もし自分が長官なら、引き返す案に反対する理由を何と説明する？",
+      "a": "たとえば、火星へ補給を送る案なら残りの五人を危険にさらさずに済む。ただし、その五人から自分で決める機会を奪うことにも答える必要がある。",
+      "refs": [
+        "ch16"
+      ],
+      "sectionIds": [
+        "consent",
+        "address"
+      ]
+    },
+    {
+      "id": "audience",
+      "level": "synthesis",
+      "q": "ワトニーが地球に帰ってから、すべてを回想する形に変えると何が失われる？",
+      "a": "明日も彼が日誌を書けるかという不安が薄れる。また、仲間にはまだ届いていない彼の言葉を読者が先に受け取るという体験も変わる。",
+      "refs": [
+        "log",
+        "excerpt",
+        "reader"
+      ],
+      "sectionIds": [
+        "voice",
+        "departure",
+        "final"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "新版 上・下で一つの小説",
+      "question": "2014年の日本語版と、2015年の上下巻とはどうつながるか。",
+      "state": "巻別書誌・原題を照合",
+      "refs": [
+        "jp1",
+        "jp2",
+        "ndl"
+      ]
+    },
+    {
+      "label": "火星での日誌",
+      "question": "今助かることと、次の探査隊まで生き延びることはどう違うか。",
+      "state": "第1章の公開抜粋・作者の解説",
+      "refs": [
+        "excerpt",
+        "math",
+        "jp2"
+      ]
+    },
+    {
+      "label": "地球、基地、帰路の母船",
+      "question": "三つの場所にいる人は、何を、いつ知るのか。",
+      "state": "英語版ガイド・章解説",
+      "refs": [
+        "reader",
+        "ch6",
+        "ch11",
+        "ch16"
+      ]
+    },
+    {
+      "label": "合流と結末",
+      "question": "誰の働きで六人がそろい、英語の版によって何が変わるのか。",
+      "state": "終盤解説・英語版比較論文",
+      "refs": [
+        "endcross",
+        "edits"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "英語版 第1章",
+      "title": "まだ届かない伝言",
+      "state": "partial",
+      "note": "英語の公開抜粋では、想定する読み手、仲間への言葉、事故と覚醒を確認。",
+      "sectionIds": [
+        "voice",
+        "departure"
+      ],
+      "refs": [
+        "excerpt",
+        "log"
+      ]
+    },
+    {
+      "part": "第2〜5章を中心に",
+      "title": "食料の残りを時間に直す",
+      "state": "partial",
+      "note": "序盤の食料と栽培の論点を著者の説明・全体のあらすじから整理。章ごとの計算の再現ではない。",
+      "sectionIds": [
+        "deadline",
+        "optimism"
+      ],
+      "refs": [
+        "math",
+        "reader",
+        "overview"
+      ]
+    },
+    {
+      "part": "第6章",
+      "title": "地球の追悼と衛星写真",
+      "state": "partial",
+      "note": "章解説で画像の二つの手掛かりを確認。",
+      "sectionIds": [
+        "photograph"
+      ],
+      "refs": [
+        "ch6"
+      ]
+    },
+    {
+      "part": "第7〜11章",
+      "title": "探査機と地球からの返事",
+      "state": "partial",
+      "note": "全体のあらすじ、第11章解説で探査機の発見と返事のやりとりを確認。",
+      "sectionIds": [
+        "answer",
+        "optimism"
+      ],
+      "refs": [
+        "overview",
+        "ch11"
+      ]
+    },
+    {
+      "part": "第12章",
+      "title": "仲間の側から見る撤退",
+      "state": "partial",
+      "note": "章解説で指揮官の捜索と離陸を確認。",
+      "sectionIds": [
+        "departure"
+      ],
+      "refs": [
+        "ch12"
+      ]
+    },
+    {
+      "part": "第13〜16章",
+      "title": "畑の事故と、補給の送り先",
+      "state": "partial",
+      "note": "事故後の食料、打ち上げ失敗、二つの救助案を照合。",
+      "sectionIds": [
+        "deadline",
+        "address",
+        "consent"
+      ],
+      "refs": [
+        "overview",
+        "ch15",
+        "ch16"
+      ]
+    },
+    {
+      "part": "第17〜24章",
+      "title": "一人で走る距離",
+      "state": "partial",
+      "note": "再び通信が途切れてからの長距離移動を全体解説と終盤の章解説で確認。",
+      "sectionIds": [
+        "distance",
+        "catch"
+      ],
+      "refs": [
+        "overview",
+        "endcross"
+      ]
+    },
+    {
+      "part": "第25〜26章・版による末尾の違い",
+      "title": "仲間との合流と、その先",
+      "state": "partial",
+      "note": "終盤の場面は章解説、英語商業版の締めくくりは本文比較論文で確認。邦訳の最終文は未照合。",
+      "sectionIds": [
+        "catch",
+        "final",
+        "editions"
+      ],
+      "refs": [
+        "endcross",
+        "edits"
+      ]
+    }
+  ],
+  "gaps": [
+    "早川書房の新版は上巻 ISBN 9784150120436、下巻 ISBN 9784150120443。各巻の正確な章境界、日本語訳の表記や旧版との細かな変更は未照合。人物名は英語資料からの表記を含みます。",
+    "英語版の本文を直接読んだのは第1章公開部分と、論文に引用された箇所です。中盤以降の筋や章番号は英語の読書資料によります。映画の映像や台詞を原作の出来事の根拠にはしていません。",
+    "資料をもとに小説の仕掛けを読むためのガイドです。作中の設備や農作業が現実の火星でも通用するかは検証していません。"
+  ],
+  "seo": {
+    "title": "小説『火星の人』のあらすじと結末｜アンディ・ウィアー・新版上下",
+    "description": "映画『オデッセイ』の原作小説『火星の人』を新版上下で解説。食料は次の探査まで足りない。地球はどんな手掛かりで生存を知ったのか。あらすじと結末は開いて読めます。",
+    "primaryKeyword": "火星の人 小説",
+    "intro": "火星に一人、置き去りにされたワトニー。次の探査隊が来るのは4年後で、食料はとても足りない。そのころ地球では、彼の追悼式が開かれていた。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads 月間検索数、JP・日本語、2025-12〜2026-11。月別系列のない語は0表記だが、実際に検索がないとは判断しない。",
+    "suggestSource": "Google検索候補。5つの種語で10リクエスト成功。空白・中黒・英字の大小を除いた一致の出現数。",
+    "competitionNote": "広告競合指数は自然検索の順位や競合の強さとは異なる。映画を探す語や原作が曖昧な語の需要は合算しない。",
+    "angle": "掃除で砂が消えた太陽電池と、紙を向いたカメラ。誰が何を見て相手の存在を確かめたかを軸に、日誌の意味、救助の決定権、英語版の結末と日本語分冊を区別して読む。",
+    "serp": [
+      {
+        "url": "https://www.hayakawa-online.co.jp/shop/g/g0000012043/",
+        "note": "日本語版の発端と映画化を確認。ここでは原作小説で火星と地球の視点が交替する仕組みをたどる。"
+      },
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I026949059",
+        "note": "2014年刊の二分冊という書誌情報を、英語版の改稿と切り分ける。"
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/books/234102/the-martian-by-andy-weir/readers-guide/",
+        "note": "版元が問いにした日誌と人物の動機を、掃除の跡とカメラの合図から読み比べる。"
+      }
+    ],
+    "keywords": [
+      {
+        "keyword": "火星の人 小説",
+        "normalized": "火星 の 人 小説",
+        "monthlySearches": 390,
+        "adsCompetitionIndex": 33,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "映画や宇宙ニュースではなく、アンディ・ウィアーの小説を読み解くページ。"
+      },
+      {
+        "keyword": "火星の人",
+        "normalized": "火星 の 人",
+        "monthlySearches": 4400,
+        "adsCompetitionIndex": 9,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "書名。映像化や別意図も含むため、数値を小説だけの需要とはしない。"
+      },
+      {
+        "keyword": "火星の人 あらすじ",
+        "normalized": "火星 の 人 あらすじ",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "最初に状況を示し、先を知りたい人だけが全体の流れを開ける。"
+      },
+      {
+        "keyword": "火星の人 ネタバレ",
+        "normalized": "火星 の 人 ネタバレ",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "母船と合流するまでの展開とその意味を開示内に限定。"
+      },
+      {
+        "keyword": "火星の人 新版 違い",
+        "normalized": "火星 の 人 新版 違い",
+        "monthlySearches": 90,
+        "adsCompetitionIndex": 8,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "日本語の分冊と英語版の改稿を分け、訳文の細かな差は未確認とする。"
+      },
+      {
+        "keyword": "アンディ ウィアー 火星の人",
+        "normalized": "アンディ ウィアー 火星 の 人",
+        "monthlySearches": 170,
+        "adsCompetitionIndex": 10,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "著者と作品を特定し、日誌を採用した作者の意図を参照できる。"
+      },
+      {
+        "keyword": "火星の人 新版",
+        "normalized": "火星 の 人 新版",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 24,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "上下巻の版と原題、刊行年の照合。"
+      },
+      {
+        "keyword": "マーク ワトニー",
+        "normalized": "マーク ワトニー",
+        "monthlySearches": 140,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "主人公の役割と心情。映画の俳優情報には広げない。"
+      },
+      {
+        "keyword": "火星の人 ジャガイモ",
+        "normalized": "火星 の 人 ジャガイモ",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "残りの食料を時間に置き換える物語上の意味を示す。"
+      },
+      {
+        "keyword": "火星の人 感想",
+        "normalized": "火星 の 人 感想",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "空白のある日誌をどう読んだか、自分で考える手掛かり。"
+      },
+      {
+        "keyword": "火星の人 原題",
+        "normalized": "火星 の 人 原題",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "support",
+        "reason": "国立国会図書館の原題 The Martian による作品同定。"
+      },
+      {
+        "keyword": "火星の人 本",
+        "normalized": "火星 の 人 本",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 26,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "書籍を探す意図を小説と同じページにまとめる。"
+      },
+      {
+        "keyword": "the martian 小説",
+        "normalized": "the martian 小説",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 6,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "原題で調べる読者を同じ作品へ案内する。"
+      },
+      {
+        "keyword": "火星の人 オデッセイ",
+        "normalized": "火星 の 人 オデッセイ",
+        "monthlySearches": 210,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "映画化された原作の同定に限る。"
+      },
+      {
+        "keyword": "オデッセイ 原作",
+        "normalized": "オデッセイ 原作",
+        "monthlySearches": 260,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "同名・類似題の映画を含み、どの作品を探すのか特定できない。"
+      },
+      {
+        "keyword": "火星の人 映画",
+        "normalized": "火星 の 人 映画",
+        "monthlySearches": 1000,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "rejected",
+        "reason": "配信や映画そのものを探す意図を小説の検索数に含めない。"
+      },
+      {
+        "keyword": "火星の人 映画 違い",
+        "normalized": "火星 の 人 映画 違い",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "映画全体との比較は行っていない。"
+      },
+      {
+        "keyword": "火星の人 読書感想文",
+        "normalized": "火星 の 人 読書 感想 文",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "提出用の感想文の代筆を目的としない。"
+      },
+      {
+        "keyword": "火星の人 結末",
+        "normalized": "火星 の 人 結末",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "英語商業版を中心に、自主出版版との違いを解説。 月別系列は未取得。"
+      },
+      {
+        "keyword": "火星の人 解説",
+        "normalized": "火星 の 人 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "中心にある二つの期限、記録形式と人物を平易に示す。 月別系列は未取得。"
+      },
+      {
+        "keyword": "火星の人 登場人物",
+        "normalized": "火星 の 人 登場 人物",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "火星、地球、母船の各人を役割で引ける。 月別系列は未取得。"
+      },
+      {
+        "keyword": "火星の人 考察",
+        "normalized": "火星 の 人 考察",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "指揮官の判断を当時の情報と照らして読む。 月別系列は未取得。"
+      },
+      {
+        "keyword": "火星の人 パスファインダー",
+        "normalized": "火星 の 人 パス ファインダー",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "探査機で初めて返事が来たことの意味を読む。 月別系列は未取得。"
+      },
+      {
+        "keyword": "火星の人 上",
+        "normalized": "火星 の 人 上",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "新版の上巻だけを独立した作品としない。 月別系列は未取得。"
+      },
+      {
+        "keyword": "火星の人 下",
+        "normalized": "火星 の 人 下",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "完結までを同じ作品内にまとめる。 月別系列は未取得。"
+      },
+      {
+        "keyword": "火星の人 要約",
+        "normalized": "火星 の 人 要約",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "未読者向けの短いまとめを優先。 月別系列は未取得。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "火星の人 小説",
+        "intent": "二つの星で何が対になっているかをつかむ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "火星の人 登場人物",
+        "intent": "火星、地球、母船それぞれで動く人を知る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "map",
+        "keyword": "火星の人 人物相関図",
+        "intent": "発見する役と、迎えに行く役の違いを図で見る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "火星の人 考察",
+        "intent": "日誌の語りと周囲の行動を照合",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "火星の人 感想",
+        "intent": "自分なら誰の判断を支持するか考える",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "火星の人 新版",
+        "intent": "上下巻を一作とする理由と読み方",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "火星の人 上下巻",
+        "intent": "英語版の章と論点、邦訳未確認の区別",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "火星の人 原題",
+        "intent": "原題 The Martian と原書の公開箇所の照合",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "火星の人 あらすじ",
+        "intent": "火星の第6日から最後の合流まで",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "火星の人 新版 違い",
+        "intent": "自主出版版と商業版の結末差、邦訳の分冊の区別",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "アンディ ウィアー 火星の人",
+        "intent": "版元資料・作者証言とこの解釈の境界をたどる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-voice",
+        "keyword": "火星の人 日誌",
+        "intent": "読者は何年後に来るだろう",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-departure",
+        "keyword": "火星の人 ルイス",
+        "intent": "助けに戻る隊長は、なぜ最初に飛び立ったか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-deadline",
+        "keyword": "火星の人 ジャガイモ",
+        "intent": "食べてしまえば、今日の一食。植えれば？",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-optimism",
+        "keyword": "マーク ワトニー",
+        "intent": "へこたれない性格だけが彼を助けたのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-photograph",
+        "keyword": "火星の人 衛星写真",
+        "intent": "火星の写真に、肝心の人は写っていない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-answer",
+        "keyword": "火星の人 パスファインダー",
+        "intent": "声よりも先に、レンズがうなずく",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-distance",
+        "keyword": "火星の人 砂嵐",
+        "intent": "見えているからこそ、もどかしい",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-address",
+        "keyword": "火星の人 補給",
+        "intent": "食料の送り先を、一人から五人へ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-consent",
+        "keyword": "火星の人 救助",
+        "intent": "誰が、五人の危険を引き受けていいのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-catch",
+        "keyword": "火星の人 ネタバレ",
+        "intent": "迎えに来るのに、なぜ3200キロも走るのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-final",
+        "keyword": "火星の人 結末",
+        "intent": "最初は仲間の弁護、最後は人間の弁護",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-editions",
+        "keyword": "火星の人 新版 違い",
+        "intent": "上下巻に分かれたのは日本、結末が変わったのは英語版",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-mark",
+        "keyword": "マーク ワトニー",
+        "intent": "火星に取り残された植物学者",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-lewis",
+        "keyword": "火星の人 ルイス隊長",
+        "intent": "捜す人、撤退を決める人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-mindy",
+        "keyword": "火星の人 ミンディ・パーク",
+        "intent": "地球で火星の生活を見抜く",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-rich",
+        "keyword": "火星の人 リッチ・パーネル",
+        "intent": "物資の送り先を変える",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-teddy",
+        "keyword": "火星の人 テディ・サンダース",
+        "intent": "帰れる五人の安全も負う",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-mitch",
+        "keyword": "火星の人 ミッチ・ヘンダーソン",
+        "intent": "当事者に情報を渡す",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-beck",
+        "keyword": "火星の人 ベック",
+        "intent": "最後の距離を埋める",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-voice",
+        "keyword": "火星の人 小説",
+        "intent": "返事のない日誌",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-signal",
+        "keyword": "火星の人 通信",
+        "intent": "地球が見たもの、火星で見えたもの",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-meeting",
+        "keyword": "火星の人 ジャガイモ",
+        "intent": "食料を増やすか、迎えを早めるか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-ending",
+        "keyword": "火星の人 新版 違い",
+        "intent": "どこで話を終えるか",
+        "evidence": "demand_checked"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1471 @@
+{
+  "slug": "makino-reading-arendt-origins",
+  "title": "精読 アレント「全体主義の起源」",
+  "author": "牧野雅彦",
+  "isbn": "9784062586078",
+  "edition": "講談社選書メチエ 604・2015年",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "牧野の著書の構成と読み方を、講談社の紹介・目次と、牧野が本書を説明した研究会の記録から整理。具体例はアレントの論文冒頭、邦訳の公開箇所、研究報告と史料解説で補った。牧野の各章本文は未照合。",
+  "question": "なぜ独裁を論じる本の、最初の山場がフランスの冤罪事件なのか。",
+  "thesis": "ユダヤ系の将校が一人、不当に裁かれた。別の時代には、裁かれるときにようやく、個人として何をしたかが問われる人々がいた。二つを並べると、裁判が間違うことと、そもそも個人の言い分を取り上げる場がないことの差が見えてくる。牧野の読み順を手がかりにした、このガイド独自の対比だ。",
+  "thesisRefs": [
+    "publisher",
+    "affair",
+    "rights-study"
+  ],
+  "sources": [
+    {
+      "id": "publisher",
+      "title": "精読 アレント『全体主義の起源』",
+      "publisher": "講談社",
+      "url": "https://www.kodansha.co.jp/book/products/0000195566",
+      "type": "対象書の公式紹介・目次・書誌",
+      "checked": "2026-12-16",
+      "evidenceClass": "出版社の一次情報",
+      "accessNote": "紙版のISBN、英語初版を重んじる理由、序章から結までの項目を確認。紹介文を著者の本文とみなさない。"
+    },
+    {
+      "id": "catalogue",
+      "title": "精読アレント『全体主義の起源』｜講談社選書メチエ 604",
+      "publisher": "国立国会図書館サーチ",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I026619251",
+      "type": "対象書の書誌",
+      "checked": "2026-12-16",
+      "evidenceClass": "所蔵書誌",
+      "accessNote": "著者・出版年月・ISBNを照合。紹介と目次の提供元はJPROで、講談社と別の内容証拠には数えない。"
+    },
+    {
+      "id": "discussion",
+      "title": "第十二回民主主義研究会・2023年4月24日",
+      "publisher": "古賀敬太・民主主義研究会",
+      "url": "https://www.keitakoga.com/%E6%B0%91%E4%B8%BB%E4%B8%BB%E7%BE%A9%E7%A0%94%E7%A9%B6%E4%BC%9A/",
+      "type": "著者参加の合評会記録",
+      "checked": "2026-12-16",
+      "evidenceClass": "研究会による発言要旨",
+      "accessNote": "冒頭に牧野が本書を紹介した記録があり、国民国家の崩壊と大衆の登場が挙げられる。合評の主対象は別の2022年の著作。発言録全文でも2015年の本文でもない。"
+    },
+    {
+      "id": "jp-one",
+      "title": "全体主義の起原 1【新版】反ユダヤ主義",
+      "publisher": "みすず書房",
+      "url": "https://www.msz.co.jp/book/detail/08625/",
+      "type": "読解対象の邦訳・第1巻",
+      "checked": "2026-12-16",
+      "evidenceClass": "版元の公開部分",
+      "accessNote": "2017年の邦訳新版で第1〜4章、ドレフュス事件、ヤスパースの序文の配置を照合。牧野の本の刊行後に出た版。"
+    },
+    {
+      "id": "jp-two",
+      "title": "全体主義の起原 2【新版】帝国主義",
+      "publisher": "みすず書房",
+      "url": "https://www.msz.co.jp/book/detail/08626/",
+      "type": "読解対象の邦訳・第2巻",
+      "checked": "2026-12-16",
+      "evidenceClass": "版元の公開部分",
+      "accessNote": "国籍と法的地位を扱う紹介中の抜粋と、第5〜9章の目次を照合。第9章全文の確認ではない。"
+    },
+    {
+      "id": "jp-three",
+      "title": "全体主義の起原 3【新版】全体主義",
+      "publisher": "みすず書房",
+      "url": "https://www.msz.co.jp/book/detail/08627/",
+      "type": "読解対象の邦訳・第3巻",
+      "checked": "2026-12-16",
+      "evidenceClass": "版元の公開部分",
+      "accessNote": "大衆、運動、支配を分ける目次と、終章・エピローグの記載を確認。英語初版と同一視しない。"
+    },
+    {
+      "id": "affair",
+      "title": "Alfred Dreyfus and the “Dreyfus Affair”",
+      "publisher": "米国ホロコースト記念博物館",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/alfred-dreyfus-and-the-dreyfus-affair",
+      "type": "事件の経過",
+      "checked": "2026-12-16",
+      "evidenceClass": "歴史資料館の解説",
+      "accessNote": "事件の概要、世論の分裂、再審、特赦、無実の確定を確認。牧野の主張ではなく、事実関係の出所。"
+    },
+    {
+      "id": "rights-study",
+      "title": "萩原一馬「アーレントからの法理的人権論の可能性」",
+      "publisher": "『哲学の探求』53号・J-STAGE",
+      "url": "https://www.jstage.jst.go.jp/article/wakateforum/2026/53/2026_159/_html/-char/ja",
+      "type": "研究報告・第1節、注5",
+      "checked": "2026-12-16",
+      "evidenceClass": "アレントの人権論の研究",
+      "accessNote": "第2部第9章に関する無国籍者の分析と、犯罪を問われることで処遇が変わる逆説を確認。著者独自の連邦論を牧野の結論にしない。"
+    },
+    {
+      "id": "sep",
+      "title": "Hannah Arendt｜The Origins of Totalitarianism",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/arendt/index.html",
+      "type": "研究事典の全体主義の節",
+      "checked": "2026-12-16",
+      "evidenceClass": "研究上の解釈",
+      "accessNote": "三部の役割、単線的因果の否定、生活基盤を奪われた大衆、イデオロギーと自発性について確認。"
+    },
+    {
+      "id": "essay",
+      "title": "Hannah Arendt, Ideology and Terror: A Novel Form of Government",
+      "publisher": "The Review of Politics・Cambridge University Press",
+      "url": "https://www.cambridge.org/core/journals/review-of-politics/article/abs/ideology-and-terror-a-novel-form-of-government/9C6C3EF42FE312EB8FF01171F97C8D0E",
+      "type": "1953年7月号・論文冒頭",
+      "checked": "2026-12-16",
+      "evidenceClass": "アレント自身の文章",
+      "accessNote": "公開された冒頭で階級と大衆、政党と運動の対比を照合。雑誌論文全体や後年の章との逐語的な比較はしていない。"
+    },
+    {
+      "id": "expanded",
+      "title": "The Origins of Totalitarianism, Expanded Edition",
+      "publisher": "Library of America",
+      "url": "https://www.loa.org/books/the-origins-of-totalitarianism-expanded-edition/",
+      "type": "英語拡張版の紹介・目次",
+      "checked": "2026-12-16",
+      "evidenceClass": "原著の刊行元資料",
+      "accessNote": "三部の概要、初版の結語の主題、後の版から落ちた二篇が付録に入ることを確認。1951年版の現物ではない。"
+    },
+    {
+      "id": "wild",
+      "title": "Thomas Wild が語る『全体主義の起源』と現実の衝撃",
+      "publisher": "Library of America",
+      "url": "https://www.loa.org/news-and-views/the-shock-of-reality-thomas-wild-on-hannah-arendts-towering-analysis-of-totalitarianism/",
+      "type": "2025年7月・英語拡張版の共同編集者への取材",
+      "checked": "2026-12-16",
+      "evidenceClass": "編集者の解説",
+      "accessNote": "亡命、パリでの難民との接点、支配が奪う自発性と後の著作の関係についての説明を確認。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "order",
+      "heading": "第３部から読めば、もっと早いのでは？",
+      "stance": "牧野の方法",
+      "body": "講談社の紹介によると、哲学者ヤスパースには全体主義そのものを扱う第３部を先に読むという提案があった。確かに、どんな支配なのかを知るには近道だ。牧野が選んだのは逆の道。初版の第１部で立てた問いが、第２部の終わりでどう姿を変え、第３部に届くかを読む。別々の歴史の話に見える冒頭の二部にこそ、後から読み飛ばしにくい仕事がある。",
+      "refs": [
+        "publisher",
+        "jp-one"
+      ]
+    },
+    {
+      "id": "exile",
+      "heading": "著者が二人いるように見えたら",
+      "stance": "書名と来歴",
+      "body": "1951年に三部構成の本を書いたのがハンナ・アレント。彼女はドイツを逃れ、パリで旅券も国の保護もない難民たちに出会い、のちに米国へ渡った。2015年にその本の読み方を書いたのが牧野雅彦だ。図書館で探すとき、みすず書房のアレントの邦訳には「起原」、牧野の解説には「起源」とあるのも手がかりになる。",
+      "refs": [
+        "catalogue",
+        "wild",
+        "jp-one"
+      ]
+    },
+    {
+      "id": "dreyfus",
+      "heading": "1899年に自由に、1906年に無実に",
+      "stance": "牧野第２章の背景",
+      "body": "フランスのユダヤ系将校ドレフュスは、1894年に反逆罪で誤って有罪とされた。やがて証拠の問題を追及する側と、軍の権威を守ろうとする側がぶつかり、反ユダヤ主義がその対立をあおった。再審でも有罪。1899年に大統領の特赦で帰れたが、無実が公に認められたのは1906年だ。「国が許す」のと「国が間違いを認める」のは、本人にとって同じだろうか。",
+      "refs": [
+        "publisher",
+        "affair"
+      ]
+    },
+    {
+      "id": "empire",
+      "heading": "なぜ帝国主義の話が人権で終わるのか",
+      "stance": "牧野第３章と原著の背景",
+      "body": "帝国が領土を広げても、支配下の人すべてを本国の国民と同じ資格で迎えるとは限らない。支配が届く範囲と、権利を保障する範囲がずれる。牧野の第３章は、アフリカでの植民地獲得競争と人種主義、大陸での民族を軸にした運動を経て、人権を扱う。これまで誰にでもあるとされた権利が、実際には国民という資格に頼っていたとしたら、国の保護をなくした人はどうなるだろう。",
+      "refs": [
+        "publisher",
+        "jp-two",
+        "rights-study"
+      ]
+    },
+    {
+      "id": "rights",
+      "heading": "罪を問われると、言い分が意味を持つ？",
+      "stance": "アレントの逆説",
+      "body": "二度の世界大戦の間のヨーロッパで、国籍を失い、どこにも保護されない人々がいた。アレントの議論には奇妙な逆転がある。何もしていないときは、どの集団に属すると見なされたかで扱いが決まる。ところが罪を問われると、その人自身が何をしたのかが法的な問題になる。裁かれる場がある方が、かえって一個人として扱われる。これは当時の排除の深さを測る逆説であり、今日の無国籍者の境遇を一律に述べるものではない。",
+      "refs": [
+        "rights-study",
+        "jp-two"
+      ]
+    },
+    {
+      "id": "masses",
+      "heading": "人が集まっているのに孤立している",
+      "stance": "牧野第４章と原著の背景",
+      "body": "大きな集会のなかに、近所のことを日頃から相談し合う仲間と来た人がいる。一方で、会場を出たら、誰ともその日の話を突き合わせられない人もいる。二人の違いは、周りにいる人の数ではない。アレントが問題にした「大衆」を考えるための作例だ。牧野が本書を説明した研究会の記録でも、国民国家の崩壊と並んで大衆の登場が挙がる。",
+      "refs": [
+        "discussion",
+        "publisher",
+        "sep"
+      ]
+    },
+    {
+      "id": "movement",
+      "heading": "誘われたときの安心と、後から消える自由",
+      "stance": "運動と体制の対比",
+      "body": "何が起きても一つの筋で説明してくれる。仲間もできる。ここまでは、人が運動に引かれる理由だ。では、目の前の事実がその筋と食い違ったらどうか。説明を改める代わりに、食い違いを指摘した人が自由に話したり行動したりできないようにする。アレントが捉えようとしたのは、人の判断も予期しない振る舞いも封じる支配だ。政党が一つだけという説明では、この差が見えにくい。",
+      "refs": [
+        "essay",
+        "sep",
+        "expanded"
+      ]
+    },
+    {
+      "id": "causation",
+      "heading": "この順に読んでも、歴史がこうなるとは限らない",
+      "stance": "読みの限界",
+      "body": "フランスの冤罪事件で、裁判をやり直そうとした人たちを思い出そう。世論の中には反ユダヤ主義も、それに抵抗する声もあった。後で何が起きたかを知っていると、前の時代に破局の兆しだけを探しがちだ。ここで有効なのは「どれがたった一つの原因か」ではなく、「別々にも起こりうる変化が、どんな組み合わせで支配を可能にしたか」という問いだ。",
+      "refs": [
+        "affair",
+        "sep"
+      ]
+    },
+    {
+      "id": "endings",
+      "heading": "最終ページを開く前に、版を確かめる",
+      "stance": "牧野第５章の工夫",
+      "body": "1951年の英語初版は、戦後の人権をめぐる考察を含む結語で終わった。1953年にはアレントの論文「イデオロギーとテロル」が発表され、後の版にはこの主題の章が入る。牧野は初版の結語と後の議論を別々に扱う。誰が権利を保障するのかを問う終わり方と、どんな仕組みで人を支配するのかを問う終わり方。どちらを先に見るかで、第２部の人権の議論の重みも変わって見える。",
+      "refs": [
+        "publisher",
+        "expanded",
+        "essay"
+      ]
+    },
+    {
+      "id": "later",
+      "heading": "指導者がいなくなれば、支配は終わるのか",
+      "stance": "牧野第６章と結への問い",
+      "body": "牧野の第６章には、スターリン死後のロシアと帝国主義の問題が置かれている。一人の指導者の死は日付を示せる。人々が自分の判断で動き、隣人と違う意見を交わせるようになったかは、日付一つでは答えられない。こうして後の著作に進むと、二人以上の人が新しいことを始められる条件は何か、という問いも浮かぶ。これは章題を手がかりにした読者への問いで、牧野の結論の代筆ではない。",
+      "refs": [
+        "publisher",
+        "wild"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "order",
+      "sectionId": "order",
+      "claim": "牧野の入口は、アレントの英語初版を第１部から追うこと。",
+      "locator": "講談社の内容紹介のうち、ヤスパースの提案と、英語版を読む方針を述べた箇所。前後の問いをつなぐのは本ガイドの読み方。",
+      "refs": [
+        "publisher",
+        "jp-one"
+      ]
+    },
+    {
+      "id": "exile",
+      "sectionId": "exile",
+      "claim": "ここで紹介する一冊の著者は牧野。アレントの三部作とは別の本。",
+      "locator": "国会図書館の著者・書名、みすず書房の邦題と著者、英語拡張版の共同編集者が初刊年と亡命について語る箇所。",
+      "refs": [
+        "catalogue",
+        "wild",
+        "jp-one"
+      ]
+    },
+    {
+      "id": "dreyfus",
+      "sectionId": "dreyfus",
+      "claim": "ドレフュスは特赦で釈放された時点では、まだ有罪判断を覆せていなかった。",
+      "locator": "講談社目次の第２章末。米国ホロコースト記念博物館の事件解説、Case Reopened と Exoneration で両年を区別。",
+      "refs": [
+        "publisher",
+        "affair"
+      ]
+    },
+    {
+      "id": "empire",
+      "sectionId": "empire",
+      "claim": "帝国主義の部の末尾に、国家の保護と人権のずれが現れる。",
+      "locator": "牧野第３章の項目、邦訳第２巻第９章の目次と公開抜粋、萩原論文第１節。二つの範囲を重ねる見方は本ガイドの整理。",
+      "refs": [
+        "publisher",
+        "jp-two",
+        "rights-study"
+      ]
+    },
+    {
+      "id": "rights",
+      "sectionId": "rights",
+      "claim": "無権利とは、自由や財産を一つずつ奪われるより前に、本人の行為や意見が意味を持つ場をなくすことでもある。",
+      "locator": "萩原論文の第１節と注５、特に原著第２部で犯罪を問われた場合と比べる箇所。牧野が同じ例を挙げたかは未確認。",
+      "refs": [
+        "rights-study",
+        "jp-two"
+      ]
+    },
+    {
+      "id": "masses",
+      "sectionId": "masses",
+      "claim": "生活を支える集団から離れた人々が、運動の呼びかけに応じる条件を考える。",
+      "locator": "第十二回民主主義研究会の冒頭、牧野第４章の目次、スタンフォード哲学事典の全体主義の節。集会の二人は架空。",
+      "refs": [
+        "discussion",
+        "publisher",
+        "sep"
+      ]
+    },
+    {
+      "id": "movement",
+      "sectionId": "movement",
+      "claim": "人を引きつける大衆運動と、人間の自発性まで奪おうとする支配は、分けて考えられる。",
+      "locator": "1953年論文の公開冒頭では政党と運動を区別。運動の解釈と自発性は研究事典と英語拡張版紹介を参照。「食い違い」は本ガイドの作例。",
+      "refs": [
+        "essay",
+        "sep",
+        "expanded"
+      ]
+    },
+    {
+      "id": "causation",
+      "sectionId": "causation",
+      "claim": "アレントが複数の歴史的条件を検討したことは、必然的な一本道を描いたこととは違う。",
+      "locator": "スタンフォード哲学事典の全体主義の節で扱う歴史の必然性への留保。対立する政治勢力の存在は歴史資料館の記録。",
+      "refs": [
+        "affair",
+        "sep"
+      ]
+    },
+    {
+      "id": "endings",
+      "sectionId": "endings",
+      "claim": "第５章では、初版の結語を後の終章と分けて読む。",
+      "locator": "講談社の紹介と第５章の二項目、英語拡張版の付録紹介、1953年の論文書誌。読み返す効果は本ガイドの解釈。",
+      "refs": [
+        "publisher",
+        "expanded",
+        "essay"
+      ]
+    },
+    {
+      "id": "later",
+      "sectionId": "later",
+      "claim": "対象書はアレントの三部の読解で終わらず、戦後と後の著作を扱う。",
+      "locator": "講談社が示す第６章と結の配置。『人間の条件』への見通しは拡張版共同編集者の解説を参照。",
+      "refs": [
+        "publisher",
+        "wild"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "voices",
+      "title": "誰の、どの本か",
+      "summary": "読む本と、そこに登場する本を分ける。",
+      "sectionIds": [
+        "order",
+        "exile"
+      ],
+      "refs": [
+        "publisher",
+        "catalogue"
+      ]
+    },
+    {
+      "id": "standing",
+      "title": "誰が訴えを取り上げるか",
+      "summary": "誤った判決が出た場合と、本人の言葉が法に届かない場合。",
+      "sectionIds": [
+        "dreyfus",
+        "empire",
+        "rights"
+      ],
+      "refs": [
+        "affair",
+        "rights-study"
+      ]
+    },
+    {
+      "id": "crowd",
+      "title": "誰と事実を確かめられるか",
+      "summary": "人を集める運動と、誰も異論を出せなくなる支配を分ける。",
+      "sectionIds": [
+        "masses",
+        "movement",
+        "causation"
+      ],
+      "refs": [
+        "discussion",
+        "sep"
+      ]
+    },
+    {
+      "id": "last",
+      "title": "どこを結びとするか",
+      "summary": "初版の人権の問いと、後に浮かび上がる支配の問題を読み分ける。",
+      "sectionIds": [
+        "endings",
+        "later"
+      ],
+      "refs": [
+        "publisher",
+        "expanded"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "antisemitism",
+      "name": "反ユダヤ主義",
+      "label": "偏見が政治を動かす",
+      "explanation": "ユダヤ人への敵意が、国家のあり方をめぐる政治的な対立にも使われる。",
+      "example": "証拠の吟味よりも、軍の名誉と被告の出自が争点になる。",
+      "refs": [
+        "jp-one",
+        "affair"
+      ],
+      "sectionIds": [
+        "dreyfus"
+      ]
+    },
+    {
+      "id": "nation",
+      "name": "国民国家",
+      "label": "国民という資格",
+      "explanation": "国民が政治を担い、国家がその権利を保障する仕組み。保障の外に置かれる人から見ると、国籍の重さがわかる。",
+      "example": "本国と、その植民地で同じ権利が認められていたかを比べる。",
+      "refs": [
+        "publisher",
+        "rights-study"
+      ],
+      "sectionIds": [
+        "empire"
+      ]
+    },
+    {
+      "id": "stateless",
+      "name": "無国籍",
+      "label": "守る国を失う",
+      "explanation": "国籍をどの国にも認められないこと。ここで扱うのは、さらに生活の基盤と政府の保護も失った歴史的な人々。",
+      "example": "外国で暮らすことと、どの国も保護してくれないことを分ける。",
+      "refs": [
+        "jp-two",
+        "rights-study"
+      ],
+      "sectionIds": [
+        "exile",
+        "rights"
+      ]
+    },
+    {
+      "id": "standing",
+      "name": "権利を持つ権利",
+      "label": "言い分が届く場所",
+      "explanation": "自分の意見や行為が意味を持ち、他の人と同じように判断される共同体に属せること。",
+      "example": "食事を恵まれる場合と、なぜ自分だけ配給を外されたのかを問い直せる場合。",
+      "refs": [
+        "rights-study"
+      ],
+      "sectionIds": [
+        "rights"
+      ]
+    },
+    {
+      "id": "mass",
+      "name": "大衆",
+      "label": "孤立したままの大勢",
+      "explanation": "政治的なつながりや暮らしのよりどころを失った人たち。ここでは単に人数の多い集団のことではない。",
+      "example": "集会のあとで主催者の説明を確かめ合える相手がいない。",
+      "refs": [
+        "sep",
+        "discussion"
+      ],
+      "sectionIds": [
+        "masses"
+      ]
+    },
+    {
+      "id": "mobilization",
+      "name": "全体主義運動",
+      "label": "一つの説明に引き寄せる",
+      "explanation": "人々を動員し続ける運動。政党の数だけでは測れない。",
+      "example": "同じ答えを信じることが、仲間として残る条件になる。",
+      "refs": [
+        "essay",
+        "expanded"
+      ],
+      "sectionIds": [
+        "movement"
+      ]
+    },
+    {
+      "id": "ideology",
+      "name": "イデオロギー",
+      "label": "結論を疑えない理屈",
+      "explanation": "ここでは、あらゆる出来事を一つの前提から説明し切れるとする考え方。",
+      "example": "予想が外れたとき、予想を直すのでなく、観察した人の方が間違っていると決めつける。",
+      "refs": [
+        "sep"
+      ],
+      "sectionIds": [
+        "movement",
+        "endings"
+      ]
+    },
+    {
+      "id": "domination",
+      "name": "全体的支配",
+      "label": "自分から動く余地を奪う",
+      "explanation": "命令に従わせるだけでなく、一人ひとりが予想外のことを始める可能性まで消そうとする。",
+      "example": "反対意見を口にする機会だけでなく、仲間と相談して別の案を出す機会も奪われる。",
+      "refs": [
+        "sep",
+        "wild"
+      ],
+      "sectionIds": [
+        "movement",
+        "later"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "antisemitism",
+      "to": "nation",
+      "label": "誰を対等な一員とみなすかを揺さぶる",
+      "refs": [
+        "publisher",
+        "affair"
+      ]
+    },
+    {
+      "from": "nation",
+      "to": "stateless",
+      "label": "その保護と国籍を失う問題が",
+      "refs": [
+        "jp-two",
+        "rights-study"
+      ]
+    },
+    {
+      "from": "stateless",
+      "to": "standing",
+      "label": "この境遇から問われる",
+      "refs": [
+        "rights-study"
+      ]
+    },
+    {
+      "from": "nation",
+      "to": "standing",
+      "label": "帰属を失うと見えてくる",
+      "refs": [
+        "rights-study"
+      ]
+    },
+    {
+      "from": "mass",
+      "to": "mobilization",
+      "label": "孤立した人の居場所になりうるのが",
+      "refs": [
+        "sep",
+        "expanded"
+      ]
+    },
+    {
+      "from": "ideology",
+      "to": "mobilization",
+      "label": "世界を単純な筋で説明して支える",
+      "refs": [
+        "sep"
+      ]
+    },
+    {
+      "from": "mobilization",
+      "to": "domination",
+      "label": "人を集める段階と区別する",
+      "refs": [
+        "jp-three",
+        "essay"
+      ]
+    },
+    {
+      "from": "domination",
+      "to": "standing",
+      "label": "その前提を脅かす",
+      "refs": [
+        "rights-study",
+        "sep"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "status",
+      "title": "国からの保護を失うとき",
+      "center": "nation",
+      "members": [
+        "antisemitism",
+        "stateless",
+        "standing"
+      ],
+      "note": "第１・２部。国籍のある人への差別と、国籍そのものを失うことは違う。"
+    },
+    {
+      "id": "join",
+      "title": "運動が居場所になるとき",
+      "center": "mobilization",
+      "members": [
+        "mass",
+        "ideology",
+        "domination"
+      ],
+      "note": "第３部。人が集まる理由と、集まった人が自由に動けなくなる理由を比べる。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "thread",
+      "title": "訴えが退けられることと、届かないこと",
+      "steps": [
+        {
+          "label": "第１部｜誤って裁かれる",
+          "text": "ドレフュスを有罪にした判断が、公の場で争われる。",
+          "refs": [
+            "affair",
+            "jp-one"
+          ]
+        },
+        {
+          "label": "第２部｜判断の外に置かれる",
+          "text": "無国籍者が厳しい扱いに抗議しても、その人の言い分を取り上げる国がない。",
+          "refs": [
+            "jp-two",
+            "rights-study"
+          ]
+        },
+        {
+          "label": "第３部｜違う判断が許されない",
+          "text": "支配する側がすべてを説明し、別の意見を形にする余地を消そうとする。",
+          "refs": [
+            "essay",
+            "sep"
+          ]
+        }
+      ],
+      "limit": "三つの状況を並べた読解図で、同じ人の経歴でも、必ずこの順に起こる過程でもない。",
+      "refs": [
+        "publisher",
+        "sep"
+      ]
+    },
+    {
+      "id": "conclusions",
+      "title": "最後の章から、どこに戻るか",
+      "steps": [
+        {
+          "label": "初版の結び",
+          "text": "戦後の人権の行方に目を向ける。",
+          "refs": [
+            "expanded"
+          ]
+        },
+        {
+          "label": "前に戻る",
+          "text": "第２部の終わりに、権利を保障するはずの国を失った人々がいる。",
+          "refs": [
+            "jp-two",
+            "rights-study"
+          ]
+        },
+        {
+          "label": "後の終章と比べる",
+          "text": "第３部に戻ると、支配が本人の判断や行動をどう縛るのかが見えてくる。",
+          "refs": [
+            "jp-three",
+            "essay",
+            "sep"
+          ]
+        }
+      ],
+      "limit": "牧野第５章の並べ方から組み立てた読み返しの案。各版の思想が完全に入れ替わった、という主張ではない。",
+      "refs": [
+        "publisher",
+        "expanded"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "standing",
+      "title": "「裁かれない」のは、いつも幸運だろうか",
+      "context": "別の時代・別の社会で起きた二つを、「一人の行為として扱われたか」で比べる。",
+      "sides": [
+        {
+          "label": "ドレフュス",
+          "support": "有罪判断の根拠が議論になり、長い時間の後に誤りを公に訂正できた。",
+          "limit": "国民であっても、公正に扱われる保証はなかった。",
+          "refs": [
+            "affair"
+          ]
+        },
+        {
+          "label": "保護を失った無国籍者",
+          "support": "その人の行動ではなく、どこにも受け入れられないという立場が扱いを決めてしまう。",
+          "limit": "当時の分析であり、すべての時代のすべての無国籍者に当てはめられない。",
+          "refs": [
+            "rights-study",
+            "jp-two"
+          ]
+        }
+      ],
+      "synthesis": "一方には判断を取り消させる闘いがあった。もう一方では、自分について理由を問える場そのものが問題になる。",
+      "refs": [
+        "affair",
+        "rights-study"
+      ],
+      "sectionIds": [
+        "dreyfus",
+        "rights"
+      ]
+    },
+    {
+      "id": "versions",
+      "title": "第三部から読むか、英語初版の順に読むか",
+      "context": "知りたいことによって、どちらの入口が近いかが変わる。",
+      "sides": [
+        {
+          "label": "第三部を先に",
+          "support": "「全体主義と独裁はどこが違う？」という疑問には、運動と支配を扱う部分が近い。",
+          "limit": "なぜ帝国主義の巻が無国籍者の議論で終わるのかは、見えにくい。",
+          "refs": [
+            "publisher",
+            "jp-three"
+          ]
+        },
+        {
+          "label": "第一部から",
+          "support": "国籍があっても差別された人と、国の保護をなくした人を比較してから、支配の形を問える。",
+          "limit": "後の結果から途中のすべてを原因に見立てない注意がいる。",
+          "refs": [
+            "publisher",
+            "sep"
+          ]
+        }
+      ],
+      "synthesis": "牧野の順序で冒頭の二部を読み、最後に初版の結語を第２部と並べる。問いがどう形を変えたかが残る。",
+      "refs": [
+        "publisher",
+        "expanded"
+      ],
+      "sectionIds": [
+        "order",
+        "endings",
+        "causation"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "freedom",
+      "level": "foundation",
+      "q": "1899年に釈放されたのに、何がまだ終わっていなかった？",
+      "a": "特赦で刑を免れても、判断の誤りが訂正されたわけではない。無実が正式に認められるまでさらに約７年かかった。",
+      "refs": [
+        "affair"
+      ],
+      "sectionIds": [
+        "dreyfus"
+      ]
+    },
+    {
+      "id": "book",
+      "level": "foundation",
+      "q": "みすず書房の『全体主義の起原』と、ここでいう「精読」の違いは？",
+      "a": "前者はアレントの著書の邦訳。後者は、牧野雅彦が英語初版を軸に三部のつながりを読む解説書だ。",
+      "refs": [
+        "publisher",
+        "jp-one"
+      ],
+      "sectionIds": [
+        "exile",
+        "order"
+      ]
+    },
+    {
+      "id": "paradox",
+      "level": "compare",
+      "q": "弁明しても退けられる場合と、弁明できる場がない場合。後者で先に失われているものは？",
+      "a": "自分を一人の当事者として扱い、言い分や行動を受け止める場。何を要求できるか以前に、要求する人として数えられるかが違う。",
+      "refs": [
+        "rights-study",
+        "affair"
+      ],
+      "sectionIds": [
+        "dreyfus",
+        "rights"
+      ]
+    },
+    {
+      "id": "gather",
+      "level": "compare",
+      "q": "同じ人数の二つの集会で、参加者の孤立の度合いが違うかどうか。何を尋ねる？",
+      "a": "例えば、帰った後に主催者の説明を疑い、一緒に確かめられる相手がいるか。人数ではなく、集会が終わっても残る関係を調べる。",
+      "refs": [
+        "discussion",
+        "sep"
+      ],
+      "sectionIds": [
+        "masses",
+        "movement"
+      ]
+    },
+    {
+      "id": "sequence",
+      "level": "synthesis",
+      "q": "帝国主義の後に全体主義が論じられる。前者があれば後者が必ず起きると言える？",
+      "a": "言えない。国の保護のほころびは条件の一つ。人の孤立を運動がどう引き受け、支配が何を奪ったかは別に考える必要がある。",
+      "refs": [
+        "sep",
+        "publisher"
+      ],
+      "sectionIds": [
+        "empire",
+        "causation",
+        "movement"
+      ]
+    },
+    {
+      "id": "last-page",
+      "level": "synthesis",
+      "q": "最後に人権が気になったら、牧野のどの二章を行き来するとよい？",
+      "a": "初版の結語を扱う第５章と、国家の保護と人権を扱う第３章。初版の終わりが、前の議論のどこに応えようとするのかを問える。",
+      "refs": [
+        "publisher",
+        "expanded"
+      ],
+      "sectionIds": [
+        "endings",
+        "rights"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "序章・第１章",
+      "question": "アレントの本を、なぜ英語初版の順に読むのか。",
+      "state": "出版社の方針と亡命の背景",
+      "refs": [
+        "publisher",
+        "wild"
+      ]
+    },
+    {
+      "label": "第２・３章",
+      "question": "国の一員であることと、国に守られることは同じか。",
+      "state": "事件史と原著第２部の研究で補足",
+      "refs": [
+        "publisher",
+        "affair",
+        "rights-study"
+      ]
+    },
+    {
+      "label": "第４章",
+      "question": "どうして孤立と動員が同居できるのか。",
+      "state": "研究会での説明とアレントの論文冒頭",
+      "refs": [
+        "discussion",
+        "essay"
+      ]
+    },
+    {
+      "label": "第５・６章と結",
+      "question": "初版の結びに何があり、戦後に問いはどう続くか。",
+      "state": "版の違いと章の配置まで",
+      "refs": [
+        "publisher",
+        "expanded"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "序章",
+      "title": "アレントと主著の読み方",
+      "sectionIds": [
+        "order",
+        "exile"
+      ],
+      "note": "出版社の解説から読解方針を確認。序章の本文は未確認。",
+      "state": "partial",
+      "refs": [
+        "publisher"
+      ]
+    },
+    {
+      "part": "第１章",
+      "title": "主著を書く以前のアレント",
+      "sectionIds": [
+        "exile"
+      ],
+      "note": "経歴と亡命について別資料で補った。牧野の伝記解釈は未確認。",
+      "state": "partial",
+      "refs": [
+        "publisher",
+        "wild"
+      ]
+    },
+    {
+      "part": "第２章",
+      "title": "ユダヤ人と国民国家",
+      "sectionIds": [
+        "dreyfus"
+      ],
+      "note": "原著第１部に対応。事件の経緯を中心に扱い、ユダヤ人の社会的地位の推移は追っていない。",
+      "state": "partial",
+      "refs": [
+        "publisher",
+        "jp-one",
+        "affair"
+      ]
+    },
+    {
+      "part": "第３章",
+      "title": "帝国主義と国民国家体制の崩壊",
+      "sectionIds": [
+        "empire",
+        "rights"
+      ],
+      "note": "原著第２部に対応。人権・無国籍の議論を中心に、植民地支配との関係を整理した。",
+      "state": "partial",
+      "refs": [
+        "publisher",
+        "jp-two",
+        "rights-study"
+      ]
+    },
+    {
+      "part": "第４章",
+      "title": "全体主義の成立",
+      "sectionIds": [
+        "masses",
+        "movement",
+        "causation"
+      ],
+      "note": "原著第３部に対応。大衆、運動、支配の区別を解説。個々の体制の比較は未確認。",
+      "state": "partial",
+      "refs": [
+        "publisher",
+        "discussion",
+        "jp-three"
+      ]
+    },
+    {
+      "part": "第５章",
+      "title": "イデオロギーとテロル",
+      "sectionIds": [
+        "endings"
+      ],
+      "note": "初版の結語と後の章が別に扱われる点を確認した。各版の全異同は未照合。",
+      "state": "partial",
+      "refs": [
+        "publisher",
+        "expanded",
+        "essay"
+      ]
+    },
+    {
+      "part": "第６章",
+      "title": "戦後世界と全体主義",
+      "sectionIds": [
+        "later"
+      ],
+      "note": "スターリン死後などの項目を確認。牧野の具体的な時期区分や評価は未確認。",
+      "state": "missing",
+      "refs": [
+        "publisher"
+      ]
+    },
+    {
+      "part": "結",
+      "title": "主著の後のアレント",
+      "sectionIds": [
+        "later"
+      ],
+      "note": "後の著作への接続は他の研究者の見方。牧野自身の結論は未確認。",
+      "state": "missing",
+      "refs": [
+        "publisher",
+        "wild"
+      ]
+    }
+  ],
+  "gaps": [
+    "牧野の2015年刊の本文は未照合。版元が示す方針・章構成と、著者が研究会で説明したと記録される要点を分けた。章題は読みやすく短縮した。",
+    "ドレフュスと無国籍者の対比は本ガイドの構成。牧野がこの二例を並べて解説したとは確認していない。",
+    "ドイツ語版と英語版の全異同、初版結語の全訳、牧野の戦後史に対する判断は扱っていない。2017年刊の邦訳新版は比較用で、牧野が参照した版と同じとはしていない。"
+  ],
+  "seo": {
+    "title": "牧野雅彦『精読 アレント「全体主義の起源」』の要約｜冤罪事件と無国籍者",
+    "description": "全体主義を論じる本に、なぜフランスの冤罪事件が出てくるのか。牧野雅彦がアレントの英語初版を読む順に、ドレフュス事件、無国籍者、大衆の孤立を結び、初版と改訂版の結びの違いを解説。",
+    "primaryKeyword": "精読 アレント 全体主義の起源",
+    "intro": "ドレフュスが自由になった日と、無実を認められた日は、約７年離れている。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads 月間検索数、JP・日本語、2025年12月〜2026年11月。空白違いを含む28候補から正規化後27件。",
+    "suggestSource": "Google 検索候補（日本・日本語、５種語、10件成功）。空白と書名の括弧を除き一致する候補の出現数。",
+    "competitionNote": "競合指数は広告の指標。自然検索の順位ではない。月次系列が未取得の候補は数値欄で0だが、検索がないという意味ではない。",
+    "keywords": [
+      {
+        "keyword": "精読 アレント 全体主義の起源",
+        "normalized": "精読 アレント 全体 主義 の 起源",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 21,
+        "suggestHits": 1,
+        "role": "primary",
+        "reason": "牧野の解説書を特定できる書名。引用符と空白の違いは一つにまとめる。"
+      },
+      {
+        "keyword": "アレント 全体主義の起源",
+        "normalized": "アレント 全体 主義 の 起源",
+        "monthlySearches": 90,
+        "adsCompetitionIndex": 10,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "原著と解説書の関係を整理する。"
+      },
+      {
+        "keyword": "全体主義の起源",
+        "normalized": "全体 主義 の 起源",
+        "monthlySearches": 720,
+        "adsCompetitionIndex": 23,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "原著そのものへの検索も多いため書名を分ける。"
+      },
+      {
+        "keyword": "全体主義の起原",
+        "normalized": "全体 主義 の 起 原",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 31,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "みすず書房の原著邦訳の表記を案内する。"
+      },
+      {
+        "keyword": "ハンナ アーレント 全体主義の起源",
+        "normalized": "ハンナ アーレント 全体 主義 の 起源",
+        "monthlySearches": 170,
+        "adsCompetitionIndex": 25,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "原著者名と本の関係を明確にする。"
+      },
+      {
+        "keyword": "牧野雅彦",
+        "normalized": "牧野 雅彦",
+        "monthlySearches": 140,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "牧野の著書の一冊とわかるようにする。"
+      },
+      {
+        "keyword": "アレント 全体主義",
+        "normalized": "アレント 全体 主義",
+        "monthlySearches": 50,
+        "adsCompetitionIndex": 2,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "全体主義と一党独裁の区別を扱う。"
+      },
+      {
+        "keyword": "全体主義の起源 要約",
+        "normalized": "全体 主義 の 起源 要約",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 2,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "三部を貫く問いに絞った入口。"
+      },
+      {
+        "keyword": "全体主義の起源 わかりやすく",
+        "normalized": "全体 主義 の 起源 わかり やすく",
+        "monthlySearches": 50,
+        "adsCompetitionIndex": 2,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "具体的な対比を先に置いて専門語を説明する。"
+      },
+      {
+        "keyword": "全体主義の起源 解説",
+        "normalized": "全体 主義 の 起源 解説",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "解説者の方針そのものを知りたい人へ。"
+      },
+      {
+        "keyword": "アーレント 全体主義の起原",
+        "normalized": "アーレント 全体 主義 の 起 原",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 39,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "原著邦訳との違いを照合する。"
+      },
+      {
+        "keyword": "ドレフュス事件",
+        "normalized": "ドレフュス 事件",
+        "monthlySearches": 3600,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "事件単独を総覧する記事ではない。"
+      },
+      {
+        "keyword": "全体主義とは",
+        "normalized": "全体 主義 と は",
+        "monthlySearches": 4400,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "一般用語の定義ではなく牧野の読み方が主題。"
+      },
+      {
+        "keyword": "アレント 人間の条件",
+        "normalized": "アレント 人間 の 条件",
+        "monthlySearches": 720,
+        "adsCompetitionIndex": 18,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "同じ著者の別著作。"
+      },
+      {
+        "keyword": "牧野雅彦 全体主義の起源",
+        "normalized": "牧野 雅彦 全体 主義 の 起源",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "著者名のある別表記。 月次系列なし。需要ゼロとは扱わない。"
+      },
+      {
+        "keyword": "牧野雅彦 アレント",
+        "normalized": "牧野 雅彦 アレント",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "著者と読解対象の関係を示す。 月次系列なし。需要ゼロとは扱わない。"
+      },
+      {
+        "keyword": "全体主義の起原 要約",
+        "normalized": "全体 主義 の 起 原 要約",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "原著邦訳全体を要約したページではない。 月次系列なし。需要ゼロとは扱わない。"
+      },
+      {
+        "keyword": "アーレント 反ユダヤ主義",
+        "normalized": "アーレント 反 ユダヤ 主義",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "第１部の裁判の話に対応。 月次系列なし。需要ゼロとは扱わない。"
+      },
+      {
+        "keyword": "アーレント 帝国主義",
+        "normalized": "アーレント 帝国 主義",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "第２部の問いに対応。 月次系列なし。需要ゼロとは扱わない。"
+      },
+      {
+        "keyword": "権利を持つ権利",
+        "normalized": "権利 を 持つ 権利",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "官庁や裁判所に言い分を届ける条件を考える。 月次系列なし。需要ゼロとは扱わない。"
+      },
+      {
+        "keyword": "アーレント 無国籍者",
+        "normalized": "アーレント 無 国籍 者",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "第２部の具体例。 月次系列なし。需要ゼロとは扱わない。"
+      },
+      {
+        "keyword": "イデオロギーとテロル",
+        "normalized": "イデオロギー と テロル",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "初版結語を後の終章と比較する。 月次系列なし。需要ゼロとは扱わない。"
+      },
+      {
+        "keyword": "アーレント 全体主義 3部",
+        "normalized": "アーレント 全体 主義 3 部",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "原著の第３部の位置。 月次系列なし。需要ゼロとは扱わない。"
+      },
+      {
+        "keyword": "精読 アレント",
+        "normalized": "精読 アレント",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "同じ著者による別の精読本もある。 月次系列なし。需要ゼロとは扱わない。"
+      },
+      {
+        "keyword": "全体主義の起源 アレント 牧野雅彦",
+        "normalized": "全体 主義 の 起源 アレント 牧野 雅彦",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "主語と著者を取り違えない。 月次系列なし。需要ゼロとは扱わない。"
+      },
+      {
+        "keyword": "全体主義の起源 読み方",
+        "normalized": "全体 主義 の 起源 読み方",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "初版を読む順序を扱う。 月次系列なし。需要ゼロとは扱わない。"
+      },
+      {
+        "keyword": "全体主義の起源 あらすじ",
+        "normalized": "全体 主義 の 起源 あらすじ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "物語の筋を追う本ではない。 月次系列なし。需要ゼロとは扱わない。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "全体主義の起源 わかりやすく",
+        "intent": "一人の行為をどう扱うかから三部をたどる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "アレント 全体主義",
+        "intent": "用語を日常の言葉に直す",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "精読 アレント 全体主義の起源",
+        "intent": "国民国家の問題と大衆の問題を整理する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "全体主義の起源 解説",
+        "intent": "英語初版を読む順序を理解する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "精読 アレント 理解確認",
+        "intent": "説明を例に当てはめる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "精読 アレント 全体主義の起源",
+        "intent": "牧野の本と原著の範囲を分ける",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "精読 アレント 全体主義の起源",
+        "intent": "各章と三部との対応を調べる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "精読 アレント 全体主義の起源",
+        "intent": "書誌・研究会記録と補助資料の区別を知る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "全体主義の起源 わかりやすく",
+        "intent": "二つの事件や読む順の違いを比べる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "全体主義の起源 解説",
+        "intent": "主張の出所を確認する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-order",
+        "keyword": "精読 アレント 全体主義の起源",
+        "intent": "第３部から読めば、もっと早いのでは？",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-exile",
+        "keyword": "全体主義の起原",
+        "intent": "著者が二人いるように見えたら",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-dreyfus",
+        "keyword": "全体主義の起源 ドレフュス事件",
+        "intent": "1899年に自由に、1906年に無実に",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-empire",
+        "keyword": "アーレント 帝国主義",
+        "intent": "なぜ帝国主義の話が人権で終わるのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-rights",
+        "keyword": "アーレント 無国籍者",
+        "intent": "罪を問われると、言い分が意味を持つ？",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-masses",
+        "keyword": "アレント 大衆",
+        "intent": "人が集まっているのに孤立している",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-movement",
+        "keyword": "アレント 全体主義",
+        "intent": "誘われたときの安心と、後から消える自由",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-causation",
+        "keyword": "全体主義の起源 解説",
+        "intent": "この順に読んでも、歴史がこうなるとは限らない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-endings",
+        "keyword": "イデオロギーとテロル",
+        "intent": "最終ページを開く前に、版を確かめる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-later",
+        "keyword": "全体主義の起源 戦後",
+        "intent": "指導者がいなくなれば、支配は終わるのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-antisemitism",
+        "keyword": "アーレント 反ユダヤ主義",
+        "intent": "偏見が政治を動かす",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-nation",
+        "keyword": "アレント 国民国家",
+        "intent": "国民という資格",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-stateless",
+        "keyword": "アーレント 無国籍者",
+        "intent": "守る国を失う",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-standing",
+        "keyword": "権利を持つ権利",
+        "intent": "言い分が届く場所",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-mass",
+        "keyword": "アレント 大衆",
+        "intent": "孤立したままの大勢",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-mobilization",
+        "keyword": "アレント 全体主義",
+        "intent": "一つの説明に引き寄せる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-ideology",
+        "keyword": "イデオロギーとテロル",
+        "intent": "結論を疑えない理屈",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-domination",
+        "keyword": "全体主義の起源 わかりやすく",
+        "intent": "自分から動く余地を奪う",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-voices",
+        "keyword": "精読 アレント 全体主義の起源",
+        "intent": "読む本と、そこに登場する本を分ける。",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-standing",
+        "keyword": "全体主義の起源 わかりやすく",
+        "intent": "誤った判決が出た場合と、本人の言葉が法に届かない場合。",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-crowd",
+        "keyword": "アレント 全体主義",
+        "intent": "人を集める運動と、誰も異論を出せなくなる支配を分ける。",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-last",
+        "keyword": "イデオロギーとテロル",
+        "intent": "初版の人権の問いと、後に浮かび上がる支配の問題を読み分ける。",
+        "evidence": "editorial_candidate"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.kodansha.co.jp/book/products/0000195566",
+        "note": "対象書の公式紹介・目次・書誌"
+      },
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I026619251",
+        "note": "対象書の書誌"
+      },
+      {
+        "url": "https://www.keitakoga.com/%E6%B0%91%E4%B8%BB%E4%B8%BB%E7%BE%A9%E7%A0%94%E7%A9%B6%E4%BC%9A/",
+        "note": "著者参加の合評会記録"
+      },
+      {
+        "url": "https://www.msz.co.jp/book/detail/08625/",
+        "note": "読解対象の邦訳・第1巻"
+      }
+    ],
+    "angle": "誤って有罪になった人と、罪に問われて初めて言い分を聞かれる人を対比し、牧野が三部を順に読む意義を示す。"
+  }
+}

@@ -1,0 +1,1748 @@
+{
+  "slug": "chiang-stories-of-your-life",
+  "title": "あなたの人生の物語",
+  "author": "テッド・チャン",
+  "isbn": "9784150114589",
+  "edition": "浅倉久志・公手成幸・嶋田洋一・古沢嘉通訳／ハヤカワ文庫SF（2003年刊）",
+  "kind": "fiction",
+  "timelineMode": "collection",
+  "status": "published",
+  "scope": "邦題と配列は早川書房の巻末解説で確認。表題作は英語本文を引用した研究、著者への取材と批評から読み解きます。「ゼロで割る」と「人類科学の進化」は英語の掲載文も参照。ほかの五篇は設定と争点を中心に紹介し、邦訳全編や刷ごとの異同は未照合です。",
+  "question": "娘が結末を知っているのに、母はなぜ同じお話を読み聞かせるのか。",
+  "thesis": "言葉は知らなかったことを教えてくれる。では、聞く側がすでに知っていたら？　表題作で母が娘に読んでやるお話から、二人の時間そのものを作るという、もう一つの働きが見えてくる。隣の一篇では、人形を動かすのもまた言葉だ。",
+  "thesisRefs": [
+    "club",
+    "time",
+    "letters",
+    "order"
+  ],
+  "sources": [
+    {
+      "id": "jp",
+      "title": "あなたの人生の物語（ハヤカワ文庫SF）",
+      "publisher": "早川書房",
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0000011458/",
+      "type": "対象版の書誌",
+      "evidenceClass": "日本語版元",
+      "accessNote": "ISBN、刊行日、著者と四人の訳者、全八篇と表題作の設定を確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "order",
+      "title": "山岸真「天才テッド・チャンとは何者なのか？」『あなたの人生の物語』巻末解説",
+      "publisher": "Hayakawa Books & Magazines",
+      "url": "https://www.hayakawabooks.com/n/n01355e427def",
+      "type": "収録順と各篇の背景",
+      "evidenceClass": "版元が公開した邦訳書の解説",
+      "accessNote": "英題と邦題、初出、超人的な知性を描く二篇の視点の違い、名前と数学、科学的方法と宗教という読み方を確認。小説の本文とは区別した。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "print",
+      "title": "あなたの人生の物語（CiNii Research書誌、20刷）",
+      "publisher": "国立国会図書館サーチ",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000136-I1970586434795964189",
+      "type": "刷の違い",
+      "evidenceClass": "図書館の書誌",
+      "accessNote": "同じISBNで2017年5月の活字の大きな版の記録もある。掲載ページが同じとは限らないため、以下の参照位置には篇名を用いた。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "author",
+      "title": "Rani Graffによるテッド・チャンへのインタビュー",
+      "publisher": "Fantastic Metropolis",
+      "url": "https://fantasticmetropolis.com/i/chiang/",
+      "type": "作者の発言",
+      "evidenceClass": "インタビュー本文",
+      "accessNote": "表題作を悲劇とみる質問への返答、「七十二文字」の発想、神の存在に疑いのない世界を書く狙いを参照。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "time",
+      "title": "David Lucking, Enacting Chronology: Language and Time in Chiang’s “Story of Your Life” and Villeneuve’s Arrival",
+      "publisher": "サレント大学／Lingue e Linguaggi 21",
+      "url": "https://ese-journals.unisalento.it/index.php/linguelinguaggi/article/download/16906/15035",
+      "type": "小説と映画の比較研究",
+      "evidenceClass": "大学刊行の論文・英語原文の部分引用",
+      "accessNote": "pp.130–132で家族の時間順、結末を置く位置、映画との違い、pp.136–137で表記と物理の対応、pp.141–142で発話が行為になるという議論を確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "light",
+      "title": "Gregory Brophy・Shawn Malley, “There is no Time”: Parsing the Future Perfect",
+      "publisher": "Literature/Film Quarterly／ソールズベリー大学",
+      "url": "https://lfq.salisbury.edu/_issues/51_1/there_is_no_time_parsing_the_future_perfect_in_ted_chiang_the_story_of_your_life.html",
+      "type": "言葉・光と時間の分析",
+      "evidenceClass": "学術誌論文・部分引用",
+      "accessNote": "図1前後の光の屈折、二人称と時制、十三歳の娘と買い物に向かう車内についての分析を参照。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "end",
+      "title": "Bran Nicol, Humanities Fiction: Translation and ‘Transplanetarity’",
+      "publisher": "American, British and Canadian Studies 32",
+      "url": "https://reference-global.com/download/article/10.2478/abcsj-2019-0008.pdf",
+      "type": "表題作の結末",
+      "evidenceClass": "学術誌論文・部分引用",
+      "accessNote": "pp.115–116の原文末尾の引用と解釈。答える前の位置に戻る構成を他の論考と照合。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "club",
+      "title": "WIRED Book Club：母と娘、知っている物語を読み直すこと",
+      "publisher": "WIRED",
+      "url": "https://www.wired.com/2017/02/wired-book-club-story-of-your-life/",
+      "type": "場面の読解",
+      "evidenceClass": "英語原作の読書会記事",
+      "accessNote": "クマの物語を繰り返す場面と、同じ言葉が二度響く場面を挙げた議論。読書会参加者の解釈は著者談ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "film",
+      "title": "Shepherding Arrival to the Screen",
+      "publisher": "Creative Screenwriting",
+      "url": "https://www.creativescreenwriting.com/cswcms/arrival/",
+      "type": "脚色について",
+      "evidenceClass": "脚本家エリック・ハイセラーへの取材",
+      "accessNote": "原作からの変更点を聞く終盤で、ルイーズが選ぶ場面を強めた意図と、決定論についての留保を確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "review",
+      "title": "「あなたの人生の物語」書評　言語と思考があやなすＳＦ",
+      "publisher": "朝日新聞／好書好日",
+      "url": "https://book.asahi.com/article/11583566",
+      "type": "日本語での批評",
+      "evidenceClass": "書評本文",
+      "accessNote": "映画化の対象、表題作の語りと文字の解読、「バビロンの塔」「七十二文字」「地獄とは神の不在なり」の視点を参照。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "west",
+      "title": "Michelle West, Musing on Books: Stories of Your Life and Others",
+      "publisher": "The Magazine of Fantasy & Science Fiction",
+      "url": "https://fandsf.com/2002/msw0212.htm",
+      "type": "収録作の設定",
+      "evidenceClass": "刊行時の専門誌書評",
+      "accessNote": "本書を取り上げた段落から、塔をのぼる鉱夫、治療を受ける人物、末尾のドキュメンタリー形式などを確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "math",
+      "title": "Ted Chiang, Division by Zero",
+      "publisher": "Fantastic Metropolis",
+      "url": "https://fantasticmetropolis.com/i/division/",
+      "type": "「ゼロで割る」",
+      "evidenceClass": "著者名・初出と著作権表示を伴う英語掲載文",
+      "accessNote": "冒頭の節、数学に矛盾を見いだした後の対話と、二つの記号が等号でつながる最終節を参照。邦訳の表現は未確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "letters",
+      "title": "Greg Beatty, The Bridge Between Truth/Death and Power/Knowledge: Ted Chiang’s “Seventy-two Letters”",
+      "publisher": "Strange Horizons",
+      "url": "https://strangehorizons.com/non-fiction/articles/the-bridge-between-truthdeath-and-powerknowledge-ted-chiangs-seventy-two-letters/",
+      "type": "「七十二文字」",
+      "evidenceClass": "専門誌の作品論",
+      "accessNote": "名前の仕組み、粘土の自動人形の手、ストラットンの産業改革に対する職人の反応を扱う箇所を参照。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "science",
+      "title": "Ted Chiang, Catching crumbs from the table",
+      "publisher": "Nature 405, p.517",
+      "url": "https://www.nature.com/articles/35014679",
+      "type": "「人類科学の進化」の初出",
+      "evidenceClass": "英語初出誌の掲載文",
+      "accessNote": "2000年6月1日号の本文で、科学者の仕事の変化、子を育てる親の問題、論説の結びを確認。短篇集では改題。リンク先の全文閲覧には利用条件がある。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "all",
+      "title": "Danny Yee, Stories of Your Life and Others",
+      "publisher": "Danny Yee’s Book Reviews",
+      "url": "https://dannyreviews.com/h/Your_Life_Others.html",
+      "type": "各篇の照合",
+      "evidenceClass": "英語の書評",
+      "accessNote": "「地獄とは神の不在なり」で妻との再会を望む人物の動機と、ほかの各篇の設定を確認。結末の解釈を著者に帰さない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "looks",
+      "title": "Should We Do More to Fight Lookism?",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/culture/open-questions/should-we-do-more-to-fight-lookism",
+      "type": "「顔の美醜について」",
+      "evidenceClass": "批評・英語本文の部分引用",
+      "accessNote": "顔の特徴と美醜の区別、大学での義務化の提案、加工された映像をめぐる賛否についての箇所を参照。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "sections": [
+    {
+      "id": "voice",
+      "heading": "過去を語るときは研究者、未来を語るときは母",
+      "stance": "表題作の構成",
+      "body": "ルイーズが地球を訪れた異星人と向き合うとき、こちらは彼女から調査の経緯を聞く読者だ。ところが、娘と車で買い物に行く場面では、母がその子本人に向かって話している。しかも娘はまだ生まれていない。英語では、思い出を話し始めたはずの文に、これから起きることを示す形が入り込む。題名の「あなた」が誰かをつかむと、読者が未来の娘の席で聞いていたことに気づく。",
+      "refs": [
+        "time",
+        "light",
+        "review"
+      ]
+    },
+    {
+      "id": "ink",
+      "heading": "一画目は、最後の一画のためにもある",
+      "stance": "表題作の書き言葉",
+      "body": "ヘプタポッドは七本の腕をもつ異星人。話し言葉をA、文字をBと呼ぶ。BはAの音を順番に写したものではない。複数の記号の位置やつなぎ方が、文の中の関係を示す。たとえば、丸い皿に家族全員の名前を一周させて書くとしよう。最初の名前をどれほど大きく書けるかは、最後の人の分まで知っていて初めて決まる。作中の文字はさらに徹底していて、一画目を引く前に文の全体が見えていなければならない。",
+      "refs": [
+        "time",
+        "light"
+      ]
+    },
+    {
+      "id": "lightpath",
+      "heading": "プールの底のコインへ、光はどこで曲がるか",
+      "stance": "表題作を読むためのたとえ",
+      "body": "水面の上と水中の二点を結ぶ光の道を考える。空気中と水中では光の速さが違う。この例なら、道のりに少し遠回りがあっても、速く進める空気中を長めに通ったほうが早く着くことがある。物理学者ゲーリーは、光が水面で向きを変える現象を、出発点と到着点の間でかかる時間が最短になる道としても説明する。これが作中で使われるフェルマーの原理だ。先に終点を決めると、途中で曲がる位置がわかる。一画目と文字全体の関係も、それに似ている。",
+      "refs": [
+        "light",
+        "time"
+      ]
+    },
+    {
+      "id": "bears",
+      "heading": "娘はもう、クマの話の続きを知っている",
+      "stance": "表題作の読み聞かせ",
+      "body": "母に物語を読んでほしがる娘は、もうその筋を知っている。結末を教えるだけなら、本を開く必要さえない。でも、一緒に読むことそのものが娘の望みなら、母が声を出さなければ始まらない。ここは、これから口にする言葉をお互いに知っている異星人が、何のために話すのかという謎の、家庭の中での小さな実演にも見える。言葉を口にすることで初めて、二人のあいだにその出来事が生まれる。",
+      "refs": [
+        "club",
+        "time"
+      ]
+    },
+    {
+      "id": "answer",
+      "heading": "最後に置かれたのは別れではなく、返事だった",
+      "stance": "表題作の結末",
+      "body": "ルイーズは、仕事仲間のゲーリーと家庭を築き、いずれ別れる。娘は二十五歳でロッククライミングの事故で亡くなる。出来事を時間順に並べれば、その死はずっと後のことだ。だが小説の終わりで、二人はまだ子どもを持とうかと話している。すでに結末を知る母が父の問いに笑顔で応じる。この返事に迷いがないからといって、母が何も失わないわけではない。未来を知ることを、喜びか悲しみか片方だけ先に受け取る特権にはしなかったところに、この作品のつらさがある。",
+      "refs": [
+        "time",
+        "end",
+        "author"
+      ]
+    },
+    {
+      "id": "screen",
+      "heading": "映画『メッセージ』との違いは、父の名前だけではない",
+      "stance": "小説と映画",
+      "body": "原作では父はゲーリー、娘の名は明かされない。映画では父はイアン、娘はハンナと呼ばれ、別れは病によって訪れる。もっと大きな差は、異星人の目的だ。原作の彼らは理由を説明せずに去る。映画では未来の助け合いという理由が見え、ルイーズが国どうしの衝突を止めるためにも先の知識を使う。脚本家は彼女が選ぶことを強めたかったと語った。ただし、映画の未来なら自由に書き換えられる、とまでは言っていない。",
+      "refs": [
+        "time",
+        "film",
+        "review"
+      ]
+    },
+    {
+      "id": "tower",
+      "heading": "天まで届いたら、次に必要なのは鉱夫だった",
+      "stance": "第1篇・バビロンの塔",
+      "body": "地面の下を掘る仕事の人が、なぜ空へ向かうのか。ここでは、天に手が届けば、その先には掘り抜けるかもしれない硬い天井がある。神話のような光景が、鉱夫を呼んで作業を頼む現場に変わる。信じるかどうかより、まず何の職業の人を連れていけばいいかを考えてみると、この世界がどんな形をしているのかが立ち上がる。",
+      "refs": [
+        "west",
+        "order"
+      ]
+    },
+    {
+      "id": "pattern",
+      "heading": "頭がよくなりすぎると、なぜ言葉を発明したくなるか",
+      "stance": "第2篇・理解",
+      "body": "治療を受けた男の知性が飛躍的に高まる。いくつもの関係が一度に見えてしまうと、順番にしか出せない言葉はかえって不便になる。路線図を見せればひと目で済む乗り換えを、すべての駅の名前を読んで伝えるようなものだ。男は巨大な一つの記号で考えを表すことを構想する。表題作の異星人に出会う前に、この男も一文の順序にぶつかっていた。",
+      "refs": [
+        "order",
+        "time",
+        "west"
+      ]
+    },
+    {
+      "id": "zero",
+      "heading": "最後の節で、妻と夫の記号の間に等号が入る",
+      "stance": "第3篇・ゼロで割る",
+      "body": "数学者の妻は、算術が矛盾してしまう証明を作り上げる。身の回りで足し算が役に立ち続けても、もう証明を信用できない。夫にも、信じていたものが自分の手で崩れてしまう感覚がわかる。けれど彼の疑いは夫婦の関係に向いている。それまで別々に追ってきた二人の節の記号が、最後に等号で結ばれる。痛みは同じだからこそ、夫がそれを口にすれば、かえって妻を傷つけてしまう。",
+      "refs": [
+        "math",
+        "order"
+      ]
+    },
+    {
+      "id": "names",
+      "heading": "粘土の人形に器用な指をつけたら、誰が困る？",
+      "stance": "第5篇・七十二文字",
+      "body": "この別世界の英国では、文字を組み合わせた名前が粘土の人形に働きを与える。研究者ストラットンが望むのは、重い荷物を運ぶだけでなく、器用な作業もこなす人形だ。子どもを過酷な労働から解放できるかもしれない。だが人形を作る職人にしてみれば、これまで自分だけにできた仕事を奪うものを、自分の手で作れと言われている。発明の利点と、その値段を払う人が食い違う。",
+      "refs": [
+        "letters",
+        "author",
+        "order"
+      ]
+    },
+    {
+      "id": "parents",
+      "heading": "親がわかる言葉だけで、子どもを育てていいか",
+      "stance": "第6篇・人類科学の進化",
+      "body": "人間よりもはるかに高度な知性をもつ人々が、研究の最先端を担っている。人間の科学者は、新発見の代わりに、彼らの論文や道具の意味を解き明かそうとする。ここで学術誌の論説のような文章が、急に親の話になる。子どもが仲間と自由に学べば、その子の考えを親が理解できなくなる。親にわかる世界だけで育てれば、今度は子どもから学ぶ機会を奪う。人知を超えた発見を人の日常につなぐ研究が、なぜまだ必要なのかが見えてくる。",
+      "refs": [
+        "science",
+        "order"
+      ]
+    },
+    {
+      "id": "heaven",
+      "heading": "神がいるとわかっても、愛せるとは限らない",
+      "stance": "第7篇・地獄とは神の不在なり",
+      "body": "この世界の天使の訪れは、奇跡も災いも起こす。天国の存在を疑わなくていい。それでも、死んだ妻と天国で再会したい男には難問が残る。妻に会いたい一心で神を愛そうとしたとき、自分が愛しているのは神なのか、それとも妻なのか。神がいるという証拠をいくら追加しても、答えに近づきそうにない。ここでは三人を追う物語のうち、とくにこの男の動機に絞った。",
+      "refs": [
+        "author",
+        "order",
+        "all"
+      ]
+    },
+    {
+      "id": "faces",
+      "heading": "鼻の形はわかっても、美しいかはわからない",
+      "stance": "第8篇・顔の美醜について──ドキュメンタリー",
+      "body": "顔の輪郭や鼻の形を見分ける能力はそのままで、顔を美しい、醜いと感じる反応だけを止められる。その処置を全学生に義務づける案が大学で持ち上がる。採用や選挙で見た目が有利に働くのは不公平だと思っても、大学に自分の感じ方まで決めてほしくないと思う人はいるだろう。さまざまな人の声が並ぶ形式なので、どの人の話を聞いたところで自分の意見が変わったのか、後からたどれる。",
+      "refs": [
+        "looks",
+        "west",
+        "order"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "voice",
+      "sectionId": "voice",
+      "claim": "異星人と接した記憶に、まだ生まれない娘に語りかける未来の記憶が重なる。",
+      "locator": "Luckingの筋の再配列とBrophyらの車内の例。娘の席という表現はここでの読み。",
+      "refs": [
+        "time",
+        "light",
+        "review"
+      ]
+    },
+    {
+      "id": "ink",
+      "sectionId": "ink",
+      "claim": "ヘプタポッドの文字は、発する音とは別の仕組みで文を組み立てる。",
+      "locator": "Luckingの表記と筆順の分析。皿は配置を想像するための例で、小説の挿絵でも映画の文字の再現でもない。",
+      "refs": [
+        "time",
+        "light"
+      ]
+    },
+    {
+      "id": "lightpath",
+      "sectionId": "lightpath",
+      "claim": "物理の例と異星人の文字に共通するのは、途中の形が行き先を含む全体から決まること。",
+      "locator": "Brophyらの図1前後、Luckingの物理と文字の対照。コインは独自の例。平らな境界を一度通る例に限り、光に意志や予知があるとはみなさない。",
+      "refs": [
+        "light",
+        "time"
+      ]
+    },
+    {
+      "id": "bears",
+      "sectionId": "bears",
+      "claim": "話の筋を知っていることと、だれかに読んでもらうことは別の経験だ。",
+      "locator": "WIRED読書会で挙がる三匹のクマの場面と、Luckingの言語行為についての分析。娘の気持ちについては読解。",
+      "refs": [
+        "club",
+        "time"
+      ]
+    },
+    {
+      "id": "answer",
+      "sectionId": "answer",
+      "claim": "物語は娘の誕生より前の問いと返事に戻って閉じる。",
+      "locator": "Lucking pp.130–131とNicol pp.115–116の末尾の引用。幸福と喪失については、作者が純粋な悲劇ではないと答えた箇所も参照。",
+      "refs": [
+        "time",
+        "end",
+        "author"
+      ]
+    },
+    {
+      "id": "screen",
+      "sectionId": "screen",
+      "claim": "映画では、未来を知るという設定が国際的な危機を解く役割も担う。",
+      "locator": "Lucking pp.130–132の対照と、Creative Screenwritingの原作変更に関する脚本家の回答。映画の記述を小説のあらすじと分離した。",
+      "refs": [
+        "time",
+        "film",
+        "review"
+      ]
+    },
+    {
+      "id": "tower",
+      "sectionId": "tower",
+      "claim": "天を物理的な場所として扱うので、地中を掘る技術が空の上で必要になる。",
+      "locator": "Westの冒頭作の紹介と山岸の巻末解説。職業を手がかりにするのは本ガイドの提案。",
+      "refs": [
+        "west",
+        "order"
+      ]
+    },
+    {
+      "id": "pattern",
+      "sectionId": "pattern",
+      "claim": "知性を増した人間が、一つずつ順に記す言語では足りないと考える。",
+      "locator": "山岸の知覚と完全言語の解説、Luckingの「理解」に関する注。路線図の例は編集上のたとえ。",
+      "refs": [
+        "order",
+        "time",
+        "west"
+      ]
+    },
+    {
+      "id": "zero",
+      "sectionId": "zero",
+      "claim": "二人が何に確かさを失ったかは違う。最後の等号が結ぶのは、二人の痛みの形だと読める。",
+      "locator": "英語掲載文の数の矛盾を説明する箇所と最終節。数学上の出来事はあくまで架空の設定。",
+      "refs": [
+        "math",
+        "order"
+      ]
+    },
+    {
+      "id": "names",
+      "sectionId": "names",
+      "claim": "同じ器用な人形が、工場の子どもには助けに、職人には脅威になりうる。",
+      "locator": "Beattyが示す命名と自動人形の場面、作者がゴーレムの伝説に触れた回答を参照。物語後半までをこの対立だけで説明しない。",
+      "refs": [
+        "letters",
+        "author",
+        "order"
+      ]
+    },
+    {
+      "id": "parents",
+      "sectionId": "parents",
+      "claim": "知性の隔たりが親子の問題にもなるため、人間にしか気づきにくい研究の余地が残る。",
+      "locator": "Nature初出、研究の解読から家族の選択に移る後半と結び。短篇集収録時に改題。初出と邦訳の細かな違いは未照合。",
+      "refs": [
+        "science",
+        "order"
+      ]
+    },
+    {
+      "id": "heaven",
+      "sectionId": "heaven",
+      "claim": "神の存在を確かめることと、神を愛することが切り分けられる。",
+      "locator": "作者取材の宗教と三人の語りについての回答、山岸の解説、Yeeの妻をめぐる記述。問いは本ガイドによる整理。",
+      "refs": [
+        "author",
+        "order",
+        "all"
+      ]
+    },
+    {
+      "id": "faces",
+      "sectionId": "faces",
+      "claim": "顔を判別する力と美醜への反応を分けたうえで、個人の選択と社会の公平をぶつける。",
+      "locator": "The New Yorkerが紹介する神経科医の説明と大学での提案、Westによる語りの形式の紹介。採用の例は読み手に向けた問い。",
+      "refs": [
+        "looks",
+        "west",
+        "order"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "mother",
+      "title": "母が娘に語る理由",
+      "summary": "二人の声、文字の一画目、光の進む道、読み聞かせ。四つが最後の返事に集まる。",
+      "sectionIds": [
+        "voice",
+        "ink",
+        "lightpath",
+        "bears",
+        "answer",
+        "screen"
+      ],
+      "refs": [
+        "time",
+        "light",
+        "review",
+        "club"
+      ]
+    },
+    {
+      "id": "knowing",
+      "title": "わかる人と、わかってもらえない人",
+      "summary": "一人だけ突出したとき、夫婦で痛みが重なったとき、親子に差がついたとき。",
+      "sectionIds": [
+        "pattern",
+        "zero",
+        "parents"
+      ],
+      "refs": [
+        "order",
+        "time",
+        "west",
+        "math"
+      ]
+    },
+    {
+      "id": "hands",
+      "title": "この仕事には誰の手が要るのか",
+      "summary": "地上から鉱夫を呼ぶ世界と、器用な働き手を作ろうとする世界。",
+      "sectionIds": [
+        "tower",
+        "names"
+      ],
+      "refs": [
+        "west",
+        "order",
+        "letters",
+        "author"
+      ]
+    },
+    {
+      "id": "feel",
+      "title": "何を感じるかは誰が決める？",
+      "summary": "信じることと愛すること、見分けることと美しいと思うこと。",
+      "sectionIds": [
+        "heaven",
+        "faces"
+      ],
+      "refs": [
+        "author",
+        "order",
+        "all",
+        "looks"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "louise",
+      "name": "ルイーズ",
+      "label": "娘の一生を先に知る母",
+      "explanation": "地球に来た異星人との対話を任された言語学者。文字を読む練習が、時間を感じる仕方まで変えていく。",
+      "example": "研究を語るときと娘に話すときで、誰に向かって声をかけているかを比べる。",
+      "sectionIds": [
+        "voice",
+        "ink",
+        "answer"
+      ],
+      "refs": [
+        "jp",
+        "time"
+      ]
+    },
+    {
+      "id": "you",
+      "name": "娘",
+      "label": "題名の「あなた」",
+      "explanation": "母の語りの聞き手。英語の小説では名前が出ない。未来の親子のやりとりが、母の記憶として語られる。",
+      "example": "クマの話をすでに覚えていても、母に読んでほしい。",
+      "sectionIds": [
+        "voice",
+        "bears",
+        "screen"
+      ],
+      "refs": [
+        "time",
+        "club"
+      ]
+    },
+    {
+      "id": "gary",
+      "name": "ゲーリー",
+      "label": "物理学者であり、娘の父",
+      "explanation": "異星人と人間に共通の考え方を探る共同研究者。光の進む道を、終点からも考えられると説明する。",
+      "example": "家族の話に出てくる父と研究の話の同僚が、同じ人だと後でわかる。",
+      "sectionIds": [
+        "lightpath",
+        "answer",
+        "screen"
+      ],
+      "refs": [
+        "time",
+        "light"
+      ]
+    },
+    {
+      "id": "visitors",
+      "name": "ヘプタポッド",
+      "label": "話す言葉と書く言葉が別の来訪者",
+      "explanation": "七本の腕をもつ異星人。起きることを順に経験する人間と違い、時間の全体を一度にとらえる。",
+      "example": "書こうとする文の形を全体としてつかんでから、最初の線を引く。",
+      "sectionIds": [
+        "ink",
+        "lightpath",
+        "bears"
+      ],
+      "refs": [
+        "order",
+        "time"
+      ]
+    },
+    {
+      "id": "scientist",
+      "name": "「ゼロで割る」の妻",
+      "label": "自分の証明で確かさを失う",
+      "explanation": "数学者。数学を頼ってきた自分を、数学を駆使した発見が追い詰める。",
+      "example": "足し算が生活で使えるという慰めでは、証明が真偽を区別できない苦しさは消えない。",
+      "sectionIds": [
+        "zero"
+      ],
+      "refs": [
+        "math",
+        "order"
+      ]
+    },
+    {
+      "id": "husband",
+      "name": "「ゼロで割る」の夫",
+      "label": "妻の喪失感に心当たりがある",
+      "explanation": "妻の不安を取り除こうとしながら、二人の関係への確信を失っている。",
+      "example": "同じ気持ちをわかっても、わかると言えない会話。",
+      "sectionIds": [
+        "zero"
+      ],
+      "refs": [
+        "math",
+        "order"
+      ]
+    },
+    {
+      "id": "researchers",
+      "name": "人間の科学者たち",
+      "label": "最先端の成果の読解者",
+      "explanation": "「人類科学の進化」で、発見の意味を人間の言葉に直す仕事に取り組む。",
+      "example": "新しい道具を便利に使えても、どんな仕組みで動くかを別に調べる。",
+      "sectionIds": [
+        "parents"
+      ],
+      "refs": [
+        "science"
+      ]
+    },
+    {
+      "id": "advanced",
+      "name": "人間を超える知性をもつ子ら",
+      "label": "家族と仲間とで、言葉が違う",
+      "explanation": "親にわからない方法で仲間と情報を交わすことができる。",
+      "example": "仲間と同じ学びを得るほど、親の理解からは遠ざかりうる。",
+      "sectionIds": [
+        "parents"
+      ],
+      "refs": [
+        "science"
+      ]
+    },
+    {
+      "id": "family",
+      "name": "子を見守る親たち",
+      "label": "子の成長と会話の間で揺れる",
+      "explanation": "親が理解できることと、子どもに必要なことが重ならない。",
+      "example": "互いにわかり合える範囲を保とうとすると、子の学びを狭めかねない。",
+      "sectionIds": [
+        "parents"
+      ],
+      "refs": [
+        "science"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "visitors",
+      "to": "louise",
+      "label": "文字の解読を通して、違う時間感覚に触れさせる",
+      "refs": [
+        "time"
+      ]
+    },
+    {
+      "from": "gary",
+      "to": "louise",
+      "label": "光の進み方で、終わりを先に考える手がかりを渡す",
+      "refs": [
+        "light"
+      ]
+    },
+    {
+      "from": "louise",
+      "to": "you",
+      "label": "生まれる前の相手へ一生を語る",
+      "refs": [
+        "time"
+      ]
+    },
+    {
+      "from": "gary",
+      "to": "you",
+      "label": "父として母の語りに登場する",
+      "refs": [
+        "time"
+      ]
+    },
+    {
+      "from": "husband",
+      "to": "scientist",
+      "label": "痛みを共有できても、その理由を打ち明けられない",
+      "refs": [
+        "math"
+      ]
+    },
+    {
+      "from": "family",
+      "to": "advanced",
+      "label": "学ぶ環境について重大な選択を迫られる",
+      "refs": [
+        "science"
+      ]
+    },
+    {
+      "from": "researchers",
+      "to": "advanced",
+      "label": "この子らも参加できる新しい知の世界を、人間の側から調べる",
+      "refs": [
+        "science"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "story",
+      "title": "表題作｜なぜ二つの話が一つになる？",
+      "center": "louise",
+      "members": [
+        "visitors",
+        "gary",
+        "you"
+      ],
+      "note": "調査仲間のゲーリーが、母の話では娘の父になる。"
+    },
+    {
+      "id": "evolution",
+      "title": "人類科学の進化｜向こう側の言葉を知りたいのは誰？",
+      "center": "advanced",
+      "members": [
+        "family",
+        "researchers"
+      ],
+      "note": "家で起こるすれ違いと、学術誌に起こる変化を並べる。"
+    },
+    {
+      "id": "division",
+      "title": "ゼロで割る｜二人は何を失った？",
+      "center": "scientist",
+      "members": [
+        "husband"
+      ],
+      "note": "妻は数学への信頼、夫は夫婦であることへの確信。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "line",
+      "title": "先がわかっていても、なぜ言葉を交わすのか",
+      "steps": [
+        {
+          "label": "文字のルール",
+          "text": "異星人は、文全体をつかんでから最初の一画を書く。",
+          "refs": [
+            "time"
+          ]
+        },
+        {
+          "label": "時間のルール",
+          "text": "ルイーズにも、娘との暮らしが生まれる前から思い出せるようになる。",
+          "refs": [
+            "time",
+            "light"
+          ]
+        },
+        {
+          "label": "家庭の中の実験",
+          "text": "子どもは結末を知っている物語でも読んでもらいたがる。母の声で聞く時間がほしいから、と考えてみる。",
+          "refs": [
+            "club"
+          ]
+        },
+        {
+          "label": "最後の返事",
+          "text": "母が子どもを持つことに同意する言葉も、先を言い当てる予告ではない。娘と過ごすはずの時間を始める行為そのものだ。",
+          "refs": [
+            "end",
+            "time"
+          ]
+        }
+      ],
+      "limit": "物語における文字と人生の類似を読んだもの。現実の外国語の習得で未来が見えるという主張ではない。",
+      "refs": [
+        "time",
+        "light",
+        "club",
+        "end"
+      ]
+    },
+    {
+      "id": "parent",
+      "title": "一冊の中で、二組の親子はどうすれ違うか",
+      "steps": [
+        {
+          "label": "表題作",
+          "text": "母はわが子の一生を知るが、これから起きることを伝えて娘と対策を立てるわけではない。",
+          "refs": [
+            "time"
+          ]
+        },
+        {
+          "label": "人類科学の進化",
+          "text": "子のほうが親にわからない方法で学べる。学びを支える親ほど、子の考えを理解しづらくなる。",
+          "refs": [
+            "science"
+          ]
+        },
+        {
+          "label": "二組の間に残る問い",
+          "text": "子どもと過ごす時間の価値は、親がどれだけ多くをわかっているかで決まるだろうか。",
+          "refs": [
+            "club",
+            "science"
+          ]
+        }
+      ],
+      "limit": "二組を対にしたのは本ガイドの読み方。二つの世界はつながった筋書きではない。",
+      "refs": [
+        "time",
+        "science",
+        "club"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "camera",
+      "title": "小説と映画で、いつ過去と未来を見分けるか",
+      "context": "映画『メッセージ』は全八篇のうち、表題作を映像化した。",
+      "sides": [
+        {
+          "label": "小説の時制",
+          "support": "娘に話す思い出の文に、先の出来事を示す未来の表現が交ざる。",
+          "limit": "英語本文についての指摘で、邦訳の語尾がどう工夫されたかは別問題。",
+          "refs": [
+            "time",
+            "light"
+          ]
+        },
+        {
+          "label": "映画の編集",
+          "support": "娘の映像を最初は回想として受け取りやすく、後でその時間の向きに気づく。",
+          "limit": "映画を見た誰もが同じ場面で気づくわけではない。",
+          "refs": [
+            "time",
+            "film"
+          ]
+        }
+      ],
+      "synthesis": "親子の時間を組み直す体験は似ていても、文章で違和感を残す手がかりと、映像で思い込ませる手がかりは異なる。",
+      "refs": [
+        "time",
+        "light",
+        "film"
+      ],
+      "sectionIds": [
+        "voice",
+        "screen"
+      ]
+    },
+    {
+      "id": "division",
+      "title": "知性が高くなったら、人と話しやすくなる？",
+      "context": "知性の差が広がる出来事を、二つの短篇が反対側から見せる。",
+      "sides": [
+        {
+          "label": "「理解」の男",
+          "support": "関係を一度に把握できるようになると、一語ずつ書くのでは考えに追いつかない。",
+          "limit": "一人の頭の中で便利な言葉が、ほかの人にもわかるとは限らない。",
+          "refs": [
+            "order",
+            "time"
+          ]
+        },
+        {
+          "label": "「人類科学の進化」の科学者",
+          "support": "研究の最前線を追えなくなった人間が、ほかの知性の成果を読み解く。",
+          "limit": "読める形に直しただけで、同じ方法で考えられるようになるのではない。",
+          "refs": [
+            "science"
+          ]
+        }
+      ],
+      "synthesis": "発見を速くすることと、それを分かち合えるようにすることは別の仕事だ。",
+      "refs": [
+        "order",
+        "time",
+        "science"
+      ],
+      "sectionIds": [
+        "pattern",
+        "parents"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "you",
+      "level": "foundation",
+      "q": "題名の「あなた」は誰？ 母が話す時点でどこにいる？",
+      "a": "ルイーズとゲーリーの娘。母が語るいま、娘はまだ生まれていない。母の思い出に、これから起きる経験が織り込まれる。",
+      "sectionIds": [
+        "voice",
+        "answer"
+      ],
+      "refs": [
+        "time",
+        "end"
+      ]
+    },
+    {
+      "id": "script",
+      "level": "foundation",
+      "q": "ヘプタポッドBの一画目を、思いつきで書き始められないのは？",
+      "a": "書き言葉は音の順番を写したものではなく、空間上の組み合わせで関係を示す。文全体を収める形を先に把握する必要がある。",
+      "sectionIds": [
+        "ink"
+      ],
+      "refs": [
+        "time"
+      ]
+    },
+    {
+      "id": "coin",
+      "level": "compare",
+      "q": "水面を通る光と、一画目を引く異星人には、何が共通する？",
+      "a": "水面のどこで光が曲がるかは到着点を含めた経路で、一画目の形は書き終えた文全体との関係で考えられる。光が未来を読んでいるのではない。",
+      "sectionIds": [
+        "lightpath",
+        "ink"
+      ],
+      "refs": [
+        "time",
+        "light"
+      ]
+    },
+    {
+      "id": "identity",
+      "level": "compare",
+      "q": "娘の名前をハンナと答えた人は、どちらの作品を思い出している？",
+      "a": "映画のほう。小説では娘の名前は明かされない。父も小説のゲーリーに対して映画ではイアンになる。",
+      "sectionIds": [
+        "screen",
+        "voice"
+      ],
+      "refs": [
+        "time"
+      ]
+    },
+    {
+      "id": "reread",
+      "level": "synthesis",
+      "q": "明日必ず会う予定の人に、今日わざわざ「また明日」と言うのはなぜ？",
+      "a": "予定を教えるほかに、次に会うことを互いに確かめて今日の別れを結ぶ働きがある、と考えられる。すでに知る話を読み聞かせる母と同じく、言葉そのものが行為になる例だ。これは本ガイドのたとえで、作中のせりふではない。",
+      "sectionIds": [
+        "bears",
+        "answer"
+      ],
+      "refs": [
+        "club",
+        "time"
+      ]
+    },
+    {
+      "id": "parent",
+      "level": "synthesis",
+      "q": "人間より賢い存在がいるのに、人間の研究にはどんな意味がある？",
+      "a": "人間の親と子どもの間にできた隔たりを埋めたい、という願いに、より賢い側が気づくとは限らない。必要な問いを誰が立てるかは、答えを出す能力だけでは決まらない。",
+      "sectionIds": [
+        "parents",
+        "pattern"
+      ],
+      "refs": [
+        "science",
+        "order"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "tower",
+      "when": "1　バビロンの塔",
+      "event": "鉱夫たちが、空に届く塔をのぼっていく。",
+      "meaning": "まず、なぜ天の上で地面の下と同じ仕事が要るのかを考えてみる。",
+      "refs": [
+        "west",
+        "order"
+      ]
+    },
+    {
+      "id": "pattern",
+      "when": "2　理解",
+      "event": "脳の損傷を治療された男の知性が急激に伸びる。",
+      "meaning": "速く考える力を得た結果、言葉の遅さが目立ち始める。",
+      "refs": [
+        "west",
+        "order",
+        "time"
+      ]
+    },
+    {
+      "id": "zero",
+      "when": "3　ゼロで割る",
+      "event": "数学者が算術の矛盾を導き、夫も自分が信じたものについて考え直す。",
+      "meaning": "何が同じで、何が違うのか。最後の等号が二人の関係を映す。",
+      "refs": [
+        "math",
+        "order"
+      ]
+    },
+    {
+      "id": "story",
+      "when": "4　あなたの人生の物語",
+      "event": "異星人の言語を調べた母が、まだ生まれない娘に語りかける。",
+      "meaning": "母が何を知っていたかがわかると、父への返事の意味が変わる。",
+      "refs": [
+        "time",
+        "light",
+        "end",
+        "order"
+      ]
+    },
+    {
+      "id": "names",
+      "when": "5　七十二文字",
+      "event": "人形に名前を与えて働かせる英国で、器用な手の開発が進む。",
+      "meaning": "解放されるはずの人と、仕事を奪われる人は同じだろうか。",
+      "refs": [
+        "letters",
+        "order",
+        "author"
+      ]
+    },
+    {
+      "id": "parents",
+      "when": "6　人類科学（ヒューマン・サイエンス）の進化",
+      "event": "知性の違う人々の発見を解読することが、人間の科学者の仕事になる。",
+      "meaning": "科学者の研究課題を、親の暮らしから考え直す。",
+      "refs": [
+        "science",
+        "order"
+      ]
+    },
+    {
+      "id": "heaven",
+      "when": "7　地獄とは神の不在なり",
+      "event": "天使が姿を見せる世界で、妻との再会を望む男が神を愛そうとする。",
+      "meaning": "存在は明白でも、気持ちの向きまで望みどおりにはできない。",
+      "refs": [
+        "all",
+        "author",
+        "order"
+      ]
+    },
+    {
+      "id": "faces",
+      "when": "8　顔の美醜について──ドキュメンタリー",
+      "event": "顔の美醜を感じなくする処置が、ある大学の議題になる。",
+      "meaning": "公平のために、どこまで感じ方に立ち入っていいか。",
+      "refs": [
+        "looks",
+        "west",
+        "order"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1篇",
+      "title": "バビロンの塔",
+      "state": "partial",
+      "note": "鉱夫と天井。英語書評・邦訳書の解説を参照。終幕の細部は未照合。",
+      "sectionIds": [
+        "tower"
+      ],
+      "refs": [
+        "west",
+        "order"
+      ]
+    },
+    {
+      "part": "第2篇",
+      "title": "理解",
+      "state": "partial",
+      "note": "治療、知覚の変化と言語の構想。後半の対決は対象外。",
+      "sectionIds": [
+        "pattern"
+      ],
+      "refs": [
+        "west",
+        "order",
+        "time"
+      ]
+    },
+    {
+      "part": "第3篇",
+      "title": "ゼロで割る",
+      "state": "partial",
+      "note": "英語掲載文の冒頭・対話・最終節。邦訳の節の表記は未照合。",
+      "sectionIds": [
+        "zero"
+      ],
+      "refs": [
+        "math",
+        "order"
+      ]
+    },
+    {
+      "part": "第4篇",
+      "title": "あなたの人生の物語",
+      "state": "partial",
+      "note": "英語本文の引用と比較研究、作者への取材から組み立てた案内。映画の設定は分離。",
+      "sectionIds": [
+        "voice",
+        "ink",
+        "lightpath",
+        "bears",
+        "answer",
+        "screen"
+      ],
+      "refs": [
+        "time",
+        "light",
+        "end",
+        "order"
+      ]
+    },
+    {
+      "part": "第5篇",
+      "title": "七十二文字",
+      "state": "partial",
+      "note": "命名と労働の問題を中心に扱う。後半の生殖をめぐる理論は詳述しない。",
+      "sectionIds": [
+        "names"
+      ],
+      "refs": [
+        "letters",
+        "order",
+        "author"
+      ]
+    },
+    {
+      "part": "第6篇",
+      "title": "人類科学（ヒューマン・サイエンス）の進化",
+      "state": "partial",
+      "note": "英語初出誌と巻末解説。改題後の収録本文・邦訳との差は未照合。",
+      "sectionIds": [
+        "parents"
+      ],
+      "refs": [
+        "science",
+        "order"
+      ]
+    },
+    {
+      "part": "第7篇",
+      "title": "地獄とは神の不在なり",
+      "state": "partial",
+      "note": "神の実在が確かな設定と一人の動機に限定。他の二人の生涯と結末は未照合。",
+      "sectionIds": [
+        "heaven"
+      ],
+      "refs": [
+        "all",
+        "author",
+        "order"
+      ]
+    },
+    {
+      "part": "第8篇",
+      "title": "顔の美醜について──ドキュメンタリー",
+      "state": "partial",
+      "note": "大学の提案、処置の対象、複数の証言を並べる形式。全証言や結末までは未照合。",
+      "sectionIds": [
+        "faces"
+      ],
+      "refs": [
+        "looks",
+        "west",
+        "order"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "第1〜3篇｜塔・知性・証明",
+      "question": "知る力が増えると、前より確かに信じられるようになる？",
+      "state": "邦題・収録順、英語掲載文と批評",
+      "refs": [
+        "order",
+        "west",
+        "math"
+      ]
+    },
+    {
+      "label": "第4篇｜親子と異星人",
+      "question": "知っている未来を、語って実現するとは？",
+      "state": "英語本文の部分引用・批評・取材",
+      "refs": [
+        "time",
+        "club",
+        "end",
+        "author"
+      ]
+    },
+    {
+      "label": "第5〜6篇｜名前と科学",
+      "question": "研究の行方が、人の暮らしにどう返ってくる？",
+      "state": "専門誌の作品論・英語初出誌",
+      "refs": [
+        "order",
+        "letters",
+        "science"
+      ]
+    },
+    {
+      "label": "第7〜8篇｜信仰と顔",
+      "question": "何が見えるかと、どう感じるかは別のこと？",
+      "state": "インタビュー・批評",
+      "refs": [
+        "order",
+        "author",
+        "looks"
+      ]
+    }
+  ],
+  "gaps": [
+    "邦訳本文の八篇を通読しての逐語照合は未実施。2017年のトールサイズ版にも同じISBNがあるため、特定の刷のページ番号や訳文を案内していない。",
+    "表題作の結末を取り上げたが、ほかの七篇すべての結末を解説するものではない。各篇で確かめた範囲は章別の案内に記した。",
+    "「人類科学の進化」の初出と収録版の異同、映画の台本と完成版の全場面は未比較。文字や家族の関係を結ぶ読み方には編集上の解釈を含む。"
+  ],
+  "seo": {
+    "title": "テッド・チャン『あなたの人生の物語』全8篇のあらすじと映画『メッセージ』との違い",
+    "description": "テッド・チャン『あなたの人生の物語』の全8篇を収録順に案内。母と娘の読み聞かせから、ヘプタポッドの文字と時間の関係、映画『メッセージ』と原作の違いを解説します。",
+    "primaryKeyword": "あなたの人生の物語",
+    "intro": "娘は、結末まで覚えたお話をなぜまた母に読んでほしがるのか。映画『メッセージ』の原作は、異星人の文字を解く研究と、こんな親子のひとときが交互に出てくる短篇。表題作を含む八篇の物語をたどります。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads 日本・日本語、2025年12月〜2026年11月の月間平均。月別データのない語は理由欄で未確認と明記。",
+    "suggestSource": "Google検索候補、日本・日本語。書名・著者等の5語から前後の候補を取得（15リクエスト成功）。空白、中黒、英字の大小を除いた一致数。",
+    "competitionNote": "競合指数は検索広告の指標で、自然検索の難易度を示さない。月別データがない語の数値欄は形式上の0で、需要ゼロを意味しない。同義語の数値は合算しない。",
+    "keywords": [
+      {
+        "keyword": "あなたの人生の物語",
+        "normalized": "あなた の 人生 の 物語",
+        "monthlySearches": 2400,
+        "adsCompetitionIndex": 7,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "邦訳書名と表題作を同じページ内で区別"
+      },
+      {
+        "keyword": "あなたの人生の物語 あらすじ",
+        "normalized": "あなた の 人生 の 物語 あらすじ",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "全八篇の案内と表題作の筋"
+      },
+      {
+        "keyword": "あなたの人生の物語 解説",
+        "normalized": "あなた の 人生 の 物語 解説",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "文字と時間のつながり"
+      },
+      {
+        "keyword": "あなたの人生の物語 考察",
+        "normalized": "あなた の 人生 の 物語 考察",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "読み聞かせと返事の意味"
+      },
+      {
+        "keyword": "あなたの人生の物語 映画 違い",
+        "normalized": "あなた の 人生 の 物語 映画 違い",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "映画と小説の語り分け"
+      },
+      {
+        "keyword": "地獄とは神の不在なり",
+        "normalized": "地獄 と は 神 の 不在 なり",
+        "monthlySearches": 210,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "第七篇の信仰と愛情"
+      },
+      {
+        "keyword": "ヘプタポッド 文字",
+        "normalized": "ヘプタポッド 文字",
+        "monthlySearches": 140,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "異星人の表記法"
+      },
+      {
+        "keyword": "映画 メッセージ 原作",
+        "normalized": "映画 メッセージ 原作",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "映像化された一篇を特定"
+      },
+      {
+        "keyword": "あなたの人生の物語 結末",
+        "normalized": "あなた の 人生 の 物語 結末",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "返事の位置に着目（月別系列なし・需要未確認）"
+      },
+      {
+        "keyword": "あなたの人生の物語 メッセージ",
+        "normalized": "あなた の 人生 の 物語 メッセージ",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "邦題と映画の対応"
+      },
+      {
+        "keyword": "あなたの人生の物語 ネタバレ",
+        "normalized": "あなた の 人生 の 物語 ネタバレ",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "開示を分けて結末を案内"
+      },
+      {
+        "keyword": "あなたの人生の物語 収録作品",
+        "normalized": "あなた の 人生 の 物語 収録 作品",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "全八篇を同一ページ内に集約（月別系列なし・需要未確認）"
+      },
+      {
+        "keyword": "バビロンの塔 テッド チャン",
+        "normalized": "バビロン の 塔 テッド チャン",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "support",
+        "reason": "第一篇の鉱夫（月別系列なし・需要未確認）"
+      },
+      {
+        "keyword": "ゼロで割る テッド チャン",
+        "normalized": "ゼロ で 割る テッド チャン",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "support",
+        "reason": "第三篇の等号（月別系列なし・需要未確認）"
+      },
+      {
+        "keyword": "七十二文字",
+        "normalized": "七 十 二 文字",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "第五篇での命名と労働"
+      },
+      {
+        "keyword": "人類科学の進化",
+        "normalized": "人類 科学 の 進化",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "第六篇での研究と家族"
+      },
+      {
+        "keyword": "顔の美醜について",
+        "normalized": "顔 の 美醜 について",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "第八篇の争点"
+      },
+      {
+        "keyword": "ヘプタポッド",
+        "normalized": "ヘプタポッド",
+        "monthlySearches": 880,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "表題作の異星人。映画だけの設定は除外"
+      },
+      {
+        "keyword": "Story of Your Life",
+        "normalized": "story of your life",
+        "monthlySearches": 110,
+        "adsCompetitionIndex": 4,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "英題と短篇集名の区別"
+      },
+      {
+        "keyword": "あなたの人生の物語 フェルマー",
+        "normalized": "あなた の 人生 の 物語 フェルマー",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "水面を通る光の例（月別系列なし・需要未確認）"
+      },
+      {
+        "keyword": "テッド チャン あなたの人生の物語",
+        "normalized": "テッド チャン あなた の 人生 の 物語",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 4,
+        "role": "support",
+        "reason": "作者名を含む表記の確認（月別系列なし・需要未確認）"
+      },
+      {
+        "keyword": "あなたの人生の物語 映画",
+        "normalized": "あなた の 人生 の 物語 映画",
+        "monthlySearches": 110,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 3,
+        "role": "support",
+        "reason": "映画化範囲"
+      },
+      {
+        "keyword": "メッセージ 原作 違い",
+        "normalized": "メッセージ 原作 違い",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "support",
+        "reason": "原作と脚色を比べる"
+      },
+      {
+        "keyword": "あなたの人生の物語 文庫",
+        "normalized": "あなた の 人生 の 物語 文庫",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 21,
+        "suggestHits": 3,
+        "role": "support",
+        "reason": "版の照合"
+      },
+      {
+        "keyword": "ヘプタポッドb",
+        "normalized": "ヘプタポッド b",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "話し言葉と書き言葉の違い"
+      },
+      {
+        "keyword": "あなたの人生の物語 理解",
+        "normalized": "あなた の 人生 の 物語 理解",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "第二篇の知性と言葉"
+      },
+      {
+        "keyword": "あなたの人生の物語 難しい",
+        "normalized": "あなた の 人生 の 物語 難しい",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "support",
+        "reason": "初読時の疑問を具体例で解く（月別系列なし・需要未確認）"
+      },
+      {
+        "keyword": "メッセージ 映画",
+        "normalized": "メッセージ 映画",
+        "monthlySearches": 14800,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "作品名だけでは映画鑑賞や配信情報の意図が混ざる"
+      },
+      {
+        "keyword": "ヘプタポッド 目的",
+        "normalized": "ヘプタポッド 目的",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "rejected",
+        "reason": "訪問の目的を映画から小説に持ち込まない（月別系列なし・需要未確認）"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "あなたの人生の物語 考察",
+        "intent": "言葉を交わす理由を読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "あなたの人生の物語 あらすじ",
+        "intent": "母と娘、研究者の関係を知る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "ヘプタポッド",
+        "intent": "異星人と二人の研究者の関係",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "あなたの人生の物語 解説",
+        "intent": "作品ごとの疑問から読み解く",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "あなたの人生の物語 難しい",
+        "intent": "自分の理解を場面から確かめる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "あなたの人生の物語 収録作品",
+        "intent": "八篇をまとめて把握する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "あなたの人生の物語 収録作品",
+        "intent": "収録順と未確認範囲",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "あなたの人生の物語 文庫",
+        "intent": "早川書房の刊行情報をたどる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "あなたの人生の物語 あらすじ",
+        "intent": "八篇それぞれの発端を知る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "あなたの人生の物語 映画 違い",
+        "intent": "映画で変わった点を知る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "あなたの人生の物語 考察",
+        "intent": "読みの根拠へ進む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-voice",
+        "keyword": "あなたの人生の物語 あらすじ",
+        "intent": "過去を語るときは研究者、未来を語るときは母",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-ink",
+        "keyword": "ヘプタポッド 文字",
+        "intent": "一画目は、最後の一画のためにもある",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-lightpath",
+        "keyword": "あなたの人生の物語 フェルマー",
+        "intent": "プールの底のコインへ、光はどこで曲がるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-bears",
+        "keyword": "あなたの人生の物語 考察",
+        "intent": "娘はもう、クマの話の続きを知っている",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-answer",
+        "keyword": "あなたの人生の物語 ネタバレ",
+        "intent": "最後に置かれたのは別れではなく、返事だった",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-screen",
+        "keyword": "映画 メッセージ 原作",
+        "intent": "映画『メッセージ』との違いは、父の名前だけではない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-tower",
+        "keyword": "バビロンの塔 テッド チャン",
+        "intent": "天まで届いたら、次に必要なのは鉱夫だった",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-pattern",
+        "keyword": "あなたの人生の物語 理解",
+        "intent": "頭がよくなりすぎると、なぜ言葉を発明したくなるか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-zero",
+        "keyword": "ゼロで割る テッド チャン",
+        "intent": "最後の節で、妻と夫の記号の間に等号が入る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-names",
+        "keyword": "七十二文字",
+        "intent": "粘土の人形に器用な指をつけたら、誰が困る？",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-parents",
+        "keyword": "人類科学の進化",
+        "intent": "親がわかる言葉だけで、子どもを育てていいか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-heaven",
+        "keyword": "地獄とは神の不在なり",
+        "intent": "神がいるとわかっても、愛せるとは限らない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-faces",
+        "keyword": "顔の美醜について",
+        "intent": "鼻の形はわかっても、美しいかはわからない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-louise",
+        "keyword": "あなたの人生の物語 あらすじ",
+        "intent": "ルイーズの立場を知る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-you",
+        "keyword": "あなたの人生の物語 結末",
+        "intent": "娘の立場を知る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-gary",
+        "keyword": "あなたの人生の物語 映画 違い",
+        "intent": "ゲーリーの立場を知る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-visitors",
+        "keyword": "ヘプタポッド",
+        "intent": "ヘプタポッドの立場を知る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-scientist",
+        "keyword": "ゼロで割る テッド チャン",
+        "intent": "「ゼロで割る」の妻の立場を知る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-husband",
+        "keyword": "ゼロで割る テッド チャン",
+        "intent": "「ゼロで割る」の夫の立場を知る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-researchers",
+        "keyword": "人類科学の進化",
+        "intent": "人間の科学者たちの立場を知る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-advanced",
+        "keyword": "人類科学の進化",
+        "intent": "人間を超える知性をもつ子らの立場を知る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-family",
+        "keyword": "人類科学の進化",
+        "intent": "子を見守る親たちの立場を知る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-mother",
+        "keyword": "あなたの人生の物語 解説",
+        "intent": "母が娘に語る理由",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-knowing",
+        "keyword": "あなたの人生の物語 理解",
+        "intent": "わかる人と、わかってもらえない人",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-hands",
+        "keyword": "七十二文字",
+        "intent": "この仕事には誰の手が要るのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-feel",
+        "keyword": "顔の美醜について",
+        "intent": "何を感じるかは誰が決める？",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.hayakawa-online.co.jp/shop/g/g0000011458/",
+        "note": "邦訳書誌と表題作の導入。"
+      },
+      {
+        "url": "https://www.hayakawabooks.com/n/n01355e427def",
+        "note": "全八篇の配列、作者の関心と受賞歴に強い。"
+      },
+      {
+        "url": "https://book.asahi.com/article/11583566",
+        "note": "言語と時間の関係を短く論じた批評。"
+      }
+    ],
+    "angle": "クマの物語を聞きたがる娘から、未来の記憶と母の返事を説明。表題作の言葉が別の七篇で何を動かすかを比べ、映画の結末を混ぜない。"
+  }
+}

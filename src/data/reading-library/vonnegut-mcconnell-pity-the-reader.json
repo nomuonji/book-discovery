@@ -1,0 +1,1532 @@
+{
+  "slug": "vonnegut-mcconnell-pity-the-reader",
+  "title": "読者に憐れみを",
+  "author": "カート・ヴォネガット、スザンヌ・マッコーネル",
+  "isbn": "9784845920037",
+  "edition": "金原瑞人・石田文子訳、フィルムアート社、2022年",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "『読者に憐れみを　ヴォネガットが教える「書くことについて」』の全37章を、書く動機・技術・暮らしのつながりから案内する。日本語版の序文と第9・25章の公開箇所、英語版の第7・16・30・33章にあたる抜粋を読んだ。ほかは目次や共著者の案内による。喫茶店の話はこのガイドの創作例。",
+  "question": "何を知らせれば、先を知りたい気持ちが生まれるのか。",
+  "thesis": "客がコーヒーをもう一杯頼む。これだけなら次も同じことが起きそうだ。ところが、今日でなくなる喫茶店の最後の客になりたい二人が、互いに相手の帰りを待っていると知ったらどうか。おかわりは、相手に席を立たせる一手に変わる。誰が何を望むかを明かしたぶん、同じ動作の先が気にかかる。",
+  "thesisRefs": [
+    "plot",
+    "teacher",
+    "talk"
+  ],
+  "sources": [
+    {
+      "id": "jp",
+      "title": "読者に憐れみを　ヴォネガットが教える「書くことについて」",
+      "publisher": "フィルムアート社",
+      "url": "https://www.filmart.co.jp/books/978-4-8459-2003-7/",
+      "type": "日本語版書誌・目次・本文抜粋",
+      "evidenceClass": "邦訳の刊行元",
+      "accessNote": "著者、訳者、発行日、ISBN、616頁、全37章の目次と第9章の教室の逸話を確認。円城塔の推薦文は本文と区別した。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "intro",
+      "title": "ためし読み：はじめに",
+      "publisher": "フィルムアート社",
+      "url": "https://www.filmart.co.jp/sample/20810/",
+      "type": "日本語版の公開本文",
+      "evidenceClass": "マッコーネルの序文",
+      "accessNote": "自身の役割、助言の例外、短編のルール、ウェイクフィールドが語る七つの提案を参照。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "plot",
+      "title": "ためし読み：第25章　プロット",
+      "publisher": "フィルムアート社",
+      "url": "https://www.filmart.co.jp/sample/21542/",
+      "type": "日本語版の公開本文",
+      "evidenceClass": "章内に省略あり",
+      "accessNote": "好奇心、修道女の挿話、人物の望みと対立、状況の変化を参照。章の全段落を確認したものではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "talk",
+      "title": "Pity the Reader: On Writing with Style ― Suzanne McConnell",
+      "publisher": "School for Good Living",
+      "url": "https://goodliving.com/podcasts/pity-the-reader-on-writing-with-style/",
+      "type": "共著者インタビュー",
+      "evidenceClass": "公開英語書き起こし",
+      "accessNote": "26分台から、表題を選んだ理由、読者の労力、長編で忘れた事柄を思い出してもらう工夫に関する受け答えを参照。録音との逐語照合はしていない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "teacher",
+      "title": "A Note to Teachers From Pity the Reader Author Suzanne McConnell",
+      "publisher": "Penguin Random House Higher Education",
+      "url": "https://penguinrandomhousehighereducation.com/2020/11/11/a-note-to-teachers-from-pity-the-reader-author-suzanne-mcconnell/",
+      "type": "共著者による教員向け寄稿",
+      "evidenceClass": "構成と練習の一次資料",
+      "accessNote": "著者が示す六つの章群、英語ペーパーバック版の第25章に対応する順・逆の練習を参照。日本語版に同じ課題が載ることの根拠にはしていない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "subject",
+      "title": "Kurt Vonnegut’s Advice for the Impatient Writer",
+      "publisher": "Literary Hub ／ Seven Stories Press",
+      "url": "https://lithub.com/kurt-vonneguts-advice-for-the-impatient-writer/",
+      "type": "英語版公開抜粋・題材を探す不安",
+      "evidenceClass": "第7章に相当",
+      "accessNote": "学生の不安、故郷で新聞を調べた話、チェーホフの授業を参照。少女が笑った対象については回想者の記憶に揺れがある。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "ability",
+      "title": "Kurt Vonnegut on Writing and Talent",
+      "publisher": "Poets & Writers",
+      "url": "https://www.pw.org/content/kurt_vonnegut_on_writing_and_talent",
+      "type": "英語版公開抜粋・才能",
+      "evidenceClass": "第16章に相当",
+      "accessNote": "得手不得手、職人と読者の余暇を結ぶ応答、文化人類学をめぐる本人と共著者の見方の差を確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "black",
+      "title": "Vonnegut’s ‘Black Humor’",
+      "publisher": "The London Magazine",
+      "url": "https://thelondonmagazine.org/essay-kurt-vonnegut-black-humor/",
+      "type": "英語版公開抜粋・ブラックユーモア",
+      "evidenceClass": "第30章に相当",
+      "accessNote": "医師の挿話と、笑いや涙でも事態が解決しないというヴォネガットの説明を参照。『猫のゆりかご』全編の読解ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "living",
+      "title": "Kurt Vonnegut on Making a Living as a Writer",
+      "publisher": "The Nation",
+      "url": "https://www.thenation.com/article/archive/vonnegut-writing-iowa-workshop/",
+      "type": "英語版公開抜粋・生計",
+      "evidenceClass": "第33章に相当",
+      "accessNote": "週末の短編執筆、退職前の計画とその後の仕事、会社で得た題材の箇所を参照。当時の米国の雑誌市場に関する回想。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "author",
+      "title": "Pity the Reader ― Excerpts Online",
+      "publisher": "Suzanne McConnell",
+      "url": "https://www.suzannemcconnell.com/pity-the-reader",
+      "type": "著者公式の抜粋案内",
+      "evidenceClass": "参照経路",
+      "accessNote": "前掲の英語版4抜粋がどの題目に当たるかを確認した案内。各抜粋とは別の証言とは数えない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "review",
+      "title": "Pity the Reader: On Writing with Style ― 書評",
+      "publisher": "Kirkus Reviews",
+      "url": "https://www.kirkusreviews.com/book-reviews/kurt-vonnegut/pity-the-reader/",
+      "type": "2019年英語版の書評",
+      "evidenceClass": "外部の評価",
+      "accessNote": "実用性への評価と、マッコーネルの語りが前に出すぎるという批判を参照。邦訳の文章への評価ではない。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "sections": [
+    {
+      "id": "remind",
+      "heading": "読みかけの本を、一週間ぶりに開く",
+      "stance": "書名の意味｜共著者の説明と応用",
+      "body": "書き手は、登場人物の前の一言を覚えている。読む人は通勤中に百ページまで読んで、次の週末に百一ページを開くかもしれない。マッコーネルは取材に答えて、長い話を書くときに自分も忘れがちだったのは、読み手に要点を思い出してもらうことだと語る。冒頭の喫茶店に戻るなら、店主が壁から「本日限り」の紙をはがし始めるだけで、なぜ今夜の一杯が特別かをもう一度知らせられる。",
+      "refs": [
+        "talk",
+        "ability"
+      ]
+    },
+    {
+      "id": "floss",
+      "heading": "歯の隙間にもサスペンスはある",
+      "stance": "第25章｜受講生の小説から",
+      "body": "アイオワ大学の創作講座で、ある修道女が、歯に挟まったデンタルフロスに一日悩む修道女を書いた。ヴォネガットはその一件を、その後も授業で取り上げたという。物の値段も、放っておいた場合の世間への影響も、ここでは関係ない。本人がなんとかしたい。読んでいるこちらも、舌で自分の歯を探ってしまう。彼女が何を気にしているかを知らせた途端、同じ心配を二人でしている。",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "cafe",
+      "heading": "なぜ、おかわりが攻撃になるのか",
+      "stance": "このガイドの創作例｜同じ動きを二度読む",
+      "body": "窓際の客が立つ。カウンターの客が笑う。窓際の客が座り直す。三つの動きだけだと、何があったのか説明を待つしかない。二人が閉店する店の最後の客の座を争っていると分かれば、先に帰りかけた一人が相手の笑顔を見て思い直した、と読める。次の注文を誰がするか、読者の側から予想もできる。同じ席から動かず、立場だけが逆転した。",
+      "refs": [
+        "plot",
+        "teacher"
+      ]
+    },
+    {
+      "id": "reverse",
+      "heading": "二人がすぐに帰ったら、何が消えるか",
+      "stance": "英語版の練習法を使った独自の実験",
+      "body": "窓際の客は伝票を取り、すぐ店を出た。これでもう一人は最後の客になれた。話をここで閉じると、二人が競り合う面白さが消える。逆に、このあっけなさを生かすなら、残った客が店主に「こんなに静かなんですね」と話しだす手もある。競争の決着から、二度と戻れない場所に一人でいる寂しさへ。わざと助言に逆らって書くと、どちらの話が書きたかったかがはっきりする。",
+      "refs": [
+        "teacher",
+        "intro"
+      ]
+    },
+    {
+      "id": "subject",
+      "heading": "大事件を待っていたら、笑い声を逃す",
+      "stance": "第7章｜何が題材になるか",
+      "body": "戦争から戻ったヴォネガットは、自分の経験を新聞で調べ、紙面の扱いの小ささから、ほかの人に比べて書くことがないと思ったという。その一方で彼は、チェーホフの物語のなかで少女が笑う場面に夢中になった。教え子には何も起きていないように見えたのに、先生には少女がまだ言葉を持たない喜びが聞こえた。取材の量を増やす前に、どこで自分の耳が止まったかに戻れる。",
+      "refs": [
+        "subject",
+        "intro"
+      ]
+    },
+    {
+      "id": "dance",
+      "heading": "売れないなら、書かないほうがいい？",
+      "stance": "第9章｜授業の記憶",
+      "body": "小説だけで生活する難しさを聞いた学生が、書くのをやめたほうがいいのかと尋ねる。先生はそこでダンスの稽古を持ち出す。踊りを習う全員が、舞台で給料を受け取るつもりとは限らない。人に読ませる技術を磨くことと、売れると分かるまで一行も書かないことは違う。自分がどんなことで笑うのか、どうしても許せないのかは、いざ一場面を選んでみて初めて分かることがある。",
+      "refs": [
+        "jp",
+        "intro"
+      ]
+    },
+    {
+      "id": "student",
+      "heading": "人類学の落第生、という自己紹介を疑う",
+      "stance": "第16章｜才能を測る物差し",
+      "body": "ヴォネガットは自分を、人類学の教室ではほとんど相手にされない側に置いて話す。マッコーネルはここで異議を唱える。勉強したことを別の仕事に持ち込んだ学生と考えれば、彼の世界の見方には人類学が生きている。先生の自虐は笑いを誘うが、笑ったところで判断を終えると、学んだことがどこで役に立ったかを見落とす。これは正式な成績の話ではない。",
+      "refs": [
+        "ability"
+      ]
+    },
+    {
+      "id": "seven",
+      "heading": "七つの直しをもらい、三つは断る",
+      "stance": "序文｜作家ダン・ウェイクフィールドの証言",
+      "body": "ウェイクフィールドが修正案を選ぶときの基準は、提案者が有名かどうかではなく、自分がその小説でしたかったことに合うかどうかだった。その判断を促したのがヴォネガット自身だ。喫茶店の例で、常連同士にもっと激しく競わせようという提案を受けたらどうするか。勝ち負けを描くなら助かる。最後の一杯の静けさを描きたいなら、むしろ断る理由ができる。",
+      "refs": [
+        "intro",
+        "teacher"
+      ]
+    },
+    {
+      "id": "laugh",
+      "heading": "読んでほしい相手に、なぜ苦い冗談を言うのか",
+      "stance": "第30章｜笑いの出どころ",
+      "body": "『猫のゆりかご』の一節では、助けたいのに助けられなかった医師が、息子に場違いな冗談を言う。マッコーネルがたどるのは、泣く以外にできることもなくなった人が、ふいに笑いだす瞬間だ。助からなかった人を軽く見たのか、それとも真顔では息子に一言も話せなかったのか。医師がそれまで何をしていたかを知ると、同じ冗談の聞こえ方が変わる。",
+      "refs": [
+        "black"
+      ]
+    },
+    {
+      "id": "earning",
+      "heading": "会社を辞めても、時間が自由にならない",
+      "stance": "第33章｜創作と暮らし",
+      "body": "家計を助けるため、ヴォネガットは週末に短編を書き、雑誌に売った。手紙には、会社の年収に見合う蓄えができたら退職しようという見通しがある。ところが会社を離れれば、今度は売れる原稿を何本も仕上げる必要がある。しかも、嫌だった会社勤めのほうから最初の長編の題材を得ていた。原稿料で暮らせたかと、書きたかった原稿に何時間使えたかは、収支の違う二つの帳簿になる。",
+      "refs": [
+        "living"
+      ]
+    },
+    {
+      "id": "voices",
+      "heading": "先生の本なのに、教え子がしゃべりすぎる？",
+      "stance": "書評と読み比べ｜二つの声",
+      "body": "米国の書評誌カーカス・レビューズは、創作の助言や辛口の笑いを認めつつ、マッコーネル自身の考えが出すぎると批判した。先生の言葉だけを探すならもっともだ。けれども、短編向けの心得が長編にも通用するように独り歩きしたと指摘するのも、人類学の学生としての自己評価を疑うのも、教え子のほうだ。二人の意見が食い違う場所に印をつけると、この本は助言をどう断るかの実演にもなる。",
+      "refs": [
+        "review",
+        "intro",
+        "ability"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "coffee",
+      "title": "一杯のコーヒーが筋になるまで",
+      "summary": "読者に何を渡し、何を結末まで取っておくか。",
+      "sectionIds": [
+        "remind",
+        "floss",
+        "cafe",
+        "reverse"
+      ],
+      "refs": [
+        "plot",
+        "talk",
+        "teacher"
+      ]
+    },
+    {
+      "id": "teacher",
+      "title": "先生の言うことに逆らう",
+      "summary": "大事件を待つ不安から、先生の助言を三つ断るところまで。",
+      "sectionIds": [
+        "subject",
+        "dance",
+        "student",
+        "seven"
+      ],
+      "refs": [
+        "subject",
+        "jp",
+        "ability",
+        "intro"
+      ]
+    },
+    {
+      "id": "cost",
+      "title": "笑いと暮らしの裏側",
+      "summary": "やりきれなさを誰に向けて書くか。書き続ける時間はどこにあるか。",
+      "sectionIds": [
+        "laugh",
+        "earning",
+        "voices"
+      ],
+      "refs": [
+        "black",
+        "living",
+        "review"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "reader",
+      "name": "読者への配慮",
+      "label": "読む側の作業を想像する",
+      "explanation": "読み手は一度に全体を見渡せない。いま必要な手がかりが、思い出せる場所にあるかを考える。",
+      "example": "閉店の事情を思い出してほしい場面で、店主が最後の貼り紙をはがす。",
+      "sectionIds": [
+        "remind",
+        "cafe"
+      ],
+      "refs": [
+        "talk",
+        "plot"
+      ]
+    },
+    {
+      "id": "want",
+      "name": "人物の望み",
+      "label": "手に入れたいもの",
+      "explanation": "本人にとって大事なら、他人には取るに足りない望みでもいい。",
+      "example": "この店の最後の客になりたい。",
+      "sectionIds": [
+        "floss",
+        "cafe"
+      ],
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "obstacle",
+      "name": "葛藤",
+      "label": "同時にはかなわない望み",
+      "explanation": "欲しいものを得ようと動くと、別の誰かや事情にぶつかる。",
+      "example": "もう一人も同じ席を狙っていて、どちらかが先に帰らなければ決着しない。",
+      "sectionIds": [
+        "cafe",
+        "reverse"
+      ],
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "curiosity",
+      "name": "好奇心",
+      "label": "次の一行を待つ理由",
+      "explanation": "いま何が賭かっているかが分かったところで、まだ分からない結果が気になり始める。",
+      "example": "先に伝票を取ったほうが負けか。それとも、まだ一手あるのか。",
+      "sectionIds": [
+        "floss",
+        "cafe"
+      ],
+      "refs": [
+        "plot",
+        "teacher"
+      ]
+    },
+    {
+      "id": "dark",
+      "name": "エンダークンメント",
+      "label": "逆を試す読み方",
+      "explanation": "マッコーネルは先の提案に反する例や注意を置く。練習ではあえて外して書き、何が変わったかを比べる。",
+      "example": "争いを一瞬で終わらせると、勝ち負けより閉店後の静けさが残る。",
+      "sectionIds": [
+        "reverse",
+        "seven"
+      ],
+      "refs": [
+        "intro",
+        "teacher"
+      ]
+    },
+    {
+      "id": "material",
+      "name": "題材",
+      "label": "自分の気持ちが動いた点",
+      "explanation": "大勢が重要だと判断した出来事と、自分にとって書かずにいられないことは必ずしも重ならない。",
+      "example": "少女の笑い声が忘れられないなら、そこに何があふれたのかを探す。",
+      "sectionIds": [
+        "subject",
+        "laugh"
+      ],
+      "refs": [
+        "subject",
+        "black"
+      ]
+    },
+    {
+      "id": "choosing",
+      "name": "書き手の判断",
+      "label": "助言を採る基準",
+      "explanation": "自分が読者に何を体験してほしいかに照らして、人からの修正案を選び取る。",
+      "example": "最後の一杯の寂しさを描くなら、決着をもっと派手にする案は断れる。",
+      "sectionIds": [
+        "seven",
+        "voices"
+      ],
+      "refs": [
+        "intro",
+        "review"
+      ]
+    },
+    {
+      "id": "livelihood",
+      "name": "生計",
+      "label": "続ける時間の確保",
+      "explanation": "暮らしを支える仕事と書きたい作品を仕上げる仕事は、同じことも別のこともある。",
+      "example": "短編の原稿料で家賃を払えても、長編のための朝が残るとは限らない。",
+      "sectionIds": [
+        "dance",
+        "earning"
+      ],
+      "refs": [
+        "jp",
+        "living"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "want",
+      "to": "curiosity",
+      "label": "かなうか、と読者に思わせる",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "from": "obstacle",
+      "to": "curiosity",
+      "label": "結果がすぐ決まらない理由になる",
+      "refs": [
+        "plot",
+        "teacher"
+      ]
+    },
+    {
+      "from": "reader",
+      "to": "curiosity",
+      "label": "先を気にするための事情を伝える",
+      "refs": [
+        "talk",
+        "plot"
+      ]
+    },
+    {
+      "from": "dark",
+      "to": "curiosity",
+      "label": "望みを抜いて、先が気になるか試す",
+      "refs": [
+        "teacher"
+      ]
+    },
+    {
+      "from": "material",
+      "to": "choosing",
+      "label": "何を残したいかの手がかりになる",
+      "refs": [
+        "subject",
+        "intro"
+      ]
+    },
+    {
+      "from": "dark",
+      "to": "choosing",
+      "label": "逆の版を比較できるようにする",
+      "refs": [
+        "teacher",
+        "intro"
+      ]
+    },
+    {
+      "from": "choosing",
+      "to": "reader",
+      "label": "読者にどう感じてほしいかで改稿を選ぶ",
+      "refs": [
+        "intro",
+        "talk"
+      ]
+    },
+    {
+      "from": "livelihood",
+      "to": "choosing",
+      "label": "どの原稿に時間を使えるかを左右する",
+      "refs": [
+        "living"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "turn",
+      "title": "次のページをめくる理由",
+      "center": "curiosity",
+      "members": [
+        "want",
+        "obstacle",
+        "reader"
+      ],
+      "note": "読者が知りたい結果は、どんな望みと障害の組み合わせから生まれたか。"
+    },
+    {
+      "id": "choice",
+      "title": "次の一行を書ける条件",
+      "center": "choosing",
+      "members": [
+        "material",
+        "dark",
+        "livelihood"
+      ],
+      "note": "書きたいこと、別の書き方、それを試す時間。三つを同時に考える。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "opening",
+      "title": "説明を増やすとサスペンスは減る？",
+      "steps": [
+        {
+          "label": "動きだけ",
+          "text": "客が席を立ち、また座る。理由は分からない。",
+          "refs": [
+            "plot"
+          ]
+        },
+        {
+          "label": "望みを知らせる",
+          "text": "二人とも店の最後の客になりたいと、読者にだけ知らせる。",
+          "refs": [
+            "plot",
+            "teacher"
+          ]
+        },
+        {
+          "label": "残る疑問",
+          "text": "立ち上がったのを見てもう一人が笑う。二人は互いの狙いに気づくか。先に帰るのは誰か。",
+          "refs": [
+            "plot"
+          ]
+        }
+      ],
+      "limit": "喫茶店はこのガイドの実験。謎を伏せたい話なら、なぜ座り直したのか自体を読者に追わせる方法もある。",
+      "refs": [
+        "plot",
+        "teacher"
+      ]
+    },
+    {
+      "id": "counter",
+      "title": "葛藤がない物語にも、読む理由はあるか",
+      "steps": [
+        {
+          "label": "基本の型",
+          "text": "修道女は歯に挟まった糸を取りたい。うまくいくか確かめたい。",
+          "refs": [
+            "plot"
+          ]
+        },
+        {
+          "label": "別の読み心地",
+          "text": "少女の笑い声に先生が見たのは、勝敗でなく、本人にも言い表せない喜びだった。",
+          "refs": [
+            "subject"
+          ]
+        },
+        {
+          "label": "読み直し",
+          "text": "何が起こるかを待つ楽しさと、何が起こっていたかに後から気づく楽しさは別にある。",
+          "refs": [
+            "subject",
+            "intro"
+          ]
+        }
+      ],
+      "limit": "後者はこのガイドの読み。マッコーネルが回想した授業から、チェーホフの原作全体に葛藤がないとは断定できない。",
+      "refs": [
+        "subject",
+        "plot",
+        "intro"
+      ]
+    },
+    {
+      "id": "income",
+      "title": "原稿で暮らせれば、書く時間は増えるか",
+      "steps": [
+        {
+          "label": "週末に書く",
+          "text": "会社の給与に足すため、雑誌向けの短編を書き始める。",
+          "refs": [
+            "living"
+          ]
+        },
+        {
+          "label": "原稿で稼ぐ",
+          "text": "会社員でなくなっても、暮らしを支える仕事がいくつも残った。",
+          "refs": [
+            "living"
+          ]
+        },
+        {
+          "label": "別の問いで測る",
+          "text": "好きな一作を仕上げるための時間は、どの働き方なら残るだろう。",
+          "refs": [
+            "living",
+            "jp"
+          ]
+        }
+      ],
+      "limit": "当時の米国で雑誌に短編を売れた一人の例。現在の原稿料や専業作家になる確率の推定ではない。",
+      "refs": [
+        "living",
+        "jp"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "last",
+      "title": "何を先に教えるかで、読者の疑問が変わる",
+      "context": "喫茶店の同じ三つの動作を、二通りに読んでみる。",
+      "sides": [
+        {
+          "label": "望みを伏せておく",
+          "support": "なぜ相手の顔を見ただけで注文を変えたのか。仕草の意味を解きたい。",
+          "limit": "後で何か分かるという期待がないと、ただの追加注文で終わる。",
+          "refs": [
+            "plot",
+            "teacher"
+          ]
+        },
+        {
+          "label": "望みを先に渡す",
+          "support": "勝てそうな一人が、笑ったために相手の負けん気を起こしてしまう。誰が勝つかを追える。",
+          "limit": "動機が分かる瞬間の驚きは先に使う。",
+          "refs": [
+            "plot"
+          ]
+        }
+      ],
+      "synthesis": "事情を早く知らせるほど謎が減るとは限らない。何をしたいのか、から、どうするつもりか、へと謎の種類を替えられる。",
+      "sectionIds": [
+        "cafe",
+        "reverse"
+      ],
+      "refs": [
+        "plot",
+        "teacher"
+      ]
+    },
+    {
+      "id": "memory",
+      "title": "回想が多いのは、この本の弱点か",
+      "context": "発言集としての読みやすさと、教わる人の視点を並べる。",
+      "sides": [
+        {
+          "label": "助言だけを引きたい",
+          "support": "書評誌の指摘どおり、共著者の体験談が長く続くと、先生の声が遠ざかる。",
+          "limit": "助言の前後を外すと、短編での工夫が小説一般の決まりに見えやすい。",
+          "refs": [
+            "review",
+            "intro"
+          ]
+        },
+        {
+          "label": "助言の使い道を知りたい",
+          "support": "先生が語る人類学での失敗を教え子が読み替える。助言を受け取った側の判断が見える。",
+          "limit": "記憶から語り直した授業は、当時の一言一句を残したものではない。",
+          "refs": [
+            "ability",
+            "subject"
+          ]
+        }
+      ],
+      "synthesis": "一つの助言を見つけたら、誰が、何のために、いつ聞いた言葉かを一度だけ確かめてみる。",
+      "sectionIds": [
+        "voices",
+        "student",
+        "seven"
+      ],
+      "refs": [
+        "review",
+        "ability",
+        "intro"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bill",
+      "level": "foundation",
+      "q": "二人の望みを明かしたあとにも残る謎は？",
+      "a": "どちらが先に帰るか。望みが同じでも、二人同時にはかなえられない。",
+      "sectionIds": [
+        "cafe"
+      ],
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "workshop",
+      "level": "foundation",
+      "q": "修道女の歯の話が、授業の例になったのはなぜ？",
+      "a": "小さな困りごとでも、本人が解決したいと分かれば、読者も結果を待つようになる。",
+      "sectionIds": [
+        "floss"
+      ],
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "scene",
+      "level": "compare",
+      "q": "少女の笑い声は、修道女の歯の話とどこが違う？",
+      "a": "後者では結果を知りたい。前者では、何でもない一瞬にどんな感情があふれたのかを見直す。",
+      "sectionIds": [
+        "floss",
+        "subject"
+      ],
+      "refs": [
+        "subject",
+        "plot"
+      ]
+    },
+    {
+      "id": "voice",
+      "level": "compare",
+      "q": "先生の修正案を断ることが、先生の教えを守ることにもなるのは？",
+      "a": "書きたいものに合った提案だけを採るよう、本人が勧めたから。授業の正解を当てるのとは違う。",
+      "sectionIds": [
+        "seven",
+        "voices"
+      ],
+      "refs": [
+        "intro"
+      ]
+    },
+    {
+      "id": "test",
+      "level": "synthesis",
+      "q": "喫茶店の二人を、たった一言で同じ側に立たせるなら？",
+      "a": "一例は、店主が「来週、隣の駅でまた始めるんです」と打ち明けること。別れを惜しむ気持ちが勝ち負けを上回れば、次の店の最初の客を二人で目指す話にもなる。",
+      "sectionIds": [
+        "cafe",
+        "reverse"
+      ],
+      "refs": [
+        "teacher",
+        "plot"
+      ]
+    },
+    {
+      "id": "money",
+      "level": "synthesis",
+      "q": "週末の短編が売れ始めた。退職を決める前に、収入と別に何を比べる？",
+      "a": "書きたい長編のために残せる時間や、勤め先から持ち帰れる題材も比べる。これは本書の一例を使った考え方で、退職の是非までは決まらない。",
+      "sectionIds": [
+        "earning",
+        "dance"
+      ],
+      "refs": [
+        "living",
+        "jp"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "第1〜8章",
+      "question": "自分の身近な光景が題材になるのはいつか。",
+      "state": "第7章の英語抜粋を中心に",
+      "refs": [
+        "jp",
+        "subject"
+      ]
+    },
+    {
+      "label": "第9〜15章",
+      "question": "プロになれなくても、書いて得るものはあるか。",
+      "state": "第9章の日本語抜粋と著者の案内",
+      "refs": [
+        "jp",
+        "teacher"
+      ]
+    },
+    {
+      "label": "第16〜22章",
+      "question": "何を才能と呼び、誰がそれを見つけるのか。",
+      "state": "第16章の英語抜粋を中心に",
+      "refs": [
+        "ability",
+        "jp"
+      ]
+    },
+    {
+      "label": "第23〜31章",
+      "question": "人物の欲しいものと読者の知りたいことはどう結びつくか。",
+      "state": "第25・30章の公開箇所",
+      "refs": [
+        "plot",
+        "black"
+      ]
+    },
+    {
+      "label": "第32〜37章",
+      "question": "書く時間を手に入れるつもりで、かえって手放すことはないか。",
+      "state": "第33章の英語抜粋を中心に",
+      "refs": [
+        "living",
+        "jp"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "はじめに",
+      "title": "助言の読み方",
+      "sectionIds": [
+        "seven",
+        "voices"
+      ],
+      "note": "教え子の立場、引用の文脈と編集の判断を邦訳の公開箇所で確認。",
+      "state": "partial",
+      "refs": [
+        "intro"
+      ]
+    },
+    {
+      "part": "第1〜6章",
+      "title": "書くきっかけと、進み方の違い",
+      "sectionIds": [
+        "remind",
+        "subject"
+      ],
+      "note": "目次と共著者の構成説明を参照。助言がどの場面で示されるかは本文未照合。",
+      "state": "missing",
+      "refs": [
+        "jp",
+        "talk",
+        "teacher"
+      ]
+    },
+    {
+      "part": "第7〜8章",
+      "title": "題材の大きさと不安",
+      "sectionIds": [
+        "subject"
+      ],
+      "note": "第7章にあたる英語版抜粋を参照。第8章は目次まで。",
+      "state": "partial",
+      "refs": [
+        "jp",
+        "subject",
+        "author"
+      ]
+    },
+    {
+      "part": "第9〜11章",
+      "title": "自分のために書く意味",
+      "sectionIds": [
+        "dance"
+      ],
+      "note": "邦訳第9章の授業を紹介した箇所を参照。第10・11章は著者が示す主題まで。",
+      "state": "partial",
+      "refs": [
+        "jp",
+        "teacher"
+      ]
+    },
+    {
+      "part": "第12〜15章",
+      "title": "社会と創作の教室",
+      "sectionIds": [
+        "voices"
+      ],
+      "note": "第12〜14章の位置づけと第15章の章名を確認。授業の詳しい回想はほかの章を使った。",
+      "state": "missing",
+      "refs": [
+        "jp",
+        "teacher",
+        "intro"
+      ]
+    },
+    {
+      "part": "第16〜22章",
+      "title": "素質と、書き手の身につけるもの",
+      "sectionIds": [
+        "student"
+      ],
+      "note": "第16章にあたる英語版抜粋で得手不得手と人類学の話を読んだ。第17〜22章の本文は未確認。",
+      "state": "partial",
+      "refs": [
+        "jp",
+        "ability",
+        "teacher",
+        "author"
+      ]
+    },
+    {
+      "part": "第23〜24章",
+      "title": "題材を冒頭へ運ぶ",
+      "sectionIds": [
+        "subject"
+      ],
+      "note": "目次上の位置だけを確認。個々の書き出し方は未照合。",
+      "state": "missing",
+      "refs": [
+        "jp",
+        "teacher"
+      ]
+    },
+    {
+      "part": "第25章",
+      "title": "筋立てと好奇心",
+      "sectionIds": [
+        "floss",
+        "cafe",
+        "reverse"
+      ],
+      "note": "邦訳の公開部分とマッコーネルによる英語版向けの練習を区別して参照。",
+      "state": "partial",
+      "refs": [
+        "plot",
+        "teacher"
+      ]
+    },
+    {
+      "part": "第26〜29章",
+      "title": "人物、音、見た目、冗談",
+      "sectionIds": [
+        "remind"
+      ],
+      "note": "章名を確認。読み返しの説明には共著者の別のインタビューを使った。",
+      "state": "missing",
+      "refs": [
+        "jp",
+        "talk"
+      ]
+    },
+    {
+      "part": "第30〜31章",
+      "title": "苦い笑いから書き直しへ",
+      "sectionIds": [
+        "laugh",
+        "remind"
+      ],
+      "note": "第30章相当の英語版抜粋を参照。第31章は目次まで。",
+      "state": "partial",
+      "refs": [
+        "black",
+        "jp",
+        "author"
+      ]
+    },
+    {
+      "part": "第32〜37章",
+      "title": "暮らしのなかで書き続ける",
+      "sectionIds": [
+        "earning",
+        "dance"
+      ],
+      "note": "第33章相当の英語版抜粋、終盤の構成と日本語の目次を参照。家族や仲間に関する章の詳細は未確認。",
+      "state": "partial",
+      "refs": [
+        "living",
+        "jp",
+        "teacher",
+        "author"
+      ]
+    }
+  ],
+  "gaps": [
+    "日本語版全37章の通読ではない。章を束ねた見出しはこのガイドで付けたもので、原書の部名ではない。",
+    "英語版の四つの抜粋は、著者公式の案内と邦訳の目次を突き合わせた。日本語版との文言、配列、練習課題の収録差は未照合。",
+    "授業風景は共著者らの回想であり、同時代の録音や履修者全員の証言と照合した記録ではない。"
+  ],
+  "claimEvidence": [
+    {
+      "id": "header",
+      "claim": "書名を共著者は、読み手が文字を解釈する労力と結びつけて説明する。",
+      "sectionId": "remind",
+      "locator": "公開書き起こし26分30秒〜29分台。書名の由来と、長編執筆中に忘れがちなことへの返答。",
+      "refs": [
+        "talk"
+      ]
+    },
+    {
+      "id": "desire",
+      "claim": "修道女が書いた短い挿話を、教師はその後の授業にも使った。",
+      "sectionId": "floss",
+      "locator": "邦訳第25章、登場人物が望むものを論じる箇所。",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "reverse",
+      "claim": "共著者は、技法の裏を試す練習も紹介する。",
+      "sectionId": "reverse",
+      "locator": "教員向け寄稿の第25章に対応する二組の練習と、邦訳序文の逆説を説明する箇所。喫茶店の話自体は本書にない。",
+      "refs": [
+        "teacher",
+        "intro"
+      ]
+    },
+    {
+      "id": "girl",
+      "claim": "大きな葛藤に見えない少女の笑いを、授業で取り上げた。",
+      "sectionId": "subject",
+      "locator": "英語抜粋の中ほど、チェーホフを教えた日の回想。作品名は特定していない。",
+      "refs": [
+        "subject"
+      ]
+    },
+    {
+      "id": "dance",
+      "claim": "教師は小説で稼ぐことと書き方を学ぶことを分けた。",
+      "sectionId": "dance",
+      "locator": "日本語版書誌に収録された第9章の授業風景。",
+      "refs": [
+        "jp"
+      ]
+    },
+    {
+      "id": "college",
+      "claim": "文化人類学での自己評価を共著者が読み直す。",
+      "sectionId": "student",
+      "locator": "英語抜粋の中ほど、学生を三群に分ける回想に続く応答。",
+      "refs": [
+        "ability"
+      ]
+    },
+    {
+      "id": "letters",
+      "claim": "七つの提案から四つを採ったという証言がある。",
+      "sectionId": "seven",
+      "locator": "邦訳「はじめに」後半、ウェイクフィールドが受け取った手紙を振り返る段落。",
+      "refs": [
+        "intro"
+      ]
+    },
+    {
+      "id": "doctor",
+      "claim": "笑いと無力感をつなぐ例に『猫のゆりかご』の医師が登場する。",
+      "sectionId": "laugh",
+      "locator": "英語抜粋冒頭のフィリップ・キャッスルの回想と、笑うことと泣くことを並べた箇所。",
+      "refs": [
+        "black"
+      ]
+    },
+    {
+      "id": "wage",
+      "claim": "退職しても、好きな作品だけに専念できたわけではない。",
+      "sectionId": "earning",
+      "locator": "英語抜粋、雑誌短編の初収入をめぐる手紙と、退職後の仕事を振り返る箇所。",
+      "refs": [
+        "living"
+      ]
+    },
+    {
+      "id": "critique",
+      "claim": "共著者の語りが前に出すぎるとする書評がある。",
+      "sectionId": "voices",
+      "locator": "Kirkus Reviews、2019年9月28日掲載の評末。",
+      "refs": [
+        "review"
+      ]
+    }
+  ],
+  "seo": {
+    "title": "ヴォネガット、マッコーネル『読者に憐れみを』要約｜なぜ続きが気になるのか",
+    "description": "カート・ヴォネガットとスザンヌ・マッコーネル『読者に憐れみを』の要旨と書名の意味を解説。閉店する喫茶店を例に、読者が先を知りたくなる筋立てと、助言を断る技術を考える。",
+    "primaryKeyword": "読者に憐れみを",
+    "intro": "原題は Pity the Reader: On Writing with Style。短編向けの助言は、長編の決まりとしても読めるのか。教え子が先生の言い分を検討し直すところから、題材、筋立て、改稿、暮らしをつないでみよう。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 2025-12〜2026-11、25語を照合。",
+    "suggestSource": "Google autocomplete JP/ja、2026-12-16、4種の起点から8リクエスト。",
+    "competitionNote": "広告競合指数は自然検索の難しさではない。月別の系列がない語は数値欄の0を需要ゼロとは解釈せず、本文の論点・候補として分離した。著者名単独や他書と重なる副題の件数は書名の検索数に加算しない。",
+    "keywords": [
+      {
+        "keyword": "読者に憐れみを",
+        "normalized": "読者 に 憐れみ を",
+        "monthlySearches": 140,
+        "adsCompetitionIndex": 22,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "本の要旨と書名の意味を優先。",
+        "monthlySeriesAvailable": true
+      },
+      {
+        "keyword": "カート ヴォネガット",
+        "normalized": "カート ヴォネガット",
+        "monthlySearches": 1900,
+        "adsCompetitionIndex": 4,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "著者全体の作品案内とは分ける。",
+        "monthlySeriesAvailable": true
+      },
+      {
+        "keyword": "pity the reader",
+        "normalized": "pity the reader",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "英語の書名から邦訳の内容へ。",
+        "monthlySeriesAvailable": true
+      },
+      {
+        "keyword": "書くことについて",
+        "normalized": "書く こと について",
+        "monthlySearches": 170,
+        "adsCompetitionIndex": 27,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "ほかの同名作品や一般的な作文方法を含む。",
+        "monthlySeriesAvailable": true
+      },
+      {
+        "keyword": "読者に憐れみを ヴォネガットが教える 書くことについて",
+        "normalized": "読者 に 憐れみ を ヴォネガット が 教える 書く こと について",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 19,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "副題込みの版を探す検索。",
+        "monthlySeriesAvailable": true
+      },
+      {
+        "keyword": "読者に憐れみを ヴォネガット",
+        "normalized": "読者 に 憐れみ を ヴォネガット",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "創作の講義と回想の関係。",
+        "monthlySeriesAvailable": false
+      },
+      {
+        "keyword": "ヴォネガット 読者に憐れみを",
+        "normalized": "ヴォネガット 読者 に 憐れみ を",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "著者と共著者の区別。",
+        "monthlySeriesAvailable": false
+      },
+      {
+        "keyword": "読者に憐れみを 書評",
+        "normalized": "読者 に 憐れみ を 書評",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "米国の書評と序文を比較。",
+        "monthlySeriesAvailable": false
+      },
+      {
+        "keyword": "読者に憐れみを 要約",
+        "normalized": "読者 に 憐れみ を 要約",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "読む前に必要な動機・技法・生計。",
+        "monthlySeriesAvailable": false
+      },
+      {
+        "keyword": "読者に憐れみを 感想",
+        "normalized": "読者 に 憐れみ を 感想",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "読み手によって分かれる回想の評価。",
+        "monthlySeriesAvailable": false
+      },
+      {
+        "keyword": "読者に憐れみを 意味",
+        "normalized": "読者 に 憐れみ を 意味",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "書名と読み手の労力。",
+        "monthlySeriesAvailable": false
+      },
+      {
+        "keyword": "カート ヴォネガット 書き方",
+        "normalized": "カート ヴォネガット 書き方",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "第25章で筋立てを試す。",
+        "monthlySeriesAvailable": false
+      },
+      {
+        "keyword": "ヴォネガット 書き方",
+        "normalized": "ヴォネガット 書き方",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "読者の好奇心の引き出し方。",
+        "monthlySeriesAvailable": false
+      },
+      {
+        "keyword": "ヴォネガット 書くことについて",
+        "normalized": "ヴォネガット 書く こと について",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "副題と対象書籍を照合。",
+        "monthlySeriesAvailable": false
+      },
+      {
+        "keyword": "ヴォネガット 創作",
+        "normalized": "ヴォネガット 創作",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "何を創作の題材と見るか。",
+        "monthlySeriesAvailable": false
+      },
+      {
+        "keyword": "ヴォネガット 小説の書き方",
+        "normalized": "ヴォネガット 小説 の 書き方",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "修道女の例と登場人物の望み。",
+        "monthlySeriesAvailable": false
+      },
+      {
+        "keyword": "ヴォネガット 文章",
+        "normalized": "ヴォネガット 文章",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "改稿と書き手の判断。",
+        "monthlySeriesAvailable": false
+      },
+      {
+        "keyword": "ヴォネガット 物語の形",
+        "normalized": "ヴォネガット 物語 の 形",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "講演全体やグラフの解説ではない。",
+        "monthlySeriesAvailable": false
+      },
+      {
+        "keyword": "ヴォネガット 8つのルール",
+        "normalized": "ヴォネガット 8 つの ルール",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "短編の心得一覧を転載・再現するページではない。",
+        "monthlySeriesAvailable": false
+      },
+      {
+        "keyword": "ヴォネガット 創作論",
+        "normalized": "ヴォネガット 創作 論",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "創作と暮らしを結ぶ視点。",
+        "monthlySeriesAvailable": false
+      },
+      {
+        "keyword": "ヴォネガット 文章術",
+        "normalized": "ヴォネガット 文章 術",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "読み手の記憶を助ける手がかり。",
+        "monthlySeriesAvailable": false
+      },
+      {
+        "keyword": "スザンヌ マッコーネル",
+        "normalized": "スザンヌ マッコーネル",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "共著者の役割を確認。",
+        "monthlySeriesAvailable": false
+      },
+      {
+        "keyword": "読者に憐れみを ヴォネガットが教える",
+        "normalized": "読者 に 憐れみ を ヴォネガット が 教える",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "副題前半から刊行元の情報へ。",
+        "monthlySeriesAvailable": false
+      },
+      {
+        "keyword": "読者に憐れみを 古本",
+        "normalized": "読者 に 憐れみ を 古本",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "rejected",
+        "reason": "在庫・相場情報の検索は対象外。",
+        "monthlySeriesAvailable": false
+      },
+      {
+        "keyword": "カート・ヴォネガット 読者に憐れみを",
+        "normalized": "カート ヴォネガット 読者 に 憐れみ を",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "日本語版の著者と書名を照合。",
+        "monthlySeriesAvailable": false
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "読者に憐れみを",
+        "intent": "人物の望みを教えると次が気になる理由",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "ヴォネガット 創作論",
+        "intent": "共著者の逆説的な練習や、人物の望みの意味",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "map",
+        "keyword": "ヴォネガット 小説の書き方",
+        "intent": "読者の好奇心を生む三つの手がかり",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "読者に憐れみを 要約",
+        "intent": "題材を見つけ、書き、暮らすまでを読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "ヴォネガット 書き方",
+        "intent": "自分で新しい場面を作ってみる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "読者に憐れみを ヴォネガットが教える 書くことについて",
+        "intent": "全37章のうち実際に読んだ範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "読者に憐れみを ヴォネガットが教える 書くことについて",
+        "intent": "邦訳の目次に照らして章群を選ぶ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "pity the reader",
+        "intent": "邦訳のためし読みと英語抜粋を見つける",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "読者に憐れみを 書評",
+        "intent": "共著者の役割について賛否を読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "読者に憐れみを",
+        "intent": "修正案の数や教室の逸話を確かめる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-remind",
+        "keyword": "読者に憐れみを 意味",
+        "intent": "読みかけの本を、一週間ぶりに開く",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-floss",
+        "keyword": "ヴォネガット 小説の書き方",
+        "intent": "歯の隙間にもサスペンスはある",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-cafe",
+        "keyword": "カート ヴォネガット 書き方",
+        "intent": "なぜ、おかわりが攻撃になるのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-reverse",
+        "keyword": "読者に憐れみを エンダークンメント",
+        "intent": "二人がすぐに帰ったら、何が消えるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-subject",
+        "keyword": "ヴォネガット 創作",
+        "intent": "大事件を待っていたら、笑い声を逃す",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-dance",
+        "keyword": "ヴォネガット 魂の成長",
+        "intent": "売れないなら、書かないほうがいい？",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-student",
+        "keyword": "ヴォネガット 人類学",
+        "intent": "人類学の落第生、という自己紹介を疑う",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-seven",
+        "keyword": "ヴォネガット 文章",
+        "intent": "七つの直しをもらい、三つは断る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-laugh",
+        "keyword": "ヴォネガット ブラックユーモア",
+        "intent": "読んでほしい相手に、なぜ苦い冗談を言うのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-earning",
+        "keyword": "ヴォネガット 作家 生計",
+        "intent": "会社を辞めても、時間が自由にならない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-voices",
+        "keyword": "スザンヌ マッコーネル",
+        "intent": "先生の本なのに、教え子がしゃべりすぎる？",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-reader",
+        "keyword": "読者に憐れみを 読者への配慮",
+        "intent": "読む側の作業を想像する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-want",
+        "keyword": "読者に憐れみを 人物の望み",
+        "intent": "手に入れたいもの",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-obstacle",
+        "keyword": "読者に憐れみを 葛藤",
+        "intent": "同時にはかなわない望み",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-curiosity",
+        "keyword": "読者に憐れみを 好奇心",
+        "intent": "次の一行を待つ理由",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-dark",
+        "keyword": "読者に憐れみを エンダークンメント",
+        "intent": "逆を試す読み方",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-material",
+        "keyword": "読者に憐れみを 題材",
+        "intent": "自分の気持ちが動いた点",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-choosing",
+        "keyword": "読者に憐れみを 書き手の判断",
+        "intent": "助言を採る基準",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-livelihood",
+        "keyword": "読者に憐れみを 生計",
+        "intent": "続ける時間の確保",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-coffee",
+        "keyword": "ヴォネガット 書き方",
+        "intent": "読者に何を渡し、何を結末まで取っておくか。",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-teacher",
+        "keyword": "読者に憐れみを ヴォネガット",
+        "intent": "大事件を待つ不安から、先生の助言を三つ断るところまで。",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-cost",
+        "keyword": "ヴォネガット 創作論",
+        "intent": "やりきれなさを誰に向けて書くか。書き続ける時間はどこにあるか。",
+        "evidence": "editorial_candidate"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.filmart.co.jp/books/978-4-8459-2003-7/",
+        "note": "邦訳の書誌と目次。書名の説明を具体例で補う。"
+      },
+      {
+        "url": "https://www.filmart.co.jp/sample/21542/",
+        "note": "第25章の試し読み。別の場面で技法を試す。"
+      },
+      {
+        "url": "https://www.kirkusreviews.com/book-reviews/kurt-vonnegut/pity-the-reader/",
+        "note": "回想の多さを疑問視する英語版書評。"
+      }
+    ],
+    "angle": "先生と教え子の二つの声を聞き分け、閉店日に残った客の小さな対立で、書名の意味と筋立てを結びつける。"
+  }
+}

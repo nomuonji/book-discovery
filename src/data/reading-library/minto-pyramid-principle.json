@@ -1,0 +1,1614 @@
+{
+  "slug": "minto-pyramid-principle",
+  "title": "［新版］考える技術・書く技術",
+  "author": "バーバラ・ミント",
+  "isbn": "9784478490273",
+  "edition": "山﨑康司訳、グロービス・マネジメント・インスティテュート監修、ダイヤモンド社、1999年",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "副題は「問題解決力を伸ばすピラミッド原則」。邦訳の全4部11章と追補2点を目次で確認し、版元の記事で読める邦訳の抜粋、著者の公開解説とインタビューを中心にまとめた。各章の全文は未確認。読書会の数字、メール、図解、練習問題は本ガイドで作った例。",
+  "question": "「結論から書いて」と言われた。では、その結論はどこから持ってくるのか。",
+  "thesis": "ミントのピラミッドは、手元の事実から自分の答えを考え出すためにも、その答えを相手に伝えるためにも使える。考えるときは、いくつかの事実を一緒に見て初めて言えることを探す。伝えるときは、そこから逆にたどれば、相手は「なぜ？」「どうやって？」と一つずつ確かめられる。",
+  "thesisRefs": [
+    "method",
+    "talk",
+    "excerpt"
+  ],
+  "sources": [
+    {
+      "id": "edition",
+      "title": "［新版］考える技術・書く技術　問題解決力を伸ばすピラミッド原則",
+      "publisher": "ダイヤモンド社",
+      "url": "https://www.diamond.co.jp/book/9784478490273.html",
+      "type": "邦訳の書誌",
+      "evidenceClass": "版元資料",
+      "accessNote": "著者・監修者・訳者、1999年3月刊、ISBNを確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "contents",
+      "title": "新版の目次・解説・著者紹介",
+      "publisher": "ダイヤモンド社",
+      "url": "https://www.diamond.co.jp/_itemcontents/0201_biz/49027-9.html",
+      "type": "公式目次",
+      "evidenceClass": "版元資料",
+      "accessNote": "日本語版の4部、11章、追補A・Bを照合。章ごとの見出しはガイド独自の言い換え。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "method",
+      "title": "The Minto Pyramid Principle: Concept",
+      "publisher": "Minto Books International",
+      "url": "https://barbaraminto.com/concept",
+      "type": "著者公式の解説",
+      "evidenceClass": "原則の一次資料",
+      "accessNote": "共通点のある事実のまとまりから一つの考えを得て、さらにまとめる。伝えるときはその構造を上からたどるという説明。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "talk",
+      "title": "バーバラ・ミントへのインタビュー：MECEとピラミッドの発想",
+      "publisher": "McKinsey & Company",
+      "url": "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/barbara-minto-mece-i-invented-it-so-i-get-to-say-how-to-pronounce-it",
+      "type": "本人への取材",
+      "evidenceClass": "著者の回想と編集部の説明",
+      "accessNote": "上の考えと下の考えの関係、グループの統一性と順序は本人の発言。分類の重複・漏れについては同記事の解説を参照。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "course",
+      "title": "The Minto Pyramid Principle: Course",
+      "publisher": "Minto Books International",
+      "url": "https://barbaraminto.com/course",
+      "type": "著者の講義概要",
+      "evidenceClass": "原則の一次資料",
+      "accessNote": "縦・横のつながり、読み手の疑問、問題の整理、行動を促す提案を確認。講座を受講したものではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "scq",
+      "title": "Barbara Minto: Concept / Course",
+      "publisher": "Minto Books International",
+      "url": "https://barbaraminto.com/",
+      "type": "著者の公式案内",
+      "evidenceClass": "原則の一次資料",
+      "accessNote": "Course欄のSCQの呼称と、読み手の問いを見つける目的を確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "excerpt",
+      "title": "ダイヤモンド社100年100冊：ピラミッドの考え方",
+      "publisher": "ダイヤモンド・オンライン",
+      "url": "https://diamond.jp/articles/-/343823",
+      "type": "書評と邦訳の引用",
+      "evidenceClass": "記事に掲載された邦訳の一部",
+      "accessNote": "1996年版の邦訳との説明、本書5頁と17頁からの引用を確認。読み手が考えをつなげる負担と、論理的な並べ方を扱う。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "review",
+      "title": "ダイヤモンド社100年100冊：文章への応用と限界",
+      "publisher": "ダイヤモンド・オンライン",
+      "url": "https://diamond.jp/articles/-/343823?page=2",
+      "type": "書評の実践例",
+      "evidenceClass": "上記記事の続き",
+      "accessNote": "見出しへの応用と、論理だけで読者を引き込めるのかという評者の疑問。著者の実例とは扱わない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "intro",
+      "title": "ダイヤモンド社100年100冊：導入部の役割",
+      "publisher": "ダイヤモンド・オンライン",
+      "url": "https://diamond.jp/articles/-/343823?page=3",
+      "type": "書評と邦訳の引用",
+      "evidenceClass": "同じ記事に掲載された邦訳の一部",
+      "accessNote": "本書47頁からの引用で、既知の状況から変化を経て疑問に至る説明を確認。3ページ分の記事は独立した3件の書評ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "glossary",
+      "title": "ピラミッド構造（ピラミッド・ストラクチャー）",
+      "publisher": "グロービス経営大学院",
+      "url": "https://mba.globis.ac.jp/about_mba/glossary/detail-11937.html",
+      "type": "経営用語の解説",
+      "evidenceClass": "用語の補助資料",
+      "accessNote": "演繹・帰納と、ロジック・ツリーとの目的の違い。ミントの日本語版の直接の記述ではなく、グロービスの整理。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "en",
+      "title": "The Minto Pyramid Principle: Textbook",
+      "publisher": "Minto Books International",
+      "url": "https://barbaraminto.com/textbook",
+      "type": "英語版の書誌",
+      "evidenceClass": "著者公式の教材案内",
+      "accessNote": "1996年版の案内は4部12章・付録3点。邦訳版元の目次とは数が異なるため英語の章番号を転用しない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "jp",
+      "title": "入門 考える技術・書く技術",
+      "publisher": "ダイヤモンド社",
+      "url": "https://www.diamond.co.jp/book/9784478014585.html",
+      "type": "日本語の別著作・目次",
+      "evidenceClass": "関連書の書誌",
+      "accessNote": "山﨑康司著、2011年。本ガイドで扱うミントの新版とは別。日本語での表現、第3章の帰納・演繹の説明と前提確認に関する項目を参照。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "workbook",
+      "title": "考える技術・書く技術 ワークブック 上巻の目次",
+      "publisher": "ダイヤモンド社",
+      "url": "https://www.diamond.co.jp/_itemcontents/0201_biz/73319-8.html",
+      "type": "演習書の目次",
+      "evidenceClass": "関連書の補助資料",
+      "accessNote": "別冊の演習2・3に縦の問いと答え、横の関係が並ぶ。第4の演習には読み手の疑問。演習そのものは転載していない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "lower",
+      "title": "考える技術・書く技術 ワークブック 下巻",
+      "publisher": "GLOBIS BOOKS",
+      "url": "https://books.globis.co.jp/2006/01/11/121/",
+      "type": "演習書の書誌",
+      "evidenceClass": "関連書の補助資料",
+      "accessNote": "下巻は新版の続編ではなく、原則を使う練習のための別の本と確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "mece",
+      "title": "MECE（ミッシー／ミーシー）",
+      "publisher": "グロービス経営大学院",
+      "url": "https://mba.globis.ac.jp/about_mba/glossary/detail-11654.html",
+      "type": "経営用語の解説",
+      "evidenceClass": "用語の補助資料",
+      "accessNote": "ある全体を分けて調べる際、漏れや重なりを点検する意味を確認。読書会の名簿は本ガイド独自の例。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reader",
+      "heading": "幹事が書きたいことと、相手が決めたいこと",
+      "stance": "読み手の問い",
+      "body": "読書会の連絡を「予約の件で、先ほど会場に電話しました」から書くと、次に電話口の話を続けたくなる。だが相手が変更を決める人なら、関心は「今の部屋のままで開けるのか」にある。参加者なら「土曜はどこに行くのか」だ。ミントが仕事の報告書で見たのは、調べたこととそこから言えることが入り交じり、何を勧めたいのか見えなくなる現象だった。書き手が調べた順番と、相手が判断する順番は一致しなくていい。",
+      "refs": [
+        "talk",
+        "course"
+      ]
+    },
+    {
+      "id": "situation",
+      "heading": "相手が「何の話？」と思うときの最初の一行",
+      "stance": "導入とSCQ",
+      "body": "今朝まで参加予定は12人だったとする。席数を心配していなかった人には、いきなり「B室に変更したい」では唐突だ。「12席のA室に、今朝あと2人の申し込みがありました」。この一文で、部屋をどうするかという疑問が相手にも生じる。ミントがSCQと呼ぶのは、共有している状況、話を変える出来事、そこから生まれる問いの三つ。相手がすでに「部屋はどうする？」と聞いてきたなら、初めから答えてしまえる。",
+      "refs": [
+        "intro",
+        "scq"
+      ]
+    },
+    {
+      "id": "summary",
+      "heading": "「人数と会場について」は何も判断していない",
+      "stance": "要約の役割",
+      "body": "「参加者は14人」「A室は12席」。二つを「人数と会場について」と束ねれば、一覧の見出しになる。でも、この見出しは14人が10人に変わっても使える。「今の部屋では2人が座れない」と書くと、10人の場合には成立しない。どんな数字を入れても同じ言葉で済むなら、それは話題の名前であって、資料を読んで分かったことではないかもしれない。",
+      "refs": [
+        "method",
+        "course"
+      ]
+    },
+    {
+      "id": "why",
+      "heading": "「なぜ？」のあとに、どの文が続くか",
+      "stance": "縦と横の読み方",
+      "body": "縦に読む。「B室にしよう」「なぜ？」「14人が座れて、室料も増えない」。もっと確かめたければ、その下に両室の定員と料金を置く。横に読むときは、隣り合う文が同じ問いに答えているか、それとも一つ前の文から順に推論しているかを見る。「17時に予約が切れる」が支えるのは、B室の良さではなく、今日中に判断する必要だ。期限は消さずに、返事を頼む文へ移せばいい。",
+      "refs": [
+        "talk",
+        "course",
+        "workbook"
+      ]
+    },
+    {
+      "id": "order",
+      "heading": "並べ方を変えると、見つけやすい答えも変わる",
+      "stance": "論理の順序",
+      "body": "会場を下見する人には、入口から廊下、階段、部屋へと実際の配置に沿って案内する。予約係への引き継ぎなら、変更を確定し、案内を送り、当日掲示を出すという時間の順がいい。候補を選ぶなら、全員が入れることを最優先にして、そのあとで料金を比べる。版元が紹介する本書の四つの並べ方のうち、構造、時間、比較を同じ読書会に当てはめると、こうなる。残る一つは、前提から順に結論を導く並べ方だ。",
+      "refs": [
+        "excerpt",
+        "talk"
+      ]
+    },
+    {
+      "id": "logic",
+      "heading": "「入れない」と「次も増えそう」は確かさが違う",
+      "stance": "演繹と帰納",
+      "body": "仮に「定員を超える会は開けない」という規則があり、A室は12人まで、今回は14人だとする。ここから「A室では開けない」と言える。これが演繹だ。一方、過去3回の読書会がいずれも前日に申し込みが増えたなら、「直前に増える傾向がありそう」と考えられる。これが帰納だ。たった3回の観察から、次も必ず2人増えるとは言えない。前者なら規則や人数が正しいか、後者ならどんな会をいくつ比べたかを確かめたい。",
+      "refs": [
+        "contents",
+        "glossary",
+        "jp"
+      ]
+    },
+    {
+      "id": "count",
+      "heading": "10人と4人を足しても14人とは限らない",
+      "stance": "前提の検算",
+      "body": "今度は、14人の内訳が「初参加10人、学生4人」だったとしよう。初めて参加する学生が2人いれば、この二つのグループを合わせた実人数は12人。さらに、どちらにも入らない社会人の常連がいれば、その人たちが抜けている。分類に重なりと漏れがないかを見るのがMECEだ。今回は名簿で同じ人を一度だけ数え、出席確定の人を「初めて」と「2回目以降」に分ければよい。年齢や職業を知る必要はない。",
+      "refs": [
+        "talk",
+        "course",
+        "mece"
+      ]
+    },
+    {
+      "id": "problem",
+      "heading": "席を増やす前に、何を確かめるか",
+      "stance": "問題の定義と分析",
+      "body": "「B室を借りるには？」という問いで調べ始めると、候補はほとんど決まってしまう。まず「土曜に出席する人が全員座れるか」を問う。名簿の重複を取り、席を使うスタッフも数えて、会場の定員と比べる。グロービスの整理を借りると、調べるべき箇所を分けていくのがロジック・ツリー。調べた結果を結び、「部屋を替えたい」と相手に示すのがピラミッド構造だ。この例では、調査の結果、部屋を替えずに済むこともある。",
+      "refs": [
+        "contents",
+        "course",
+        "glossary"
+      ]
+    },
+    {
+      "id": "headline",
+      "heading": "件名を見ただけで、返事が要ると分かるか",
+      "stance": "見出しと表現",
+      "body": "同じメールの件名を二つ作ってみる。「土曜の読書会について」と「今日17時までにご返信を：土曜の会場変更のご相談」。前者は何の話か、後者は読み手にどんな用があるかまで分かる。ただし後者も、会場が変わったと誤って受け取られると困る。相談中は「変更していいですか」、確定したら「変更しました」と、動詞を変える。会場の判断と、判断後の連絡は別の仕事だ。",
+      "refs": [
+        "contents",
+        "review",
+        "course"
+      ]
+    },
+    {
+      "id": "limit",
+      "heading": "きれいに書けても、提案が正しいとは限らない",
+      "stance": "読解上の留保",
+      "body": "「B室なら同額で全員が座れる」に、会場を替える理由はある。ただ、もしB室が階段でしか行けない場所で、階段を使えない人が参加するなら、この提案は役に立たない。並べ方を整えて見つけやすくなるのは、いま採用している前提だ。まだ気づいていない条件までは自動で補ってくれない。読み手の側に立って「それでも困るのはどんなとき？」と一度聞き直したい。",
+      "refs": [
+        "talk",
+        "review"
+      ]
+    },
+    {
+      "id": "editions",
+      "heading": "新版・入門・ワークブック、どれを開いている？",
+      "stance": "別の本との違い",
+      "body": "ピラミッドの組み方だけでなく、問題をどう定義し、分析し、文章にするかまで通して扱うのがミントの新版。訳者の山﨑康司が自分で書いた『入門 考える技術・書く技術』は、日本語の主語や接続詞、メールでの実践に重点がある。ワークブック上下は、手を動かして覚えるための別冊だ。同じ話題があるからといって、それぞれの目次や章番号まで同じと思わないほうがいい。",
+      "refs": [
+        "edition",
+        "contents",
+        "jp",
+        "workbook",
+        "lower"
+      ]
+    },
+    {
+      "id": "numbers",
+      "heading": "英語で第12章とあっても、日本語版を探し回らなくていい",
+      "stance": "版ごとの章立て",
+      "body": "ダイヤモンド社の紹介記事はこの新版を1996年版の翻訳としている。ところが著者の英語教材案内は全12章・付録3点で、日本語の版元目次は全11章・追補2点となっている。この差だけでは、何かを削ったのか、別の場所にまとめたのかは分からない。版をまたいで読み合わせるなら、章番号より先に何を論じているかで探す方が確実だ。",
+      "refs": [
+        "contents",
+        "en",
+        "excerpt"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "reader",
+      "sectionId": "reader",
+      "claim": "推敲の前に、誰のどんな疑問に答えるのかを絞る。",
+      "locator": "著者インタビューのロンドン赴任時の回想と、公式講義のピラミッドを組む過程。二人の読み手は本ガイドの例。",
+      "refs": [
+        "talk",
+        "course"
+      ]
+    },
+    {
+      "id": "situation",
+      "sectionId": "situation",
+      "claim": "導入が必要かは、相手とすでに問いを共有しているかで判断できる。",
+      "locator": "公式サイトのCourse欄と、版元記事が紹介する邦訳47頁。前提をどこまで省くかは読書会への応用。",
+      "refs": [
+        "intro",
+        "scq"
+      ]
+    },
+    {
+      "id": "summary",
+      "sectionId": "summary",
+      "claim": "事実をまとめるときは、その組み合わせだから言えることを探す。",
+      "locator": "著者公式Conceptの下位の事実から考えを引き出す説明と、Courseのグループを点検する項目。人数を入れ替えるテストは独自。",
+      "refs": [
+        "method",
+        "course"
+      ]
+    },
+    {
+      "id": "why",
+      "sectionId": "why",
+      "claim": "情報は捨てなくても、支える結論を変えれば意味が通る。",
+      "locator": "ミント本人の三つの原則、講義の縦横の関係、別冊上巻の演習2・3の項目に基づく独自例。",
+      "refs": [
+        "talk",
+        "course",
+        "workbook"
+      ]
+    },
+    {
+      "id": "order",
+      "sectionId": "order",
+      "claim": "同じ材料でも、移動・手順・優先度・推論のどれを示すかで順番は変わる。",
+      "locator": "版元記事で紹介された邦訳17頁の分類とインタビューの順序に関する発言。行き先や作業順は説明のための創作。",
+      "refs": [
+        "excerpt",
+        "talk"
+      ]
+    },
+    {
+      "id": "logic",
+      "sectionId": "logic",
+      "claim": "前提が正しければ成り立つ結論と、似た事例から見つけた傾向は書き分ける。",
+      "locator": "新版第5章の主題、グロービスの用語解説、訳者の入門書第3章の項目。規則と3回の観察は例示で、実績ではない。",
+      "refs": [
+        "contents",
+        "glossary",
+        "jp"
+      ]
+    },
+    {
+      "id": "count",
+      "sectionId": "count",
+      "claim": "何のために数えるかを決めないと、きれいな足し算でも人数を間違える。",
+      "locator": "インタビューとグロービスのMECE解説、公式講義のグループの点検。12人は二群の和集合の人数であって、全員の人数とは限らない。",
+      "refs": [
+        "talk",
+        "course",
+        "mece"
+      ]
+    },
+    {
+      "id": "problem",
+      "sectionId": "problem",
+      "claim": "解決策の名前を問題にしてしまうと、案が不要になる可能性を見逃す。",
+      "locator": "第8・9章の配置と講義の問題設定、グロービスの解説末尾。二つの道具の対比はグロービスの整理であり、ピラミッドにも思考を助ける働きはある。",
+      "refs": [
+        "contents",
+        "course",
+        "glossary"
+      ]
+    },
+    {
+      "id": "headline",
+      "sectionId": "headline",
+      "claim": "見出しが示す行動と、本文が実際に頼んでいる行動を一致させる。",
+      "locator": "邦訳第10・11章の題材、同書を扱う版元記事2ページ目の見出しに関する説明。二つの件名は本ガイド作成。",
+      "refs": [
+        "contents",
+        "review",
+        "course"
+      ]
+    },
+    {
+      "id": "limit",
+      "sectionId": "limit",
+      "claim": "筋道が見えることと、必要な条件がそろうことは違う。",
+      "locator": "前提を見直すための独自の反例。版元の評者も、論理の形を整えることと文章の魅力を分けている。階段の例は評者・著者の事例ではない。",
+      "refs": [
+        "talk",
+        "review"
+      ]
+    },
+    {
+      "id": "editions",
+      "sectionId": "editions",
+      "claim": "入門書は新版の訳者が著した別書。演習書も新版の分冊ではない。",
+      "locator": "新版と入門書の著者欄・目次、ワークブック上の版元目次と下の監修元の紹介を照合。",
+      "refs": [
+        "edition",
+        "contents",
+        "jp",
+        "workbook",
+        "lower"
+      ]
+    },
+    {
+      "id": "numbers",
+      "sectionId": "numbers",
+      "claim": "日本語版は日本語版の目次でたどる。章数の差は、翻訳からの削除の証拠にはならない。",
+      "locator": "公式の日本語版目次と著者のTextbook欄、版元記事1ページ目の原著紹介。版の異同の逐語照合は未実施。",
+      "refs": [
+        "contents",
+        "en",
+        "excerpt"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "scq",
+      "name": "SCQ",
+      "label": "相手の疑問が生まれるまで",
+      "explanation": "状況、そこに起きた変化や難点、結果として生じる問い。書き手が言いたいことを列挙する前に使う。",
+      "example": "A室を押さえた。予定より2人増えた。このまま開けるか。",
+      "refs": [
+        "scq",
+        "intro"
+      ],
+      "sectionIds": [
+        "situation",
+        "reader"
+      ]
+    },
+    {
+      "id": "proposal",
+      "name": "B室への変更を提案",
+      "label": "ピラミッドの頂点",
+      "explanation": "読み手の問いに対する一つの答え。下に置いた事実や判断から言えることに絞る。",
+      "example": "14人の出席が確かなら、同じ室料で全員が入れるB室に替えたい。",
+      "refs": [
+        "method",
+        "talk"
+      ],
+      "sectionIds": [
+        "why",
+        "summary"
+      ]
+    },
+    {
+      "id": "seats",
+      "name": "全員が座れる",
+      "label": "理由を一段まとめる",
+      "explanation": "参加者数と定員を比べて、提案を支える意味に直す。",
+      "example": "14人に対し、A室は12席、B室は16席。A室では2席不足、B室なら2席余る。",
+      "refs": [
+        "method",
+        "course"
+      ],
+      "sectionIds": [
+        "summary",
+        "why"
+      ]
+    },
+    {
+      "id": "cost",
+      "name": "室料が増えない",
+      "label": "同じ基準で比べる",
+      "explanation": "別の候補と同じ条件で比較して、何が良く、何が変わらないかを示す。",
+      "example": "両室の料金が同じでも、A室のキャンセル料が発生しないかは別に確かめる。",
+      "refs": [
+        "excerpt",
+        "course"
+      ],
+      "sectionIds": [
+        "why",
+        "limit"
+      ]
+    },
+    {
+      "id": "counting",
+      "name": "MECE",
+      "label": "同じ人を二度数えず、誰も落とさない",
+      "explanation": "全体の範囲を決め、その中のどの要素もちょうど一つの区分に入るようにする。",
+      "example": "参加者のうち「初参加」と「学生」には重なりも漏れもあり得る。",
+      "refs": [
+        "talk",
+        "mece"
+      ],
+      "sectionIds": [
+        "count",
+        "problem"
+      ]
+    },
+    {
+      "id": "deduction",
+      "name": "演繹",
+      "label": "規則を当てはめる",
+      "explanation": "決まった前提から、どうしてもそうなる結論を導く。前提が実際に正しいかは別の問題。",
+      "example": "定員超過は不可。14人で12人用の部屋を使うことはできない。",
+      "refs": [
+        "contents",
+        "glossary",
+        "jp"
+      ],
+      "sectionIds": [
+        "logic"
+      ]
+    },
+    {
+      "id": "induction",
+      "name": "帰納",
+      "label": "似た事例から傾向を読む",
+      "explanation": "いくつかの観察をもとに、共通して言えそうなことを探る。観察の選び方で結論も変わる。",
+      "example": "直前に参加者が増える回が続いたなら、次も増える可能性を見込む。",
+      "refs": [
+        "contents",
+        "glossary",
+        "jp"
+      ],
+      "sectionIds": [
+        "logic"
+      ]
+    },
+    {
+      "id": "analysis",
+      "name": "ロジック・ツリー",
+      "label": "何を調べるかを分ける",
+      "explanation": "複雑な問題を切り分け、答えを出すためにどの事実が必要なのかを見つける。",
+      "example": "人の側では実人数、会場の側では使える席数を調べる。",
+      "refs": [
+        "glossary",
+        "course"
+      ],
+      "sectionIds": [
+        "problem"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "proposal",
+      "to": "seats",
+      "label": "理由① 人数",
+      "refs": [
+        "method",
+        "course"
+      ]
+    },
+    {
+      "from": "proposal",
+      "to": "cost",
+      "label": "理由② 室料",
+      "refs": [
+        "method",
+        "talk"
+      ]
+    },
+    {
+      "from": "scq",
+      "to": "proposal",
+      "label": "問いに答える",
+      "refs": [
+        "scq",
+        "intro"
+      ]
+    },
+    {
+      "from": "seats",
+      "to": "counting",
+      "label": "人数を検算",
+      "refs": [
+        "talk",
+        "mece"
+      ]
+    },
+    {
+      "from": "seats",
+      "to": "deduction",
+      "label": "定員を適用",
+      "refs": [
+        "contents",
+        "glossary"
+      ]
+    },
+    {
+      "from": "seats",
+      "to": "induction",
+      "label": "次回を予想",
+      "refs": [
+        "contents",
+        "glossary"
+      ]
+    },
+    {
+      "from": "analysis",
+      "to": "proposal",
+      "label": "調査から提案へ",
+      "refs": [
+        "glossary"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "rooms",
+      "title": "なぜ、B室に替えるのか",
+      "center": "proposal",
+      "members": [
+        "seats",
+        "cost"
+      ],
+      "note": "14人の出席を前提にした提案。下の二つが部屋を選ぶ理由だ。17時という期限は「いつ返事が要るか」への答えなので、ここには入らない。"
+    },
+    {
+      "id": "types",
+      "title": "「全員」と言う前に確認したいこと",
+      "center": "seats",
+      "members": [
+        "counting",
+        "deduction",
+        "induction"
+      ],
+      "note": "今の人数は重複していないか。定員内か。今後も申し込みが増えそうか。三つ目だけは、今ある事実から確定できない。"
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "letter",
+      "title": "いつも「結局、何？」と聞き返される",
+      "summary": "最初の一行で、相手に何を判断してほしいかをはっきりさせる。",
+      "sectionIds": [
+        "reader",
+        "situation",
+        "summary",
+        "why"
+      ],
+      "refs": [
+        "method",
+        "course",
+        "intro"
+      ]
+    },
+    {
+      "id": "check",
+      "title": "話は通っているのに、なぜ結論が変わるのか",
+      "summary": "数字の並べ方と確かさを見直し、部屋を替えずに済む可能性も調べる。",
+      "sectionIds": [
+        "order",
+        "logic",
+        "count",
+        "problem"
+      ],
+      "refs": [
+        "talk",
+        "excerpt",
+        "glossary"
+      ]
+    },
+    {
+      "id": "use",
+      "title": "実際に書くとき、何を疑うか",
+      "summary": "見出しから一つ直す。書き直したあとにも残る思い込みを点検する。",
+      "sectionIds": [
+        "headline",
+        "limit"
+      ],
+      "refs": [
+        "review",
+        "course"
+      ]
+    },
+    {
+      "id": "books",
+      "title": "同じ題名の本を見分けたい",
+      "summary": "新版と入門書、別冊の演習書、英語版で章番号を混同しない。",
+      "sectionIds": [
+        "editions",
+        "numbers"
+      ],
+      "refs": [
+        "contents",
+        "en",
+        "jp"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "up",
+      "title": "事実から上へ：幹事が答えを見つけるまで",
+      "steps": [
+        {
+          "label": "事実",
+          "text": "出席予定14人。予約中のA室は12席。仮予約のB室は同じ料金で16席。",
+          "refs": [
+            "method"
+          ]
+        },
+        {
+          "label": "比較",
+          "text": "今の部屋を使うと2席足りない。B室を使えば、料金を上げずに全員が座れる。",
+          "refs": [
+            "method",
+            "course"
+          ]
+        },
+        {
+          "label": "提案",
+          "text": "全員で集まることを優先するなら、B室に替えよう。",
+          "refs": [
+            "talk",
+            "course"
+          ]
+        }
+      ],
+      "limit": "この結論には、14人が別々の人で、全員がB室を利用できるという条件が付く。",
+      "refs": [
+        "talk"
+      ]
+    },
+    {
+      "id": "down",
+      "title": "答えから下へ：相手が聞きたい順に伝える",
+      "steps": [
+        {
+          "label": "提案は？",
+          "text": "土曜の読書会をB室に替えたい。",
+          "refs": [
+            "method"
+          ]
+        },
+        {
+          "label": "なぜ、その部屋？",
+          "text": "A室では座れない2人も入れて、室料は変わらない。",
+          "refs": [
+            "course"
+          ]
+        },
+        {
+          "label": "いつまでに返事が必要？",
+          "text": "今日17時に仮予約が切れる。それより前に変更の可否を知らせてほしい。",
+          "refs": [
+            "course",
+            "workbook"
+          ]
+        }
+      ],
+      "limit": "締め切りを最初に書いたほうが役立つ場合もある。大事なのは、何の締め切りかが同時に分かること。",
+      "refs": [
+        "intro",
+        "course"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "reply",
+      "title": "同じ資料で、返事が変わる二通のメール",
+      "context": "受け手は会場変更を承認できる人。どちらも架空の文面だ。",
+      "sides": [
+        {
+          "label": "書き直す前",
+          "support": "14人です。A室は12席、B室は16席で同額です。B室の仮予約は17時までです。",
+          "limit": "数字はそろったが、報告なのか返事が要るのか判断しづらい。",
+          "refs": [
+            "method"
+          ]
+        },
+        {
+          "label": "書き直した後",
+          "support": "B室に替えてもいいですか。14人全員が同額で座れます。仮予約が切れる17時までにお返事ください。",
+          "limit": "読み手がA室の定員を知らなければ、変更の必要性が見えない。",
+          "refs": [
+            "course",
+            "intro"
+          ]
+        }
+      ],
+      "synthesis": "相手が知っていることは省ける。迷う場合には「今の部屋では2席足りません」と一文だけ足す。",
+      "refs": [
+        "method",
+        "intro"
+      ],
+      "sectionIds": [
+        "reader",
+        "situation",
+        "headline"
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "14人という数字を、どちら向きに読むか",
+      "context": "幹事の調査と、報告を受ける人への提案は、同じ図にしなくていい。",
+      "sides": [
+        {
+          "label": "問題を分ける",
+          "support": "本当に14人か。全員が座れるか。費用や利用条件に差はないか。",
+          "limit": "調べる項目を並べるだけでは、何を提案したいのかは分からない。",
+          "refs": [
+            "glossary"
+          ]
+        },
+        {
+          "label": "判断を結ぶ",
+          "support": "14人で12席なら不足する。16席なら全員が座れる。ならば変更を提案する。",
+          "limit": "調べないまま14人という前提を受け入れると、誤った提案も整って見える。",
+          "refs": [
+            "method",
+            "talk"
+          ]
+        }
+      ],
+      "synthesis": "前者はロジック・ツリー、後者はピラミッド構造として説明できる。提案を組む途中でまた調査が必要になることもある。",
+      "refs": [
+        "glossary",
+        "method"
+      ],
+      "sectionIds": [
+        "problem",
+        "count"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "mail",
+      "q": "「土曜の予約について」という件名を、返事の要る相談だと分かるように直すなら？",
+      "a": "たとえば「土曜の会場をB室に変更していいですか？　本日17時までにご返信を」。まだ決まっていないので、決定通知と読める件名は避ける。",
+      "refs": [
+        "review",
+        "course"
+      ],
+      "sectionIds": [
+        "headline",
+        "reader"
+      ]
+    },
+    {
+      "id": "deadline",
+      "q": "B室の仮予約が明日まで延びた。提案のどの部分を直せばいい？",
+      "a": "返事の期限と急ぐ理由。人数、料金、定員が同じなら、部屋を替える理由まで書き換える必要はない。",
+      "refs": [
+        "course",
+        "workbook"
+      ],
+      "sectionIds": [
+        "why"
+      ]
+    },
+    {
+      "id": "change",
+      "q": "14人を10人に直すと、どの一文がまず成立しなくなる？",
+      "a": "「今の部屋では2人が座れない」。12席のA室で2席余る。違う理由がなければ、変更の提案自体も引っ込める。",
+      "refs": [
+        "method",
+        "course"
+      ],
+      "sectionIds": [
+        "summary"
+      ]
+    },
+    {
+      "id": "overlap",
+      "q": "初参加10人、学生4人。初参加の学生が2人なら、定員12人の部屋で足りる？",
+      "a": "この二群で数えた実人数は10＋4−2＝12人。ただし学生ではない常連はどちらの群にも入らない。名簿全体と照合するまで、足りるとは言えない。",
+      "refs": [
+        "talk",
+        "mece"
+      ],
+      "sectionIds": [
+        "count"
+      ]
+    },
+    {
+      "id": "capacity",
+      "q": "過去3回は前日に参加者が増えた。今の14人に加えて必ず2席必要？",
+      "a": "増える傾向は考えられても、次回必ず増えるとも、増える人数が2人とも言えない。追加を受けるか、いつ締め切るかも決めたい。",
+      "refs": [
+        "contents",
+        "glossary"
+      ],
+      "sectionIds": [
+        "logic"
+      ]
+    },
+    {
+      "id": "reroute",
+      "q": "B室は階段でしか行けず、階段を使えない人がいた。まず何を変える？",
+      "a": "「全員が座れる」を、全員が部屋までたどり着いて席に着けることとして考え直す。部屋の候補と移動経路を調べてから改めて提案する。",
+      "refs": [
+        "course",
+        "glossary"
+      ],
+      "sectionIds": [
+        "limit",
+        "problem"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "第1部　書く技術（1〜5章）",
+      "question": "読み手の問いをどう見つけ、その答えをどういう順に置くか。",
+      "state": "邦訳の一部と著者解説",
+      "refs": [
+        "contents",
+        "excerpt",
+        "intro"
+      ]
+    },
+    {
+      "label": "第2部　考える技術（6〜7章）",
+      "question": "なぜその順なのか。並べた事実を一緒に見ると、初めて何が言えるか。",
+      "state": "目次と公開資料から整理",
+      "refs": [
+        "contents",
+        "talk",
+        "course"
+      ]
+    },
+    {
+      "label": "第3部　問題解決の技術（8〜9章）",
+      "question": "提案の前に、何を問題とし、何を確認する必要があるか。",
+      "state": "目次と著者の講義概要",
+      "refs": [
+        "contents",
+        "course"
+      ]
+    },
+    {
+      "label": "第4部　表現の技術（10〜11章）",
+      "question": "考えた筋道を、見出しや個々の文にどう反映するか。",
+      "state": "目次と版元の解説",
+      "refs": [
+        "contents",
+        "review"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1章",
+      "title": "読み手の負担を減らす",
+      "sectionIds": [
+        "reader",
+        "summary"
+      ],
+      "note": "版元記事で紹介される邦訳5頁と著者の説明から、事実を束ねて伝える意味を整理。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "excerpt",
+        "method"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "縦に読む、横に読む",
+      "sectionIds": [
+        "why"
+      ],
+      "note": "考えのつながりを、講義の説明と関連演習書の目次から補った。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "course",
+        "workbook"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "書く前に答えを探す",
+      "sectionIds": [
+        "summary",
+        "reader"
+      ],
+      "note": "著者の公開解説をもとに、数字から判断を導く例を作成。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "method"
+      ]
+    },
+    {
+      "part": "第4章",
+      "title": "問いを共有する導入",
+      "sectionIds": [
+        "situation"
+      ],
+      "note": "版元の記事で紹介される邦訳47頁の導入の説明を参照。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "intro",
+        "scq"
+      ]
+    },
+    {
+      "part": "第5章",
+      "title": "前提と傾向を区別する",
+      "sectionIds": [
+        "logic"
+      ],
+      "note": "章の主題を目次で確認。定員と過去の申込数の対比はガイド独自。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "glossary",
+        "jp"
+      ]
+    },
+    {
+      "part": "第6章",
+      "title": "説明に合う順番を選ぶ",
+      "sectionIds": [
+        "order"
+      ],
+      "note": "邦訳17頁の紹介を手掛かりに、四つの順序を説明。第6章の本文からの引用ではない。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "excerpt"
+      ]
+    },
+    {
+      "part": "第7章",
+      "title": "見出しと要約を区別する",
+      "sectionIds": [
+        "summary",
+        "count"
+      ],
+      "note": "著者の講義概要と取材記事から、どんなまとまりなら結論が出るかを解説。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "course",
+        "talk"
+      ]
+    },
+    {
+      "part": "第8章",
+      "title": "解決したい問題を絞る",
+      "sectionIds": [
+        "problem"
+      ],
+      "note": "講義の問題設定を参考に、会場を替えるという案を疑ってみる。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "course"
+      ]
+    },
+    {
+      "part": "第9章",
+      "title": "調査する箇所を分ける",
+      "sectionIds": [
+        "problem",
+        "count"
+      ],
+      "note": "目次の主題に合わせ、関連するグロービスの解説で分析と伝達を比べた。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "glossary"
+      ]
+    },
+    {
+      "part": "第10章",
+      "title": "文書の組み立てを見せる",
+      "sectionIds": [
+        "headline"
+      ],
+      "note": "版元記事の説明に、本ガイドのメールの件名を対応させた。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "review"
+      ]
+    },
+    {
+      "part": "第11章",
+      "title": "言い回しに判断を表す",
+      "sectionIds": [
+        "headline",
+        "reader"
+      ],
+      "note": "主題は目次で確認。相談と確定を動詞で示す例は本ガイド独自。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "course"
+      ]
+    },
+    {
+      "part": "追補A",
+      "title": "問題の形が定まっていないとき",
+      "sectionIds": [],
+      "note": "版元の目次で存在と主題のみを確認。本文は未確認。",
+      "state": "missing",
+      "refs": [
+        "contents"
+      ]
+    },
+    {
+      "part": "追補B",
+      "title": "要点の振り返り",
+      "sectionIds": [],
+      "note": "版元の目次で存在と主題のみを確認。本文は未確認。",
+      "state": "missing",
+      "refs": [
+        "contents"
+      ]
+    }
+  ],
+  "gaps": [
+    "邦訳は版元記事に掲載された5・17・47頁の一部を参照した。各章の全文、追補、掲載例や図は照合していない。",
+    "英語版の公式案内と日本語版の目次では章と付録の数が違う。個々の章の対応や編集過程は未確認。",
+    "読書会の事例は説明のための架空の設定。特定の手順で必ず承認を得られるという実証ではない。"
+  ],
+  "seo": {
+    "title": "ミント『考える技術・書く技術』の要約｜ピラミッド原則をメールの例で解説",
+    "description": "バーバラ・ミント『考える技術・書く技術』新版を、読書会のメールを書き直して解説。14人に12席という数字から、読み手の疑問、ピラミッド原則の使い方、結論の落とし穴まで追います。",
+    "primaryKeyword": "考える技術 書く技術",
+    "intro": "14人の読書会に12席の部屋。なぜ「変更してください」だけでは足りないのか。メールの書き直しで要点をつかみ、提案そのものを疑うところまで試す。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads、日本・日本語、2025年12月〜2026年11月。38入力、正規化後37件のうち、月別12件がそろう27語を記録。残る10語は需要ゼロとみなさない。",
+    "suggestSource": "Googleサジェスト、5起点語・前後15リクエスト成功。空白と英字の大小を除いて候補と一致する出現回数。",
+    "competitionNote": "広告競合は自然検索の難易度ではない。中黒の有無を分けて加算せず、著者名の語順違いも合算しない。",
+    "keywords": [
+      {
+        "keyword": "考える技術 書く技術",
+        "normalized": "考える 技術 書く 技術",
+        "monthlySearches": 3600,
+        "adsCompetitionIndex": 52,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "書名で探す読者向け。近い題名もあるため、著者と新版の表記を併記する。"
+      },
+      {
+        "keyword": "ピラミッド原則",
+        "normalized": "ピラミッド 原則",
+        "monthlySearches": 90,
+        "adsCompetitionIndex": 17,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "書名の副題にある原則から入り、具体例で使い方を示す。"
+      },
+      {
+        "keyword": "バーバラ ミント",
+        "normalized": "バーバラ ミント",
+        "monthlySearches": 880,
+        "adsCompetitionIndex": 18,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "著者の発言とガイドでの応用を分ける。"
+      },
+      {
+        "keyword": "ピラミッドストラクチャー",
+        "normalized": "ピラミッド ストラクチャー",
+        "monthlySearches": 2900,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "図の型だけを求める需要もあるため、理由と結論の関係に絞る。"
+      },
+      {
+        "keyword": "考える技術 書く技術 要約",
+        "normalized": "考える 技術 書く 技術 要約",
+        "monthlySearches": 140,
+        "adsCompetitionIndex": 13,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "初めての読者が全体を理解できる短い要旨。"
+      },
+      {
+        "keyword": "考える技術 書く技術 まとめ",
+        "normalized": "考える 技術 書く 技術 まとめ",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "同じページの重要点と対応。"
+      },
+      {
+        "keyword": "考える技術 書く技術 難しい",
+        "normalized": "考える 技術 書く 技術 難しい",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 16,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "専門用語より先に日常の連絡で仕組みを示す。"
+      },
+      {
+        "keyword": "考える技術 書く技術 ワークブック",
+        "normalized": "考える 技術 書く 技術 ワークブック",
+        "monthlySearches": 90,
+        "adsCompetitionIndex": 23,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "演習書と本編を区別。"
+      },
+      {
+        "keyword": "新版 考える技術 書く技術",
+        "normalized": "新版 考える 技術 書く 技術",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 65,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "版元表記どおり1999年の新版に限定。"
+      },
+      {
+        "keyword": "ピラミッドストラクチャー 例",
+        "normalized": "ピラミッド ストラクチャー 例",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "読書会の一通を図の具体例に。"
+      },
+      {
+        "keyword": "scq フレームワーク",
+        "normalized": "scq フレーム ワーク",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "読み手の疑問に至る三つの段階を説明。"
+      },
+      {
+        "keyword": "mece 例",
+        "normalized": "mece 例",
+        "monthlySearches": 110,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "誤って人数を足してしまう場面に限定。"
+      },
+      {
+        "keyword": "バーバラ ミント ピラミッド原則",
+        "normalized": "バーバラ ミント ピラミッド 原則",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "著者名と原則での照合。"
+      },
+      {
+        "keyword": "入門 考える技術 書く技術",
+        "normalized": "入門 考える 技術 書く 技術",
+        "monthlySearches": 390,
+        "adsCompetitionIndex": 48,
+        "suggestHits": 1,
+        "role": "support",
+        "reason": "新版と別著作の違いを明示。"
+      },
+      {
+        "keyword": "伝わる文章 書き方",
+        "normalized": "伝わる 文章 書き方",
+        "monthlySearches": 90,
+        "adsCompetitionIndex": 73,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "文章全般の作法に広がるため。"
+      },
+      {
+        "keyword": "scqa 例",
+        "normalized": "scqa 例",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "SCQに続く答えまでを自作の例で示す。"
+      },
+      {
+        "keyword": "考える技術 書く技術 読みにくい",
+        "normalized": "考える 技術 書く 技術 読み にくい",
+        "monthlySearches": 50,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "用語や章の行き来に詰まる人が一つの例でつかめるようにする。"
+      },
+      {
+        "keyword": "バーバラ ミント 考える技術 書く技術",
+        "normalized": "バーバラ ミント 考える 技術 書く 技術",
+        "monthlySearches": 390,
+        "adsCompetitionIndex": 37,
+        "suggestHits": 4,
+        "role": "secondary",
+        "reason": "著者・対象書籍を明示。"
+      },
+      {
+        "keyword": "考える技術 書く技術 バーバラミント",
+        "normalized": "考える 技術 書く 技術 バーバラ ミント",
+        "monthlySearches": 390,
+        "adsCompetitionIndex": 37,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "著者・書名の語順違い。重なりがあるため検索数は合算しない。"
+      },
+      {
+        "keyword": "考える技術 書く技術 問題解決力を伸ばすピラミッド原則",
+        "normalized": "考える 技術 書く 技術 問題 解決 力 を 伸ばす ピラミッド 原則",
+        "monthlySearches": 170,
+        "adsCompetitionIndex": 27,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "副題まで含めて対象書を特定。"
+      },
+      {
+        "keyword": "ピラミッドストラクチャー 練習問題",
+        "normalized": "ピラミッド ストラクチャー 練習 問題",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "部屋の予約をテーマにした独自の確認問題。"
+      },
+      {
+        "keyword": "ロジックツリー ピラミッドストラクチャー 違い",
+        "normalized": "ロジック ツリー ピラミッド ストラクチャー 違い",
+        "monthlySearches": 50,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "人数の調査と会場変更の提案の対比。"
+      },
+      {
+        "keyword": "考える技術 書く技術 山崎",
+        "normalized": "考える 技術 書く 技術 山崎",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 20,
+        "suggestHits": 1,
+        "role": "support",
+        "reason": "訳者が自ら書いた別著作を案内。"
+      },
+      {
+        "keyword": "考える技術 書く技術 板坂元",
+        "normalized": "考える 技術 書く 技術 板 坂元",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 16,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "別の著者を指す語で、この版を意図しない。"
+      },
+      {
+        "keyword": "考える技術 書く技術 どっち",
+        "normalized": "考える 技術 書く 技術 どっち",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "新版・入門・演習書を使い分ける。"
+      },
+      {
+        "keyword": "ピラミッドストラクチャー とは",
+        "normalized": "ピラミッド ストラクチャー とは",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "用語の説明を具体例につなぐ。"
+      },
+      {
+        "keyword": "バーバラ ミント ピラミッドストラクチャー",
+        "normalized": "バーバラ ミント ピラミッド ストラクチャー",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 4,
+        "role": "support",
+        "reason": "著者が構造をなぜ重視するか。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "考える技術 書く技術 要約",
+        "intent": "事実から提案へ、提案から理由へと往復する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "ピラミッド原則",
+        "intent": "読み手の疑問、理由、結論の意味をつかむ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "ピラミッドストラクチャー 例",
+        "intent": "会場を替える二つの理由を図で比べる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "考える技術 書く技術",
+        "intent": "読書会の連絡を組み直しながら原則を試す",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "ピラミッドストラクチャー 練習問題",
+        "intent": "数え方の誤りや結論の弱さを自分で確かめる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "新版 考える技術 書く技術",
+        "intent": "邦訳の四部構成を把握する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "考える技術 書く技術 目次",
+        "intent": "11章と追補の確認状況をたどる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "バーバラ ミント 考える技術 書く技術",
+        "intent": "邦訳の目次、著者の言葉、別冊を区別する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "ロジックツリー ピラミッドストラクチャー 違い",
+        "intent": "問題を分ける作業と提案をまとめる作業を比べる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "考える技術 書く技術 問題解決力を伸ばすピラミッド原則",
+        "intent": "読書会の事例と本の主張を切り分ける",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-reader",
+        "keyword": "考える技術 書く技術 読みにくい",
+        "intent": "幹事が書きたいことと、相手が決めたいこと",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-situation",
+        "keyword": "scq フレームワーク",
+        "intent": "相手が「何の話？」と思うときの最初の一行",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-summary",
+        "keyword": "考える技術 書く技術 まとめ",
+        "intent": "「人数と会場について」は何も判断していない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-why",
+        "keyword": "ピラミッドストラクチャー 例",
+        "intent": "「なぜ？」のあとに、どの文が続くか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-order",
+        "keyword": "ピラミッド原則 並べ方",
+        "intent": "並べ方を変えると、見つけやすい答えも変わる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-logic",
+        "keyword": "ピラミッド原則 演繹 帰納",
+        "intent": "「入れない」と「次も増えそう」は確かさが違う",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-count",
+        "keyword": "mece 例",
+        "intent": "10人と4人を足しても14人とは限らない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-problem",
+        "keyword": "ロジックツリー ピラミッドストラクチャー 違い",
+        "intent": "席を増やす前に、何を確かめるか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-headline",
+        "keyword": "考える技術 書く技術 件名",
+        "intent": "件名を見ただけで、返事が要ると分かるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-limit",
+        "keyword": "ピラミッド原則 限界",
+        "intent": "きれいに書けても、提案が正しいとは限らない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-editions",
+        "keyword": "考える技術 書く技術 どっち",
+        "intent": "新版・入門・ワークブック、どれを開いている？",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-numbers",
+        "keyword": "新版 考える技術 書く技術",
+        "intent": "英語で第12章とあっても、日本語版を探し回らなくていい",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-scq",
+        "keyword": "scqa 例",
+        "intent": "相手の疑問が生まれるまで",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-proposal",
+        "keyword": "ピラミッドストラクチャー とは",
+        "intent": "ピラミッドの頂点",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-seats",
+        "keyword": "ピラミッドストラクチャー 例",
+        "intent": "理由を一段まとめる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-cost",
+        "keyword": "ピラミッド原則 比較",
+        "intent": "同じ基準で比べる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-counting",
+        "keyword": "mece 例",
+        "intent": "同じ人を二度数えず、誰も落とさない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-deduction",
+        "keyword": "演繹法 前提 例",
+        "intent": "規則を当てはめる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-induction",
+        "keyword": "帰納法 傾向 例",
+        "intent": "似た事例から傾向を読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-analysis",
+        "keyword": "ロジックツリー ピラミッドストラクチャー 違い",
+        "intent": "何を調べるかを分ける",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-letter",
+        "keyword": "考える技術 書く技術 難しい",
+        "intent": "最初の一行で、相手に何を判断してほしいかをはっきりさせる。",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-check",
+        "keyword": "ピラミッド原則",
+        "intent": "数字の並べ方と確かさを見直し、部屋を替えずに済む可能性も調べる。",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-use",
+        "keyword": "考える技術 書く技術 読みにくい",
+        "intent": "見出しから一つ直す。書き直したあとにも残る思い込みを点検する。",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-books",
+        "keyword": "考える技術 書く技術 ワークブック",
+        "intent": "新版と入門書、別冊の演習書、英語版で章番号を混同しない。",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.diamond.co.jp/book/9784478490273.html",
+        "note": "書誌と対象の版を固定。"
+      },
+      {
+        "url": "https://diamond.jp/articles/-/343823",
+        "note": "版元が紹介する順序と読者の負担を、独自の例でつなぐ。"
+      },
+      {
+        "url": "https://www.diamond.co.jp/book/9784478014585.html",
+        "note": "入門書と新版を区別し、訳者と著者の違いを示す。"
+      },
+      {
+        "url": "https://mba.globis.ac.jp/about_mba/glossary/detail-11937.html",
+        "note": "調べる作業と伝える作業を同じ題材で比較する。"
+      }
+    ],
+    "angle": "「事実を並べただけのメール」「結論が分かる提案」「その結論が覆る数え方」の三段階を、同じ読書会で試せるようにした。"
+  }
+}

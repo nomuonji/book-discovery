@@ -1,0 +1,1763 @@
+{
+  "slug": "fromm-escape-from-freedom",
+  "title": "自由からの逃走",
+  "author": "エーリッヒ・フロム",
+  "isbn": "9784488006518",
+  "edition": "東京創元社・現代社会科学叢書／日高六郎訳",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "日高六郎訳の書誌と目次を軸に、英語原著の一部を著作権管理元の用語集で、他の論点を研究書・大学論文等で照合した。邦訳や英語版の全章は通読していない。読書会は解説のために作った例で、原著の逸話ではない。",
+  "question": "読書会の全員が同じ本を選んだ。各人が自分で選んだ場合と、誰も自分では選んでいない場合を、どう見分けるか。",
+  "thesis": "一冊を手に取る自由には、他人に指定されないことと、自分で感じ、判断し、誰かと読み合えることの二つの面がある。前者を得た人が、孤立を恐れて周囲の望みをそのまま自分の望みだと感じることもある。そこに目を向けると、権力者への服従を問題にした本が、なぜ最後に民主主義と自発性を論じるのかが見えてくる。",
+  "thesisRefs": [
+    "toc",
+    "yamashita",
+    "boeree"
+  ],
+  "sources": [
+    {
+      "id": "jp",
+      "title": "自由からの逃走｜エーリッヒ・フロム／日高六郎訳",
+      "publisher": "東京創元社",
+      "url": "https://www.tsogen.co.jp/np/isbn/9784488006518",
+      "type": "対象版の公式案内",
+      "checked": "2026-12-16",
+      "evidenceClass": "版元書誌",
+      "accessNote": "ISBN、著訳者、叢書、338頁、初版1951年12月30日の表記と内容紹介を確認。初版日は個々の刷の刊行日ではない。"
+    },
+    {
+      "id": "toc",
+      "title": "自由からの逃走 新版｜目次",
+      "publisher": "リブライズ",
+      "url": "https://librize.com/items/31044?locale=ja",
+      "type": "同一ISBNの目次",
+      "checked": "2026-12-16",
+      "evidenceClass": "書誌の補助資料",
+      "accessNote": "日高六郎訳の全7章と付録、見出し・節順を照合した。1984年4月の発行表記を初版刊行日としてはいない。"
+    },
+    {
+      "id": "us",
+      "title": "Escape from Freedom",
+      "publisher": "Macmillan / Henry Holt",
+      "url": "https://us.macmillan.com/books/9780805031492/escapefromfreedom/",
+      "type": "英語版公式案内",
+      "checked": "2026-12-16",
+      "evidenceClass": "書誌・作品概要",
+      "accessNote": "原題、1941年の初刊、権威主義と孤立をめぐる紹介を確認。リンク先は初版の全文ではない。"
+    },
+    {
+      "id": "depend",
+      "title": "Erich Fromm Glossary：masochism",
+      "publisher": "Literary Estate of Erich Fromm",
+      "url": "https://fromm-online.org/wp-content/uploads/glossar/085-230.pdf",
+      "type": "原著の英語抜粋と書誌",
+      "checked": "2026-12-16",
+      "evidenceClass": "原著の部分確認",
+      "accessNote": "英語原著1941年版221頁、266–267頁として掲載された箇所を参照。服従と支配に共通する動機を確認。"
+    },
+    {
+      "id": "social",
+      "title": "Erich Fromm Glossary：social character",
+      "publisher": "Literary Estate of Erich Fromm",
+      "url": "https://fromm-online.org/wp-content/uploads/glossar/048-278.pdf",
+      "type": "原著の英語抜粋と書誌",
+      "checked": "2026-12-16",
+      "evidenceClass": "原著の部分確認",
+      "accessNote": "1941年版298–299頁の部分と、1949年および1976年の別の著作からの箇所を区別。個人と社会の相互作用を照合した。"
+    },
+    {
+      "id": "yamashita",
+      "title": "山下剛「マズロー自己実現論の経営学における意味：フロムの自由論の視点から」",
+      "publisher": "北九州市立大学『商経論集』第50巻、2015年",
+      "url": "https://kitakyu.repo.nii.ac.jp/record/429/files/%EF%BC%88SR00501234YT%29%E5%B1%B1%E4%B8%8B%E5%89%9BP.171%EF%BD%9EP.197.pdf#page=16",
+      "type": "研究論文・第3節",
+      "checked": "2026-12-16",
+      "evidenceClass": "研究者の解説と原著の間接参照",
+      "accessNote": "論文186–188頁付近の自発性、独創性、愛と仕事の議論と、三つの逃避を確認。論者が参照した英語版の頁を邦訳の頁には置き換えていない。"
+    },
+    {
+      "id": "boeree",
+      "title": "C. George Boeree, Personality Theories: Erich Fromm",
+      "publisher": "Shippensburg University 掲載・C. George Boeree",
+      "url": "https://webspace.ship.edu/cgboer/fromm.html",
+      "type": "心理学の講義資料",
+      "checked": "2026-12-16",
+      "evidenceClass": "第三者による概念の解説",
+      "accessNote": "個人化と孤立、服従と支配、破壊、周囲との同一化を説明する箇所を参照。講義者の現代例は原著の記述と区別する。"
+    },
+    {
+      "id": "funk",
+      "title": "Rainer Funk, Erich Fromm: The Courage to Be Human",
+      "publisher": "Continuum / Fromm-Online",
+      "url": "https://fromm-online.org/wp-content/uploads/FUNK/Funk_R_1982b.pdf#page=125",
+      "type": "研究書・英語版1982年",
+      "checked": "2026-12-16",
+      "evidenceClass": "研究者による原著の引用",
+      "accessNote": "注105（公開版の125–126枚目）にある『自由からの逃走』英語版81頁への言及を確認。ルターについてのフロムの解釈であり、宗教改革の定説ではない。"
+    },
+    {
+      "id": "war",
+      "title": "Neil McLaughlin, Sociology in a World at War: Escape from Freedom",
+      "publisher": "Bristol University Press / Cambridge Core",
+      "url": "https://www.cambridge.org/core/books/abs/erich-fromm-and-global-public-sociology/sociology-in-a-world-at-war-escape-from-freedom/5DAE8D7A4BA0BDB5AF270C6666BE2813",
+      "type": "研究書・第1章の公開要旨",
+      "checked": "2026-12-16",
+      "evidenceClass": "成立事情",
+      "accessNote": "ニューヨーク亡命中の執筆と、欧州でのファシズム拡大を背景とする1941年の刊行を確認。章全文は未確認。"
+    },
+    {
+      "id": "jpstudy",
+      "title": "田中浩ほか「自由からの逃走」",
+      "publisher": "小学館『日本大百科全書』・ブリタニカ国際大百科事典など／コトバンク",
+      "url": "https://kotobank.jp/word/%E8%87%AA%E7%94%B1%E3%81%8B%E3%82%89%E3%81%AE%E9%80%83%E8%B5%B0-76808",
+      "type": "百科事典の複数の解説",
+      "checked": "2026-12-16",
+      "evidenceClass": "本書の論旨と歴史的位置づけ",
+      "accessNote": "日本大百科全書の社会心理学的な問い、ブリタニカの下層中産階級への着目、世界大百科事典の二つの自由についての説明を参照。"
+    },
+    {
+      "id": "history",
+      "title": "Conan Fischer, The formation of the Nazi constituency: the working classes",
+      "publisher": "Manchester University Press / Cambridge Core",
+      "url": "https://www.cambridge.org/core/books/abs/rise-of-the-nazis/formation-of-the-nazi-constituency-the-working-classes/B20FCF54CDEDC82BB253469AD088F0CE",
+      "type": "歴史研究書・第6章の公開要旨",
+      "checked": "2026-12-16",
+      "evidenceClass": "別の研究視点",
+      "accessNote": "労働者の支持と失業、年齢、政治文化など複数の要因を扱う概要を確認。フロムに直接反論する章とはみなさない。"
+    },
+    {
+      "id": "yan",
+      "title": "矢野秀武「自由からの逃走（エーリッヒ・フロム著；日高六郎訳）」",
+      "publisher": "駒澤大学図書館",
+      "url": "https://www.komazawa-u.ac.jp/facilities/library/plan-special-feature/gannoubichoku/2021/0901-12672.html",
+      "type": "教員による紹介と現代への応用",
+      "checked": "2026-12-16",
+      "evidenceClass": "個人による読解",
+      "accessNote": "身分・地縁からの解放と孤独、権威主義の両面の説明を確認。SNSの例は紹介者が考えたものである。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "problem",
+      "heading": "奪われる側だけ見ていると、何を見落とすか",
+      "stance": "1941年に立てられた問い",
+      "body": "不自由はふつう、命令する者と、それに抵抗する者の話として語れる。フロムの問いは、その図に収まらない。人は命令する力を、みずから後押しすることがある。なぜか。ナチスを逃れてニューヨークで執筆した彼は、生活が不安定になったとき、何を約束する思想が心強く響くのかを考えた。自由一般を嫌う人の性格診断ではなく、ある社会が、ある欲求を育てる過程を探った。",
+      "refs": [
+        "war",
+        "us",
+        "jpstudy"
+      ]
+    },
+    {
+      "id": "two",
+      "heading": "「もう従わなくていい」の先に残る問い",
+      "stance": "第2・4・7章をつなぐ読み方",
+      "body": "家業を継がなくてよくなった人を考える。家に将来を縛られないという意味では、自由になった。だが、何をしたいのか見当もつかず、自分に役割があるとも感じられないなら、自由が増えた実感は乏しいかもしれない。何かの拘束を解く「〜からの自由」と、自分の考えや感情を生かして行動する「〜への自由」のずれだ。家業を選び直した人が、家を出た人より不自由だとも限らない。",
+      "refs": [
+        "jpstudy",
+        "yamashita",
+        "yan"
+      ]
+    },
+    {
+      "id": "reform",
+      "heading": "教会から離れれば、心も自由になるのか",
+      "stance": "宗教改革についてのフロムの議論",
+      "body": "第3章で時代をさかのぼるのは、ある権威を退けたことが別の権威への依存と両立する例を探るためだ。フロムのルター解釈では、教会の仲立ちを必要としなくなった個人は、神の前に一人で立つ。そこで人間の力の乏しさが強調されれば、神にすべてを委ねることが切実な救いにもなる。これは信仰が心理的に果たしうる役割についての読みで、信徒全員の動機の説明ではない。",
+      "refs": [
+        "toc",
+        "funk",
+        "boeree"
+      ]
+    },
+    {
+      "id": "three",
+      "heading": "従う、消す、周囲に溶け込む",
+      "stance": "第5章・逃避のメカニズム",
+      "body": "「権威主義」では、強い人の一部になったり、逆に相手を支配下に置いたりする。どちらも力の差で相手とつながろうとする。これに対し「破壊性」では、自分を脅かす相手や状況をなくそうとする。「機械的画一性」では、周囲が期待する感じ方や考え方を自分自身のものとして引き受け、違いを意識せずに済む。三つは順番に通る段階ではない。",
+      "refs": [
+        "toc",
+        "boeree",
+        "depend"
+      ]
+    },
+    {
+      "id": "power",
+      "heading": "他人に命令できる人が、なぜ相手を必要とするのか",
+      "stance": "英語原著の一節を読む",
+      "body": "従う側が、頼る相手を必要とするのは分かりやすい。では命令する側はどうか。自分が強いと感じられるのが誰かを従わせている間だけなら、相手が独り立ちすることは、むしろ不安の種になる。フロムが支配と服従を近いものとみる理由はここだ。頼まれて役割を引き受けたり、詳しい人の助言を受けたりすること自体を指すのではない。",
+      "refs": [
+        "depend",
+        "yan"
+      ]
+    },
+    {
+      "id": "history",
+      "heading": "どの人に響いたかと、政権を得た理由は違う",
+      "stance": "第6章と別の歴史研究",
+      "body": "フロムはとりわけ当時のドイツの下層中産階級に注目し、強い権威への服従と、より弱い相手を支配したい欲求の結びつきを読んだ。ところが、歴史家フィッシャーの研究が扱うように、労働者層にも支持は広がり、不況の暮らしへの影響や失業、世代、政治文化も絡む。人を引きつける心理を描けたとしても、それだけで支持者の内訳や政治の帰結まで説明したことにはならない。",
+      "refs": [
+        "jpstudy",
+        "history"
+      ]
+    },
+    {
+      "id": "same",
+      "heading": "ランキングが消えても、その本を選ぶか",
+      "stance": "第7章に重ねる独自の例",
+      "body": "売上１位の小説を会に持っていく。本当は別の本を読みたいが、今日は皆の希望に譲った。それなら、自分と周囲の希望の違いは分かっている。怖いのは「１位の本を読むのが普通だ」と思ううちに、ほかに何が読みたかったのかさえ分からなくなる場合だ。逆に、売上表がきっかけでも、書き出しの一行が忘れられず選んだのなら、他人と同じ選択にも自分の経験がある。",
+      "refs": [
+        "yamashita",
+        "boeree"
+      ]
+    },
+    {
+      "id": "positive",
+      "heading": "自発的な人は、誰にも頼らないのか",
+      "stance": "第7章・自由と自発性",
+      "body": "同じ小説のラストを、一人は和解と読み、一人は諦めと読む。二人は意見が違うからこそ、もう一度それぞれが気になった箇所を持ち寄れる。自分の感じ方を消さず、相手の発見にも動かされる。フロムが積極的な自由を、愛や創造的な仕事に見いだす理由を考えるための例だ。自発性はその場の思いつきとも、一人で何でもできることとも違う。",
+      "refs": [
+        "yamashita",
+        "jpstudy"
+      ]
+    },
+    {
+      "id": "society",
+      "heading": "「自由に選んでいい」と言いながら、何に拍手しているか",
+      "stance": "付録・社会的性格",
+      "body": "毎回、話題作を持ってきた人だけが大歓迎される会を想像しよう。初めは反応を気にして選んでいた人も、いつしか話題作ばかり気になり、その熱気がまた次の人の選び方を変えるかもしれない。フロムの「社会的性格」は、本来は社会の生活条件に応じて集団の人々に育つ共通の傾向を指す。この小さな例で試したいのは、環境が望みを形づくり、その望みが環境を支え返すという往復だ。",
+      "refs": [
+        "social",
+        "jpstudy"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "problem",
+      "sectionId": "problem",
+      "claim": "本書の問題は強制だけでなく、なぜ権威への服従が魅力を持ちうるかにある。",
+      "locator": "版元の作品概要と、McLaughlinの第1章要旨にある執筆時の状況を照合。",
+      "refs": [
+        "war",
+        "us",
+        "jpstudy"
+      ]
+    },
+    {
+      "id": "two",
+      "sectionId": "two",
+      "claim": "伝統的な拘束が解けることと、個人が自分の力を発揮できることは別の問題だ。",
+      "locator": "ブリタニカ、世界大百科事典の説明と山下論文第3節。家業はこのガイドの例。",
+      "refs": [
+        "jpstudy",
+        "yamashita",
+        "yan"
+      ]
+    },
+    {
+      "id": "reform",
+      "sectionId": "reform",
+      "claim": "フロムはルターの教えに、教会の権威からの解放と神への徹底した服従の両面を見た。",
+      "locator": "Funkの注105が引く英語原著81頁。ルター自身の著作の検証ではない。",
+      "refs": [
+        "funk"
+      ]
+    },
+    {
+      "id": "three",
+      "sectionId": "three",
+      "claim": "第5章は権威主義、破壊性、機械的画一性を区別する。",
+      "locator": "同一ISBNの目次の第5章第1〜3節とBoereeの三分類を照合。原著抜粋は主に最初の型を裏づける。",
+      "refs": [
+        "toc",
+        "boeree",
+        "depend"
+      ]
+    },
+    {
+      "id": "power",
+      "sectionId": "power",
+      "claim": "フロムは、他人を支配する欲求と強い力に従う欲求に、孤立に耐えがたいという共通の背景を見る。",
+      "locator": "著作権管理元の用語集が掲げる1941年版221頁の抜粋。指導を一律に問題視しない点は本ガイドの適用上の留保。",
+      "refs": [
+        "depend",
+        "yan"
+      ]
+    },
+    {
+      "id": "history",
+      "sectionId": "history",
+      "claim": "フロムが重視した集団の心理と、実際の支持層の広がりは異なる検討を要する。",
+      "locator": "ブリタニカの本書紹介とFischer第6章の公開要旨を比較した。両者を対照させるのは本ガイドの判断。",
+      "refs": [
+        "jpstudy",
+        "history"
+      ]
+    },
+    {
+      "id": "same",
+      "sectionId": "same",
+      "claim": "フロムのいう独自の考えは、誰も考えたことのない奇抜な意見とは限らない。",
+      "locator": "山下論文の注16が参照する英語版241頁。読書会とランキングは本ガイドが独自に組み立てた比較。",
+      "refs": [
+        "yamashita"
+      ]
+    },
+    {
+      "id": "positive",
+      "sectionId": "positive",
+      "claim": "自発的な活動では、自分の個性を保ったまま他者や世界と関係を結べる。",
+      "locator": "山下論文第3節が紹介する英語版29頁と257–259頁。読書会のやり取りは著者の逸話ではない。",
+      "refs": [
+        "yamashita"
+      ]
+    },
+    {
+      "id": "society",
+      "sectionId": "society",
+      "claim": "社会条件の変化は、欲求や不安の変化を通じて思想の受け入れられ方に作用し、思想も人々の傾向を強めうる。",
+      "locator": "著作権管理元の用語集にある1941年版298–299頁の部分。1949年の説明とは分けて参照。",
+      "refs": [
+        "social"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "from",
+      "name": "〜からの自由",
+      "label": "外からの縛りが解ける",
+      "explanation": "身分や権威などに行き先を決められなくなること。消極的自由とも呼ばれる。「消極的」は悪いという意味ではない。",
+      "example": "課題図書がなくなり、自分で本を選べる。",
+      "refs": [
+        "jpstudy",
+        "yamashita"
+      ],
+      "sectionIds": [
+        "two",
+        "reform"
+      ]
+    },
+    {
+      "id": "isolation",
+      "name": "孤立と無力感",
+      "label": "居場所が決まっていない心細さ",
+      "explanation": "個人として独立する一方で、自分が必要とされる確信や、周りに働きかけられる感覚を失うことがある。",
+      "example": "自分だけ見当違いの本を持っていったら、誰にも相手にされないのではないか。",
+      "refs": [
+        "us",
+        "yan"
+      ],
+      "sectionIds": [
+        "two",
+        "three"
+      ]
+    },
+    {
+      "id": "authority",
+      "name": "権威主義",
+      "label": "力の差にすがる",
+      "explanation": "他人との関係を上下に固定して、独りで立つ不安を和らげようとする。支配と服従の両面がある。",
+      "example": "主宰者の好みを絶対視し、新入りにはそれ以外を選ばせない。",
+      "refs": [
+        "depend",
+        "boeree"
+      ],
+      "sectionIds": [
+        "power",
+        "history"
+      ]
+    },
+    {
+      "id": "destroy",
+      "name": "破壊性",
+      "label": "脅かすものをなくそうとする",
+      "explanation": "相手を従わせて関係を保つより、脅威に感じる対象そのものを取り除こうとする。",
+      "example": "選書を比べられるのが怖くて、会そのものをつぶそうとする。単なる退会とは異なる。",
+      "refs": [
+        "boeree",
+        "toc"
+      ],
+      "sectionIds": [
+        "three"
+      ]
+    },
+    {
+      "id": "conform",
+      "name": "機械的画一性",
+      "label": "周囲の期待を自分の望みと思う",
+      "explanation": "合わせている自覚すら薄れ、周囲の人が求める考え方や感じ方を、自分本来のものとして受け入れる。",
+      "example": "みんなが褒めると分かった途端、最初から感動していたように思える。",
+      "refs": [
+        "boeree",
+        "yamashita"
+      ],
+      "sectionIds": [
+        "same",
+        "three"
+      ]
+    },
+    {
+      "id": "to",
+      "name": "〜への自由",
+      "label": "自分の力を発揮する",
+      "explanation": "みずから考え、感じ、働きかけることで、個性を保ったまま人や世界と結びつけること。積極的自由ともいう。",
+      "example": "一人では分からなかった場面を、仲間の読み方と比べて見直す。",
+      "refs": [
+        "yamashita",
+        "jpstudy"
+      ],
+      "sectionIds": [
+        "positive",
+        "two"
+      ]
+    },
+    {
+      "id": "social",
+      "name": "社会的性格",
+      "label": "社会と心を行き来する",
+      "explanation": "似た条件で暮らす人々に育つ、共通の欲求や感じ方の傾向。全員に同じ性格を割り振る言葉ではない。",
+      "example": "話題作だけが評価される会では、話題作に関心を向ける人が増え、その選び方が次の人の見本にもなる。",
+      "refs": [
+        "social",
+        "jpstudy"
+      ],
+      "sectionIds": [
+        "society"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "from",
+      "to": "isolation",
+      "label": "支えを同時に失えば生じうる",
+      "refs": [
+        "yan",
+        "us"
+      ]
+    },
+    {
+      "from": "from",
+      "to": "to",
+      "label": "縛りが解けただけでは保証されない",
+      "refs": [
+        "jpstudy",
+        "yamashita"
+      ]
+    },
+    {
+      "from": "isolation",
+      "to": "authority",
+      "label": "力のある人と一体になる",
+      "refs": [
+        "depend"
+      ]
+    },
+    {
+      "from": "isolation",
+      "to": "destroy",
+      "label": "怖い対象そのものをなくす",
+      "refs": [
+        "boeree"
+      ]
+    },
+    {
+      "from": "isolation",
+      "to": "conform",
+      "label": "周囲との違いをなくす",
+      "refs": [
+        "boeree"
+      ]
+    },
+    {
+      "from": "isolation",
+      "to": "to",
+      "label": "自分を保ったまま結び直す",
+      "refs": [
+        "yamashita"
+      ]
+    },
+    {
+      "from": "social",
+      "to": "authority",
+      "label": "特定の状況で服従が魅力を持つ一因になる",
+      "refs": [
+        "social",
+        "jpstudy"
+      ]
+    },
+    {
+      "from": "social",
+      "to": "conform",
+      "label": "何を普通と感じるかに関わる",
+      "refs": [
+        "social",
+        "boeree"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "fork",
+      "title": "孤立が怖いとき、何を変えようとするか",
+      "center": "isolation",
+      "members": [
+        "authority",
+        "destroy",
+        "conform",
+        "to"
+      ],
+      "note": "最初の三つは逃避の型。最後はフロムの考えた別の道だ。状況に応じて起こりうる反応で、順番や固定した人間のタイプを示すものではない。"
+    },
+    {
+      "id": "freedoms",
+      "title": "選べるようになると同時に起こること",
+      "center": "from",
+      "members": [
+        "isolation",
+        "to"
+      ],
+      "note": "自由が増えること自体が必ず孤立を招くわけではない。周囲との関係を、自分で結び直せるかが分かれ目になる。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "なぜ、自由を守るだけでなく自由を使う力が問われるのか",
+      "steps": [
+        {
+          "label": "古い縛りと支え",
+          "text": "身分や伝統は人の将来を狭める一方で、居場所や役割を与える面もあった。",
+          "refs": [
+            "yan",
+            "boeree"
+          ]
+        },
+        {
+          "label": "個人になる代償",
+          "text": "しがらみが薄れる。次のつながりがないと、選択の余地は広がっても、自分の力が及ばない感じが強まる。",
+          "refs": [
+            "us",
+            "yamashita"
+          ]
+        },
+        {
+          "label": "逃避が魅力になる時",
+          "text": "その心細さを消すのに、権威にすがる、脅威を消す、周囲に溶け込むという道が手近に見えてくる。",
+          "refs": [
+            "depend",
+            "boeree"
+          ]
+        },
+        {
+          "label": "別の結びつき",
+          "text": "他人の命令を拒むだけでなく、自分の感情や考えを持ち寄って人と何かを生むことができれば、自分を捨てずに孤立を抜け出せる。",
+          "refs": [
+            "yamashita"
+          ]
+        }
+      ],
+      "limit": "これは本書の論理をたどる図式だ。権威主義の成立に必要な条件をすべて列挙したものでも、個人の行動を予言するものでもない。",
+      "refs": [
+        "jpstudy",
+        "history"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "same-book",
+      "title": "三人が同じベストセラーを選んだ",
+      "context": "読書会の架空の例。三人とも同じ本を選び、同じ会で話す。選んだ理由だけを変えてみる。",
+      "sides": [
+        {
+          "label": "納得して選んだ",
+          "support": "話題だから手に取った。冒頭の語り手がどうも信用できない。その理由を誰かと確かめたい。",
+          "limit": "評判がきっかけでも、自分の関心が消えたわけではない。",
+          "refs": [
+            "yamashita"
+          ]
+        },
+        {
+          "label": "意識して譲った",
+          "support": "自分は別の本を読みたい。けれど、初参加の人が入りやすいように今回はこの本にした。",
+          "limit": "周囲に配慮していても、自分と相手の望みを区別できている。",
+          "refs": [
+            "yamashita",
+            "boeree"
+          ]
+        },
+        {
+          "label": "自分の望みが見えなくなった",
+          "support": "最初は退屈だったのに、皆が絶賛すると、自分も最初から感動していたと思うようになった。",
+          "limit": "本当に読み方が変わる場合もある。気持ちが変わった事実だけでは判定できない。",
+          "refs": [
+            "boeree"
+          ]
+        }
+      ],
+      "synthesis": "三冊の表紙を見比べても答えは出ない。何が気になり、どの意見で考えが変わったか。その経緯のほうが手がかりになる。",
+      "sectionIds": [
+        "same",
+        "positive",
+        "three"
+      ],
+      "refs": [
+        "yamashita",
+        "boeree"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "clear",
+      "q": "課題図書がなくなった。どちらの自由が増えたと、すぐに言えるか。",
+      "a": "指定から解かれたという意味の「〜からの自由」。読みたいものを見つけ、自分の関心を生かせるかはまだ分からない。",
+      "sectionIds": [
+        "two"
+      ],
+      "refs": [
+        "jpstudy",
+        "yamashita"
+      ]
+    },
+    {
+      "id": "keep",
+      "q": "支配と破壊では、相手との関係にどんな違いがあるか。",
+      "a": "支配には従う相手が必要だ。破壊性の向かう先は、脅威と感じる相手そのものが消えた状態。両方が混じることもある。",
+      "sectionIds": [
+        "power",
+        "three"
+      ],
+      "refs": [
+        "depend",
+        "boeree"
+      ]
+    },
+    {
+      "id": "guess",
+      "q": "全員が人気作を選んだ。機械的画一性が起きた証拠として十分か。",
+      "a": "十分ではない。各自が異なる疑問を抱いて選んだ可能性も、好みを自覚したうえで人に譲った可能性もある。",
+      "sectionIds": [
+        "same",
+        "positive"
+      ],
+      "refs": [
+        "yamashita",
+        "boeree"
+      ]
+    },
+    {
+      "id": "levels",
+      "q": "不況になると必ず独裁を望む、と言い換えてはいけないのはなぜか。",
+      "a": "社会条件が変わるとどんな不安が育ち、どの思想が人を引きつけるのかが本書の問いだ。不況から結論を直結させれば、異なる集団や政治条件の違いを説明できなくなる。",
+      "sectionIds": [
+        "history",
+        "society"
+      ],
+      "refs": [
+        "social",
+        "history"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "第1〜4章",
+      "question": "個人が生まれる過程で、どんな支えも失われたか。",
+      "state": "問題設定と宗教改革の一例",
+      "refs": [
+        "toc",
+        "funk",
+        "yan"
+      ]
+    },
+    {
+      "label": "第5〜6章",
+      "question": "三つの逃避とナチズムの分析はどう関係するか。",
+      "state": "三分類と権威主義の論点",
+      "refs": [
+        "toc",
+        "depend",
+        "jpstudy"
+      ]
+    },
+    {
+      "label": "第7章・付録",
+      "question": "民主主義のもとで、誰の希望を生きているのか。",
+      "state": "自発性・社会的性格の論点",
+      "refs": [
+        "toc",
+        "social",
+        "yamashita"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1章",
+      "title": "自由を心理学から問う",
+      "sectionIds": [
+        "problem"
+      ],
+      "note": "原著の問題設定と成立事情を版元と研究書の要旨で確認。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "us",
+        "war"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "個人の解放と自由の多義性",
+      "sectionIds": [
+        "two",
+        "positive"
+      ],
+      "note": "孤立と自発的なつながりについて、研究論文に示された原著の一節に基づく。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "yamashita"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "宗教改革時代の自由",
+      "sectionIds": [
+        "reform"
+      ],
+      "note": "ルターに関する解釈の一部。宗教改革全体やカルヴァンに関する分析は未照合。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "funk"
+      ]
+    },
+    {
+      "part": "第4章",
+      "title": "近代人における自由の二面性",
+      "sectionIds": [
+        "two",
+        "problem"
+      ],
+      "note": "身分からの解放と孤立の関係を解説。経済史の細部は未照合。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "yan",
+        "jpstudy"
+      ]
+    },
+    {
+      "part": "第5章",
+      "title": "逃避のメカニズム",
+      "sectionIds": [
+        "three",
+        "power",
+        "same"
+      ],
+      "note": "三つの区分を日本語目次と講義資料で確認し、支配・服従は著者自身の別の箇所で補った。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "boeree",
+        "depend"
+      ]
+    },
+    {
+      "part": "第6章",
+      "title": "ナチズムの心理",
+      "sectionIds": [
+        "history",
+        "power"
+      ],
+      "note": "権威主義的な傾向に焦点を絞った。歴史資料の再検証や支持層の数量分析はしていない。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "jpstudy",
+        "history"
+      ]
+    },
+    {
+      "part": "第7章",
+      "title": "自由とデモクラシー",
+      "sectionIds": [
+        "same",
+        "positive"
+      ],
+      "note": "個性と自発性を研究論文の参照箇所から読む。社会制度をめぐる提案の全容は未確認。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "yamashita"
+      ]
+    },
+    {
+      "part": "付録",
+      "title": "性格と社会過程",
+      "sectionIds": [
+        "society"
+      ],
+      "note": "原著1941年版298–299頁として公開されている一部を確認。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "social"
+      ]
+    }
+  ],
+  "gaps": [
+    "日高六郎訳は書誌・目次を照合した。翻訳本文、序文、訳者あとがき、新版についての追記は未確認。",
+    "英語原著は著作権管理元が公開する抜粋に限定し、研究者の引用を通して読んだ箇所は別に記した。全章の精読を終えたわけではない。",
+    "読書会の話は概念を比べるための例。現在の読者の心理や政治行動を実証的に調べたものではない。"
+  ],
+  "seo": {
+    "title": "フロム『自由からの逃走』要約と解説｜なぜ自由を手放したくなるのか",
+    "description": "フロム『自由からの逃走』の要約と解説。読書会で全員が同じ本を選んだら、それは同調か。二つの自由と三つの逃避を身近な例で比べ、ナチズムの分析から民主主義と自発性に至る論理をたどる。",
+    "primaryKeyword": "自由からの逃走",
+    "intro": "会の主宰者が一冊を指定するのをやめた。翌月、参加者全員が、同じ本を持ち寄った。この架空の読書会を使い、著者の三つの区別を試す。外からの命令と心の動き、支配と破壊、他人への配慮と無自覚な同調だ。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads historical demand proxy、日本・日本語（2392／1005）、2026年12月16日（日本時間）取得。2025年12月〜2026年11月の月別履歴。月次明細がない項目の0は欠測であり、需要ゼロとは扱わない。 monthlyHistoryはこの期間の古い月から順に並べた検索回数。空配列は履歴なし。",
+    "suggestSource": "Google 検索候補（日本・日本語、2026年12月16日）。書名・著者付き・要約・批判を種に8照会。「フロム 自由からの逃走 要約」が4照会に出現。検索回数ではない。",
+    "competitionNote": "書名1,900/月、定義を求める「自由からの逃走とは」880/月、要約260/月。指数7、1、0はそれぞれ広告競合であり、自然検索難度ではない。近似表記・異なる語順は合算しない。",
+    "angle": "同じ本を選ぶという結果を固定し、三通りの理由だけを変える。逃避と妥協の違い、権威主義と破壊性の違い、社会的性格の往復を区別する。",
+    "keywords": [
+      {
+        "keyword": "自由からの逃走",
+        "normalized": "自由 から の 逃走",
+        "monthlySearches": 1900,
+        "adsCompetitionIndex": 7,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "対象の正式書名。日高六郎訳の書誌と読解を同じページにまとめる。",
+        "monthlyHistory": [
+          1900,
+          1900,
+          1900,
+          1300,
+          1900,
+          1600,
+          1900,
+          1900,
+          1600,
+          1900,
+          2900,
+          2900
+        ]
+      },
+      {
+        "keyword": "フロム 自由からの逃走",
+        "normalized": "フロム 自由 から の 逃走",
+        "monthlySearches": 880,
+        "adsCompetitionIndex": 9,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "著者と書名を併記し、原著と対象訳を区別。",
+        "monthlyHistory": [
+          590,
+          720,
+          720,
+          720,
+          1000,
+          1000,
+          1000,
+          1300,
+          880,
+          720,
+          720,
+          720
+        ]
+      },
+      {
+        "keyword": "自由からの逃走 要約",
+        "normalized": "自由 から の 逃走 要約",
+        "monthlySearches": 260,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "章別の前に全体の流れと四つの要点を提示。",
+        "monthlyHistory": [
+          480,
+          390,
+          390,
+          260,
+          260,
+          260,
+          210,
+          260,
+          170,
+          140,
+          170,
+          170
+        ]
+      },
+      {
+        "keyword": "自由からの逃走 わかりやすく",
+        "normalized": "自由 から の 逃走 わかり やすく",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "現代の架空の読書会で、周囲との一致と同調を区別。",
+        "monthlyHistory": [
+          0,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ]
+      },
+      {
+        "keyword": "自由からの逃走 解説",
+        "normalized": "自由 から の 逃走 解説",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "第5章の逃避の違いと第7章の積極的自由を説明。",
+        "monthlyHistory": [
+          10,
+          10,
+          10,
+          10,
+          30,
+          20,
+          10,
+          20,
+          20,
+          10,
+          10,
+          10
+        ]
+      },
+      {
+        "keyword": "自由からの逃走 名言",
+        "normalized": "自由 から の 逃走 名言",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "原文や翻訳の名言集を作る意図ではない。",
+        "monthlyHistory": [
+          70,
+          70,
+          40,
+          30,
+          50,
+          30,
+          20,
+          30,
+          20,
+          20,
+          20,
+          10
+        ]
+      },
+      {
+        "keyword": "自由からの逃走 批判",
+        "normalized": "自由 から の 逃走 批判",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "心理の仮説だけでは説明しきれない歴史上の支持の広がりを扱う。",
+        "monthlyHistory": [
+          50,
+          50,
+          50,
+          20,
+          30,
+          50,
+          20,
+          30,
+          20,
+          20,
+          20,
+          20
+        ]
+      },
+      {
+        "keyword": "自由からの逃走 具体例",
+        "normalized": "自由 から の 逃走 具体 例",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "同じ一冊を選ぶ三人の背景を比較。",
+        "monthlyHistory": [
+          10,
+          0,
+          0,
+          0,
+          10,
+          0,
+          10,
+          10,
+          10,
+          10,
+          0,
+          10
+        ]
+      },
+      {
+        "keyword": "自由からの逃走 あらすじ",
+        "normalized": "自由 から の 逃走 あらすじ",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "物語ではなく論証が進む順序を示す。",
+        "monthlyHistory": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ]
+      },
+      {
+        "keyword": "自由からの逃走 感想",
+        "normalized": "自由 から の 逃走 感想",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "読書感想文の代作・個人の実読体験とは異なる。",
+        "monthlyHistory": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10
+        ]
+      },
+      {
+        "keyword": "フロム 自由",
+        "normalized": "フロム 自由",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "概念辞典と対応節で、本書に即した用語の意味を説明。",
+        "monthlyHistory": [
+          10,
+          40,
+          20,
+          20,
+          20,
+          30,
+          30,
+          30,
+          20,
+          10,
+          20,
+          20
+        ]
+      },
+      {
+        "keyword": "フロム 権威主義",
+        "normalized": "フロム 権威 主義",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "概念辞典と対応節で、本書に即した用語の意味を説明。",
+        "monthlyHistory": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ]
+      },
+      {
+        "keyword": "フロム 社会的性格",
+        "normalized": "フロム 社会 的 性格",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "概念辞典と対応節で、本書に即した用語の意味を説明。",
+        "monthlyHistory": [
+          20,
+          20,
+          10,
+          10,
+          10,
+          20,
+          20,
+          10,
+          10,
+          20,
+          10,
+          10
+        ]
+      },
+      {
+        "keyword": "積極的自由 消極的自由",
+        "normalized": "積極 的 自由 消極 的 自由",
+        "monthlySearches": 110,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "別の思想家の区別も混ざる広い検索語。",
+        "monthlyHistory": [
+          90,
+          140,
+          50,
+          50,
+          90,
+          170,
+          140,
+          170,
+          90,
+          140,
+          140,
+          110
+        ]
+      },
+      {
+        "keyword": "エーリッヒ フロム 自由からの逃走",
+        "normalized": "エーリッヒ フロム 自由 から の 逃走",
+        "monthlySearches": 390,
+        "adsCompetitionIndex": 9,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "著者を加えて検索する読者向け。語順・表記の差で別ページは作らない。",
+        "monthlyHistory": [
+          320,
+          390,
+          320,
+          320,
+          390,
+          390,
+          390,
+          480,
+          320,
+          320,
+          390,
+          390
+        ]
+      },
+      {
+        "keyword": "自由からの逃走 現代",
+        "normalized": "自由 から の 逃走 現代",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "現代の架空の読書会で、周囲との一致と同調を区別。",
+        "monthlyHistory": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ]
+      },
+      {
+        "keyword": "自由への逃走",
+        "normalized": "自由 へ の 逃走",
+        "monthlySearches": 1900,
+        "adsCompetitionIndex": 7,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "題名が異なり、同一需要に正規化された可能性もある。",
+        "monthlyHistory": [
+          1900,
+          1900,
+          1900,
+          1300,
+          1900,
+          1600,
+          1900,
+          1900,
+          1600,
+          1900,
+          2900,
+          2900
+        ]
+      },
+      {
+        "keyword": "自由からの逃走 逃避のメカニズム",
+        "normalized": "自由 から の 逃走 逃避 の メカニズム",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "三つの逃避の違いを比較。月別履歴なし。需要は未確認。",
+        "monthlyHistory": []
+      },
+      {
+        "keyword": "自由からの逃走 権威主義",
+        "normalized": "自由 から の 逃走 権威 主義",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "命令する側と従う側に共通する心理を扱う。月別履歴なし。需要は未確認。",
+        "monthlyHistory": []
+      },
+      {
+        "keyword": "自由からの逃走 何が言いたい",
+        "normalized": "自由 から の 逃走 何 が 言い たい",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "現代の架空の読書会で、周囲との一致と同調を区別。月別履歴なし。需要は未確認。",
+        "monthlyHistory": []
+      },
+      {
+        "keyword": "フロム 積極的自由",
+        "normalized": "フロム 積極 的 自由",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "概念辞典と対応節で、本書に即した用語の意味を説明。月別履歴なし。需要は未確認。",
+        "monthlyHistory": []
+      },
+      {
+        "keyword": "フロム 消極的自由",
+        "normalized": "フロム 消極 的 自由",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "概念辞典と対応節で、本書に即した用語の意味を説明。月別履歴なし。需要は未確認。",
+        "monthlyHistory": []
+      },
+      {
+        "keyword": "フロム 機械的画一性",
+        "normalized": "フロム 機械 的 画 一 性",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "概念辞典と対応節で、本書に即した用語の意味を説明。月別履歴なし。需要は未確認。",
+        "monthlyHistory": []
+      },
+      {
+        "keyword": "フロム 破壊性",
+        "normalized": "フロム 破壊 性",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "概念辞典と対応節で、本書に即した用語の意味を説明。月別履歴なし。需要は未確認。",
+        "monthlyHistory": []
+      },
+      {
+        "keyword": "フロム 自発性",
+        "normalized": "フロム 自発 性",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "概念辞典と対応節で、本書に即した用語の意味を説明。月別履歴なし。需要は未確認。",
+        "monthlyHistory": []
+      },
+      {
+        "keyword": "フロム ナチズム",
+        "normalized": "フロム ナチズム",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "第6章の心理学的な仮説と歴史研究を対比。月別履歴なし。需要は未確認。",
+        "monthlyHistory": []
+      },
+      {
+        "keyword": "自由からの逃走 目次",
+        "normalized": "自由 から の 逃走 目次",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "当該版の書誌、原題、刊行時期、章構成を確認。月別履歴なし。需要は未確認。",
+        "monthlyHistory": []
+      },
+      {
+        "keyword": "自由からの逃走 日高六郎",
+        "normalized": "自由 から の 逃走 日 高 六郎",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "当該版の書誌、原題、刊行時期、章構成を確認。月別履歴なし。需要は未確認。",
+        "monthlyHistory": []
+      },
+      {
+        "keyword": "自由からの逃走 同調圧力",
+        "normalized": "自由 から の 逃走 同調 圧力",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "現代の架空の読書会で、周囲との一致と同調を区別。月別履歴なし。需要は未確認。",
+        "monthlyHistory": []
+      },
+      {
+        "keyword": "自由からの逃走 いつ",
+        "normalized": "自由 から の 逃走 いつ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "当該版の書誌、原題、刊行時期、章構成を確認。月別履歴なし。需要は未確認。",
+        "monthlyHistory": []
+      },
+      {
+        "keyword": "フロム 自由からの逃走 要約",
+        "normalized": "フロム 自由 から の 逃走 要約",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 4,
+        "role": "support",
+        "reason": "著者を加えて検索する読者向け。語順・表記の差で別ページは作らない。",
+        "monthlyHistory": [
+          20,
+          10,
+          10,
+          10,
+          20,
+          20,
+          20,
+          20,
+          10,
+          10,
+          20,
+          20
+        ]
+      },
+      {
+        "keyword": "自由からの逃走 フロム",
+        "normalized": "自由 から の 逃走 フロム",
+        "monthlySearches": 880,
+        "adsCompetitionIndex": 9,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "著者を加えて検索する読者向け。語順・表記の差で別ページは作らない。",
+        "monthlyHistory": [
+          590,
+          720,
+          720,
+          720,
+          1000,
+          1000,
+          1000,
+          1300,
+          880,
+          720,
+          720,
+          720
+        ]
+      },
+      {
+        "keyword": "エーリッヒフロム 自由からの逃走 要約",
+        "normalized": "エーリッヒ フロム 自由 から の 逃走 要約",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "著者を加えて検索する読者向け。語順・表記の差で別ページは作らない。",
+        "monthlyHistory": [
+          10,
+          20,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ]
+      },
+      {
+        "keyword": "自由からの逃走 文庫",
+        "normalized": "自由 から の 逃走 文庫",
+        "monthlySearches": 170,
+        "adsCompetitionIndex": 19,
+        "suggestHits": 2,
+        "role": "rejected",
+        "reason": "対象は四六判であり文庫ではない。",
+        "monthlyHistory": [
+          390,
+          170,
+          210,
+          140,
+          210,
+          170,
+          170,
+          170,
+          170,
+          90,
+          90,
+          90
+        ]
+      },
+      {
+        "keyword": "自由からの逃走 本",
+        "normalized": "自由 から の 逃走 本",
+        "monthlySearches": 50,
+        "adsCompetitionIndex": 48,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "当該版の書誌、原題、刊行時期、章構成を確認。",
+        "monthlyHistory": [
+          70,
+          90,
+          70,
+          90,
+          90,
+          20,
+          20,
+          70,
+          50,
+          20,
+          20,
+          20
+        ]
+      },
+      {
+        "keyword": "自由からの逃走とは",
+        "normalized": "自由 から の 逃走 と は",
+        "monthlySearches": 880,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "誰が何を恐れるのかを冒頭で明示。",
+        "monthlyHistory": [
+          720,
+          1300,
+          1000,
+          720,
+          1000,
+          880,
+          1000,
+          1000,
+          720,
+          320,
+          260,
+          170
+        ]
+      },
+      {
+        "keyword": "自由からの逃走 難しい",
+        "normalized": "自由 から の 逃走 難しい",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "support",
+        "reason": "現代の架空の読書会で、周囲との一致と同調を区別。",
+        "monthlyHistory": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          30,
+          10
+        ]
+      },
+      {
+        "keyword": "自由からの逃走 英語",
+        "normalized": "自由 から の 逃走 英語",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 3,
+        "suggestHits": 1,
+        "role": "support",
+        "reason": "当該版の書誌、原題、刊行時期、章構成を確認。",
+        "monthlyHistory": [
+          30,
+          20,
+          10,
+          10,
+          10,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      },
+      {
+        "keyword": "フロム 自由からの逃走 解説",
+        "normalized": "フロム 自由 から の 逃走 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "著者を加えて検索する読者向け。語順・表記の差で別ページは作らない。月別履歴なし。需要は未確認。",
+        "monthlyHistory": []
+      },
+      {
+        "keyword": "フロム 自由からの逃走 ナチス",
+        "normalized": "フロム 自由 から の 逃走 ナチス",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "第6章の心理学的な仮説と歴史研究を対比。月別履歴なし。需要は未確認。",
+        "monthlyHistory": []
+      },
+      {
+        "keyword": "自由からの逃走 新訳",
+        "normalized": "自由 から の 逃走 新訳",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 23,
+        "suggestHits": 2,
+        "role": "rejected",
+        "reason": "別の版や訳者を対象にしない。",
+        "monthlyHistory": [
+          30,
+          10,
+          20,
+          10,
+          10,
+          20,
+          20,
+          20,
+          20,
+          10,
+          30,
+          10
+        ]
+      },
+      {
+        "keyword": "フロム 自由からの逃走とは",
+        "normalized": "フロム 自由 から の 逃走 と は",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "support",
+        "reason": "著者を加えて検索する読者向け。語順・表記の差で別ページは作らない。月別履歴なし。需要は未確認。",
+        "monthlyHistory": []
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.tsogen.co.jp/np/isbn/9784488006518",
+        "note": "版元は本書の中心問題を簡潔に示す。"
+      },
+      {
+        "url": "https://librize.com/items/31044?locale=ja",
+        "note": "同一ISBNの章と節を確認できる。"
+      },
+      {
+        "url": "https://www.komazawa-u.ac.jp/facilities/library/plan-special-feature/gannoubichoku/2021/0901-12672.html",
+        "note": "教員が個人の経験と権威主義の概念をつなぐ。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "自由からの逃走 要約",
+        "intent": "近代の解放から二つの進路に至る筋道を知る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "自由からの逃走 わかりやすく",
+        "intent": "用語を一つずつ読書会の例で理解する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "自由からの逃走 逃避のメカニズム",
+        "intent": "三つの逃避と自発性を一つの分岐図で比べる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "自由からの逃走 解説",
+        "intent": "宗教改革から民主主義まで著者が問うものを読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "自由からの逃走 難しい",
+        "intent": "事例に当てはめ、自分で区別できるか試す",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "自由からの逃走 あらすじ",
+        "intent": "導入・逃避・民主主義の流れを追う",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "自由からの逃走 目次",
+        "intent": "7章と付録、どの部分を確認できたか知る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "自由からの逃走 日高六郎",
+        "intent": "邦訳書誌・原著抜粋と研究資料の違いを確かめる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "自由からの逃走 具体例",
+        "intent": "同じ選択の理由を変えて比較する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "フロム 自由からの逃走 解説",
+        "intent": "解説で用いた資料にさかのぼる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-problem",
+        "keyword": "自由からの逃走とは",
+        "intent": "奪われる側だけ見ていると、何を見落とすか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-two",
+        "keyword": "フロム 自由",
+        "intent": "「もう従わなくていい」の先に残る問い",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-reform",
+        "keyword": "自由からの逃走 解説",
+        "intent": "教会から離れれば、心も自由になるのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-three",
+        "keyword": "自由からの逃走 逃避のメカニズム",
+        "intent": "従う、消す、周囲に溶け込む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-power",
+        "keyword": "フロム 権威主義",
+        "intent": "他人に命令できる人が、なぜ相手を必要とするのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-history",
+        "keyword": "自由からの逃走 批判",
+        "intent": "どの人に響いたかと、政権を得た理由は違う",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-same",
+        "keyword": "自由からの逃走 現代",
+        "intent": "ランキングが消えても、その本を選ぶか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-positive",
+        "keyword": "フロム 自発性",
+        "intent": "自発的な人は、誰にも頼らないのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-society",
+        "keyword": "フロム 社会的性格",
+        "intent": "「自由に選んでいい」と言いながら、何に拍手しているか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-from",
+        "keyword": "フロム 消極的自由",
+        "intent": "〜からの自由の意味を具体例で把握する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-isolation",
+        "keyword": "自由からの逃走とは",
+        "intent": "孤立と無力感の意味を具体例で把握する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-authority",
+        "keyword": "フロム 権威主義",
+        "intent": "権威主義の意味を具体例で把握する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-destroy",
+        "keyword": "フロム 破壊性",
+        "intent": "破壊性の意味を具体例で把握する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-conform",
+        "keyword": "フロム 機械的画一性",
+        "intent": "機械的画一性の意味を具体例で把握する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-to",
+        "keyword": "フロム 積極的自由",
+        "intent": "〜への自由の意味を具体例で把握する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-social",
+        "keyword": "フロム 社会的性格",
+        "intent": "社会的性格の意味を具体例で把握する",
+        "evidence": "demand_checked"
+      }
+    ]
+  }
+}

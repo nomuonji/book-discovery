@@ -30,6 +30,21 @@ try {
     const errors=[];page.on("pageerror",e=>errors.push(e.message));
     const listing=await page.goto(base+"/library/");
     assert.equal(listing.status(),200);
+    const shelfNav=page.getByRole("navigation",{name:"本棚から選ぶ"});
+    if(await shelfNav.count()){
+      assert(await shelfNav.isVisible());
+      const categoryLinks=await shelfNav.getByRole("link").all();
+      assert(categoryLinks.length>0);
+      assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);
+      for(const categoryLink of categoryLinks){
+        const target=await categoryLink.getAttribute("href");
+        await categoryLink.click();
+        assert.equal(new URL(page.url()).hash,target);
+        assert(await page.locator(target+" h2").isVisible());
+        assert(await page.locator(target+" article a").count()>0);
+      }
+      await page.goto(base+"/library/");
+    }
     const links=await page.locator('main a[href^="/library/"]').evaluateAll(anchors=>[...new Set(anchors.map(a=>a.getAttribute("href")).filter(h=>/^\/library\/[a-z0-9-]+\/$/.test(h)))]);
     assert.deepEqual([...links].sort(),[...dossiers.keys()].map(slug=>"/library/"+slug+"/").sort(),"Library links must match all registered dossiers");
     for(const href of links){
@@ -226,6 +241,13 @@ try {
         return {width:document.documentElement.scrollWidth,viewport:innerWidth,broken:anchors.filter(a=>!document.getElementById(decodeURIComponent(a.hash.slice(1)))).map(a=>a.hash)};
       });
       assert(result.width<=result.viewport+1,JSON.stringify({slug,...result}));
+      if(width===390&&slug==="cervantes-don-quixote"){
+        // The large source groups must wrap rather than widening the whole page.
+        await page.setViewportSize({width:320,height:900});
+        const narrow=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));
+        assert(narrow.width<=narrow.viewport+1,JSON.stringify({slug,...narrow}));
+        await page.setViewportSize({width,height:900});
+      }
       assert.deepEqual(result.broken,[]);
       if(seo.quiz.some(q=>q.level)){
         const levels=["foundation","compare","synthesis"];

@@ -10,5 +10,12 @@ export type ReadingDossier = typeof karatani & {
   claimEvidence?: typeof rur.claimEvidence;
   relationGroups?: typeof rur.relationGroups;
 };
-export const readingLibrary: ReadingDossier[] = [karatani, rur, gatsby];
+// Drafts are available only in an explicitly requested local/CI preview.
+export const isReadingLibraryPreview = process.env.READING_LIBRARY_PREVIEW === "1";
+const allDossiers: ReadingDossier[] = [karatani, rur, gatsby];
+export const readingLibrary = allDossiers.filter(book => isReadingLibraryPreview || book.status === "accepted");
+export const hasReadingLibrary = readingLibrary.length > 0;
+// Next static export requires a parameter even when the public library is empty.
+// This reserved route renders only a generic noindex notice and is removed from the export.
+export const EMPTY_LIBRARY_SLUG = "unpublished-library";
 export const findReadingDossier = (slug: string): ReadingDossier | undefined => readingLibrary.find(book => book.slug === slug);

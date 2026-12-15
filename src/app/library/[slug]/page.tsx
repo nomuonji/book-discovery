@@ -2,6 +2,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { readingLibrary, findReadingDossier, type ReadingDossier } from "@/lib/reading-library";
 import { buildMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
+import { webPageNode, breadcrumbListNode } from "@/lib/jsonld";
 import "../library.css";
 
 type Props = {params: Promise<{slug:string}>};
@@ -18,6 +20,8 @@ function Sources({book,refs}:{book:ReadingDossier;refs:string[]}) {
 export default async function ReadingPage({params}:Props) {
   const book=findReadingDossier((await params).slug);
   if(!book) notFound();
+  const heading = `${book.author}『${book.title}』${book.kind==="fiction"?"のあらすじ・登場人物・考察":"の要旨と解説"}`;
+  const path = "/library/"+book.slug;
   const timeline = book.timeline ?? [];
   const comparisons = book.comparisons ?? [];
   const claims = book.claimEvidence ?? [];
@@ -40,8 +44,9 @@ export default async function ReadingPage({params}:Props) {
     <section id="sources"><h2>出典と調査範囲</h2><ol className="library-sources">{book.sources.map(s=><li id={"source-"+s.id} key={s.id}><a href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a><p>{s.publisher} ／ {s.type} ／ 確認日 {s.checked}</p><p>{s.evidenceClass} ／ {s.accessNote}</p></li>)}</ol><h3>未確認・今後の調査</h3><ul className="library-gaps">{book.gaps.map(g=><li key={g}>{g}</li>)}</ul></section>
   </>;
   return <article className="library-shell library-article">
+    <JsonLd data={[{...webPageNode({name:heading,description:book.seo.description,path}),about:{"@type":"Book",name:book.title,isbn:book.isbn,author:{"@type":"Person",name:book.author}},keywords:book.seo.keywords.filter(k=>k.role==="primary"||k.role==="secondary").map(k=>k.keyword)},breadcrumbListNode([{name:"ホーム",path:"/"},{name:"書籍理解ライブラリ",path:"/library"},{name:book.title,path}])]} />
     <nav className="library-breadcrumb"><Link href="/">ホーム</Link> / <Link href="/library/">書籍理解ライブラリ</Link></nav>
-    <header className="library-hero"><span className="library-kicker">READING DOSSIER / {book.status === "draft" ? "調査・査読中" : "検収済"}</span><h1>{book.author}『{book.title}』{book.kind==="fiction"?"のあらすじ・登場人物・考察":"の要旨と解説"}</h1><p>{book.author} ／ {book.edition} ／ ISBN {book.isbn}</p><h2>{book.question}</h2><p>{book.thesis}<Sources book={book} refs={book.thesisRefs}/></p><p>{book.seo.intro}</p></header>
+    <header className="library-hero"><span className="library-kicker">READING DOSSIER / {book.status === "draft" ? "調査・査読中" : "検収済"}</span><h1>{heading}</h1><p>{book.author} ／ {book.edition} ／ ISBN {book.isbn}</p><h2>{book.question}</h2><p>{book.thesis}<Sources book={book} refs={book.thesisRefs}/></p><p>{book.seo.intro}</p></header>
     <aside className="library-note"><strong>調査範囲</strong> {book.scope} 原著の代替ではなく、確認できた資料に基づく理解の手引きです。</aside>
     {book.kind === "fiction" ? <details className="library-spoiler"><summary>ネタバレを含む解説を開く（結末・人物関係・理解確認）</summary>{readingContent}</details> : readingContent}
     <Link className="library-link" href="/library/">← ライブラリへ戻る</Link>

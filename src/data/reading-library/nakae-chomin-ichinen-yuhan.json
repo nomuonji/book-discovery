@@ -1,0 +1,1343 @@
+{
+  "slug": "nakae-chomin-ichinen-yuhan",
+  "title": "一年有半",
+  "author": "中江兆民",
+  "isbn": "9784334753306",
+  "edition": "光文社古典新訳文庫（鶴ヶ谷真一訳・2016年）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "光文社の鶴ヶ谷真一訳（2016年）の書誌と底本表示を照合。読解には国立国会図書館公開の博文館1901年版（PID 898196）を用い、本文の第一〜第三を横断して主要箇所を確認した。幸徳秋水の引と附録は本文と分け、別著『続一年有半』は対象外。現代語訳の本文・訳注は照合していない。",
+  "question": "余命を書き出した男は、なぜすぐに新聞を読み、芝居を聴き、政府の悪口を言い始めるのか。",
+  "thesis": "医師に尋ねた残り時間は、兆民にとって世界から降りるための期限ではない。何を自分の目で確かめ、何を最後まで批評するかを決めるための時間だ。新聞の政局、文楽の一声、役所の印判、家からの手紙を並べる随想の形に、その生き方が現れる。",
+  "thesisRefs": [
+    "clock",
+    "press",
+    "stage",
+    "bureau",
+    "last"
+  ],
+  "sources": [
+    {
+      "id": "edition",
+      "title": "光文社古典新訳文庫『一年有半』",
+      "publisher": "光文社",
+      "url": "https://www.kotensinyaku.jp/books/book228/",
+      "type": "対象版の出版社書誌",
+      "evidenceClass": "書誌",
+      "accessNote": "鶴ヶ谷真一訳、2016年4月、ISBN 9784334753306。訳文・訳注ではなく刊行情報を確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "base",
+      "title": "一年有半（光文社、2016年）の書誌",
+      "publisher": "CiNii Books／国立情報学研究所",
+      "url": "https://ci.nii.ac.jp/ncid/BB21003675",
+      "type": "対象版の底本表示",
+      "evidenceClass": "書誌",
+      "accessNote": "注記に『中江兆民全集』第10巻所収の『一年有半』を底本と明記。題名と底本表示から正篇を対象とする。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "manifest",
+      "title": "博文館1901年版『一年有半』のIIIF目録",
+      "publisher": "国立国会図書館",
+      "url": "https://dl.ndl.go.jp/api/iiif/898196/manifest.json",
+      "type": "原著の公開区分・コマ順",
+      "evidenceClass": "書誌・画像マニフェスト",
+      "accessNote": "PID 898196（明治34年9月、保護期間満了）。以下の原著カードは全てこの同じ本のため、独立した別資料ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "introduction",
+      "title": "『一年有半』幸徳秋水の引",
+      "publisher": "国立国会図書館デジタルコレクション（博文館1901年版）",
+      "url": "https://dl.ndl.go.jp/pid/898196/1/10",
+      "type": "原著の公開影印",
+      "evidenceClass": "一次資料・同一版の箇所別参照",
+      "accessNote": "PID 898196、10–11コマ。生前刊行を勧めた経緯、各節見出し・附録の編纂を秋水が記した箇所。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "clock",
+      "title": "『一年有半』第一：一年半の来由・寿命の豊年・一年半は悠久也",
+      "publisher": "国立国会図書館デジタルコレクション（博文館1901年版）",
+      "url": "https://dl.ndl.go.jp/pid/898196/1/19",
+      "type": "原著の公開影印",
+      "evidenceClass": "一次資料・同一版の箇所別参照",
+      "accessNote": "PID 898196、17–19コマ。兆民の予想、医師の告知、有限の時間と差し当たりできることを分ける冒頭。リンクは中心箇所。 中心段落は影印19コマで目視確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "press",
+      "title": "『一年有半』第一：世界との交際・マンチェスター派の賜",
+      "publisher": "国立国会図書館デジタルコレクション（博文館1901年版）",
+      "url": "https://dl.ndl.go.jp/pid/898196/1/20",
+      "type": "原著の公開影印",
+      "evidenceClass": "一次資料・同一版の箇所別参照",
+      "accessNote": "PID 898196、19–21コマ。病身の新聞購読から桂内閣批判へ転じる箇所、および車両と積荷による経済批評。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "stage",
+      "title": "『一年有半』第一：越路太夫を聴く・戯曲界の一偉観",
+      "publisher": "国立国会図書館デジタルコレクション（博文館1901年版）",
+      "url": "https://dl.ndl.go.jp/pid/898196/1/22",
+      "type": "原著の公開影印",
+      "evidenceClass": "一次資料・同一版の箇所別参照",
+      "accessNote": "PID 898196、21–22コマ。大阪の文楽、忠臣蔵の三人の語り分け、三度目も面白いという評価。 22コマの本文を影印で目視確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "body",
+      "title": "『一年有半』第一：気管切開・哲理的工夫",
+      "publisher": "国立国会図書館デジタルコレクション（博文館1901年版）",
+      "url": "https://dl.ndl.go.jp/pid/898196/1/24",
+      "type": "原著の公開影印",
+      "evidenceClass": "一次資料・同一版の箇所別参照",
+      "accessNote": "PID 898196、23–24コマ。気管切開は根治ではないと明記。祝賀の手紙と子どもの便りに対する兆民の記述。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "philosophy",
+      "title": "『一年有半』第一：日本に哲学なし・総ての病根此に在り",
+      "publisher": "国立国会図書館デジタルコレクション（博文館1901年版）",
+      "url": "https://dl.ndl.go.jp/pid/898196/1/30",
+      "type": "原著の公開影印",
+      "evidenceClass": "一次資料・同一版の箇所別参照",
+      "accessNote": "PID 898196、30–31コマ。国学、経学、仏教、洋学の取捨と、機敏な順応が独創や原則の弱さにもなるという診断。 中心段落は影印30コマで目視確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "ensemble",
+      "title": "『一年有半』第一：玉造と紋十郎の人形・文楽の三絶",
+      "publisher": "国立国会図書館デジタルコレクション（博文館1901年版）",
+      "url": "https://dl.ndl.go.jp/pid/898196/1/36",
+      "type": "原著の公開影印",
+      "evidenceClass": "一次資料・同一版の箇所別参照",
+      "accessNote": "PID 898196、36–37コマ。人形、浄瑠璃、三味線の区別と、それぞれが引き立て合う具体例。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "method",
+      "title": "『一年有半』第二：権略は悪字面に非ず・製造難",
+      "publisher": "国立国会図書館デジタルコレクション（博文館1901年版）",
+      "url": "https://dl.ndl.go.jp/pid/898196/1/39",
+      "type": "原著の公開影印",
+      "evidenceClass": "一次資料・同一版の箇所別参照",
+      "accessNote": "PID 898196、39–42コマ。手段・手順と人に対する欺きの区別。輸出には品質・価格に加え需要者の嗜好の把握が要るという記述。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "bureau",
+      "title": "『一年有半』第二：繁文の弊・官とは何ぞ・民権自由",
+      "publisher": "国立国会図書館デジタルコレクション（博文館1901年版）",
+      "url": "https://dl.ndl.go.jp/pid/898196/1/51",
+      "type": "原著の公開影印",
+      "evidenceClass": "一次資料・同一版の箇所別参照",
+      "accessNote": "PID 898196、50–52コマ。農商務省の例、官の財源を負担する人民、民権・自由平等を欧米に限らないという議論。 中心段落は影印51コマで目視確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "market",
+      "title": "『一年有半』第二：政治の自由と経済の自由は別物也・工業四種",
+      "publisher": "国立国会図書館デジタルコレクション（博文館1901年版）",
+      "url": "https://dl.ndl.go.jp/pid/898196/1/54",
+      "type": "原著の公開影印",
+      "evidenceClass": "一次資料・同一版の箇所別参照",
+      "accessNote": "PID 898196、53–55コマ。放任と政治上の自由の混同、産業保護の弊害、業種に応じた四段階の関与。 53コマの区別を影印で目視確認。四分類は54–55コマ。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "outside",
+      "title": "『一年有半』第三：恐外病と侮外病・物質の美と愛国心",
+      "publisher": "国立国会図書館デジタルコレクション（博文館1901年版）",
+      "url": "https://dl.ndl.go.jp/pid/898196/1/84",
+      "type": "原著の公開影印",
+      "evidenceClass": "一次資料・同一版の箇所別参照",
+      "accessNote": "PID 898196、81–85コマ。外国を侮る態度と恐れる態度、科学技術の力と行いの正当さを区別。ただし当時の序列観も残る。 道義と物質の区別は影印84コマで目視確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "club",
+      "title": "『一年有半』第三：万朝報の理想団・石碑の後より諸君を祝せん",
+      "publisher": "国立国会図書館デジタルコレクション（博文館1901年版）",
+      "url": "https://dl.ndl.go.jp/pid/898196/1/90",
+      "type": "原著の公開影印",
+      "evidenceClass": "一次資料・同一版の箇所別参照",
+      "accessNote": "PID 898196、90–91コマ。兆民は理想団の詳しい本旨を知らないと言明し、そのうえで自分の期待を述べている。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "last",
+      "title": "『一年有半』第三：余に於て足れり・兆民居士不遇に非ず",
+      "publisher": "国立国会図書館デジタルコレクション（博文館1901年版）",
+      "url": "https://dl.ndl.go.jp/pid/898196/1/93",
+      "type": "原著の公開影印",
+      "evidenceClass": "一次資料・同一版の箇所別参照",
+      "accessNote": "PID 898196、91–94コマ。蛤の吸い物、症状と債務、妻・子・筆と知友、秋の再観劇への願い。94コマで正篇本文が終わり、附録が始まる。 結び直前の93コマを影印で目視確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "sequel",
+      "title": "博文館1901年版『続一年有半』",
+      "publisher": "国立国会図書館デジタルコレクション",
+      "url": "https://dl.ndl.go.jp/pid/899449",
+      "type": "別著の書誌",
+      "evidenceClass": "書誌・原著影印",
+      "accessNote": "正篇と別PIDで刊行された著作。理論の詳しい解説はこのガイドの対象外。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "iwanami",
+      "title": "岩波文庫『一年有半・続一年有半』",
+      "publisher": "国立国会図書館サーチ",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002409308",
+      "type": "合冊版の書誌",
+      "evidenceClass": "書誌",
+      "accessNote": "井田進也校注・1995年。正篇のみを題名・底本とする光文社版と同一の収録範囲ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "shiki",
+      "title": "正岡子規『病牀六尺』七十五",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/000305/files/43537_41508.html#:~:text=%E5%85%86%E6%B0%91%E5%B1%85%E5%A3%AB%E3%81%8C",
+      "type": "同時代の応答",
+      "evidenceClass": "一次資料・子規の評",
+      "accessNote": "七十五、七月二十六日。兆民と義太夫についての子規の見立て。兆民本人の心中を示す資料ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "kyoto",
+      "title": "思想家紹介 中江兆民",
+      "publisher": "京都大学大学院文学研究科・文学部",
+      "url": "https://ceschi.bun.kyoto-u.ac.jp/archive/bun_archive/japanese_philosophy/jp-chomin_guidance/index.htm",
+      "type": "研究室の概説",
+      "evidenceClass": "補助資料",
+      "accessNote": "略歴と『一年有半』『続一年有半』の区別。「哲学なし」の研究上の読みを参照。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "time-budget",
+      "name": "余命という期限",
+      "label": "短いか長いかは、何と比べるかで変わる",
+      "explanation": "死に至るまでの見通し。病気の根治や正確な日数の約束ではなく、残る日をどう使うかの問いを生む。",
+      "example": "自分の予想は五、六か月。医師が一年半と言えば、同じ数字でも短縮でなく余裕になる。",
+      "refs": [
+        "clock",
+        "body"
+      ],
+      "sectionIds": [
+        "time",
+        "body-and-letters"
+      ]
+    },
+    {
+      "id": "world-contact",
+      "name": "世界との交際",
+      "label": "病床の外へ続く受信回路",
+      "explanation": "本が手元にない旅先で、複数の新聞を通じて社会の出来事を知り、それを自分の言葉で判断する。",
+      "example": "大阪の新聞二紙と東京の『万朝報』を読んだのち、新しい内閣への批評に移る。",
+      "refs": [
+        "press",
+        "club"
+      ],
+      "sectionIds": [
+        "newspapers",
+        "club-and-pen"
+      ]
+    },
+    {
+      "id": "theater-eye",
+      "name": "文楽の聴き方",
+      "label": "手数ではなく、人物が現れるか",
+      "explanation": "名人の名声ではなく、声、曲調、間と人形の組み合わせが人物を立ち上げる過程を聴く。",
+      "example": "同じ上演を繰り返し聴くほど面白くなり、人物と語り手を聴き分けられる。",
+      "refs": [
+        "stage",
+        "ensemble"
+      ],
+      "sectionIds": [
+        "bunraku",
+        "end"
+      ]
+    },
+    {
+      "id": "philosophical-start",
+      "name": "独造の哲学",
+      "label": "既製の説明の受け売りではなく、自前の根拠",
+      "explanation": "兆民が求めるのは、自分の学びを単に伝達するのでなく、判断の理由まで引き受ける考え方。",
+      "example": "西洋の学説を導入したというだけでは、兆民の狭い基準では哲学者にならない。",
+      "refs": [
+        "philosophy",
+        "kyoto"
+      ],
+      "sectionIds": [
+        "no-philosophy"
+      ]
+    },
+    {
+      "id": "public-office",
+      "name": "人民と官",
+      "label": "許可は貸しではなく、公務",
+      "explanation": "人民こそ官の存立を支える、と財源で説明して役所と住民の立場を逆転させる。責任のある者が決める制度設計も提案する。",
+      "example": "申請の却下を懲罰のように、許可を恩恵のように扱う態度を退ける。",
+      "refs": [
+        "bureau"
+      ],
+      "sectionIds": [
+        "officials"
+      ]
+    },
+    {
+      "id": "two-liberties",
+      "name": "政治と経済の二つの自由",
+      "label": "権利の擁護は自由放任と同じではない",
+      "explanation": "政治上の自由の主張だけから、異なる産業のすべてに市場放任が適するとの結論は出ないという区別。",
+      "example": "長い準備を民間だけでまかないにくい業種には、調査の費用を分け持つという選択肢がある。",
+      "refs": [
+        "market",
+        "press"
+      ],
+      "sectionIds": [
+        "two-freedoms"
+      ]
+    },
+    {
+      "id": "industrial-policy",
+      "name": "工業四種",
+      "label": "どこまで官が関与するか",
+      "explanation": "民間任せ、調査、補助を追加、官の立ち上げと後の払い下げ、という関与の幅。私利のための結託は別に防ぐべきだとする。",
+      "example": "産業を保護するという標語よりも、最初の調査だけが足りないのか、初期資本まで足りないのかを問う。",
+      "refs": [
+        "market"
+      ],
+      "sectionIds": [
+        "two-freedoms",
+        "officials"
+      ]
+    },
+    {
+      "id": "ethical-independence",
+      "name": "理義と物質の区別",
+      "label": "強いことは、正しいことの証拠にはならない",
+      "explanation": "著者が国家の能力や製品の質と、対外的な行いの正当さを切り分けるための基準。",
+      "example": "相手の技術を学んでも相手の道義的判断を借りる必要はない。ただし兆民自身の対外的な序列観までは消えない。",
+      "refs": [
+        "outside"
+      ],
+      "sectionIds": [
+        "foreignness"
+      ]
+    },
+    {
+      "id": "writing-net",
+      "name": "妻・子・筆と知友",
+      "label": "一人で超然と死を迎える物語ではない",
+      "explanation": "自分に足りると言えるものとして妻・子・筆を数え、続けて知友の気遣いを書く。病気や借財を克服したという宣言ではない。",
+      "example": "東京からは借財の知らせが届く一方、堺では蛤を食べ、秋の観劇を願う。",
+      "refs": [
+        "last"
+      ],
+      "sectionIds": [
+        "end"
+      ]
+    },
+    {
+      "id": "early-release",
+      "name": "生前の遺稿",
+      "label": "作者の文章と編者がつけた入口を分ける",
+      "explanation": "作者は死後の刊行を望んだと幸徳秋水は序で報告するが、秋水は生きている間に出すことを勧めた。",
+      "example": "各節の小見出しと附録の選択は秋水の説明を参照し、見出しをすべて兆民の発言として扱わない。",
+      "refs": [
+        "introduction",
+        "base"
+      ],
+      "sectionIds": [
+        "editions"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "time-budget",
+      "to": "world-contact",
+      "label": "期限を知っても、社会から引かない",
+      "refs": [
+        "clock",
+        "press"
+      ]
+    },
+    {
+      "from": "time-budget",
+      "to": "theater-eye",
+      "label": "長さではなく、聴く一回の中身を測る",
+      "refs": [
+        "clock",
+        "stage"
+      ]
+    },
+    {
+      "from": "time-budget",
+      "to": "writing-net",
+      "label": "最後まで残したい接点が具体化する",
+      "refs": [
+        "last",
+        "clock"
+      ]
+    },
+    {
+      "from": "world-contact",
+      "to": "public-office",
+      "label": "紙上の政局から、制度の責任へ問う",
+      "refs": [
+        "press",
+        "bureau"
+      ]
+    },
+    {
+      "from": "theater-eye",
+      "to": "writing-net",
+      "label": "秋にもう一度聴きに行きたいと願う",
+      "refs": [
+        "stage",
+        "last"
+      ]
+    },
+    {
+      "from": "philosophical-start",
+      "to": "two-liberties",
+      "label": "同じ言葉で別の問題を片づけない",
+      "refs": [
+        "philosophy",
+        "market"
+      ]
+    },
+    {
+      "from": "philosophical-start",
+      "to": "ethical-independence",
+      "label": "権威の大小と判断の理由を分ける",
+      "refs": [
+        "philosophy",
+        "outside"
+      ]
+    },
+    {
+      "from": "two-liberties",
+      "to": "industrial-policy",
+      "label": "産業ごとに保護の程度を分ける",
+      "refs": [
+        "market"
+      ]
+    },
+    {
+      "from": "public-office",
+      "to": "industrial-policy",
+      "label": "官の出番を認めても、結託は監視する",
+      "refs": [
+        "bureau",
+        "market"
+      ]
+    },
+    {
+      "from": "early-release",
+      "to": "writing-net",
+      "label": "託された草稿が公開され、読者が加わる",
+      "refs": [
+        "introduction",
+        "last"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "time",
+      "heading": "「一年半は悠久也」：短さを否定したわけではない",
+      "stance": "原文の論法",
+      "body": "兆民は、自分ではあと五、六か月と見積もっていた。医師の一年半は、この予想に比べれば思いがけない余裕だ。ところが、死後の果てしなさに比べる段になると、五十年にも百年にも特権はないと言う。同じ一年半が、予想との比較では長く、死後との比較では無に近い。矛盾に見えるのは、定規を二本使っているからだ。しかも最後は、「あと何年なら十分か」から「ここで何ができて何を楽しめるか」に問いを変える。一回の芝居を聴いた事実は、時間の総量を増やさずに後者へ答える。",
+      "refs": [
+        "clock",
+        "stage"
+      ]
+    },
+    {
+      "id": "newspapers",
+      "heading": "病室と政界をつなぐ三紙",
+      "stance": "原文に基づく読解",
+      "body": "旅の身で手元に本がない。そこで朝日・毎日と、以前から読んできた東京の『万朝報』を開く。兆民が新聞を読むのは退屈しのぎだけではなく、世界との交際を切らないためだ。直後に伊藤内閣から桂内閣への交代を論じ、政権のあり方を批判する。評言が正しいかは別として、余命の話が突然政治に飛ぶのではない。病床にいても社会を読む習慣が途絶えないことを、文章の移り方そのものが見せる。",
+      "refs": [
+        "press",
+        "clock"
+      ]
+    },
+    {
+      "id": "body-and-letters",
+      "heading": "「手術は順調」と「治らない」は両立する",
+      "stance": "原文の出来事と編集上の読解",
+      "body": "気管切開で当面の窒息を防いでも、病気が根治したことにはならない。兆民の妻は問い合わせに術後の経過を知らせる。祝賀の手紙を寄せる人のなかには、それを根治の手術だと受け取った者がいる。子どもの便りにも快復への期待がにじむ。手術の目的、経過の報告、受け取った人の期待が、同じ意味として扱われたときのずれだ。兆民はここで自分を支える哲学の工夫が要ると言う。冒頭の陽気さは、何もこたえない人の平静ではない。",
+      "refs": [
+        "body",
+        "clock"
+      ]
+    },
+    {
+      "id": "bunraku",
+      "heading": "なぜ文楽を三度聴くと、一年半が短くなくなるのか",
+      "stance": "原文に基づく読解",
+      "body": "『忠臣蔵』では三人が別々の人物を語る。兆民は津太夫の声と洒落から由良之助を、呂太夫の語り口から平右衛門を、越路太夫の声と曲調からお軽を聴き取る。自分は三度、妻も二度聴いたと数えるのは、鑑賞の量を自慢するためではない。繰り返すたびにへたらない芸こそ巧い、という自分の物差しがあるからだ。さらに別の箇所では、人形と語りが互いを引き立てる点を評する。技巧が積もった末に、技巧より人物が先に見える。ここに、病気を忘れることと、別のものをよく観察することの違いがある。",
+      "refs": [
+        "stage",
+        "ensemble",
+        "last"
+      ]
+    },
+    {
+      "id": "no-philosophy",
+      "heading": "「日本に哲学なし」は、何を哲学から外しているのか",
+      "stance": "著者の定義とその限界",
+      "body": "兆民は、古い言葉や遺物を調べる仕事、経典の新解釈、宗派内の創意、西洋の学説を紹介する仕事に、それぞれ線を引く。存在しないと断じる前に、何を数えないかを決めているのだ。次の節で、日本社会が必要に応じて転じる機敏さを認めつつ、同じ機敏さが自前の哲学や政治の方針を長く持つうえで不利だと論じる。読むべきなのは、個人や社会が何を理由に判断するかという問い。日本に思想が一切なかったという思想史上の事実ではなく、兆民自身の狭くも挑発的な哲学の基準である。",
+      "refs": [
+        "philosophy",
+        "kyoto"
+      ]
+    },
+    {
+      "id": "officials",
+      "heading": "「官とは何ぞ」：印判を増やすほど責任が見えなくなる",
+      "stance": "原文の制度批評",
+      "body": "兆民の例は農商務省だ。山林の案件なのに他の高官にも押印させる。形式上は責任を広く分けるが、担当者を信任せず手続きと待ち時間を増やし、その費用を人民に払わせる。本来なら担当の局長が意見を出して責任を負い、上位者は採否を決めればよい、というのが兆民の案だ。さらに、許可を役人の恩恵に見せる態度自体を、税で役所を養うのは誰かと問い直す。単なる官僚嫌いではなく、誰が負担し、誰が決め、誰が説明するかをそろえ直す話である。なお、すべての合議が無駄だという一般化は本文から導けない。",
+      "refs": [
+        "bureau"
+      ]
+    },
+    {
+      "id": "two-freedoms",
+      "heading": "政治の自由を守ることと、産業を放任することは違う",
+      "stance": "著者の経済論とその留保",
+      "body": "兆民は自由を一つの万能札にしない。政治上の権利を守ることと、条件が違う産業を一律に市場へ任せることを分ける。提案は民間に任せる、官が事前調査を助ける、補助を加える、官がまず立ち上げたのち民間に移す、の四段階。ひとくちに保護といっても、何に時間と資本が必要かが違う。しかも彼は、役人と商人の結託を認め、それを別に予防・処罰すべきだとする。「官とは何ぞ」の官僚批判を並べると、政府を信じるか信じないかの二択ではなく、介入の理由と監視を一緒に考える問題が見える。彼の事例が今日の政策効果まで立証するわけではない。",
+      "refs": [
+        "market",
+        "bureau",
+        "method"
+      ]
+    },
+    {
+      "id": "foreignness",
+      "heading": "海外を侮るか、海外を怖がるか：同じ物差しの両端",
+      "stance": "著者の対外批評とその限界",
+      "body": "第三では、開港前の外国への侮りと、以後の過度な恐れを両極として置く。相手の科学技術が優れることと、相手の行為が正しいことは別だと区別する一方、暮らしの物の質も人の自信には影響すると考える。道義さえ唱えれば技術が不要になる、という話ではない。ただし近隣諸国まで一列に序列化する言い方が同じ箇所にあり、そこを消すと著者に都合のよい要約になる。積極的な科学の受容、道義上の判断の独立、彼自身の序列観を切り離して点検したい。",
+      "refs": [
+        "outside",
+        "philosophy"
+      ]
+    },
+    {
+      "id": "club-and-pen",
+      "heading": "理想団への期待を、団の実際の綱領と読まない",
+      "stance": "一次資料による帰属の区別",
+      "body": "兆民は新聞で知った『万朝報』の理想団に期待する。政党の約束が口だけなら、他人の肩書に頼るのでなく、人々が自ら約束を守り、言ったことを実行する場が要ると考える。ただし、団の本旨を詳しくは知らないことも先に断っている。続いて挙げる共通の貨幣や国境を越える構想は、そこで兆民が膨らませた期待であって、確認済みの団体方針ではない。人物評や政局解説から一転し、死後の読者や明日の行動に話しかける声になる。",
+      "refs": [
+        "club",
+        "press"
+      ]
+    },
+    {
+      "id": "end",
+      "heading": "蛤の吸い物と、あと二、三度の文楽",
+      "stance": "原文に基づく読解",
+      "body": "東京の家からは債権者の来訪を知らせる手紙が来る。堺では息子が採った蛤を食べ、夜には痛みが強くなる。人から支えられながらなお筆を取り、秋に劇場が開いたら、もう二、三度だけ義太夫と人形を味わって別れたいと言う。不遇ではないという言葉は、負債も身体の苦しさも消えたという自己評ではない。同時代にこの芸を聴けた点について、不遇だとは言えないという判断だ。冒頭の一年半という予測を、終わりの二、三回という具体的な願いに重ねると、本が何を長さの代わりに数えたかが分かる。",
+      "refs": [
+        "last",
+        "clock",
+        "stage"
+      ]
+    },
+    {
+      "id": "editions",
+      "heading": "『続一年有半』との違い：いま読んでいるのはどちらか",
+      "stance": "公開書誌・原版の区分",
+      "body": "光文社の鶴ヶ谷真一訳の底本表示が挙げるのは、全集第10巻所収の『一年有半』。本ガイドは、博文館1901年版で第一・第二・第三と続く随想の正篇を扱う。序に当たる引の十、十一コマでは、弟子の幸徳秋水が、生前に刊行を勧めた経緯、各節の見出しを作ったこと、過去の論説を附録にまとめたことを述べる。見出し、著者本文、編纂者の説明は発言者が違う。『続一年有半』は同じ1901年に別に刊行された著作で、哲学の議論を明示的に展開する。岩波文庫には合冊版があるが、このページの書誌・範囲をそこへ広げない。",
+      "refs": [
+        "edition",
+        "base",
+        "manifest",
+        "introduction",
+        "sequel",
+        "iwanami",
+        "kyoto"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "two-clocks",
+      "title": "死後の長さから、今日の一回へ",
+      "steps": [
+        {
+          "label": "告知",
+          "text": "予想より長い一年半に、やりたいことを割り振る。",
+          "refs": [
+            "clock"
+          ]
+        },
+        {
+          "label": "比較",
+          "text": "死後の無限を物差しにすると、一年半にも百年にも決定的な差はない。",
+          "refs": [
+            "clock"
+          ]
+        },
+        {
+          "label": "行動",
+          "text": "新聞を読み、芝居を観に行き、その聞こえ方の違いを言葉にする。",
+          "refs": [
+            "press",
+            "stage"
+          ]
+        },
+        {
+          "label": "帰結",
+          "text": "有限である事実を変えず、有限な生活で何が起きたかを問い直す。",
+          "refs": [
+            "stage",
+            "last"
+          ]
+        }
+      ],
+      "limit": "続く段落をつないだ編集上の整理。数学的に有限の長さがすべて等しいと証明する話ではない。病気の受け止め方を他人に命じるものでもない。",
+      "refs": [
+        "clock",
+        "stage",
+        "last"
+      ]
+    },
+    {
+      "id": "work-and-power",
+      "title": "人に使わせる官ではなく、人のために働く官へ",
+      "steps": [
+        {
+          "label": "原理",
+          "text": "役所を成立させる財源は人民の負担である。",
+          "refs": [
+            "bureau"
+          ]
+        },
+        {
+          "label": "不具合",
+          "text": "複数の印判が担当の責任を薄め、待つ人の時間を奪う。",
+          "refs": [
+            "bureau"
+          ]
+        },
+        {
+          "label": "区別",
+          "text": "だからといって、産業の育成をすべて放任する必要はない。産業によって足りない条件は違う。",
+          "refs": [
+            "market"
+          ]
+        },
+        {
+          "label": "留保",
+          "text": "官が手を貸す場合も、結託という弊害を放置してよいことにはならない。",
+          "refs": [
+            "market",
+            "bureau"
+          ]
+        }
+      ],
+      "limit": "第二の二つの論点を結んだ読解。兆民の具体的な産業診断は、ここでは1901年の論者の判断であり、政策の比較効果に関する現代の実証ではない。",
+      "refs": [
+        "bureau",
+        "market"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "two-scales",
+      "level": "foundation",
+      "q": "一年半は、どの比べ方で長く、どの比べ方で無に近いのか。",
+      "a": "自分の五、六か月という予想に比べて長い。死後の限りなさと比べれば一年半も百年も有限である。そこで行動と楽しみを問う方向へ転じる。",
+      "refs": [
+        "clock"
+      ],
+      "sectionIds": [
+        "time"
+      ]
+    },
+    {
+      "id": "different-infer",
+      "level": "foundation",
+      "q": "手術経過良好という知らせから、なぜ快癒したとは言えないか。",
+      "a": "気管切開は根治ではなく窒息を予防する措置だった。処置の成功と病気全体の予後は別で、それを混同した祝賀の手紙が描かれる。",
+      "refs": [
+        "body"
+      ],
+      "sectionIds": [
+        "body-and-letters"
+      ]
+    },
+    {
+      "id": "theater-evidence",
+      "level": "compare",
+      "q": "なぜ一度の上演の感想より、三度目の話に意味があるのか。",
+      "a": "繰り返すほど同じ人物と別々の語りの特徴が聴き分けられる。それを芸の巧さと、時間のうちにできることの実例にしている。",
+      "refs": [
+        "stage",
+        "ensemble"
+      ],
+      "sectionIds": [
+        "bunraku",
+        "time"
+      ]
+    },
+    {
+      "id": "state-policy",
+      "level": "synthesis",
+      "q": "官を批判する人が産業保護を支持するのは矛盾か。どんなときに本当に矛盾になるか。",
+      "a": "介入先に不足があり、必要な関与を限定し、責任と監視を置くなら矛盾しない。支援を権利のようにばらまく、私利を黙認する、誰のためか説明しないなら、自分の官僚批判と衝突する。後半は本文の二つの論を突き合わせた推論。",
+      "refs": [
+        "bureau",
+        "market"
+      ],
+      "sectionIds": [
+        "officials",
+        "two-freedoms"
+      ]
+    },
+    {
+      "id": "read-the-edition",
+      "level": "compare",
+      "q": "『一年有半』に「無神無霊魂」という副題があると断定できるか。",
+      "a": "この副題を掲げるのは別著『続一年有半』。合冊版と鶴ヶ谷訳を区別し、正篇の随想をそのまま続篇の哲学体系に置き換えない。",
+      "refs": [
+        "base",
+        "sequel",
+        "iwanami"
+      ],
+      "sectionIds": [
+        "editions"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "第一",
+      "question": "余命の告知と社会・芸との交際が、なぜ同じ文章に並ぶか。",
+      "state": "主要箇所の原文を確認。",
+      "refs": [
+        "clock",
+        "press",
+        "stage",
+        "body",
+        "philosophy",
+        "ensemble"
+      ]
+    },
+    {
+      "label": "第二",
+      "question": "公務・政治の自由・産業保護をどう切り分けるか。",
+      "state": "制度・経済を中心に主要箇所を確認。",
+      "refs": [
+        "method",
+        "bureau",
+        "market"
+      ]
+    },
+    {
+      "label": "第三",
+      "question": "外国の評価、政治の外の期待、自分に残る生活をどうつなぐか。",
+      "state": "末尾までの主要箇所を確認。",
+      "refs": [
+        "outside",
+        "club",
+        "last"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "引",
+      "title": "幸徳秋水による刊行と編集の説明",
+      "sectionIds": [
+        "editions"
+      ],
+      "note": "博文館版10–11コマ。著者の本文外。生前刊行・各節見出し・附録の構成を確認。",
+      "state": "partial",
+      "refs": [
+        "introduction"
+      ]
+    },
+    {
+      "part": "第一",
+      "title": "余命、新聞、病と文楽、独創の哲学",
+      "sectionIds": [
+        "time",
+        "newspapers",
+        "body-and-letters",
+        "bunraku",
+        "no-philosophy"
+      ],
+      "note": "17–39コマ。導入と主要箇所の横断読解。個々の政局・人物評を全て注釈してはいない。",
+      "state": "partial",
+      "refs": [
+        "clock",
+        "press",
+        "stage",
+        "body",
+        "philosophy",
+        "ensemble"
+      ]
+    },
+    {
+      "part": "第二",
+      "title": "役所の責任と政治・経済の自由",
+      "sectionIds": [
+        "officials",
+        "two-freedoms"
+      ],
+      "note": "39–64コマ。政治・経済を中心に確認。文学、服装、技芸、礼式の随想は詳細解説の外。",
+      "state": "partial",
+      "refs": [
+        "method",
+        "bureau",
+        "market"
+      ]
+    },
+    {
+      "part": "第三",
+      "title": "対外判断、理想団、生活の終わり",
+      "sectionIds": [
+        "foreignness",
+        "club-and-pen",
+        "end"
+      ],
+      "note": "65–94コマ。対外論、理想団、本文末尾から読む。漢詩や人物評を網羅するものではない。",
+      "state": "partial",
+      "refs": [
+        "outside",
+        "club",
+        "last"
+      ]
+    },
+    {
+      "part": "附録",
+      "title": "著者の旧稿と秋水の編纂",
+      "sectionIds": [
+        "editions"
+      ],
+      "note": "94コマから巻末。開始位置と秋水の説明を確認。収録論説の内容は本文三部と別に扱い、詳細解説の対象外。",
+      "state": "partial",
+      "refs": [
+        "introduction",
+        "last"
+      ]
+    }
+  ],
+  "gaps": [
+    "2016年の光文社版は出版社・CiNiiの書誌と底本の確認まで。翻訳・訳注・巻末資料を逐語照合したガイドではない。",
+    "博文館1901年版の第一〜第三から主要箇所を確認。出典の一部はNDL公開OCRによる位置特定で、中心箇所は影印で照合。全小節と附録の精読・1901年以後の版の改訂比較は未実施。",
+    "『続一年有半』は別著として位置づけるのみで、無神論・物質論の詳細は対象外。合冊版と光文社版の収録範囲を混同しない。",
+    "人物や近隣諸国についての一般化は明治期の兆民の言葉と文脈に限る。医療・経済の現在の助言として引用しない。"
+  ],
+  "comparisons": [
+    {
+      "id": "enjoyment",
+      "title": "兆民と子規：現に楽しいことがある、病気そのものを楽しめる",
+      "context": "正岡子規は翌年の『病牀六尺』七十五で、兆民の『一年有半』と義太夫評を名指しして、自分の諦めと楽しみの区別を説明する。",
+      "sides": [
+        {
+          "label": "つらさと並んで、世界を楽しむ",
+          "support": "兆民は外の世界に働きかけ、芸や味を享受し、痛みや負債も隠さない。",
+          "limit": "本文からその享楽は確かめられるが、身体の苦しみを超越したとは言えない。",
+          "refs": [
+            "stage",
+            "last"
+          ]
+        },
+        {
+          "label": "病の境遇そのものにも楽しみを見つける",
+          "support": "子規は、痛みをただ受け入れるのと、別のことに没頭できるのは異なると、灸の比喩で考える。義太夫評には兆民が後者に近づいた点を認めながら、十分ではなかったと評した。",
+          "limit": "子規自身の読みであり、兆民の内面の診断でも、他の病者が従うべき規範でもない。",
+          "refs": [
+            "shiki"
+          ]
+        }
+      ],
+      "synthesis": "二人とも単なる我慢を越えようとするが、兆民は世界との交際の実例を積み、子規は病境での注意の向け方を言語化する。どちらかを「本当の受容」で採点するより、何を楽しみの対象にしているかで比べたい。",
+      "refs": [
+        "shiki",
+        "stage",
+        "last"
+      ],
+      "sectionIds": [
+        "bunraku",
+        "end"
+      ]
+    },
+    {
+      "id": "imitation",
+      "title": "外から新しいものを学ぶことと、判断を借りること",
+      "context": "第一の哲学批評と第三の対外論を、用語の似かよいではなく判断の二段階で比べる。",
+      "sides": [
+        {
+          "label": "相手の知識や技術を取り込む",
+          "support": "兆民は海外の科学技術の価値を認める。制度や文物を学ぶこと自体は退けていない。",
+          "limit": "何が優れているかは比べられるが、技術が優れていることから道義上の正しさは出てこない。",
+          "refs": [
+            "outside"
+          ]
+        },
+        {
+          "label": "学んだことを自分の判断へ戻す",
+          "support": "西洋説の移入を独創と同一視せず、なぜ自分がその判断に至ったかまでを問う。",
+          "limit": "既存の学問や宗教をどこまで哲学とみなすかは、兆民が置いた基準に依存する。",
+          "refs": [
+            "philosophy",
+            "kyoto"
+          ]
+        }
+      ],
+      "synthesis": "外への優劣の判定を拒むだけではなく、具体的に学ぶ価値のあるものを認めつつ、判断の責任を自分に戻す。もっとも、兆民自身が近隣諸国を序列化する箇所は、この基準をそのまま適用して読み直せる。",
+      "refs": [
+        "philosophy",
+        "outside"
+      ],
+      "sectionIds": [
+        "no-philosophy",
+        "foreignness"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "expiry",
+      "claim": "余命一年半を、本人は五、六か月と見積もっていた時間より長いと受け取った。",
+      "sectionId": "time",
+      "locator": "博文館1901年版19コマ、印刷頁4（右）から5（左）。「壽命の豐年」「一年半は悠久也」。影印照合。",
+      "refs": [
+        "clock"
+      ]
+    },
+    {
+      "id": "three-papers",
+      "claim": "当地の朝日・毎日と東京の『万朝報』を読むことを、世界との交際と呼んでいる。",
+      "sectionId": "newspapers",
+      "locator": "19コマ左頁末から20コマ冒頭。「世界との交際」の後で内閣交代に移る。",
+      "refs": [
+        "clock",
+        "press"
+      ]
+    },
+    {
+      "id": "operation",
+      "claim": "術後良好の報と根治を混同して祝う手紙が来る。",
+      "sectionId": "body-and-letters",
+      "locator": "24コマ、「果然不具者と成る」末から「聊か哲理的工夫を要す」。",
+      "refs": [
+        "body"
+      ]
+    },
+    {
+      "id": "listening",
+      "claim": "妻は二度、兆民は三度、文楽の忠臣蔵を聴き、反復するたび面白いと評した。",
+      "sectionId": "bunraku",
+      "locator": "22コマ、印刷頁10–11（影印照合）。「戯曲界の一偉觀」の段。",
+      "refs": [
+        "stage"
+      ]
+    },
+    {
+      "id": "criteria",
+      "claim": "兆民が「哲学なし」と言う前提には、経学・宗派の創意・輸入をどう分類するかがある。",
+      "sectionId": "no-philosophy",
+      "locator": "30コマ、印刷頁26–27（影印照合）。31コマに機敏な順応と独創の関係。",
+      "refs": [
+        "philosophy"
+      ]
+    },
+    {
+      "id": "seal",
+      "claim": "担当局の判断に関係する責任を他局にも分けると事務が滞り、被害は人民に及ぶと述べる。",
+      "sectionId": "officials",
+      "locator": "50コマ末から51コマ（後者は影印照合）。「繁文の弊」「官とは何ぞ」。",
+      "refs": [
+        "bureau"
+      ]
+    },
+    {
+      "id": "four-levels",
+      "claim": "産業により、放任、調査、補助、官が設立してから払い下げる四種を分ける。",
+      "sectionId": "two-freedoms",
+      "locator": "53コマ、印刷頁72–73で二つの自由の混同を批判（影印照合）。分類自体は54–55コマ。",
+      "refs": [
+        "market"
+      ]
+    },
+    {
+      "id": "strength-right",
+      "claim": "国家の強さと行いの正当さを切り分ける一方、物の質にも現実の力を認める。",
+      "sectionId": "foreignness",
+      "locator": "84コマ（影印照合）から85コマ。道義と物質の区別および「物質の美と愛国心」。",
+      "refs": [
+        "outside"
+      ]
+    },
+    {
+      "id": "hopes",
+      "claim": "兆民が示した理想団への期待は、団そのものの詳細を承知したうえでの記録ではない。",
+      "sectionId": "club-and-pen",
+      "locator": "90コマ。「理想團の本旨とする所は、余未た其詳を得ず」を前提とする段。",
+      "refs": [
+        "club"
+      ]
+    },
+    {
+      "id": "closing",
+      "claim": "妻・子・筆・知友を語ったうえで、秋にもう二、三回の観劇を願う。",
+      "sectionId": "end",
+      "locator": "93コマ、印刷頁152–153（影印照合）。94コマ冒頭に本文の結び。",
+      "refs": [
+        "last"
+      ]
+    },
+    {
+      "id": "editor",
+      "claim": "秋水は生前刊行を薦め、見出しを付け、旧稿を附録にまとめたと述べる。",
+      "sectionId": "editions",
+      "locator": "博文館版10–11コマ、幸徳秋水の「引」。本文開始は17コマ、附録開始は94コマ。",
+      "refs": [
+        "introduction",
+        "manifest",
+        "last"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "remaining-time",
+      "title": "病床から開く、三つの外への窓",
+      "center": "time-budget",
+      "members": [
+        "world-contact",
+        "theater-eye",
+        "writing-net"
+      ],
+      "note": "新聞、舞台、身近な人と筆。残り時間を長くする装置ではなく、時間の中身を変える三つの接点。"
+    },
+    {
+      "id": "borrowed-scales",
+      "title": "自前の判断は、異なる尺度を混ぜない",
+      "center": "philosophical-start",
+      "members": [
+        "two-liberties",
+        "ethical-independence"
+      ],
+      "note": "政治・経済で同じ自由の語を使うことと、海外の技術・道義を一緒に評価すること。二つの早合点を並べた編集上の関係図。"
+    },
+    {
+      "id": "office-and-industry",
+      "title": "官への批判と、官の出番は両立するか",
+      "center": "industrial-policy",
+      "members": [
+        "public-office",
+        "two-liberties"
+      ],
+      "note": "誰が負う費用か、誰が責任を取るかを問うと、介入の是非だけでなく介入の設計が見えてくる。"
+    }
+  ],
+  "seo": {
+    "title": "中江兆民『一年有半』の要旨と考察｜余命、文楽、「日本に哲学なし」",
+    "description": "中江兆民『一年有半』を博文館1901年版の原文から読む。余命一年半の意味、文楽評、「日本に哲学なし」、政治と経済の自由を解説。光文社版と『続一年有半』の範囲も区別します。",
+    "primaryKeyword": "一年有半",
+    "intro": "いちねんゆうはん。中江兆民が病床で書いた随想には、死を前にした心境だけでなく、新聞の政局評から文楽の語り分けまでが並びます。残り時間を何で測るのか。明治の役所の印判を、なぜ納税者の時間の問題と考えるのか。三部を横断して読み、博文館1901年版の該当箇所に戻れるようにしました。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "検索数・広告競合の実測なし。SERPとサジェストの観測は需要の測定ではない。",
+    "suggestSource": "Googleサジェスト JP/ja（2026-12-16 JST）。親語『一年有半』等6クエリを応答200で観測。suggestHitsは完全一致候補を返したテストクエリ数であり、月間検索数ではない。",
+    "competitionNote": "monthlySearches / adsCompetitionIndex の0は未計測を表す入力上の値。需要ゼロや自然検索難易度を示さない。",
+    "keywords": [
+      {
+        "keyword": "一年有半",
+        "normalized": "一年有半",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "primary",
+        "reason": "書名そのもの。検索結果には出版社、書誌、辞典があり、どの本かと概要を知りたい意図を観測。"
+      },
+      {
+        "keyword": "一年有半 中江兆民",
+        "normalized": "一年有半 中江兆民",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "著者込みで作品を特定。親語と完全一致クエリの両方で候補を観測。"
+      },
+      {
+        "keyword": "一年有半 読み方",
+        "normalized": "一年有半 読み方",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "support",
+        "reason": "他の意味の『一年半』と区別。親語サジェストに出現。"
+      },
+      {
+        "keyword": "一年有半 内容",
+        "normalized": "一年有半 内容",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "紹介で終わらず、余命話と政論・浄瑠璃の具体的な読解を扱う。親語サジェストに出現。"
+      },
+      {
+        "keyword": "一年有半 青空文庫",
+        "normalized": "一年有半 青空文庫",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "support",
+        "reason": "公開原文の所在が知りたい。青空文庫は作業中で、国会図書館の公開影印を案内。親語サジェストに出現。"
+      },
+      {
+        "keyword": "一年有半・続一年有半",
+        "normalized": "一年有半 続一年有半",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "合冊の収録範囲との混同を解く。親語サジェストに出現。"
+      },
+      {
+        "keyword": "中江兆民 哲学なし",
+        "normalized": "中江兆民 哲学なし",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "語句から出典と意味を求める意図。実際に図書館のレファレンス質問と完全一致サジェストを確認。"
+      },
+      {
+        "keyword": "一年有半 あらすじ",
+        "normalized": "一年有半 あらすじ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "物語のあらすじではなく随想の要旨と読解を提供する。クエリに対し候補は返らなかったが、需要ゼロとはしない。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "一年有半 内容",
+        "intent": "余命の話が政治・文楽の観察に飛ぶ理由",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "一年有半 中江兆民 思想",
+        "intent": "論点を見失わず概念間の違いを読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "map",
+        "keyword": "一年有半 テーマ",
+        "intent": "時間・芸・社会の関係を図で把握",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "一年半は悠久也 意味",
+        "intent": "経過年数と日々の経験を分ける論理",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "一年有半 読解",
+        "intent": "読み違いを原文の具体例で確かめる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "一年有半 内容",
+        "intent": "第一・第二・第三の何を扱うか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "一年有半 目次",
+        "intent": "三部と引・附録の読解範囲",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "一年有半 青空文庫",
+        "intent": "青空文庫での公開有無とNDL影印の入手先",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "病牀六尺 一年有半",
+        "intent": "子規自身の反応、兆民と何が違うか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "一年有半 原文",
+        "intent": "確認した原文の箇所へ直接移動",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-time",
+        "keyword": "一年半は悠久也 意味",
+        "intent": "二種類の比較で表題を読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-newspapers",
+        "keyword": "一年有半 世界との交際",
+        "intent": "三紙を読む場面が政論に続く意味",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-body-and-letters",
+        "keyword": "中江兆民 一年有半 闘病",
+        "intent": "処置と治癒を本文の手紙で区別",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-bunraku",
+        "keyword": "一年有半 文楽 義太夫",
+        "intent": "どの演目の何に惹かれたか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-no-philosophy",
+        "keyword": "中江兆民 哲学なし",
+        "intent": "出典と哲学に求めた条件",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-officials",
+        "keyword": "一年有半 官とは何ぞ",
+        "intent": "官の財源・決裁と責任の関係",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-two-freedoms",
+        "keyword": "中江兆民 政治の自由 経済の自由",
+        "intent": "二種類の自由と四種の産業政策",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-foreignness",
+        "keyword": "一年有半 恐外病 侮外病",
+        "intent": "技術と道義を一緒に考えてしまう問題",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-club-and-pen",
+        "keyword": "中江兆民 万朝報 理想団",
+        "intent": "著者の期待と団の方針の区別",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-end",
+        "keyword": "一年有半 結び",
+        "intent": "最後の観劇願いと不遇ではないという言葉",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-editions",
+        "keyword": "一年有半・続一年有半",
+        "intent": "正篇、続篇、合冊の違い",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-time-budget",
+        "keyword": "一年有半 余命",
+        "intent": "一年半の時間が何の尺度か",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-world-contact",
+        "keyword": "一年有半 世界との交際",
+        "intent": "新聞と社会への接点",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-theater-eye",
+        "keyword": "一年有半 文楽 義太夫",
+        "intent": "人形と語りが補う演出",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-philosophical-start",
+        "keyword": "中江兆民 哲学なし",
+        "intent": "独造の哲学と移入の区別",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-public-office",
+        "keyword": "一年有半 官とは何ぞ",
+        "intent": "税と人民の立場",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-two-liberties",
+        "keyword": "中江兆民 政治の自由 経済の自由",
+        "intent": "権利と政策判断の区別",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-industrial-policy",
+        "keyword": "中江兆民 工業四種",
+        "intent": "業種と官の関与の段階",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-ethical-independence",
+        "keyword": "一年有半 物質の美と愛国心",
+        "intent": "技術・物の豊かさと道義",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-writing-net",
+        "keyword": "一年有半 余に於て足れり",
+        "intent": "妻・子・筆と知友",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-early-release",
+        "keyword": "一年有半 生前の遺稿",
+        "intent": "作者の本文と幸徳秋水の編纂",
+        "evidence": "editorial_candidate"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.kotensinyaku.jp/books/book228/",
+        "note": "出版社の書誌・概略・購入情報。本ガイドは版を取り違えず原文の段落のつながりを読む。"
+      },
+      {
+        "url": "https://search.showakan.go.jp/search/book/detail.php?material_cord=080000759",
+        "note": "旧版の詳細な目次。本ガイドでは横断テーマと影印コマをつなぐ。"
+      },
+      {
+        "url": "https://ceschi.bun.kyoto-u.ac.jp/archive/bun_archive/japanese_philosophy/jp-chomin_guidance/index.htm",
+        "note": "兆民の略歴・思想・哲学なしの概説。こちらは書物の配列と文楽・官の二つの具体例で判断の基準を読む。"
+      },
+      {
+        "url": "https://crd.ndl.go.jp/reference/entry/index.php?id=1000342530&page=ref_view",
+        "note": "「哲学なし」の出典を尋ねる実例。引用の所在だけでなく著者が除外した哲学の範囲を説明する。"
+      }
+    ],
+    "angle": "余命をポジティブに捉える名言で止めない。告知、三紙、声と人形、印判、終盤の蛤をつなぎ、兆民が最後まで何をどう観察したかを原文の位置つきで読む。子規の批評と版の違いを別枠にする。"
+  }
+}

@@ -1,0 +1,1739 @@
+{
+  "slug": "carr-what-is-history",
+  "title": "歴史とは何か",
+  "author": "E・H・カー",
+  "isbn": "9784004130017",
+  "edition": "岩波新書・清水幾太郎訳（紙版1962年／電子版2019年配信）",
+  "kind": "nonfiction",
+  "scope": "英語原著の全6講から、菓子売りの事件、交通事故の例、歴史の授業への批判などを抜き出して読む。講題は清水幾太郎訳の目次、ISBNは紙版に準拠。邦訳本文の通読や、新版との訳文比較はしていない。",
+  "status": "published",
+  "question": "1850年、祭りで菓子売りが殺された。なぜカーは一度は歴史の「候補」と呼んだ事件を、同じ講義の終わりには無視できないと言うのか。",
+  "thesis": "この事件を歴史書に載せるべきかどうかは、何の歴史を書くかで変わる。だが、当時の英国人は理性的だったと書きたい人ほど、この事件を素通りできない。歴史家が問いを選び、選んだ問いが今度は歴史家に都合の悪い証拠を突きつける。これが「対話」の一つの読み方だ。",
+  "thesisRefs": [
+    "lecture",
+    "japanese"
+  ],
+  "sources": [
+    {
+      "id": "edition",
+      "title": "歴史とは何か（岩波新書）",
+      "publisher": "出版書誌データベース・岩波書店提供",
+      "url": "https://www.books.or.jp/book-details/9784004130017",
+      "type": "対象版の目次・書誌",
+      "checked": "2026-12-16",
+      "evidenceClass": "書誌",
+      "accessNote": "著訳者、紙版ISBN、1962年3月刊行、六つの講題と小見出しを確認。章本文とは区別した。"
+    },
+    {
+      "id": "digital",
+      "title": "歴史とは何か｜岩波新書",
+      "publisher": "ソニー Reader Store",
+      "url": "https://ebookstore.sony.jp/title/10451291/",
+      "type": "電子版書誌",
+      "checked": "2026-12-16",
+      "evidenceClass": "書誌",
+      "accessNote": "清水幾太郎訳の配信日は2019年9月26日。紙版と電子版の本文異同は未確認。"
+    },
+    {
+      "id": "new",
+      "title": "歴史とは何か　新版",
+      "publisher": "e-hon 全国書店ネットワーク",
+      "url": "https://www.e-hon.ne.jp/bec/SA/Detail?refISBN=9784000256742",
+      "type": "別の邦訳の書誌",
+      "checked": "2026-12-16",
+      "evidenceClass": "書誌",
+      "accessNote": "2022年5月、近藤和彦訳、ISBN 9784000256742。書名と版を取り違えないための参照。"
+    },
+    {
+      "id": "lecture",
+      "title": "What Is History? I: The Historian and His Facts",
+      "publisher": "University of Richmond・History 331",
+      "url": "https://facultystaff.richmond.edu/~wstevens/history331texts/carr.html",
+      "type": "英語原著・第1講の授業用テキスト",
+      "checked": "2026-12-16",
+      "evidenceClass": "原著本文（英語）",
+      "accessNote": "冒頭の歴史家二人、菓子売りが二度出る箇所、外交文書と執筆過程、末尾の定義を照合。転記の乱れがあるため固有名と文脈を手掛かりにした。"
+    },
+    {
+      "id": "original",
+      "title": "E. H. Carr, What Is History?（蔵書番号38553）",
+      "publisher": "Indira Gandhi National Centre for the Arts・Archaeological Survey of India 蔵書",
+      "url": "https://ignca.gov.in/Asi_data/38553.pdf#page=144",
+      "type": "英語原著・所蔵本の公開画像",
+      "checked": "2026-12-16",
+      "evidenceClass": "原著本文（英語）",
+      "accessNote": "第2〜6講の各該当箇所を抜粋照合。リンクは第6講の途中を開く。出典欄の頁数は紙面のノンブルで、PDFの通し番号や邦訳の頁数ではない。"
+    },
+    {
+      "id": "japanese",
+      "title": "歴史の物語り論（ナラトロジー）論争をめぐって",
+      "publisher": "南山大学『アルケイア』第11号",
+      "url": "https://www.nanzan.ac.jp/archives/publication/item/Archeia11-1_Hattori.pdf#page=4",
+      "type": "日本語の研究論文",
+      "checked": "2026-12-16",
+      "evidenceClass": "邦訳からの引用を含む第三者の読解",
+      "accessNote": "「議論の背景」で1962年版の事実と解釈についての引用、とくに同版40頁として示された定義を確認。邦訳全体の直接確認ではない。"
+    },
+    {
+      "id": "jensen",
+      "title": "De Lamar Jensen, What Is History?",
+      "publisher": "BYU Studies",
+      "url": "https://byustudies.byu.edu/article/what-is-history",
+      "type": "書評",
+      "checked": "2026-12-16",
+      "evidenceClass": "第三者の読解",
+      "accessNote": "歴史家と事実が相互に変化するという読み、社会と個人についての論評を確認。邦訳の書評ではない。"
+    },
+    {
+      "id": "munslow",
+      "title": "Alun Munslow, What is History? (Reappraisal)",
+      "publisher": "Institute of Historical Research・History in Focus 2",
+      "url": "https://archives.history.ac.uk/history-in-focus/Whatishistory/carr1.html",
+      "type": "批評・再評価",
+      "checked": "2026-12-16",
+      "evidenceClass": "第三者の異論",
+      "accessNote": "客観性を歴史の方向に求める立場と、歴史記述の形式をめぐる異論を参照。論者による評価はカーの自己説明と区別した。"
+    },
+    {
+      "id": "causality",
+      "title": "Philosophy of History and Historiography, §3.1.3",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/history/",
+      "type": "歴史哲学・因果説明",
+      "checked": "2026-12-16",
+      "evidenceClass": "第三者の比較・反実仮想",
+      "accessNote": "ロビンソンの事故と、条件を変えた場合の差を重視する後代の説明法を対照する箇所を確認。"
+    },
+    {
+      "id": "application",
+      "title": "Justin Frosini & Mark Gilbert, The Brexit car crash: using EH Carr’s What is History? to explain the result",
+      "publisher": "LSE Brexit",
+      "url": "https://eprints.lse.ac.uk/105348/1/brexit_2020_06_04_the_brexit_car_crash_using_eh_carrs_what_is_history.pdf#page=1",
+      "type": "因果関係の応用例",
+      "checked": "2026-12-16",
+      "evidenceClass": "第三者による事例への応用",
+      "accessNote": "1〜2頁で交通事故と英国のEU離脱をつなぐ論じ方を参照。後者は2020年の論考の対象であり、カーの扱った事件ではない。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "candidate",
+      "heading": "一度目の菓子売り：目撃者がいても、まだ候補",
+      "stance": "原著の事例",
+      "body": "英国ステイリブリッジの祭りで、ちょっとした争いから生姜菓子の売り手が群衆に蹴り殺された。目撃者が回想録に書き残し、歴史家キットソン・クラークが講義で取り上げた。これで歴史的事実になったか。カーの返事は、まだわからない、だ。疑っているのは目撃者の存在ではない。この一件でクラークが何を説明しようとしたか。その説明を別の研究者も重要だと考え、自分の研究のなかで使うかどうかが、まだ決まっていないのだ。",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "id": "obligation",
+      "heading": "二度目の菓子売り：書きたい結論がある人ほど、この事件に縛られる",
+      "stance": "原著の再登場を読む",
+      "body": "講義の終盤で、カーは同じ事件をもう一度持ち出す。今度の相手はヴィクトリア朝の英国人を道徳的で理性的な人々として描こうとする歴史家だ。その人は祭りの一件を忘れてはならない。最初に問うたのは、この話が多くの歴史書に残るか。いま問うのは、あなたが書こうとするその一文に、この事実を抜いてよいか。前者は未定でも、後者にはすでに答えが出る。",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "id": "rewrite",
+      "heading": "一件だけで、時代をどう書き換えられるか",
+      "stance": "読解実験",
+      "body": "仮に草稿に「当時の英国の祭りには集団暴力がなかった」とある。事件の記録が確かなら、この一文は消すしかない。では「祭りはどこも暴力に満ちていた」に直すのはどうか。今度は、ほかの町の祭りが何回あり、そのうち何回で暴力が起きたかが要る。「ない」を崩した一件を「多い」の証明には使えない。次の調査先は、同じ事件を伝える十本目の記事より、隣町の祭りの記録かもしれない。",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "id": "accuracy",
+      "heading": "1066年は間違えられない。でも、何を年表に入れるかは決まらない",
+      "stance": "著者の主張",
+      "body": "ヘイスティングズの戦いの年を正しく記すのは歴史家の当然の義務だ。では、日付が正確にわかる出来事はすべて年表に載るだろうか。カエサルがルビコン川を渡ったことと、その前後にほかの人々が川を渡ったこと。どちらも過去の出来事だが、ローマの政治を論じるなら両者の重みは違う。正確さは問いに答えるために要る。正確さそのものが、答えるべき問いを選んでくれるわけではない。",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "id": "archive",
+      "heading": "300箱の文書が三巻になり、さらに薄くなった",
+      "stance": "原著の事例",
+      "body": "ドイツ外相シュトレーゼマンの死後、約300箱の文書から秘書ベルンハルトが三巻の選集を作った。西方外交のほうが華々しい成果を挙げたように見え、対ソ外交は相対的に小さく扱われた。さらにサットンが英訳を抄訳にした結果、東方の比重はもう一段下がる。英訳でソ連の登場回数を数えた人は何を測っているのか。外相の関心だけでなく、成功を後世に伝えたい編者と、英語読者の関心を見込んだ訳者の判断も数えている。",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "id": "witness",
+      "heading": "原本に戻っても、まだ一人分の編集が残る",
+      "stance": "著者の主張",
+      "body": "では、元の箱を開ければいい。実際、戦後に文書の複写が研究者に開かれた。ここでカーは、会談の記録に戻っても、外相自身の発言は整って説得的なのに相手の言い分は貧弱に見える、と指摘する。編者や訳者の前に、当事者が自分の言葉で会談を書き残した段階があるのだ。相手側の記録を探す価値は、どちらかに無色透明な速記録を期待するより、二人の記憶がどこで食い違うかを調べられる点にある。",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "id": "workshop",
+      "heading": "「対話」を作業机の上で見る",
+      "stance": "原著と邦訳の手掛かり",
+      "body": "調査を全部終えてから執筆するのではない。カー自身は主要な資料をいくらか読むと、書けそうなところから書く。すると読んでいる最中にはなかった疑問が原稿に現れ、次に読む史料が変わる。新しい史料が今度は原稿の順番を変える。第1講の終わりの「現在と過去」の対話を、まずこの往復として読める。南山大学の論考が引く清水訳40頁でも、対話の直前には歴史家と事実の相互作用が置かれている。",
+      "refs": [
+        "lecture",
+        "japanese",
+        "jensen"
+      ]
+    },
+    {
+      "id": "jones",
+      "heading": "一人が結婚を見送る。何人から社会の歴史になるのか",
+      "stance": "著者の主張",
+      "body": "第2講のジョーンズが結婚しない理由は、それだけなら個人の話で終わるかもしれない。ところが同じ世代の何千人にもその理由が働き、婚姻率を大きく下げたらどうか。突然、歴史家の問いになる。そこで「社会がそうさせた」と言うだけでは、なぜ別々の人が似た決断に至ったのかを説明できない。逆に一人ずつの気持ちだけ聞いても、誰も婚姻率を下げようとはしなかったのに率が下がる、という結果を見落とす。",
+      "refs": [
+        "original",
+        "jensen"
+      ]
+    },
+    {
+      "id": "judgment",
+      "heading": "親切な奴隷所有者がいたら、制度の評価は変わるか",
+      "stance": "著者の主張",
+      "body": "第3講でカーは、人物の私生活に点数をつける仕事と、制度に判断を下す仕事を区別する。立派な人柄の奴隷所有者もいた、という話は、奴隷制を非難せずに済ませる口実になりうる。一人の美徳をいくら確かめても、他人を所有できる仕組みが正当になるわけではない。では制度の変化である人々が利益を得て、別の人々が犠牲になったとき、両者の勘定をどう比べるのか。そこには共通の物差しがない、と難しさも残す。",
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "id": "accident",
+      "heading": "ブレーキと煙草。事故を説明するのに、どちらが要るか",
+      "stance": "原著の思考実験",
+      "body": "ロビンソンは煙草を買いに出て、見通しの悪いところで車にはねられる。運転手は酒を飲み、ブレーキにも不具合があった。煙草を買う気がなければ事故に遭わなかったかもしれない。それでもカーは、飲酒、車の整備、道路の見通しの側に重みを置く。飲酒運転や整備不良を減らすことと、煙草を吸う人を減らすこと。ほかの交通事故も防げそうな説明を求めるなら、両者を同じ列には置けないからだ。",
+      "refs": [
+        "original",
+        "causality",
+        "application"
+      ]
+    },
+    {
+      "id": "counterfactual",
+      "heading": "煙草を説明に戻すには、質問を一つ変えればいい",
+      "stance": "後代の理論との比較",
+      "body": "この交差点で次の事故をどう防ぐか。問いがそれなら、煙草を脇に置く理由はわかる。では、なぜほかの誰でもなく、ロビンソンがその晩そこにいたのか。煙草を切らさなかった場合を考える意味が出てくる。スタンフォード哲学百科事典は、条件を変えたら結果に差が出たかを問う説明法なら、カーと違う原因を拾いうると指摘する。煙草を切らさなければ絶対に外に出なかった、という答えまで与えてくれるわけではない。",
+      "refs": [
+        "causality",
+        "original"
+      ]
+    },
+    {
+      "id": "future",
+      "heading": "第5講で、カーは自分の名言を言い直す",
+      "stance": "著者の主張",
+      "body": "第1講で使った「現在と過去」という二項のままでは足りない。第5講では、過去の出来事に向き合うもう一方を、次第に姿を現す未来の目標へと言い換える。政治的な権利を獲得しようとする社会なら、憲法や議会の歩みに意味を見いだす。暮らしや経済の問題が切実になれば、同じ時代の賃金や労働の記録が問われ始める。後の世代が何を知りたいかを変えるのは、新史料の発見だけではない。",
+      "refs": [
+        "original",
+        "munslow"
+      ]
+    },
+    {
+      "id": "objection",
+      "heading": "問いが増えたことは、進歩したことになるか",
+      "stance": "批評と本ガイドの問い",
+      "body": "カーはさらに踏み込む。政治や憲法だけの歴史に比べ、社会や経済まで視野に入れる歴史を一段進んだものと評価するのだ。ここには反論の余地がある。将来めざす社会の像が違う二人が、それぞれ別の事実を大切だと主張したら、どちらの未来を物差しにするのか。アラン・マンズロー（Alun Munslow）の再評価も、カーが相対主義にとどまらず、歴史の方向に客観性の基準を求めた点を問題にする。第1講の洞察を受け入れても、第5講の楽観まで買う必要はない。",
+      "refs": [
+        "original",
+        "munslow"
+      ]
+    },
+    {
+      "id": "curriculum",
+      "heading": "中国史の答案を書ける試験科目が「ヨーロッパの拡大」だったら",
+      "stance": "著者の事例と応用",
+      "body": "第6講でカーが批判したのは、自分が講義している大学の試験だった。アジアやアフリカ、中南米の歴史を学んでも、その知識を答案で披露できる機会は限られ、頼みの科目名は「ヨーロッパの拡大」。それでは中国やペルシアは、欧州が進出しようとしたときだけ現れかねない。同じ教科書に中国の地名を何度追加しても、いつ中国を登場させるかを欧州の都合だけで決めていたら、中心は動いていない。",
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "id": "return",
+      "heading": "菓子売りを入れたのに、まだ主役は群衆のままかもしれない",
+      "stance": "本ガイドの読み",
+      "body": "祭りの話に戻ろう。「理性的な英国人」という時代像を揺さぶるためだけに菓子売りを登場させると、彼について必要なのは殺されたという一点だけになる。第6講でカーが大学に向けた批判を、逆にカーの例に向けたらどうか。祭りで商う人がどこから来て、どんな保護を得られたのか。それを知るには市の許可記録や商人の証言を探すことになる。こうした史料が実際に残るかは未確認だ。人物を年表に一行足すことと、その人を中心に問いを立て直すことは違う。",
+      "refs": [
+        "lecture",
+        "original"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "candidate",
+      "sectionId": "candidate",
+      "claim": "クラークの講義での言及は、事件が歴史記述に定着する保証ではない。",
+      "locator": "第1講、Stalybridge Wakes の最初の登場から Oxford の Ford lectures、脚注と本文への言及まで。",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "id": "obligation",
+      "sectionId": "obligation",
+      "claim": "ヴィクトリア朝の英国人像を論じる場合、歴史家にはこの出来事を考慮する義務がある。",
+      "locator": "第1講の終盤、歴史家の正確さと責務に続く Stalybridge Wakes の二度目の登場。",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "id": "rewrite",
+      "sectionId": "rewrite",
+      "claim": "一つの反例が全称否定を崩すことと、頻度を測ることは別の仕事である。",
+      "locator": "第1講の祭りの例を出発点にした本ガイドの仮想草稿。カーの記述をそのまま訳したものではない。",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "id": "accuracy",
+      "sectionId": "accuracy",
+      "claim": "正確さを要求することと、どの事実に歴史的な意味を認めるかは別である。",
+      "locator": "第1講、Hastings、1066、Housman、Caesar と Rubicon の例。",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "id": "archive",
+      "sectionId": "archive",
+      "claim": "原文書からドイツ語選集、英語抄訳へ移る過程で、東方外交の扱いはさらに小さくなる。",
+      "locator": "第1講、Stresemann の300箱、Bernhardt の選集、1935年の Sutton による英訳を扱う段落。",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "id": "witness",
+      "sectionId": "witness",
+      "claim": "最初に選んだのは、選集の編者でも訳者でもなく記録を作った本人である。",
+      "locator": "第1講、外交文書の例の末尾。Chicherin 側の記録も仮定する箇所。相互照合の勧めは本ガイドの応用。",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "id": "workshop",
+      "sectionId": "workshop",
+      "claim": "読むことと書くことを並行させる作業を説明してから、カーは第1講の答えを出す。",
+      "locator": "第1講最後の執筆習慣と結論。南山大学『アルケイア』掲載論文「議論の背景」中の清水訳40頁の引用。",
+      "refs": [
+        "lecture",
+        "japanese",
+        "jensen"
+      ]
+    },
+    {
+      "id": "jones",
+      "sectionId": "jones",
+      "claim": "個々人の行動の集合が社会的な力を持つことを、結婚しない理由と婚姻率で説明する。",
+      "locator": "英語原著・第2講、紙面44頁前後、結婚をためらう Jones と marriage-rate の例。",
+      "refs": [
+        "original",
+        "jensen"
+      ]
+    },
+    {
+      "id": "judgment",
+      "sectionId": "judgment",
+      "claim": "人物の品性を審判しないことは、社会制度への価値判断を控えることを意味しない。",
+      "locator": "英語原著・第3講、紙面69〜70頁と73頁前後。私生活、奴隷所有者、制度、犠牲の比較の順に参照。",
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "id": "accident",
+      "sectionId": "accident",
+      "claim": "カーは事故が生じた諸条件のうち、ほかの交通事故にも使える説明に比重を置く。",
+      "locator": "英語原著・第4講、Robinson と cigarette-smoking の対比。Stanford Encyclopedia §3.1.3、Frosini・Gilbert 1〜2頁も参照。",
+      "refs": [
+        "original",
+        "causality",
+        "application"
+      ]
+    },
+    {
+      "id": "counterfactual",
+      "sectionId": "counterfactual",
+      "claim": "一般化を重視する基準と、ある条件を変えた場合の差を問う基準では、重要な条件の選び方が変わりうる。",
+      "locator": "Stanford Encyclopedia §3.1.3 の Woodward と Robinson の段落。交差点の問いと個人の問いへの言い換えは本ガイドによる。",
+      "refs": [
+        "causality",
+        "original"
+      ]
+    },
+    {
+      "id": "future",
+      "sectionId": "future",
+      "claim": "第5講では、過去の相手が現在から徐々に現れる未来の目標へと言い直される。",
+      "locator": "英語原著・第5講、紙面117〜118頁、future ends と、憲法上の自由・経済的社会的目標の例。賃金の例示は本ガイドによる。",
+      "refs": [
+        "original",
+        "munslow"
+      ]
+    },
+    {
+      "id": "objection",
+      "sectionId": "objection",
+      "claim": "カーは関心の変化を記述するだけでなく、経済・社会まで射程を広げることに進歩を認める。",
+      "locator": "英語原著・第5講、紙面118頁の説明。Alun Munslow の再評価で客観性と歴史の方向を論じる部分。二人の対立は本ガイドの設問。",
+      "refs": [
+        "original",
+        "munslow"
+      ]
+    },
+    {
+      "id": "curriculum",
+      "sectionId": "curriculum",
+      "claim": "カーはケンブリッジの試験科目が非欧州地域の歴史を欧州側の行動に従属させると批判した。",
+      "locator": "英語原著・第6講、紙面145〜146頁、The Expansion of Europe から中国・ペルシアの例まで。教科書の語数は本ガイドの応用。",
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "id": "return",
+      "sectionId": "return",
+      "claim": "第6講の視点を第1講に返すと、事件を収録することと、売り手の側から歴史を書くことを区別できる。",
+      "locator": "第1講の Stalybridge と第6講の試験科目を組み合わせた独自の読解。売り手の身元、制度、史料の実在を主張しない。",
+      "refs": [
+        "lecture",
+        "original"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "occurrence",
+      "name": "過去の出来事",
+      "label": "一度、起きたこと",
+      "explanation": "あとからどんな話に用いられるかとは別に、その出来事が起きたかを史料によって確かめる。",
+      "example": "祭りで死者が出たという証言。",
+      "refs": [
+        "lecture"
+      ],
+      "sectionIds": [
+        "candidate",
+        "accuracy"
+      ]
+    },
+    {
+      "id": "history",
+      "name": "歴史的事実",
+      "label": "説明の中で重みを持つこと",
+      "explanation": "確かな出来事のうち、歴史家がある問いに答えるために取り上げるもの。取り上げる理由は後世にも検討される。",
+      "example": "ローマ史でのカエサルの渡河。",
+      "refs": [
+        "lecture"
+      ],
+      "sectionIds": [
+        "candidate",
+        "accuracy"
+      ]
+    },
+    {
+      "id": "problem",
+      "name": "問い",
+      "label": "何を書くのか",
+      "explanation": "ある証言を調べる必要があるかどうかを左右する。問いを一度決めれば固定されるわけではない。",
+      "example": "群衆の暴力を問うのか、売り手の生計を問うのか。",
+      "refs": [
+        "lecture",
+        "original"
+      ],
+      "sectionIds": [
+        "obligation",
+        "return"
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "反証",
+      "label": "説明を狭めさせる証拠",
+      "explanation": "書き手が選んだ主題に照らして、その書き手の望む説明を妨げる事実。頻度の推計には別の材料が要る。",
+      "example": "一回の事件でも「一度もなかった」は崩れる。",
+      "refs": [
+        "lecture"
+      ],
+      "sectionIds": [
+        "rewrite",
+        "obligation"
+      ]
+    },
+    {
+      "id": "record",
+      "name": "史料",
+      "label": "誰かの目に映った出来事",
+      "explanation": "原文書でも、書き残した人がどの場面や発言を選んだかを含んでいる。",
+      "example": "外相自身がまとめた会談記録。",
+      "refs": [
+        "lecture"
+      ],
+      "sectionIds": [
+        "witness"
+      ]
+    },
+    {
+      "id": "selection",
+      "name": "選択",
+      "label": "一冊になる前の取捨",
+      "explanation": "後世の研究者のほか、記録した当人、選集の編者、訳者も読める範囲を決める。",
+      "example": "300箱の資料から三巻を選び、さらに抄訳する。",
+      "refs": [
+        "lecture"
+      ],
+      "sectionIds": [
+        "archive",
+        "witness"
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "対話",
+      "label": "読みながら書き直す",
+      "explanation": "事実を選んで解釈を組み立て、その解釈のせいで新たな事実の重要さに気づく往復。",
+      "example": "草稿に「どの祭りでも」と書いたら、他の町の記録も要る。",
+      "refs": [
+        "lecture",
+        "japanese"
+      ],
+      "sectionIds": [
+        "workshop",
+        "rewrite"
+      ]
+    },
+    {
+      "id": "social",
+      "name": "社会的な力",
+      "label": "個々の決断が重なる",
+      "explanation": "人の行為の集まりが、一人の意図にはなかった結果を生む。歴史家もそうした社会の中にいる。",
+      "example": "同じ理由で大勢が結婚を見送ると、婚姻率が下がる。",
+      "refs": [
+        "original",
+        "jensen"
+      ],
+      "sectionIds": [
+        "jones",
+        "curriculum"
+      ]
+    },
+    {
+      "id": "institution",
+      "name": "制度への判断",
+      "label": "個人の人柄と別の問い",
+      "explanation": "ある仕組みの下で誰が利益を得て、誰が負担するのかを考えること。",
+      "example": "所有者の美徳で奴隷制を擁護できるか。",
+      "refs": [
+        "original"
+      ],
+      "sectionIds": [
+        "judgment"
+      ]
+    },
+    {
+      "id": "cause",
+      "name": "原因の選択",
+      "label": "何を説明したいか",
+      "explanation": "結果に関係した条件のうち、どれを重視するかを比較する。カーは他の事例への応用可能性を重んじる。",
+      "example": "道路の見通しと煙草を買う用事。",
+      "refs": [
+        "original",
+        "causality"
+      ],
+      "sectionIds": [
+        "accident",
+        "counterfactual"
+      ]
+    },
+    {
+      "id": "alternative",
+      "name": "反実仮想",
+      "label": "一条件を変えたら",
+      "explanation": "実際には起きなかった場合を考え、結果が変わるか検討する。ここでは後代の理論との比較に用いる。",
+      "example": "買いに出る必要がない晩だったら。",
+      "refs": [
+        "causality"
+      ],
+      "sectionIds": [
+        "counterfactual"
+      ]
+    },
+    {
+      "id": "future",
+      "name": "未来の目標",
+      "label": "これから何を変えたいか",
+      "explanation": "後の時代が重視する課題によって過去の資料の読み方が変わる。どの目標を進歩と呼べるかは別途争われる。",
+      "example": "権利の獲得から暮らしの改善へと関心が移る。",
+      "refs": [
+        "original",
+        "munslow"
+      ],
+      "sectionIds": [
+        "future",
+        "objection"
+      ]
+    },
+    {
+      "id": "horizon",
+      "name": "視野の拡大",
+      "label": "いつ誰を主語にするか",
+      "explanation": "新しい地域を扱っても、旧来の中心にとって重要な時だけ登場させるなら、問いは狭いまま残る。",
+      "example": "中国の歴史をヨーロッパ進出の科目でしか問えないなら。",
+      "refs": [
+        "original"
+      ],
+      "sectionIds": [
+        "curriculum",
+        "return"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "occurrence",
+      "to": "record",
+      "label": "当事者や目撃者が書き残す",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "from": "record",
+      "to": "selection",
+      "label": "編集・翻訳でさらに選ばれる",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "from": "selection",
+      "to": "history",
+      "label": "何が目に入るかを左右する",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "from": "occurrence",
+      "to": "history",
+      "label": "同じ出来事でも重みが変わる",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "from": "problem",
+      "to": "history",
+      "label": "何が重要かを決める",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "from": "history",
+      "to": "challenge",
+      "label": "ある主張には反例になる",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "from": "challenge",
+      "to": "problem",
+      "label": "主張の範囲を問い直す",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "from": "challenge",
+      "to": "dialogue",
+      "label": "読み直しを促す",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "from": "record",
+      "to": "dialogue",
+      "label": "草稿の穴を突く",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "from": "dialogue",
+      "to": "problem",
+      "label": "読んで書くうちに変わる",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "from": "problem",
+      "to": "social",
+      "label": "個々の決断から集団の結果を問う",
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "from": "social",
+      "to": "institution",
+      "label": "仕組みが生む負担に目を向ける",
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "from": "problem",
+      "to": "cause",
+      "label": "重要な条件を絞る",
+      "refs": [
+        "original",
+        "causality"
+      ]
+    },
+    {
+      "from": "alternative",
+      "to": "cause",
+      "label": "条件を変えて差を試す",
+      "refs": [
+        "causality"
+      ]
+    },
+    {
+      "from": "future",
+      "to": "dialogue",
+      "label": "第5講で対話の相手を言い換える",
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "from": "future",
+      "to": "problem",
+      "label": "今後の目標が過去の問いを変える",
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "from": "horizon",
+      "to": "problem",
+      "label": "問いの中心を移す",
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "from": "horizon",
+      "to": "selection",
+      "label": "教材の取捨を見直す",
+      "refs": [
+        "original"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "fact",
+      "title": "なぜ、菓子売りが二度出るのか",
+      "center": "history",
+      "members": [
+        "occurrence",
+        "selection",
+        "problem",
+        "challenge"
+      ],
+      "note": "起きたこと、後世に選ばれること、自分の主張に反例を突きつけられることを分けて見る。"
+    },
+    {
+      "id": "writing",
+      "title": "机の上の対話",
+      "center": "dialogue",
+      "members": [
+        "record",
+        "problem",
+        "challenge",
+        "future"
+      ],
+      "note": "資料と草稿の往復から始めて、第5講で加わる未来の目標に注目する。"
+    },
+    {
+      "id": "shift",
+      "title": "問いを変えると、視野も動く",
+      "center": "problem",
+      "members": [
+        "social",
+        "cause",
+        "horizon",
+        "future"
+      ],
+      "note": "一人と世代、事故の条件と再発防止、英国と中国。何を主役にするかで資料の重みが変わる。"
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "vendor",
+      "title": "菓子売りの死を二度読む",
+      "summary": "一件の証言で、どんな一文なら書き換えられるか。",
+      "sectionIds": [
+        "candidate",
+        "obligation",
+        "rewrite",
+        "accuracy"
+      ],
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "記録ができてから、歴史書になるまで",
+      "summary": "文書の選別を一段ずつさかのぼり、調べる人の机へ行く。",
+      "sectionIds": [
+        "archive",
+        "witness",
+        "workshop"
+      ],
+      "refs": [
+        "lecture",
+        "japanese"
+      ]
+    },
+    {
+      "id": "scale",
+      "title": "個人の事情と社会の説明",
+      "summary": "結婚をしない理由、制度の評価、交通事故の原因。説明したいものが変わると、答えも変わる。",
+      "sectionIds": [
+        "jones",
+        "judgment",
+        "accident",
+        "counterfactual"
+      ],
+      "refs": [
+        "original",
+        "causality"
+      ]
+    },
+    {
+      "id": "horizons",
+      "title": "最後の講義から、最初の事件へ",
+      "summary": "未来の目標、大学の試験、そのどちらもが過去の登場人物を決める。",
+      "sectionIds": [
+        "future",
+        "objection",
+        "curriculum",
+        "return"
+      ],
+      "refs": [
+        "original",
+        "lecture",
+        "munslow"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "vendor",
+      "title": "「選ぶのは自分」と「勝手には書けない」は両立するか",
+      "steps": [
+        {
+          "label": "目撃",
+          "text": "回想録に残る事件が、まだ研究者に使われない時期がある。",
+          "refs": [
+            "lecture"
+          ]
+        },
+        {
+          "label": "選択",
+          "text": "ある歴史家が、自分の論じる問題を照らす例として取り上げる。",
+          "refs": [
+            "lecture"
+          ]
+        },
+        {
+          "label": "拘束",
+          "text": "同じ時代について反対の見方をする研究者にも、その事件に答える責任が生じうる。",
+          "refs": [
+            "lecture"
+          ]
+        },
+        {
+          "label": "修正",
+          "text": "言い過ぎを削るか、別の町の記録を集めて例外だと示せるか試す。",
+          "refs": [
+            "lecture"
+          ]
+        }
+      ],
+      "limit": "最後の修正案は読者の練習。事件が起きたことと、それが時代の典型だったことは分けて確かめる。",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "英訳に登場する回数から、外相の優先順位を復元できるか",
+      "steps": [
+        {
+          "label": "英訳",
+          "text": "東方外交がほとんど見えない。まず抄訳の省略箇所を調べる。",
+          "refs": [
+            "lecture"
+          ]
+        },
+        {
+          "label": "選集",
+          "text": "訳者の前に、編者も成功したように見える政策を大きく扱っていた。",
+          "refs": [
+            "lecture"
+          ]
+        },
+        {
+          "label": "原文書",
+          "text": "この二つの選別を戻しても、会談の記録者が当事者だったことは消せない。",
+          "refs": [
+            "lecture"
+          ]
+        }
+      ],
+      "limit": "選択があることは、文書に証拠としての価値がないという結論を導かない。",
+      "refs": [
+        "lecture"
+      ]
+    },
+    {
+      "id": "future",
+      "title": "新しい問いが生まれることと、歴史が進歩することは同じか",
+      "steps": [
+        {
+          "label": "最初の答え",
+          "text": "現在の問題から過去を調べ、証拠を受けて現在の考えを直す。",
+          "refs": [
+            "lecture",
+            "japanese"
+          ]
+        },
+        {
+          "label": "言い直し",
+          "text": "次の時代が何を実現しようとするかによって、過去の別の側面に光が当たる。",
+          "refs": [
+            "original"
+          ]
+        },
+        {
+          "label": "踏み込み",
+          "text": "カーは社会や経済を加えた見方を、政治だけの説明より一段進んだものとする。",
+          "refs": [
+            "original"
+          ]
+        },
+        {
+          "label": "留保",
+          "text": "新しい目的のために逆に見えなくなるものはないか。未来の目標を選ぶ人自身も検討の対象になる。",
+          "refs": [
+            "munslow",
+            "original"
+          ]
+        }
+      ],
+      "limit": "最後は本ガイドの問い。別の時代の解釈が新しいというだけでは、優劣の根拠にはならない。",
+      "refs": [
+        "original",
+        "munslow",
+        "lecture"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "vendor",
+      "title": "同じ事件を、どの意味で重要と呼んでいるか",
+      "context": "別々の史料ではなく、同じ講義に二度出る同じ事件を比べる。",
+      "sides": [
+        {
+          "label": "研究史に残るか",
+          "support": "後続の研究者がクラークの解釈に価値を認め、引用し続けるかを問う。",
+          "limit": "有名になったかだけでは、一件の証言の確かさは測れない。",
+          "refs": [
+            "lecture"
+          ]
+        },
+        {
+          "label": "ある説明に必要か",
+          "support": "当時の人々の理性を強調するなら、群衆の事件への答えが要る。",
+          "limit": "反例を挙げても、群衆の行動が平常時の姿だったことまでは示せない。",
+          "refs": [
+            "lecture"
+          ]
+        }
+      ],
+      "synthesis": "研究書に定着するかは未定でも、特定の原稿を直す理由にはなる。",
+      "refs": [
+        "lecture"
+      ],
+      "sectionIds": [
+        "candidate",
+        "obligation",
+        "rewrite"
+      ]
+    },
+    {
+      "id": "cause",
+      "title": "煙草を原因から外すか、調べ直すか",
+      "context": "ロビンソンの事故のうち、答えたい問いだけを取り替える。",
+      "sides": [
+        {
+          "label": "類似の事故を防ぐ",
+          "support": "酒、故障、見通しの悪さを改めることに、他の事故にも応用できる筋道がある。",
+          "limit": "一人の人間がその場を通った理由は残る。",
+          "refs": [
+            "original",
+            "causality"
+          ]
+        },
+        {
+          "label": "この人がその場にいた理由を探る",
+          "support": "買い物が不要な場合にも同じ道を通ったかを調べる。",
+          "limit": "買い物に出なかったという仮定を、それだけで事実扱いはできない。",
+          "refs": [
+            "causality"
+          ]
+        }
+      ],
+      "synthesis": "一般化できない条件にも、この一件を理解する上で役割がありうる。",
+      "refs": [
+        "original",
+        "causality"
+      ],
+      "sectionIds": [
+        "accident",
+        "counterfactual"
+      ]
+    },
+    {
+      "id": "debate",
+      "title": "歴史家と事実の往復だけで、説明の良し悪しまでわかるか",
+      "context": "二つの英語書評の関心を並べる。互いに応答した討論ではない。",
+      "sides": [
+        {
+          "label": "ジェンセン：仕事の過程を見る",
+          "support": "読み進むうちに事実の選択と解釈が変わっていくことに注目する。",
+          "limit": "この説明だけからは、同じ材料で二つの物語ができた時の選び方までは出てこない。",
+          "refs": [
+            "jensen"
+          ]
+        },
+        {
+          "label": "マンズロー：客観性の物差しを問う",
+          "support": "カーがなお歴史に方向を求めることや、物語の組み立て方の影響を問題にする。",
+          "limit": "批評を認めたとしても、史料の取り違えや反例を無視する自由は生じない。",
+          "refs": [
+            "munslow",
+            "lecture"
+          ]
+        }
+      ],
+      "synthesis": "原稿がどのように変わるかと、修正後の原稿を前より良いと評価する基準を分けて議論できる。",
+      "refs": [
+        "jensen",
+        "munslow"
+      ],
+      "sectionIds": [
+        "workshop",
+        "future",
+        "objection"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "year",
+      "level": "foundation",
+      "q": "日付を全部正しく暗記しても、なぜカーのいう歴史家の仕事は終わらないのか。",
+      "a": "年表に何を載せ、互いにどう結びつけるかを決める問いがまだない。正確さはその仕事の前提だ。",
+      "refs": [
+        "lecture"
+      ],
+      "sectionIds": [
+        "accuracy"
+      ]
+    },
+    {
+      "id": "selection",
+      "level": "foundation",
+      "q": "外相の英語の文書集を読むまでに、少なくとも誰が三度選んだか。",
+      "a": "会談を記録した本人、文書集を編んだ秘書、抄訳した訳者。訳者が削らなかった箇所にも前の二人の選択は残る。",
+      "refs": [
+        "lecture"
+      ],
+      "sectionIds": [
+        "archive",
+        "witness"
+      ]
+    },
+    {
+      "id": "seller",
+      "level": "foundation",
+      "q": "菓子売りの事件がまだ歴史の「候補」なのは、目撃証言がなかったからか。",
+      "a": "違う。回想録はある。クラークの解釈を重要だと考える人々が、今後も取り上げるかどうかが未定だった。",
+      "refs": [
+        "lecture"
+      ],
+      "sectionIds": [
+        "candidate"
+      ]
+    },
+    {
+      "id": "rate",
+      "level": "compare",
+      "q": "群衆の暴力が一度もなかったという主張と、めったになかったという主張。一件の確かな反例で崩れるのはどちらか。",
+      "a": "前者だけ。後者には、比較できる祭りが何件あったか、どの程度の事件が記録に残るかを調べる必要がある。",
+      "refs": [
+        "lecture"
+      ],
+      "sectionIds": [
+        "obligation",
+        "rewrite"
+      ]
+    },
+    {
+      "id": "morals",
+      "level": "compare",
+      "q": "ある所有者の人柄を示す手紙を見つけた。この手紙だけで奴隷制の評価は決まるか。",
+      "a": "決まらない。本人の振る舞いと、他人を所有できる制度が生む利益や犠牲とは別の問いだからだ。",
+      "refs": [
+        "original"
+      ],
+      "sectionIds": [
+        "judgment"
+      ]
+    },
+    {
+      "id": "cigarette",
+      "level": "compare",
+      "q": "煙草の話を省くと不十分になるような事故の問いを一つ作るとしたら。",
+      "a": "例えば、なぜロビンソンはその晩に限って外出したか。買い物という用事はこの問いには重要でも、一般の道路整備には直接使いにくい。",
+      "refs": [
+        "causality",
+        "original"
+      ],
+      "sectionIds": [
+        "accident",
+        "counterfactual"
+      ]
+    },
+    {
+      "id": "goals",
+      "level": "synthesis",
+      "q": "第1講の「対話」の説明を、第5講まで読んだ人ならどう補うか。",
+      "a": "現在の関心は、そこに生きる人々がこれから何を変えたいかにも左右される。だから過去に問いかける相手には、生まれつつある未来の目標も含まれる。",
+      "refs": [
+        "original",
+        "lecture"
+      ],
+      "sectionIds": [
+        "workshop",
+        "future"
+      ]
+    },
+    {
+      "id": "exam",
+      "level": "synthesis",
+      "q": "欧州史の試験に中国の地名を十個足すだけでは、なぜ第6講の批判に答えたことにならないか。",
+      "a": "欧州の進出に応じてしか中国の歴史が始まらないなら、問いの中心が同じままだ。例えば中国の側の事情から時期を区切る問題にすれば、必要な史料も変わる。",
+      "refs": [
+        "original"
+      ],
+      "sectionIds": [
+        "curriculum"
+      ]
+    },
+    {
+      "id": "test",
+      "level": "synthesis",
+      "q": "祭りの菓子売りを、時代の理性を試すための反例以外の形で登場させてみよう。",
+      "a": "例えば、移動して商う人が町でどのような保護を受けたかを問う。営業許可や他の売り手の証言が残るかを調べる。証言が残っているとはまだ言わない。",
+      "refs": [
+        "lecture",
+        "original"
+      ],
+      "sectionIds": [
+        "return",
+        "curriculum"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "Ⅰ",
+      "title": "歴史家と事実",
+      "sectionIds": [
+        "candidate",
+        "obligation",
+        "rewrite",
+        "accuracy",
+        "archive",
+        "witness",
+        "workshop"
+      ],
+      "note": "英語第1講の事件・外交文書・執筆過程・結論を確認。清水訳の結論は論文に引かれた部分に限る。",
+      "state": "partial",
+      "refs": [
+        "edition",
+        "lecture",
+        "japanese"
+      ]
+    },
+    {
+      "part": "Ⅱ",
+      "title": "社会と個人",
+      "sectionIds": [
+        "jones"
+      ],
+      "note": "結婚の決断と婚姻率の例に絞った。反逆者や偉人を扱う後段は扱っていない。",
+      "state": "partial",
+      "refs": [
+        "edition",
+        "original",
+        "jensen"
+      ]
+    },
+    {
+      "part": "Ⅲ",
+      "title": "歴史と科学と道徳",
+      "sectionIds": [
+        "judgment"
+      ],
+      "note": "私生活の評価から制度の判断へ移る箇所を確認。法則や予測をめぐる議論全体は未整理。",
+      "state": "partial",
+      "refs": [
+        "edition",
+        "original"
+      ]
+    },
+    {
+      "part": "Ⅳ",
+      "title": "歴史における因果関係",
+      "sectionIds": [
+        "accident",
+        "counterfactual"
+      ],
+      "note": "ロビンソンの事故と一般化を中心に照合。反実仮想は後代の議論との比較。",
+      "state": "partial",
+      "refs": [
+        "edition",
+        "original",
+        "causality",
+        "application"
+      ]
+    },
+    {
+      "part": "Ⅴ",
+      "title": "進歩としての歴史",
+      "sectionIds": [
+        "future",
+        "objection"
+      ],
+      "note": "第1講の定義の言い直しと政治史・社会史の比較に限定。成功と価値の関係についての議論全体は未整理。",
+      "state": "partial",
+      "refs": [
+        "edition",
+        "original",
+        "munslow"
+      ]
+    },
+    {
+      "part": "Ⅵ",
+      "title": "広がる地平線",
+      "sectionIds": [
+        "curriculum",
+        "return"
+      ],
+      "note": "当時のケンブリッジ大学の試験への批判を確認。第1講の事件に戻るのは本ガイド独自の読み方。",
+      "state": "partial",
+      "refs": [
+        "edition",
+        "original",
+        "lecture"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "Ⅰ　歴史家と事実",
+      "question": "同じ事件が講義の前半と後半で別の役割を持つのはなぜか。",
+      "state": "英語原著の該当箇所を確認",
+      "refs": [
+        "edition",
+        "lecture",
+        "japanese"
+      ]
+    },
+    {
+      "label": "Ⅱ　社会と個人",
+      "question": "一人の意思と社会の結果とはどう結びつくか。",
+      "state": "英語原著の該当箇所を確認",
+      "refs": [
+        "edition",
+        "original",
+        "jensen"
+      ]
+    },
+    {
+      "label": "Ⅲ　歴史と科学と道徳",
+      "question": "人物の評価と制度への評価はどう違うのか。",
+      "state": "英語原著の該当箇所を確認",
+      "refs": [
+        "edition",
+        "original"
+      ]
+    },
+    {
+      "label": "Ⅳ　歴史における因果関係",
+      "question": "事故で人が死んだ時、なぜすべての条件を同列にしないのか。",
+      "state": "英語原著の該当箇所を確認",
+      "refs": [
+        "edition",
+        "original",
+        "causality",
+        "application"
+      ]
+    },
+    {
+      "label": "Ⅴ　進歩としての歴史",
+      "question": "対話の相手に未来が加わると、客観性の基準はどうなるか。",
+      "state": "英語原著の該当箇所を確認",
+      "refs": [
+        "edition",
+        "original",
+        "munslow"
+      ]
+    },
+    {
+      "label": "Ⅵ　広がる地平線",
+      "question": "世界史を教えながら欧州のことばかり問う仕組みは、どこにあるのか。",
+      "state": "英語原著の該当箇所を確認",
+      "refs": [
+        "edition",
+        "original",
+        "lecture"
+      ]
+    }
+  ],
+  "gaps": [
+    "ここでの講題と章順は岩波新書・清水幾太郎訳。2022年の近藤和彦訳『歴史とは何か 新版』は別の版で、追加資料や訳文は比較していない。",
+    "英語原著も論点ごとに該当箇所を照合したもので、全講を通読した要約ではない。日本語版の本文は研究論文に引用された箇所を除き未照合。",
+    "菓子売りの事件や外交記録は、カーがどう例として使ったかを読んだ。事件の回想録や外相の文書群そのものを再調査したわけではない。"
+  ],
+  "seo": {
+    "title": "E・H・カー『歴史とは何か』を読む｜菓子売りの死が二度出てくる理由",
+    "description": "E・H・カー『歴史とは何か』を、祭りの菓子売り、外交文書、交通事故から解説。「現在と過去との対話」を第5講でなぜ言い直すのか、岩波新書の目次と英語原著の該当箇所をたどります。",
+    "primaryKeyword": "歴史とは何か カー",
+    "intro": "同じ祭りの事件が、第1講に二度出てくる。一度目と二度目の違いをつかむと、有名な「対話」が原稿のどこを書き換える作業なのか見えてくる。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads historical demand proxy, JP・日本語、2025-12〜2026-11",
+    "suggestSource": "Google 検索候補（日本語、6件の種語、表記一致の出現回数）",
+    "competitionNote": "広告競合指数は自然検索の上位表示難度ではない。月間検索数0は観測値であり、関心がないことを示さない。",
+    "keywords": [
+      {
+        "keyword": "歴史とは何か カー",
+        "normalized": "歴史 と は 何 か カー",
+        "monthlySearches": 480,
+        "adsCompetitionIndex": 24,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "著者と作品を一意に絞り、各講の問いへ案内する"
+      },
+      {
+        "keyword": "歴史とは何か 要約",
+        "normalized": "歴史 と は 何 か 要約",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "さまざまな同名の書籍があるため著者名と組み合わせる"
+      },
+      {
+        "keyword": "歴史とは何か カー 要約",
+        "normalized": "歴史 と は 何 か カー 要約",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 4,
+        "role": "secondary",
+        "reason": "要点を具体例で読みたい人向け。全訳・全講要約ではないと明記"
+      },
+      {
+        "keyword": "歴史とは何か 岩波新書",
+        "normalized": "歴史 と は 何 か 岩波 新書",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 21,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "清水訳と近藤訳を見分ける"
+      },
+      {
+        "keyword": "歴史的事実とは",
+        "normalized": "歴史 的 事実 と は",
+        "monthlySearches": 50,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "菓子売りが二度登場する理由を具体的に示す"
+      },
+      {
+        "keyword": "歴史とは現在と過去との対話",
+        "normalized": "歴史 と は 現在 と 過去 と の 対話",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "第1講の定義を第5講で読み直す"
+      },
+      {
+        "keyword": "歴史とは何か カー 名言",
+        "normalized": "歴史 と は 何 か カー 名言",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "名言の抜き書き集は作らない"
+      },
+      {
+        "keyword": "歴史家と事実",
+        "normalized": "歴史 家 と 事実",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "史料の取捨と執筆の関係を示す"
+      },
+      {
+        "keyword": "カー 歴史とは何か 新版 違い",
+        "normalized": "カー 歴史 と は 何 か 新版 違い",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "訳者と書誌の違いに範囲を限定"
+      },
+      {
+        "keyword": "歴史とは何か カー 因果関係",
+        "normalized": "歴史 と は 何 か カー 因果 関係",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "交通事故の例とその批判を対照する"
+      },
+      {
+        "keyword": "歴史とは何か 読書感想文",
+        "normalized": "歴史 と は 何 か 読書 感想 文",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "提出用の文章を用意する目的ではない"
+      },
+      {
+        "keyword": "歴史とは何か 進歩としての歴史",
+        "normalized": "歴史 と は 何 か 進歩 として の 歴史",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "進歩をめぐる論点を抜き出す"
+      },
+      {
+        "keyword": "歴史とは何か カー 解説",
+        "normalized": "歴史 と は 何 か カー 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "六つの講義から選んだ具体例の説明"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "歴史とは何か カー 要約",
+        "intent": "要点を具体例でつかむ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "歴史的事実とは",
+        "intent": "歴史的事実と過去の出来事を分ける",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "歴史家と事実",
+        "intent": "問いと選別の順序を追う",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "歴史とは現在と過去との対話",
+        "intent": "対話という答えの修正を追う",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "歴史とは何か 理解度",
+        "intent": "自分の例に置き換える",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "歴史とは何か カー 解説",
+        "intent": "六講のどこを読むか選ぶ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "歴史とは何か 岩波新書",
+        "intent": "対象版の目次と照合する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "カー 歴史とは何か 新版 違い",
+        "intent": "参照した版と英語原著を見分ける",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "歴史とは何か カー 因果関係",
+        "intent": "一般化と反実仮想の違いを比べる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "歴史とは何か カー",
+        "intent": "主張と該当箇所の対応をたどる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-candidate",
+        "keyword": "歴史とは何か 菓子売り",
+        "intent": "一度目の菓子売り：目撃者がいても、まだ候補",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-obligation",
+        "keyword": "歴史的事実とは",
+        "intent": "二度目の菓子売り：書きたい結論がある人ほど、この事件に縛られる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-rewrite",
+        "keyword": "歴史とは何か 反例",
+        "intent": "一件だけで、時代をどう書き換えられるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-accuracy",
+        "keyword": "歴史とは何か ヘイスティングズ",
+        "intent": "1066年は間違えられない。でも、何を年表に入れるかは決まらない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-archive",
+        "keyword": "歴史とは何か シュトレーゼマン",
+        "intent": "300箱の文書が三巻になり、さらに薄くなった",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-witness",
+        "keyword": "歴史とは何か 史料批判",
+        "intent": "原本に戻っても、まだ一人分の編集が残る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-workshop",
+        "keyword": "歴史とは現在と過去との対話",
+        "intent": "「対話」を作業机の上で見る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-jones",
+        "keyword": "歴史とは何か 社会と個人",
+        "intent": "一人が結婚を見送る。何人から社会の歴史になるのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-judgment",
+        "keyword": "歴史とは何か 歴史と科学と道徳",
+        "intent": "親切な奴隷所有者がいたら、制度の評価は変わるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-accident",
+        "keyword": "歴史とは何か カー 因果関係",
+        "intent": "ブレーキと煙草。事故を説明するのに、どちらが要るか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-counterfactual",
+        "keyword": "歴史とは何か 反実仮想",
+        "intent": "煙草を説明に戻すには、質問を一つ変えればいい",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-future",
+        "keyword": "歴史とは何か 進歩としての歴史",
+        "intent": "第5講で、カーは自分の名言を言い直す",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-objection",
+        "keyword": "歴史とは何か 客観性",
+        "intent": "問いが増えたことは、進歩したことになるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-curriculum",
+        "keyword": "歴史とは何か 広がる地平線",
+        "intent": "中国史の答案を書ける試験科目が「ヨーロッパの拡大」だったら",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-return",
+        "keyword": "歴史とは何か 視点",
+        "intent": "菓子売りを入れたのに、まだ主役は群衆のままかもしれない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-occurrence",
+        "keyword": "歴史とは何か 過去の出来事",
+        "intent": "一度、起きたこと",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-history",
+        "keyword": "歴史的事実とは",
+        "intent": "説明の中で重みを持つこと",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-problem",
+        "keyword": "歴史とは何か 問い",
+        "intent": "何を書くのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-challenge",
+        "keyword": "歴史とは何か 反証",
+        "intent": "説明を狭めさせる証拠",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-record",
+        "keyword": "歴史とは何か 史料",
+        "intent": "誰かの目に映った出来事",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-selection",
+        "keyword": "歴史とは何か 選択",
+        "intent": "一冊になる前の取捨",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-dialogue",
+        "keyword": "歴史とは何か 対話",
+        "intent": "読みながら書き直す",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-social",
+        "keyword": "歴史とは何か 社会的な力",
+        "intent": "個々の決断が重なる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-institution",
+        "keyword": "歴史とは何か 制度への判断",
+        "intent": "個人の人柄と別の問い",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-cause",
+        "keyword": "歴史とは何か 原因の選択",
+        "intent": "何を説明したいか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-alternative",
+        "keyword": "歴史とは何か 反実仮想",
+        "intent": "一条件を変えたら",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-future",
+        "keyword": "歴史とは何か 未来の目標",
+        "intent": "これから何を変えたいか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-horizon",
+        "keyword": "歴史とは何か 視野の拡大",
+        "intent": "いつ誰を主語にするか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-vendor",
+        "keyword": "歴史とは何か 菓子売りの死を二度読む",
+        "intent": "一件の証言で、どんな一文なら書き換えられるか。",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-documents",
+        "keyword": "歴史とは何か 記録ができてから、歴史書になるまで",
+        "intent": "文書の選別を一段ずつさかのぼり、調べる人の机へ行く。",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-scale",
+        "keyword": "歴史とは何か 個人の事情と社会の説明",
+        "intent": "結婚をしない理由、制度の評価、交通事故の原因。説明したいものが変わると、答えも変わる。",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-horizons",
+        "keyword": "歴史とは何か 最後の講義から、最初の事件へ",
+        "intent": "未来の目標、大学の試験、そのどちらもが過去の登場人物を決める。",
+        "evidence": "editorial_candidate"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.books.or.jp/book-details/9784004130017",
+        "note": "対象版の全講の目次。個々の事例の分析とは役割が違う。"
+      },
+      {
+        "url": "https://ebookstore.sony.jp/title/10451291/",
+        "note": "配信日と訳者を同定できる。"
+      },
+      {
+        "url": "https://www.nanzan.ac.jp/archives/publication/item/Archeia11-1_Hattori.pdf#page=4",
+        "note": "対話の定義と邦訳の議論を追える。"
+      },
+      {
+        "url": "https://plato.stanford.edu/entries/history/",
+        "note": "事故を後の歴史哲学から検討できる。"
+      }
+    ],
+    "angle": "同じ殺人事件が二度現れる箇所を重ね、第5講での言い換えと第6講の試験科目への批判を経て、最後に売り手の視点から問いを作り直す。"
+  }
+}

@@ -1,0 +1,1703 @@
+{
+  "slug": "khayyam-rubaiyat",
+  "title": "ルバイヤート",
+  "author": "オマル・ハイヤーム",
+  "isbn": "9784003278314",
+  "edition": "岩波文庫 赤783-1（小川亮作訳・1979年改版）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "小川亮作訳の全8部143首から、壺・酒・月などが繰り返し現れる詩を選んで読む。番号はすべて青空文庫で読める岩波文庫第52刷の通し番号。英訳との比較だけはフィッツジェラルド初版・第5版のローマ数字で示す。",
+  "question": "壺の取っ手が、かつて恋人の肩を抱いた腕に見えるのはなぜか。",
+  "thesis": "人は死んで土になる。そこからもう一歩、土が壺になって、恋人に回した腕の形が取っ手に残ると想像してみる。第72首を読むと、酒を楽しむ手が、見知らぬ誰かの腕に触れる手にもなる。",
+  "thesisRefs": [
+    "ogawa"
+  ],
+  "sources": [
+    {
+      "id": "ogawa",
+      "title": "オマル・ハイヤーム『ルバイヤート』小川亮作訳",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/000288/files/1760_23850.html",
+      "type": "日本語本文・まえがき・註",
+      "checked": "2026-12-16",
+      "evidenceClass": "一次資料",
+      "accessNote": "岩波文庫1997年第52刷を底本とする公開テキスト。本文は全8部143首。版をまたぐページ番号ではなく詩の通し番号を用いる。第1〜9首の数字は全角。"
+    },
+    {
+      "id": "card",
+      "title": "図書カード No.1760『ルバイヤート』",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/000288/card1760.html",
+      "type": "底本・入力に使用した版",
+      "checked": "2026-12-16",
+      "evidenceClass": "書誌",
+      "accessNote": "小川亮作訳。1979年に第23刷で改版、入力に使われたのは1997年の第52刷。"
+    },
+    {
+      "id": "catalog",
+      "title": "『ルバイヤート』岩波文庫 赤783-1",
+      "publisher": "出版書誌データベース Books",
+      "url": "https://www.books.or.jp/book-details/9784003278314",
+      "type": "出版社提供の書誌",
+      "checked": "2026-12-16",
+      "evidenceClass": "書誌",
+      "accessNote": "岩波書店刊、オマル・ハイヤーム著、小川亮作訳。1979年9月17日発売の版とISBNを照合。"
+    },
+    {
+      "id": "editions",
+      "title": "徳原靖浩「オマル・ハイヤーム『ルバーイーヤート』研究の現在」",
+      "publisher": "東京大学附属図書館 U-PARL",
+      "url": "https://u-parl.lib.u-tokyo.ac.jp/japanese/column55",
+      "type": "詩形・写本・選集の研究史",
+      "checked": "2026-12-16",
+      "evidenceClass": "研究解説",
+      "accessNote": "冒頭の語義と「定本なき名著」「真の『ルバーイーヤート』を求めて」を参照。収録数の差は選集の違いであり、各詩の真偽を直接証明する数字ではない。"
+    },
+    {
+      "id": "first",
+      "title": "Edward FitzGerald, The Rubaiyat of Omar Khayyam, First Edition",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/246/pg246-images.html#link2H_4_0003",
+      "type": "英語初版系の本文",
+      "checked": "2026-12-16",
+      "evidenceClass": "比較本文",
+      "accessNote": "初版の小見出し KUZA—NAMA 以下、LIX〜LXIII。工房の問いと、傾いた器の弁明の順を確認。"
+    },
+    {
+      "id": "fifth",
+      "title": "Edward FitzGerald, The Rubaiyat of Omar Khayyam, Fifth Edition",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/246/pg246-images.html#link2H_4_0004",
+      "type": "英語第5版系の本文",
+      "checked": "2026-12-16",
+      "evidenceClass": "比較本文",
+      "accessNote": "第5版 LXXXII〜LXXXIX。初版の問いと似た句が別の位置に現れる。小川訳の原本としては扱わない。"
+    },
+    {
+      "id": "english",
+      "title": "Austin O’Malley, KHAYYAM, OMAR iv. English Translations of the Rubaiyat",
+      "publisher": "Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/khayyam-omar/iv-english-translations-rubaiyat/",
+      "type": "英訳史",
+      "checked": "2026-12-16",
+      "evidenceClass": "研究解説",
+      "accessNote": "フィッツジェラルドの底本と、独立した四行詩を一つのまとまりへ編む英訳の特徴を確認。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "handle",
+      "heading": "まず第72首の四行目を隠してみる",
+      "stance": "第72首｜手の形から読む",
+      "body": "三行目までなら、壺の横に出ている「手」は取っ手だと答えられる。ところが四行目が来ると、その曲がり具合が、人の肩に沿っていた腕の形に見えてくる。一行目でもう壺と自分を恋に悩む者どうしとして並べていたのは、このためか。読み終えたら、机のマグカップを横から見てほしい。人の姿を描いていないのに、どこに相手の肩があったかまで想像できる。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "wheel",
+      "heading": "王と物乞いを混ぜると、壺のどこができるか",
+      "stance": "第66・71・72首｜形と身分",
+      "body": "第71首の陶工は機嫌よくろくろを回す。その手には王の首と物乞いの足がいっしょくたに入っている。二人の身分の差は消えたのに、できた壺にはまた首と足がある。第72首では、そこに腕まで見えてくる。第66首の註によれば、空をめぐる天体の動きもろくろにたとえられる。この工房が、いつのまにか自分も乗っているほど大きくなる。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "breaker",
+      "heading": "せっかく作った器を、なぜ自分で割るのか",
+      "stance": "第11・43・44・67首｜問いの相手を追う",
+      "body": "第11首は造り主に詰め寄る。出来がよいものなら、なぜ壊すのか。悪いものなら、その責任は誰にあるのか。第43首では、自分で焼いた器を陶工が地面に投げる。第44首は、酒好きなら良い盃を壊すのを承知しまいと味方に誘う。ところが第67首で壺を石にぶつけたのは、酔った語り手だ。造り主を責める側にいたはずの人間が、今度は壺の側から言い返される。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "stone",
+      "heading": "第67首を知っていると、第123首で手が止まる",
+      "stance": "第67・123首｜相反する結びの読み比べ",
+      "body": "第67首の素焼きの壺は、壊した人も同じ目に遭うと警告する。ところが第123首では、花と風に囲まれ、心のある人こそ恋人と酒を酌み、盃を石の上で割るだろうという。石は同じでも、片方では酔った昨夜を振り返り、もう片方ではこれから人がしそうなことを思い描く。二度目には、警告を承知で一度きりの宴を終える潔さも、警告を忘れた危うさも聞こえる。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "grass",
+      "heading": "草を踏むな。そのすぐあとで、草に座ろうと誘う",
+      "stance": "第61・63・64首｜視点の入れ替わり",
+      "body": "第61首では、いま草を眺めている自分が、明日は別の人の眺める草の生える地面になる。第63首は、目の前の一茎がかつての乙女の身から出たと思えば足を置けない、と歌う。次の第64首は、その草の上に座って酒を飲もうと誘う。二つの詩で確かめたいのは、土になるのが誰かだ。他人の体を思えば足が止まり、自分の番を思えば、今のうちにと腰を下ろす。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "voice",
+      "heading": "声のないものが、先にこちらへ質問する",
+      "stance": "第56・73首｜音と沈黙",
+      "body": "第56首。昔の宮殿に残った丸屋根で鳩が鳴く。小川訳はその鳴き声を、かつての主の居場所を尋ねる「何処」という字に重ねる。第73首では工房に並ぶ無数の土器が、声を出さずに、作る人も売る人も買う人も誰なのかと問いかけてくる。鳩には音があるが人の言葉はなく、土器には音もない。その両方から、いまここにいない人を探す声が聞こえる。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "garden",
+      "heading": "あの世が分からないと、なぜ酒を飲むのか",
+      "stance": "第4・88・91首｜確かさと選択",
+      "body": "第4首は、謎を解けない自分の魂に語りかける。三行目で、ならば酒と盃でここを楽園にしようと誘う。四行目で明かされる理由は、来世に楽園がないからではなく、そこへ行ける保証がないから。第88首はさらに意地が悪い。天国の魅力を説明するのに、美しい人や酒を持ち出すのか。だったら、いま目の前にある恋と酒に比べて、どれだけ違うのだろう。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "taste",
+      "heading": "飲みたい人と、飲まずにいられない人",
+      "stance": "第16・75・76・94首｜誘いの声色",
+      "body": "第16首では、まず喜び勇んで酒に誘い、次に苦い味をとがめるなと頼む。最後に、その苦さの持ち主が酒から自分の命にすり替わる。第75首は信仰の正しさをめぐる争いを降り、楽しむことを自分の宗旨にする。そこで一首先へ行くと、第76首の話者は、次の一杯を差し出される瞬間の自分を奴隷と呼ぶ。自由を選んだはずの人が、一杯の前では自由でない。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "fate",
+      "heading": "世界を作り直したい。その願いも書かれているのか",
+      "stance": "第25〜26・34・94首｜部の境目",
+      "body": "第25首は、もし神のようにできるなら、気に入らないこの宇宙を砕いて自由な宇宙を作る、と空想する。次の部の第26首を開くと、もうすべてが天の書に書かれ、筆のほうが疲れている。始める前に書き終わっているのだ。第34首は、運命のせいにしたくなる天輪さえ、人と同じ境遇かもしれないと見逃す。第94首で残るのは、誕生も退場も選べない人が、それでも誰かに今すぐ支度をと呼びかける声だ。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "instant",
+      "heading": "第101首は、三行目で終わってくれない",
+      "stance": "第101・107・108首｜一行を足すと何が変わるか",
+      "body": "第101首では空も地上もむなしい。それなら楽しもう、と三行目が割り込む。ここでやめれば、むなしさに勝つ方法が見つかったようだ。四行目は、そのわずかな命までむなしいと畳みかける。第107首でどんなに見事な盃もついに砕けると読んで、次の第108首へ進む。今度は、迷いと悟りの間隔にも、生きた手応えにも、一瞬という同じ短さが与えられる。短さを取り除かずに、短さの値打ちだけが変わった。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "moon",
+      "heading": "二つの月のうち、来月も会えるのはどちらか",
+      "stance": "第111・112首と註｜呼びかけの相手",
+      "body": "第111首では、今夜の酒席を照らす月が、いつか墓石を一つずつ照らす。次の首の三行目には月が二度出る。小川の註によると、初めの「月の君」は恋人への愛称。次の月は、二人がその下で飲む空の月だ。四行目では、人は去るのに月だけは繰り返し戻る。同じ一行で並んでいた二つの月が、あと一行で別々の時間に入ってしまう。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "last",
+      "heading": "最後に残るのは、楽園か、眠りか",
+      "stance": "第142・143首｜末尾の二首",
+      "body": "第142首は、地獄の火を実りのない苦悩に、極楽を気持ちよく過ごしたひとときに置き直す。ここで本を閉じれば、最初の第4首が求めた楽園のありかが分かる。だがもう一首ある。有るか無いかの議論にいつまで付き合えるかとこぼし、悲しみの多い人生なら眠るか酔うかして過ごせばよい、と力が抜ける。生きる喜びを見つけた声と、起きているのもつらい声。小川訳の読者は、この順で二つを聞いて本を閉じる。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "name",
+      "heading": "『ルバイヤート』とは何語で、何を指すのか",
+      "stance": "題名と配列｜訳者まえがき・詩形の解説",
+      "body": "ペルシア詩の一つの型をルバーイーといい、四つの半句からなるので日本語で四行詩と呼ぶ。『ルバイヤート』はその複数形。題名だけなら、いわば『四行詩集』だ。小川亮作はペルシア語から直接訳した143首を、内容の似たものごとに八部に分けている。ひと続きの物語のあらすじを探すより、一首を読み切り、別の一首で同じ壺や酒がどんな役を演じるか見ていくといい。",
+      "refs": [
+        "editions",
+        "ogawa"
+      ]
+    },
+    {
+      "id": "brackets",
+      "heading": "なぜ69と70だけ括弧が付くのか",
+      "stance": "第69〜73首に限った問い｜選集と作者の区別",
+      "body": "工房をめぐる第69〜73首のうち、最初の二首は番号が括弧に入る。第69首は陶工の手の土に死者を見、第70首はその手を休めるように求める。小川のまえがきによると、括弧はハイヤームの作かどうか疑いが残る印だ。では括弧のない首は真作で確定か。小川訳のもとになったヘダーヤトの選集は、古い文献に引かれた14首の作風を手掛かりに143首を選んだ。作風の近さと著者の一致は別の話だ。",
+      "refs": [
+        "ogawa",
+        "editions"
+      ]
+    },
+    {
+      "id": "press",
+      "heading": "143首と178首。どちらが完全版なのか",
+      "stance": "小川訳と黒柳訳の底本｜研究史",
+      "body": "徳原靖浩の整理では、小川訳と違い、黒柳恒男訳の底本は古文献に残る66首を手掛かりに178首を採った。35首の増補版という意味ではない。古い年記のある写本でも、ハイヤームの時代からすでに数百年が過ぎている。ネットで見つけた一首を探すときは、番号だけでなく訳者名と、壺や月など中心になるものを控えるほうがいい。選集が違えば、同じ番号に同じ詩があるとは限らない。",
+      "refs": [
+        "editions",
+        "catalog",
+        "card"
+      ]
+    },
+    {
+      "id": "english-pots",
+      "heading": "英訳で、傾いた器の言い分を先に聞いてみる",
+      "stance": "英訳初版LIX〜LXIII・第5版LXXXII〜LXXXIXと小川訳第73首｜比較読解",
+      "body": "フィッツジェラルドの初版では、陶工と壺はいったい誰かという問いが先に出る。しばらくして、形の悪さを笑われた器が、作り手の手が震えたのでは、と言い返す。第5版ではこの前後が逆だ。器のせいにできない歪みを先に見ると、直後の問いが責任の所在を問う声にも聞こえる。小川訳の第73首が並べるのは陶工、売り手、買い手。見物していたこちらも、買い手の一人として工房の中に引き入れられる。",
+      "refs": [
+        "first",
+        "fifth",
+        "english",
+        "ogawa"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "workshop",
+      "title": "壺を横から見る",
+      "summary": "取っ手の曲線から、陶工の手、壺を割る人、こちらに質問する土器まで。第72首から始め、前後を行き来する。",
+      "sectionIds": [
+        "handle",
+        "wheel",
+        "breaker",
+        "stone",
+        "voice"
+      ],
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "table",
+      "title": "同じ草の上で、同じ酒を飲めるか",
+      "summary": "草を踏めない理由と、そこに座りたい理由。楽園への期待と、酒を手放せない苦さ。",
+      "sectionIds": [
+        "grass",
+        "garden",
+        "taste"
+      ],
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "clock",
+      "title": "最後の一行で読み直す",
+      "summary": "筆が止まる、月が帰る、酒宴が終わる。最後を一行、あるいは一首だけ先に進めると、何が変わるか。",
+      "sectionIds": [
+        "fate",
+        "instant",
+        "moon",
+        "last"
+      ],
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "texts",
+      "title": "なぜ本によって数も順番も違うのか",
+      "summary": "小川訳で番号を確かめてから、括弧の意味、別の選集、英訳の組み替えへ。",
+      "sectionIds": [
+        "name",
+        "brackets",
+        "press",
+        "english-pots"
+      ],
+      "refs": [
+        "editions",
+        "ogawa",
+        "first",
+        "fifth",
+        "english"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "pot",
+      "name": "壺",
+      "label": "声を返してくる日用品",
+      "explanation": "酒を入れる物が、かつて誰かを愛した人の体にも見える。割った人の将来を言い当てたり、買い手が誰かを尋ねたりもする。",
+      "example": "第72首の取っ手に、もうそこにはいない恋人の肩を想像する。",
+      "refs": [
+        "ogawa"
+      ],
+      "sectionIds": [
+        "handle",
+        "voice",
+        "stone"
+      ]
+    },
+    {
+      "id": "body",
+      "name": "体",
+      "label": "壺の首、足、取っ手",
+      "explanation": "人と器で共通する体の呼び名を探すと、土になった体がどこへ行ったかが見えてくる。",
+      "example": "第71首では身分の違う二人の首と足が、一つの器に収まる。",
+      "refs": [
+        "ogawa"
+      ],
+      "sectionIds": [
+        "wheel",
+        "handle"
+      ]
+    },
+    {
+      "id": "clay",
+      "name": "土",
+      "label": "終点であり、材料でもある",
+      "explanation": "人が土に帰って話が終わるのなら、もう死者には出会えない。そこから草が生え、器ができるなら話は違う。",
+      "example": "第69首で陶工がこねているものを、訪れた人は死者の土だと見抜く。",
+      "refs": [
+        "ogawa"
+      ],
+      "sectionIds": [
+        "grass",
+        "brackets"
+      ]
+    },
+    {
+      "id": "potter",
+      "name": "陶工",
+      "label": "作り手は欠けや歪みにも責任を負うか",
+      "explanation": "ろくろを回す職人が、命を生み、取り去る者の姿にも見える。器の出来をめぐる言い争いが始まる。",
+      "example": "第43首の陶工は、自分で焼いた器を自分で投げる。",
+      "refs": [
+        "ogawa"
+      ],
+      "sectionIds": [
+        "breaker",
+        "wheel",
+        "english-pots"
+      ]
+    },
+    {
+      "id": "stone",
+      "name": "石",
+      "label": "壊す場面の足元にあるもの",
+      "explanation": "同じ石の上で壺と盃が割れる。前者には返事があり、後者は割れるところで詩が終わる。",
+      "example": "第67首の警告を覚えたまま、第123首の最後に差しかかる。",
+      "refs": [
+        "ogawa"
+      ],
+      "sectionIds": [
+        "stone",
+        "breaker"
+      ]
+    },
+    {
+      "id": "wine",
+      "name": "酒",
+      "label": "一杯ごとに違う誘い",
+      "explanation": "不確かな来世を待たない選択にも、悲しみを感じずに済ませたい願いにもなる。",
+      "example": "第16首で味わう苦さと、第143首で眠りに近づく酔いを比べる。",
+      "refs": [
+        "ogawa"
+      ],
+      "sectionIds": [
+        "taste",
+        "garden",
+        "last"
+      ]
+    },
+    {
+      "id": "grass",
+      "name": "草",
+      "label": "目の前の他人、明日の自分",
+      "explanation": "草の出てきた地面に誰の体を思い浮かべるかで、同じ草地への接し方が変わる。",
+      "example": "第63首では歩く足が、第64首では座ろうとする体が意識される。",
+      "refs": [
+        "ogawa"
+      ],
+      "sectionIds": [
+        "grass"
+      ]
+    },
+    {
+      "id": "moon",
+      "name": "月",
+      "label": "愛称と天体の重なり",
+      "explanation": "人を呼ぶ言葉と空の月がすぐ隣に置かれる。次の行で、一度しか生きない人と毎月戻る月の違いが際立つ。",
+      "example": "第112首の三行目を読み、二つの月を別々に指さしてみる。",
+      "refs": [
+        "ogawa"
+      ],
+      "sectionIds": [
+        "moon"
+      ]
+    },
+    {
+      "id": "moment",
+      "name": "一瞬",
+      "label": "むなしいほど短く、値打ちのある時間",
+      "explanation": "第101首と第108首で、同じ短さに反対の値段が付く。小川訳では一瞬に「ひととき」とルビを振る箇所がある。",
+      "example": "第108首では悟りに入るまでの短さが、生の手応えを測る単位になる。",
+      "refs": [
+        "ogawa"
+      ],
+      "sectionIds": [
+        "instant",
+        "last"
+      ]
+    },
+    {
+      "id": "heaven",
+      "name": "楽園",
+      "label": "いつ、どこにあるのか",
+      "explanation": "いつか行けるかもしれない場所が、今の食卓に、さらに一度の快い時間へと移される。",
+      "example": "第4首でこの世に求めたものを、第142首がひとときの長さで言い直す。",
+      "refs": [
+        "ogawa"
+      ],
+      "sectionIds": [
+        "garden",
+        "last"
+      ]
+    },
+    {
+      "id": "pen",
+      "name": "天の筆",
+      "label": "始める前に書き終えた運命",
+      "explanation": "第26首の註が説明するのは、すべての天命を記す筆と、日々の善悪を記録する働き。詩は書かれる側が努力する意味を問う。",
+      "example": "第25首で自由な世界を夢見たすぐあとに、疲れきった筆が登場する。",
+      "refs": [
+        "ogawa"
+      ],
+      "sectionIds": [
+        "fate"
+      ]
+    },
+    {
+      "id": "quatrain",
+      "name": "四行詩",
+      "label": "一首で立つ短い詩",
+      "explanation": "一首を読み切れることと、一首で詩集全体を言い当てられることは違う。英訳ではいくつもの短い詩を連ねて対話が組まれる。",
+      "example": "第101首の三行目だけを抜き出すと、直後のむなしさが消えてしまう。",
+      "refs": [
+        "ogawa",
+        "editions",
+        "english"
+      ],
+      "sectionIds": [
+        "name",
+        "instant",
+        "english-pots"
+      ]
+    },
+    {
+      "id": "anthology",
+      "name": "選集",
+      "label": "同じ題でも、収める詩は異なる",
+      "explanation": "小川訳の143首は一つの選択と配列の結果。すべての版に通用する書き手自身の目次があるわけではない。",
+      "example": "第69首の括弧を見たら、まえがきに戻って訳者の説明を確かめられる。",
+      "refs": [
+        "ogawa",
+        "editions"
+      ],
+      "sectionIds": [
+        "brackets",
+        "press",
+        "name"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "body",
+      "to": "pot",
+      "label": "首と足と腕の形を残す（71・72）",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "from": "clay",
+      "to": "pot",
+      "label": "かつて人だった土が器になる（69〜71）",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "from": "potter",
+      "to": "pot",
+      "label": "自分で焼き、自分で投げる（43）",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "from": "pot",
+      "to": "stone",
+      "label": "ぶつけられ、逆に人の末路を告げる（67）",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "from": "clay",
+      "to": "grass",
+      "label": "体を受け取った土から芽が出る（61・63）",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "from": "grass",
+      "to": "wine",
+      "label": "今ここで飲む場所になる（64）",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "from": "moon",
+      "to": "wine",
+      "label": "恋人を誘う夜を照らす（112）",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "from": "wine",
+      "to": "heaven",
+      "label": "来世を待たずに楽しむ（4）",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "from": "wine",
+      "to": "moment",
+      "label": "差し出される時が忘れられない（76）",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "from": "moment",
+      "to": "heaven",
+      "label": "快いひとときが極楽になる（142）",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "from": "pen",
+      "to": "wine",
+      "label": "運命を選べぬ人が一杯を求める（26・94）",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "from": "quatrain",
+      "to": "anthology",
+      "label": "選び直すと詩の数も変わる（小川訳と黒柳訳）",
+      "refs": [
+        "editions"
+      ]
+    },
+    {
+      "from": "quatrain",
+      "to": "potter",
+      "label": "並べ直すと器の発言順が変わる（英訳初版と第5版）",
+      "refs": [
+        "first",
+        "fifth",
+        "english"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "turn",
+      "title": "土が人の形を覚えている",
+      "center": "pot",
+      "members": [
+        "clay",
+        "body",
+        "potter",
+        "stone"
+      ],
+      "note": "まず器のまわりを見る。材料は何か。どこが体に似ているか。誰が作り、どこで壊されるか。数字は小川訳の詩番号。"
+    },
+    {
+      "id": "pour",
+      "title": "なぜ、今ここで飲むのか",
+      "center": "wine",
+      "members": [
+        "grass",
+        "moon",
+        "pen",
+        "heaven",
+        "moment"
+      ],
+      "note": "足元の草と頭上の月、選べない運命、望みたい楽園。酒に誘う理由を一つずつ取り替えて読む。"
+    },
+    {
+      "id": "arrange",
+      "title": "一首の前後を入れ替えると",
+      "center": "quatrain",
+      "members": [
+        "anthology",
+        "potter"
+      ],
+      "note": "どの詩を採るかと、どの順に読ませるかは別の選択。二つの訳で工房の見え方を比べる。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "fracture",
+      "title": "第11首の問いが、読んでいる側へ戻るまで",
+      "steps": [
+        {
+          "label": "造り主に尋ねる",
+          "text": "第11首。形がよければなぜ壊すのか、悪ければ誰が責任を負うのか。どちらに答えても作った側が問われる。",
+          "refs": [
+            "ogawa"
+          ]
+        },
+        {
+          "label": "酒好きに味方を頼む",
+          "text": "第43・44首。陶工が器を投げるのを、良い盃を知る酒飲みは黙って見ていないだろう。",
+          "refs": [
+            "ogawa"
+          ]
+        },
+        {
+          "label": "味方の手を見る",
+          "text": "第67首。ところが、前の晩、壺を投げたのは酔った自分だった。今度は壺のほうが口を利く。",
+          "refs": [
+            "ogawa"
+          ]
+        },
+        {
+          "label": "もう一度、石の前へ",
+          "text": "第123首。盃を割る場面で詩が終わる。壺の警告を聞いたあとでも、ここは美しい宴の結びに見えるか。",
+          "refs": [
+            "ogawa"
+          ]
+        }
+      ],
+      "limit": "詩を横断する読み方の一例。四つの場面を同じ人が順番に体験した、という筋書きではない。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "enough",
+      "title": "楽園をこの世に移せば、それで満足できるか",
+      "steps": [
+        {
+          "label": "約束を疑う",
+          "text": "第4首の問題は、来世に楽園が存在するかよりも、自分がそこへ行けるかにある。",
+          "refs": [
+            "ogawa"
+          ]
+        },
+        {
+          "label": "中身を比べる",
+          "text": "第88首。来世の魅力が恋と美酒なら、現世で手に入るものと比べてみたくなる。",
+          "refs": [
+            "ogawa"
+          ]
+        },
+        {
+          "label": "時間に置き換える",
+          "text": "第142首。極楽を場所の名前でなく、快く過ごせた時間の名前として使う。",
+          "refs": [
+            "ogawa"
+          ]
+        },
+        {
+          "label": "一首だけ待つ",
+          "text": "第143首は、酔って楽しいことと、酔ってやり過ごせることの差を後に残す。",
+          "refs": [
+            "ogawa"
+          ]
+        }
+      ],
+      "limit": "声の違いから、作者本人の信仰や飲酒習慣までは断定できない。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "revision",
+      "title": "英訳の壺の会話を、二通りの順で聞く",
+      "steps": [
+        {
+          "label": "初版の順",
+          "text": "LXで、ある壺が陶工と壺は誰かと口火を切る。LXIIIで傾いた器が、自分を作った手の震えを疑う。",
+          "refs": [
+            "first"
+          ]
+        },
+        {
+          "label": "第5版の順",
+          "text": "LXXXVIで傾いた器が先にしゃべる。その直後、LXXXVIIで別の器が陶工と壺は誰かと迫る。",
+          "refs": [
+            "fifth"
+          ]
+        },
+        {
+          "label": "順番の効果",
+          "text": "初版では大きな問いに一つの実例が続く。第5版では、今しがた笑われた器を目の前にして、その責任を問い直すようにも聞ける。",
+          "refs": [
+            "first",
+            "fifth"
+          ]
+        },
+        {
+          "label": "小川訳へ戻る",
+          "text": "第73首の結びには、作る人のほかに売る人、買う人がいる。こちらは工房の外まで問いが広がる。",
+          "refs": [
+            "ogawa"
+          ]
+        }
+      ],
+      "limit": "主題の似た箇所の対照であり、同一のペルシア語詩から訳したと認定するものではない。",
+      "refs": [
+        "first",
+        "fifth",
+        "english",
+        "ogawa"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "break",
+      "title": "石の上で器を割るのは、ひどいことか",
+      "context": "第67首と第123首の最後の行に立ち会う。",
+      "sides": [
+        {
+          "label": "自分も壊されることを忘れた行為",
+          "support": "第67首は壺に最後の言葉を渡し、投げた人が将来は投げられる側に回ると予告する。",
+          "limit": "第123首の語り手は、むしろ心ある人のすることとして盃を割る場面を描く。",
+          "refs": [
+            "ogawa"
+          ]
+        },
+        {
+          "label": "宴を一度きりにする身振り",
+          "support": "第123首では菫や薔薇、音楽のような風が描かれたあと、酒を酌んで盃を割るところまでが一続きになる。",
+          "limit": "その行為を美しいと受け取るとき、割られた器の側の言い分は聞こえなくなる。",
+          "refs": [
+            "ogawa"
+          ]
+        }
+      ],
+      "synthesis": "第67首には、割る側が黙って聞く一行がある。第123首にはそれがない。この一行の有無で、同じような動作の後味がどう変わるかを比べたい。",
+      "sectionIds": [
+        "breaker",
+        "stone"
+      ],
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "joy",
+      "title": "今を楽しめば、むなしさは消えるか",
+      "context": "第101首と第108首は短い命を同じようには評価しない。",
+      "sides": [
+        {
+          "label": "短いからこそ価値がある",
+          "support": "第108首では、悟りに届く一瞬と、命の手応えを得る一瞬が重ねられる。第142首なら、その長さで極楽が成立する。",
+          "limit": "第101首の三行目にすでに出ている楽しみの誘いは、四行目の虚無を止められない。",
+          "refs": [
+            "ogawa"
+          ]
+        },
+        {
+          "label": "楽しみもすぐ消える",
+          "support": "第101首は楽しんでいる命まで虚無に含める。第107首では特別な盃も砕ける。",
+          "limit": "永く残るかどうかだけが価値の条件とは限らない。短さを承知して恋人を呼ぶ第112首がある。",
+          "refs": [
+            "ogawa"
+          ]
+        }
+      ],
+      "synthesis": "命の長さはどちらも変えられない。変わるのは、あとに何が残るかを問うのか、誰とどんな時間を過ごすかを問うのかだ。",
+      "sectionIds": [
+        "instant",
+        "moon",
+        "last"
+      ],
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "responsibility",
+      "title": "工房で問いただされるのは誰か",
+      "context": "英訳にも小川訳にも工房があるが、最後の問いに出てくる顔ぶれが違う。",
+      "sides": [
+        {
+          "label": "作り手と作られたもの",
+          "support": "英訳第5版LXXXVI〜LXXXVIIでは、形が傾いた責任を問う器のあとに、作る側と作られる側は誰かという問いが続く。",
+          "limit": "初版LX〜LXIIIでは問答の順が逆で、この二つは隣り合ってもいない。",
+          "refs": [
+            "first",
+            "fifth"
+          ]
+        },
+        {
+          "label": "陶工と取引に加わる人たち",
+          "support": "小川訳第73首の結びは、陶工だけでなく売り手と買い手を数える。誰がこの器を手にするかまで考えられる。",
+          "limit": "小川訳が商取引を批判しているとまでは言えない。英訳でも第5版LXXXIXに買う人が出てくる。",
+          "refs": [
+            "ogawa",
+            "fifth"
+          ]
+        }
+      ],
+      "synthesis": "比べる単位は最後の問いの言い方。英訳全体に買い手がいないという意味ではない。",
+      "sectionIds": [
+        "voice",
+        "english-pots"
+      ],
+      "refs": [
+        "ogawa",
+        "first",
+        "fifth"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "arm",
+      "level": "foundation",
+      "q": "第72首。取っ手の形から、壺のそばにいない誰の体が想像できる？",
+      "a": "かつて腕を回された恋人の肩。取っ手が抱いた人の腕に見えると、その内側の空間に抱かれた人の姿が浮かぶ。",
+      "refs": [
+        "ogawa"
+      ],
+      "sectionIds": [
+        "handle"
+      ]
+    },
+    {
+      "id": "seller",
+      "level": "foundation",
+      "q": "第73首。土器が尋ねる三つの役割は？",
+      "a": "作る人、売る人、買う人。最後に買い手が入るので、工房をのぞくこちらも無関係ではいられない。",
+      "refs": [
+        "ogawa"
+      ],
+      "sectionIds": [
+        "voice"
+      ]
+    },
+    {
+      "id": "typo",
+      "level": "foundation",
+      "q": "69と70の括弧は、詩の一部を省いた印？",
+      "a": "省略記号ではない。小川訳のまえがきによると、作者への帰属に疑問が残る印。括弧の有無で真偽が最終確定するわけでもない。",
+      "refs": [
+        "ogawa",
+        "editions"
+      ],
+      "sectionIds": [
+        "brackets",
+        "press"
+      ]
+    },
+    {
+      "id": "two-moons",
+      "level": "foundation",
+      "q": "第112首の三行目にある二つの月は何を指す？",
+      "a": "初めは恋人の呼び名、次は空の月。人間のほうは去り、空の月はめぐってくる。",
+      "refs": [
+        "ogawa"
+      ],
+      "sectionIds": [
+        "moon"
+      ]
+    },
+    {
+      "id": "lawn",
+      "level": "compare",
+      "q": "第63首で踏むのをためらった草に、第64首ではどうして座れる？",
+      "a": "第63首では他人のかつての体を思う。第64首では自分もいずれ土になるから、今は飲もうと誘う。二つは別々の詩だ。",
+      "refs": [
+        "ogawa"
+      ],
+      "sectionIds": [
+        "grass",
+        "wheel"
+      ]
+    },
+    {
+      "id": "clock",
+      "level": "compare",
+      "q": "第101首を三行目で止めると、何を読み落とす？",
+      "a": "楽しむことが虚無への答えに見えるが、四行目は楽しむ命もむなしいと言い切る。短さに価値を置く第108首と同じ結びではない。",
+      "refs": [
+        "ogawa"
+      ],
+      "sectionIds": [
+        "instant",
+        "last"
+      ]
+    },
+    {
+      "id": "objection",
+      "level": "compare",
+      "q": "傾いた器の弁明を先に読むのは、フィッツジェラルド初版と第5版のどちら？",
+      "a": "第5版。LXXXVIで作り手の手の震えに触れ、LXXXVIIで陶工と壺は誰かと問う。初版ではLXが問い、LXIIIが弁明。",
+      "refs": [
+        "first",
+        "fifth"
+      ],
+      "sectionIds": [
+        "english-pots",
+        "breaker"
+      ]
+    },
+    {
+      "id": "pleasure",
+      "level": "synthesis",
+      "q": "『この本は快楽を勧める』という紹介に、一首だけ反論を添えるなら？",
+      "a": "例として第76首。宗教上の争いを離れて飲む第75首に続いて、一杯を差し出される瞬間に自分が奴隷だと感じる声がある。喜びを選ぶことと、選ばずにはいられないことは違う。",
+      "refs": [
+        "ogawa"
+      ],
+      "sectionIds": [
+        "taste",
+        "last"
+      ]
+    },
+    {
+      "id": "bird",
+      "level": "synthesis",
+      "q": "第56首の鳩と第73首の土器に共通する仕掛けを、違いも含めて説明できる？",
+      "a": "鳩には鳴き声があって、土器には声がない。それでも人のいた場所から、人を探す問いが聞こえる。前者は鳴き声を字で見せ、後者は語り手がそう聞いたように感じる。",
+      "refs": [
+        "ogawa"
+      ],
+      "sectionIds": [
+        "voice",
+        "english-pots"
+      ]
+    },
+    {
+      "id": "evidence",
+      "level": "synthesis",
+      "q": "ある一首を『ハイヤーム本人の人生訓』と紹介する前に、何を確かめたい？",
+      "a": "訳者と版、通し番号、前後の詩、帰属についての注記。さらに、四行の中の話者と歴史上の作者を重ねる根拠が本当にあるかを問う。",
+      "refs": [
+        "ogawa",
+        "editions"
+      ],
+      "sectionIds": [
+        "brackets",
+        "name",
+        "press"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "詩形と版",
+      "question": "『ルバイヤート』とは何か。143という数はどこから来たか。",
+      "state": "岩波文庫の書誌、青空文庫の底本、まえがき、選集研究を照合",
+      "refs": [
+        "catalog",
+        "card",
+        "ogawa",
+        "editions"
+      ]
+    },
+    {
+      "label": "小川訳の八部",
+      "question": "酒に誘う相手とその理由は、詩ごとにどう変わるか。",
+      "state": "全8部の区分と通し番号を確認。各部から選んだ詩を四行単位で解説",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "label": "器の受け答え",
+      "question": "同じ問いでも、その前に誰が何を言ったかでどう響くか。",
+      "state": "小川訳第73首と英訳初版・第5版の工房場面を比較",
+      "refs": [
+        "ogawa",
+        "first",
+        "fifth",
+        "english"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第一部",
+      "title": "解き得ぬ謎（1〜15）",
+      "sectionIds": [
+        "garden",
+        "breaker",
+        "name"
+      ],
+      "note": "第4首では楽園に入れる保証を、第11首では美しいものを壊す理由を問う。解けない問いが、一杯の誘いと造り主への異議に枝分かれする。",
+      "state": "partial",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "part": "第二部",
+      "title": "生きのなやみ（16〜25）",
+      "sectionIds": [
+        "taste",
+        "fate"
+      ],
+      "note": "第16首は酒の苦みを自分の命の味に変える。第25首の、世界そのものを作り直す空想から次の部へ。",
+      "state": "partial",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "part": "第三部",
+      "title": "太初のさだめ（26〜34）",
+      "sectionIds": [
+        "fate"
+      ],
+      "note": "第26首の書き終えた筆と、結びの第34首で同情される天輪。人間が自由でないとしたら、天は自由なのか。",
+      "state": "partial",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "part": "第四部",
+      "title": "万物流転（35〜56）",
+      "sectionIds": [
+        "breaker",
+        "voice"
+      ],
+      "note": "第43・44首では器を作り、壊す手を見る。第56首では、帝王の座があった場所に残った鳩の声を聞く。",
+      "state": "partial",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "part": "第五部",
+      "title": "無常の車（57〜73）",
+      "sectionIds": [
+        "grass",
+        "wheel",
+        "handle",
+        "stone",
+        "brackets",
+        "voice",
+        "english-pots"
+      ],
+      "note": "第61〜64首の草、第66首のろくろ、第67首の壺を経て、第69〜73首の工房へ。第72首から入り、前後の首へ戻ってもよい。",
+      "state": "partial",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "part": "第六部",
+      "title": "ままよ、どうあろうと（74〜100）",
+      "sectionIds": [
+        "taste",
+        "garden",
+        "fate"
+      ],
+      "note": "第75・76首では自由な酒が束縛にもなる。第88・91首の来世への疑いを、第94首の今すぐ支度をという呼びかけと比べる。",
+      "state": "partial",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "part": "第七部",
+      "title": "むなしさよ（101〜107）",
+      "sectionIds": [
+        "instant"
+      ],
+      "note": "第101首は四行目が三行目の励ましを覆う。第107首では、世の出来事を映すという伝説のジャムの盃さえ砕ける。",
+      "state": "partial",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "part": "第八部",
+      "title": "一瞬をいかせ（108〜143）",
+      "sectionIds": [
+        "instant",
+        "moon",
+        "stone",
+        "last"
+      ],
+      "note": "第108首の短い時間、第111・112首の月、第123首の石をたどり、第142・143首の極楽と眠りを聞き分ける。",
+      "state": "partial",
+      "refs": [
+        "ogawa"
+      ]
+    }
+  ],
+  "gaps": [
+    "全8部にわたる選読であり、143首すべてに個別の解説を付けたものではない。番号は小川訳に対応し、他の選集では一致しない。",
+    "ペルシア語写本の異同や各首の真偽は判定していない。英訳の比較も、工房を扱う詩に限る。",
+    "岩波文庫の紙面・挿絵・巻末解説全体の再現や校合はしていない。小川訳の参照には青空文庫の公開本文と註を使った。"
+  ],
+  "claimEvidence": [
+    {
+      "id": "read-handle",
+      "claim": "第72首の三行目で示した壺の手が、四行目でかつて恋人の肩を抱いた腕に変わる。",
+      "sectionId": "handle",
+      "locator": "第72首1行目の壺と話者の並置、3〜4行目の手と腕。三行目で一度止めて形を確かめる。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "read-wheel",
+      "claim": "天体、陶工のろくろ、器の首と足を、回転と体のイメージがつなぐ。",
+      "sectionId": "wheel",
+      "locator": "第66首3〜4行目と巻末「註」66、第71首2〜4行目。王と物乞いの対照は71。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "read-breaker",
+      "claim": "器を割るのは陶工だけではなく、酔った語り手でもある。",
+      "sectionId": "breaker",
+      "locator": "第11首3〜4行目の二つの問い、第43首3〜4行目の動作、第44首1〜2行目の反問、第67首1〜2行目の投げ手。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "read-stone",
+      "claim": "石に器をぶつけた先で、壺の警告が入る場合と、そこで詩が閉じる場合がある。",
+      "sectionId": "stone",
+      "locator": "第67首2〜4行目の素焼きの壺と、第123首3〜4行目の盃。器の種類も異なる。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "read-grass",
+      "claim": "草を踏まぬようにと戒めた次の首が、草の上で飲もうと誘う。",
+      "sectionId": "grass",
+      "locator": "第61首3〜4行目の今日と明日、第63首3〜4行目の踏みとどまる理由、第64首3〜4行目の誘い。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "read-voice",
+      "claim": "鳩の鳴き声と、音を出さない土器が、人間の居場所や役割を問いかける。",
+      "sectionId": "voice",
+      "locator": "第56首3〜4行目の表記とルビ、第73首2〜4行目の土器の数と三つの役。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "read-garden",
+      "claim": "第4首の結びが疑うのは、自分が来世の楽園へ行けるという保証。",
+      "sectionId": "garden",
+      "locator": "第4首3〜4行目。第88首1〜4行目の天国の中身、第91首1〜2行目の目撃者の不在と対照。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "read-taste",
+      "claim": "酒を自分で選ぶ人と、一杯に縛られる人の声が小川訳で隣り合う。",
+      "sectionId": "taste",
+      "locator": "第75首1〜2行目と第76首3〜4行目。第16首2〜4行目は苦い味から命への言い換え。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "read-fate",
+      "claim": "自由な宇宙を作る空想の次に、何もかも書かれた天の書が出てくる。",
+      "sectionId": "fate",
+      "locator": "第二部末尾の第25首と第三部冒頭の第26首、巻末「註」26。第34首3〜4行目と第94首1〜4行目も参照。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "read-instant",
+      "claim": "短い生がむなしいことと、短い時間に値打ちがあることの両方が歌われる。",
+      "sectionId": "instant",
+      "locator": "第101首3〜4行目、第107首4行目と「註」107、第108首1〜4行目。特に最後の二首は部の境目。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "read-moon",
+      "claim": "第112首には愛称としての月と空の月が同じ行に出る。",
+      "sectionId": "moon",
+      "locator": "第111首3〜4行目の墓石、第112首3〜4行目と「註」112。恋人への愛称は訳注で確かめられる。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "read-last",
+      "claim": "極楽を身近な時間に置き換えた次の首で、詩集は眠りと酔いに触れて終わる。",
+      "sectionId": "last",
+      "locator": "第142首3〜4行目から第143首3〜4行目へ。第4首3行目と読み合わせる。",
+      "refs": [
+        "ogawa"
+      ]
+    },
+    {
+      "id": "read-name",
+      "claim": "ルバイヤートは詩形名の複数形。小川訳では143首を八部に分けている。",
+      "sectionId": "name",
+      "locator": "徳原靖浩の論考の冒頭、詩形を説明する段落。小川訳「まえがき」末尾近くの収録数と配列についての段落、続く目次。",
+      "refs": [
+        "editions",
+        "ogawa"
+      ]
+    },
+    {
+      "id": "read-brackets",
+      "claim": "小川訳では帰属に疑問が残る詩の番号に括弧が付く。",
+      "sectionId": "brackets",
+      "locator": "訳者「まえがき」の通し番号についての説明と第69〜73首の番号を比較。徳原「真の『ルバーイーヤート』を求めて」冒頭も参照。",
+      "refs": [
+        "ogawa",
+        "editions"
+      ]
+    },
+    {
+      "id": "read-press",
+      "claim": "143首と178首の違いは、選定方法の異なる二つの底本に由来する。",
+      "sectionId": "press",
+      "locator": "徳原「定本なき名著」の写本の年代についての段落と「真の『ルバーイーヤート』を求めて」冒頭二段落。両方の選集の全収録詩を直接対照した数字ではない。",
+      "refs": [
+        "editions"
+      ]
+    },
+    {
+      "id": "read-english-pots",
+      "claim": "陶工と壺は誰かという問いと、傾いた器の弁明は、英訳初版と第5版で順序が逆になる。",
+      "sectionId": "english-pots",
+      "locator": "初版LX・LXIII、第5版LXXXVI・LXXXVII。第5版で買う人への言及があるのはLXXXIX。小川訳第73首4行目とは登場する役割を比べる。",
+      "refs": [
+        "first",
+        "fifth",
+        "ogawa"
+      ]
+    }
+  ],
+  "seo": {
+    "title": "ハイヤーム『ルバイヤート』の詩を読む｜酒と壺の意味・小川亮作訳の解説",
+    "description": "オマル・ハイヤーム『ルバイヤート』の壺の取っ手は、なぜ恋人を抱いた腕に見えるのか。岩波文庫・小川亮作訳の全8部から詩を選び、酒、草、月の意味を詩番号付きで読み解きます。",
+    "primaryKeyword": "ルバイヤート 詩",
+    "intro": "まずは第72首の四行だけ。前の詩では、王の首と物乞いの足がろくろの上にある。次の詩では、工房に並ぶ土器がいっせいにこちらに質問する。岩波文庫・小川亮作訳の通し番号を道しるべに、気になる一首から読めます。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads historical demand proxy, JP / ja, 2025-12〜2026-11",
+    "suggestSource": "Google autocomplete, JP / ja, 2026-12-16 JST（3語、6リクエスト）",
+    "competitionNote": "広告競合指数は0〜100。自然検索の難易度ではない。広告の近似語集約に注意し、検索数は合計しない。補完候補の0は今回の取得範囲での不出現。",
+    "keywords": [
+      {
+        "keyword": "ルバイヤート 詩",
+        "normalized": "ルバイヤート 詩",
+        "monthlySearches": 50,
+        "adsCompetitionIndex": 4,
+        "suggestHits": 2,
+        "role": "primary",
+        "reason": "商品名との衝突を避け、詩集を読みたい人を中心に据える。"
+      },
+      {
+        "keyword": "オマル ハイヤーム ルバイヤート",
+        "normalized": "オマル ハイヤーム ルバイヤート",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "作者名を含む書名検索。"
+      },
+      {
+        "keyword": "ルバイヤート 意味",
+        "normalized": "ルバイヤート 意味",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "題の意味と四行詩の読み方を分けて示す。"
+      },
+      {
+        "keyword": "ルバイヤート 解説",
+        "normalized": "ルバイヤート 解説",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "通し番号から読んだ詩の解釈へ移れる。"
+      },
+      {
+        "keyword": "ルバイヤート 酒",
+        "normalized": "ルバイヤート 酒",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "酒を楽しむ声と、手放せない声を比較する。"
+      },
+      {
+        "keyword": "ルバイヤート 岩波文庫",
+        "normalized": "ルバイヤート 岩波 文庫",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 30,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "小川訳の全八部と版の特定に用いる。"
+      },
+      {
+        "keyword": "ルバイヤート 青空文庫",
+        "normalized": "ルバイヤート 青空 文庫",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "本文と通し番号に戻る入口を示す。"
+      },
+      {
+        "keyword": "ルバイヤート あらすじ",
+        "normalized": "ルバイヤート あらすじ",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "物語の筋ではなく、八部の見取り図で答える。"
+      },
+      {
+        "keyword": "ルバイヤート 名言",
+        "normalized": "ルバイヤート 名言",
+        "monthlySearches": 110,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "有名な一行だけで意味を決めず、直後の行を照らし合わせる。"
+      },
+      {
+        "keyword": "ルバイヤート 何語",
+        "normalized": "ルバイヤート 何 語",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "書名と訳のもとになった言語を区別する。"
+      },
+      {
+        "keyword": "ルバイヤート",
+        "normalized": "ルバイヤート",
+        "monthlySearches": 2900,
+        "adsCompetitionIndex": 5,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "対象の本の表記。単独ではワインなどの意図も混ざる。"
+      },
+      {
+        "keyword": "ルバーイヤート",
+        "normalized": "ルバーイヤート",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 2,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "別の日本語訳での書名表記。重複ページは作らない。"
+      },
+      {
+        "keyword": "ルバイヤート ワイン",
+        "normalized": "ルバイヤート ワイン",
+        "monthlySearches": 720,
+        "adsCompetitionIndex": 48,
+        "suggestHits": 2,
+        "role": "rejected",
+        "reason": "ワインの商品検索と重なるので、需要を詩集の読者数として数えない。"
+      },
+      {
+        "keyword": "オマル ハイヤーム",
+        "normalized": "オマル ハイヤーム",
+        "monthlySearches": 260,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "数学・天文学を含む人物伝全般の意図には答えない。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "ルバイヤート 解説",
+        "intent": "問いを立てる詩と返答に見える詩をつなぐ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "ルバイヤート 意味",
+        "intent": "四行詩の語義と繰り返し出るものを見分ける",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "ルバイヤート 壺 酒 関係",
+        "intent": "壺と酒を中心に体・天・地のつながりをたどる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "ルバイヤート 詩",
+        "intent": "小川訳の具体的な四行に戻って読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "ルバイヤート 読み方",
+        "intent": "四行目を思い出して解釈を確かめる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "ルバイヤート 岩波文庫",
+        "intent": "小川訳と比較対象の範囲を確認する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "ルバイヤート あらすじ",
+        "intent": "八部の題と通し番号から読む場所を決める",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "ルバイヤート 青空文庫",
+        "intent": "訳者のまえがき・本文・註へ戻る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "ルバイヤート 考察",
+        "intent": "器を割る二場面や、異なる英訳の順を比べる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "ルバイヤート 名言",
+        "intent": "一行だけを切り取らず前後の詩番号を確認する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-handle",
+        "keyword": "ルバイヤート 壺の取っ手",
+        "intent": "まず第72首の四行目を隠してみる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-wheel",
+        "keyword": "ルバイヤート 壺 首と足",
+        "intent": "王と物乞いを混ぜると、壺のどこができるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-breaker",
+        "keyword": "ルバイヤート 造物主",
+        "intent": "せっかく作った器を、なぜ自分で割るのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-stone",
+        "keyword": "ルバイヤート 石と盃",
+        "intent": "第67首を知っていると、第123首で手が止まる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-grass",
+        "keyword": "ルバイヤート 草",
+        "intent": "草を踏むな。そのすぐあとで、草に座ろうと誘う",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-voice",
+        "keyword": "ルバイヤート 鳩 鳴き声",
+        "intent": "声のないものが、先にこちらへ質問する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-garden",
+        "keyword": "ルバイヤート 天国",
+        "intent": "あの世が分からないと、なぜ酒を飲むのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-taste",
+        "keyword": "ルバイヤート 酒",
+        "intent": "飲みたい人と、飲まずにいられない人",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-fate",
+        "keyword": "ルバイヤート 運命",
+        "intent": "世界を作り直したい。その願いも書かれているのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-instant",
+        "keyword": "ルバイヤート 虚無",
+        "intent": "第101首は、三行目で終わってくれない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-moon",
+        "keyword": "ルバイヤート 月の君",
+        "intent": "二つの月のうち、来月も会えるのはどちらか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-last",
+        "keyword": "ルバイヤート 最後の詩",
+        "intent": "最後に残るのは、楽園か、眠りか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-name",
+        "keyword": "ルバイヤート 何語",
+        "intent": "『ルバイヤート』とは何語で、何を指すのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-brackets",
+        "keyword": "ルバイヤート 番号 括弧",
+        "intent": "なぜ69と70だけ括弧が付くのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-press",
+        "keyword": "ルバイヤート 143首",
+        "intent": "143首と178首。どちらが完全版なのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-english-pots",
+        "keyword": "ルバイヤート フィッツジェラルド 英訳",
+        "intent": "英訳で、傾いた器の言い分を先に聞いてみる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-pot",
+        "keyword": "ルバイヤート 壺",
+        "intent": "声を返してくる日用品",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-body",
+        "keyword": "ルバイヤート 人の体",
+        "intent": "壺の首、足、取っ手",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-clay",
+        "keyword": "ルバイヤート 土",
+        "intent": "終点であり、材料でもある",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-potter",
+        "keyword": "ルバイヤート 陶工",
+        "intent": "作り手は欠けや歪みにも責任を負うか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-stone",
+        "keyword": "ルバイヤート 石",
+        "intent": "壊す場面の足元にあるもの",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-wine",
+        "keyword": "ルバイヤート 酒 意味",
+        "intent": "一杯ごとに違う誘い",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-grass",
+        "keyword": "ルバイヤート 草の意味",
+        "intent": "目の前の他人、明日の自分",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-moon",
+        "keyword": "ルバイヤート 月",
+        "intent": "愛称と天体の重なり",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-moment",
+        "keyword": "ルバイヤート 一瞬",
+        "intent": "むなしいほど短く、値打ちのある時間",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-heaven",
+        "keyword": "ルバイヤート 楽園",
+        "intent": "いつ、どこにあるのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-pen",
+        "keyword": "ルバイヤート 筆",
+        "intent": "始める前に書き終えた運命",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-quatrain",
+        "keyword": "ルバイヤート 四行詩",
+        "intent": "一首で立つ短い詩",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-anthology",
+        "keyword": "ルバイヤート 選集",
+        "intent": "同じ題でも、収める詩は異なる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-workshop",
+        "keyword": "ルバイヤート 工房",
+        "intent": "壺を横から見る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-table",
+        "keyword": "ルバイヤート 酒の詩",
+        "intent": "同じ草の上で、同じ酒を飲めるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-clock",
+        "keyword": "ルバイヤート 無常",
+        "intent": "最後の一行で読み直す",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-texts",
+        "keyword": "ルバイヤート 訳の違い",
+        "intent": "なぜ本によって数も順番も違うのか",
+        "evidence": "editorial_candidate"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.aozora.gr.jp/cards/000288/files/1760_23850.html",
+        "note": "小川訳の公開本文。詩番号を戻り先にできる。"
+      },
+      {
+        "url": "https://u-parl.lib.u-tokyo.ac.jp/japanese/column55",
+        "note": "著者帰属と各選集の由来に詳しい研究紹介。"
+      },
+      {
+        "url": "https://superrealism.github.io/bungaku/works/rubaiyat/",
+        "note": "作品の概要を短く把握したい読者向けの案内。"
+      }
+    ],
+    "angle": "詩を一つの思想にまとめるより、四行目を伏せてから読み直す。同じ石、同じ草、二つの月を詩番号で往復し、英訳の問答の順番まで比較する。"
+  }
+}

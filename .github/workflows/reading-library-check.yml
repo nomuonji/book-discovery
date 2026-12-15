@@ -24,6 +24,12 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
+      - name: Record dependency vulnerability details
+        run: |
+          mkdir -p reading-library-check
+          npm audit --json > reading-library-check/npm-audit-all.json || true
+          npm audit --omit=dev --json > reading-library-check/npm-audit-production.json || true
+          node -e 'for(const f of ["npm-audit-all","npm-audit-production"]){const a=require("./reading-library-check/"+f+".json");if(a.error||!a.metadata)throw Error("Audit unavailable: "+f);console.log(f, JSON.stringify(a.metadata.vulnerabilities));for(const [name,v] of Object.entries(a.vulnerabilities||{})){if(["critical","high"].includes(v.severity))console.log(name,v.severity,JSON.stringify(v.via),JSON.stringify(v.fixAvailable));}}'
       - run: npm run build
       - run: npm install --no-save --package-lock=false playwright
       - run: npx playwright install --with-deps chromium

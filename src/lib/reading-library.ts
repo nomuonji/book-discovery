@@ -11,7 +11,7 @@ export type ReadingDossier = typeof karatani & {
   frontMatterReading?: typeof quixote.frontMatterReading;
   themeGroups?: typeof quixote.themeGroups;
   timeline?: typeof rur.timeline;
-  comparisons?: typeof rur.comparisons;
+  comparisons?: Array<(typeof rur.comparisons)[number] & {sectionIds?: string[]}>;
   claimEvidence?: typeof rur.claimEvidence;
   relationGroups?: typeof rur.relationGroups;
 };

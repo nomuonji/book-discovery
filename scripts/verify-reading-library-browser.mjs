@@ -65,6 +65,31 @@ try {
         const first=seo.themeGroups[0];await page.locator(".library-theme-guide a[href=\"#theme-"+first.id+"\"]").click();assert.equal(new URL(page.url()).hash,"#theme-"+first.id);
         await page.locator("#theme-"+first.id+" .library-theme-index a").first().click();assert.equal(new URL(page.url()).hash,"#section-"+first.sectionIds[0]);
       }
+      if(seo.themeGroups?.length && seo.claimEvidence?.length){
+        // A direct link must reveal both the spoiler and the nested evidence group.
+        const evidence=seo.claimEvidence.find(e=>seo.themeGroups.some(g=>g.sectionIds.includes(e.sectionId)));
+        assert(evidence,"Missing themed evidence");
+        const target="#evidence-"+evidence.id;
+        await page.goto(base+href+target);
+        await page.locator(target).waitFor({state:"visible"});
+        assert.equal(await page.locator("details.library-spoiler").getAttribute("open"),"");
+        assert.equal(await page.locator(target).locator("xpath=ancestor::details[@data-evidence-theme]").getAttribute("open"),"");
+        assert.equal(await page.locator(".library-evidence-group[open]").count(),1);
+        await page.locator(target+" a[href='#section-"+evidence.sectionId+"']").click();
+        assert.equal(new URL(page.url()).hash,"#section-"+evidence.sectionId);
+        await page.locator("#section-"+evidence.sectionId).waitFor({state:"visible"});
+        await page.locator("#section-"+evidence.sectionId+" a[href='"+target+"']").click();
+        assert.equal(new URL(page.url()).hash,target);
+        await page.locator(target).waitFor({state:"visible"});
+        // No fragment: preserve the spoiler default, then explicitly choose an entry route.
+        await page.goto(base+href);
+        assert.equal(await page.locator("details.library-spoiler").getAttribute("open"),null);
+        await page.locator(".library-entry-nav a[href='#chapters']").click();
+        await page.locator("#chapters").waitFor({state:"visible"});
+        const summary=await page.locator("[data-work-coverage]").textContent();
+        assert(summary.includes("全体確認 "+seo.chapterCoverage.filter(ch=>ch.state==="verified").length+"区分"));
+        assert(summary.includes("部分解説 "+seo.chapterCoverage.filter(ch=>ch.state==="partial").length+"区分"));
+      }
       if(seo.workScope){
         const volumes=page.locator("#chapters details[data-volume]");
         assert.equal(await volumes.count(),seo.workScope.volumes.length);

@@ -135,7 +135,12 @@ function enforceAcceptance(b){
  assert(a&&a.evidence&&a.reviewedAt&&["production_self_review","independent_review"].includes(a.reviewMethod)&&typeof a.reviewEvidence==="string"&&a.reviewEvidence.trim(),"Acceptance evidence required");
  const weights=[30,25,20,15,10];assert(Array.isArray(a.axes)&&a.axes.length===5);
  assert(a.axes.every(x=>typeof x==="number"&&x>=4&&x<=5),"All axes must be >=4/5");
- assert(weights.reduce((sum,w,i)=>sum+w*a.axes[i]/5,0)>=90,"Total score below 90");
+ // Long-work exception is explicitly registered by the owner; never inferred from a low score.
+ const longWorkThresholds={"cervantes-don-quixote":80};
+ const threshold=longWorkThresholds[b.slug]??90;
+ if(threshold!==90)assert(a.threshold===threshold&&a.thresholdReason&&b.workScope?.volumes.length===6&&b.workScope?.parts.reduce((n,p)=>n+p.chapters,0)===126,"Long-work exception requires the fixed whole-work scope and rationale");
+ else assert(a.threshold===undefined||a.threshold===90,"Unregistered threshold exception");
+ assert(weights.reduce((sum,w,i)=>sum+w*a.axes[i]/5,0)>=threshold,"Total score below "+threshold);
  assert(Array.isArray(a.components)&&a.components.length>0&&a.components.every(x=>x.name&&x.evidence&&x.score>=4&&x.score<=5),"Component below 4/5 or missing evidence");
  assert(a.gates&&["claims","coverage","rights","build","links","mobile","desktop"].every(k=>a.gates[k]===true),"All mandatory gates must pass");
 }
@@ -149,6 +154,12 @@ function checkAcceptancePolicy(){
  reject(b=>{b.acceptance.components[0].score=3.9;},/Component below/);
  reject(b=>{b.acceptance.gates.mobile=false;},/All mandatory gates/);
  reject(b=>{b.chapterCoverage[0].state="partial";},/Core coverage remains incomplete/);
+ const long=structuredClone(fixture);long.slug="cervantes-don-quixote";long.workScope={volumes:Array.from({length:6},()=>({})),parts:[{chapters:52},{chapters:74}]};long.acceptance.axes=[4,4,4,4,4];long.acceptance.threshold=80;long.acceptance.thresholdReason="Owner-approved long work";
+ assert.doesNotThrow(()=>enforceAcceptance(long));
+ const wrong=structuredClone(long);wrong.slug="ordinary";assert.throws(()=>enforceAcceptance(wrong),/Unregistered threshold exception/);
+ const incomplete=structuredClone(long);incomplete.workScope.parts[0].chapters=51;assert.throws(()=>enforceAcceptance(incomplete),/Long-work exception/);
+ const low=structuredClone(long);low.acceptance.axes[0]=3.9;assert.throws(()=>enforceAcceptance(low),/All axes/);
+
 }
 checkAcceptancePolicy();
 

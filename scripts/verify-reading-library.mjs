@@ -3,6 +3,53 @@ import assert from "node:assert/strict";
 const dir=new URL("../src/data/reading-library/",import.meta.url);
 const seen=new Set(),isbns=new Set(),primaryKeywords=new Set();
 function unique(items,field){const ids=items.map(item=>item[field]);assert(ids.every(id=>typeof id==="string"&&id.length>0));assert.equal(new Set(ids).size,ids.length,"Duplicate "+field);return new Set(ids);}
+
+function claimSnapshot(b,id){
+ const c=b.claimEvidence.find(x=>x.id===id),s=b.sections.find(x=>x.id===c?.sectionId);
+ assert(c&&s,"Unknown audit claim "+id);
+ return {claim:c.claim,locator:c.locator,claimRefs:c.refs,sectionId:s.id,heading:s.heading,stance:s.stance,body:s.body,sectionRefs:s.refs,sources:[...new Set([...c.refs,...s.refs])].sort().map(id=>{const x=b.sources.find(s=>s.id===id);assert(x,"Unknown audit source "+id);return {id,url:x.url,title:x.title};})};
+}
+function claimAuditReport(b){
+ const a=b.claimAudit,claims=new Set((b.claimEvidence??[]).map(c=>c.id));
+ if(!a)return {valid:[],stale:[],legacy:[],pending:[...claims]};
+ assert(a.method&&Array.isArray(a.records)&&Array.isArray(a.priorReported),"Invalid claim audit");
+ unique(a.records,"claimId");assert.equal(new Set(a.priorReported).size,a.priorReported.length,"Duplicate legacy audit");
+ const valid=[],stale=[],legacy=[],pending=[];
+ for(const r of a.records){
+   assert(claims.has(r.claimId),"Unknown audit claim "+r.claimId);
+   assert(r.status==="revised_after_primary_check"&&r.reviewedAt&&r.locator&&r.finding&&r.snapshot,"Incomplete audit record");
+   assert(["primary_check","legacy_text_record_plus_current_metadata_baseline"].includes(r.snapshotBasis),"Unknown audit basis");
+   assert(Array.isArray(r.refs)&&r.refs.length>0&&r.refs.every(id=>b.sources.some(s=>s.id===id)),"Missing audit source");
+   assert.equal(r.reviewedClaim,r.snapshot.claim,"Audit snapshot inconsistent");assert.equal(r.reviewedBody,r.snapshot.body,"Audit snapshot inconsistent");
+   const current=claimSnapshot(b,r.claimId);
+   // Property order should not turn identical data into a stale record.
+   const same=(x,y)=>{try{assert.deepEqual(x,y);return true;}catch{return false;}};
+   (same(r.snapshot,current)?valid:stale).push(r.claimId);
+ }
+ for(const id of a.priorReported){assert(claims.has(id),"Unknown legacy audit "+id);if(!valid.includes(id)&&!stale.includes(id))legacy.push(id);}
+ for(const id of claims)if(!valid.includes(id)&&!stale.includes(id)&&!legacy.includes(id))pending.push(id);
+ return {valid,stale,legacy,pending};
+}
+function enforceClaimAudit(b,report){
+ if(b.status==="accepted"&&(b.claimAudit||b.slug==="cervantes-don-quixote")){
+   assert(b.claimAudit&&b.claimEvidence?.length,"Accepted whole-work dossier requires claim audit");
+   assert(report.valid.length===b.claimEvidence.length&&report.stale.length===0&&report.legacy.length===0&&report.pending.length===0,"Claim audit incomplete or stale");
+ }
+}
+function checkAuditRegression(b){
+ const r=b.claimAudit?.records[0];if(!r)return;
+ const test=(mutate)=>{const copy=structuredClone(b);mutate(copy);const report=claimAuditReport(copy);assert(report.stale.includes(r.claimId),"Mutation must invalidate audit "+r.claimId);assert(!report.valid.includes(r.claimId));};
+ const target=x=>x.claimEvidence.find(c=>c.id===r.claimId);
+ const section=x=>x.sections.find(s=>s.id===target(x).sectionId);
+ test(x=>{target(x).claim+=" changed";});
+ test(x=>{target(x).locator+=" changed";});
+ test(x=>{section(x).body+=" changed";});
+ test(x=>{section(x).heading+=" changed";});
+ test(x=>{x.sources.find(s=>s.id===r.snapshot.sources[0].id).url="https://example.invalid/changed";});
+ const incomplete=structuredClone(b);incomplete.status="accepted";
+ if(claimAuditReport(incomplete).valid.length<incomplete.claimEvidence.length)assert.throws(()=>enforceClaimAudit(incomplete,claimAuditReport(incomplete)),/Claim audit incomplete/);
+}
+
 function validate(b){
  assert.match(b.slug,/^[a-z0-9-]+$/);assert.notEqual(b.slug,"unpublished-library","Reserved slug"); assert(!seen.has(b.slug));seen.add(b.slug);
  assert.match(b.isbn,/^\d{13}$/);assert(!isbns.has(b.isbn));isbns.add(b.isbn);
@@ -66,6 +113,7 @@ function validate(b){
  if(b.kind==="fiction"){assert(Array.isArray(b.timeline)&&b.timeline.length>=3,"Fiction requires a narrative timeline");unique(b.timeline,"id");for(const event of b.timeline)assert(event.when&&event.event&&event.meaning);}
  for(const claim of b.claimEvidence??[]){assert(sections.has(claim.sectionId)&&claim.locator&&claim.claim,"Missing claim location");}
  if(b.claimEvidence)unique(b.claimEvidence,"id");
+ if(b.claimAudit||b.slug==="cervantes-don-quixote"){const audit=claimAuditReport(b);enforceClaimAudit(b,audit);if(b.claimAudit){checkAuditRegression(b);console.log("Claim audit:",b.slug,JSON.stringify(Object.fromEntries(Object.entries(audit).map(([k,v])=>[k,v.length]))));if(process.argv.includes("--audit-report"))console.log(JSON.stringify(audit,null,2));}}
  if(b.comparisons)unique(b.comparisons,"id");
  for(const comp of b.comparisons??[]){assert(comp.sides.length>=2&&comp.synthesis);for(const side of comp.sides)assert(side.label&&side.support&&side.limit);}
  if(b.relationGroups)unique(b.relationGroups,"id");

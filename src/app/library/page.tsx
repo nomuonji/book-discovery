@@ -3,17 +3,31 @@ import { buildMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
 import { collectionPageNode, breadcrumbListNode } from "@/lib/jsonld";
 import { readingLibrary } from "@/lib/reading-library";
+import { quickOverviews } from "@/lib/reading-quick-overviews";
 import "./library.css";
 
-const description = "思想書の主要概念と論証、文学作品のあらすじと人物相関、対立する解釈を出典に基づいて解説する読書資料室。各作品の調査範囲も明示し、原著を読むための手引きを提供します。";
+const description = "未読でも、本の大筋と大事なところを短時間でつかめる読書ガイド。文学作品の結末、詳しい解説、図解、出典は必要なときだけ開けます。";
 export const metadata = buildMetadata({title:"書籍の要旨・あらすじ・読解ガイド｜書籍理解ライブラリ",description,path:"/library",robots:{index:readingLibrary.some(b=>b.status!=="draft"),follow:true}});
 
 export default function LibraryPage() {
+  const recent = [...readingLibrary].reverse();
+  const shelves = [
+    {id:"literature", title:"物語・文学", hint:"小説、戯曲、詩", books:recent.filter(book => book.kind === "fiction" || book.slug === "khayyam-rubaiyat")},
+    {id:"ideas", title:"考え方を読む", hint:"思想、歴史、実用書", books:recent.filter(book => book.kind !== "fiction" && book.slug !== "khayyam-rubaiyat")},
+  ].filter(shelf => shelf.books.length);
   return <div className="library-shell">
     <JsonLd data={[collectionPageNode({name:"書籍理解ライブラリ",description,path:"/library",numberOfItems:readingLibrary.length}),breadcrumbListNode([{name:"ホーム",path:"/"},{name:"書籍理解ライブラリ",path:"/library"}])]} />
     <nav className="library-breadcrumb"><Link href="/">ホーム</Link> / 書籍理解ライブラリ</nav>
-    <header className="library-hero"><span className="library-kicker">THE READING ROOM / 01</span><h1>書籍理解ライブラリ</h1><p className="library-kicker">本のなかに、もう一つの世界。</p><p>書籍紹介の先へ。中心となる問いから、概念のつながり、論理、批評までを読むための資料室です。</p></header>
-    <section aria-labelledby="collection"><h2 id="collection">収録作品</h2><p className="library-note">{readingLibrary.length===0?"現在公開できる読解ガイドはありません。":"確認範囲と出典を各解説に明示しています。"}</p>
-    <div className="library-grid">{readingLibrary.map(book=><article key={book.slug} className="library-card"><span className="library-kicker">{book.kind === "nonfiction" ? "思想・ノンフィクション" : "文学"} / {book.status === "accepted" ? "確認済" : book.status === "published" ? "公開版・確認範囲あり" : "制作中"}</span><h3><Link href={"/library/"+book.slug+"/"}>{book.title}</Link></h3><p>{book.author} · {book.edition}</p><p>{book.seo.description}</p><Link className="library-link" href={"/library/"+book.slug+"/"}>解説を読む →</Link></article>)}</div></section>
+    <header className="library-hero"><span className="library-kicker">THE READING ROOM</span><h1>書籍理解ライブラリ</h1><p>まだ読んでいない本も、まずは大筋と大事なところから。もっと知りたいときだけ、詳しい解説や図解を開けます。</p></header>
+    {shelves.length ? <nav aria-label="本棚から選ぶ" className="library-shelf-nav">{shelves.map(shelf => <a key={shelf.id} href={"#" + shelf.id}><strong>{shelf.title}</strong><span>{shelf.hint} · {shelf.books.length}作品</span></a>)}</nav> : <p className="library-note">現在公開できる読解ガイドはありません。</p>}
+    {shelves.map(shelf => <section key={shelf.id} id={shelf.id} aria-labelledby={shelf.id + "-title"}>
+      <h2 id={shelf.id + "-title"}>{shelf.title}</h2>
+      <div className="library-grid">{shelf.books.map(book => <article key={book.slug} className="library-card library-shelf-card">
+        {book.status === "draft" && <span className="library-kicker">制作中</span>}
+        <h3><Link href={"/library/" + book.slug + "/"}>{book.title}</Link></h3>
+        <p className="library-kicker">{book.author}</p>
+        <p>{(book.kind !== "fiction" && quickOverviews[book.slug]?.[0]) || book.seo.description}</p>
+      </article>)}</div>
+    </section>)}
   </div>;
 }

@@ -61,6 +61,15 @@ try {
       await page.getByLabel("ジャンル",{exact:true}).selectOption("all");
     }
     assert.equal(await page.locator("[data-library-card] [data-library-cover]").count(),dossiers.size);
+    // Exercise the actual image-loaded and unavailable-image UI without depending on a remote service.
+    if(queryBook){
+      const coverPage=await browser.newPage({viewport:{width,height:900}});
+      await coverPage.route("https://covers.openlibrary.org/**",route=>route.fulfill({status:200,contentType:"image/svg+xml",body:'<svg xmlns="http://www.w3.org/2000/svg" width="80" height="120"><rect width="80" height="120" fill="#88485b"/></svg>'}));
+      await coverPage.route("**/*",route=>route.request().url().startsWith(base)?route.continue():route.request().url().startsWith("https://covers.openlibrary.org/")?route.fallback():route.abort());
+      await coverPage.goto(base+"/library/"+queryBook.slug+"/");
+      await coverPage.locator('.library-book-hero [data-cover-state="image"]').waitFor();
+      await coverPage.close();
+    }
     const links=await page.locator('main a[href^="/library/"]').evaluateAll(anchors=>[...new Set(anchors.map(a=>a.getAttribute("href")).filter(h=>/^\/library\/[a-z0-9-]+\/$/.test(h)))]);
     assert.deepEqual([...links].sort(),[...dossiers.keys()].map(slug=>"/library/"+slug+"/").sort(),"Library links must match all registered dossiers");
     for(const href of links){
@@ -76,6 +85,7 @@ try {
       assert((await page.title()).includes(seo.seo.title));
       assert.equal(await page.locator('meta[name="description"]').getAttribute("content"),seo.seo.description);
       assert.equal(await page.locator(".library-book-hero [data-library-cover]").count(),1);
+      await page.locator('.library-book-hero [data-cover-state="fallback"]').waitFor();
       assert((await page.locator(".library-book-facts").textContent()).includes(seo.edition));
       const catalogLink=page.locator(".library-book-hero [data-catalog-link]");
       if(await catalogLink.count()){const target=await catalogLink.getAttribute("href");const response=await page.request.get(base+target);assert.equal(response.status(),200);assert((await response.text()).includes(`href="${href}"`),"Missing reciprocal guide link: "+target);}
@@ -92,6 +102,8 @@ try {
       assert.equal(await thesis.isVisible(),true);
       assert.equal(await page.locator("details.library-spoiler,details[data-reading-details]").count(),0);
       assert.equal(await page.locator(".library-toc").isVisible(),true);
+      assert.equal(await page.locator(".library-toc").evaluate(el=>getComputedStyle(el).position),"sticky");
+      assert.equal(await page.locator("#start [data-reading-question]").textContent(),seo.question);
       assert.equal(await page.locator("#arguments").isVisible(),true);
       assert.equal(await page.locator("#sources").isVisible(),true);
       assert.equal(await page.locator(".library-spoiler-notice").count(),seo.kind==="fiction"?1:0);

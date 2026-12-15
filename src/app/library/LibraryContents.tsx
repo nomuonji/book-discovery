@@ -27,5 +27,14 @@ export function LibraryContents({items}:{items:{id:string;label:string}[]}) {
     measure();
     return()=>{observer.disconnect();cancelAnimationFrame(frame);window.removeEventListener("scroll",schedule);window.removeEventListener("resize",schedule);};
   },[items]);
+  useEffect(()=>{
+    if(window.innerWidth>=900)return;
+    const list=ref.current?.querySelector<HTMLElement>(".library-contents-links");
+    const link=list?.querySelector<HTMLElement>('[aria-current="location"]');
+    if(list&&link){
+      const a=link.getBoundingClientRect(),b=list.getBoundingClientRect();
+      if(a.left<b.left||a.right>b.right)list.scrollLeft+=a.left-b.left-(b.width-a.width)/2;
+    }
+  },[active]);
   return <nav ref={ref} className="library-toc library-contents" aria-label="ページ内目次"><strong>目次</strong><div className="library-contents-links">{items.map(item=><a key={item.id} href={"#"+item.id} aria-current={active===item.id?"location":undefined}>{item.label}</a>)}</div></nav>;
 }

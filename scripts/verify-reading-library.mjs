@@ -183,6 +183,7 @@ function validate(b){
  for(const s of b.sources){assert.equal(new URL(s.url).protocol,"https:");assert(s.publisher&&s.type&&s.checked&&s.evidenceClass&&s.accessNote);}
  const refs=[{refs:b.thesisRefs},...b.concepts,...b.sections,...(b.themeGroups??[]),...b.relations,...b.quiz,...b.coverage,...b.chapterCoverage,...b.arguments,...b.arguments.flatMap(a=>a.steps),...(b.timeline??[]),...(b.claimEvidence??[]),...(b.comparisons??[]),...(b.comparisons??[]).flatMap(c=>c.sides)];
  for(const item of refs){assert(Array.isArray(item.refs)&&item.refs.length>0,"Missing source reference");assert.equal(new Set(item.refs).size,item.refs.length,"Duplicate source reference");for(const ref of item.refs)assert(sources.has(ref),"Unknown source "+ref);}
+ for(const c of b.concepts){if(b.slug==="cervantes-don-quixote"||c.sectionIds){assert(Array.isArray(c.sectionIds)&&c.sectionIds.length>0,"Missing concept explanation links "+c.id);assert.equal(new Set(c.sectionIds).size,c.sectionIds.length,"Duplicate concept explanation link "+c.id);for(const id of c.sectionIds)assert(sections.has(id),"Unknown concept explanation "+id);}}
  for(const edge of b.relations){assert(nodes.has(edge.from)&&nodes.has(edge.to));assert(edge.label);}
  assert(b.coverage.length>0&&b.chapterCoverage.length>0,"Coverage must be declared");
  for(const ch of b.chapterCoverage){assert(["partial","verified","missing"].includes(ch.state));assert(ch.note&&ch.title);for(const id of ch.sectionIds)assert(sections.has(id),"Unknown chapter explanation "+id);if(ch.state!=="missing")assert(ch.sectionIds.length>0);}

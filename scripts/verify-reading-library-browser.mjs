@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { chromium } from "playwright";
 import { createServer } from "node:http";
-import { readFile, mkdir, stat } from "node:fs/promises";
+import { readFile, mkdir, stat, readdir } from "node:fs/promises";
 import { resolve, extname, sep } from "node:path";
 
 const root=resolve("out");
@@ -18,6 +18,8 @@ const server=createServer(async(req,res)=>{
 });
 await new Promise(r=>server.listen(0,"127.0.0.1",r));
 const base="http://127.0.0.1:"+server.address().port;
+const dataDir=resolve("src/data/reading-library");
+const dossiers=new Map(await Promise.all((await readdir(dataDir)).filter(f=>f.endsWith(".json")).map(async f=>{const b=JSON.parse(await readFile(resolve(dataDir,f),"utf8"));return [b.slug,b];})));
 let browser;
 try {
   await mkdir("reading-library-check",{recursive:true});
@@ -29,8 +31,7 @@ try {
     const listing=await page.goto(base+"/library/");
     assert.equal(listing.status(),200);
     const links=await page.locator('main a[href^="/library/"]').evaluateAll(anchors=>[...new Set(anchors.map(a=>a.getAttribute("href")).filter(h=>/^\/library\/[a-z0-9-]+\/$/.test(h)))]);
-    assert(links.includes("/library/karatani-structure-of-world-history/") || links.some(h=>h.includes("karatani")),"Missing Karatani dossier");
-    assert(links.includes("/library/capek-rur/"),"Missing RUR dossier");
+    assert.deepEqual([...links].sort(),[...dossiers.keys()].map(slug=>"/library/"+slug+"/").sort(),"Library links must match all registered dossiers");
     for(const href of links){
       await page.goto(base+"/library/");
       const direct=await page.request.get(base+href);assert.equal(direct.status(),200);
@@ -40,7 +41,7 @@ try {
       await page.locator("main h1").waitFor();
       assert.equal(await page.locator('link[rel="canonical"]').getAttribute("href"),"https://books.antonbase.com"+href);
       const slug=href.split("/").filter(Boolean).at(-1);
-      const seo=JSON.parse(await readFile(resolve("src/data/reading-library",slug==="capek-rur"?"capek-rur.json":"karatani.json"),"utf8"));
+      const seo=dossiers.get(slug);assert(seo,"Missing dossier for "+slug);
       assert((await page.title()).includes(seo.seo.title));
       assert.equal(await page.locator('meta[name="description"]').getAttribute("content"),seo.seo.description);
       const keywords=await page.locator('meta[name="keywords"]').getAttribute("content");assert(keywords.includes(seo.seo.primaryKeyword));

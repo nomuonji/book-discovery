@@ -31,6 +31,9 @@ for(const b of books){
   }else{
     const html=readFileSync(join(library,b.slug,"index.html"),"utf8");
     assert.equal(/<meta name="robots" content="[^"]*noindex/.test(html),b.status==="draft","Robots boundary mismatch: "+b.slug);
+    if(b.status!=="draft"){
+      assert.equal((html.match(/<section\b[^>]*\bid="quick-overview"/g)??[]).length,1,"Published books need a short overview: "+b.slug);
+    }
   }
 }
 assert.equal(sitemap.includes("<loc>https://books.antonbase.com/library/</loc>"),published.length>0,"Library sitemap boundary");

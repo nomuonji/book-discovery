@@ -3,13 +3,15 @@
   "title": "崩れゆく絆",
   "author": "チヌア・アチェベ",
   "isbn": "9784334752828",
-  "edition": "粟飯原文子訳・光文社古典新訳文庫（2013年）／関連作は英語版の書誌・研究による",
+  "edition": "粟飯原文子訳・光文社古典新訳文庫（2013年）",
   "kind": "fiction",
   "status": "published",
-  "scope": "結末に触れます。英語の第1章冒頭と、光文社のコラム・研究論文中の短い引用を照合。粟飯原訳の全編は未読。三部作の残る二作は関連作として、版元の案内と批評で世代・結末のつながりをたどった。",
-  "question": "オコンクウォは父を恥じている。では、なぜよその村の人たちは、その父を招いてまで曲を教わりたかったのか。",
-  "thesis": "息子が勝った取り組みには、太鼓と笛が鳴っていた。借金だらけの父ウノカは、ほかの村からも頼りにされる笛の名手だった。父に似まいとする息子の見方だけでこの家を語ると、真っ先に消えるのはその音だ。では、息子自身の生涯が、最後に他人の手で一段落に縮められたらどうなるか。",
+  "scope": "英語の第1章冒頭と、光文社の書評・研究論文で引用された部分を確認。邦訳全編は未照合。三部作のほかの二作は、後半で版元の案内と批評をもとに紹介します。",
+  "question": "父が誇る村のしきたりは、息子にはどう見えたか。",
+  "thesis": "村の英雄オコンクウォが力比べに勝った場面では、太鼓と笛が鳴る。彼が恥じる父ウノカも、よその村に曲を教えに行く笛の名手だった。村が覚えている強さと、家族が聞いていた音には、どんな違いがあるだろう。行政官が切り捨てようとする細部を、一つずつ拾ってみたい。",
   "thesisRefs": [
+    "jp",
+    "cast",
     "opening",
     "flute",
     "sides"
@@ -92,7 +94,7 @@
       "url": "https://asq.africa.ufl.edu/wp-content/uploads/sites/168/ASQ-Vol-4-Issue-3-Irele.pdf",
       "type": "家族・改宗・語りの分析",
       "evidenceClass": "発行元公開の研究論文",
-      "accessNote": "ウノカ、母方への追放、改宗とイケメフナについての論述と、引用された範囲を参照。発行大学の誌面（個人利用向け）。",
+      "accessNote": "ウノカ、母方への追放、改宗とイケメフナ、終幕直前の使いと主人公の孤立をめぐる論述と引用を参照。発行大学の誌面（個人利用向け）。",
       "checked": "2026-12-16"
     },
     {
@@ -164,6 +166,16 @@
       "evidenceClass": "批評中の引用と論者の読解",
       "accessNote": "オビの収賄をめぐる同郷者たちの発言と批評を参照。作中の一人の発言を社会全体の性質と決めつけない。",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "meeting",
+      "title": "Things Fall Apart: Part 3, Chapter 24",
+      "publisher": "CliffsNotes",
+      "type": "終幕直前の展開の確認",
+      "url": "https://www.cliffsnotes.com/literature/t/things-fall-apart/summary-and-analysis/part-3-chapter-24",
+      "checked": "2026-12-16",
+      "evidenceClass": "読書ガイドの二次解説",
+      "accessNote": "集会の中止を命じる使いに対する主人公の行動と、周囲が追随しない場面。Ireleの研究論文と照合。原作の章本文ではない。"
     }
   ],
   "sections": [
@@ -171,9 +183,10 @@
       "id": "drum",
       "heading": "勝負がつくまで、だれが息を止めたか",
       "stance": "第1章冒頭",
-      "body": "十八歳のオコンクウォが名高い力士を倒す。勝ったのは一人だ。けれど、太鼓と笛が鳴り、見物人が一斉に息を詰める様子が先に書かれる。さらに年長者たちは、その取り組みを村の始祖にまつわる話と比べてまで語りたがる。勝ち負けなら一行で済む。村の記憶に残る強さというものは、見物する人、比べる人、言い伝える人まで集まって、やっと出来上がる。",
+      "body": "ウムオフィアという村の青年オコンクウォが、十八歳で名高い力士を倒す。勝ったのは一人だ。けれど、太鼓と笛が鳴り、見物人が一斉に息を詰める様子が先に書かれる。さらに年長者たちは、その取り組みを村の始祖にまつわる話と比べてまで語りたがる。勝ち負けなら一行で済む。村の記憶に残る強さというものは、見物する人、比べる人、言い伝える人まで集まって、やっと出来上がる。",
       "refs": [
-        "opening"
+        "opening",
+        "cast"
       ]
     },
     {
@@ -190,7 +203,7 @@
       "id": "flute",
       "heading": "父がよその村に渡せたもの",
       "stance": "人物評の読み直し",
-      "body": "ウノカの借りは近所じゅうにある。金が入れば人を呼んで使ってしまう。ところが、収穫が済むと彼にはよその村からもお呼びがかかる。楽団を招き、曲を教えてほしいというのだ。借金の帳尻を合わせるのに役立つとは書かれない。それでも、父は別の村にまで残りうるものを持っていた。サーヴァンが注意するように、主人公の父親評を、そのまま小説の判決として読んでしまうと、この場面が余る。",
+      "body": "オコンクウォの父ウノカの借りは近所じゅうにある。金が入れば人を呼んで使ってしまう。ところが、収穫が済むと彼にはよその村からもお呼びがかかる。楽団を招き、曲を教えてほしいというのだ。借金の帳尻を合わせるのに役立つとは書かれない。それでも、父は別の村にまで残りうるものを持っていた。文学研究者サーヴァンが注意するように、主人公の父親評を、そのまま小説の判決として読んでしまうと、この場面が余る。",
       "refs": [
         "opening",
         "flute"
@@ -265,12 +278,13 @@
       "id": "page",
       "heading": "一章分の人生が、一段落になる",
       "stance": "結末のネタバレ",
-      "body": "オコンクウォは自ら命を絶つ。物語の最後で、彼をどう書き残そうかと考えているのは英国の植民地行政官だ。自分の著書なら、この男に一章を割けるかもしれない。いや、一段落でよい。ここで読むのは、まだ書かれてもいない本の、削られていく分量だ。冒頭では村の年長者たちが若者の一勝を始祖にまでさかのぼって大きく語った。終幕ではその一生を、村を治める側の男が小さく見積もる。",
+      "body": "村の会合に植民地政府の使いが来て、中止を命じる。オコンクウォは使いを殺すが、村人は彼に続かない。かつて皆が見守った力比べでは、彼が勝てば村の勝利だった。同じように一人で立ち向かっても、今はもう村を代表できない。彼は自ら命を絶つ。最後に彼をどう書き残すかを考えるのは、英国の植民地行政官だ。自分の著書なら一章を割けるかもしれない。いや、一段落でよい。冒頭で年長者たちが一勝を村の始祖にまでさかのぼって語った男の一生を、今度は村を治める側が小さく見積もる。",
       "refs": [
         "sides",
         "guide",
         "opening",
-        "irele"
+        "irele",
+        "meeting"
       ]
     },
     {
@@ -337,7 +351,8 @@
       "claim": "十八歳の勝利を、観客の反応と年長者の語りが村の出来事にする。",
       "locator": "第1章冒頭、無敗の相手、始祖の故事、演奏と観衆。名声をつくる人々という整理は本ガイドの読み。",
       "refs": [
-        "opening"
+        "opening",
+        "cast"
       ]
     },
     {
@@ -428,13 +443,14 @@
     {
       "id": "page",
       "sectionId": "page",
-      "claim": "終幕の行政官は、構想中の本で主人公に割く分量を一章から一段落へ縮める。",
-      "locator": "Sides論文、終幕の引用とその前後。自死については英語版読書案内とIreleの論考も照合。冒頭との対照は本ガイドの読み。",
+      "claim": "村人が主人公の行動に続かず、本人の死後、行政官は彼の話を一段落に縮めようとする。",
+      "locator": "集会についてはIreleの論文と第24章の二次解説、終幕はSides論文が引く箇所と英語版読書案内。最初の勝負との対比は本ガイドの考察。",
       "refs": [
+        "meeting",
+        "irele",
         "sides",
         "guide",
-        "opening",
-        "irele"
+        "opening"
       ]
     },
     {
@@ -1005,11 +1021,13 @@
     {
       "id": "end",
       "when": "第一作の結末",
-      "event": "オコンクウォは死に、行政官は彼の話を自身の本に使おうと考える。",
+      "event": "植民地政府の使いを殺しても村人は続かず、オコンクウォは命を絶つ。行政官が彼を著書の題材にしようと考える。",
       "meaning": "だれが語り、どれだけのことを残すのかが、最後の問題になる。",
       "refs": [
         "guide",
-        "sides"
+        "sides",
+        "meeting",
+        "irele"
       ]
     },
     {
@@ -1442,13 +1460,14 @@
       "part": "同作・第3部",
       "title": "帰郷と村の内部の変化",
       "state": "partial",
-      "note": "英語版読書案内にある第20章末の言葉と帰郷を論じる批評を参照。",
+      "note": "第20章末の発言と、帰郷から第24章の集会に至る事情を読書案内と研究から確認。第24章本文は未照合。",
       "sectionIds": [
         "divide"
       ],
       "refs": [
         "guide",
-        "irele"
+        "irele",
+        "meeting"
       ]
     },
     {
@@ -1554,10 +1573,10 @@
     "The African Trilogyの他の二作品は、主人公の家族と時代のつながりを知るための補助線。各章・異版の本文対照は残っている。"
   ],
   "seo": {
-    "title": "アチェベ『崩れゆく絆』のあらすじと人物相関図｜父の笛と最後の一段落",
-    "description": "チヌア・アチェベ『崩れゆく絆』のあらすじと人物相関図。オコンクウォが恥じた父の笛、長男を動かす歌、結末で一生を縮める行政官をたどり、三部作の読む順も比べます。",
+    "title": "アチェベ『崩れゆく絆』のあらすじと人物相関図｜村の英雄とその息子",
+    "description": "19世紀末、今のナイジェリアで村の英雄になった父と、宣教師の歌に心を動かされる息子。アチェベ『崩れゆく絆』のあらすじと人物関係を、家族と村の両方から読み解きます。",
     "primaryKeyword": "崩れゆく絆",
-    "intro": "勝者の息遣いと父の笛を聞き分けると、植民地の行政官が見落とすものがわかる。",
+    "intro": "19世紀末、今のナイジェリアにあるイボの村。農民オコンクウォは、貧しい家の生まれながら、力比べと畑仕事で村の英雄になる。やがてキリスト教の宣教師が現れると、父には村を脅かすものに見える新しい教えが、息子には救いに思えてくる。",
     "checkedAt": "2026-12-16",
     "market": "JP / ja",
     "demandSource": "Google Ads 月間検索数、JP・日本語、2025-12〜2026-11",
@@ -1725,6 +1744,87 @@
         "suggestHits": 2,
         "role": "secondary",
         "reason": "作者を含む表記"
+      },
+      {
+        "keyword": "アチェベ 神の矢",
+        "normalized": "アチェベ 神 の 矢",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "祭りと収穫が遅れる因果"
+      },
+      {
+        "keyword": "神の矢 アチェベ",
+        "normalized": "神 の 矢 アチェベ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "和題と作家名の語順違い"
+      },
+      {
+        "keyword": "Arrow of God Achebe",
+        "normalized": "arrow of god achebe",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "英語題で祭司の作品を特定"
+      },
+      {
+        "keyword": "もう安らぎはえられない",
+        "normalized": "もう 安らぎ は え られ ない",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "光文社の著者紹介にある表記"
+      },
+      {
+        "keyword": "もう安らぎは得られない アチェベ",
+        "normalized": "もう 安らぎ は 得 られ ない アチェベ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "別の表記は出典と混同しないため主語にしない"
+      },
+      {
+        "keyword": "No Longer at Ease あらすじ",
+        "normalized": "no longer at ease あらすじ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "オビの物語の骨組みを案内"
+      },
+      {
+        "keyword": "アチェベ 三部作",
+        "normalized": "アチェベ 三 部 作",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "三作の関係を整理"
+      },
+      {
+        "keyword": "崩れゆく絆 三部作",
+        "normalized": "崩れ ゆく 絆 三 部 作",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "刊行順と歴史上の順の違い"
+      },
+      {
+        "keyword": "Things Fall Apart 解説",
+        "normalized": "things fall apart 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "英語題から日本語の解説へ"
       }
     ],
     "targets": [
@@ -1864,13 +1964,13 @@
         "anchor": "section-orders",
         "keyword": "崩れゆく絆 三部作",
         "intent": "孫の時代に跳ぶか、別の村へ移るか",
-        "evidence": "editorial_candidate"
+        "evidence": "demand_checked"
       },
       {
         "anchor": "section-harvest",
-        "keyword": "崩れゆく絆 神の矢",
+        "keyword": "アチェベ 神の矢",
         "intent": "『神の矢』　役人の数週間は、村の何を遅らせるか",
-        "evidence": "editorial_candidate"
+        "evidence": "demand_checked"
       },
       {
         "anchor": "section-isaac",
@@ -1880,9 +1980,9 @@
       },
       {
         "anchor": "section-trial",
-        "keyword": "崩れゆく絆 もう安らぎはえられない",
+        "keyword": "No Longer at Ease あらすじ",
         "intent": "祖父の本は行政官で閉じ、孫の本は裁判官から始まる",
-        "evidence": "editorial_candidate"
+        "evidence": "demand_checked"
       },
       {
         "anchor": "concept-okonkwo",
@@ -1934,27 +2034,27 @@
       },
       {
         "anchor": "concept-isaac",
-        "keyword": "崩れゆく絆 アイザック",
+        "keyword": "もう安らぎはえられない",
         "intent": "成長したンウォイェ",
-        "evidence": "editorial_candidate"
+        "evidence": "demand_checked"
       },
       {
         "anchor": "concept-obi",
-        "keyword": "崩れゆく絆 オビ",
+        "keyword": "もう安らぎはえられない",
         "intent": "オコンクウォの孫",
-        "evidence": "editorial_candidate"
+        "evidence": "demand_checked"
       },
       {
         "anchor": "concept-priest",
-        "keyword": "崩れゆく絆 エゼウル",
+        "keyword": "Arrow of God Achebe",
         "intent": "別の六つの村を結ぶ祭司",
-        "evidence": "editorial_candidate"
+        "evidence": "demand_checked"
       },
       {
         "anchor": "concept-festival",
-        "keyword": "崩れゆく絆 新しいヤムの祭り",
+        "keyword": "神の矢 アチェベ",
         "intent": "収穫と信仰が重なる日",
-        "evidence": "editorial_candidate"
+        "evidence": "demand_checked"
       },
       {
         "anchor": "theme-music",
@@ -1982,27 +2082,31 @@
       },
       {
         "anchor": "theme-wider",
-        "keyword": "崩れゆく絆 関連する二作へ",
+        "keyword": "アチェベ 三部作",
         "intent": "家系と時代の順を分けてから、同じ少年が父として何を語るかを読む。",
-        "evidence": "editorial_candidate"
+        "evidence": "demand_checked"
       }
     ],
     "serp": [
       {
         "url": "https://www.kotensinyaku.jp/books/book180/",
-        "note": "邦訳版と著者の確認"
+        "note": "版元の紹介は主人公と植民地支配を要約する。ここでは父の笛、長男の歌を一つの家に戻す。"
       },
       {
         "url": "https://www.kotensinyaku.jp/column/2014/06/006377/",
-        "note": "長男の民話を取り上げる注の作り方"
+        "note": "訳者の取材記事は注を作った経緯を説明する。ここでは注の鳥の話を、長男が父の期待と違うものを好んだ例として読む。"
       },
       {
         "url": "https://www.penguinrandomhouse.com/books/565351/things-fall-apart-by-chinua-achebe/teachers-guide/",
-        "note": "英語版の授業用設問と読解の観点"
+        "note": "英語の案内は設問を出す。本ガイドは人物図と短い回答から、忠告や追放を示す根拠にも戻れる。"
       },
       {
         "url": "https://www.penguinrandomhouse.com/series/TFI/the-african-trilogy/",
-        "note": "三作品の時代の並び"
+        "note": "版元が付けた三作の番号を、発表された年と対照して二通りの読む順を示す。"
+      },
+      {
+        "url": "https://www.cambridge.org/core/books/abs/chinua-achebe/religion-and-power-in-africa-arrow-of-god/403261F8A985C214DDC60156C5E50151",
+        "note": "研究書の要旨にある収穫までの時間を、別の村の改宗者が歌に救われる話と比較する。"
       }
     ],
     "angle": "取り組みの笛と父が教える曲を聞き、最後の行政官の短い記録で消えてしまうものを自分で確かめる。"

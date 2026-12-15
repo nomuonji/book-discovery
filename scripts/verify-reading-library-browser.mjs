@@ -48,6 +48,18 @@ try {
       await page.goto(base+"/library/");
     }
     assert.equal(await page.locator("[data-library-card]").count(),dossiers.size);
+    if(queryBook){
+      await page.locator("#library-query").fill(queryBook.title);
+      await page.locator('[data-library-card] a[href="/library/'+queryBook.slug+'/"]').first().waitFor();
+      assert((await page.locator("[data-library-card]").count())<dossiers.size);
+      await page.locator("#library-query").fill("存在しない書籍___000");
+      assert.equal(await page.locator("[data-library-card]").count(),0);
+      await page.locator("#library-query").fill("");
+      assert.equal(await page.locator("[data-library-card]").count(),dossiers.size);
+      await page.getByLabel("ジャンル",{exact:true}).selectOption("literature");
+      assert.equal(await page.locator("#ideas").count(),0);
+      await page.getByLabel("ジャンル",{exact:true}).selectOption("all");
+    }
     assert.equal(await page.locator("[data-library-card] [data-library-cover]").count(),dossiers.size);
     const links=await page.locator('main a[href^="/library/"]').evaluateAll(anchors=>[...new Set(anchors.map(a=>a.getAttribute("href")).filter(h=>/^\/library\/[a-z0-9-]+\/$/.test(h)))]);
     assert.deepEqual([...links].sort(),[...dossiers.keys()].map(slug=>"/library/"+slug+"/").sort(),"Library links must match all registered dossiers");
@@ -72,55 +84,34 @@ try {
       for(const target of seo.seo.targets)assert.equal(await page.locator("[id="+JSON.stringify(target.anchor)+"]").count(),1,"SEO target missing "+target.anchor);
       const sitemap=await (await page.request.get(base+"/sitemap.xml")).text();assert.equal(sitemap.includes("https://books.antonbase.com"+href),seo.status!=="draft");
       if(seo.workScope){const scope=page.locator(".library-scope");const detail=scope.locator("details.library-scope-details");assert.equal(await page.locator("main h1").textContent(),seo.title);assert((await scope.locator(":scope > p").textContent()).includes("原著の代替ではありません"));assert.equal(await detail.getAttribute("open"),null);assert.equal(await detail.locator("[data-reading-scope]").isVisible(),false);assert.equal(await detail.locator("[data-reading-scope]").textContent(),seo.scope);await detail.locator("summary").click();assert.equal(await detail.locator("[data-reading-scope]").isVisible(),true);await detail.locator("summary").click();assert.equal(await detail.getAttribute("open"),null);}
-      const spoiler=page.locator("details.library-spoiler");
       const quick=page.locator("#quick-overview");
-      const detailed=page.locator("details[data-reading-details]");
       const hasQuick=await quick.count()===1;
       const thesis=page.locator("[data-reading-thesis]");
       assert.equal(await thesis.count(),1);
-      assert.equal((await thesis.textContent()).includes(seo.thesis),true);
+      assert((await thesis.textContent()).includes(seo.thesis));
+      assert.equal(await thesis.isVisible(),true);
+      assert.equal(await page.locator("details.library-spoiler,details[data-reading-details]").count(),0);
+      assert.equal(await page.locator(".library-toc").isVisible(),true);
+      assert.equal(await page.locator("#arguments").isVisible(),true);
+      assert.equal(await page.locator("#sources").isVisible(),true);
+      assert.equal(await page.locator(".library-spoiler-notice").count(),seo.kind==="fiction"?1:0);
+      if(seo.kind==="fiction"&&seo.timeline.length){
+        assert.equal(await page.locator("#timeline").isVisible(),true);
+        assert(await page.locator("#timeline").evaluate(el=>Boolean(el.compareDocumentPosition(document.querySelector("#concepts"))&Node.DOCUMENT_POSITION_FOLLOWING)));
+        assert(await page.locator("#timeline").evaluate(el=>Boolean(el.compareDocumentPosition(document.querySelector("#reasoning"))&Node.DOCUMENT_POSITION_FOLLOWING)));
+      }
       if(hasQuick){
         const lead=page.locator(".library-hero [data-quick-lead]");
-        assert.equal(await lead.isVisible(),true);
-        assert((await lead.textContent()).trim().length>0);
-        assert.equal(await lead.evaluate(el=>Boolean(el.compareDocumentPosition(document.querySelector("#quick-overview"))&Node.DOCUMENT_POSITION_FOLLOWING)),true);
-        assert.equal(await page.locator(".library-hero h2, .library-hero [data-reading-thesis]").count(),0);
-        assert.equal(await detailed.getAttribute("open"),null);
-        assert.equal(await page.locator(".library-toc").isVisible(),false);
-        assert.equal(await page.locator("#sources").isVisible(),false);
-      }
-      if(seo.kind==="fiction"){
-        assert((await page.locator("main h1").textContent()).includes(seo.title));
-        assert.equal(await spoiler.getAttribute("open"),null);
-        // Neither the conclusion-bearing thesis nor the full overview may leak before opt-in.
-        assert.equal(await thesis.isVisible(),false);
-        assert.equal(await page.locator(".library-hero [data-reading-thesis]").count(),0);
-        assert.equal(await page.locator("#sources").isVisible(),false);
-        if(hasQuick){
-          assert.equal(await page.locator("[data-quick-lead]").textContent(),seo.seo.intro);
-          assert.equal(await spoiler.locator("#quick-overview").count(),1);
-          assert.equal(await quick.isVisible(),false);
-        }
-        await spoiler.locator(":scope > summary").click();
-        assert.equal(await spoiler.getAttribute("open"),"");
-        assert.equal(await thesis.isVisible(),!hasQuick);
-      }else{
-        assert.equal(await spoiler.count(),0);
-        assert.equal(await page.locator(".library-hero [data-reading-thesis]").count(),hasQuick?0:1);
-        assert.equal(await thesis.isVisible(),!hasQuick);
-      }
-      if(hasQuick){
-        assert.equal(await quick.isVisible(),true);
-        assert((await quick.locator("[data-quick-summary]").count())>=1);
+        assert(await lead.isVisible());assert((await lead.textContent()).trim().length>0);
+        assert(await quick.isVisible());assert((await quick.locator("[data-quick-summary]").count())>=1);
         const pointCount=await quick.locator("ol > li").count();
         assert((await quick.locator("h2").allTextContents()).includes("押さえるべき"+pointCount+"つのポイント"));
-        assert.equal(await thesis.isVisible(),false);
+        if(seo.kind==="fiction")assert.equal(await lead.textContent(),seo.seo.intro);
         await quick.locator('a[href="#start"]').click();
-        await thesis.waitFor({state:"visible"});
-        assert.equal(await detailed.getAttribute("open"),"");
         assert.equal(new URL(page.url()).hash,"#start");
         assert.equal(await page.locator("#start [data-reading-question]").textContent(),seo.question);
       }
+      assert(await page.locator("#quiz").evaluate(el=>Boolean(document.querySelector("#arguments").compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING)));
       await page.locator("#sources").waitFor();
       if(seo.kind==="fiction"){assert.equal(await page.locator("#timeline ol li").count(),seo.timeline.length);assert.equal(await page.locator("#timeline").isVisible(),true);if(seo.comparisons?.length)assert.equal(await page.locator("#comparisons .library-comparison").count(),seo.comparisons.length);if(seo.claimEvidence?.length)assert.equal(await page.locator("#claim-evidence .library-prose").count(),seo.claimEvidence.length);if(seo.relationGroups?.length)assert.equal(await page.locator(".library-hub-center").count(),seo.relationGroups.length);}
       if(seo.timelineSummary?.length){const summaries=page.locator("#timeline [data-summary-part]");assert.equal(await summaries.count(),seo.timelineSummary.length);for(const [i,s] of seo.timelineSummary.entries()){const node=summaries.nth(i);assert.equal(await node.getAttribute("data-summary-part"),s.part);assert((await node.textContent()).includes(s.text));for(const id of s.refs)assert.equal(await node.locator('a[href="#source-'+id+'"]').count(),1);}}
@@ -146,7 +137,7 @@ try {
         await page.goto(base+href+target);
         await page.reload(); // Test a fresh document, not an already-open spoiler.
         await page.locator(target).waitFor({state:"visible"});
-        if(seo.kind==="fiction")assert.equal(await page.locator("details.library-spoiler").getAttribute("open"),"");
+        
         assert.equal(await page.locator(target).locator("xpath=ancestor::details[@data-evidence-theme]").getAttribute("open"),"");
         assert.equal(await page.locator(".library-evidence-group[open]").count(),1);
         await page.locator(target+" a[href='#section-"+evidence.sectionId+"']").click();
@@ -155,16 +146,9 @@ try {
         await page.locator("#section-"+evidence.sectionId+" a[href='"+target+"']").click();
         assert.equal(new URL(page.url()).hash,target);
         await page.locator(target).waitFor({state:"visible"});
-        // No fragment: preserve the spoiler default, then explicitly choose an entry route.
         await page.goto(base+href);
         await page.reload();
-        if(seo.kind==="fiction")assert.equal(await page.locator("details.library-spoiler").getAttribute("open"),null);
-        if(hasQuick){
-          assert.equal(await detailed.getAttribute("open"),null);
-          if(seo.kind==="fiction")await spoiler.locator(":scope > summary").click();
-          await detailed.locator(":scope > summary").click();
-        }
-        await page.locator(".library-entry-nav a[href='#chapters']").click();
+        await page.locator('.library-toc a[href="#chapters"]').click();
         await page.locator("#chapters").waitFor({state:"visible"});
         if(seo.workScope){
           const summary=await page.locator("[data-work-coverage]").textContent();
@@ -224,19 +208,9 @@ try {
             }
           }
         }
-        const fold=page.locator("#relation-details");
-        const edges=fold.locator(".library-edge");
-        assert.equal(await fold.getAttribute("open"),null);
-        assert.equal(await edges.first().isVisible(),false);
-        const before=await page.evaluate(()=>document.documentElement.scrollHeight);
-        await fold.locator("summary").click();
+        const edges=page.locator("#relation-details .library-edge");
         assert.equal(await edges.count(),seo.relations.length);
         assert.equal(await edges.first().isVisible(),true);
-        const after=await page.evaluate(()=>document.documentElement.scrollHeight);
-        assert(after>before,"Collapsing relation list should reduce the default reading length");
-        console.log(JSON.stringify({slug,width,defaultHeight:before,expandedHeight:after,savedPixels:after-before}));
-        await fold.locator("summary").click();
-        assert.equal(await edges.first().isVisible(),false);
         await page.locator("#map").screenshot({path:"reading-library-check/"+slug+"-"+width+"-map.png"});
         if(seo.comparisons?.length)await page.locator("#comparisons").screenshot({path:"reading-library-check/"+slug+"-"+width+"-comparisons.png"});
       }

@@ -101,11 +101,13 @@ export default function HomePage() {
         </div>
       </section>
 
+      {readingLibrary.length>0&&<section className="reading-container library-home-section" aria-labelledby="home-library-title"><div className="reading-section-header reading-section-header-row"><div><span className="reading-section-index">02 / BOOK GUIDES</span><h2 id="home-library-title">書籍解説 — 本の大筋を知る</h2><p>あらすじ・要旨から、気になる論点や根拠まで。</p></div><Link href="/library/" className="reading-inline-link">全{readingLibrary.length}作品の書籍解説 ↗</Link></div><div className="library-shelf-grid">{[...readingLibrary].reverse().slice(0,4).map(book=><LibraryBookCard key={book.slug} book={book}/>)}</div></section>}
+
       {mainPath && pair.length === 2 && (
         <section className="reading-connection" aria-labelledby="reading-connection-title">
           <div className="reading-container reading-connection-inner">
             <div className="reading-connection-head">
-              <span className="reading-section-index">02 / BETWEEN BOOKS</span>
+              <span className="reading-section-index">03 / BETWEEN BOOKS</span>
               <h2 id="reading-connection-title">「異邦人」の<br /><em>次に読む本。</em></h2>
               <p>同じ作家の二冊でも、読む順番で見えてくるものは変わります。掲載中の読書パスから、一例を抜き出しました。</p>
               <Link href={"/paths/" + mainPath.slug + "/"} className="reading-inline-link">この先の読書パスを見る <span aria-hidden="true">→</span></Link>
@@ -127,7 +129,7 @@ export default function HomePage() {
       <section className="reading-routes reading-container" aria-labelledby="reading-routes-title">
         <div className="reading-section-header reading-section-header-row">
           <div>
-            <span className="reading-section-index">03 / READING ROUTES</span>
+            <span className="reading-section-index">04 / READING ROUTES</span>
             <h2 id="reading-routes-title">読む順番も、作品の一部。</h2>
             <p>一冊目が二冊目の読み方を変える。編集済みの読書パスから。</p>
           </div>
@@ -151,7 +153,7 @@ export default function HomePage() {
       <section className="reading-bookshelf reading-container" aria-labelledby="reading-bookshelf-title">
         <div className="reading-section-header reading-section-header-row">
           <div>
-            <span className="reading-section-index">04 / OPEN THE SHELF</span>
+            <span className="reading-section-index">05 / OPEN THE SHELF</span>
             <h2 id="reading-bookshelf-title">とりあえず、一冊ひらく。</h2>
             <p>入口になる六冊。気になる題名を選んで、次の作品へ進んでください。</p>
           </div>
@@ -160,7 +162,6 @@ export default function HomePage() {
         <div className="reading-bookshelf-grid"><BookGrid books={picks} /></div>
       </section>
 
-      {readingLibrary.length>0&&<section className="reading-container library-home-section" aria-labelledby="home-library-title"><div className="reading-section-header reading-section-header-row"><div><span className="reading-section-index">05 / READ DEEPER</span><h2 id="home-library-title">一冊の、奥へ。</h2><p>あらすじ・要旨から、気になる論点や根拠まで。</p></div><Link href="/library/" className="reading-inline-link">全{readingLibrary.length}作品の書籍解説 ↗</Link></div><div className="library-shelf-grid">{[...readingLibrary].reverse().slice(0,4).map(book=><LibraryBookCard key={book.slug} book={book}/>)}</div></section>}
       <section className="reading-catalog reading-container" aria-labelledby="reading-catalog-title">
         <div className="reading-catalog-heading">
           <span className="reading-section-index">06 / THE INDEX</span>

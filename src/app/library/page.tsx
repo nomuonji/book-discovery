@@ -1,12 +1,16 @@
 import Link from "next/link";
 import { buildMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
+import { collectionPageNode, breadcrumbListNode } from "@/lib/jsonld";
 import { readingLibrary } from "@/lib/reading-library";
 import "./library.css";
 
-export const metadata = buildMetadata({title:"書籍の要旨・あらすじ・読解ガイド｜書籍理解ライブラリ",description:"思想書の概念・論証、文学作品のあらすじ・人物相関・考察を出典とともに読む資料室。",path:"/library",robots:{index:readingLibrary.some(b=>b.status==="accepted"),follow:true}});
+const description = "思想書の主要概念と論証、文学作品のあらすじと人物相関、対立する解釈を出典に基づいて解説する読書資料室。各作品の調査範囲も明示し、原著を読むための手引きを提供します。";
+export const metadata = buildMetadata({title:"書籍の要旨・あらすじ・読解ガイド｜書籍理解ライブラリ",description,path:"/library",robots:{index:readingLibrary.some(b=>b.status==="accepted"),follow:true}});
 
 export default function LibraryPage() {
   return <div className="library-shell">
+    <JsonLd data={[collectionPageNode({name:"書籍理解ライブラリ",description,path:"/library",numberOfItems:readingLibrary.length}),breadcrumbListNode([{name:"ホーム",path:"/"},{name:"書籍理解ライブラリ",path:"/library"}])]} />
     <nav className="library-breadcrumb"><Link href="/">ホーム</Link> / 書籍理解ライブラリ</nav>
     <header className="library-hero"><span className="library-kicker">THE READING ROOM / 01</span><h1>書籍理解ライブラリ</h1><p className="library-kicker">本のなかに、もう一つの世界。</p><p>書籍紹介の先へ。中心となる問いから、概念のつながり、論理、批評までを読むための資料室です。</p></header>
     <section aria-labelledby="collection"><h2 id="collection">収録作品</h2><p className="library-note">調査中の資料は完成版と区別して表示します。</p>

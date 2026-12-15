@@ -225,7 +225,7 @@ try {
         const anchors=[...document.querySelectorAll('main a[href^="#"]')];
         return {width:document.documentElement.scrollWidth,viewport:innerWidth,broken:anchors.filter(a=>!document.getElementById(decodeURIComponent(a.hash.slice(1)))).map(a=>a.hash)};
       });
-      assert(result.width<=result.viewport+1,JSON.stringify(result));
+      assert(result.width<=result.viewport+1,JSON.stringify({slug,...result}));
       assert.deepEqual(result.broken,[]);
       if(seo.quiz.some(q=>q.level)){
         const levels=["foundation","compare","synthesis"];

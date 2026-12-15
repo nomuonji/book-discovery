@@ -2140,12 +2140,83 @@
           ]
         }
       ],
-      "limit": "確認済みの場面を結んだ編集上の仮説。全126章の構造分析は未完。",
+      "limit": "前後篇の主要場面を結んだ編集上の仮説。全章の重点箇所は接続済みだが、精読と独立査読は未完。",
       "refs": [
         "p1-early",
         "p2-book",
         "p2-fake",
         "p2-end"
+      ]
+    },
+    {
+      "id": "social-fiction",
+      "title": "幻想は誰が作るのか：個人から共同の演出へ",
+      "steps": [
+        {
+          "label": "自己の物語",
+          "text": "前篇の風車では主人公が現実を騎士道の物語に組み込む。",
+          "refs": [
+            "p1-early"
+          ]
+        },
+        {
+          "label": "他者の演出",
+          "text": "後篇ではサンチョがドルシネーアの姿を説明し、公爵夫妻も既刊本の知識を使って騎士道式の環境を作る。",
+          "refs": [
+            "p2-dulcinea",
+            "p2-ducal-entry"
+          ]
+        },
+        {
+          "label": "受け手の責任",
+          "text": "物語内の著者は、二人をからかう公爵夫妻の愚かさにも批判を向ける。",
+          "refs": [
+            "p2-return-critique"
+          ]
+        }
+      ],
+      "limit": "編集上の構造化。前篇にも周囲による演出があるため、前後篇の違いを絶対化しない。",
+      "refs": [
+        "p1-early",
+        "p2-dulcinea",
+        "p2-ducal-entry",
+        "p2-return-critique",
+        "p1-dorotea"
+      ]
+    },
+    {
+      "id": "power-freedom",
+      "title": "地位を得ることと自由に生きること",
+      "steps": [
+        {
+          "label": "期待",
+          "text": "島の統治という約束がサンチョの冒険参加の動機になる。",
+          "refs": [
+            "p2-book"
+          ]
+        },
+        {
+          "label": "実践",
+          "text": "裁判を行うが、食事の制限を受け、判断にも限界がある。",
+          "refs": [
+            "p2-actual-power",
+            "p2-judgments"
+          ]
+        },
+        {
+          "label": "退任",
+          "text": "地位を離れ、以前の暮らしと自由を取り戻そうとする。",
+          "refs": [
+            "p2-final-government"
+          ]
+        }
+      ],
+      "limit": "役職の否定を一般的な政治思想として断定しない。名目上の地位と生活上の裁量を対照する読解である。",
+      "refs": [
+        "p2-book",
+        "p2-actual-power",
+        "p2-judgments",
+        "p2-final-government"
       ]
     }
   ],
@@ -4145,8 +4216,8 @@
   ],
   "gaps": [
     "全126章・両篇序文の重点箇所を解説に接続済み。全章の精読、重要claim監査、作品全体の理解に必要な論点の独立検収は未完。部分確認を正式合格とは扱わない。",
-    "次は全巻横断の構造化、重複解説の整理、過去の根拠位置の監査、研究批評・歴史資料との照合、実画面とSEO競合調査。牛島訳本文未確認。",
-    "今回追加した後篇第三巻の8資料カードの指定位置は原語公開本文の抽出結果を直接閲覧した。以前の出典全件の再検証ではない。"
+    "全104論点を8テーマに再編し、全巻横断の読解経路を追加。次は根拠位置の監査、研究批評・歴史資料との照合、実画面とSEO競合調査。牛島訳本文未確認。",
+    "今回の横断解説は既存の原文確認記録に基づく編集上の統合。後篇30〜32章、51〜53章、70章の原語ページを再取得したが、全出典の独立再検証ではない。"
   ],
   "timeline": [
     {
@@ -6307,9 +6378,267 @@
         "keyword": "ドンキホーテ 帰郷 予兆 兎",
         "intent": "不吉な兆しは誰の解釈によって成立するか",
         "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-identity",
+        "keyword": "ドンキホーテ 自己像 メタフィクション",
+        "intent": "物語が人間の自己像を作る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-truth",
+        "keyword": "ドンキホーテ 現実 幻想 認識",
+        "intent": "認識・証拠・真実",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-literature",
+        "keyword": "ドンキホーテ 文学論 語り手",
+        "intent": "虚構の価値と読者",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-rescue",
+        "keyword": "ドンキホーテ 善意 救済 責任",
+        "intent": "善意・介入・責任",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-freedom",
+        "keyword": "ドンキホーテ 自由 身分 恋愛",
+        "intent": "自由・身分・他者の意思",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-companionship",
+        "keyword": "ドンキホーテ サンチョ 主従 友情",
+        "intent": "主従・労働・友情",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-government",
+        "keyword": "ドンキホーテ サンチョ 統治 政治思想",
+        "intent": "統治・裁判・権力の限界",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-performance",
+        "keyword": "ドンキホーテ 公爵夫妻 結末 意味",
+        "intent": "演技・嘲笑・敗北と結末",
+        "evidence": "editorial_candidate"
       }
     ],
     "serp": [],
     "angle": "前後篇を別々のあらすじにせず、読み手から読まれる主人公への変化を中心にする。競合直接調査は未完。"
-  }
+  },
+  "themeGroups": [
+    {
+      "id": "identity",
+      "title": "物語が人間の自己像を作る",
+      "summary": "騎士の自己形成から読まれる主人公、偽作への対抗まで。自分について語られる物語が行動を変える過程を追う。",
+      "sectionIds": [
+        "self-making",
+        "identity",
+        "book",
+        "fame",
+        "zaragoza",
+        "fake",
+        "city-recognition"
+      ],
+      "refs": [
+        "p1-self",
+        "p2-book",
+        "p2-fake",
+        "p2-free-road"
+      ]
+    },
+    {
+      "id": "truth",
+      "title": "認識・証拠・真実",
+      "summary": "風車から洞窟、予言、帰郷時の兆しまで。確信や証言と、それを裏付ける証拠を分ける。",
+      "sectionIds": [
+        "windmill",
+        "sheep",
+        "fulling",
+        "helmet",
+        "cage",
+        "audience-report",
+        "manufactured-consensus",
+        "unseen",
+        "cave-testimony",
+        "monkey-knowledge",
+        "flight-bargain",
+        "claudia-evidence",
+        "omens-interpretation"
+      ],
+      "refs": [
+        "p1-early",
+        "p2-cave",
+        "p2-flight",
+        "p2-return-critique"
+      ]
+    },
+    {
+      "id": "literature",
+      "title": "虚構の価値と読者",
+      "summary": "写本・翻訳・挿話・読者の楽しみを追う。物語が持つ価値と事実性、文学の権威や商業性を区別する。",
+      "sectionIds": [
+        "prologue",
+        "manuscript",
+        "book-burning",
+        "canon",
+        "reading-community",
+        "fiction-pleasure",
+        "sequel-preface",
+        "reader-corrections",
+        "stage-equality",
+        "poetry-autonomy",
+        "lorenzo-judgment",
+        "erudition-use",
+        "narrative-economy",
+        "oracle-print"
+      ],
+      "refs": [
+        "p1-narrator",
+        "p1-defense",
+        "p2-narrative",
+        "p2-barcelona"
+      ]
+    },
+    {
+      "id": "rescue",
+      "title": "善意・介入・責任",
+      "summary": "援助する側の理想と受ける側の必要を対照する。結果への責任、仲裁、救済による支配を考える。",
+      "sectionIds": [
+        "andres",
+        "galley",
+        "retaliation",
+        "funeral-harm",
+        "interruption",
+        "justice-mediation",
+        "puppet-liability",
+        "collective-insult",
+        "boat-rescue",
+        "rodriguez-patronage",
+        "petition-public",
+        "tosilos-agency"
+      ],
+      "refs": [
+        "p1-early",
+        "p1-audience",
+        "p2-puppet",
+        "p2-actual-power"
+      ]
+    },
+    {
+      "id": "freedom",
+      "title": "自由・身分・他者の意思",
+      "summary": "恋愛・結婚・家族・宗教的帰属をめぐり、人が自分の人生を決めることと他者の期待がどう衝突するかを追う。",
+      "sectionIds": [
+        "marcela",
+        "rumor",
+        "leandra",
+        "curiosity",
+        "dorotea-claim",
+        "captive-family",
+        "zoraida-freedom",
+        "clara-luis",
+        "virtue-rank",
+        "marriage-choice",
+        "dueña-prejudice",
+        "teresa-status",
+        "ricote-conflict",
+        "ana-agency"
+      ],
+      "refs": [
+        "p1-marcela",
+        "p1-captive",
+        "p2-ricote-return",
+        "p2-barcelona"
+      ]
+    },
+    {
+      "id": "companionship",
+      "title": "主従・労働・友情",
+      "summary": "島への期待、報酬と生活、相互の忠誠、恩義と自由を通して、利益だけでは説明できない二人の関係を理解する。",
+      "sectionIds": [
+        "island-contract",
+        "golden-age",
+        "arms-letters",
+        "sancho-entry",
+        "hospitality",
+        "household",
+        "wages",
+        "squire-affection",
+        "master-burden",
+        "wage-promise",
+        "gift-dependence",
+        "gratitude-burden",
+        "penance-pay"
+      ],
+      "refs": [
+        "p2-revision",
+        "p2-mirrors",
+        "p2-free-road",
+        "p2-return-critique"
+      ]
+    },
+    {
+      "id": "government",
+      "title": "統治・裁判・権力の限界",
+      "summary": "統治の助言から裁判、身体的な制約、退任まで。徳や経験知と誤った推論、実権の乏しさを対照する。",
+      "sectionIds": [
+        "government",
+        "public-affairs",
+        "virtue-office",
+        "equity-justice",
+        "proverb-learning",
+        "governor-evidence",
+        "judgment-limit",
+        "governor-hunger",
+        "limits-coercion",
+        "bridge-paradox",
+        "resign-freedom"
+      ],
+      "refs": [
+        "p2-counsel",
+        "p2-judgments",
+        "p2-actual-power",
+        "p2-final-government"
+      ]
+    },
+    {
+      "id": "performance",
+      "title": "演技・嘲笑・敗北と結末",
+      "summary": "周囲が騎士道の筋書きを作る過程と、演技の倫理、敗北後にも残る徳を読む。笑う側も作品の批判の対象になる。",
+      "sectionIds": [
+        "dulcinea",
+        "retreat",
+        "imitation",
+        "dorotea",
+        "inn-ritual",
+        "rescue-performance",
+        "stage-peace",
+        "carrasco-reversal",
+        "lion-valour",
+        "retreat-standards",
+        "ducal-stage",
+        "priest-complicity",
+        "duchess-feedback",
+        "coerced-consent",
+        "staged-distress",
+        "fidelity-performance",
+        "defeat-cure",
+        "word-after-defeat",
+        "ducal-judgment",
+        "ending"
+      ],
+      "refs": [
+        "p2-ducal-entry",
+        "p2-return-critique",
+        "p2-defeat",
+        "p2-end"
+      ]
+    }
+  ]
 }

@@ -11,6 +11,9 @@ on:
       - 'package.json'
       - 'package-lock.json'
       - 'scripts/verify-reading-library.mjs'
+      - 'scripts/finalize-reading-library.mjs'
+      - 'src/app/layout.tsx'
+      - 'src/components/MobileNav.tsx'
       - 'scripts/verify-reading-library-browser.mjs'
       - '.github/workflows/reading-library-check.yml'
 permissions:
@@ -35,7 +38,12 @@ jobs:
           npm audit --json > reading-library-check/npm-audit-all.json || true
           npm audit --omit=dev --json > reading-library-check/npm-audit-production.json || true
           node -e 'for(const f of ["npm-audit-all","npm-audit-production"]){const a=require("./reading-library-check/"+f+".json");if(a.error||!a.metadata)throw Error("Audit unavailable: "+f);console.log(f, JSON.stringify(a.metadata.vulnerabilities));for(const [name,v] of Object.entries(a.vulnerabilities||{})){if(["critical","high"].includes(v.severity))console.log(name,v.severity,JSON.stringify(v.via),JSON.stringify(v.fixAvailable));}}'
-      - run: npm run build
+      - name: Verify default production export (drafts excluded)
+        run: npm run build && npm run verify:seo && npm run verify:descriptions
+      - name: Build explicit editorial preview
+        env:
+          READING_LIBRARY_PREVIEW: '1'
+        run: npm run build
       - run: npm run verify:seo
       - run: npm run verify:descriptions
       - run: npm run seo:library > reading-library-check/seo-report.txt

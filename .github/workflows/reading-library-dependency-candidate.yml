@@ -1,7 +1,7 @@
 name: Reading library dependency candidate
 on:
-  push:
-    branches: [reading-library-dependency-audit]
+  pull_request:
+    branches: [reading-library-foundation]
     paths: ['.github/workflows/reading-library-dependency-candidate.yml']
 permissions:
   contents: read

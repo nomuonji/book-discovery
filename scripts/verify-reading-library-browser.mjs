@@ -40,6 +40,13 @@ try {
       await page.locator("main h1").waitFor();
       assert.equal(await page.locator('link[rel="canonical"]').getAttribute("href"),"https://books.antonbase.com"+href);
       const slug=href.split("/").filter(Boolean).at(-1);
+      const seo=JSON.parse(await readFile(resolve("src/data/reading-library",slug==="capek-rur"?"capek-rur.json":"karatani.json"),"utf8"));
+      assert((await page.title()).includes(seo.seo.title));
+      assert.equal(await page.locator('meta[name="description"]').getAttribute("content"),seo.seo.description);
+      const keywords=await page.locator('meta[name="keywords"]').getAttribute("content");assert(keywords.includes(seo.seo.primaryKeyword));
+      assert.equal((await page.locator('meta[name="robots"]').getAttribute("content")).includes("noindex"),seo.status!=="accepted");
+      for(const target of seo.seo.targets)assert.equal(await page.locator("[id="+JSON.stringify(target.anchor)+"]").count(),1,"SEO target missing "+target.anchor);
+      const sitemap=await (await page.request.get(base+"/sitemap.xml")).text();assert.equal(sitemap.includes("https://books.antonbase.com"+href),seo.status==="accepted");
       const spoiler=page.locator("details.library-spoiler");
       if(slug==="capek-rur"){
         assert.match(await page.locator("main h1").textContent(),/ロボット/);

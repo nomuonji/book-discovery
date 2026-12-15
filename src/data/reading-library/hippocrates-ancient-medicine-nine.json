@@ -1009,18 +1009,18 @@
     "primaryKeyword": "ヒポクラテス 古い医術について",
     "checkedAt": "2026-12-16",
     "market": "JP / ja",
-    "demandSource": "検索量・広告競合は未計測。候補とSERPは編集判断の参考で、需要実測ではない。",
+    "demandSource": "Google Ads 過去の指標（日本・日本語、2025年12月〜2026年11月の月平均、2026年12月16日取得）。",
     "suggestSource": "Googleサジェスト JP/ja（2026-12-16 JST）で六つのクエリにHTTP 200。suggestHitsは完全一致表記を観測したクエリ数。語順違いは別候補。",
-    "competitionNote": "monthlySearches・adsCompetitionIndexの0は未計測の入力値。自然検索難易度や需要ゼロを示さない。",
+    "competitionNote": "明細が返らない語は需要ゼロとは判定しない。広告競合指数は自然検索の上位表示難度ではない。近似語の件数は合算しない。",
     "keywords": [
       {
         "keyword": "ヒポクラテス 古い医術について",
-        "normalized": "ヒポクラテス 古い医術 について",
+        "normalized": "ヒポクラテス 古い 医術 について",
         "role": "primary",
         "reason": "著者と表題で選集を特定。候補完全一致を観測。",
         "suggestHits": 1,
-        "monthlySearches": 0,
-        "adsCompetitionIndex": 0
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 6
       },
       {
         "keyword": "古い医術について ヒポクラテス",
@@ -1075,6 +1075,24 @@
         "suggestHits": 1,
         "monthlySearches": 0,
         "adsCompetitionIndex": 0
+      },
+      {
+        "keyword": "古い医術について",
+        "normalized": "古い 医術 について",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "小川訳選集の表題作を探す読者に、本文の位置を案内する。"
+      },
+      {
+        "keyword": "ヒポクラテス 四体液説",
+        "normalized": "ヒポクラテス 四 体液 説",
+        "monthlySearches": 50,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "同じ選集に入る仮説批判と四体液論を混同せず比較する。"
       }
     ],
     "targets": [
@@ -1082,7 +1100,7 @@
         "anchor": "reasoning",
         "keyword": "ヒポクラテス 古い医術について",
         "intent": "本の問いと論証の要点",
-        "evidence": "editorial_candidate"
+        "evidence": "demand_checked"
       },
       {
         "anchor": "concepts",
@@ -1130,7 +1148,7 @@
         "anchor": "comparisons",
         "keyword": "ヒポクラテス 四体液説",
         "intent": "四体液と仮説批判、神聖病と誓いの差",
-        "evidence": "editorial_candidate"
+        "evidence": "demand_checked"
       },
       {
         "anchor": "claim-evidence",
@@ -1164,9 +1182,9 @@
       },
       {
         "anchor": "section-four-humors",
-        "keyword": "人間の自然性について 四体液説",
+        "keyword": "ヒポクラテス 四体液説",
         "intent": "四体液理論と観察事実の違い",
-        "evidence": "editorial_candidate"
+        "evidence": "demand_checked"
       },
       {
         "anchor": "section-first-record",
@@ -1226,7 +1244,7 @@
         "anchor": "concept-four-model",
         "keyword": "ヒポクラテス 四体液説",
         "intent": "古代の仮説をどう見るか",
-        "evidence": "editorial_candidate"
+        "evidence": "demand_checked"
       },
       {
         "anchor": "concept-record-time",

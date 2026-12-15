@@ -1,0 +1,1955 @@
+{
+  "slug": "walser-poetenleben",
+  "title": "詩人の生",
+  "author": "ローベルト・ヴァルザー",
+  "isbn": "9784862658432",
+  "edition": "鳥影社（新本史斉訳・2021年）",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "新本史斉訳の書誌と収録作品を確認。以下の読解は、1918年と記された初版を底本とするドイツ語校訂版KWA I.9の全25編を対象とし、本文のページはその公開PDFに対応する。別々の短編をまたぐ比較を含む。日本語訳の文面と訳者解説は未照合。",
+  "question": "七年以上も持ち主を支えたボタン。電力会社では八日ほどで職を失う詩人。ふたりの働き方はどこが違うのか。",
+  "thesis": "詩人が自由に歩く姿だけを追うと、この本の半分しか見えない。もう半分にいるのは、安い上着に貯金を縫い込み、働き口を替え、暖房のない部屋で指がこわばる人だ。最後の一編は、歩くことと机に縛られることの両方が詩の土台になったと書く。",
+  "thesisRefs": [
+    "walk",
+    "room",
+    "titletext"
+  ],
+  "sources": [
+    {
+      "id": "japanese",
+      "title": "『詩人の生』新本史斉訳",
+      "publisher": "鳥影社",
+      "url": "https://www.choeisha.com/pub/books/58432.html",
+      "type": "日本語版書誌と出版社紹介",
+      "checked": "2026-12-16",
+      "evidenceClass": "書誌",
+      "accessNote": "ISBN・訳者・刊行日。本文全体を公開するページではない。"
+    },
+    {
+      "id": "jp-toc",
+      "title": "『詩人の生』書誌・目次",
+      "publisher": "楽天ブックス",
+      "url": "https://books.rakuten.co.jp/rb/16542225/",
+      "type": "流通書誌",
+      "checked": "2026-12-16",
+      "evidenceClass": "目次補助",
+      "accessNote": "日本語の25編の題を照合するための流通書誌。解釈の根拠には用いない。"
+    },
+    {
+      "id": "edition",
+      "title": "Poetenleben, Kritische Robert Walser-Ausgabe I.9, ed. Matthias Sprünglin",
+      "publisher": "Kritische Robert Walser-Ausgabe / Schwabe",
+      "url": "https://kwae.kritische-walser-ausgabe.ch/content/KWA-I-9.pdf",
+      "type": "公開ドイツ語校訂版・本文",
+      "checked": "2026-12-16",
+      "evidenceClass": "一次資料",
+      "accessNote": "全25編の本文 pp. 9–127、各編の一覧 p. 221。紙面とPDFのページ番号は対応する。公開閲覧版は CC BY-NC-ND 4.0。本ガイドは本文や画像を転載しない。"
+    },
+    {
+      "id": "walk",
+      "title": "Poetenleben KWA I.9｜Wanderung から Würzburg へ",
+      "publisher": "Kritische Robert Walser-Ausgabe / Schwabe",
+      "url": "https://kwae.kritische-walser-ausgabe.ch/content/KWA-I-9.pdf#page=9",
+      "type": "ドイツ語本文 pp. 9–50",
+      "checked": "2026-12-16",
+      "evidenceClass": "一次資料",
+      "accessNote": "本文1〜8編。薄着、取り調べ、画家の手紙、童話の宮廷、叔母、ヴュルツブルクを読む。"
+    },
+    {
+      "id": "encounter",
+      "title": "Poetenleben KWA I.9｜Die Indianerin から Marie へ",
+      "publisher": "Kritische Robert Walser-Ausgabe / Schwabe",
+      "url": "https://kwae.kritische-walser-ausgabe.ch/content/KWA-I-9.pdf#page=51",
+      "type": "ドイツ語本文 pp. 51–82",
+      "checked": "2026-12-16",
+      "evidenceClass": "一次資料",
+      "accessNote": "本文9〜14編。夜の出会い、手紙、牧師館、マリーの語りと別れ。"
+    },
+    {
+      "id": "work",
+      "title": "Poetenleben KWA I.9｜Aus Tobolds Leben から Frau Wilke へ",
+      "publisher": "Kritische Robert Walser-Ausgabe / Schwabe",
+      "url": "https://kwae.kritische-walser-ausgabe.ch/content/KWA-I-9.pdf#page=83",
+      "type": "ドイツ語本文 pp. 83–102",
+      "checked": "2026-12-16",
+      "evidenceClass": "一次資料",
+      "accessNote": "本文15〜19編。奉公、劇場の記憶、書けていない小説、才能、家主の死。"
+    },
+    {
+      "id": "room",
+      "title": "Poetenleben KWA I.9｜Das Zimmerstück と二つの演説",
+      "publisher": "Kritische Robert Walser-Ausgabe / Schwabe",
+      "url": "https://kwae.kritische-walser-ausgabe.ch/content/KWA-I-9.pdf#page=103",
+      "type": "ドイツ語本文 pp. 103–108",
+      "checked": "2026-12-16",
+      "evidenceClass": "一次資料",
+      "accessNote": "本文20〜22編。釘と傘、ストーブ、ボタン。本文には版面の行数表示がある。"
+    },
+    {
+      "id": "labor",
+      "title": "Poetenleben KWA I.9｜Der Arbeiter・Hölderlin",
+      "publisher": "Kritische Robert Walser-Ausgabe / Schwabe",
+      "url": "https://kwae.kritische-walser-ausgabe.ch/content/KWA-I-9.pdf#page=109",
+      "type": "ドイツ語本文 pp. 109–118",
+      "checked": "2026-12-16",
+      "evidenceClass": "一次資料",
+      "accessNote": "本文23〜24編。校訂注は『労働者』の組み合わせと底本についても記す。物語中の戦争や詩人の病を史実と同一視しない。"
+    },
+    {
+      "id": "titletext",
+      "title": "Poetenleben KWA I.9｜表題作 Poetenleben",
+      "publisher": "Kritische Robert Walser-Ausgabe / Schwabe",
+      "url": "https://kwae.kritische-walser-ausgabe.ch/content/KWA-I-9.pdf#page=119",
+      "type": "ドイツ語本文 pp. 119–127",
+      "checked": "2026-12-16",
+      "evidenceClass": "一次資料",
+      "accessNote": "本文25編目。調査者とされる語り手、筆記用具、推薦状、歩行と勤めの列挙、調査が続かない結びを確認。"
+    },
+    {
+      "id": "history",
+      "title": "Poetenleben KWA I.9｜Editorisches Nachwort",
+      "publisher": "Kritische Robert Walser-Ausgabe / Schwabe",
+      "url": "https://kwae.kritische-walser-ausgabe.ch/content/KWA-I-9.pdf#page=129",
+      "type": "校訂版の編纂・刊行資料",
+      "checked": "2026-12-16",
+      "evidenceClass": "研究解説",
+      "accessNote": "「3.3 Die Entstehung von Poetenleben」以降で書簡、配列の変更、実際の配本と奥付年を照合。本文の叙述とは別資料。"
+    },
+    {
+      "id": "german",
+      "title": "Werke. Berner Ausgabe, Band 15: Poetenleben",
+      "publisher": "Suhrkamp",
+      "url": "https://www.suhrkamp.de/buch/robert-walser-werke-berner-ausgabe-t-9783518429969",
+      "type": "ドイツ語版書誌・目次",
+      "checked": "2026-12-16",
+      "evidenceClass": "書誌",
+      "accessNote": "25の散文の並びと巻末の編集付録を区別して掲載。"
+    },
+    {
+      "id": "access",
+      "title": "Open Access: Kritische Robert Walser-Ausgabe",
+      "publisher": "Kritische Robert Walser-Ausgabe",
+      "url": "https://kritische-walser-ausgabe.ch/open-access/",
+      "type": "公開方針",
+      "checked": "2026-12-16",
+      "evidenceClass": "刊行元案内",
+      "accessNote": "校訂電子版と資料への正規アクセスを案内。公開閲覧権と再掲載の許諾は別。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sewn",
+      "heading": "貯金を縫い込んで、歩き出す",
+      "stance": "『徒歩旅行』pp. 9–11",
+      "body": "安い服と小さすぎる荷物。歩き出す語り手が持つ貯金は、ベストのポケットに縫い付けた銀行の支払指図書になっている。すぐに草原や畑や道路まで、自分といっしょに歩き出すように見える。それでも出発のためには、貯めたお金が体から離れないように針を通す必要があった。最後は土砂降り。情緒豊かな旅だったかにはいくつも答えがあるが、ずぶ濡れになったことだけは争えない。",
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "id": "clothes",
+      "heading": "自分では身軽、巡査には不審",
+      "stance": "『街道での小さな体験』pp. 12–14・『叔母さん』pp. 24–29",
+      "body": "薄着は、歩く本人には荷物を軽くする工夫だ。冬の道で同じ格好を見た巡査には、調べる理由になる。本人は、汽車に乗れないからでなく乗らなかったのだ、と説明する。役人は本人の自然愛ではなく、書類と照会のあとで通す。『叔母さん』では、善意で服を替えようとする親族に、へんてこな服を自分で選んだところが大事なのだと言い返す。服を着る自由と、その服で通してもらえる自由が別物になる。",
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "id": "painter",
+      "heading": "見るときの速さで、絵は描けない",
+      "stance": "『ある画家からある詩人への手紙』pp. 15–17",
+      "body": "留守の詩人を訪ねた画家は、部屋の壁と話したという冗談から手紙を始める。風景の色は朝、昼、晩で変わり、その前で感じたことは急いでもそろって逃げる。筆と絵具を持って帰って仕上げるころには、見えた風景はもうない。画家は見ることと残すことの速度差を、詩人にも分かるはずの苦労として書く。長い手紙が欲しいという末尾は、相手にもじっくり書く仕事を返すようでおかしい。",
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "id": "court",
+      "heading": "王子の口づけで、役所と台所も起きる",
+      "stance": "『いばら姫』pp. 21–23・『芸術家たち』pp. 30–37",
+      "body": "姫が目を覚ますだけならよく知った話だ。ここでは大臣、召使い、料理人、馬車の御者まで目覚め、詩や音楽と手仕事が一緒に宮廷の生活を取り戻す。『芸術家たち』の君主も宮廷に芸術を呼び込むが、安心して暮らせるようになった一行は制作を怠ったり、別のことに夢中になったりする。支えがあるから芸術が育つ童話のあとに、支えがあっても芸術家は思いどおりに働かない芝居が来る。",
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "id": "town",
+      "heading": "ヴュルツブルクの街で、身軽さをどう持ち込むか",
+      "stance": "『ヴュルツブルク』pp. 38–50・『ヴィトマン』pp. 18–20",
+      "body": "上等な店の入り口で拒まれそうになった旅人が、自分を押し寄せる大敵に見立てて入っていく。中では、きちんと着飾った客を前に、くたびれた徒歩旅行者の格好で給仕を受ける。うまくやれた話で終わらず、自分には仕事と行き先が要ると思い直し、ベルリンへは汽車に乗る。若いときの『ヴィトマン』でも、服装の奇妙さを見られながら詩を載せてくれた人に会う。店に入るのに成功することと、そこで生きていけることは、同じではない。",
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "id": "distance",
+      "heading": "親しくしたつもりで、誰との距離を測っていたか",
+      "stance": "『手紙』pp. 57–58・『牧師館』pp. 62–63・『インディアンの女』pp. 51–53",
+      "body": "自然が人を親切にしてくれるような気がした道で、返事を開く。相手は、好意のしるしを出した覚えはなく、もう手紙を送らないでほしいと告げる。景色の親しみと、相手の意思は関係がなかった。『牧師館』では語り手自身が、散歩で気分がよいせいで他人もよい気分だと想像してしまう、と口にする。湖の夜の相手を題名の異国の呼び名で見る掌編と合わせ、相手を知ったことと、相手の物語を一方で作ったことを区別する。",
+      "refs": [
+        "encounter"
+      ]
+    },
+    {
+      "id": "open-door",
+      "heading": "居心地のいい部屋から、なぜ出ていくのか",
+      "stance": "『遍歴職人』pp. 54–56・『夏の生』pp. 59–61・『マリー』pp. 64–82",
+      "body": "『遍歴職人』の若者は、母のように世話をしてくれる人の申し出を断って歩き出す。それを男の務めだと自分に言い聞かせている。『夏の生』では逆に、陽気にぶらつき、人生の規則は本だけから決めないと言う。同じ旅でも、前者は厳しい規則に自分を従わせ、後者は規則をゆるめている。『マリー』で森に現れた彼女は自分の育ちを語るが、その後いなくなってしまう。森を何日探しても姿はない。語り手も荷物をまとめ、仕事を探しに出る。",
+      "refs": [
+        "encounter"
+      ]
+    },
+    {
+      "id": "servant",
+      "heading": "奉公人が動かず、客の前で立っている時間",
+      "stance": "『トーボルトの人生から』pp. 83–89・『ホフマン物語』の思い出 pp. 90–91",
+      "body": "食事中の客の椅子の後ろで、トーボルトは彫像のように動かない。次の瞬間にはすばやく給仕する。求められるのは、常に静かであることより、いつ静止をやめるかを分かっていることだ。別編では田舎から出て劇場に入り、音楽と舞台を見た一晩に何千もの時間が流れ込むように感じる。いつ動けるかを他人が決める時間と、一晩を自分で大きく感じる時間とが並んでいる。",
+      "refs": [
+        "work"
+      ]
+    },
+    {
+      "id": "novel",
+      "heading": "小説はどこまでできた？ 自分で質問を増やしてしまう",
+      "stance": "『新作長編小説』pp. 92–94・『天才』pp. 95–96",
+      "body": "立派な知り合いが会うたびに新作を尋ね、版元まで声を落として進み具合を聞く。だが書き手も、書けていない小説がいまにも出ると先に広めてしまった。最後まで読んで残るのは、無理解な世間に追われた天才というより、約束が本文の代わりになってしまった書き手。次の『天才』には、才能があると知ったせいで、窓の外を見ながら何もしない人物がいる。どちらも、自分を作家と呼ばせたことから始まる窮地だ。",
+      "refs": [
+        "work"
+      ]
+    },
+    {
+      "id": "wilke",
+      "heading": "持ち主のいない傘を、すぐに片づけられるか",
+      "stance": "『ヴィルケ夫人』pp. 97–102・『部屋小品』pp. 103–104",
+      "body": "部屋を貸していた女性が亡くなり、寝台の上に、もう持ち出されない帽子や傘が残る。語り手は、家主がいなくなった部屋に立ちながら、自分まで生からこぼれたように感じる。次の編は、傘を掛けている一本の釘を見る。前の部屋の傘には不在の人の姿が残っていたが、こちらは人が出てこなくても、二つの古い物が支え合うだけで、ふたりの人間に見える。傘が何の象徴かと問う前に、傘を使う人がいるかどうかを確かめたい。",
+      "refs": [
+        "work",
+        "room"
+      ]
+    },
+    {
+      "id": "nail",
+      "heading": "釘が傘を支えている間に、書く手のほうが止まる",
+      "stance": "『部屋小品』pp. 103–104",
+      "body": "広い世界を見なくても書ける。作家はそう示すつもりでベッドの下に探検に行くが、何もない。顔を上げると、かろうじて壁にとどまる釘が、古い傘を引き受けている。この情景を二人の貧しい人が身を寄せているように書いて、手が止まる。部屋を暖める金がなく、指がこわばったからだ。題材が見つかることと、体を温めて書き続けられることを、別の問題にする最後の数行。",
+      "refs": [
+        "room"
+      ]
+    },
+    {
+      "id": "address",
+      "heading": "動かないストーブは責められ、目立たないボタンは褒められる",
+      "stance": "『ストーブへの演説』『ボタンへの演説』pp. 105–108",
+      "body": "ひとりで部屋をうろつく語り手は、動かずに自分を笑っているように見えるストーブを責める。安全な所から欠点のないふりをすることが不満なのだ。次の編では、くしゃみで裂いたボタン穴を縫ううち、長年気にも留めなかったボタンに礼を言う。どちらも自分から動かず返事もしない。でも、一方は傷つくことを避けるだけ、他方は目立たず仕事をしてきたと感じられる。物の性格より、相手の働きを見る人の都合がよく見える。",
+      "refs": [
+        "room"
+      ]
+    },
+    {
+      "id": "workers",
+      "heading": "名前を呼ばれない働き手が、隊列に入る",
+      "stance": "『労働者』pp. 109–114",
+      "body": "質素な服で目立たず過ごし、一冊の本を何週間も楽しむ人に、語り手はあえて労働者という名が合うのかと問う。途中には、弱みにつけ込まない国や、誰も働き過ぎない社会の挿話が入る。そこから急に戦争が始まり、男は皆といっしょに出ていく。終わりで彼が帰ったかは語られない。戦争を称えるような語り口を、前段の静かな喜びや相互に傷つけない暮らしと一緒に読むと、どちらがこの男の生き方だったのかが簡単には決まらない。",
+      "refs": [
+        "labor"
+      ]
+    },
+    {
+      "id": "holderlin",
+      "heading": "働く部屋に入ると、詩人は偉大でいられるか",
+      "stance": "『ヘルダーリン』pp. 115–118",
+      "body": "生活のために家庭教師になることを、語り手は自由を売ることにたとえ、整った家を牢と呼ぶ。ところが後半で彼に言葉をかける女性は、その大きな夢がかえって生を奪うのではないかと問う。勢いのある語り手の形容だけで読むと、社会が偉大な詩人を壊す一方向の話になる。女性のことばまで聞くと、偉大であることを諦めるのも一つの偉大さか、と別の問いが残る。これは歴史上の病の原因を判定する話ではない。",
+      "refs": [
+        "labor"
+      ]
+    },
+    {
+      "id": "report",
+      "heading": "七年のボタンと八日の詩人",
+      "stance": "『ボタンへの演説』p. 107・表題作 pp. 119–127",
+      "body": "七年以上だったと思う、と持ち主が数えるボタンの奉公。八日ほどだったらしい、と調査する語り手が書く詩人の電力会社勤め。どちらの数字も語る人の推測だ。前者の貢献は長く気づかれず、後者は詩を書くことや付き合う人々の階層が噂になっただけで、会社に置けないと言われる。語り手は詩人の痩せた食事まで似合いだと決めてしまう。詩人のあるべき姿は、いちばんよく本人を知る人が決めているとは限らない。",
+      "refs": [
+        "room",
+        "titletext"
+      ]
+    },
+    {
+      "id": "desk",
+      "heading": "最後に列挙されるのは、詩そのものではない",
+      "stance": "表題作 pp. 122–127・『徒歩旅行』p. 9",
+      "body": "上役の似顔絵を吸取紙に描いたことを職場は褒めながら、彼に出ていってもらう。旅すれば靴に穴があき、直す職人がいる。勤めれば机に貼りつき、給料や推薦状がいる。表題作の最後は、この両方を詩のできる場所として列挙する。いま語った男のその後は分からない、という結びまで含めて、冒頭の徒歩旅行に戻れる。靴の底と机の天板を順番に思い浮かべると、なぜ「詩人の生」が詩の成功談ではないかが見える。",
+      "refs": [
+        "titletext",
+        "walk"
+      ]
+    },
+    {
+      "id": "making",
+      "heading": "一つの物語だと言う作者を、どこまで信用するか",
+      "stance": "鳥影社の紹介・校訂版の編集後記 pp. 137–147・本文目次 p. 221",
+      "body": "作者は版元に、一つのロマンチックな物語として読めるよう選んだと伝えた。実際に手を入れ、旧作を並べ直してはいる。けれど一人称の旅人、三人称の労働者、調査報告風の語り手は同じ話者ではない。大きな筋を探すかわりに、服、傘、靴、机が別の話へ移るたびにどう使われるかを追う。奥付に1918年とある初版が1917年11月に配られたことも、校訂版ではこの本の出来上がり方の一部として記録されている。",
+      "refs": [
+        "japanese",
+        "history",
+        "edition"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "roads",
+      "title": "まず、歩く足を見る",
+      "summary": "ベストに貯金を縫い込み、薄着で道へ出る。何が身軽さを助け、どこで止められるか。",
+      "sectionIds": [
+        "sewn",
+        "clothes",
+        "town"
+      ],
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "id": "eyes",
+      "title": "見えたと思ったところで、一度止まる",
+      "summary": "風景が変わる速さ、知らない相手に見た物語、飼いならされることへの反発。目の前とは別のものを見ていないか。",
+      "sectionIds": [
+        "painter",
+        "distance",
+        "open-door",
+        "wilke"
+      ],
+      "refs": [
+        "walk",
+        "encounter",
+        "work",
+        "room"
+      ]
+    },
+    {
+      "id": "hands",
+      "title": "身じろぎできない手や足にも仕事がある",
+      "summary": "給仕、部屋、錆びた釘、ストーブ、七年働いたボタン。動かないのは、何もしないことか。",
+      "sectionIds": [
+        "servant",
+        "nail",
+        "address",
+        "report"
+      ],
+      "refs": [
+        "work",
+        "room",
+        "titletext"
+      ]
+    },
+    {
+      "id": "books",
+      "title": "詩人という肩書に、誰が何を期待するか",
+      "summary": "書けない小説と才能を取り立てる人、宮廷、出征する労働者、詩人像を作る調査者。一人の成功談にはならない。",
+      "sectionIds": [
+        "court",
+        "novel",
+        "workers",
+        "holderlin",
+        "desk",
+        "making"
+      ],
+      "refs": [
+        "walk",
+        "work",
+        "labor",
+        "titletext",
+        "history"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "walker",
+      "name": "徒歩旅行者",
+      "label": "地面といっしょに動き出す",
+      "explanation": "旅の身軽さには服と貯金の仕込みがある。町や身分によって同じ格好の見え方が変わる。",
+      "example": "巻頭 p. 9では、ベストに縫い込んだお金を持って出発する。",
+      "refs": [
+        "walk"
+      ],
+      "sectionIds": [
+        "sewn",
+        "clothes",
+        "town"
+      ]
+    },
+    {
+      "id": "coat",
+      "name": "服と靴",
+      "label": "誰の目から見るかで働きが変わる",
+      "explanation": "服は歩きやすくするが、冬の薄着は取り調べの理由になる。靴は修繕する人がいなければ歩く自由を支えきれない。",
+      "example": "『叔母さん』、叔母が服を替えたいのに、選んだ本人は今の格好を手離さない。",
+      "refs": [
+        "walk",
+        "titletext"
+      ],
+      "sectionIds": [
+        "clothes",
+        "desk"
+      ]
+    },
+    {
+      "id": "artist",
+      "name": "画家・詩人",
+      "label": "自然を見る速さと手を動かす速さ",
+      "explanation": "見えるものの一瞬の変化を、絵の具や文章がすぐにつかまえられるとは限らない。",
+      "example": "画家の手紙 p. 17は、用具の遅さを知ってほしいという頼みでもある。",
+      "refs": [
+        "walk",
+        "work"
+      ],
+      "sectionIds": [
+        "painter",
+        "court",
+        "novel"
+      ]
+    },
+    {
+      "id": "desk",
+      "name": "机",
+      "label": "定職と書くことが同居する",
+      "explanation": "表題作の詩人は机を捨てて詩人になったわけではない。仕事で手にした吸取紙も、絵を書き始める機会になる。",
+      "example": "pp. 121–123の似顔絵と退職。作品の土台には机仕事も数えられる。",
+      "refs": [
+        "titletext"
+      ],
+      "sectionIds": [
+        "desk",
+        "report"
+      ]
+    },
+    {
+      "id": "nail",
+      "name": "釘と傘",
+      "label": "弱いものが、もう一つの弱いものを支える",
+      "explanation": "釘は壁にかろうじてとどまっている。そこに古い傘が掛かる。錆びた二つの物に、人間どうしの支えが見える。",
+      "example": "『部屋小品』pp. 103–104。書き手の手も暖房なしでは止まる。",
+      "refs": [
+        "room",
+        "work"
+      ],
+      "sectionIds": [
+        "nail",
+        "wilke"
+      ]
+    },
+    {
+      "id": "stove",
+      "name": "ストーブ",
+      "label": "動かないことを守りに使う相手",
+      "explanation": "揺るがない頑丈さを、語り手は強さだと認めない。何も試さないから欠点を見られないだけだと責める。",
+      "example": "p. 106。非難の最後は、失敗したことがない者を手放しで評価しない。",
+      "refs": [
+        "room"
+      ],
+      "sectionIds": [
+        "address",
+        "nail"
+      ]
+    },
+    {
+      "id": "button",
+      "name": "シャツのボタン",
+      "label": "目立たずに働き続ける相手",
+      "explanation": "持ち主は壊れた穴を縫うとき、ようやくボタンの働きに気づく。七年以上かという数字は本人の思い出にすぎない。",
+      "example": "p. 107。袖や布ではなくボタン穴の繕いから演説が始まる。",
+      "refs": [
+        "room",
+        "titletext"
+      ],
+      "sectionIds": [
+        "address",
+        "report"
+      ]
+    },
+    {
+      "id": "servant",
+      "name": "奉公人トーボルト",
+      "label": "誰の都合で静止し、動くのか",
+      "explanation": "同じ場で客が食べ、使用人は彫像のように立つ。次に速く動くところまでが仕事だ。",
+      "example": "p. 83の食堂。p. 85では別の時間に、借りた本をひとりで読む楽しみがある。",
+      "refs": [
+        "work"
+      ],
+      "sectionIds": [
+        "servant"
+      ]
+    },
+    {
+      "id": "talent",
+      "name": "才能",
+      "label": "褒められたことが仕事の代わりになる",
+      "explanation": "才能を持つ人を支えることと、その人が現に仕事をすることの間には距離がある。",
+      "example": "『天才』pp. 95–96。窓辺の人物が、自分に支援する義務を負う人はいないと思い直す。",
+      "refs": [
+        "work",
+        "walk"
+      ],
+      "sectionIds": [
+        "novel",
+        "court"
+      ]
+    },
+    {
+      "id": "worker",
+      "name": "労働者",
+      "label": "職業名だけでは読み切れない人",
+      "explanation": "普段の仕事以外にも本を読む時間、目立たずにいたい気持ち、自然からもらう楽しみがある。",
+      "example": "p. 109で語り手は、なぜ労働者と呼ぶのかを自分で問い返す。",
+      "refs": [
+        "labor"
+      ],
+      "sectionIds": [
+        "workers",
+        "holderlin"
+      ]
+    },
+    {
+      "id": "investigator",
+      "name": "表題作の調べ手",
+      "label": "調査報告の口調で勝手に推定する",
+      "explanation": "複数形の語り手は、分かったという顔で詩人の職業や痩せ方まで気にする。情報の出所がしばしば噂や想像だ。",
+      "example": "pp. 124–125の食事についての断言と、招待されたかは証明できないという告白。",
+      "refs": [
+        "titletext",
+        "history"
+      ],
+      "sectionIds": [
+        "report",
+        "desk",
+        "making"
+      ]
+    },
+    {
+      "id": "marie",
+      "name": "マリー",
+      "label": "語り手だけに語られない人",
+      "explanation": "出会った女性は、後で自分がどこで育ち、どう働いたかを語る。去った事情を語り手は説明できない。",
+      "example": "p. 78の自己紹介とpp. 81–82の不在。出会った側の想像だけで読み終えない。",
+      "refs": [
+        "encounter"
+      ],
+      "sectionIds": [
+        "open-door",
+        "distance"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "coat",
+      "to": "walker",
+      "label": "薄着で歩けるが、その格好で巡査が止める",
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "from": "walker",
+      "to": "artist",
+      "label": "風景を眺める足が、残す仕事へ向かう",
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "from": "walker",
+      "to": "desk",
+      "label": "道を歩く時間、机にとどまる時間が交互に来る",
+      "refs": [
+        "titletext"
+      ]
+    },
+    {
+      "from": "walker",
+      "to": "marie",
+      "label": "森を歩いて会い、いなくなった人を探す",
+      "refs": [
+        "encounter"
+      ]
+    },
+    {
+      "from": "button",
+      "to": "coat",
+      "label": "着る人のそばで長く働く",
+      "refs": [
+        "room",
+        "walk"
+      ]
+    },
+    {
+      "from": "stove",
+      "to": "button",
+      "label": "動かない二つの物に、非難と感謝を向ける",
+      "refs": [
+        "room"
+      ]
+    },
+    {
+      "from": "button",
+      "to": "investigator",
+      "label": "七年ほどの奉公と八日ほどの勤務を、別々の声が数える",
+      "refs": [
+        "room",
+        "titletext"
+      ]
+    },
+    {
+      "from": "nail",
+      "to": "stove",
+      "label": "釘から題材を得るが、暖房代がなく手が止まる",
+      "refs": [
+        "room"
+      ]
+    },
+    {
+      "from": "artist",
+      "to": "desk",
+      "label": "吸取紙に似顔絵、外では小説を出す約束",
+      "refs": [
+        "work",
+        "titletext"
+      ]
+    },
+    {
+      "from": "investigator",
+      "to": "desk",
+      "label": "若い詩人を、事務仕事をする人としても描く",
+      "refs": [
+        "titletext"
+      ]
+    },
+    {
+      "from": "worker",
+      "to": "servant",
+      "label": "職の名前に収まらず、ひとりで読む時間を持つ",
+      "refs": [
+        "work",
+        "labor"
+      ]
+    },
+    {
+      "from": "desk",
+      "to": "talent",
+      "label": "書かずに期待される才能を、現に手を動かすことに戻す",
+      "refs": [
+        "work",
+        "titletext"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "on-foot",
+      "title": "歩けるのは、何を持っているからか",
+      "center": "walker",
+      "members": [
+        "coat",
+        "artist",
+        "desk",
+        "marie"
+      ],
+      "note": "景色の自由は、服、お金、道に立つ他人、歩いたあとに戻る場所と一緒に考える。"
+    },
+    {
+      "id": "held",
+      "title": "動かない物と、動けなくなる人",
+      "center": "stove",
+      "members": [
+        "button",
+        "nail"
+      ],
+      "note": "ストーブ、ボタン、釘は隣り合う三編。動かなさが怠慢、誠実さ、支えと別々の意味を持つ。"
+    },
+    {
+      "id": "on-paper",
+      "title": "机に座るのは、詩人の反対か",
+      "center": "desk",
+      "members": [
+        "walker",
+        "artist",
+        "investigator",
+        "talent"
+      ],
+      "note": "机を離れた人だけが詩人なら、なぜ表題作は机仕事をわざわざ最後に列挙するのか。"
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1編",
+      "title": "徒歩旅行（Wanderung）",
+      "sectionIds": [
+        "sewn",
+        "desk"
+      ],
+      "note": "pp. 9–11。貯金を縫い込んだ服から、風景も道も歩くように見えるところへ。雨で着地する。",
+      "state": "partial",
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "part": "第2編",
+      "title": "街道での小さな体験（Kleines Landstraßenerlebnis）",
+      "sectionIds": [
+        "clothes"
+      ],
+      "note": "pp. 12–14。軽装の楽しさが巡査には不審に映る。自分の服を自分で説明し直す。",
+      "state": "partial",
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "part": "第3編",
+      "title": "ある画家からある詩人への手紙（Brief eines Malers an einen Dichter）",
+      "sectionIds": [
+        "painter"
+      ],
+      "note": "pp. 15–17。友人の留守をふざけて責めたあと、風景の速さと筆の遅さについて書く。",
+      "state": "partial",
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "part": "第4編",
+      "title": "ヴィトマン（Widmann）",
+      "sectionIds": [
+        "town",
+        "clothes"
+      ],
+      "note": "pp. 18–20。若い旅人が場違いな服のまま、自分の初期の詩を掲載したヴィトマンを訪ねる。",
+      "state": "partial",
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "part": "第5編",
+      "title": "いばら姫（Dornröschen）",
+      "sectionIds": [
+        "court"
+      ],
+      "note": "pp. 21–23。百年の眠りが明け、姫だけではなく芸術も仕事も再開される。",
+      "state": "partial",
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "part": "第6編",
+      "title": "叔母さん（Die Tante）",
+      "sectionIds": [
+        "clothes"
+      ],
+      "note": "pp. 24–29。善意で身なりを整えようとする叔母に、自分の着たい服があると話す。",
+      "state": "partial",
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "part": "第7編",
+      "title": "芸術家たち（Die Künstler）",
+      "sectionIds": [
+        "court",
+        "novel"
+      ],
+      "note": "pp. 30–37。失われた芝居の再話。君主の保護のもとで芸術家を自由にしてみる。",
+      "state": "partial",
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "part": "第8編",
+      "title": "ヴュルツブルク（Würzburg）",
+      "sectionIds": [
+        "town"
+      ],
+      "note": "pp. 38–50。風変わりな旅装で立派な店に入り、やがて街を離れ働き口を求める。",
+      "state": "partial",
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "part": "第9編",
+      "title": "インディアンの女（Die Indianerin）",
+      "sectionIds": [
+        "distance"
+      ],
+      "note": "pp. 51–53。湖畔の出会いで語り手は異国の冒険を想像するが、翌晩には雨で出かけない。題名は日本語版の収録名。",
+      "state": "partial",
+      "refs": [
+        "encounter"
+      ]
+    },
+    {
+      "part": "第10編",
+      "title": "遍歴職人（Der Wanderbursche）",
+      "sectionIds": [
+        "open-door"
+      ],
+      "note": "pp. 54–56。手厚く世話をされる働き手が、息子になって残ることを断る。",
+      "state": "partial",
+      "refs": [
+        "encounter"
+      ]
+    },
+    {
+      "part": "第11編",
+      "title": "手紙（Der Brief）",
+      "sectionIds": [
+        "distance"
+      ],
+      "note": "pp. 57–58。森で開いた手紙には、明確な拒絶が書かれている。景色の親しさは残る。",
+      "state": "partial",
+      "refs": [
+        "encounter"
+      ]
+    },
+    {
+      "part": "第12編",
+      "title": "夏の生（Sommerleben）",
+      "sectionIds": [
+        "open-door"
+      ],
+      "note": "pp. 59–61。街を気ままに歩き、書物の規則がいつも生活に先立つわけではないと考える。",
+      "state": "partial",
+      "refs": [
+        "encounter"
+      ]
+    },
+    {
+      "part": "第13編",
+      "title": "牧師館（Das Pfarrhaus）",
+      "sectionIds": [
+        "distance"
+      ],
+      "note": "pp. 62–63。面識のない女性を訪ね、牧師夫婦の前で、歩くと他人も自分と同じ気分だと想像すると話す。",
+      "state": "partial",
+      "refs": [
+        "encounter"
+      ]
+    },
+    {
+      "part": "第14編",
+      "title": "マリー（Marie）",
+      "sectionIds": [
+        "open-door",
+        "distance"
+      ],
+      "note": "pp. 64–82。森で会った女性に、育った場所と働いた暮らしを聞く。やがて彼女がいなくなり、何日探しても見つからない。",
+      "state": "partial",
+      "refs": [
+        "encounter"
+      ]
+    },
+    {
+      "part": "第15編",
+      "title": "トーボルトの人生から（Aus Tobolds Leben）",
+      "sectionIds": [
+        "servant"
+      ],
+      "note": "pp. 83–89。城で給仕をする。彫像のように止まる時間と、すばやく動く時間を使い分ける。",
+      "state": "partial",
+      "refs": [
+        "work"
+      ]
+    },
+    {
+      "part": "第16編",
+      "title": "『ホフマン物語』の思い出（Erinnerung an „Hoffmanns Erzählungen“）",
+      "sectionIds": [
+        "servant"
+      ],
+      "note": "pp. 90–91。静かな田園からしばらく離れ、舞台と歌に心を動かされる一晩を過ごす。",
+      "state": "partial",
+      "refs": [
+        "work"
+      ]
+    },
+    {
+      "part": "第17編",
+      "title": "新作長編小説（Der neue Roman）",
+      "sectionIds": [
+        "novel"
+      ],
+      "note": "pp. 92–94。小説の進み具合を聞く人が増える。書くより先に自分が出ると約束したためだ。",
+      "state": "partial",
+      "refs": [
+        "work"
+      ]
+    },
+    {
+      "part": "第18編",
+      "title": "天才（Das Talent）",
+      "sectionIds": [
+        "novel"
+      ],
+      "note": "pp. 95–96。自分が才能の持ち主だと知った人物は、その自覚だけで一日を費やす。",
+      "state": "partial",
+      "refs": [
+        "work"
+      ]
+    },
+    {
+      "part": "第19編",
+      "title": "ヴィルケ夫人（Frau Wilke）",
+      "sectionIds": [
+        "wilke"
+      ],
+      "note": "pp. 97–102。家賃の安い部屋の家主が亡くなり、残った服や傘の前で立ち尽くす。",
+      "state": "partial",
+      "refs": [
+        "work"
+      ]
+    },
+    {
+      "part": "第20編",
+      "title": "部屋小品（Das Zimmerstück）",
+      "sectionIds": [
+        "nail",
+        "wilke"
+      ],
+      "note": "pp. 103–104。題材を探す作家に、釘と傘が見つかる。書き始めると、寒さで手がこわばる。",
+      "state": "partial",
+      "refs": [
+        "room"
+      ]
+    },
+    {
+      "part": "第21編",
+      "title": "ストーブへの演説（Rede an einen Ofen）",
+      "sectionIds": [
+        "address"
+      ],
+      "note": "pp. 105–106。頑丈で動かない物が、試みて失敗する者を見下すように見える。",
+      "state": "partial",
+      "refs": [
+        "room"
+      ]
+    },
+    {
+      "part": "第22編",
+      "title": "ボタンへの演説（Rede an einen Knopf）",
+      "sectionIds": [
+        "address",
+        "report"
+      ],
+      "note": "pp. 107–108。ボタン穴を繕い、何年も目立たず務めてきたボタンに礼を言う。",
+      "state": "partial",
+      "refs": [
+        "room"
+      ]
+    },
+    {
+      "part": "第23編",
+      "title": "労働者（Der Arbeiter）",
+      "sectionIds": [
+        "workers"
+      ],
+      "note": "pp. 109–114。本と自然が好きな働き手。時間に余裕のある社会の挿話のあと、戦争に出ていく。",
+      "state": "partial",
+      "refs": [
+        "labor"
+      ]
+    },
+    {
+      "part": "第24編",
+      "title": "ヘルダーリン（Hölderlin）",
+      "sectionIds": [
+        "holderlin"
+      ],
+      "note": "pp. 115–118。家庭教師の身に自由はあるか。そこに、夢に縛られる本人への問いも差し込む。",
+      "state": "partial",
+      "refs": [
+        "labor"
+      ]
+    },
+    {
+      "part": "第25編",
+      "title": "詩人の生（Poetenleben）",
+      "sectionIds": [
+        "desk",
+        "report",
+        "making"
+      ],
+      "note": "pp. 119–127。詩人を調べる声を借りて、事務仕事、散歩、靴の修繕、食事、何度もの離職を並べる。",
+      "state": "partial",
+      "refs": [
+        "titletext"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "全25編の並び",
+      "question": "詩人の生涯を一人の時間順に読んでよいか。",
+      "state": "全25編の題・順番・独文ページを照合。各編の短い案内と主題をまたぐ比較を収録。",
+      "refs": [
+        "japanese",
+        "jp-toc",
+        "edition",
+        "german"
+      ]
+    },
+    {
+      "label": "繰り返される生活の物",
+      "question": "服・傘・ボタン・机が、別の場面で何を変えるか。",
+      "state": "初版校訂本文の主要箇所を、編名とページに戻れる形で選読。",
+      "refs": [
+        "walk",
+        "encounter",
+        "work",
+        "room",
+        "labor",
+        "titletext"
+      ]
+    },
+    {
+      "label": "著者の配列と語り手",
+      "question": "書簡の「ロマンチックな物語」と、短編を読む体験の違いは何か。",
+      "state": "編集後記と出版社紹介を参照。語り手を作者の伝記と切り分ける。",
+      "refs": [
+        "history",
+        "edition",
+        "japanese"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "walk",
+      "when": "巻頭｜第1〜8編",
+      "event": "徒歩旅行者が身軽に歩く一方、服装は役所や店の視線を引く。",
+      "meaning": "旅で出会った人との距離は、本人がどれだけ軽やかに歩けるかだけでは決まらない。",
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "id": "talk",
+      "when": "中盤｜第9〜16編",
+      "event": "湖と森、知らない相手との出会い、城での仕事、一晩の劇場が続く。",
+      "meaning": "相手を見たときに自分が想像した生と、相手が現に送っている生がずれる。",
+      "refs": [
+        "encounter",
+        "work"
+      ]
+    },
+    {
+      "id": "thing",
+      "when": "終盤｜第17〜24編",
+      "event": "新作の約束のあとに、部屋、傘、ストーブ、ボタン、働き手の姿が続く。",
+      "meaning": "詩人という評判より、書く手が冷えずに動くことや、物が持ちこたえることが前に出る。",
+      "refs": [
+        "work",
+        "room",
+        "labor"
+      ]
+    },
+    {
+      "id": "office",
+      "when": "巻末｜第25編",
+      "event": "調査する声が、不思議な詩人の勤務先と離職、歩き回った道を列挙する。",
+      "meaning": "職場に縛られることも歩くことも、詩ができる土台として挙げられる。時系列は個々の短編の間ではつながらない。",
+      "refs": [
+        "titletext"
+      ]
+    }
+  ],
+  "gaps": [
+    "調査範囲はKWA I.9所収の初版校訂本文。各編に参照箇所はあるが、全行の校勘や新聞初出と単行本での異同の全数調査はしていない。",
+    "新本史斉訳は出版社書誌と目次で特定し、因果関係や比喩は独文から読んだ。訳文の語の選択・訳者解説・紙面は検証対象外。",
+    "自伝的要素があるとしても、本文中で噂される勤務先、服装、私生活を作者の史実に読み替えない。表題作の独自の語り手と、それ以前の各編の話者を同一とみなさない。",
+    "校訂版の紙面・日本語訳・図版は転載せず、リンクとページ番号で参照した。"
+  ],
+  "arguments": [
+    {
+      "id": "stitches",
+      "title": "縫い始める二人から読む",
+      "steps": [
+        {
+          "label": "歩く前のひと針",
+          "text": "巻頭。ベストのポケットに貯金の銀行指図書を縫い込み、体が軽くなったように歩き出す。",
+          "refs": [
+            "walk"
+          ]
+        },
+        {
+          "label": "歩いている人を見る",
+          "text": "薄い服で冬の道を歩く人を、巡査は出歩きの理由から調べる。叔母は服を替えようとする。",
+          "refs": [
+            "walk"
+          ]
+        },
+        {
+          "label": "帰ってからのひと針",
+          "text": "ボタン穴が裂けて縫う人は、ふだん見えなかった七年以上の働きを思い出す。",
+          "refs": [
+            "room"
+          ]
+        },
+        {
+          "label": "靴も減る",
+          "text": "最後で詩人は、普通の着替えよりも靴を繕う職人に世話になる。歩く自由に靴底がある。",
+          "refs": [
+            "titletext"
+          ]
+        }
+      ],
+      "limit": "材料、服、修繕に注目した読解。別々の話の縫い手や歩く人物を同一人物とはみなさない。",
+      "refs": [
+        "walk",
+        "room",
+        "titletext"
+      ]
+    },
+    {
+      "id": "slow",
+      "title": "ものが見えた瞬間に、書けるとは限らない",
+      "steps": [
+        {
+          "label": "見えたものが先に動く",
+          "text": "画家は、色や光が変わる速さに筆と絵具が追いつかないと手紙に書く。",
+          "refs": [
+            "walk"
+          ]
+        },
+        {
+          "label": "題材を待つ",
+          "text": "新作を約束した人は周りから聞かれるたびに答えに困る。先に進んだのは新作の評判だけだ。",
+          "refs": [
+            "work"
+          ]
+        },
+        {
+          "label": "手が止まる",
+          "text": "題材をつかんだ『部屋小品』の作家でも、暖房代がなく文字を継ぎ足せない。",
+          "refs": [
+            "room"
+          ]
+        }
+      ],
+      "limit": "いずれも書くことの条件を探るが、各登場人物の仕事の成否が同じ理由で決まるとは言わない。",
+      "refs": [
+        "walk",
+        "work",
+        "room"
+      ]
+    },
+    {
+      "id": "whose-title",
+      "title": "詩人の称号を、紙の三箇所で確かめる",
+      "steps": [
+        {
+          "label": "写し用の紙",
+          "text": "事務の吸取紙に書いた絵が、職場ではなく芸術の世界に行けばよいと言われる。",
+          "refs": [
+            "titletext"
+          ]
+        },
+        {
+          "label": "推薦状",
+          "text": "役に立つ、才能もあると褒められる文章の中に、いなくなってほしいという願いが入り込む。",
+          "refs": [
+            "titletext"
+          ]
+        },
+        {
+          "label": "最後の報告",
+          "text": "事務と風景、束縛と自由を並べて詩が育つ理由とし、その後のことは知らないと言って終わる。",
+          "refs": [
+            "titletext"
+          ]
+        }
+      ],
+      "limit": "表題作内の語り手の調査を対象とする。作者本人が受け取った推薦状としては扱わない。",
+      "refs": [
+        "titletext"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "stove-button",
+      "title": "動かないのに、一方は非難、一方は感謝",
+      "context": "ストーブとボタンの演説を並べる。",
+      "sides": [
+        {
+          "label": "ストーブ",
+          "support": "傷つく場に出ず、弱みを見せないだけなのにと叱られる。手を出せば失敗する人の側から冷たさを感じる。",
+          "limit": "物に本心はない。ストーブが実際に語り手を笑っている事実は書かれない。",
+          "refs": [
+            "room"
+          ]
+        },
+        {
+          "label": "ボタン",
+          "support": "持ち主から気にかけられず、長く付き従ってきたことを褒められる。穴の修理が初めて労働を見せる。",
+          "limit": "感謝は同時に、役に立つ存在なら控えめであり続けるべきだという理想にも読める。",
+          "refs": [
+            "room"
+          ]
+        }
+      ],
+      "synthesis": "同じ動かなさを、何もしないように見える場合と、持ち場を守る場合に分けるのは、物の声ではなく語り手の眼差しだ。",
+      "sectionIds": [
+        "address",
+        "report"
+      ],
+      "refs": [
+        "room"
+      ]
+    },
+    {
+      "id": "stairs-road",
+      "title": "自由に動けるとは、ただ外へ出ることか",
+      "context": "『徒歩旅行』の道と、『トーボルトの人生から』の食堂。",
+      "sides": [
+        {
+          "label": "旅の身体",
+          "support": "疲れても、笑われても、自分で速度や方向を決める。風景まで一緒に歩くようになる。",
+          "limit": "出発には支度と貯金があり、格好によって人に止められる別編がある。",
+          "refs": [
+            "walk"
+          ]
+        },
+        {
+          "label": "給仕の身体",
+          "support": "客の食事のあいだは動かず、必要とされたら即座に動く。技術そのものは使用人の判断に属する。",
+          "limit": "仕事中にいつ動いていいかは客が決めるが、ひとりの読書まで奪われているわけではない。",
+          "refs": [
+            "work"
+          ]
+        }
+      ],
+      "synthesis": "自由か服従かを人につけるラベルにせず、どの行動を誰がいつ決められるかを比べる。",
+      "sectionIds": [
+        "sewn",
+        "clothes",
+        "servant"
+      ],
+      "refs": [
+        "walk",
+        "work"
+      ]
+    },
+    {
+      "id": "desk-door",
+      "title": "詩人は社会から追われたのか、あえて出ていったのか",
+      "context": "『新作長編小説』と表題作を比較する。",
+      "sides": [
+        {
+          "label": "書くと約束した自分から逃げる",
+          "support": "新作を尋ねる人たちを避けて、最後は書き手のほうが旅立つ。",
+          "limit": "本人だけに責任があるわけではない。質問にも好意はあるが、毎日繰り返せば圧迫になる。",
+          "refs": [
+            "work"
+          ]
+        },
+        {
+          "label": "好意的な推薦状で厄介払いされる",
+          "support": "表題作では上役が仕事ぶりと絵の才能を持ち上げ、事務所から離れるよう促す。",
+          "limit": "手紙の出所は語り手の申し立て。本人の都合で離れたと書きながら、出ていくよう頼んだとも書く。",
+          "refs": [
+            "titletext"
+          ]
+        }
+      ],
+      "synthesis": "自分から出たことと、別の人に出るよう促されたことが同じ文面に収まる。本の外から作者の実話を当てはめる前に、言葉のすれ違いを読む。",
+      "sectionIds": [
+        "novel",
+        "desk",
+        "report"
+      ],
+      "refs": [
+        "work",
+        "titletext"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "pocket",
+      "level": "foundation",
+      "q": "巻頭、旅人のベストのポケットに縫い付けてあるのは？",
+      "a": "貯めたお金を持っていくための銀行指図書。小さな荷物で出られる自由にも事前の準備がある。",
+      "sectionIds": [
+        "sewn"
+      ],
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "id": "nails",
+      "level": "foundation",
+      "q": "『部屋小品』で、釘に掛かるものは何か。作家が筆を止める理由は？",
+      "a": "古びた傘。何を書くかは見つかったが、暖房代がなく、書く手が寒さでこわばった。",
+      "sectionIds": [
+        "nail"
+      ],
+      "refs": [
+        "room"
+      ]
+    },
+    {
+      "id": "owner",
+      "level": "foundation",
+      "q": "ボタンに礼を言うきっかけは、ボタンの破損か？",
+      "a": "くしゃみで裂けたボタン穴を縫うこと。壊れたのは穴の方で、ボタンを見直すことになる。",
+      "sectionIds": [
+        "address"
+      ],
+      "refs": [
+        "room"
+      ]
+    },
+    {
+      "id": "leisure",
+      "level": "compare",
+      "q": "巡査が旅人を止める場面と、叔母が服を替えたがる場面では誰が身なりを評価する？",
+      "a": "巡査は怪しい旅行者かどうかを見て、叔母は親切心から見栄えを整えようとする。どちらも、着る本人と見る側の基準がずれる。",
+      "sectionIds": [
+        "clothes",
+        "town"
+      ],
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "id": "thermal",
+      "level": "compare",
+      "q": "『部屋小品』の寒さと、ストーブの動かなさは、同じ種類の問題か？",
+      "a": "前者には暖房代の不足が明記される。後者はストーブの無関心を人の道徳に見立てた演説で、暖房費は主題になっていない。",
+      "sectionIds": [
+        "nail",
+        "address"
+      ],
+      "refs": [
+        "room"
+      ]
+    },
+    {
+      "id": "guess",
+      "level": "compare",
+      "q": "七年以上と八日ほど。どちらの数字は記録で確定している？",
+      "a": "どちらも物語の中では推測。ボタンの持ち主は記憶から、電力会社勤務は複数形の調べ手が断りつきで言う。",
+      "sectionIds": [
+        "report",
+        "address"
+      ],
+      "refs": [
+        "room",
+        "titletext"
+      ]
+    },
+    {
+      "id": "unpromised",
+      "level": "synthesis",
+      "q": "「詩人は社会を離れるから詩を書ける」という読みを、本文一箇所で反論すると？",
+      "a": "表題作p. 127。自由に歩くことだけでなく、事務机で書くことや束縛も、詩が育つ足場に数えられる。",
+      "sectionIds": [
+        "desk",
+        "sewn"
+      ],
+      "refs": [
+        "titletext",
+        "walk"
+      ]
+    },
+    {
+      "id": "painted",
+      "level": "synthesis",
+      "q": "ある旅の風景をよく見た人は、すぐ描けるはず。画家はどう答えるか？",
+      "a": "朝と夕方で色が変わる。筆はその速さで動かず、見た感動を形にするには別の時間と手仕事が要ると答える。",
+      "sectionIds": [
+        "painter",
+        "nail"
+      ],
+      "refs": [
+        "walk",
+        "room"
+      ]
+    },
+    {
+      "id": "last-word",
+      "level": "synthesis",
+      "q": "表題作の調査者を信頼できる伝記作者だと見ると、どの結びが引っかかる？",
+      "a": "これだけ仕事や食事を説明したのに、その詩人が最終的にどうなったかは分からないと認めるところ。本人がどう生きたかを確定する話とは違う。",
+      "sectionIds": [
+        "report",
+        "desk",
+        "making"
+      ],
+      "refs": [
+        "titletext",
+        "history"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "read-sewn",
+      "claim": "旅立ちの明るい気分を、安い服・貯金・雨が挟み込む。",
+      "sectionId": "sewn",
+      "locator": "p. 9行3–19（服と銀行指図書、景色の動き）、p. 11行14–17（終わりの雨）。",
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "id": "read-clothes",
+      "claim": "軽装が物見遊山の自由と、他者の監視に異なる効果を持つ。",
+      "sectionId": "clothes",
+      "locator": "pp. 12–13（巡査に止められる理由と、歩いている理由）、p. 28行4–24（叔母に服の意味を語る）。",
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "id": "read-painter",
+      "claim": "画家が相手にわかってほしいのは、見ることと制作に必要な時間の差。",
+      "sectionId": "painter",
+      "locator": "p. 16末尾の屋内で仕上げる話から、p. 17行5–29の光、用具、友人への頼みまで。",
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "id": "read-court",
+      "claim": "宮廷の再生に芸術も仕事も含める童話と、宮廷の保護で芸術家の勤勉が落ちる芝居がある。",
+      "sectionId": "court",
+      "locator": "pp. 22–23（目覚めた役割と芸術）、pp. 30–31（保護と自由の条件）、p. 33冒頭（制作への熱が引く）。",
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "id": "read-town",
+      "claim": "風変わりな徒歩旅行者は、町で歓迎も拒絶も経験する。",
+      "sectionId": "town",
+      "locator": "pp. 18–20（ヴィトマンを訪ねる服装と対面）、pp. 40–42（店主と周囲の視線）、pp. 49–50（仕事への願いと汽車）。",
+      "refs": [
+        "walk"
+      ]
+    },
+    {
+      "id": "read-distance",
+      "claim": "景色を好意的に読むことは、人に近づく許可にならない。",
+      "sectionId": "distance",
+      "locator": "pp. 57–58（森、受け取った手紙、拒絶）、p. 63行4–13（牧師館で語る散歩中の思い込み）、p. 53（次の夜の雨）。",
+      "refs": [
+        "encounter"
+      ]
+    },
+    {
+      "id": "read-open-door",
+      "claim": "マリーは自らの育ちを語り、その失踪は語り手が説明できない。",
+      "sectionId": "open-door",
+      "locator": "pp. 55–56（遍歴職人が残ることを断る）、pp. 60–61（自分の規則）、p. 78末尾〜p. 79マリーの身の上、pp. 81–82の不在。",
+      "refs": [
+        "encounter"
+      ]
+    },
+    {
+      "id": "read-servant",
+      "claim": "給仕で止まる時間と、芸術を楽しむ時間が別の作品で描かれる。",
+      "sectionId": "servant",
+      "locator": "p. 83末段落の給仕姿勢、p. 85のひとりの読書、p. 91末尾の一晩についての比喩。",
+      "refs": [
+        "work"
+      ]
+    },
+    {
+      "id": "read-novel",
+      "claim": "新作の催促に苦しむ書き手も、約束を先行させた責任を自認する。",
+      "sectionId": "novel",
+      "locator": "pp. 92–93（知人と版元の問い、予約を匂わせた自分への嘆き）、p. 94（離れる結末）、pp. 95–96（才能と支援）。",
+      "refs": [
+        "work"
+      ]
+    },
+    {
+      "id": "read-wilke",
+      "claim": "亡くなった家主を思い出す物は、使われなくなったことで意識に上る。",
+      "sectionId": "wilke",
+      "locator": "pp. 101–102（寝台と床に残る衣服、傘、靴）、p. 104行8–23（人を連想させる傘と釘）。",
+      "refs": [
+        "work",
+        "room"
+      ]
+    },
+    {
+      "id": "read-nail",
+      "claim": "題材を見つけたのに、手を止めさせる別の理由がある。",
+      "sectionId": "nail",
+      "locator": "p. 103行3–25（探検と発見）、p. 104行11–30（弱いものどうしの比喩と寒さ）。",
+      "refs": [
+        "room"
+      ]
+    },
+    {
+      "id": "read-address",
+      "claim": "ストーブとボタンで、同じ動かなさを別の態度とみなす。",
+      "sectionId": "address",
+      "locator": "pp. 105–106（非難の呼びかけ）、p. 107行3–28（穴を直す、長い働きを数える）、p. 108行1–22（賞賛）。",
+      "refs": [
+        "room"
+      ]
+    },
+    {
+      "id": "read-workers",
+      "claim": "労働者の普段の時間と挿話のあと、戦争での生死は不明のまま終わる。",
+      "sectionId": "workers",
+      "locator": "p. 109行3–24（習慣と職業名への問い）、pp. 112–114（挿話と転換）、p. 114行18–20の推量。",
+      "refs": [
+        "labor"
+      ]
+    },
+    {
+      "id": "read-holderlin",
+      "claim": "詩人を閉じ込めるものとして、住み込みの職と、自身の大きな夢の両方が示される。",
+      "sectionId": "holderlin",
+      "locator": "pp. 115–116（職と自由）、pp. 117–118の女性の反論。作中人物の発言であり、現実の診断ではない。",
+      "refs": [
+        "labor"
+      ]
+    },
+    {
+      "id": "read-report",
+      "claim": "どちらの奉公の年数・日数も、語り手には確定値ではない。",
+      "sectionId": "report",
+      "locator": "p. 107行9–14（およそ七年を超えると回想）、p. 126行10–23（およそ八日と推量し、職場で退けられる）。p. 124の食事への意見も参照。",
+      "refs": [
+        "room",
+        "titletext"
+      ]
+    },
+    {
+      "id": "read-desk",
+      "claim": "作品の結びは机に縛られる時間と自由に歩ける時間を、両方とも詩の足場に置く。",
+      "sectionId": "desk",
+      "locator": "pp. 122–123（推薦状）、p. 125行13–17（靴の修繕）、p. 127行1–24（対句の列挙から消息不明へ）。",
+      "refs": [
+        "titletext"
+      ]
+    },
+    {
+      "id": "read-making",
+      "claim": "初版に印刷された刊行年と実際に配られた年は異なり、短編の並びも作者が構成している。",
+      "sectionId": "making",
+      "locator": "KWA I.9 編集後記pp. 137–142。「3.3 Die Entstehung von Poetenleben」の配列を変えた話と、p. 140の1917年11月の配本・印刷年1918の記録。",
+      "refs": [
+        "history",
+        "japanese"
+      ]
+    }
+  ],
+  "seo": {
+    "title": "ローベルト・ヴァルザー『詩人の生』を読む｜歩く人、働くボタン",
+    "description": "ローベルト・ヴァルザー『詩人の生』の25編を独文初版校訂版のページ付きで案内。貯金を縫った服、暖房のない部屋、七年働くボタンから、歩くことと働くことが詩になる瞬間を読む。",
+    "primaryKeyword": "詩人の生 ヴァルザー",
+    "intro": "巻頭では、旅人がベストのポケットに貯金を縫い込んで歩き始める。終盤では、古い釘と傘を見て文章を書き始めた人が、指がこわばって筆を止める。歩く足と机の上の手を行き来しながら、一編ずつ読みます。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads historical demand proxy, JP / ja, 2025-12〜2026-11",
+    "suggestSource": "Google autocomplete, JP / ja, 2026-12-16 JST（3語・6リクエスト成功）",
+    "competitionNote": "広告競合指数は自然検索の難しさではない。0はこの計測で値が得られない場合も含み、需要ゼロの証拠ではない。著者一般や別著『散歩』の数値を足さない。",
+    "angle": "散歩する詩人という通念を、ベストの縫い目、冷えて止まる手、働き続けるボタン、机の話から組み替える。全25編を短い目次と頁番号で結ぶ。",
+    "keywords": [
+      {
+        "keyword": "詩人の生 ヴァルザー",
+        "normalized": "詩人 の 生 ヴァルザー",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "作品を特定できる組み合わせ。著者一般の需要と区別する。"
+      },
+      {
+        "keyword": "ローベルト ヴァルザー 詩人の生",
+        "normalized": "ローベルト ヴァルザー 詩人 の 生",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "著者名と書名でこの作品を探す。"
+      },
+      {
+        "keyword": "詩人の生",
+        "normalized": "詩人 の 生",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "日本語版の題名。似た語の別書名とは区別。"
+      },
+      {
+        "keyword": "Poetenleben",
+        "normalized": "poetenleben",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "原題からドイツ語校訂版へ戻りたい。"
+      },
+      {
+        "keyword": "詩人の生 新本史斉",
+        "normalized": "詩人 の 生 新 本 史 斉",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "鳥影社の日本語版を同定する。"
+      },
+      {
+        "keyword": "ヴァルザー 詩人の生 あらすじ",
+        "normalized": "ヴァルザー 詩人 の 生 あらすじ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "25編で同じ主人公が続くとはせず、並びの意味を説明。"
+      },
+      {
+        "keyword": "ヴァルザー 詩人の生 解説",
+        "normalized": "ヴァルザー 詩人 の 生 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "二つの演説や表題作への入口を選ぶ。"
+      },
+      {
+        "keyword": "詩人の生 ボタンへの演説",
+        "normalized": "詩人 の 生 ボタン へ の 演説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "第一の演説と第二の演説を読み分ける。"
+      },
+      {
+        "keyword": "ローベルト ヴァルザー",
+        "normalized": "ローベルト ヴァルザー",
+        "monthlySearches": 320,
+        "adsCompetitionIndex": 3,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "作家全般の意図は本書の需要として扱わない。"
+      },
+      {
+        "keyword": "ローベルト ヴァルザー 散歩",
+        "normalized": "ローベルト ヴァルザー 散歩",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 3,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "別著『散歩』への意図を含む。『徒歩旅行』は別作品。"
+      },
+      {
+        "keyword": "ローベルト ヴァルザー 作品集",
+        "normalized": "ローベルト ヴァルザー 作品 集",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 31,
+        "suggestHits": 2,
+        "role": "rejected",
+        "reason": "鳥影社の全五巻や他巻を含むため対象外。"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.choeisha.com/pub/books/58432.html",
+        "note": "日本語版書誌、作者が語る配列の意図。初版校訂本文から読む本ページとは役割が異なる。"
+      },
+      {
+        "url": "https://books.rakuten.co.jp/rb/16542225/",
+        "note": "25編の日本語目次。同じ順にページと読み合わせを案内する。"
+      },
+      {
+        "url": "https://www.suhrkamp.de/buch/robert-walser-werke-berner-ausgabe-t-9783518429969",
+        "note": "独文25編の題と別の編集版の概要。二編ずつ本文へ戻る読解は本ページの役割。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "ヴァルザー 詩人の生 解説",
+        "intent": "複数編をどのような順序で読み合わせるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "詩人の生 ヴァルザー",
+        "intent": "人と物の役割を見分ける",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "map",
+        "keyword": "詩人の生 服 机 ストーブ",
+        "intent": "物を中心に他の短編へ渡る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "ローベルト ヴァルザー 詩人の生",
+        "intent": "25編に繰り返す場面を近くで読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "詩人の生 読み方",
+        "intent": "一つの物に対する態度がどこで変わるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "詩人の生 新本史斉",
+        "intent": "日本語版とドイツ語の校訂版の対応範囲",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "詩人の生 収録作品",
+        "intent": "25編の読解への入口とドイツ語ページ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "Poetenleben",
+        "intent": "初版校訂版の本文と編者後記を探す",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "ヴァルザー 詩人の生 あらすじ",
+        "intent": "一続きの長編でなく作品集の並びを知る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "詩人の生 ボタンへの演説",
+        "intent": "ストーブへの非難とボタンへの感謝を比べる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "詩人の生 原文 ページ",
+        "intent": "場面の解説を独文の頁に戻って確かめる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-sewn",
+        "keyword": "詩人の生 徒歩旅行",
+        "intent": "貯金を縫い込んで、歩き出す",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-clothes",
+        "keyword": "詩人の生 街道の薄着",
+        "intent": "自分では身軽、巡査には不審",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-painter",
+        "keyword": "詩人の生 画家の手紙",
+        "intent": "見るときの速さで、絵は描けない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-court",
+        "keyword": "詩人の生 いばら姫",
+        "intent": "王子の口づけで、役所と台所も起きる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-town",
+        "keyword": "詩人の生 ヴュルツブルク",
+        "intent": "ヴュルツブルクの街で、身軽さをどう持ち込むか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-distance",
+        "keyword": "詩人の生 手紙と牧師館",
+        "intent": "親しくしたつもりで、誰との距離を測っていたか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-open-door",
+        "keyword": "詩人の生 マリー",
+        "intent": "居心地のいい部屋から、なぜ出ていくのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-servant",
+        "keyword": "詩人の生 トーボルト",
+        "intent": "奉公人が動かず、客の前で立っている時間",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-novel",
+        "keyword": "詩人の生 新作長編小説",
+        "intent": "小説はどこまでできた？ 自分で質問を増やしてしまう",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-wilke",
+        "keyword": "詩人の生 ヴィルケ夫人",
+        "intent": "持ち主のいない傘を、すぐに片づけられるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-nail",
+        "keyword": "詩人の生 部屋小品",
+        "intent": "釘が傘を支えている間に、書く手のほうが止まる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-address",
+        "keyword": "詩人の生 ボタンへの演説",
+        "intent": "動かないストーブは責められ、目立たないボタンは褒められる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-workers",
+        "keyword": "詩人の生 労働者",
+        "intent": "名前を呼ばれない働き手が、隊列に入る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-holderlin",
+        "keyword": "詩人の生 ヘルダーリン",
+        "intent": "働く部屋に入ると、詩人は偉大でいられるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-report",
+        "keyword": "詩人の生 表題作",
+        "intent": "七年のボタンと八日の詩人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-desk",
+        "keyword": "詩人の生 机 自由",
+        "intent": "最後に列挙されるのは、詩そのものではない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-making",
+        "keyword": "詩人の生 初版 1917 1918",
+        "intent": "一つの物語だと言う作者を、どこまで信用するか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-walker",
+        "keyword": "詩人の生 旅人",
+        "intent": "地面といっしょに動き出す",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-coat",
+        "keyword": "詩人の生 服と靴",
+        "intent": "誰の目から見るかで働きが変わる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-artist",
+        "keyword": "詩人の生 画家と詩人",
+        "intent": "自然を見る速さと手を動かす速さ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-desk",
+        "keyword": "詩人の生 机",
+        "intent": "定職と書くことが同居する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-nail",
+        "keyword": "詩人の生 釘と傘",
+        "intent": "弱いものが、もう一つの弱いものを支える",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-stove",
+        "keyword": "詩人の生 ストーブ",
+        "intent": "動かないことを守りに使う相手",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-button",
+        "keyword": "詩人の生 ボタン",
+        "intent": "目立たずに働き続ける相手",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-servant",
+        "keyword": "詩人の生 給仕",
+        "intent": "誰の都合で静止し、動くのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-talent",
+        "keyword": "詩人の生 天才",
+        "intent": "褒められたことが仕事の代わりになる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-worker",
+        "keyword": "詩人の生 働き手",
+        "intent": "職業名だけでは読み切れない人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-investigator",
+        "keyword": "詩人の生 調査者",
+        "intent": "調査報告の口調で勝手に推定する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-marie",
+        "keyword": "詩人の生 マリー",
+        "intent": "語り手だけに語られない人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-roads",
+        "keyword": "詩人の生 散策と服",
+        "intent": "まず、歩く足を見る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-eyes",
+        "keyword": "詩人の生 見ることと距離",
+        "intent": "見えたと思ったところで、一度止まる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-hands",
+        "keyword": "詩人の生 動かない物",
+        "intent": "身じろぎできない手や足にも仕事がある",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-books",
+        "keyword": "詩人の生 短編の並び",
+        "intent": "詩人という肩書に、誰が何を期待するか",
+        "evidence": "editorial_candidate"
+      }
+    ]
+  },
+  "timelineMode": "collection"
+}

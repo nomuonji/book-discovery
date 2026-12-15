@@ -1,0 +1,2069 @@
+{
+  "slug": "jacobs-death-and-life",
+  "title": "アメリカ大都市の死と生",
+  "author": "ジェイン・ジェイコブズ",
+  "isbn": "9784306072749",
+  "edition": "鹿島出版会・新版（山形浩生訳、2010年）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "山形浩生訳の目次に沿って、英語原著の歩道、公園、多様性の四条件、自滅の事例を読む。訳者の正誤表と解説、ソウルの実証研究を別に照合。全22章のうち本文を照合していない章も明記した。",
+  "question": "昼に40万人が働く街で、なぜ昼食をとれる店さえ足りないのか。",
+  "thesis": "昼の二、三時間に客が殺到しても、店は残りの時間の家賃も払う。例えば隣に劇場ができても、観客が裏口から駅に直行すれば、店の夜は空いたままだ。街のにぎわいを読むには、人数の合計をいったん忘れて、違う時間に誰と誰が同じ店の扉を開けるかを追う。",
+  "thesisRefs": [
+    "diversity",
+    "errata"
+  ],
+  "sources": [
+    {
+      "id": "edition",
+      "title": "アメリカ大都市の死と生　新版",
+      "publisher": "出版書誌データベース・鹿島出版会提供",
+      "url": "https://www.books.or.jp/book-details/9784306072749",
+      "type": "対象版書誌",
+      "checked": "2026-12-16",
+      "evidenceClass": "書誌",
+      "accessNote": "山形浩生訳、2010年4月刊、ISBN 9784306072749。旧訳と区別した。"
+    },
+    {
+      "id": "contents",
+      "title": "（新版）アメリカ大都市の死と生　目次",
+      "publisher": "南洋堂書店",
+      "url": "https://nanyodo.com/products/30607274",
+      "type": "対象版の目次",
+      "checked": "2026-12-16",
+      "evidenceClass": "書誌・構成",
+      "accessNote": "第1章と全4部、第2〜22章の順序と見出しを確認。章名の確認と本文の照合を分けた。"
+    },
+    {
+      "id": "errata",
+      "title": "山形浩生『アメリカ大都市の死と生』正誤表",
+      "publisher": "訳者・山形浩生",
+      "url": "https://cruel.org/books/deathlife/",
+      "type": "訳者が公表した訂正",
+      "checked": "2026-12-16",
+      "evidenceClass": "対象版の正誤情報",
+      "accessNote": "「初刷りでの誤植・誤訳」の174頁、上段の末尾から7行目と英語原著の該当箇所を照合。刷による修正状況は未確認。"
+    },
+    {
+      "id": "translator",
+      "title": "『アメリカ大都市の死と生』訳者あとがき 完全版 v1.4",
+      "publisher": "訳者・山形浩生",
+      "url": "https://cruel.org/books/deathlife/deathlifetransnotefull.pdf",
+      "type": "訳者による独立した論評",
+      "checked": "2026-12-16",
+      "evidenceClass": "訳者の評価・異論",
+      "accessNote": "PDFの5〜8枚目。複雑な絡み合い、人的ネットワーク、物理条件を重視しすぎることへの疑問を参照。単行本収録版とは加筆や注の有無が異なる。"
+    },
+    {
+      "id": "foreword",
+      "title": "Jane Jacobs, Foreword to the Modern Library Edition",
+      "publisher": "Penguin Random House Higher Education",
+      "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780679644330",
+      "type": "英語版出版社の公開抜粋",
+      "checked": "2026-12-16",
+      "evidenceClass": "著者による後年の回想",
+      "accessNote": "1958年に書き始めたときの狙いを振り返る前書き。1961年の第1章とは区別した。"
+    },
+    {
+      "id": "safety",
+      "title": "The Uses of Sidewalks: Safety",
+      "publisher": "Jane Jacobs／Penguin Random House（英語版案内）",
+      "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780679644330",
+      "type": "英語原著の該当章・リンクは公式版元案内",
+      "checked": "2026-12-16",
+      "evidenceClass": "原著本文（英語）",
+      "accessNote": "公私の境、通りに向く目、人の往来の三点とホワイトホースの段落を参照。 該当章全文の公開リンクではない。"
+    },
+    {
+      "id": "ballet",
+      "title": "Jane Jacobs, The Uses of Sidewalks: Safety",
+      "publisher": "Jane Jacobs／Penguin Random House（英語版案内）",
+      "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780679644330",
+      "type": "英語原著の該当章・リンクは公式版元案内",
+      "checked": "2026-12-16",
+      "evidenceClass": "原著本文（英語）",
+      "accessNote": "男と少女を見守る場面、ハドソン通りの昼から夜、記述に伴う時間の圧縮を確認。英語版の頁は邦訳と異なる。 該当章全文の公開リンクではない。"
+    },
+    {
+      "id": "keys",
+      "title": "The Uses of Sidewalks: Contact",
+      "publisher": "Jane Jacobs／Penguin Random House（英語版案内）",
+      "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780679644330",
+      "type": "英語原著の該当章・リンクは公式版元案内",
+      "checked": "2026-12-16",
+      "evidenceClass": "原著本文（英語）",
+      "accessNote": "プライバシーと、総菜店のジョーが近隣の鍵を預かる段落を参照。 該当章全文の公開リンクではない。"
+    },
+    {
+      "id": "park",
+      "title": "The Uses of Neighborhood Parks",
+      "publisher": "Jane Jacobs／Penguin Random House（英語版案内）",
+      "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780679644330",
+      "type": "英語原著の該当章・リンクは公式版元案内",
+      "checked": "2026-12-16",
+      "evidenceClass": "原著本文（英語）",
+      "accessNote": "利用者の側が公園に何を与えるかと問う冒頭のみ。各公園の経緯を個別に検証したものではない。 該当章全文の公開リンクではない。"
+    },
+    {
+      "id": "diversity",
+      "title": "The Death and Life of Great American Cities, Part Two",
+      "publisher": "Jane Jacobs／Penguin Random House（英語版案内）",
+      "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780679644330",
+      "type": "英語原著の該当章・リンクは公式版元案内",
+      "checked": "2026-12-16",
+      "evidenceClass": "原著本文（英語）",
+      "accessNote": "英語版の四条件、ロウアー・マンハッタンの昼夜と用途の規模、西88丁目、建築費と経費、密集と過密、規模の規制を抜粋照合。 該当章全文の公開リンクではない。"
+    },
+    {
+      "id": "banks",
+      "title": "The Self-Destruction of Diversity",
+      "publisher": "Jane Jacobs／Penguin Random House（英語版案内）",
+      "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780679644330",
+      "type": "英語原著の該当章・リンクは公式版元案内",
+      "checked": "2026-12-16",
+      "evidenceClass": "原著本文（英語）",
+      "accessNote": "フィラデルフィアのブロード通りとチェスナット通りが交わる四つ角について、当時の著者の記述を参照。現在の現地調査ではない。 該当章全文の公開リンクではない。"
+    },
+    {
+      "id": "seoul",
+      "title": "H. Sung, S. Lee & S. Cheon, Operationalizing Jane Jacobs’s Urban Design Theory",
+      "publisher": "Journal of Planning Education and Research, 2015",
+      "url": "https://journals.sagepub.com/doi/10.1177/0739456X14568021",
+      "type": "実証論文の書誌",
+      "checked": "2026-12-16",
+      "evidenceClass": "後代の研究",
+      "accessNote": "DOI、著者、掲載年を照合。結果と方法の確認には次の論文本文を使用。"
+    },
+    {
+      "id": "analysis",
+      "title": "Operationalizing Jane Jacobs’s Urban Design Theory: Empirical Verification from the Great City of Seoul, Korea",
+      "publisher": "Sung・Lee・Cheon／Journal of Planning Education and Research",
+      "url": "https://journals.sagepub.com/doi/10.1177/0739456X14568021",
+      "type": "同じ実証論文の該当箇所・リンクは出版社DOI",
+      "checked": "2026-12-16",
+      "evidenceClass": "後代の実証研究",
+      "accessNote": "時間帯別モデルと結論を参照。徒歩と自動車の選択の関連を調べた分析を、家賃の推移や治安への因果効果と区別した。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "lunch",
+      "heading": "昼は満席。なのに二軒目が続かない",
+      "stance": "第8章の事例",
+      "body": "1961年の本に出てくるロウアー・マンハッタンでは、約40万人が働いていた。飲食店も衣料品店も、欲しい人の数に比べて足りない。なぜ出店しないのか。ジェイコブズが読者に勧めるのは、昼時だけでなく、ほかの時間にも店に寄ってみることだ。商売の大半が一日二、三時間に集中する。客にとっては行列、経営者にとっては一日の大半が空席。同じ店で、この二つが同時に成り立つ。",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "id": "night",
+      "heading": "地図には「住宅」もある。でも昼の人口の約1％だった",
+      "stance": "第8章の事例",
+      "body": "当時の再開発計画も、住む人がいれば店を支えられると考えていた。著者も時間の偏りに気づいた点は認める。問題は規模だ。計画で増える住民は、昼間人口の約1％にしかならない。その一方で、さらに昼の勤め先を増やし、経費を抑えて営業できていた店の場所まで取り払う。分類上は職場と住宅が混ざる。だが、昼と夜の差はむしろ広がりかねない。",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "id": "erratum",
+      "heading": "山形訳174頁の訂正が、四条件の読み方を変える",
+      "stance": "訳者の正誤表と原著",
+      "body": "新版の初刷りについて訳者が公表した正誤表には、混ざる側どうしの規模に関する一文の補いがある。原著の同じ議論を見ると、順序が大事だ。違う時間帯の人々が、実際に同じ通りを歩くか。そのうちいくらかは同じ施設を使うか。そして、その人たちの数が一方に偏りすぎていないか。三つ目を落とすと、昼の四十万人の横に住宅を少し足すだけでよい、という著者の批判対象が、著者の処方箋に見えてしまう。",
+      "refs": [
+        "errata",
+        "diversity"
+      ]
+    },
+    {
+      "id": "routes",
+      "heading": "駅の隣に劇場を置く。出口はどちらを向いているか",
+      "stance": "本ガイドの思考実験",
+      "body": "昼のオフィス客が通る通りに、夜の観客を呼ぶ劇場を建てる。案Aは改札から劇場へ直通。案Bは入口が昼の店の並ぶ通りに開く。客席数も演目も同じだ。Bで初めて、帰りに昼の店へ寄る可能性が生まれる。だが開演前には店が閉まっているかもしれない。ならば次に見るのは建物の用途を塗り分けた地図より、駅からの歩き方と店先の営業時間だ。",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "id": "shifts",
+      "heading": "朝は港の人、夜は別の顔ぶれ。同じ酒場の二交替",
+      "stance": "第2章の観察",
+      "body": "ハドソン通りの酒場ホワイトホースには、午前から昼過ぎまで港湾労働者や職人が集まる。午後になると客層が入れ替わり、夜更けまで人の出入りが続く。著者がいう歩道のバレエは、全員が同じ時刻に集まる行進ではない。仕立屋が鉢植えに水をやる時間、買い物袋が店から店へ動く時間、夜勤に出る人が食べ物を買う時間がずれている。一日分を一気に書くと、実際よりせわしなく見える、と著者自身が断っている。",
+      "refs": [
+        "safety",
+        "ballet"
+      ]
+    },
+    {
+      "id": "eyes",
+      "heading": "肉屋の人が店から出てきた。事件は起きていなかった",
+      "stance": "第2章の観察",
+      "body": "男と少女が路上でもみ合い、肉屋から人が出てくる。窓からいくつも顔がのぞき、酒場の客も入口に立つ。やがて男は少女の父親だとわかる。この話に、未然に防がれた誘拐事件はない。むしろ、見ている側は事情を知らなかった。誰かが様子を確かめられた理由を、著者は公共の道と私的な場所の境が明瞭なこと、建物が道のほうを向くこと、通りの利用が途切れにくいことから考える。",
+      "refs": [
+        "safety",
+        "ballet"
+      ]
+    },
+    {
+      "id": "key",
+      "heading": "鍵を預けられるのは、私のことを詮索しないから",
+      "stance": "第3章の事例",
+      "body": "来客に鍵を渡すために、近所の総菜店のジョーに預けておく。信頼できるのは鍵をなくさない人だからか。著者はもう一歩進む。誰を家に入れるのか、その人と自分がどういう関係かを、ジョーは自分の問題だとは思わない。それが同じくらい大切なのだ。前の章では、通りで人の異変を見過ごさない。今度は、相手の用事に余計な関心を持たない。見ている人と放っておいてくれる人は、同じ人でよい。",
+      "refs": [
+        "keys",
+        "safety"
+      ]
+    },
+    {
+      "id": "park",
+      "heading": "公園が街に何をしてくれるか。主語を逆にする",
+      "stance": "第5章冒頭と著者の回想",
+      "body": "近くに公園ができた。だから周囲の暮らしはよくなるのか。著者は、周囲の暮らしのほうが公園を支えられるかと聞き直す。昼休みに出てくる人、放課後に寄る人、夕方にひと息つく人。これは本ガイドで考えた利用者の例だ。どの時間にも公園を通る理由がない場所で、面積を広げてもその理由は増えない。後年の序文で著者は、街路や公園を考えるうちに、ほかの都市の問題とのつながりが見えてきたと回想する。",
+      "refs": [
+        "park",
+        "foreword"
+      ]
+    },
+    {
+      "id": "primary",
+      "heading": "人を連れてくる場所と、その人たちを相手に育つ店",
+      "stance": "第7・8章の概念",
+      "body": "職場があるから会社員が来る。劇場があるから客が来る。場所そのものが目的になり、人を連れてくる働きを一次用途と呼ぶ。その通りの人に食事を出す店は、こうした人の流れに応じて育つ二次的な多様性の一例だ。ただし、評判の店が何軒も集まれば、今度は店を目当てに別の町から人が来る。飲食店なら必ず二次、という建物の分類表ではない。",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "id": "blocks",
+      "heading": "一本隣なのに、暮らしの中では遠い",
+      "stance": "第9章の図を読む",
+      "body": "マンハッタンの西88丁目に住む人が、大通りに出るために長い街区を端まで歩く。すぐ隣の87丁目や89丁目の住人も、別の線をたどって同じ大通りに着く。三本の通りの人が同じ店の前を通れそうなのは、ほぼ端だけだ。途中で曲がれる道を一本通せば、用事によって別の通りに移れる。だが著者は、似た景色しかない遊歩道を敷いただけでは、その道を選び直す理由は乏しいとも述べる。",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "id": "rent",
+      "heading": "古い建物を直して、新しい店が入れなくなるとき",
+      "stance": "第10章の論理と応用",
+      "body": "古い建物といっても、観光名所になるような保存建築だけのことではない。著者が数に入れるのは、ありふれた古い建物だ。新築費を賄えるほど売上が立たない商いにも、経費の低い場所なら試す余地がある。だから、古い外壁をきれいに残して全区画の家賃を新築並みにそろえたらどうか。写真には新旧が混在して写る。契約書からは、新しい試みが入れる価格の幅が消えているかもしれない。",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "id": "density",
+      "heading": "一ヘクタールに何戸か。一部屋に何人か",
+      "stance": "第11章の区別",
+      "body": "同じ敷地に住戸がたくさんあることと、一つの住戸に人が詰め込まれていることは別だ。広い土地に少数の住宅しかなくても、一部屋に大勢が住んでいれば窮屈だろう。一方、住戸が多くても、それぞれに必要な広さがあれば事情は違う。店を支える人の集まり方を考えるときと、住環境の窮屈さを調べるときには、分母を取り替えなければならない。人が多いだけで多様性が生じるとも著者は言わない。",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "id": "shop",
+      "heading": "食料品店は入れてよいか、という問いでは決まらない",
+      "stance": "第12章の議論",
+      "body": "小さな食料品店のある住宅街を想像してほしい。商業をすべて認めるか、住宅だけにするか。前者なら一つの巨大な店が長い間口を占めるかもしれない。後者なら住民に重宝されている小さな店まで規制の対象になる。何を売るかという区分が、通りの何メートルを一つの用途が占めるかという問題を隠してしまう。多様な商いを歓迎することと、大きさを問わず何でも入れることは違う。",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "id": "corners",
+      "heading": "人気の交差点を買いに来た銀行は、買ったものを消した",
+      "stance": "第13章の事例",
+      "body": "フィラデルフィアのチェスナット通りとブロード通りの交差点には、さまざまな買い物や用事が集中し、四隅の一つには銀行があった。その好立地を狙って、ほかの三つの角にも銀行が入った。すると、そこまで続いていた買い物や寄り道の流れは、交差点では途切れ、その先に押しやられた、と著者は書く。一軒目の銀行を排除する話ではない。どの銀行も、ほかの角が自分と違うことから得ていた利益を、四軒目の時点で失う。",
+      "refs": [
+        "banks"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "同じ形の公園が、別の時代には使われるとしたら",
+      "stance": "訳者の異論",
+      "body": "山形浩生は、都市のさまざまな機能を一緒に考えた点を高く買う一方で、街の形にどれほどの説明力があるのかを疑う。物理的な条件があまり変わらない公園でも、ある時期には荒れ、別の時期には問題なく使われるのなら、設計図だけから変化の時期は説明できない。第5章の問いを検査するなら、同じ公園を十年おきに見て、周辺の人の用事や開店時間がどう変わったかも比べたい。",
+      "refs": [
+        "translator",
+        "park"
+      ]
+    },
+    {
+      "id": "seoul",
+      "heading": "ソウルで測れたもの、測っていないもの",
+      "stance": "後代の研究",
+      "body": "ソウルを扱ったSungらの研究は、都市の活気を丸ごと採点しなかった。自動車と徒歩のどちらが選ばれるかに注目し、朝のピーク、昼、午後のピーク、夜も分けて調べた。用途の混在や古い建物などと歩行の選択との関連が報告された一方、時間帯別には統計的に明瞭でない項目もあった。ここから、古い建物なら必ず家賃が安い、歩く人が増えれば個人店が二軒存続する、とは言えない。後者を知りたいなら賃貸契約や店の存続も調べる必要がある。",
+      "refs": [
+        "seoul",
+        "analysis"
+      ]
+    },
+    {
+      "id": "complex",
+      "heading": "四つ全部に丸をつけても、同じ店には来ない",
+      "stance": "訳者の読みから考える",
+      "body": "職場も劇場もある。街区は短い。古い建物が残っている。人も多い。これで四点満点だろうか。客が一本裏の道を通るなら、劇場の観客は売上に加わらない。古い建物にも低い家賃で借りられる区画がないなら、回り道をしてまで来たい店も育ちにくい。訳者が評価するのは、通行、建物、産業や金融をばらばらにせず、互いの働きが変わるところを捉えた点だ。この読み方では、四条件を足し算した点数は答えにならない。",
+      "refs": [
+        "translator",
+        "diversity",
+        "analysis"
+      ]
+    },
+    {
+      "id": "field",
+      "heading": "観察メモ：同じ扉を昼と夜に二度見る",
+      "stance": "本ガイドの実習",
+      "body": "通りを一本決め、昼と夜の同じ長さの時間で、三つだけ書き留める。①どこから人が来るか。②同じ店の前を通るか。③その店は開いていて、客が入るか。昼に行列、夜に客ゼロでも、夜は閉店していたなら「夜の需要がない」とは書けない。この段階で言えるのは、曜日と時刻を決めて見たその店に、二つの時間帯の客が合流しなかったことまでだ。",
+      "refs": [
+        "diversity",
+        "analysis"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "lunch",
+      "sectionId": "lunch",
+      "claim": "客の総数が大きくても、利用がごく短時間に集中すると店の数や種類を支えにくい。",
+      "locator": "英語原著第8章、154〜156頁付近。約40万人の就業者、昼の混雑、一日に二、三時間の商売の対照。見出しは仕組みの要約で、個店の閉店記録ではない。",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "id": "night",
+      "sectionId": "night",
+      "claim": "著者は再開発案を、住民の絶対数だけでなく、既存の昼間人口との比率や失われる安い場所から評価した。",
+      "locator": "英語原著第8章、156〜158頁付近。開発側の冊子に続く約1％の記述。完成後の人口統計とは区別する。",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "id": "erratum",
+      "sectionId": "erratum",
+      "claim": "山形訳の初刷りの正誤表は規模の条件を補い、英語原著でも異なる時間帯の人数の釣り合いが問われる。",
+      "locator": "訳者公開の初刷り正誤表174頁・上段末尾から7行目。英語原著第8章、163〜164頁の三条件。すべての刷に脱落があるとはしていない。",
+      "refs": [
+        "errata",
+        "diversity"
+      ]
+    },
+    {
+      "id": "routes",
+      "sectionId": "routes",
+      "claim": "用途の種類と人数をそろえても、経路や営業時間が違えば同じ店を支える条件は変わる。",
+      "locator": "第8章の同じ道・同じ施設という条件を使った架空の比較。実在の劇場の売上や行動調査ではない。",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "id": "shifts",
+      "sectionId": "shifts",
+      "claim": "酒場の客の交替と歩道の一日の記述は、人の入れ替わりが通りの利用をつなぐ例である。",
+      "locator": "英語原著第2章、White Horse の二つの時間帯と、Hudson Street の終盤。該当する場面の前後と、その後の記述上の留保。",
+      "refs": [
+        "safety",
+        "ballet"
+      ]
+    },
+    {
+      "id": "eyes",
+      "sectionId": "eyes",
+      "claim": "父娘の場面が直接示すのは、異変に気づいて反応する人がいたことであり、犯罪が減ったという統計ではない。",
+      "locator": "第2章の三条件と、Columbia 掲載資料49〜50頁付近の父娘の場面。犯罪抑止の効果量を示さないことは読解上の留保。",
+      "refs": [
+        "safety",
+        "ballet"
+      ]
+    },
+    {
+      "id": "key",
+      "sectionId": "key",
+      "claim": "鍵を託す信頼には、保管の確かさだけでなく、私生活への不干渉も含まれる。",
+      "locator": "第3章の privacy に続く Joe Cornacchia の鍵の引き出しの段落。第2章の目と並べた最後の対比は本ガイドによる。",
+      "refs": [
+        "keys",
+        "safety"
+      ]
+    },
+    {
+      "id": "park",
+      "sectionId": "park",
+      "claim": "公園の価値を、空地の供給だけでなく公園を使う側の活動から考え直す。",
+      "locator": "第5章の冒頭で、都市の住民と公園の関係を逆向きに問う箇所。Modern Library 版の著者前書き冒頭も参照。",
+      "refs": [
+        "park",
+        "foreword"
+      ]
+    },
+    {
+      "id": "primary",
+      "sectionId": "primary",
+      "claim": "一次用途と二次的な多様性は機能の違いであり、集積した店が目的地になることもある。",
+      "locator": "第7章の四条件、第8章161〜163頁付近。primary uses と secondary diversity の区別、その集積が目的地となる箇所。",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "id": "blocks",
+      "sectionId": "blocks",
+      "claim": "短い街区が重要なのは、違う通りの人が経路を選び直し、同じ店に立ち寄れるからである。",
+      "locator": "第9章、西88丁目の経路図群と、章末の大街区内の遊歩道の議論。",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "id": "rent",
+      "sectionId": "rent",
+      "claim": "必要なのは新旧の外観の対比だけでなく、異なる経費で使える場所の混在である。",
+      "locator": "第10章冒頭、一般の古い建物と建築費の負担、新しい試みの余地。外壁を残す改装は本ガイドの反例。",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "id": "density",
+      "sectionId": "density",
+      "claim": "住宅の密度と住戸内の過密は異なる。他の条件が欠けると密度だけでは多様性を支えられない。",
+      "locator": "第11章205頁前後、密度と多様性の単純な比例関係への留保、住戸数と過密の区別。",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "id": "shop",
+      "sectionId": "shop",
+      "claim": "建物の用途の種類を分けても、間口の規模がもたらす問題に答えられるとは限らない。",
+      "locator": "第12章235〜236頁付近、小規模な食料品店などの例と住宅・商業の区分による規制の難点。",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "id": "corners",
+      "sectionId": "corners",
+      "claim": "多様な活動で評価された四つ角に同種の利用者が集中し、その場所を魅力的にした混合が崩れた。",
+      "locator": "第13章、Philadelphia の Chestnut と Broad の交差点。最終文は銀行の収益額ではなく、周囲の活動による立地の利点を指す。",
+      "refs": [
+        "banks"
+      ]
+    },
+    {
+      "id": "limits",
+      "sectionId": "limits",
+      "claim": "訳者は物理的な条件が似たまま利用状況が変化する場合を挙げ、設計だけに原因を求めることを疑う。",
+      "locator": "訳者あとがき完全版PDF8枚目、公園や再開発地区の経年変化を挙げる段落。十年おきの比較は本ガイドの提案。",
+      "refs": [
+        "translator",
+        "park"
+      ]
+    },
+    {
+      "id": "seoul",
+      "sectionId": "seoul",
+      "claim": "ソウル研究が扱ったのは主に徒歩と自動車の選択で、時間帯や変数によって関連が異なる。",
+      "locator": "Sung・Lee・Cheon 論文の時間帯別モデルB〜Eおよび結論。家賃と個店の存続を別途調べる提案は本ガイドによる。",
+      "refs": [
+        "seoul",
+        "analysis"
+      ]
+    },
+    {
+      "id": "complex",
+      "sectionId": "complex",
+      "claim": "四条件は独立した加点項目ではなく、組み合わせで効き方の変わる条件として読める。",
+      "locator": "第7章の四条件の組み合わせ、訳者あとがき完全版PDF5〜6枚目、ソウル研究結論。第22章の本文を直接要約したものではない。",
+      "refs": [
+        "translator",
+        "diversity",
+        "analysis"
+      ]
+    },
+    {
+      "id": "field",
+      "sectionId": "field",
+      "claim": "経路、営業時間、実際の利用を分けて記録すると、閉店中の無客を需要の欠如と取り違えずに済む。",
+      "locator": "第8章の三条件と時間帯を分けるソウル研究から作った本ガイド独自の観察手順。実測値ではない。",
+      "refs": [
+        "diversity",
+        "analysis"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "time",
+      "name": "時間の偏り",
+      "label": "一日分の客が昼に来る",
+      "explanation": "一日を通して多くの人が来ても、同じ時刻に用事が重なると他の時間の空席を埋められない。",
+      "example": "ロウアー・マンハッタンの昼の行列。",
+      "refs": [
+        "diversity"
+      ],
+      "sectionIds": [
+        "lunch",
+        "night"
+      ]
+    },
+    {
+      "id": "primary",
+      "name": "一次用途",
+      "label": "そこへ行く理由",
+      "explanation": "その場所に勤め先や目的地があるため、人が地区を訪れる。違う時刻に来る組み合わせかを確かめる。",
+      "example": "朝の職場、夕方の劇場。",
+      "refs": [
+        "diversity"
+      ],
+      "sectionIds": [
+        "primary",
+        "routes"
+      ]
+    },
+    {
+      "id": "secondary",
+      "name": "二次的な多様性",
+      "label": "来る人に応じて育つ店",
+      "explanation": "一次用途が引きつけた人に、商品やサービスを提供する。集まれば店自体が目的地にもなる。",
+      "example": "会社員も観客も使う食堂。",
+      "refs": [
+        "diversity"
+      ],
+      "sectionIds": [
+        "primary",
+        "lunch"
+      ]
+    },
+    {
+      "id": "sharing",
+      "name": "店の共有",
+      "label": "同じ扉を別々の時間に開ける",
+      "explanation": "同じ通りにいる人が、時刻をずらして同じ施設の一部を利用する。人数の釣り合いも要る。",
+      "example": "朝と夜で客層が入れ替わる酒場。",
+      "refs": [
+        "diversity",
+        "safety",
+        "errata"
+      ],
+      "sectionIds": [
+        "shifts",
+        "erratum",
+        "routes"
+      ]
+    },
+    {
+      "id": "scale",
+      "name": "規模の釣り合い",
+      "label": "片方がごく少数ではないか",
+      "explanation": "昼と夜の人数を同数にする決まりではない。片方がもう片方の利用を実際に補える規模かを見る。",
+      "example": "計画で追加される住民が昼間人口の約1％だった例。",
+      "refs": [
+        "errata",
+        "diversity"
+      ],
+      "sectionIds": [
+        "night",
+        "erratum"
+      ]
+    },
+    {
+      "id": "blocks",
+      "name": "小さな街区",
+      "label": "途中で曲がる選択肢",
+      "explanation": "端まで回り込まなくても隣の通りと行き来できれば、複数の道の人が同じ店に出会いうる。",
+      "example": "西88丁目から一本隣の通りへ。",
+      "refs": [
+        "diversity"
+      ],
+      "sectionIds": [
+        "blocks",
+        "routes"
+      ]
+    },
+    {
+      "id": "aged",
+      "name": "古い建物",
+      "label": "払える経費の幅",
+      "explanation": "建物の年齢がばらばらなことで、新築並みの経費を負えない商いにも試せる場所が生まれる。",
+      "example": "新しい店の実験を安い区画が許す。",
+      "refs": [
+        "diversity"
+      ],
+      "sectionIds": [
+        "rent"
+      ]
+    },
+    {
+      "id": "concentration",
+      "name": "密集",
+      "label": "支え手が近くにいる",
+      "explanation": "居住者のほか、仕事や買い物で来る人も含む。一世帯が狭い部屋に詰め込まれる過密とは別。",
+      "example": "土地当たりの戸数と一部屋当たりの人数。",
+      "refs": [
+        "diversity"
+      ],
+      "sectionIds": [
+        "density",
+        "lunch"
+      ]
+    },
+    {
+      "id": "ballet",
+      "name": "歩道のバレエ",
+      "label": "用事のリレー",
+      "explanation": "別々の人が別々の都合で行き来することで、一日を通じて次の人の登場がつながる。",
+      "example": "仕立屋の水やり、買い物、夜勤前の食事。",
+      "refs": [
+        "ballet"
+      ],
+      "sectionIds": [
+        "shifts"
+      ]
+    },
+    {
+      "id": "eyes",
+      "name": "街路の目",
+      "label": "異変に気づける位置にいる",
+      "explanation": "通りに向いた店や窓と、そこにいる人との組み合わせ。人通りの総数だけを指さない。",
+      "example": "路上に気づいた肉屋と酒場の客。",
+      "refs": [
+        "safety",
+        "ballet"
+      ],
+      "sectionIds": [
+        "eyes"
+      ]
+    },
+    {
+      "id": "privacy",
+      "name": "節度のある信頼",
+      "label": "知っていても聞かない",
+      "explanation": "軽い日常の接点はあっても、相手の私生活の説明までは求めない関係。",
+      "example": "総菜店に鍵を託す。",
+      "refs": [
+        "keys"
+      ],
+      "sectionIds": [
+        "key"
+      ]
+    },
+    {
+      "id": "loss",
+      "name": "多様性の自滅",
+      "label": "成功した店ばかりが並ぶ",
+      "explanation": "違う用事の集積が生んだ好立地を、似た使い方が奪い合い、ほかの用事を消してしまう。",
+      "example": "四隅とも銀行になった交差点。",
+      "refs": [
+        "banks"
+      ],
+      "sectionIds": [
+        "corners",
+        "shop"
+      ]
+    },
+    {
+      "id": "complex",
+      "name": "組み合わせの効果",
+      "label": "条件が互いの効き方を変える",
+      "explanation": "人の数、時間、建物、経路は一つずつ切り離して採点すると相互関係を見落とす。",
+      "example": "劇場が近くても観客が店の前を通らない。",
+      "refs": [
+        "translator",
+        "diversity"
+      ],
+      "sectionIds": [
+        "complex",
+        "limits",
+        "seoul"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "primary",
+      "to": "time",
+      "label": "異なる時間に用事を生む",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "from": "time",
+      "to": "sharing",
+      "label": "昼と夜の空白を探す",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "from": "scale",
+      "to": "sharing",
+      "label": "もう一方の利用を補えるか",
+      "refs": [
+        "errata",
+        "diversity"
+      ]
+    },
+    {
+      "from": "blocks",
+      "to": "sharing",
+      "label": "隣の人の通り道が重なる",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "from": "sharing",
+      "to": "secondary",
+      "label": "時刻の違う客が店を支える",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "from": "secondary",
+      "to": "primary",
+      "label": "集まった店そのものが目的地になる",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "from": "aged",
+      "to": "secondary",
+      "label": "異なる経費で店を始められる",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "from": "concentration",
+      "to": "secondary",
+      "label": "近くの客が支え手になる",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "from": "loss",
+      "to": "secondary",
+      "label": "似た用途が店の種類を減らす",
+      "refs": [
+        "banks"
+      ]
+    },
+    {
+      "from": "sharing",
+      "to": "ballet",
+      "label": "同じ場所で登場人物が交替する",
+      "refs": [
+        "ballet",
+        "safety"
+      ]
+    },
+    {
+      "from": "ballet",
+      "to": "eyes",
+      "label": "途切れにくい日常の往来を生む",
+      "refs": [
+        "ballet",
+        "safety"
+      ]
+    },
+    {
+      "from": "eyes",
+      "to": "privacy",
+      "label": "公の出来事に気づき、私事には立ち入らない",
+      "refs": [
+        "safety",
+        "keys"
+      ]
+    },
+    {
+      "from": "complex",
+      "to": "primary",
+      "label": "仕事と遊びが時間を補うか",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "from": "complex",
+      "to": "blocks",
+      "label": "道を選び直せるか",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "from": "complex",
+      "to": "aged",
+      "label": "小さな商いが場所を借りられるか",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "from": "complex",
+      "to": "concentration",
+      "label": "支える人が十分にいるか",
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "from": "complex",
+      "to": "loss",
+      "label": "成功が条件を壊す場合を考える",
+      "refs": [
+        "banks",
+        "diversity"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "doors",
+      "title": "昼の店を夜にも使うには",
+      "center": "sharing",
+      "members": [
+        "time",
+        "blocks",
+        "scale",
+        "secondary"
+      ],
+      "note": "来る時間がずれ、通る道が重なり、人数が釣り合って初めて、店を一緒に支えられる。"
+    },
+    {
+      "id": "mix",
+      "title": "都市の多様性を生む四条件",
+      "center": "complex",
+      "members": [
+        "primary",
+        "blocks",
+        "aged",
+        "concentration"
+      ],
+      "note": "上から足すのではなく、一つ欠けたらほかの条件がどう空回りするかを試す。"
+    },
+    {
+      "id": "doors-change",
+      "title": "店が育つと次に何が起きるか",
+      "center": "secondary",
+      "members": [
+        "aged",
+        "concentration",
+        "primary",
+        "loss"
+      ],
+      "note": "店が目的地になった後、人気に引かれた同種の用途がほかの商いを押し出すこともある。"
+    },
+    {
+      "id": "respect",
+      "title": "街路では気づく。私事は聞かない",
+      "center": "eyes",
+      "members": [
+        "ballet",
+        "privacy"
+      ],
+      "note": "異変を見逃さないことと、誰かの私生活に立ち入ることを区別する。"
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "lunch",
+      "title": "昼の行列と、夜の空席",
+      "summary": "再開発計画の数字と、訳者が補った一文を読む。",
+      "sectionIds": [
+        "lunch",
+        "night",
+        "erratum",
+        "routes"
+      ],
+      "refs": [
+        "diversity",
+        "errata"
+      ]
+    },
+    {
+      "id": "street",
+      "title": "人が出入りする場所で生まれる信頼",
+      "summary": "一軒の酒場から、窓、鍵の引き出し、公園へ。",
+      "sectionIds": [
+        "shifts",
+        "eyes",
+        "key",
+        "park"
+      ],
+      "refs": [
+        "safety",
+        "ballet",
+        "keys",
+        "park"
+      ]
+    },
+    {
+      "id": "conditions",
+      "title": "多様性の四条件を、店の側から見る",
+      "summary": "客の時間、道のつながり、払える家賃、人の集まり方を順に変えてみる。",
+      "sectionIds": [
+        "primary",
+        "blocks",
+        "rent",
+        "density"
+      ],
+      "refs": [
+        "diversity"
+      ]
+    },
+    {
+      "id": "failure",
+      "title": "うまくいくと、なぜ壊れるのか",
+      "summary": "小さな店の間口と、四隅を銀行が占めた交差点。",
+      "sectionIds": [
+        "shop",
+        "corners"
+      ],
+      "refs": [
+        "diversity",
+        "banks"
+      ]
+    },
+    {
+      "id": "test",
+      "title": "自分の街でも同じことが起きるか",
+      "summary": "訳者の疑問とソウルの研究を踏まえ、観察から言える範囲を決める。",
+      "sectionIds": [
+        "limits",
+        "seoul",
+        "complex",
+        "field"
+      ],
+      "refs": [
+        "translator",
+        "analysis"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "time",
+      "title": "なぜ昼時の行列は、次の店が開く保証にならないのか",
+      "steps": [
+        {
+          "label": "観察",
+          "text": "昼時の客は多い。では、その店を夕方にもう一度訪ねる。",
+          "refs": [
+            "diversity"
+          ]
+        },
+        {
+          "label": "制約",
+          "text": "一日のうち客を迎えられる時間が短くても、場所を維持する費用はかかる。",
+          "refs": [
+            "diversity"
+          ]
+        },
+        {
+          "label": "反例",
+          "text": "住宅を足しても、住む人がごく少なく、使う道も店も違えば昼の店にはつながらない。",
+          "refs": [
+            "diversity",
+            "errata"
+          ]
+        },
+        {
+          "label": "次の問い",
+          "text": "時刻をずらして同じ店に来られる人たちを、どんな用事がこの通りに連れてくるか。",
+          "refs": [
+            "diversity",
+            "safety"
+          ]
+        }
+      ],
+      "limit": "経費の内訳や個々の店の損益を実測したデータではなく、著者の説明をたどったもの。",
+      "refs": [
+        "diversity",
+        "errata"
+      ]
+    },
+    {
+      "id": "space",
+      "title": "古い建物の価値は、写真からどれだけわかるか",
+      "steps": [
+        {
+          "label": "外観",
+          "text": "新旧の建物が並ぶ街並みを見つける。",
+          "refs": [
+            "diversity"
+          ]
+        },
+        {
+          "label": "中身",
+          "text": "まだ売上の読めない小さな店でも借りられる区画があるか、費用を調べる。",
+          "refs": [
+            "diversity"
+          ]
+        },
+        {
+          "label": "検査",
+          "text": "古い区画も一律に高いなら、築年の幅と家賃の幅は一致しない。",
+          "refs": [
+            "diversity"
+          ]
+        },
+        {
+          "label": "留保",
+          "text": "周囲に歩く人が多いという研究結果も、家賃そのものの調査の代わりにはならない。",
+          "refs": [
+            "analysis"
+          ]
+        }
+      ],
+      "limit": "建物の古さを低家賃と同一視しない。ここでは収支の調査を行っていない。",
+      "refs": [
+        "diversity",
+        "analysis"
+      ]
+    },
+    {
+      "id": "success",
+      "title": "なぜ四軒目の銀行が、最初の銀行と違う働きをするのか",
+      "steps": [
+        {
+          "label": "混在",
+          "text": "銀行に行く人以外にも、その角へ来る用事がいくつもある。",
+          "refs": [
+            "banks"
+          ]
+        },
+        {
+          "label": "人気",
+          "text": "違う用事で立ち寄る人が多いからこそ、四つ角はほかの銀行にも魅力的に映る。",
+          "refs": [
+            "banks"
+          ]
+        },
+        {
+          "label": "置換",
+          "text": "やがて四隅が同じ用途になり、買い物や寄り道の理由が移ってしまう。",
+          "refs": [
+            "banks"
+          ]
+        },
+        {
+          "label": "含意",
+          "text": "新しい店の業種だけでなく、それと入れ替わりに消える用事を数える。",
+          "refs": [
+            "banks",
+            "diversity"
+          ]
+        }
+      ],
+      "limit": "銀行そのものを排除する勧めではない。この交差点での出来事をすべての街に当てはめない。",
+      "refs": [
+        "banks"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "show",
+      "title": "同じ劇場、同じ観客数。昼の食堂にはどちらが効くか",
+      "context": "架空の駅前。オフィス客は昼に駅前通りの食堂に来る。劇場の客は夜に来るとする。",
+      "sides": [
+        {
+          "label": "A　改札 → 連絡通路 → 劇場",
+          "support": "夜の人出は増え、劇場までの移動は短い。",
+          "limit": "食堂のある道を通らないので、食堂が新しい客に出会う機会は増えにくい。",
+          "refs": [
+            "diversity"
+          ]
+        },
+        {
+          "label": "B　改札 → 食堂の前 → 劇場",
+          "support": "昼と夜の客が同じ路面を使う。営業時間が合えば、夜にも店に入れる。",
+          "limit": "客が店を必要としない、あるいは食堂が昼だけの営業なら、経路を変えるだけでは足りない。",
+          "refs": [
+            "diversity"
+          ]
+        }
+      ],
+      "synthesis": "劇場を建てたという一行では両案を区別できない。道、営業時間、実際の利用を重ねると違いが出る。",
+      "refs": [
+        "diversity",
+        "errata"
+      ],
+      "sectionIds": [
+        "routes",
+        "erratum",
+        "field"
+      ]
+    },
+    {
+      "id": "street",
+      "title": "人を見ることと、人をそっとしておくこと",
+      "context": "同じ通りで、著者は正反対に見える二つの態度を評価している。",
+      "sides": [
+        {
+          "label": "父娘を見守る人々",
+          "support": "道で異変があれば、事情を知らない人も立ち止まって様子を見る。",
+          "limit": "その場面を見ただけで、犯罪だったと断定することはできない。",
+          "refs": [
+            "ballet"
+          ]
+        },
+        {
+          "label": "鍵を預かるジョー",
+          "support": "誰を家に迎えるかは当人の問題だとわきまえている。",
+          "limit": "他人の用事に立ち入らないからといって、公の場所で起きる困り事まで放置するわけではない。",
+          "refs": [
+            "keys"
+          ]
+        }
+      ],
+      "synthesis": "公私の境は塀の位置だけでなく、何を知る必要があり、何を聞かなくてよいかにも現れる。",
+      "refs": [
+        "keys",
+        "ballet",
+        "safety"
+      ],
+      "sectionIds": [
+        "eyes",
+        "key"
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "訳者の疑問にソウルの研究は答えたか",
+      "context": "条件を整えれば街の活気を再現できるか、という問いと、歩行の選択を予測できるか、という問いを区別する。",
+      "sides": [
+        {
+          "label": "山形浩生の問い",
+          "support": "形を変えない公園の利用が時代によって変わるなら、形だけでは変化を説明しにくい。",
+          "limit": "だからといって道のつながりや建物の条件の影響がゼロだと決まるわけではない。",
+          "refs": [
+            "translator"
+          ]
+        },
+        {
+          "label": "ソウルの研究",
+          "support": "徒歩と自動車の選択を時間帯に分け、街の条件との関連を調べた。",
+          "limit": "人の移動手段の分析は、公園の活気の変遷や店の存続をそのまま測るものではない。",
+          "refs": [
+            "analysis",
+            "seoul"
+          ]
+        }
+      ],
+      "synthesis": "街の形が人の行動と関係することと、その形を造れば望む結果を再現できることの間には、なお距離がある。",
+      "refs": [
+        "translator",
+        "analysis"
+      ],
+      "sectionIds": [
+        "limits",
+        "seoul",
+        "complex"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "lunch",
+      "level": "foundation",
+      "q": "昼の行列と、店の経営の厳しさが両立する理由は。",
+      "a": "昼しか需要のない店では、客の集中するわずかな時間で、一日分の場所を支える経費を稼ぐ必要がある。",
+      "refs": [
+        "diversity"
+      ],
+      "sectionIds": [
+        "lunch"
+      ]
+    },
+    {
+      "id": "primary",
+      "level": "foundation",
+      "q": "同じ食堂でも、一次用途に近い働きをするのはどんな場合か。",
+      "a": "仕事のついでに寄る人ばかりでなく、その店や店の集まりを目当てに地区を訪れる人がいる場合。",
+      "refs": [
+        "diversity"
+      ],
+      "sectionIds": [
+        "primary"
+      ]
+    },
+    {
+      "id": "density",
+      "level": "foundation",
+      "q": "住宅密度が高いのに、住む人が窮屈ではない例を作れるか。",
+      "a": "同じ面積の土地に多くの住戸があり、各住戸内では人数に対して十分な広さがある場合。戸数の密度と住戸内の過密を分ける。",
+      "refs": [
+        "diversity"
+      ],
+      "sectionIds": [
+        "density"
+      ]
+    },
+    {
+      "id": "mix",
+      "level": "compare",
+      "q": "住宅とオフィスが隣り合っても、混合が機能しない理由を三つ挙げると。",
+      "a": "通る道が別々、同じ店を使わない、どちらかの人数が他方を支えるにはわずかすぎる。異なる時刻に人が来るだけでは足りない。",
+      "refs": [
+        "diversity",
+        "errata"
+      ],
+      "sectionIds": [
+        "night",
+        "erratum",
+        "routes"
+      ]
+    },
+    {
+      "id": "contact",
+      "level": "compare",
+      "q": "父娘を見守ることと、総菜店が鍵の使い道を聞かないことは矛盾するか。",
+      "a": "公道の困り事には気づいても、家に招く相手の事情を知る必要はない。世間の目が何にでも及ぶことを勧めているのではない。",
+      "refs": [
+        "keys",
+        "ballet"
+      ],
+      "sectionIds": [
+        "eyes",
+        "key"
+      ]
+    },
+    {
+      "id": "four",
+      "level": "compare",
+      "q": "銀行が一つあることと、銀行が四隅を占めることの違いは何か。",
+      "a": "一つなら買い物などほかの用事に一種類の目的が加わる。四つに増やす過程で、元の訪問目的をいくつも失うことがある。",
+      "refs": [
+        "banks"
+      ],
+      "sectionIds": [
+        "corners"
+      ]
+    },
+    {
+      "id": "vacant",
+      "level": "synthesis",
+      "q": "築年の違う建物を残した地区で、小さな実験的な店が開けない。次に何を確かめるか。",
+      "a": "坪単価だけでなく最小区画の大きさも調べ、実際に負担する費用に幅があるかを確かめる。見た目の違いが経費の違いとは限らない。",
+      "refs": [
+        "diversity"
+      ],
+      "sectionIds": [
+        "rent",
+        "shop"
+      ]
+    },
+    {
+      "id": "test",
+      "level": "synthesis",
+      "q": "ソウルの歩行研究を使って、古い建物が店の廃業を防ぐと説明できるか。",
+      "a": "直接にはできない。歩行と自動車の選択が主な指標だからだ。店の存続を検討するなら、賃料や入退店を継続して追う必要がある。",
+      "refs": [
+        "analysis",
+        "seoul"
+      ],
+      "sectionIds": [
+        "seoul",
+        "limits"
+      ]
+    },
+    {
+      "id": "hours",
+      "level": "synthesis",
+      "q": "夜に客がいなかったので、夜の需要はゼロだ。この観察のどこを疑うか。",
+      "a": "営業時間、通りを実際に使った人の数、調査した曜日を確認する。店が閉まっていた場合、入店ゼロだけで需要がないとは言えない。",
+      "refs": [
+        "diversity",
+        "analysis"
+      ],
+      "sectionIds": [
+        "field",
+        "routes"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1章",
+      "title": "はじめに",
+      "sectionIds": [],
+      "note": "序文の著者の回想には触れるが、第1章本文は未照合。",
+      "state": "missing",
+      "refs": [
+        "contents",
+        "foreword"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "歩道の使い道　治安",
+      "sectionIds": [
+        "shifts",
+        "eyes"
+      ],
+      "note": "三つの条件、父娘の場面、時間の移り変わりと酒場を確認。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "safety",
+        "ballet"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "歩道の使い道　ふれあい",
+      "sectionIds": [
+        "key"
+      ],
+      "note": "鍵を預ける場面とプライバシーの論点に限定。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "keys"
+      ]
+    },
+    {
+      "part": "第4章",
+      "title": "歩道の使い道　子供たちをとけこませる",
+      "sectionIds": [],
+      "note": "第2章に出る少女の事例を、第4章の検証には数えていない。",
+      "state": "missing",
+      "refs": [
+        "contents"
+      ]
+    },
+    {
+      "part": "第5章",
+      "title": "近隣公園の使い道",
+      "sectionIds": [
+        "park",
+        "limits"
+      ],
+      "note": "原著の冒頭で問いを逆転する箇所と、訳者による後年の批判を区別。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "park",
+        "translator"
+      ]
+    },
+    {
+      "part": "第6章",
+      "title": "都市近隣の使い道",
+      "sectionIds": [],
+      "note": "訳者の人的ネットワークへの言及はあるが、この章自体は未照合。",
+      "state": "missing",
+      "refs": [
+        "contents",
+        "translator"
+      ]
+    },
+    {
+      "part": "第7章",
+      "title": "多様性を生み出すもの",
+      "sectionIds": [
+        "primary",
+        "complex"
+      ],
+      "note": "四条件の組み合わせと、各地区で成立するものの違いを確認。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "diversity"
+      ]
+    },
+    {
+      "part": "第8章",
+      "title": "混合一次用途の必要性",
+      "sectionIds": [
+        "lunch",
+        "night",
+        "erratum",
+        "routes",
+        "primary",
+        "field"
+      ],
+      "note": "昼間人口と商いの時間、一次用途と二次的な多様性、三つの条件を照合。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "diversity",
+        "errata"
+      ]
+    },
+    {
+      "part": "第9章",
+      "title": "小さな街区の必要性",
+      "sectionIds": [
+        "blocks"
+      ],
+      "note": "西88丁目の街路図と、形式だけの遊歩道への留保を確認。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "diversity"
+      ]
+    },
+    {
+      "part": "第10章",
+      "title": "古い建物の必要性",
+      "sectionIds": [
+        "rent"
+      ],
+      "note": "新築費、商いの経費、新しい試みの関係を確認。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "diversity"
+      ]
+    },
+    {
+      "part": "第11章",
+      "title": "密集の必要性",
+      "sectionIds": [
+        "density"
+      ],
+      "note": "住戸の密度と住戸内の過密、密度が高いだけでは不十分な理由を確認。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "diversity"
+      ]
+    },
+    {
+      "part": "第12章",
+      "title": "多様性をめぐる妄言いくつか",
+      "sectionIds": [
+        "shop"
+      ],
+      "note": "用途の種類と間口の大きさをめぐる議論に絞った。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "diversity"
+      ]
+    },
+    {
+      "part": "第13章",
+      "title": "多様性の自滅",
+      "sectionIds": [
+        "corners"
+      ],
+      "note": "四つ角を銀行が占めた例を照合し、用途の置き換わりとして読んだ。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "banks"
+      ]
+    },
+    {
+      "part": "第14章",
+      "title": "境界の恐るべき真空地帯",
+      "sectionIds": [],
+      "note": "ソウルの研究で挙がった境界の影響は原著第14章の検証と区別。",
+      "state": "missing",
+      "refs": [
+        "contents",
+        "analysis"
+      ]
+    },
+    {
+      "part": "第15章",
+      "title": "スラム化と脱スラム化",
+      "sectionIds": [],
+      "note": "地区の経年変化を扱う本章の本文は未照合。",
+      "state": "missing",
+      "refs": [
+        "contents"
+      ]
+    },
+    {
+      "part": "第16章",
+      "title": "ゆるやかなお金と怒涛のお金",
+      "sectionIds": [],
+      "note": "第10章の建築費の議論と資金供給の議論を混同しないため、ここは未照合とした。",
+      "state": "missing",
+      "refs": [
+        "contents"
+      ]
+    },
+    {
+      "part": "第17章",
+      "title": "住宅補助",
+      "sectionIds": [],
+      "note": "第8章の特定の開発計画への批判から本章の政策論を推定しない。",
+      "state": "missing",
+      "refs": [
+        "contents"
+      ]
+    },
+    {
+      "part": "第18章",
+      "title": "都市の侵食か自動車の削減か",
+      "sectionIds": [],
+      "note": "交通手段を扱う後続研究をこの章の本文に代えていない。",
+      "state": "missing",
+      "refs": [
+        "contents"
+      ]
+    },
+    {
+      "part": "第19章",
+      "title": "視覚的秩序　その限界と可能性",
+      "sectionIds": [],
+      "note": "街の見え方に関する本章の本文は未照合。",
+      "state": "missing",
+      "refs": [
+        "contents"
+      ]
+    },
+    {
+      "part": "第20章",
+      "title": "プロジェクトを救うには",
+      "sectionIds": [],
+      "note": "既存開発をどう扱うかについての具体策は未照合。",
+      "state": "missing",
+      "refs": [
+        "contents"
+      ]
+    },
+    {
+      "part": "第21章",
+      "title": "地区の行政と計画",
+      "sectionIds": [],
+      "note": "行政組織への提案は未照合。",
+      "state": "missing",
+      "refs": [
+        "contents"
+      ]
+    },
+    {
+      "part": "第22章",
+      "title": "都市とはどういう種類の問題か",
+      "sectionIds": [
+        "complex"
+      ],
+      "note": "関連する訳者解説と後代の研究への案内のみ。第22章の本文は未照合。",
+      "state": "missing",
+      "refs": [
+        "contents",
+        "translator",
+        "analysis"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "第1章　はじめに",
+      "question": "著者は何を調べるつもりで書き始めたのか。",
+      "state": "後年の序文を参照。章本文は未照合",
+      "refs": [
+        "contents",
+        "foreword"
+      ]
+    },
+    {
+      "label": "第I部　都市の独特の性質",
+      "question": "道の異変に気づくことと、近所の人の私生活に踏み込まないことは両立するか。",
+      "state": "第2・3・5章の一部",
+      "refs": [
+        "contents",
+        "keys",
+        "safety",
+        "park"
+      ]
+    },
+    {
+      "label": "第II部　都市の多様性の条件",
+      "question": "違う時間に、同じ店を支えられるのはどんな街か。",
+      "state": "第7〜12章の一部",
+      "refs": [
+        "contents",
+        "diversity",
+        "errata"
+      ]
+    },
+    {
+      "label": "第III部　衰退と再生をもたらす力",
+      "question": "いちばん便利な場所を取り合ううちに、なぜそこが不便になるのか。",
+      "state": "第13章の一部",
+      "refs": [
+        "contents",
+        "banks"
+      ]
+    },
+    {
+      "label": "第IV部　ちがった方策",
+      "question": "人、道、商いを別々に採点して街を理解できるか。",
+      "state": "関連解説を参照。章本文は未照合",
+      "refs": [
+        "contents",
+        "translator",
+        "analysis"
+      ]
+    }
+  ],
+  "gaps": [
+    "全22章のうち、英語原著の第2・3・5・7〜13章の該当箇所を読んだ。第1・4・6・14〜22章の本文および山形訳の全編は未照合。",
+    "174頁は訳者が公開した初刷りの訂正箇所。手元の版ですでに補われている場合もあり、すべての刷を比較したものではない。",
+    "就業者数や四つ角の銀行は著者が当時記述した事例。現在のマンハッタンやフィラデルフィアの状況を示すデータではない。",
+    "駅と劇場の二案、店の扉を二度見る実習は本ガイドの作例。営業記録や地域別の安全性を実測したわけではない。"
+  ],
+  "seo": {
+    "title": "ジェイン・ジェイコブズ『アメリカ大都市の死と生』の要点｜昼の行列と夜の空席",
+    "description": "ジェイン・ジェイコブズ『アメリカ大都市の死と生』の四条件を、昼に客が殺到するのに店が足りない街から解説。山形浩生訳の初刷り174頁の訂正、四隅が銀行になった交差点、ソウルでの研究も読み合わせます。",
+    "primaryKeyword": "アメリカ大都市の死と生",
+    "intro": "見落としやすいのは、山形浩生訳の初刷りで一文が抜けたところだ。地図ではうまく配置できているように見える住宅と職場を、今度は人数で比べてみよう。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads historical demand proxy, JP・日本語、2025-12〜2026-11",
+    "suggestSource": "Google 検索候補。6種語・10リクエスト成功、空白を除いた一致の出現数。",
+    "competitionNote": "広告競合指数は自然検索で上位を取れる確率ではない。月間検索数0は需要の不在を保証しない。",
+    "keywords": [
+      {
+        "keyword": "アメリカ大都市の死と生",
+        "normalized": "アメリカ 大 都市 の 死 と 生",
+        "monthlySearches": 390,
+        "adsCompetitionIndex": 9,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "書名を指定する読者に原著の例を届ける"
+      },
+      {
+        "keyword": "アメリカ大都市の死と生 要約",
+        "normalized": "アメリカ 大 都市 の 死 と 生 要約",
+        "monthlySearches": 50,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "四条件の一覧だけでなくなぜ昼に店が足りなくなるか示す"
+      },
+      {
+        "keyword": "アメリカ大都市の死と生 ジェイコブズ",
+        "normalized": "アメリカ 大 都市 の 死 と 生 ジェイコブズ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "著者と書名の照合"
+      },
+      {
+        "keyword": "ジェイン ジェイコブズ",
+        "normalized": "ジェイン ジェイコブズ",
+        "monthlySearches": 390,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "著者の街路観から一冊の読解へ"
+      },
+      {
+        "keyword": "ジェイコブズ 4つの条件",
+        "normalized": "ジェイコブズ 4 つの 条件",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "四つの条件を同じ店の視点から結ぶ"
+      },
+      {
+        "keyword": "都市の多様性 4条件",
+        "normalized": "都市 の 多様 性 4 条件",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "多様性の条件を具体例で見る"
+      },
+      {
+        "keyword": "ジェイコブズ 街路の目",
+        "normalized": "ジェイコブズ 街路 の 目",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "街路の目と私生活の境を区別"
+      },
+      {
+        "keyword": "ジェイコブズ 歩道のバレエ",
+        "normalized": "ジェイコブズ 歩道 の バレエ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "著者が時間を圧縮して書いた点に触れる"
+      },
+      {
+        "keyword": "アメリカ大都市の死と生 目次",
+        "normalized": "アメリカ 大 都市 の 死 と 生 目次",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "22章の目次と抜粋の範囲を対応づける"
+      },
+      {
+        "keyword": "アメリカ大都市の死と生 新版",
+        "normalized": "アメリカ 大 都市 の 死 と 生 新版",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "山形訳の初刷りの訂正を原著と照らす"
+      },
+      {
+        "keyword": "ジェイン ジェイコブズ 都市計画",
+        "normalized": "ジェイン ジェイコブズ 都市 計画",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 5,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "抽象的な計画と実際の行動を対比する"
+      },
+      {
+        "keyword": "ジェイコブズ 古い建物",
+        "normalized": "ジェイコブズ 古い 建物",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "家賃と見た目の違いを示す"
+      },
+      {
+        "keyword": "ジェイン ジェイコブズ 本",
+        "normalized": "ジェイン ジェイコブズ 本",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 54,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "著作一覧のページではない"
+      },
+      {
+        "keyword": "アメリカ大都市の死と生 読書感想文",
+        "normalized": "アメリカ 大 都市 の 死 と 生 読書 感想 文",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "提出用原稿を用意するのではない"
+      },
+      {
+        "keyword": "ジェイン ジェイコブス",
+        "normalized": "ジェイン ジェイコブス",
+        "monthlySearches": 90,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "人名の表記違いとして把握。表示は対象版に合わせる"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "アメリカ大都市の死と生 要約",
+        "intent": "行列と出店の関係を読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "ジェイコブズ 4つの条件",
+        "intent": "四条件の具体例を確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "都市の多様性 4条件",
+        "intent": "四条件の相互作用を図で追う",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "アメリカ大都市の死と生",
+        "intent": "著者の観察から結論を読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "アメリカ大都市の死と生 理解確認",
+        "intent": "自分の街で試す",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "ジェイン ジェイコブズ 都市計画",
+        "intent": "全体の構成を見渡す",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "アメリカ大都市の死と生 目次",
+        "intent": "各章に対応する解説を探す",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "アメリカ大都市の死と生 新版",
+        "intent": "初刷りの正誤表を確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "アメリカ大都市の死と生 実例",
+        "intent": "観察と応用を対照",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "アメリカ大都市の死と生 ジェイコブズ",
+        "intent": "説明の出典をたどる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-lunch",
+        "keyword": "アメリカ大都市の死と生 ロウアーマンハッタン",
+        "intent": "昼は満席。なのに二軒目が続かない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-night",
+        "keyword": "アメリカ大都市の死と生 時間帯",
+        "intent": "地図には「住宅」もある。でも昼の人口の約1％だった",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-erratum",
+        "keyword": "アメリカ大都市の死と生 新版",
+        "intent": "山形訳174頁の訂正が、四条件の読み方を変える",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-routes",
+        "keyword": "アメリカ大都市の死と生 複合用途",
+        "intent": "駅の隣に劇場を置く。出口はどちらを向いているか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-shifts",
+        "keyword": "ジェイコブズ 歩道のバレエ",
+        "intent": "朝は港の人、夜は別の顔ぶれ。同じ酒場の二交替",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-eyes",
+        "keyword": "ジェイコブズ 街路の目",
+        "intent": "肉屋の人が店から出てきた。事件は起きていなかった",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-key",
+        "keyword": "アメリカ大都市の死と生 プライバシー",
+        "intent": "鍵を預けられるのは、私のことを詮索しないから",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-park",
+        "keyword": "アメリカ大都市の死と生 公園",
+        "intent": "公園が街に何をしてくれるか。主語を逆にする",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-primary",
+        "keyword": "アメリカ大都市の死と生 一次用途",
+        "intent": "人を連れてくる場所と、その人たちを相手に育つ店",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-blocks",
+        "keyword": "アメリカ大都市の死と生 街区",
+        "intent": "一本隣なのに、暮らしの中では遠い",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-rent",
+        "keyword": "ジェイコブズ 古い建物",
+        "intent": "古い建物を直して、新しい店が入れなくなるとき",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-density",
+        "keyword": "アメリカ大都市の死と生 密集",
+        "intent": "一ヘクタールに何戸か。一部屋に何人か",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-shop",
+        "keyword": "アメリカ大都市の死と生 用途規制",
+        "intent": "食料品店は入れてよいか、という問いでは決まらない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-corners",
+        "keyword": "アメリカ大都市の死と生 多様性の自滅",
+        "intent": "人気の交差点を買いに来た銀行は、買ったものを消した",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-limits",
+        "keyword": "アメリカ大都市の死と生 山形浩生",
+        "intent": "同じ形の公園が、別の時代には使われるとしたら",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-seoul",
+        "keyword": "アメリカ大都市の死と生 ソウル",
+        "intent": "ソウルで測れたもの、測っていないもの",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-complex",
+        "keyword": "アメリカ大都市の死と生 複雑性",
+        "intent": "四つ全部に丸をつけても、同じ店には来ない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-field",
+        "keyword": "アメリカ大都市の死と生 観察",
+        "intent": "観察メモ：同じ扉を昼と夜に二度見る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-time",
+        "keyword": "アメリカ大都市の死と生 時間の偏り",
+        "intent": "一日分の客が昼に来る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-primary",
+        "keyword": "アメリカ大都市の死と生 一次用途",
+        "intent": "そこへ行く理由",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-secondary",
+        "keyword": "アメリカ大都市の死と生 二次的な多様性",
+        "intent": "来る人に応じて育つ店",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-sharing",
+        "keyword": "アメリカ大都市の死と生 店の共有",
+        "intent": "同じ扉を別々の時間に開ける",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-scale",
+        "keyword": "アメリカ大都市の死と生 規模の釣り合い",
+        "intent": "片方がごく少数ではないか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-blocks",
+        "keyword": "アメリカ大都市の死と生 小さな街区",
+        "intent": "途中で曲がる選択肢",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-aged",
+        "keyword": "アメリカ大都市の死と生 古い建物",
+        "intent": "払える経費の幅",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-concentration",
+        "keyword": "アメリカ大都市の死と生 密集",
+        "intent": "支え手が近くにいる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-ballet",
+        "keyword": "アメリカ大都市の死と生 歩道のバレエ",
+        "intent": "用事のリレー",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-eyes",
+        "keyword": "アメリカ大都市の死と生 街路の目",
+        "intent": "異変に気づける位置にいる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-privacy",
+        "keyword": "アメリカ大都市の死と生 節度のある信頼",
+        "intent": "知っていても聞かない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-loss",
+        "keyword": "アメリカ大都市の死と生 多様性の自滅",
+        "intent": "成功した店ばかりが並ぶ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-complex",
+        "keyword": "アメリカ大都市の死と生 組み合わせの効果",
+        "intent": "条件が互いの効き方を変える",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-lunch",
+        "keyword": "アメリカ大都市の死と生 昼の行列と、夜の空席",
+        "intent": "再開発計画の数字と、訳者が補った一文を読む。",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-street",
+        "keyword": "アメリカ大都市の死と生 人が出入りする場所で生まれる信頼",
+        "intent": "一軒の酒場から、窓、鍵の引き出し、公園へ。",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-conditions",
+        "keyword": "アメリカ大都市の死と生 多様性の四条件を、店の側から見る",
+        "intent": "客の時間、道のつながり、払える家賃、人の集まり方を順に変えてみる。",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-failure",
+        "keyword": "アメリカ大都市の死と生 うまくいくと、なぜ壊れるのか",
+        "intent": "小さな店の間口と、四隅を銀行が占めた交差点。",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-test",
+        "keyword": "アメリカ大都市の死と生 自分の街でも同じことが起きるか",
+        "intent": "訳者の疑問とソウルの研究を踏まえ、観察から言える範囲を決める。",
+        "evidence": "editorial_candidate"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.books.or.jp/book-details/9784306072749",
+        "note": "対象の新版と訳者がわかる。"
+      },
+      {
+        "url": "https://nanyodo.com/products/30607274",
+        "note": "全22章の構成を確認できる。"
+      },
+      {
+        "url": "https://cruel.org/books/deathlife/",
+        "note": "初刷りの脱落を照らせる。"
+      },
+      {
+        "url": "https://cruel.org/books/deathlife/deathlifetransnotefull.pdf",
+        "note": "著者の観察と反論を取り違えないための解説。"
+      },
+      {
+        "url": "https://journals.sagepub.com/doi/10.1177/0739456X14568021",
+        "note": "原著の条件を別の都市で測った研究。"
+      }
+    ],
+    "angle": "昼の混雑と経営の難しさを同じ時刻表で読み解き、邦訳の初刷り正誤と英語原著を照合。四条件の実効性を架空の劇場二案とソウルの研究で試す。"
+  }
+}

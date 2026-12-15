@@ -1055,24 +1055,24 @@
     "intro": "いちねんゆうはん。中江兆民が病床で書いた随想には、死を前にした心境だけでなく、新聞の政局評から文楽の語り分けまでが並びます。残り時間を何で測るのか。明治の役所の印判を、なぜ納税者の時間の問題と考えるのか。三部を横断して読み、博文館1901年版の該当箇所に戻れるようにしました。",
     "checkedAt": "2026-12-16",
     "market": "JP / ja",
-    "demandSource": "検索数・広告競合の実測なし。SERPとサジェストの観測は需要の測定ではない。",
+    "demandSource": "Google Ads 過去の指標（日本・日本語、2025年12月〜2026年11月の月平均、2026年12月16日取得）。",
     "suggestSource": "Googleサジェスト JP/ja（2026-12-16 JST）。親語『一年有半』等6クエリを応答200で観測。suggestHitsは完全一致候補を返したテストクエリ数であり、月間検索数ではない。",
-    "competitionNote": "monthlySearches / adsCompetitionIndex の0は未計測を表す入力上の値。需要ゼロや自然検索難易度を示さない。",
+    "competitionNote": "明細が返らない語は需要ゼロとは判定しない。広告競合指数は自然検索の上位表示難度ではない。近似語の件数は合算しない。",
     "keywords": [
       {
         "keyword": "一年有半",
-        "normalized": "一年有半",
-        "monthlySearches": 0,
-        "adsCompetitionIndex": 0,
+        "normalized": "一 年 有 半",
+        "monthlySearches": 140,
+        "adsCompetitionIndex": 4,
         "suggestHits": 1,
         "role": "primary",
         "reason": "書名そのもの。検索結果には出版社、書誌、辞典があり、どの本かと概要を知りたい意図を観測。"
       },
       {
         "keyword": "一年有半 中江兆民",
-        "normalized": "一年有半 中江兆民",
-        "monthlySearches": 0,
-        "adsCompetitionIndex": 0,
+        "normalized": "一 年 有 半 中江 兆民",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 21,
         "suggestHits": 2,
         "role": "secondary",
         "reason": "著者込みで作品を特定。親語と完全一致クエリの両方で候補を観測。"

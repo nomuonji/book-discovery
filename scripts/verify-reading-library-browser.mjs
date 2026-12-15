@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { chromium } from "playwright";
 import { createServer } from "node:http";
-import { readFile, mkdir } from "node:fs/promises";
+import { readFile, mkdir, stat } from "node:fs/promises";
 import { resolve, extname, sep } from "node:path";
 
 const root=resolve("out");
@@ -9,8 +9,9 @@ const types={".html":"text/html; charset=utf-8",".css":"text/css",".js":"text/ja
 const server=createServer(async(req,res)=>{
   try {
     const p=decodeURIComponent(new URL(req.url,"http://localhost").pathname);
-    const target=resolve(root,"."+p+(p.endsWith("/")?"index.html":""));
+    let target=resolve(root,"."+p+(p.endsWith("/")?"index.html":""));
     if(!target.startsWith(root+sep))throw Error("invalid path");
+    if(!p.endsWith("/") && (await stat(target)).isDirectory()){res.writeHead(308,{location:p+"/"});res.end();return;}
     const b=await readFile(target);
     res.writeHead(200,{"content-type":types[extname(target)]??"application/octet-stream"});res.end(b);
   } catch {res.writeHead(404);res.end("Not found");}
@@ -28,10 +29,17 @@ try {
     const listing=await page.goto(base+"/library/");
     assert.equal(listing.status(),200);
     const link=page.locator('main a[href^="/library/"]').first();
+    const href=await link.getAttribute("href");
+    assert(href&&/^\/library\/[a-z0-9-]+\/$/.test(href),"Expected canonical static dossier link: "+href);
+    const direct=await page.request.get(base+href);assert.equal(direct.status(),200);
+    const noSlash=await page.request.get(base+href.slice(0,-1),{maxRedirects:0});assert.equal(noSlash.status(),308);assert.equal(noSlash.headers().location,href);
     await link.click();
-    await page.waitForURL("**/library/*/");
+    await page.waitForURL(url=>url.pathname.replace(/\/$/,"")===href.replace(/\/$/,""));
     await page.locator("main h1").waitFor();
+    await page.locator("#sources").waitFor();
+    assert.equal(await page.locator('link[rel="canonical"]').getAttribute("href"),"https://books.antonbase.com"+href);
     assert.match(await page.locator("main h1").textContent(),/世界史の構造/);
+    await page.screenshot({path:"reading-library-check/"+width+"-initial.png",fullPage:true});
     const result=await page.evaluate(()=>{
       const anchors=[...document.querySelectorAll('main a[href^="#"]')];
       return {width:document.documentElement.scrollWidth,viewport:innerWidth,broken:anchors.filter(a=>!document.getElementById(decodeURIComponent(a.hash.slice(1)))).map(a=>a.hash)};

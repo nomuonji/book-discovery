@@ -8,6 +8,7 @@ import quixote from "@/data/reading-library/quixote.json";
 // Optional modules are checked against their actual data structure.
 export type ReadingDossier = typeof karatani & {
   workScope?: typeof quixote.workScope;
+  frontMatterReading?: typeof quixote.frontMatterReading;
   themeGroups?: typeof quixote.themeGroups;
   timeline?: typeof rur.timeline;
   comparisons?: typeof rur.comparisons;

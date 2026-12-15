@@ -777,6 +777,76 @@
       "checked": "2026-12-15",
       "evidenceClass": "同一原典の章別参照",
       "accessNote": "今回直接閲覧した抽出本文：70章8–27、71章82–85、73章200–216行。全章精読ではない。"
+    },
+    {
+      "id": "history-print",
+      "title": "グラスゴー大学図書館：初期刊本と続篇",
+      "publisher": "University of Glasgow Library",
+      "url": "https://www.gla.ac.uk/myglasgow/library/files/special/exhibns/hispanica/literature.html",
+      "type": "大学図書館の所蔵資料解説",
+      "evidenceClass": "書誌・出版史",
+      "accessNote": "62–69行。1605年版、1612年英訳、1614年仏訳・別続篇、1615年後篇。",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "crit-close",
+      "title": "Anthony Close, A Companion to Don Quixote, Introduction",
+      "publisher": "Cambridge Core / Tamesis",
+      "url": "https://www.cambridge.org/core/books/abs/companion-to-don-quixote/introduction/457A12D0D4AC5286E82CDC5B2DC0C19A",
+      "type": "研究書の公開概要",
+      "evidenceClass": "研究者による解釈",
+      "accessNote": "449–455行の公開Summary。章全文は未確認。",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "crit-martin",
+      "title": "Adrienne L. Martín, Humor and violence in Cervantes",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-cervantes/humor-and-violence-in-cervantes/ECA2075209F4E60C0F43DAE37F0CF430",
+      "type": "研究書の公開概要",
+      "evidenceClass": "研究者による解釈・批評史",
+      "accessNote": "12–15行。Bloomのロマン主義的読解の紹介と、笑いと暴力の関係という問題設定。Bloom原著・章全文は未確認。",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "crit-morisco",
+      "title": "Elizabeth Liliann Blakemore (2026), Articulating morisco Difference in Lope de Vega and Cervantes",
+      "publisher": "Renaissance Studies / Wiley",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/rest.70044",
+      "type": "学術論文（公開本文）",
+      "evidenceClass": "歴史的背景・研究者による解釈",
+      "accessNote": "2026-07-01公開。86–96行、359–391行を重点確認。追放の歴史、ゾライダ・リコーテ・アナの言語・信仰・帰属。論文全節の精読ではない。",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "crit-law",
+      "title": "Contreras Aguirre & Miranda Montecinos (2018), Don Quijote y su visión de la justicia y el derecho",
+      "publisher": "CES Derecho 9(1), 3–12 / OpenAlex掲載抄録",
+      "url": "https://openalex.org/W2883604656",
+      "type": "学術論文の公開抄録（書誌DB）",
+      "evidenceClass": "研究者による解釈",
+      "accessNote": "39–43行。DOI 10.21615/cesder.9.1.1。掲載誌のページ取得不能のため抄録のみ確認。",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "crit-marcela",
+      "title": "Herman Iventosch (1974), Cervantes and Courtly Love: The Grisóstomo-Marcela Episode of Don Quixote",
+      "publisher": "PMLA 89(1), 64–76 / Cambridge Core",
+      "url": "https://www.cambridge.org/core/journals/pmla/article/abs/cervantes-and-courtly-love-the-grisostomomarcela-episode-of-don-quixote/A1EE19ED5E8F1F9015D315D1C5676CA2",
+      "type": "学術論文の公開抄録・注",
+      "evidenceClass": "研究者による解釈",
+      "accessNote": "442–444行、518–523行。宮廷風恋愛・牧歌文学の自由という文脈。全文未確認。",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "history-press",
+      "title": "John O’Neill (2015), The Printing of the Second Part of Don Quijote and Ocho comedias",
+      "publisher": "The Library 16(1), 3–23 / Oxford Academic",
+      "url": "https://academic.oup.com/library/article-abstract/16/1/3/954979?login=false",
+      "type": "学術論文の公開抄録",
+      "evidenceClass": "出版史の研究",
+      "accessNote": "24–26行。マドリード印刷所の並行制作と1615年刊行物の関係。全文未確認。",
+      "checked": "2026-12-15"
     }
   ],
   "concepts": [
@@ -2103,6 +2173,66 @@
       "body": "騎士は子どもの言葉と逃げる兎をドルシネーアに関する不吉な予兆と捉える。サンチョは同じ出来事を反対の意味に読み直し、言葉の本来の事情も確認する。象徴的な読みが可能であることは、それが現実の証拠になることを意味しない。",
       "refs": [
         "p2-return-critique"
+      ]
+    },
+    {
+      "id": "publication-history",
+      "heading": "実際の出版史が物語の内部へ入り込む",
+      "stance": "出版史と後篇3・59・62・72章",
+      "body": "前篇の刊行は1605年、アベジャネーダ名義の別続篇は1614年、セルバンテスの後篇は1615年である。グラスゴー大学所蔵資料の解説では、後篇刊行前に英訳・仏訳も登場していた。読者がすでに前篇を知るという仕掛けは、こうした現実の読書市場に重なる。O’Neill（2015）は、当時の印刷所が複数の仕事を並行処理していたことを指摘する。後篇刊行の時期を贋作への反発だけで説明するのは適切でない。出版史の事実と、後篇が出版を自己言及的に利用するという読解を区別する。",
+      "refs": [
+        "history-print",
+        "history-press",
+        "p2-fake",
+        "p2-barcelona",
+        "p2-end"
+      ]
+    },
+    {
+      "id": "comedy-reception",
+      "heading": "喜劇としての騎士と、理想を追う英雄としての騎士",
+      "stance": "批評史・全巻横断",
+      "body": "Anthony Closeは喜劇を作品の基本形式とする立場をとり、深さは二人の人物造形にもあると考える。Adrienne L. Martínが紹介するHarold Bloomは、主人公を英雄として評価するロマン主義的な読みに立つ。両者の対立は、風車の失敗や公爵家の悪戯を笑いとして捉えるか、敗北後の約束や友情の価値を重視するかという読みの違いに関係する。喜劇であることは悲哀を排除せず、英雄性を認めることも介入による被害を正当化しない。研究者の立場を紹介した上で、このガイドでは両方の場面を照合する。",
+      "refs": [
+        "crit-close",
+        "crit-martin",
+        "p1-early",
+        "p2-return-critique",
+        "p2-defeat",
+        "p2-end"
+      ]
+    },
+    {
+      "id": "pastoral-context",
+      "heading": "マルセーラの自由を牧歌文学の伝統から読む",
+      "stance": "前篇12〜14章・文学史",
+      "body": "Iventosch（1974）はこの挿話を、宮廷風恋愛へのパロディーとルネサンス牧歌文学における自由の問題に位置づける。したがってマルセーラの発言は、現代の自己決定の理念から共感できるだけでなく、当時の文学が恋愛と苦悩をどのように語っていたかに対する応答として読める。現代の権利論を作者にそのまま帰属させず、既存の恋愛物語の形式と本人の反論のずれに注目する。",
+      "refs": [
+        "crit-marcela",
+        "p1-marcela",
+        "p1-rumor"
+      ]
+    },
+    {
+      "id": "morisco-history",
+      "heading": "モリスコ追放と、誰が帰属を証明しなければならないか",
+      "stance": "歴史的背景・前篇40〜41章／後篇54・63章",
+      "body": "モリスコとは、イベリア半島のムスリムを出自とするキリスト教改宗者とその子孫を指す歴史的な呼称である。1609〜1614年の追放は前篇と後篇の刊行の間に起きた。Blakemore（2026）は、服装・言語・血統によって差異が固定される仕組みを、セルバンテスらの作品から検討している。リコーテのスペイン語と旧友との親愛、アナの信仰についての自己説明を対照すると、個人が何を信じるかと社会が何者と認定するかの違いが見える。同論文の読みには、差別的な区別を揺るがす表現と、それを再生産する表現が併存するという留保がある。作中人物の発言から作者の追放政策への賛否を一義的に確定しない。",
+      "refs": [
+        "crit-morisco",
+        "p2-ricote-return",
+        "p2-barcelona"
+      ]
+    },
+    {
+      "id": "natural-law-context",
+      "heading": "サンチョへの助言は近代的法思想なのか",
+      "stance": "後篇42・43・51章・法思想史",
+      "body": "Contreras AguirreとMiranda Montecinos（2018）は、統治への助言を近代的な権利思想ではなく、アリストテレス・トマス的自然法を継承した第二スコラ学の系譜に置く。これは同論文の主張であって、作者の直接の哲学的所属を証明するものではない。後篇42章の衡平や慈悲、51章での難問への対応を読み返すと、条文の機械的適用とは異なる判断が描かれる。現代の司法制度や立証原則と同じものとして扱わず、当時の徳と正義についての考え方を理解する入口にする。",
+      "refs": [
+        "crit-law",
+        "p2-counsel",
+        "p2-final-government"
       ]
     }
   ],
@@ -4216,8 +4346,8 @@
   ],
   "gaps": [
     "全126章・両篇序文の重点箇所を解説に接続済み。全章の精読、重要claim監査、作品全体の理解に必要な論点の独立検収は未完。部分確認を正式合格とは扱わない。",
-    "全104論点を8テーマに再編し、全巻横断の読解経路を追加。次は根拠位置の監査、研究批評・歴史資料との照合、実画面とSEO競合調査。牛島訳本文未確認。",
-    "今回の横断解説は既存の原文確認記録に基づく編集上の統合。後篇30〜32章、51〜53章、70章の原語ページを再取得したが、全出典の独立再検証ではない。"
+    "全109論点を8テーマに分類。出版史・喜劇と英雄的解釈・牧歌文学・モリスコ追放・古典的法思想の研究資料を追加。次は全根拠位置の監査、重複・人物関係の精査、実画面とSEO競合調査。牛島訳本文未確認。",
+    "研究書・論文は公開概要と限定した本文範囲に基づく。出典カードに閲覧範囲を明記。今回の批評紹介は独立査読ではなく、研究資料を用いた制作工程。"
   ],
   "timeline": [
     {
@@ -4461,6 +4591,37 @@
       "refs": [
         "p2-revision",
         "p2-mirrors"
+      ]
+    },
+    {
+      "id": "comedy-romantic",
+      "title": "喜劇と英雄的読解はどう違うか",
+      "context": "Closeの研究書公開概要とMartínによるBloomの読解紹介を比較する。",
+      "sides": [
+        {
+          "label": "喜劇を基礎とする読解（Close）",
+          "support": "騎士道的な誤認が生む笑いや、二人の人物造形を重視する。深さや悲哀を否定する立場ではない。",
+          "limit": "ここで確認できたのは公開概要であり、個々の章に対する詳細な論証は未確認。",
+          "refs": [
+            "crit-close"
+          ]
+        },
+        {
+          "label": "理想を追う英雄という読解（Martínが紹介するBloom）",
+          "support": "主人公の冒険に理想主義的・形而上学的な意義を認める。",
+          "limit": "Bloom自身の原著は未確認。主人公の善意が他者に害を与える場面は別途説明する必要がある。",
+          "refs": [
+            "crit-martin",
+            "p1-early"
+          ]
+        }
+      ],
+      "synthesis": "本ガイドでは作品の喜劇的な形式を保ちつつ、笑われる人物の徳、笑う側の責任、結末の悲哀を併せて検討する。これは研究者の合意ではなく編集上の方針である。",
+      "refs": [
+        "crit-close",
+        "crit-martin",
+        "p2-return-critique",
+        "p2-end"
       ]
     }
   ],
@@ -5461,6 +5622,66 @@
       "refs": [
         "p2-return-critique"
       ]
+    },
+    {
+      "id": "publication-history",
+      "claim": "1605年の前篇と1615年の後篇の間に1614年の別続篇が刊行された。並行印刷に関する研究もある。",
+      "sectionId": "publication-history",
+      "locator": "グラスゴー大学所蔵資料解説62–69行、O’Neill論文公開抄録24–26行。作中の対抗は後篇59・62・72章の既存確認箇所。",
+      "refs": [
+        "history-print",
+        "history-press",
+        "p2-fake",
+        "p2-barcelona",
+        "p2-end"
+      ]
+    },
+    {
+      "id": "comedy-reception",
+      "claim": "Closeは喜劇を基礎としつつ深さを認める。Martínの公開概要はBloomの英雄的・ロマン主義的解釈を紹介している。",
+      "sectionId": "comedy-reception",
+      "locator": "Close公開Summary450–453行、Martín公開Summary12–15行。Bloom原著は未確認。",
+      "refs": [
+        "crit-close",
+        "crit-martin",
+        "p1-early",
+        "p2-return-critique",
+        "p2-defeat",
+        "p2-end"
+      ]
+    },
+    {
+      "id": "pastoral-context",
+      "claim": "Iventoschの公開抄録はマルセーラ挿話を宮廷風恋愛の風刺と牧歌文学の自由の主題に関連づける。",
+      "sectionId": "pastoral-context",
+      "locator": "PMLA公開抄録442–444行、注15（518–523行）。",
+      "refs": [
+        "crit-marcela",
+        "p1-marcela",
+        "p1-rumor"
+      ]
+    },
+    {
+      "id": "morisco-history",
+      "claim": "Blakemoreは追放の時期と、言語・文化・系譜による集団化を論じ、リコーテとアナを比較している。",
+      "sectionId": "morisco-history",
+      "locator": "公開論文86–96、366–391行。",
+      "refs": [
+        "crit-morisco",
+        "p2-ricote-return",
+        "p2-barcelona"
+      ]
+    },
+    {
+      "id": "natural-law-context",
+      "claim": "2018年論文の抄録は、助言に古典的な正義・法の構想が見られるという立場を示す。",
+      "sectionId": "natural-law-context",
+      "locator": "OpenAlex掲載抄録39–43行、後篇42・51章の既存確認箇所。論文全文未確認。",
+      "refs": [
+        "crit-law",
+        "p2-counsel",
+        "p2-final-government"
+      ]
     }
   ],
   "relationGroups": [
@@ -6426,6 +6647,36 @@
         "keyword": "ドンキホーテ 公爵夫妻 結末 意味",
         "intent": "演技・嘲笑・敗北と結末",
         "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-publication-history",
+        "keyword": "ドンキホーテ 出版 1605 1615 アベジャネーダ",
+        "intent": "実際の出版史が物語の内部へ入り込む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-comedy-reception",
+        "keyword": "ドンキホーテ 喜劇 ロマン主義 英雄 解釈",
+        "intent": "喜劇としての騎士と、理想を追う英雄としての騎士",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-pastoral-context",
+        "keyword": "ドンキホーテ マルセーラ 牧歌文学 恋愛",
+        "intent": "マルセーラの自由を牧歌文学の伝統から読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-morisco-history",
+        "keyword": "ドンキホーテ モリスコ 追放 リコーテ 歴史",
+        "intent": "モリスコ追放と、誰が帰属を証明しなければならないか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-natural-law-context",
+        "keyword": "ドンキホーテ サンチョ 統治 自然法 衡平",
+        "intent": "サンチョへの助言は近代的法思想なのか",
+        "evidence": "editorial_candidate"
       }
     ],
     "serp": [],
@@ -6483,6 +6734,7 @@
       "title": "虚構の価値と読者",
       "summary": "写本・翻訳・挿話・読者の楽しみを追う。物語が持つ価値と事実性、文学の権威や商業性を区別する。",
       "sectionIds": [
+        "publication-history",
         "prologue",
         "manuscript",
         "book-burning",
@@ -6535,6 +6787,8 @@
       "title": "自由・身分・他者の意思",
       "summary": "恋愛・結婚・家族・宗教的帰属をめぐり、人が自分の人生を決めることと他者の期待がどう衝突するかを追う。",
       "sectionIds": [
+        "morisco-history",
+        "pastoral-context",
         "marcela",
         "rumor",
         "leandra",
@@ -6588,6 +6842,7 @@
       "title": "統治・裁判・権力の限界",
       "summary": "統治の助言から裁判、身体的な制約、退任まで。徳や経験知と誤った推論、実権の乏しさを対照する。",
       "sectionIds": [
+        "natural-law-context",
         "government",
         "public-affairs",
         "virtue-office",
@@ -6612,6 +6867,7 @@
       "title": "演技・嘲笑・敗北と結末",
       "summary": "周囲が騎士道の筋書きを作る過程と、演技の倫理、敗北後にも残る徳を読む。笑う側も作品の批判の対象になる。",
       "sectionIds": [
+        "comedy-reception",
         "dulcinea",
         "retreat",
         "imitation",

@@ -2,19 +2,32 @@ import { readdirSync,readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 const dir=new URL("../src/data/reading-library/",import.meta.url);
 const seen=new Set(),isbns=new Set();
-for(const filename of readdirSync(dir).filter(f=>f.endsWith(".json"))){
- const b=JSON.parse(readFileSync(new URL(filename,dir),"utf8"));
+function unique(items,field){const ids=items.map(item=>item[field]);assert(ids.every(id=>typeof id==="string"&&id.length>0));assert.equal(new Set(ids).size,ids.length,"Duplicate "+field);return new Set(ids);}
+function validate(b){
  assert.match(b.slug,/^[a-z0-9-]+$/); assert(!seen.has(b.slug));seen.add(b.slug);
  assert.match(b.isbn,/^\d{13}$/);assert(!isbns.has(b.isbn));isbns.add(b.isbn);
+ assert.equal([...b.isbn].reduce((sum,d,i)=>sum+Number(d)*(i%2?3:1),0)%10,0,"Invalid ISBN checksum");
  assert(["draft","accepted"].includes(b.status));assert(b.scope&&b.question&&b.thesis);
- const sources=new Set(b.sources.map(s=>s.id));assert.equal(sources.size,b.sources.length);
- for(const s of b.sources){assert.equal(new URL(s.url).protocol,"https:");assert(s.publisher&&s.type&&s.checked);}
- const nodes=new Set(b.concepts.map(c=>c.id));assert.equal(nodes.size,b.concepts.length);
- for(const item of [...b.concepts,...b.sections,...b.relations,...b.quiz,...b.coverage]){assert(item.refs.length>0);for(const ref of item.refs)assert(sources.has(ref),"Unknown source "+ref);}
+ const sources=unique(b.sources,"id"),nodes=unique(b.concepts,"id"),sections=unique(b.sections,"id");
+ unique(b.chapterCoverage,"part");unique(b.arguments,"id");
+ for(const s of b.sources){assert.equal(new URL(s.url).protocol,"https:");assert(s.publisher&&s.type&&s.checked&&s.evidenceClass&&s.accessNote);}
+ const refs=[{refs:b.thesisRefs},...b.concepts,...b.sections,...b.relations,...b.quiz,...b.coverage,...b.chapterCoverage,...b.arguments,...b.arguments.flatMap(a=>a.steps)];
+ for(const item of refs){assert(Array.isArray(item.refs)&&item.refs.length>0,"Missing source reference");assert.equal(new Set(item.refs).size,item.refs.length,"Duplicate source reference");for(const ref of item.refs)assert(sources.has(ref),"Unknown source "+ref);}
  for(const edge of b.relations){assert(nodes.has(edge.from)&&nodes.has(edge.to));assert(edge.label);}
- assert(b.coverage.length>0,"Coverage must be declared");
- if(b.status==="accepted")assert(!b.gaps.some(g=>g.includes("未照合")),"Accepted dossier cannot contain unresolved core coverage");
+ assert(b.coverage.length>0&&b.chapterCoverage.length>0,"Coverage must be declared");
+ for(const ch of b.chapterCoverage){assert(["partial","verified","missing"].includes(ch.state));assert(ch.note&&ch.title);for(const id of ch.sectionIds)assert(sections.has(id),"Unknown chapter explanation "+id);if(ch.state!=="missing")assert(ch.sectionIds.length>0);}
+ for(const arg of b.arguments){assert(arg.steps.length>=3&&arg.limit);assert(arg.steps.every(s=>s.label&&s.text));}
+ if(b.status==="accepted"){
+   assert(b.chapterCoverage.every(ch=>ch.state==="verified"),"Core coverage remains incomplete");
+   const a=b.acceptance;assert(a&&a.evidence&&a.reviewedAt&&a.independentReview,"Acceptance evidence required");
+   const weights=[30,25,20,15,10];assert(Array.isArray(a.axes)&&a.axes.length===5);
+   assert(a.axes.every(x=>typeof x==="number"&&x>=4&&x<=5),"All axes must be >=4/5");
+   assert(weights.reduce((sum,w,i)=>sum+w*a.axes[i]/5,0)>=90,"Total score below 90");
+   assert(Array.isArray(a.components)&&a.components.length>0&&a.components.every(x=>x.name&&x.evidence&&x.score>=4&&x.score<=5));
+   assert(a.gates&&["claims","coverage","rights","build","links","mobile","desktop"].every(k=>a.gates[k]===true),"All mandatory gates must pass");
+ }
  if(b.status==="draft")assert(b.gaps.length>0,"Draft must disclose unresolved work");
 }
+for(const filename of readdirSync(dir).filter(f=>f.endsWith(".json"))){validate(JSON.parse(readFileSync(new URL(filename,dir),"utf8")));}
 assert(seen.size>0);
 console.log("Reading library validation passed:",seen.size,"dossiers");

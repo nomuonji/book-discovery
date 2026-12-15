@@ -1,0 +1,1570 @@
+{
+  "slug": "enjoe-this-is-a-pen",
+  "title": "これはペンです",
+  "author": "円城塔",
+  "isbn": "9784101257716",
+  "edition": "新潮文庫／新潮社（2014年発売・全二篇、解説：奥泉光）",
+  "kind": "fiction",
+  "timelineMode": "collection",
+  "status": "published",
+  "scope": "新潮文庫の目次と表題作の冒頭（9〜13頁）を版元の試し読みで確認。以降の展開と併録作は、沼野充義らの書評と、該当箇所を示した読解に基づく案内です。二篇の全文と巻末解説は未照合です。",
+  "question": "叔父が書いた手紙を残しておけば、叔父という人を残せるだろうか。",
+  "thesis": "もし毎年同じ誕生日カードが届いたら、今年もあの人だと思える。ところが去年のカードのコピーだとわかったら、今年も自分のことを覚えていてくれたとは言えない。姪が手紙に、息子が記憶の街に求めるのは、もう知っている姿だけだろうか。まだ見たことのない、その人の次の一手に立ち会いたいのではないか。",
+  "thesisRefs": [
+    "edition",
+    "sample",
+    "boy",
+    "city"
+  ],
+  "sources": [
+    {
+      "id": "edition",
+      "title": "円城塔『これはペンです』新潮文庫／沼野充義「現代文学の最前線を行く忍者」",
+      "publisher": "新潮社",
+      "url": "https://www.shinchosha.co.jp/book/125771/",
+      "type": "対象版書誌・掲載書評",
+      "evidenceClass": "版元情報・署名書評",
+      "accessNote": "ISBN・刊行日・目次・著者略歴、同じページに掲載された沼野の両篇評を参照。書評は文庫の巻末解説とは別。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "sample",
+      "title": "円城塔『これはペンです』文庫版の試し読み",
+      "publisher": "新潮社",
+      "url": "https://www.shinchosha.co.jp/book/125771/preview/",
+      "type": "公開本文・目次",
+      "evidenceClass": "作品本文（冒頭）",
+      "accessNote": "目次と表題作9〜13頁の公開紙面を参照。叔父の呼び方、姪と母のやりとり、機械が論文を書くくだりまで。併録作の本文は含まない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "oku",
+      "title": "奥泉光「小説の可能性を広げる煌めき」",
+      "publisher": "朝日新聞・好書好日",
+      "url": "https://book.asahi.com/article/11640927",
+      "type": "書評",
+      "evidenceClass": "署名書評",
+      "accessNote": "コンピューターを学ぶ姪と、文字を記す媒体が変わる工夫の紹介を参照。単行本の書評であり、文庫巻末の文章としては扱っていない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "award",
+      "title": "大森望「賛否両論の芥川賞落選作、円城塔『これはペンです』単行本化」",
+      "publisher": "WEB本の雑誌",
+      "url": "https://www.webdoku.jp/newshz/ohmori/2011/09/29/143519.html",
+      "type": "刊行時の記事",
+      "evidenceClass": "書評家による報道",
+      "accessNote": "二篇の雑誌初出、第145回の選考、併録作の語り手を参照。記事冒頭に併録作の表記揺れがあり、正式題は版元目次に従った。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "tahara",
+      "title": "田原弘毅「円城塔『これはペンです』（新潮文庫）」",
+      "publisher": "田原弘毅／note",
+      "url": "https://note.com/kousei_tahara/n/ne5bf4b4c94d5",
+      "type": "読書記録",
+      "evidenceClass": "読者の場面紹介",
+      "accessNote": "磁石を調理器具に入れる場面と、文字を目で追う面白さを述べた箇所を参照。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "group",
+      "title": "円城塔「これはペンです」─叔父は叔父でない。文字通り。",
+      "publisher": "本やらなんやらの感想置き場",
+      "url": "https://spaceplace.hatenablog.jp/entry/this-is-a-pen",
+      "type": "表題作の読解",
+      "evidenceClass": "読者の考察・頁指定あり",
+      "accessNote": "文庫100〜101頁を挙げ、家族としての叔父と研究活動の名を区別した箇所を参照。登場人物の実在については一解釈。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "boy",
+      "title": "えのき／古野通「This Is A Pen（“これはペンです”を読んで）」",
+      "publisher": "えのき／古野通・note",
+      "url": "https://note.com/enokiii/n/n30c1e0ddcbed",
+      "type": "表題作の結末をめぐる読解",
+      "evidenceClass": "読者の考察・頁指定あり",
+      "accessNote": "文庫115〜116頁に言及する箇所から、叔父らしさを集める試みと少年への手記を参照。少年の正体についての推測は事実扱いしていない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "city",
+      "title": "下村思游「“ハメ手を持つこと”実例解説2：良い夜を持っている」",
+      "publisher": "『円城塔研究』特別号／カクヨム",
+      "url": "https://kakuyomu.jp/works/16817330664696406241/episodes/16817330664706685750",
+      "type": "併録作の構成分析",
+      "evidenceClass": "署名のある作品論",
+      "accessNote": "父の死後を語る息子、動く街と記憶の変化、両親の再会を扱う段落を参照。最後の出会いの位置づけは論者の読み。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "time",
+      "title": "「これはペンです／円城塔」",
+      "publisher": "誰が得するんだよこの書評",
+      "url": "https://daen.hatenablog.jp/entry/20120317/p1",
+      "type": "併録作の読解",
+      "evidenceClass": "読者の考察",
+      "accessNote": "過去の知覚が薄れなくなると、現在をどう捉えられるのかを論じた箇所を参照。医学上の根拠としては使っていない。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "sections": [
+    {
+      "id": "kin",
+      "heading": "母には弟。姪には、手紙をくれる人",
+      "stance": "これはペンです｜冒頭",
+      "body": "姪は、母と自分の顔が似ていないのを気にしている。母に言わせると、娘はむしろ弟に似ているらしい。肝心の叔父は、姪が幼いうちに海を渡った。写真も嫌いで、本人に似ていると言われても確かめようがない。顔を見れば片づきそうな話が片づかない。そこで私たちは、手紙から叔父の顔を想像する姪と同じ位置に置かれる。",
+      "refs": [
+        "sample"
+      ]
+    },
+    {
+      "id": "machine",
+      "heading": "機械が書いたと、機械が種明かしする",
+      "stance": "これはペンです｜母との会話",
+      "body": "姪が叔父の仕事を図に描いて説明しても、母の目を引くのは図に描き足した猫や犬のほうだ。では、機械が勝手に文章を作るのがなぜ大ごとなのか。叔父は機械に学術論文の体裁をそなえた文を書かせる。しかも、それが機械の仕事だったと明かす説明まで機械に書かせる。事情を教える一段上の声だけは人間だろうと安心したところで、もう一度足をすくわれる。",
+      "refs": [
+        "sample",
+        "edition"
+      ]
+    },
+    {
+      "id": "magnet",
+      "heading": "手紙をフライパンで炒める",
+      "stance": "これはペンです｜文通",
+      "body": "たとえば一枚の紙なら、逆さに持ったことにはすぐ気づく。だが六面に文字のある小さな磁石がいくつも届いたら、どの面を上にしたらいいのか。田原弘毅が紹介する場面では、姪はその磁石をフライパンで炒める。奇妙な行動だが、もとから正しい並びが見えないなら、こちらで動かしてみたくもなる。読むというおとなしいはずの作業が、台所でする実験に変わる。",
+      "refs": [
+        "edition",
+        "oku",
+        "tahara"
+      ]
+    },
+    {
+      "id": "signature",
+      "heading": "差出人は一人とは限らない",
+      "stance": "これはペンです｜叔父の正体",
+      "body": "作中の研究活動には、母の弟以外にも複数の人が関わっている。二つの読書記録がともに指摘するのは、彼らの共同作業も叔父というひとつの名で現れることだ。たとえば家族で年賀状を作り、一人が写真を選び、別の人が宛名を書き、一人の名で出す。署名が一つでも仕事は分けられるし、だからといって署名した人が架空の人物になるわけでもない。",
+      "refs": [
+        "group",
+        "boy",
+        "sample"
+      ]
+    },
+    {
+      "id": "pen",
+      "heading": "叔父の履歴書では、なぜ足りない？",
+      "stance": "これはペンです｜題名の読み方",
+      "body": "叔父の発明、経歴、住んだ国。どれも人を紹介するには役立つが、全部並べても返事はくれない。姪が卒業論文の題材にまで選ぶのは、どうすれば叔父という人を書けるか、という問いだ。書き手を探してきた姪が、今度は自分で書く側に回る。題名のペンを、読む人の目の前に、書かれた人の姿を浮かび上がらせる道具だと読んでみたい。",
+      "refs": [
+        "sample",
+        "edition",
+        "group"
+      ]
+    },
+    {
+      "id": "recipient",
+      "heading": "読んでいる私たちが、宛先を間違えた？",
+      "stance": "これはペンです｜終盤",
+      "body": "姪は叔父らしい特徴を文章から拾う仕組みを、機械が作った論文を見分ける仕組みにつなぐ。その先に思い浮かべるのは、一人の少年だ。古野通が表題作の末尾を引いて指摘するように、姪の手記にはその少年という宛先がある。私たちには遠回りに感じられた説明も、彼にとってはこれからの道案内かもしれない。正しい読者の席を少年に譲ると、読みにくさにも別の意味が出てくる。",
+      "refs": [
+        "boy",
+        "group"
+      ]
+    },
+    {
+      "id": "father",
+      "heading": "忘れない父には、いまが見えにくい",
+      "stance": "良い夜を持っている｜父と息子",
+      "body": "ここからは別の一篇。語るのは、父を亡くした息子だ。父には、いつか見た景色がほとんど色あせない。たとえば今朝の駅前と十年前の駅前が、同じ鮮やかさで目の前にあるとしよう。前の店と新しい店のどちらが今、そこに建っているのか。忘れないのは便利に思えるが、古い映像が薄れることは、私たちが現在を見分ける助けにもなっている。",
+      "refs": [
+        "edition",
+        "award",
+        "time"
+      ]
+    },
+    {
+      "id": "city",
+      "heading": "街を正確に残したら、猫がいなくなる",
+      "stance": "良い夜を持っている｜記憶の仕掛け",
+      "body": "父の頭の中には、道も建物もそこにいる生き物も含めて、もう一つの街ができあがる。下村思游は、そこで猫が立ち去る例を挙げた。猫がずっと座っていれば記念写真としては正確だ。けれど本物そっくりの街を作ったのなら、猫は気まぐれに歩き出すはずだ。そうなると猫がいたときの風景は保てない。街らしさと、記録としての正確さとが衝突する。",
+      "refs": [
+        "city",
+        "edition"
+      ]
+    },
+    {
+      "id": "ruby",
+      "heading": "短い一文に、ふりがなが幾重にも重なる",
+      "stance": "良い夜を持っている｜紙面の工夫",
+      "body": "ふりがなは普通、読めない字を読めるようにしてくれる。ところがこの一篇では、父が妻に出会ったことを語る短い文に、何重ものふりがながつく。沼野充義が注目した仕掛けだ。一つの文の脇にいくつもの意味が住みつくと、読者はどこに目を置くか選ばなくてはならない。一つの街に複数の時間を抱える父の苦労を、紙の上で少しだけ味わえる。",
+      "refs": [
+        "edition"
+      ]
+    },
+    {
+      "id": "reunion",
+      "heading": "同じ写真を千回見ても、二度目の出会いにはならない",
+      "stance": "良い夜を持っている｜結末の読み",
+      "body": "下村思游は、現実の父が亡くなっても記憶の街が残り、そこで父と母が再び出会うと読む。最初の出会いをそっくり再生しただけなら、二度目の出会いとは言いにくい。猫が勝手に歩き出したあの街ならどうか。過去を保存するには不都合だった街の動きが、ここでは両親にもう一度、初めての瞬間を与えてくれる。",
+      "refs": [
+        "city",
+        "edition"
+      ]
+    },
+    {
+      "id": "two",
+      "heading": "二つの題名を、先に覚える",
+      "stance": "二篇を並べて読む",
+      "body": "英語の初歩に出てきそうな、道具の名前を教える文と夜の挨拶。二つの題名が教科書の例文のようだと沼野充義は指摘する。ところが、姪には肝心のペンがどれかわからない。父には、いつのどの街で夜を過ごしているかさえ簡単には決められない。すぐ訳せそうな言葉の意味を、一冊かけて問い直すことになる。",
+      "refs": [
+        "edition",
+        "sample",
+        "time"
+      ]
+    },
+    {
+      "id": "prize",
+      "heading": "芥川賞を受けたのは、別の一篇",
+      "stance": "刊行時の反響",
+      "body": "表題作は第145回芥川賞の候補になった。その回は受賞作なし。大森望が紹介する選評では、難解な謎に付き合いきれないという反応と、そこにおかしみを見つける反応が並ぶ。筋を追って疲れたら、姪が一生懸命描いた説明図よりも、母が犬の絵に気を取られているところへ戻ってみたい。円城塔が次の第146回で受賞するのは「道化師の蝶」だ。",
+      "refs": [
+        "award",
+        "edition",
+        "sample"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "kin",
+      "sectionId": "kin",
+      "claim": "姪には対面した記憶がなく、母は姪が弟に似ていると話す。",
+      "locator": "新潮文庫試し読み10〜11頁。顔の話から姪の視点を説明したのは本稿。",
+      "refs": [
+        "sample"
+      ]
+    },
+    {
+      "id": "machine",
+      "sectionId": "machine",
+      "claim": "機械による文章作りを姪が母に説明し、生成された論文とその種明かしが紹介される。",
+      "locator": "試し読み12〜13頁。沼野書評の表題作評も参照。",
+      "refs": [
+        "sample",
+        "edition"
+      ]
+    },
+    {
+      "id": "magnet",
+      "sectionId": "magnet",
+      "claim": "文字を刻んだサイコロ形の磁石が手紙になり、姪がフライパンを使う場面がある。",
+      "locator": "形状は奥泉の書評と版元紹介、フライパンの場面は田原の両篇紹介。動機は本稿の推察。",
+      "refs": [
+        "edition",
+        "oku",
+        "tahara"
+      ]
+    },
+    {
+      "id": "signature",
+      "sectionId": "signature",
+      "claim": "母の弟という意味での叔父と、複数人の活動を指す叔父とを区別できる。",
+      "locator": "冒頭の家族関係は試し読み10〜11頁。集団の件は文庫100〜101頁を挙げた読解と古野の終盤評を照合。年賀状は本稿の例。",
+      "refs": [
+        "group",
+        "boy",
+        "sample"
+      ]
+    },
+    {
+      "id": "pen",
+      "sectionId": "pen",
+      "claim": "冒頭で姪が求める道具と卒業論文の主題は、ともに叔父をどう記すかに関わる。",
+      "locator": "試し読み9頁と沼野による卒論の紹介。ペンの意味を一つに決める説明ではない。",
+      "refs": [
+        "sample",
+        "edition",
+        "group"
+      ]
+    },
+    {
+      "id": "recipient",
+      "sectionId": "recipient",
+      "claim": "姪は文章の特徴を手がかりに一人の少年を思い描き、その少年へ手記を送る。",
+      "locator": "古野の読書記録が挙げる文庫115〜116頁。少年の正体を人工知能とする仮説までは採用しない。",
+      "refs": [
+        "boy",
+        "group"
+      ]
+    },
+    {
+      "id": "father",
+      "sectionId": "father",
+      "claim": "併録作の息子は、並外れた記憶を持つ父を死後にたどる。",
+      "locator": "沼野の併録作評、大森記事末尾、読書記録の時間を論じる段落。駅前は本稿のたとえ。",
+      "refs": [
+        "edition",
+        "award",
+        "time"
+      ]
+    },
+    {
+      "id": "city",
+      "sectionId": "city",
+      "claim": "記憶からなる街が独自に動いて、もとの記憶を変えてしまうと読むことができる。",
+      "locator": "下村の記憶の街を分析する段落。記念写真との対比は本稿の説明。",
+      "refs": [
+        "city",
+        "edition"
+      ]
+    },
+    {
+      "id": "ruby",
+      "sectionId": "ruby",
+      "claim": "父と妻の出会いを記す文に、何層ものルビが加えられている。",
+      "locator": "沼野書評「良い夜を持っている」の紙面に触れる段落。父の体験との対応は本稿の解釈。",
+      "refs": [
+        "edition"
+      ]
+    },
+    {
+      "id": "reunion",
+      "sectionId": "reunion",
+      "claim": "父と母の再会は、記憶の街に独自の時間があることに結びつけられる。",
+      "locator": "下村の終盤評、沼野の出会いの文に関する説明。再会をどう位置づけるかは作品論に基づく読み。",
+      "refs": [
+        "city",
+        "edition"
+      ]
+    },
+    {
+      "id": "two",
+      "sectionId": "two",
+      "claim": "二篇の題名には、外国語の初歩のような響きが共通する。",
+      "locator": "沼野書評の題名評。人物ごとの難しさを重ねたのは本稿の読み。",
+      "refs": [
+        "edition",
+        "sample",
+        "time"
+      ]
+    },
+    {
+      "id": "prize",
+      "sectionId": "prize",
+      "claim": "「これはペンです」は第145回候補。第146回受賞作は「道化師の蝶」。",
+      "locator": "大森の選評紹介および新潮社の著者略歴。母の反応は試し読み12頁。",
+      "refs": [
+        "award",
+        "edition",
+        "sample"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "from",
+      "title": "これはペンです｜誰が手紙を書いたのか",
+      "summary": "まず母娘の食卓から。研究室で文章を書く機械と、姪の台所に来た磁石がつながる。",
+      "sectionIds": [
+        "kin",
+        "machine",
+        "magnet"
+      ],
+      "refs": [
+        "sample",
+        "oku",
+        "tahara"
+      ]
+    },
+    {
+      "id": "to",
+      "title": "これはペンです｜手記を受け取るのは誰か",
+      "summary": "母の弟と、手紙を出す叔父。それぞれが誰を指すかを見分けて、少年の登場まで。",
+      "sectionIds": [
+        "signature",
+        "pen",
+        "recipient"
+      ],
+      "refs": [
+        "edition",
+        "group",
+        "boy"
+      ]
+    },
+    {
+      "id": "night",
+      "title": "良い夜を持っている｜父の街で暮らす",
+      "summary": "鮮明すぎる昔の風景から、動き出す街を経て、父と母の出会いへ。",
+      "sectionIds": [
+        "father",
+        "city",
+        "ruby",
+        "reunion"
+      ],
+      "refs": [
+        "edition",
+        "award",
+        "time",
+        "city"
+      ]
+    },
+    {
+      "id": "titles",
+      "title": "文庫の外から｜二つの題と賞の行方",
+      "summary": "題名の共通点、芥川賞の候補になった作品と実際に受賞した作品の違い。",
+      "sectionIds": [
+        "two",
+        "prize"
+      ],
+      "refs": [
+        "edition",
+        "award"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "niece",
+      "name": "姪",
+      "label": "表題作を語る大学生",
+      "explanation": "コンピューターを学び、届いた手紙を手がかりに自分なりの叔父像を作ろうとする。",
+      "example": "母にとってはおかしな弟の話が、姪にとっては卒業論文の題材になる。",
+      "sectionIds": [
+        "kin",
+        "machine",
+        "pen",
+        "recipient"
+      ],
+      "refs": [
+        "sample",
+        "oku",
+        "edition",
+        "boy"
+      ]
+    },
+    {
+      "id": "uncle",
+      "name": "叔父",
+      "label": "手紙の差出人",
+      "explanation": "母の弟で、文章の自動生成を手がける人物。研究の場面では、この呼び名が一人の範囲を超えていく。",
+      "example": "どんな発明をした人かを知ると、かえって手紙の書き手がわからなくなる。",
+      "sectionIds": [
+        "machine",
+        "signature"
+      ],
+      "refs": [
+        "sample",
+        "group",
+        "boy"
+      ]
+    },
+    {
+      "id": "sister",
+      "name": "姪の母",
+      "label": "弟の昔を知る人",
+      "explanation": "手紙を通じて叔父を知る姪に、家族でなければ伝えられない話を教える。",
+      "example": "姪の顔のどこかに弟の面影を見ている。",
+      "sectionIds": [
+        "kin",
+        "machine"
+      ],
+      "refs": [
+        "sample"
+      ]
+    },
+    {
+      "id": "message",
+      "name": "磁石の手紙",
+      "label": "読むのに手を動かす手紙",
+      "explanation": "いくつもの面に文字のある立体。向きと並びを決めないうちは、どんな文なのかさえわからない。",
+      "example": "紙の手紙なら意識せずに済む、どこから読むかという問題が浮かび上がる。",
+      "sectionIds": [
+        "magnet"
+      ],
+      "refs": [
+        "edition",
+        "oku",
+        "tahara"
+      ]
+    },
+    {
+      "id": "reader",
+      "name": "少年",
+      "label": "姪が思い描く手記の読者",
+      "explanation": "叔父らしい特徴を集めようとする姪の前に浮かぶ姿。少年が何者かは、ひととおりには決めにくい。",
+      "example": "少年宛てだと知ると、手記は過去の報告から未来への贈り物に変わる。",
+      "sectionIds": [
+        "pen",
+        "recipient"
+      ],
+      "refs": [
+        "boy"
+      ]
+    },
+    {
+      "id": "son",
+      "name": "息子",
+      "label": "併録作の語り手",
+      "explanation": "父が亡くなったあと、その目には世界がどう映っていたかをたどり直す。",
+      "example": "父がどれほど記憶できたかを測ることと、父にとって昔とは何かを考えることは違う。",
+      "sectionIds": [
+        "father",
+        "ruby"
+      ],
+      "refs": [
+        "edition",
+        "award"
+      ]
+    },
+    {
+      "id": "dad",
+      "name": "父",
+      "label": "忘れることができない人",
+      "explanation": "昔のことが現在のように鮮明で、途方もない量の記憶が一つの街の形をとる。",
+      "example": "時間がどれだけたったのかという感覚さえ、周りの人と共有しづらい。",
+      "sectionIds": [
+        "father",
+        "city"
+      ],
+      "refs": [
+        "edition",
+        "time",
+        "city"
+      ]
+    },
+    {
+      "id": "town",
+      "name": "記憶の街",
+      "label": "父が覚えた世界",
+      "explanation": "記憶から作られた場所なのに、そこにいる生き物はその場にとどまってくれない。",
+      "example": "猫が立ち去るだけで、昔の風景に変化が起きる。",
+      "sectionIds": [
+        "city",
+        "ruby",
+        "reunion"
+      ],
+      "refs": [
+        "edition",
+        "city"
+      ]
+    },
+    {
+      "id": "wife",
+      "name": "息子の母",
+      "label": "父が街で出会う人",
+      "explanation": "父が妻と出会った場所をめぐって、過去を思い出すことと、もう一度その場にいることの違いが問われる。",
+      "example": "二度目の出会いという読み方が、街が生きていることに温かい意味を与える。",
+      "sectionIds": [
+        "ruby",
+        "reunion"
+      ],
+      "refs": [
+        "edition",
+        "city"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "uncle",
+      "to": "niece",
+      "label": "普通の便箋に収まらない手紙を送る",
+      "refs": [
+        "sample",
+        "edition"
+      ]
+    },
+    {
+      "from": "sister",
+      "to": "niece",
+      "label": "娘の顔に弟の面影を見つける",
+      "refs": [
+        "sample"
+      ]
+    },
+    {
+      "from": "message",
+      "to": "niece",
+      "label": "読む前に、向きや並びを考えさせる",
+      "refs": [
+        "oku",
+        "tahara"
+      ]
+    },
+    {
+      "from": "niece",
+      "to": "reader",
+      "label": "今度は自分が差出人となって手記を送る",
+      "refs": [
+        "boy"
+      ]
+    },
+    {
+      "from": "sister",
+      "to": "uncle",
+      "label": "どんな子だったか話せる姉と弟",
+      "refs": [
+        "sample"
+      ]
+    },
+    {
+      "from": "son",
+      "to": "dad",
+      "label": "父がいなくなってから、父が見ていた世界を追う",
+      "refs": [
+        "award",
+        "city"
+      ]
+    },
+    {
+      "from": "dad",
+      "to": "town",
+      "label": "覚えたことを街の形で抱える",
+      "refs": [
+        "edition",
+        "city"
+      ]
+    },
+    {
+      "from": "dad",
+      "to": "wife",
+      "label": "街で出会う。もう一度出会うと読む人もいる",
+      "refs": [
+        "edition",
+        "city"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "first",
+      "title": "表題作｜姪は誰から受け取り、誰に送る？",
+      "center": "niece",
+      "members": [
+        "uncle",
+        "sister",
+        "message",
+        "reader"
+      ],
+      "note": "母の話と手紙。二通りの手がかりを受け取った姪が、最後には送り手になる。"
+    },
+    {
+      "id": "second",
+      "title": "併録作｜息子は父の街で何を見つける？",
+      "center": "dad",
+      "members": [
+        "son",
+        "town",
+        "wife"
+      ],
+      "note": "語り手は息子。記憶の街を作るのは父。そこで父が出会うのは息子の母。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "letter",
+      "title": "手紙が増えるほど、叔父が誰だかわからなくなるのはなぜ？",
+      "steps": [
+        {
+          "label": "顔の代わり",
+          "text": "顔に覚えのない姪にとって、文字こそが叔父に触れる確かな手段だった。",
+          "refs": [
+            "sample"
+          ]
+        },
+        {
+          "label": "書く人の数",
+          "text": "文章を機械にも人の集まりにも作れるなら、署名があっても実際に書いた一人を特定できない。",
+          "refs": [
+            "sample",
+            "group"
+          ]
+        },
+        {
+          "label": "問いの変更",
+          "text": "それなら、自分がこの人らしいと感じるものを文章から集めて、こちらから書いてみる。",
+          "refs": [
+            "boy",
+            "edition"
+          ]
+        },
+        {
+          "label": "逆向きの手紙",
+          "text": "少年に手記を送る。叔父を際立たせていた変わった手紙の送り手に、いつの間にか姪自身がなっている。",
+          "refs": [
+            "boy"
+          ]
+        }
+      ],
+      "limit": "誰が個別の手紙を書いたかの一覧や、少年の正体を確定する推理ではない。",
+      "refs": [
+        "sample",
+        "group",
+        "boy",
+        "edition"
+      ]
+    },
+    {
+      "id": "secondtime",
+      "title": "一匹の猫の動きが、なぜ両親の出会いに関係するのか",
+      "steps": [
+        {
+          "label": "記憶を保存する",
+          "text": "猫がいた路地を正確に覚えておくなら、猫の位置は動かないほうがいい。",
+          "refs": [
+            "city"
+          ]
+        },
+        {
+          "label": "街を生かす",
+          "text": "一方で本物の猫なら、いつか自分の都合で去る。動ける猫がいるほど、この街は過去の写しから離れていく。",
+          "refs": [
+            "city"
+          ]
+        },
+        {
+          "label": "再会の余地",
+          "text": "過去の反復に縛られない街なら、父と母が新しく出会うこともできる。下村の終盤評からそう読める。",
+          "refs": [
+            "edition",
+            "city"
+          ]
+        }
+      ],
+      "limit": "生きた街と写真を対比した解釈。記憶が実在の街を物理的に作るという説明ではない。",
+      "refs": [
+        "city",
+        "edition"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "whose",
+      "title": "同じ叔父を思い浮かべているか",
+      "context": "母と姪がそれぞれ、叔父そっくりだと言う場面を想像してみよう。",
+      "sides": [
+        {
+          "label": "母が娘の顔を見て言う場合",
+          "support": "家族として弟の顔を覚えている。",
+          "limit": "それだけでは、姪に届いた一枚一枚の手紙を誰が作ったのかはわからない。",
+          "refs": [
+            "sample"
+          ]
+        },
+        {
+          "label": "姪が新しい文章を見て言う場合",
+          "support": "受け取ってきた手紙を思い合わせて、あの人らしいと感じられる。",
+          "limit": "本人が書いた証明とは別。機械や仲間もまた、それらしい文を用意できる。",
+          "refs": [
+            "sample",
+            "boy",
+            "group"
+          ]
+        }
+      ],
+      "synthesis": "顔が似ているとき、姪が叔父本人ではないことは明らかだ。文章が似ているときだけ、つい本人だと思ってしまう。その違いに姪の難問がある。",
+      "sectionIds": [
+        "kin",
+        "signature",
+        "recipient"
+      ],
+      "refs": [
+        "sample",
+        "group",
+        "boy"
+      ]
+    },
+    {
+      "id": "motion",
+      "title": "二篇は何が反対なのか",
+      "context": "どちらも、家族のことを詳しく知りたくて始まる。",
+      "sides": [
+        {
+          "label": "姪は、別々のものを集める",
+          "support": "手元にあるのは、違う人が関わったかもしれないたくさんの文章。そこから一人の姿を思い描く。",
+          "limit": "少年が母の弟その人と決まったわけではない。",
+          "refs": [
+            "group",
+            "boy"
+          ]
+        },
+        {
+          "label": "父の街では、一つの光景が変わり始める",
+          "support": "元は同じ記憶でも、そこで生き物が動くと、もとの風景とは違う続きが生まれる。",
+          "limit": "両親の再会は、その先をどう読むかについての一案。",
+          "refs": [
+            "edition",
+            "city"
+          ]
+        }
+      ],
+      "synthesis": "手紙の山から一人へ。一人の記憶から一つの街へ。反対方向に進んで、どちらもこれから出会える誰かを残す。",
+      "sectionIds": [
+        "recipient",
+        "city",
+        "reunion"
+      ],
+      "refs": [
+        "group",
+        "boy",
+        "city",
+        "edition"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "who",
+      "level": "foundation",
+      "q": "二篇の語り手は、それぞれ誰のことを知りたいのか。",
+      "a": "「これはペンです」では大学生の姪が叔父を、「良い夜を持っている」では息子が亡き父をたどる。",
+      "sectionIds": [
+        "kin",
+        "father"
+      ],
+      "refs": [
+        "sample",
+        "edition",
+        "award"
+      ]
+    },
+    {
+      "id": "shape",
+      "level": "foundation",
+      "q": "磁石の手紙では、紙で意識しなかった何を決める必要がある？",
+      "a": "どの面を読むか、どんな順番に並べるか。紙に印刷する人が済ませていた仕事の一部が、受け取った姪に回ってくる。",
+      "sectionIds": [
+        "magnet"
+      ],
+      "refs": [
+        "oku",
+        "tahara"
+      ]
+    },
+    {
+      "id": "generated",
+      "level": "compare",
+      "q": "機械が書いた論文と、論文の種明かしには何の共通点がある？",
+      "a": "どちらも機械が文章を作る。種明かしをしている声だけが人間の声だとは限らない。",
+      "sectionIds": [
+        "machine",
+        "signature"
+      ],
+      "refs": [
+        "sample",
+        "group"
+      ]
+    },
+    {
+      "id": "role",
+      "level": "compare",
+      "q": "冒頭の姪と、最後に少年を思う姪で、手紙をめぐる役割はどう変わった？",
+      "a": "叔父からの手紙を読んでいた側から、自分の手記を少年に向けて送る側へ移る。",
+      "sectionIds": [
+        "kin",
+        "recipient"
+      ],
+      "refs": [
+        "sample",
+        "boy"
+      ]
+    },
+    {
+      "id": "cat",
+      "level": "synthesis",
+      "q": "猫が一歩も動かない街なら、何が守られ、どんな読みが難しくなる？",
+      "a": "猫がいた景色の正確さは守れるが、昔とは違う時間が街で続くとは考えにくい。父と母が改めて出会うという読みも弱まる。",
+      "sectionIds": [
+        "city",
+        "reunion"
+      ],
+      "refs": [
+        "city",
+        "edition"
+      ]
+    },
+    {
+      "id": "voice",
+      "level": "synthesis",
+      "q": "両親が出会った場所だけを普通の一文で説明すると、何がこぼれ落ちる？",
+      "a": "情報だけなら伝わる。だが、同じ一文に幾重にもルビが付くことで、複数の時間や意味を同時に抱える父の感覚に近づく体験がなくなる。",
+      "sectionIds": [
+        "ruby",
+        "father"
+      ],
+      "refs": [
+        "edition",
+        "time"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "received",
+      "when": "第1篇｜姪が受け取る",
+      "event": "母から叔父のことを聞く姪の手元に、いくつもの変わった手紙がある。",
+      "meaning": "母は顔を知り、姪は文字を知る。",
+      "refs": [
+        "sample",
+        "edition"
+      ]
+    },
+    {
+      "id": "many",
+      "when": "第1篇｜差出人を追う",
+      "event": "文章を自動で作る仕組みと、叔父の名のもとで働く複数の人の存在が浮かぶ。",
+      "meaning": "文章があっても書いた一人を決められない。",
+      "refs": [
+        "sample",
+        "group",
+        "boy"
+      ]
+    },
+    {
+      "id": "sent",
+      "when": "第1篇｜姪が送る",
+      "event": "叔父らしさを言葉から探ってきた姪が、少年へ手記を送る。",
+      "meaning": "読む側だと思っていた姪も、誰かにとっての差出人になった。",
+      "refs": [
+        "boy"
+      ]
+    },
+    {
+      "id": "lost",
+      "when": "第2篇｜息子が語る",
+      "event": "父を亡くした息子が、父の並外れた記憶とその暮らしを振り返る。",
+      "meaning": "ここで語り手と、探す相手の両方が替わる。",
+      "refs": [
+        "award",
+        "edition"
+      ]
+    },
+    {
+      "id": "moves",
+      "when": "第2篇｜街が動く",
+      "event": "記憶の中にできた街では、生き物が元の場所から移動する。",
+      "meaning": "正確に作ったためにかえって過去のまま残せなくなる。",
+      "refs": [
+        "city"
+      ]
+    },
+    {
+      "id": "meet",
+      "when": "第2篇｜出会いを読む",
+      "event": "父と母の出会いに戻る。下村は、父の死後も続く街での再会と読んでいる。",
+      "meaning": "記憶をたどる話が、まだ来ていなかった時間の話にもなる。",
+      "refs": [
+        "city",
+        "edition"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1篇",
+      "title": "これはペンです",
+      "state": "partial",
+      "note": "目次上の開始は7頁。9〜13頁は新潮社の公開紙面で確認。磁石の場面と終盤は書評・文庫の頁を示す読解を参照。",
+      "sectionIds": [
+        "kin",
+        "machine",
+        "magnet",
+        "signature",
+        "pen",
+        "recipient",
+        "two",
+        "prize"
+      ],
+      "refs": [
+        "sample",
+        "edition",
+        "oku",
+        "tahara",
+        "group",
+        "boy",
+        "award"
+      ]
+    },
+    {
+      "part": "第2篇",
+      "title": "良い夜を持っている",
+      "state": "partial",
+      "note": "目次上の開始は117頁。設定とルビの仕掛けは沼野の書評、街の動きと再会は下村の読解を参照。本文全体の直接照合は未実施。",
+      "sectionIds": [
+        "father",
+        "city",
+        "ruby",
+        "reunion",
+        "two"
+      ],
+      "refs": [
+        "sample",
+        "edition",
+        "award",
+        "city",
+        "time"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "表題作｜叔父と姪",
+      "question": "手紙の向こうにいるのは、誰か。",
+      "state": "冒頭の公開本文、書評と終盤の読解",
+      "refs": [
+        "sample",
+        "edition",
+        "oku",
+        "group",
+        "boy"
+      ]
+    },
+    {
+      "label": "併録作｜父と息子",
+      "question": "完璧な記憶なら、過去は動かないか。",
+      "state": "目次・書評・終盤の作品論",
+      "refs": [
+        "sample",
+        "edition",
+        "city",
+        "award",
+        "time"
+      ]
+    },
+    {
+      "label": "文庫の構成",
+      "question": "奥泉光の文章は三篇目の小説か。",
+      "state": "目次で217頁からは解説と確認。解説本文は未照合",
+      "refs": [
+        "sample",
+        "edition"
+      ]
+    }
+  ],
+  "gaps": [
+    "表題作で直接読めた文庫本文は試し読みの9〜13頁。手紙をすべて列挙したり、機械がどの手紙を書いたかを推定したりしていない。",
+    "併録作の本文・紙面全体の直接確認は未実施。記憶の街での再会は下村思游の解釈として紹介した。",
+    "文庫巻末の奥泉光の解説は目次のみ確認。同氏の新聞書評とは別に扱った。"
+  ],
+  "seo": {
+    "title": "円城塔『これはペンです』あらすじと解説｜叔父の正体と「良い夜を持っている」",
+    "description": "円城塔『これはペンです』新潮文庫の二篇を解説。姪に届く磁石の手紙と、併録作「良い夜を持っている」で父が記憶する街から、家族の関係とそれぞれの結末を読み解きます。",
+    "primaryKeyword": "これはペンです 円城塔",
+    "intro": "手紙が届いた。便箋の代わりに、文字の刻まれたサイコロ形の磁石がある。あなたなら、どうやって読む？　円城塔の「これはペンです」と、街を丸ごと記憶した父をめぐる「良い夜を持っている」。二つの家族の話を、別々にたどります。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads、日本・日本語。2025年12月〜2026年11月の月間平均。30語を照合。",
+    "suggestSource": "Google 検索候補、日本・日本語。種語5件の前後を含む15リクエストが成功。空白を除く一致を集計。",
+    "competitionNote": "競合指数は検索広告の指標。自然検索の難易度ではない。月別系列がない場合の0は未確認を示す。表記の近い語を合算しない。",
+    "keywords": [
+      {
+        "keyword": "これはペンです 円城塔",
+        "normalized": "これ は ペン です 円 城 塔",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 6,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "英語の用例と区別できる書名・著者の組で、文庫の二篇を案内する"
+      },
+      {
+        "keyword": "円城塔 これはペンです",
+        "normalized": "円 城 塔 これ は ペン です",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 8,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "著者を先に入れる書名検索。同一の本なので独立記事にしない"
+      },
+      {
+        "keyword": "これはペンです",
+        "normalized": "これ は ペン です",
+        "monthlySearches": 1600,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "外国語の例文や時事の候補が多く、書名の検索だけを数えられない"
+      },
+      {
+        "keyword": "円城塔 芥川賞",
+        "normalized": "円 城 塔 芥川賞",
+        "monthlySearches": 110,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "候補の本作と受賞作を短く区別する"
+      },
+      {
+        "keyword": "円城塔 作品",
+        "normalized": "円 城 塔 作品",
+        "monthlySearches": 50,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "全作品の案内ではない"
+      },
+      {
+        "keyword": "円城塔 文字",
+        "normalized": "円 城 塔 文字",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "叔父を文字で表す試みと紙面のルビを案内する"
+      },
+      {
+        "keyword": "これはペンです 英語",
+        "normalized": "これ は ペン です 英語",
+        "monthlySearches": 720,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "rejected",
+        "reason": "英訳の需要とは異なる"
+      },
+      {
+        "keyword": "this is a pen",
+        "normalized": "this is a pen",
+        "monthlySearches": 2400,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "英文の意味や授業の用例とは意図が異なる"
+      },
+      {
+        "keyword": "これはペンです 小説",
+        "normalized": "これ は ペン です 小説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "書名と英語の例文を分ける。月別系列がなく需要は未確認"
+      },
+      {
+        "keyword": "これはペンです あらすじ",
+        "normalized": "これ は ペン です あらすじ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "姪の文通を追う。月別系列がなく需要は未確認"
+      },
+      {
+        "keyword": "これはペンです 解説",
+        "normalized": "これ は ペン です 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "仕掛けを初読者向けに示す。月別系列がなく需要は未確認"
+      },
+      {
+        "keyword": "これはペンです 考察",
+        "normalized": "これ は ペン です 考察",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "差出人と読者の逆転を説明。月別系列がなく需要は未確認"
+      },
+      {
+        "keyword": "これはペンです ネタバレ",
+        "normalized": "これ は ペン です ネタバレ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "少年宛ての手記を折り畳み内で説明。月別系列がなく需要は未確認"
+      },
+      {
+        "keyword": "これはペンです 叔父",
+        "normalized": "これ は ペン です 叔父",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "家族の呼び名と研究活動の名を区別。月別系列がなく需要は未確認"
+      },
+      {
+        "keyword": "これはペンです 手紙",
+        "normalized": "これ は ペン です 手紙",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "磁石を読む場面を案内。月別系列がなく需要は未確認"
+      },
+      {
+        "keyword": "これはペンです 芥川賞",
+        "normalized": "これ は ペン です 芥川賞",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "候補と受賞の区別。月別系列がなく需要は未確認"
+      },
+      {
+        "keyword": "これはペンです 暗号",
+        "normalized": "これ は ペン です 暗号",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "暗号を解く手順は扱わない。月別系列がなく需要は未確認"
+      },
+      {
+        "keyword": "これはペンです 伏線",
+        "normalized": "これ は ペン です 伏線",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "全伏線の回収一覧とはしない。月別系列がなく需要は未確認"
+      },
+      {
+        "keyword": "これはペンです 意味",
+        "normalized": "これ は ペン です 意味",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "外国語の質問と本の題名の質問が混ざる。月別系列がなく需要は未確認"
+      },
+      {
+        "keyword": "これはペンです 円城塔 解説",
+        "normalized": "これ は ペン です 円 城 塔 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "題名の意味と二篇の共通点を案内。月別系列がなく需要は未確認"
+      },
+      {
+        "keyword": "円城塔 これはペンです 感想",
+        "normalized": "円 城 塔 これ は ペン です 感想",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "読者の解釈と作品の出来事を区別。月別系列がなく需要は未確認"
+      },
+      {
+        "keyword": "これはペンです 文章自動生成",
+        "normalized": "これ は ペン です 文章 自動 生成",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "機械が論文を作る冒頭の仕掛け。月別系列がなく需要は未確認"
+      },
+      {
+        "keyword": "良い夜を持っている",
+        "normalized": "良い 夜 を 持っ て いる",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "併録作を表題作の続きとせず別に扱う。月別系列がなく需要は未確認"
+      },
+      {
+        "keyword": "良い夜を持っている 円城塔",
+        "normalized": "良い 夜 を 持っ て いる 円 城 塔",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作者と併録作の組で収録先を示す。月別系列がなく需要は未確認"
+      },
+      {
+        "keyword": "良い夜を持っている あらすじ",
+        "normalized": "良い 夜 を 持っ て いる あらすじ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "父と息子の物語を追う。月別系列がなく需要は未確認"
+      },
+      {
+        "keyword": "良い夜を持っている 解説",
+        "normalized": "良い 夜 を 持っ て いる 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "記憶の街で猫が動く意味を説明。月別系列がなく需要は未確認"
+      },
+      {
+        "keyword": "良い夜を持っている 考察",
+        "normalized": "良い 夜 を 持っ て いる 考察",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "再会という読みを紹介。月別系列がなく需要は未確認"
+      },
+      {
+        "keyword": "円城塔 小説",
+        "normalized": "円 城 塔 小説",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "作品全般の紹介は対象外"
+      },
+      {
+        "keyword": "これはペンです 新潮文庫",
+        "normalized": "これ は ペン です 新潮 文庫",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "文庫の収録順と解説の位置を提示。月別系列がなく需要は未確認"
+      },
+      {
+        "keyword": "これはペンです 円城塔 あらすじ",
+        "normalized": "これ は ペン です 円 城 塔 あらすじ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "二つの中篇の語り手を分ける。月別系列がなく需要は未確認"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "これはペンです 円城塔",
+        "intent": "姪が叔父を、息子が父を探す違いをつかむ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "これはペンです 叔父",
+        "intent": "二篇の家族、少年と街を見分ける",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "map",
+        "keyword": "円城塔 これはペンです",
+        "intent": "姪の母と息子の母を別々の人物図から読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "これはペンです 考察",
+        "intent": "差出人と、やりとりする相手を分けて考える",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "これはペンです 解説",
+        "intent": "語り手と仕掛けを自分の言葉で説明する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "これはペンです 新潮文庫",
+        "intent": "冒頭の公開範囲と書評による読解の境を知る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "良い夜を持っている 円城塔",
+        "intent": "併録作の位置と文庫の目次を確かめる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "これはペンです 新潮文庫",
+        "intent": "版元の試し読みと外部評を読み分ける",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "これはペンです 円城塔 あらすじ",
+        "intent": "二篇それぞれで起きることを順に知る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "これはペンです 円城塔 解説",
+        "intent": "一人へ集まる手紙と外へ広がる街を比較する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "円城塔 これはペンです 感想",
+        "intent": "終盤の説明のうちどれが読み手の解釈かを確かめる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-kin",
+        "keyword": "これはペンです 叔父",
+        "intent": "母には弟。姪には、手紙をくれる人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-machine",
+        "keyword": "これはペンです 文章自動生成",
+        "intent": "機械が書いたと、機械が種明かしする",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-magnet",
+        "keyword": "これはペンです 手紙",
+        "intent": "手紙をフライパンで炒める",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-signature",
+        "keyword": "これはペンです 叔父",
+        "intent": "差出人は一人とは限らない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-pen",
+        "keyword": "これはペンです 円城塔 解説",
+        "intent": "叔父の履歴書では、なぜ足りない？",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-recipient",
+        "keyword": "これはペンです ネタバレ",
+        "intent": "読んでいる私たちが、宛先を間違えた？",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-father",
+        "keyword": "良い夜を持っている あらすじ",
+        "intent": "忘れない父には、いまが見えにくい",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-city",
+        "keyword": "良い夜を持っている 解説",
+        "intent": "街を正確に残したら、猫がいなくなる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-ruby",
+        "keyword": "円城塔 文字",
+        "intent": "短い一文に、ふりがなが幾重にも重なる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-reunion",
+        "keyword": "良い夜を持っている 考察",
+        "intent": "同じ写真を千回見ても、二度目の出会いにはならない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-two",
+        "keyword": "円城塔 これはペンです",
+        "intent": "二つの題名を、先に覚える",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-prize",
+        "keyword": "円城塔 芥川賞",
+        "intent": "芥川賞を受けたのは、別の一篇",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-niece",
+        "keyword": "これはペンです あらすじ",
+        "intent": "姪｜表題作を語る大学生",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-uncle",
+        "keyword": "これはペンです 叔父",
+        "intent": "叔父｜手紙の差出人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-sister",
+        "keyword": "これはペンです 叔父",
+        "intent": "姪の母｜弟の昔を知る人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-message",
+        "keyword": "これはペンです 手紙",
+        "intent": "磁石の手紙｜読むのに手を動かす手紙",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-reader",
+        "keyword": "これはペンです ネタバレ",
+        "intent": "少年｜姪が思い描く手記の読者",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-son",
+        "keyword": "良い夜を持っている あらすじ",
+        "intent": "息子｜併録作の語り手",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-dad",
+        "keyword": "良い夜を持っている 解説",
+        "intent": "父｜忘れることができない人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-town",
+        "keyword": "良い夜を持っている 考察",
+        "intent": "記憶の街｜父が覚えた世界",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-wife",
+        "keyword": "良い夜を持っている",
+        "intent": "息子の母｜父が街で出会う人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-from",
+        "keyword": "これはペンです 手紙",
+        "intent": "これはペンです｜誰が手紙を書いたのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-to",
+        "keyword": "これはペンです ネタバレ",
+        "intent": "これはペンです｜手記を受け取るのは誰か",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-night",
+        "keyword": "良い夜を持っている 解説",
+        "intent": "良い夜を持っている｜父の街で暮らす",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-titles",
+        "keyword": "これはペンです 芥川賞",
+        "intent": "文庫の外から｜二つの題と賞の行方",
+        "evidence": "editorial_candidate"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.shinchosha.co.jp/book/125771/",
+        "note": "版元の書誌と沼野充義の書評。二篇の位置づけを確認できる。"
+      },
+      {
+        "url": "https://book.asahi.com/article/11640927",
+        "note": "奥泉光が磁石などの媒体から文字を考える。"
+      },
+      {
+        "url": "https://www.webdoku.jp/newshz/ohmori/2011/09/29/143519.html",
+        "note": "大森望が第145回の評価の割れ方を紹介。"
+      },
+      {
+        "url": "https://kakuyomu.jp/works/16817330664696406241/episodes/16817330664706685750",
+        "note": "下村思游が併録作の終盤と記憶の街の動きを結ぶ。"
+      }
+    ],
+    "angle": "英語の例文を探す人と小説を探す人を区別。叔父を知る二人の手がかりを比べ、併録作は一匹の猫が歩くところから両親の再会を理解できるようにした。"
+  }
+}

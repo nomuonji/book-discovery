@@ -29,6 +29,12 @@ import new_weir_the_martian from "@/data/reading-library/weir-the-martian.json";
 import new_fromm_escape_from_freedom from "@/data/reading-library/fromm-escape-from-freedom.json";
 import new_makino_reading_arendt_origins from "@/data/reading-library/makino-reading-arendt-origins.json";
 import new_chiang_stories_of_your_life from "@/data/reading-library/chiang-stories-of-your-life.json";
+import new_udagawa_working_with_others from "@/data/reading-library/udagawa-working-with-others.json";
+import new_petersen_jissen_nihonjin_no_eigo from "@/data/reading-library/petersen-jissen-nihonjin-no-eigo.json";
+import new_kondo_okiyama_seisaku_zukai from "@/data/reading-library/kondo-okiyama-seisaku-zukai.json";
+import new_hamilton_rapture from "@/data/reading-library/hamilton-rapture.json";
+import new_cortazar_final_del_juego from "@/data/reading-library/cortazar-final-del-juego.json";
+import new_enjoe_this_is_a_pen from "@/data/reading-library/enjoe-this-is-a-pen.json";
 
 // The common dossier contract is independent of the imported JSON union.
 // Optional modules are checked against their actual data structure.
@@ -47,7 +53,7 @@ export type ReadingDossier = Omit<typeof karatani, "concepts" | "quiz"> & {
 };
 // Editorial publication is separate from formal acceptance. Unpublished drafts remain preview-only.
 export const isReadingLibraryPreview = process.env.READING_LIBRARY_PREVIEW === "1";
-const allDossiers: ReadingDossier[] = [karatani, rur, gatsby, polano, quixote, new_buzzati_tartar_steppe, new_sade_justine, new_nakae_chomin_ichinen_yuhan, new_khayyam_rubaiyat, new_carr_what_is_history, new_freud_moses_and_monotheism, new_valery_degas_danse_dessin, new_hippocrates_ancient_medicine_nine, new_azuma_philosophy_of_the_tourist, new_jacobs_death_and_life, new_miyatake_gaikotsu_yo_wa_kiken_jinbutsu_nari, new_walser_poetenleben, new_barnes_sense_of_an_ending, new_murakami_novelist_as_a_vocation, new_mccullers_heart_is_a_lonely_hunter, new_fukuyama_end_of_history, new_kokubun_ethics_of_leisure_and_boredom, new_anderson_imagined_communities, new_achebe_things_fall_apart, new_maurya_running_lean, new_vonnegut_mcconnell_pity_the_reader, new_minto_pyramid_principle, new_weir_the_martian, new_fromm_escape_from_freedom, new_makino_reading_arendt_origins, new_chiang_stories_of_your_life];
+const allDossiers: ReadingDossier[] = [karatani, rur, gatsby, polano, quixote, new_buzzati_tartar_steppe, new_sade_justine, new_nakae_chomin_ichinen_yuhan, new_khayyam_rubaiyat, new_carr_what_is_history, new_freud_moses_and_monotheism, new_valery_degas_danse_dessin, new_hippocrates_ancient_medicine_nine, new_azuma_philosophy_of_the_tourist, new_jacobs_death_and_life, new_miyatake_gaikotsu_yo_wa_kiken_jinbutsu_nari, new_walser_poetenleben, new_barnes_sense_of_an_ending, new_murakami_novelist_as_a_vocation, new_mccullers_heart_is_a_lonely_hunter, new_fukuyama_end_of_history, new_kokubun_ethics_of_leisure_and_boredom, new_anderson_imagined_communities, new_achebe_things_fall_apart, new_maurya_running_lean, new_vonnegut_mcconnell_pity_the_reader, new_minto_pyramid_principle, new_weir_the_martian, new_fromm_escape_from_freedom, new_makino_reading_arendt_origins, new_chiang_stories_of_your_life, new_udagawa_working_with_others, new_petersen_jissen_nihonjin_no_eigo, new_kondo_okiyama_seisaku_zukai, new_hamilton_rapture, new_cortazar_final_del_juego, new_enjoe_this_is_a_pen];
 export const readingLibrary = allDossiers.filter(book => isReadingLibraryPreview || book.status === "accepted" || book.status === "published");
 export const hasReadingLibrary = readingLibrary.length > 0;
 // Next static export requires a parameter even when the public library is empty.

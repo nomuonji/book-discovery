@@ -1,0 +1,1703 @@
+{
+  "slug": "petersen-jissen-nihonjin-no-eigo",
+  "title": "実践 日本人の英語",
+  "author": "マーク・ピーターセン",
+  "isbn": "9784004314202",
+  "edition": "岩波書店、岩波新書 新赤版1420、2013年4月",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "2013年の『実践』を扱う。版元の紹介と全12章の目次、書評が引く序文・あとがき、京都教育大学の教員による第2章の解説を参照した。各章の全文は未確認。写真展の話、英文と練習問題は、このガイドで新しく作った。",
+  "question": "「姉の写真」と聞いて、写真の中に姉を探す人と、撮影者の名前を見る人がいる。どう書けば同じ一枚が浮かぶか。",
+  "thesis": "短い日本語ほど、書き手だけが知っていることが隠れている。「の」で結んだ人と物はどんな関係か。「だけ」で何を除いたか。そこを言い直してから英文にすると、文法のよく似た二文が、実は違う出来事を伝えていると分かる。",
+  "thesisRefs": [
+    "edition",
+    "contents",
+    "preface",
+    "kodama"
+  ],
+  "gaps": [
+    "『日本人の英語』『続 日本人の英語』とは別の本。前二冊との重複の範囲や、推奨する読書順は判断していない。",
+    "序文とあとがきは書評に引かれた部分、第2章は教員の紹介で確認した。各章の詳しい論証・全用例は未照合。章別の案内は目次に沿った読みどころで、英語の補足は辞書・文法書による。"
+  ],
+  "sources": [
+    {
+      "id": "edition",
+      "title": "実践 日本人の英語",
+      "publisher": "岩波書店／版元ドットコム",
+      "url": "https://www.hanmoto.com/bd/isbn/9784004314202",
+      "type": "書誌と内容紹介",
+      "evidenceClass": "版元資料",
+      "accessNote": "書名、著者、新赤版の番号、刊行月、ISBNと、短い日本語から相手にふさわしい英文を書くという本の狙いを確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "contents",
+      "title": "実践日本人の英語（BB12242187）",
+      "publisher": "国立情報学研究所・CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BB12242187?l=ja",
+      "type": "図書書誌・目次",
+      "evidenceClass": "書誌・BOOKデータベース",
+      "accessNote": "ISBNと目次の12項目の順序を確認。以下の章別見出しは、各項目の主題をガイド用に言い換えたもの。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "preface",
+      "title": "『実践 日本人の英語』を読んで（2013年5月3日）",
+      "publisher": "学習院大学ウェブサイト内の個人ページ・jok’s page",
+      "url": "https://www-cc.gakushuin.ac.jp/~20050003/z-main.html",
+      "type": "書評内の原著抜粋",
+      "evidenceClass": "序文・あとがきの間接確認",
+      "accessNote": "ページ内で「実践 日本人の英語」を検索。「はじめに」iii頁と「あとがき」225頁からの引用、冒頭で扱う日本語についての記述を確認。大学としての見解ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "kodama",
+      "title": "児玉一宏「私のすすめるこの1冊」『実践 日本人の英語』",
+      "publisher": "京都教育大学附属図書館",
+      "url": "https://www.kyokyo-u.ac.jp/library/kuelibnews202208.pdf#page=1",
+      "type": "図書館報・2022年8月号 1頁",
+      "evidenceClass": "教員による本文紹介",
+      "accessNote": "第2章で取り上げる my の例と、すでに持っている物か、これから自分のために手に入れる物かという説明を確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "photo",
+      "title": "Photograph",
+      "publisher": "Cambridge University Press & Assessment",
+      "url": "https://dictionary.cambridge.org/dictionary/english/photograph",
+      "type": "Cambridge Dictionary",
+      "evidenceClass": "ガイドの作例を支える語法資料",
+      "accessNote": "写真に写る人や物を of で続ける用法と、短い形の photo を確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "by",
+      "title": "By",
+      "publisher": "Cambridge University Press & Assessment",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/by",
+      "type": "English Grammar Today",
+      "evidenceClass": "ガイドの作例を支える語法資料",
+      "accessNote": "受け身の文で動作をした人を by で示す用法。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "for",
+      "title": "For",
+      "publisher": "Cambridge University Press & Assessment",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/for",
+      "type": "English Grammar Today",
+      "evidenceClass": "ガイドの作例を支える語法資料",
+      "accessNote": "誰かに渡す物や、誰かのためにすることを for で示す用法。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "article",
+      "title": "A/an and the",
+      "publisher": "Cambridge University Press & Assessment",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/a-an-and-the",
+      "type": "English Grammar Today",
+      "evidenceClass": "ガイドの作例を支える語法資料",
+      "accessNote": "話し手と聞き手の両方がどれを指すか分かるかで、冠詞の選択が変わる。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "tense",
+      "title": "Present simple or present continuous?",
+      "publisher": "Cambridge University Press & Assessment",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-simple-or-present-continuous",
+      "type": "English Grammar Today",
+      "evidenceClass": "ガイドの作例を支える語法資料",
+      "accessNote": "習慣と、今の一時的な活動の区別。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "look",
+      "title": "Look for someone/something",
+      "publisher": "Cambridge University Press & Assessment",
+      "url": "https://dictionary.cambridge.org/dictionary/english/look-for",
+      "type": "Cambridge Dictionary",
+      "evidenceClass": "ガイドの作例を支える語法資料",
+      "accessNote": "発見するために探す行為を表す。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "find",
+      "title": "Find",
+      "publisher": "Cambridge University Press & Assessment",
+      "url": "https://dictionary.cambridge.org/dictionary/english/find",
+      "type": "Cambridge Dictionary",
+      "evidenceClass": "ガイドの作例を支える語法資料",
+      "accessNote": "探していた物を発見する場合の語義。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "if",
+      "title": "Conditionals: if",
+      "publisher": "Cambridge University Press & Assessment",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/conditionals-if",
+      "type": "English Grammar Today",
+      "evidenceClass": "ガイドの作例を支える語法資料",
+      "accessNote": "これからのことを、ありそうな条件と現実から距離を置いた仮定に分けて表す用法。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "only",
+      "title": "Only",
+      "publisher": "Cambridge University Press & Assessment",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/only",
+      "type": "English Grammar Today",
+      "evidenceClass": "ガイドの作例を支える語法資料",
+      "accessNote": "主語を限定するときの位置と、ほかの語に焦点があるときの語順の幅を確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "almost",
+      "title": "Almost or nearly?",
+      "publisher": "Cambridge University Press & Assessment",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/almost-or-nearly",
+      "type": "English Grammar Today",
+      "evidenceClass": "ガイドの作例を支える語法資料",
+      "accessNote": "何かに届く直前をいう場合と、all の前に置く場合を確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "most",
+      "title": "Most, the most, mostly",
+      "publisher": "Cambridge University Press & Assessment",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/most-the-most-mostly",
+      "type": "English Grammar Today",
+      "evidenceClass": "ガイドの作例を支える語法資料",
+      "accessNote": "範囲が決まった集団について、most of と言う場合を確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "because",
+      "title": "Because, because of and cos, cos of",
+      "publisher": "Cambridge University Press & Assessment",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/because-because-of-and-cos-cos",
+      "type": "English Grammar Today",
+      "evidenceClass": "ガイドの作例を支える語法資料",
+      "accessNote": "because が理由を示す節を導く使い方。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "so",
+      "title": "So",
+      "publisher": "Cambridge University Press & Assessment",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/so",
+      "type": "English Grammar Today",
+      "evidenceClass": "ガイドの作例を支える語法資料",
+      "accessNote": "理由を先に示し、結果や判断を so に続ける使い方。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "hedge",
+      "title": "Hedges (just)",
+      "publisher": "Cambridge University Press & Assessment",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/hedges-just",
+      "type": "English Grammar Today",
+      "evidenceClass": "ガイドの作例を支える語法資料",
+      "accessNote": "相手への要求や意見の響きを和らげる方法。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "think",
+      "title": "Think",
+      "publisher": "Cambridge University Press & Assessment",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/think",
+      "type": "English Grammar Today",
+      "evidenceClass": "ガイドの作例を支える語法資料",
+      "accessNote": "考えや判断を示す I think と、提案をする場面での使い方。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "sections": [
+    {
+      "id": "start",
+      "heading": "英作文の本が、妙な日本語から始まる理由",
+      "stance": "序文とあとがき",
+      "body": "外国語から一語ずつ置き換えたような日本語を読むと、何を言いたいか察しはつくのに、どこかぎこちない。冒頭でピーターセンは、まず日本語を読む側に私たちを置く。その違和感が、自分で英文を書いたときには見えにくい。たとえば「写真を撮ったのは誰ですか」に「犬です」と答えればおかしいと、写真を見ていない人にも分かる。このガイドでは一枚の写真を手がかりに、英文がどんな問いへの答えになっているかを点検する。",
+      "refs": [
+        "edition",
+        "preface"
+      ]
+    },
+    {
+      "id": "roles",
+      "heading": "写真の裏に、姉の名前を書く欄が三つある",
+      "stance": "第1章からの練習",
+      "body": "被写体の欄なら a photo of my sister。撮影者の欄なら a photo taken by my sister。受取人の欄なら a photo for my sister。「姉の写真」という短い言い方で済むのは、ふだんは相手も同じ欄を見ているからだ。今回の写真には、駅前でバスを待つ犬が一匹。姉はシャッターを切った人だ。説明を This is a photo of my sister. から My sister took this photo of a dog. に直せば、写真の中に姉を探さずに済む。",
+      "refs": [
+        "contents",
+        "photo",
+        "by",
+        "for"
+      ]
+    },
+    {
+      "id": "recipient",
+      "heading": "my print と a print for me、違うのは受け取りの前後だけではない",
+      "stance": "第2章の着眼点",
+      "body": "京都教育大学の児玉一宏が紹介するのは、これから自分のために手に入れる物を、すでに自分と結びついている物のように書くと生じる違和感だ。受付で Which one is my print? と聞けば、こちらの分として決まった一枚を探してもらえる。まだ一枚も頼んでいないなら、Could you make a print for me, too? と言える。予約済みなら、まだ手元になくても my print と言える場合がある。鍵は、相手が「私の分」として探せるものがあるかどうかだ。",
+      "refs": [
+        "contents",
+        "kodama",
+        "for"
+      ]
+    },
+    {
+      "id": "article",
+      "heading": "「初めて言うから a」では困るとき",
+      "stance": "第3章からの練習",
+      "body": "壁に六枚並んでいる。どれでも一枚なら Please take down a photo. 二人でたった今、犬の一枚を指さしたなら Please take down the photo. 口にした回数はどちらも一回だ。写真を指定したいのに相手は指先を見ていなかったら、the photo of the dog と言い足す。犬の写真が二枚あったら？　今度は the one on the left と、見分けられるところまで絞る。",
+      "refs": [
+        "contents",
+        "article"
+      ]
+    },
+    {
+      "id": "search",
+      "heading": "受付表の「捜索中」と「発見」を取り違えない",
+      "stance": "第4・5章からの練習",
+      "body": "作品の額が足りない。I’m looking for a frame. なら、まだ手伝う余地がある。I found a frame. なら、少なくとも一つは見つかった。では、I look for old frames at flea markets. はどうか。ふだんどこで額を探すかという話で、今まさに市場を歩いているとは限らない。動詞を選ぶときは、出来事のどこまで進んだかと、いつもの話か今回の話かを分けてみる。",
+      "refs": [
+        "contents",
+        "tense",
+        "look",
+        "find"
+      ]
+    },
+    {
+      "id": "space",
+      "heading": "壁の余白を測る前と、測った後の「もし」",
+      "stance": "第6章からの練習",
+      "body": "あと一点入るか測ってみよう。If we have room, we’ll add one more photo. なら、空きがある可能性を残した相談になる。測り終え、もう余地がないと二人とも分かった。そこで If we had room, we’d add one more photo. と言えば、場所さえあれば、と惜しむ気持ちが伝わる。had が示すのはここでは昨日の広さではなく、現実からの距離だ。",
+      "refs": [
+        "contents",
+        "if"
+      ]
+    },
+    {
+      "id": "only",
+      "heading": "「姉だけ」と「一枚だけ」では、記者の質問が変わる",
+      "stance": "第7章からの練習",
+      "body": "Only my sister entered a photo. を読んだ記者は、ほかに応募者がいなかったのはなぜかと聞くだろう。My sister entered only one photo. なら聞きたいのは、姉が何枚も撮った中からなぜ一点に絞ったかだ。動詞の前の only が常に間違いというわけではない。声の強弱を伝えにくい案内文なら、何を限定したいのかが見える位置を選ぶと読み違いが減る。",
+      "refs": [
+        "contents",
+        "only"
+      ]
+    },
+    {
+      "id": "almost",
+      "heading": "閉幕の晩、箱に何枚残っている？",
+      "stance": "第8章からの練習",
+      "body": "展示した十枚をまとめてほしいという人が現れたが、決済の直前で話が流れた。I almost sold the photos. なら、売ること自体にあと一歩で届かなかった。九枚を売ったなら I sold almost all the photos. と書ける。most of the photos も九枚なら使えるが、六枚でも過半数だ。「ほとんど」の一語から、売買の成立と、売れた割合という別の話が出てくる。",
+      "refs": [
+        "contents",
+        "almost",
+        "most"
+      ]
+    },
+    {
+      "id": "reason",
+      "heading": "雨が降った、写真を移した。二つはどうつながる？",
+      "stance": "第9・10章からの練習",
+      "body": "移した訳を聞かれたら We moved the photos inside because it started to rain. と答えられる。屋外での展示がどうなったかを順に伝えるなら It started to rain, so we moved the photos inside. と、対応を後に置ける。雨はたまたま降り、閉館時間が来たから移したのなら、この二文はどちらも事情を取り違えている。時間の順番だけで理由まで書き足さない。",
+      "refs": [
+        "contents",
+        "because",
+        "so"
+      ]
+    },
+    {
+      "id": "voice",
+      "heading": "「と思います」を消すと困るのは誰か",
+      "stance": "第11・12章とあとがき",
+      "body": "I think the show closes at six. は閉館時刻に自信がないようにも読める。掲示を確かめて案内するなら The show closes at six. でいい。一方、配置を相談する I think the dog photo should go here. なら、自分の案を出していると伝わる。著者があとがきで問うのは、日本語でも英語でも、読むときに意味をつかみ、書くときに考え抜けるかだ。最後に、客が知りたいのは自分の意見か、入口の掲示にある事実かを考えてみよう。",
+      "refs": [
+        "contents",
+        "preface",
+        "think",
+        "hedge"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "role",
+      "name": "「の」の中身",
+      "label": "人と写真の関係",
+      "explanation": "人の名をどこに書くかで、同じ「の」が何を伝えていたかを見分ける。",
+      "example": "被写体なら of、撮影した人なら taken by、渡す相手なら for。",
+      "sectionIds": [
+        "roles",
+        "recipient"
+      ],
+      "refs": [
+        "photo",
+        "by",
+        "for"
+      ]
+    },
+    {
+      "id": "recipient",
+      "name": "私の分",
+      "label": "今ある物とこれから頼む物",
+      "explanation": "my で相手が何を探すかを考える。これから追加で頼む一枚なら、誰のために用意するかで表せる。",
+      "example": "my print はどれ？　もう一枚 a print for me をお願い。",
+      "sectionIds": [
+        "recipient"
+      ],
+      "refs": [
+        "kodama",
+        "for"
+      ]
+    },
+    {
+      "id": "shared",
+      "name": "冠詞",
+      "label": "相手も同じ物を指せるか",
+      "explanation": "一枚ならどれでもよい場面と、特定の一枚を想定する場面を分ける。",
+      "example": "a photo はどれか一枚、the photo は二人が分かるあの一枚。",
+      "sectionIds": [
+        "article"
+      ],
+      "refs": [
+        "article"
+      ]
+    },
+    {
+      "id": "progress",
+      "name": "動作と結果",
+      "label": "探したか、見つけたか",
+      "explanation": "その動作が始まったことと、目的が達成されたことは別の情報だ。",
+      "example": "look for は探す。find はこの場面では見つける。",
+      "sectionIds": [
+        "search"
+      ],
+      "refs": [
+        "look",
+        "find"
+      ]
+    },
+    {
+      "id": "possibility",
+      "name": "もし",
+      "label": "実現の見込み",
+      "explanation": "予定として話すか、現実と距離を置いて想像するかで動詞の形が変わる。",
+      "example": "If we have room は見込みを残し、If we had room は場所があればと仮定する。",
+      "sectionIds": [
+        "space"
+      ],
+      "refs": [
+        "if"
+      ]
+    },
+    {
+      "id": "focus",
+      "name": "副詞のかかり先",
+      "label": "どこまで意味が変わるか",
+      "explanation": "「だけ」でほかにないものを、「ほとんど」で何に届かなかったかを確かめる。",
+      "example": "Only my sister と only one photo。ほかに人がいないのか、作品がないのか。",
+      "sectionIds": [
+        "only",
+        "almost"
+      ],
+      "refs": [
+        "only",
+        "almost"
+      ]
+    },
+    {
+      "id": "degree",
+      "name": "成立と割合",
+      "label": "あと少しと、ほぼ全部",
+      "explanation": "成約にあと一歩という話は、売れた割合の報告ではない。",
+      "example": "almost sold と sold almost all では、閉店後の売上表が変わる。",
+      "sectionIds": [
+        "almost"
+      ],
+      "refs": [
+        "almost",
+        "most"
+      ]
+    },
+    {
+      "id": "cause",
+      "name": "理由と結果",
+      "label": "前後の出来事を何で結ぶか",
+      "explanation": "この文で何を説明したいのかによって、理由を添えるか、結果へと進めるかを決める。",
+      "example": "雨だから移した。雨が降ったので、そこで移すことにした。",
+      "sectionIds": [
+        "reason"
+      ],
+      "refs": [
+        "because",
+        "so"
+      ]
+    },
+    {
+      "id": "stance",
+      "name": "事実と意見",
+      "label": "書き手の確かさ",
+      "explanation": "自分の考えを差し出すときと、時刻表を読み上げるときでは、相手が期待する確かさが違う。",
+      "example": "I think は提案にはなじむが、確定した時刻の告知には迷いを足すことがある。",
+      "sectionIds": [
+        "voice",
+        "start"
+      ],
+      "refs": [
+        "think",
+        "hedge",
+        "preface"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "role",
+      "to": "recipient",
+      "label": "渡す相手は誰か",
+      "refs": [
+        "kodama",
+        "for"
+      ]
+    },
+    {
+      "from": "role",
+      "to": "shared",
+      "label": "どの一枚か",
+      "refs": [
+        "article",
+        "photo"
+      ]
+    },
+    {
+      "from": "progress",
+      "to": "possibility",
+      "label": "余地はあるか",
+      "refs": [
+        "look",
+        "if"
+      ]
+    },
+    {
+      "from": "progress",
+      "to": "degree",
+      "label": "売れたのか",
+      "refs": [
+        "almost"
+      ]
+    },
+    {
+      "from": "focus",
+      "to": "degree",
+      "label": "届かなかったのは何か",
+      "refs": [
+        "almost"
+      ]
+    },
+    {
+      "from": "focus",
+      "to": "role",
+      "label": "姉だけか、写真だけか",
+      "refs": [
+        "only",
+        "by"
+      ]
+    },
+    {
+      "from": "stance",
+      "to": "cause",
+      "label": "理由と言い切れるか",
+      "refs": [
+        "because",
+        "think"
+      ]
+    },
+    {
+      "from": "stance",
+      "to": "possibility",
+      "label": "見込みをどう示すか",
+      "refs": [
+        "think",
+        "if"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "label",
+      "title": "写真の受付票に書くこと",
+      "center": "role",
+      "members": [
+        "recipient",
+        "shared"
+      ],
+      "note": "「姉の」と記入する前に、受け取る人の話か、どの一枚かを確認する。"
+    },
+    {
+      "id": "action",
+      "title": "報告を受けて誰が動く？",
+      "center": "progress",
+      "members": [
+        "possibility",
+        "degree"
+      ],
+      "note": "あと一点を飾れそうなのか、売買は成立したのか。動作の途中か結果かで、手伝う仕事が変わる。"
+    },
+    {
+      "id": "bound",
+      "title": "一語でどこまで変わるか",
+      "center": "focus",
+      "members": [
+        "role",
+        "degree"
+      ],
+      "note": "ほかにいないのは誰か。ほぼ全部なのは何か。対象が変わると事実が変わる。"
+    },
+    {
+      "id": "report",
+      "title": "断言する前に",
+      "center": "stance",
+      "members": [
+        "cause",
+        "possibility"
+      ],
+      "note": "雨が本当に理由だったか。実現の見込みは残るか。書き手の判断が入った所を見つける。"
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "entry",
+      "title": "受付で取り違えない",
+      "summary": "身近な日本語から、姉は撮影者か、どの一枚を指すかを解く。",
+      "sectionIds": [
+        "start",
+        "roles",
+        "recipient",
+        "article"
+      ],
+      "refs": [
+        "preface",
+        "kodama",
+        "photo",
+        "article"
+      ]
+    },
+    {
+      "id": "wall",
+      "title": "壁にもう一点飾れる？",
+      "summary": "探している途中と見つかった後、空きがあるかもしれない時とない時で書き分ける。",
+      "sectionIds": [
+        "search",
+        "space"
+      ],
+      "refs": [
+        "look",
+        "find",
+        "tense",
+        "if"
+      ]
+    },
+    {
+      "id": "sales",
+      "title": "応募者と売上を数える",
+      "summary": "「だけ」と「ほとんど」を動かすと、同じ写真展の報告から別の数字が浮かぶ。",
+      "sectionIds": [
+        "only",
+        "almost"
+      ],
+      "refs": [
+        "only",
+        "almost",
+        "most"
+      ]
+    },
+    {
+      "id": "news",
+      "title": "閉館のお知らせを書く",
+      "summary": "時間の順序と理由を分け、意見を求められているのか、確かな案内が必要なのかを見直す。",
+      "sectionIds": [
+        "reason",
+        "voice"
+      ],
+      "refs": [
+        "so",
+        "because",
+        "think",
+        "preface"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "序文とあとがき",
+      "question": "外国語で書く難しさから、なぜ母語の読み書きに話が戻るのか。",
+      "state": "書評が引く二つの抜粋",
+      "refs": [
+        "preface",
+        "edition"
+      ]
+    },
+    {
+      "label": "第1〜3章",
+      "question": "「の」や「私の」で、相手は誰の何を探すのか。",
+      "state": "目次と第2章の教員解説",
+      "refs": [
+        "contents",
+        "kodama"
+      ]
+    },
+    {
+      "label": "第4〜6章",
+      "question": "習慣、途中、完了、現実と違う仮定をどう伝え分けるか。",
+      "state": "目次に沿う練習",
+      "refs": [
+        "contents",
+        "tense",
+        "look",
+        "find",
+        "if"
+      ]
+    },
+    {
+      "label": "第7〜10章",
+      "question": "一語で意味の範囲や、二つの出来事の関係がどう変わるか。",
+      "state": "目次に沿う練習",
+      "refs": [
+        "contents",
+        "only",
+        "almost",
+        "because",
+        "so"
+      ]
+    },
+    {
+      "label": "第11・12章",
+      "question": "相手が信じてよいことと、自分の案をどう書き分けるか。",
+      "state": "目次とあとがきの抜粋",
+      "refs": [
+        "contents",
+        "preface",
+        "think"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1章",
+      "title": "人と物を結ぶ「の」",
+      "sectionIds": [
+        "roles"
+      ],
+      "note": "目次の「の」を、写真に写る人と撮る人で練習する。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "photo",
+        "by"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "「私の」と my",
+      "sectionIds": [
+        "recipient"
+      ],
+      "note": "教員の解説で所有と用途の違いを確認し、プリントを追加する例に移した。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "kodama",
+        "for"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "冠詞と数の選び方",
+      "sectionIds": [
+        "article"
+      ],
+      "note": "目次のうち、指す一枚が決まっているかを取り上げる。複数形の全体は扱わない。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "article"
+      ]
+    },
+    {
+      "part": "第4章",
+      "title": "現在形と進行形",
+      "sectionIds": [
+        "search"
+      ],
+      "note": "目次の時の表現から、額探しが日課か、いま進行中かを比べる。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "tense"
+      ]
+    },
+    {
+      "part": "第5章",
+      "title": "動詞が区切る行為",
+      "sectionIds": [
+        "search"
+      ],
+      "note": "目次にある動作のうち、探すことと発見することの違いに絞った。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "look",
+        "find"
+      ]
+    },
+    {
+      "part": "第6章",
+      "title": "条件と仮定",
+      "sectionIds": [
+        "space"
+      ],
+      "note": "目次の仮定を、余白を測る前後の相談で考える。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "if"
+      ]
+    },
+    {
+      "part": "第7章",
+      "title": "「だけ」で何を絞るか",
+      "sectionIds": [
+        "only"
+      ],
+      "note": "目次の only を、応募者か枚数かで比べる。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "only"
+      ]
+    },
+    {
+      "part": "第8章",
+      "title": "副詞とその位置",
+      "sectionIds": [
+        "almost"
+      ],
+      "note": "目次のうち「ほとんど」を取り上げ、行為と数量を区別する。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "almost",
+        "most"
+      ]
+    },
+    {
+      "part": "第9章",
+      "title": "理由を示すつなぎ方",
+      "sectionIds": [
+        "reason"
+      ],
+      "note": "目次の接続表現から、理由を添える場合を扱う。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "because"
+      ]
+    },
+    {
+      "part": "第10章",
+      "title": "その結果、何が起きたか",
+      "sectionIds": [
+        "reason"
+      ],
+      "note": "目次の結果を表す言い方から、対応を後に置く例を作った。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "so"
+      ]
+    },
+    {
+      "part": "第11章",
+      "title": "場にふさわしい表現",
+      "sectionIds": [
+        "recipient",
+        "voice"
+      ],
+      "note": "目次のテーマを、受付での依頼と客への案内で試した。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "hedge"
+      ]
+    },
+    {
+      "part": "第12章",
+      "title": "「と思う」を書く場面",
+      "sectionIds": [
+        "voice"
+      ],
+      "note": "目次のうち「と思う」を選び、意見と時刻の告知を比較した。",
+      "state": "partial",
+      "refs": [
+        "contents",
+        "think",
+        "preface"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "start",
+      "sectionId": "start",
+      "claim": "外国語で書く難しさは、英語を書く日本人だけの問題ではない。",
+      "locator": "2013年5月3日の書評中、冒頭の日本語を紹介した段落と「はじめに」iii頁の抜粋。",
+      "refs": [
+        "preface",
+        "edition"
+      ]
+    },
+    {
+      "id": "roles",
+      "sectionId": "roles",
+      "claim": "写っている人と、撮った人を区別できる。",
+      "locator": "目次の第1項と、Cambridge の photograph 名詞の用例・By の動作主の説明。写真展は本ガイドの作例。",
+      "refs": [
+        "contents",
+        "photo",
+        "by"
+      ]
+    },
+    {
+      "id": "recipient",
+      "sectionId": "recipient",
+      "claim": "自分に用意する物を、最初から my で表すと不自然な場面がある。",
+      "locator": "京都教育大学附属図書館報1頁、児玉一宏による my の検討。受付のたとえは本ガイドの応用。",
+      "refs": [
+        "kodama",
+        "for"
+      ]
+    },
+    {
+      "id": "article",
+      "sectionId": "article",
+      "claim": "最初の発話でも、どれかを二人が特定できるなら the を使える。",
+      "locator": "A/an and the の、話し手と聞き手が対象を特定できる場合。指さしは作例。",
+      "refs": [
+        "article"
+      ]
+    },
+    {
+      "id": "search",
+      "sectionId": "search",
+      "claim": "探す行動と発見の結果を分ける。",
+      "locator": "Cambridge Dictionary の look for と find のうち探し物を発見する意味。",
+      "refs": [
+        "look",
+        "find"
+      ]
+    },
+    {
+      "id": "space",
+      "sectionId": "space",
+      "claim": "今や未来でも、実現が遠いと捉える条件には過去形を使える。",
+      "locator": "Conditionals: if の、未来の条件に使う二通りの形。",
+      "refs": [
+        "if"
+      ]
+    },
+    {
+      "id": "only",
+      "sectionId": "only",
+      "claim": "only は主語を限定する場合と、数を限定する場合とで語順を選べる。",
+      "locator": "Only の主語への焦点と文中での位置の説明。応募数は作例。",
+      "refs": [
+        "only"
+      ]
+    },
+    {
+      "id": "almost",
+      "sectionId": "almost",
+      "claim": "売買の成立に近づくことと、全数に近づくことは違う。",
+      "locator": "Almost or nearly? での目標への接近と all の前の用法。枚数の設定は作例。",
+      "refs": [
+        "almost",
+        "most"
+      ]
+    },
+    {
+      "id": "reason",
+      "sectionId": "reason",
+      "claim": "順番に起きた事実だけでは、理由まで確かとはいえない。",
+      "locator": "Because の理由節と So の結果の説明から、このガイドが展示の移動に応用した判断。",
+      "refs": [
+        "because",
+        "so"
+      ]
+    },
+    {
+      "id": "voice",
+      "sectionId": "voice",
+      "claim": "あとがきは英会話の成否より広く、日本語でも意味を考えて読み書きする姿勢を問う。",
+      "locator": "書評中の「あとがき」225頁の抜粋。時刻と提案はガイド独自の対比。",
+      "refs": [
+        "preface",
+        "think"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "camera",
+      "title": "「の」を、カメラの向きで解く",
+      "steps": [
+        {
+          "label": "下書き",
+          "text": "「姉の写真です」を This is a photo of my sister. とした。",
+          "refs": [
+            "contents",
+            "photo"
+          ]
+        },
+        {
+          "label": "読み手の予想",
+          "text": "写真の中から姉を探す。だが、写っているのは犬だけ。",
+          "refs": [
+            "photo"
+          ]
+        },
+        {
+          "label": "日本語を直す",
+          "text": "「姉がこの犬の写真を撮りました」なら、撮影者と被写体が分かれる。",
+          "refs": [
+            "by",
+            "photo"
+          ]
+        },
+        {
+          "label": "送り直す",
+          "text": "My sister took this photo of a dog. とすれば、犬しか写っていなくても話は合う。",
+          "refs": [
+            "photo",
+            "by"
+          ]
+        }
+      ],
+      "limit": "姉が自分を撮った写真なら、姉は撮影者でも被写体でもある。どちらを伝えたいのかは写真だけでは決まらない。",
+      "refs": [
+        "photo",
+        "by",
+        "contents"
+      ]
+    },
+    {
+      "id": "result",
+      "title": "「ほとんど売れた」を帳簿と比べる",
+      "steps": [
+        {
+          "label": "事実",
+          "text": "十枚のうち、九枚に売約済みの印がある。",
+          "refs": [
+            "almost"
+          ]
+        },
+        {
+          "label": "仮訳",
+          "text": "I almost sold the photos. では、取引自体が成立しなかったように響く。",
+          "refs": [
+            "almost"
+          ]
+        },
+        {
+          "label": "修正",
+          "text": "I sold almost all the photos. として、十枚にあと一枚足りないことを示す。",
+          "refs": [
+            "almost",
+            "most"
+          ]
+        }
+      ],
+      "limit": "精算係が欲しいのは「ほぼ全部」ではなく正確な枚数だ。伝票には I sold nine of the ten photos. と書く。",
+      "refs": [
+        "almost",
+        "most"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "slip",
+      "title": "「姉の写真」を受付でどう言うか",
+      "context": "棚の写真を出してほしい。受付の人に、どの欄を見てもらう？",
+      "sectionIds": [
+        "roles",
+        "recipient"
+      ],
+      "sides": [
+        {
+          "label": "被写体",
+          "support": "a photo of my sister：姉が写ったもの。",
+          "limit": "撮ったのが姉とは限らない。",
+          "refs": [
+            "photo"
+          ]
+        },
+        {
+          "label": "撮影者",
+          "support": "a photo taken by my sister：姉が撮ったもの。",
+          "limit": "誰が写ったかはまだ分からない。",
+          "refs": [
+            "by"
+          ]
+        },
+        {
+          "label": "受取人",
+          "support": "a photo for my sister：姉に渡すもの。",
+          "limit": "姉が写っている必要も、撮っている必要もない。",
+          "refs": [
+            "for"
+          ]
+        }
+      ],
+      "synthesis": "日本語の「姉の」に含まれない動詞を一つ足すと、相手が探す欄が決まる。",
+      "refs": [
+        "photo",
+        "by",
+        "for"
+      ]
+    },
+    {
+      "id": "sentence",
+      "title": "同じ一枚、二通りの紹介",
+      "context": "市民写真展への応募者が百人、姉は一点だけ応募した。",
+      "sectionIds": [
+        "only",
+        "almost"
+      ],
+      "sides": [
+        {
+          "label": "応募者を限定",
+          "support": "Only my sister entered a photo. なら一人しか出していない。",
+          "limit": "英文としては成立するが、応募者名簿とは合わない。",
+          "refs": [
+            "only"
+          ]
+        },
+        {
+          "label": "点数を限定",
+          "support": "My sister entered only one photo. なら姉の一点という事実に合う。",
+          "limit": "全体の人数までは分からない。",
+          "refs": [
+            "only"
+          ]
+        }
+      ],
+      "synthesis": "「百人いた」と続けても矛盾しないのは後者。ほかの事実を足すと、どこがずれたかを見抜きやすい。",
+      "refs": [
+        "only"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "label",
+      "q": "犬の写真に姉の名前を撮影者として添えたい。a photo of my sister のどこを直す？",
+      "a": "a photo taken by my sister。of my sister なら、通常は姉が写っている写真を思い浮かべる。",
+      "sectionIds": [
+        "roles"
+      ],
+      "refs": [
+        "photo",
+        "by"
+      ],
+      "level": "foundation"
+    },
+    {
+      "id": "first",
+      "q": "初めて写真に触れるときでも、the photo と言える？",
+      "a": "言える。二人が今まさに同じ一枚を指しているなら、すでに対象を共有できている。",
+      "sectionIds": [
+        "article"
+      ],
+      "refs": [
+        "article"
+      ],
+      "level": "foundation"
+    },
+    {
+      "id": "again",
+      "q": "追加で自分の分を頼みたい。Which one is my print? と聞くと相手は何をしそう？",
+      "a": "用意した一枚を探しそうだ。新しく作ってほしければ Could you make a print for me, too? などと頼む。",
+      "sectionIds": [
+        "recipient"
+      ],
+      "refs": [
+        "kodama",
+        "for"
+      ],
+      "level": "foundation"
+    },
+    {
+      "id": "result",
+      "q": "I’m looking for a frame. と I found a frame. のどちらに「一緒に探そうか」と返す？",
+      "a": "前者。後者はもう一つ見つけたという報告で、さらに必要かは分からない。",
+      "sectionIds": [
+        "search"
+      ],
+      "refs": [
+        "look",
+        "find",
+        "tense"
+      ],
+      "level": "compare"
+    },
+    {
+      "id": "full",
+      "q": "If we had room, we’d add one more photo. は以前の展示の話？",
+      "a": "今の壁についても言える。空きがあるという、現実から少し離れた仮定にしている。",
+      "sectionIds": [
+        "space"
+      ],
+      "refs": [
+        "if"
+      ],
+      "level": "compare"
+    },
+    {
+      "id": "crowd",
+      "q": "姉のほかに弟も三枚出した。Only my sister entered a photo. と言える？",
+      "a": "そのままでは弟の応募と矛盾する。姉が一点だけ出したということなら My sister entered only one photo. と書ける。",
+      "sectionIds": [
+        "only"
+      ],
+      "refs": [
+        "only"
+      ],
+      "level": "compare"
+    },
+    {
+      "id": "nine",
+      "q": "十枚のうち九枚が売れた。I almost sold the photos. を会計係に渡す一文に直すなら？",
+      "a": "I sold nine of the ten photos. 売れたことと正確な枚数を示す。almost all で言うこともできるが、会計係には枚数が要る。",
+      "sectionIds": [
+        "almost",
+        "only"
+      ],
+      "refs": [
+        "almost",
+        "most"
+      ],
+      "level": "synthesis"
+    },
+    {
+      "id": "rain",
+      "q": "閉館で撤収中に雨が降り出した。It started to rain, so we moved the photos inside. では何を足しすぎた？",
+      "a": "撤収の理由が雨だと読める。It started to rain while we were moving the photos inside. なら、二つの出来事が重なったことだけを言える。",
+      "sectionIds": [
+        "reason",
+        "voice"
+      ],
+      "refs": [
+        "so",
+        "because"
+      ],
+      "level": "synthesis"
+    },
+    {
+      "id": "judge",
+      "q": "「閉館は六時だと思います」「右の壁がいいと思います」。どちらを先に確かめる？",
+      "a": "公式の案内をするなら閉館時刻を確認する。右の壁については自分の案だと示す I think に役割がある。",
+      "sectionIds": [
+        "voice",
+        "start"
+      ],
+      "refs": [
+        "think",
+        "preface"
+      ],
+      "level": "synthesis"
+    }
+  ],
+  "seo": {
+    "title": "ピーターセン『実践 日本人の英語』の要約｜「姉の写真」は誰が撮った？",
+    "description": "マーク・ピーターセン『実践 日本人の英語』の要点を、一つの写真展で解説。「姉の写真」の訳し方、冠詞、only の位置、「ほとんど」の違いを、書き直し例と練習問題で確かめます。",
+    "primaryKeyword": "実践 日本人の英語",
+    "intro": "撮影した姉のことを伝えたつもりが、相手は写真の中に姉を探している。なぜそう読めたのか。短い日本語を、写真展の受付から閉幕まで場面ごとに英語で言い直してみる。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads、日本・日本語、2025年12月〜2026年11月。44入力、正規化後43件のうち、月別12件がある28語を記録。残る15語は需要ゼロと判定しない。",
+    "suggestSource": "Googleサジェスト、5起点語・前後15リクエスト成功。空白と英字の大小を除いて候補と一致する出現回数。",
+    "competitionNote": "広告競合指数は自然検索の難易度ではない。前著『日本人の英語』の検索数を『実践』に含めない。同じ書名の語順違いも合算しない。",
+    "keywords": [
+      {
+        "keyword": "実践 日本人の英語",
+        "normalized": "実践 日本 人 の 英語",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 88,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "『実践』の書名で、今回の一冊だけを探す。"
+      },
+      {
+        "keyword": "日本人の英語 実践",
+        "normalized": "日本 人 の 英語 実践",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "実践編を後ろに付けた語順でも、同じ一冊を案内する。"
+      },
+      {
+        "keyword": "日本人の英語",
+        "normalized": "日本 人 の 英語",
+        "monthlySearches": 480,
+        "adsCompetitionIndex": 21,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "別著の書名と一致し、2013年の『実践』固有の需要とはいえない。"
+      },
+      {
+        "keyword": "マーク ピーターセン",
+        "normalized": "マーク ピーター セン",
+        "monthlySearches": 260,
+        "adsCompetitionIndex": 6,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "著者を見分けるための補足。人物紹介を主目的にしない。"
+      },
+      {
+        "keyword": "日本人の英語 マーク ピーターセン",
+        "normalized": "日本 人 の 英語 マーク ピーター セン",
+        "monthlySearches": 90,
+        "adsCompetitionIndex": 32,
+        "suggestHits": 3,
+        "role": "rejected",
+        "reason": "前著の書名に著者を加えた意図と重なる。"
+      },
+      {
+        "keyword": "岩波新書 日本人の英語",
+        "normalized": "岩波 新書 日本 人 の 英語",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 34,
+        "suggestHits": 1,
+        "role": "rejected",
+        "reason": "岩波新書の複数の本が該当する。"
+      },
+      {
+        "keyword": "マーク ピーターセン 本",
+        "normalized": "マーク ピーター セン 本",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 21,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "著者の複数の著作のうち対象の一冊を区別する。"
+      },
+      {
+        "keyword": "日本人の英語 要約",
+        "normalized": "日本 人 の 英語 要約",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "前著だけの要約を探す読者に誤解を与える。"
+      },
+      {
+        "keyword": "続 日本人の英語",
+        "normalized": "続 日本 人 の 英語",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 46,
+        "suggestHits": 1,
+        "role": "rejected",
+        "reason": "別著なのでこのページで扱わない。"
+      },
+      {
+        "keyword": "only 位置",
+        "normalized": "only 位置",
+        "monthlySearches": 210,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "only をどこに置けば何が限定されるかを比べる。"
+      },
+      {
+        "keyword": "almost most 違い",
+        "normalized": "almost most 違い",
+        "monthlySearches": 1000,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "過半数と、全部に近い数を比べる。"
+      },
+      {
+        "keyword": "英語 の of",
+        "normalized": "英語 の of",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "「の」を of に置き換えると読み違える例を示す。"
+      },
+      {
+        "keyword": "英語 冠詞",
+        "normalized": "英語 冠詞",
+        "monthlySearches": 2900,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "一枚を指定する場面に限り冠詞を扱う。"
+      },
+      {
+        "keyword": "英語 の 表現",
+        "normalized": "英語 の 表現",
+        "monthlySearches": 5400,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "表現集全体を提供するものではない。"
+      },
+      {
+        "keyword": "a picture of me",
+        "normalized": "a picture of me",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "写っている人物を of で示す用法に関係する。"
+      },
+      {
+        "keyword": "a picture of mine",
+        "normalized": "a picture of mine",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "所有代名詞を含む二重所有格の解説は主題外。"
+      },
+      {
+        "keyword": "冠詞 a the 違い",
+        "normalized": "冠詞 a the 違い",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "会話の初めでも特定可能な場合を扱う。"
+      },
+      {
+        "keyword": "英作文 コツ",
+        "normalized": "英 作文 コツ",
+        "monthlySearches": 590,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "元の日本語を言い直す方法を練習する。"
+      },
+      {
+        "keyword": "英作文 練習問題",
+        "normalized": "英 作文 練習 問題",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 14,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "正しいだけでなく場面に合う英文を選べるかを試す。"
+      },
+      {
+        "keyword": "英作文 添削",
+        "normalized": "英 作文 添削",
+        "monthlySearches": 2400,
+        "adsCompetitionIndex": 12,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "個別の添削依頼は受けない。"
+      },
+      {
+        "keyword": "日本人の英語 発音",
+        "normalized": "日本 人 の 英語 発音",
+        "monthlySearches": 170,
+        "adsCompetitionIndex": 5,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "発音ではなく書くことを扱う。"
+      },
+      {
+        "keyword": "英作文 例文",
+        "normalized": "英 作文 例文",
+        "monthlySearches": 320,
+        "adsCompetitionIndex": 2,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "写真展を題材にした独自例を掲載する。"
+      },
+      {
+        "keyword": "I think 使い方",
+        "normalized": "i think 使い方",
+        "monthlySearches": 90,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "推測と自分の提案を区別する。"
+      },
+      {
+        "keyword": "英語 副詞 位置",
+        "normalized": "英語 副詞 位置",
+        "monthlySearches": 2900,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "only と almost に限って位置と意味の関係を考える。"
+      },
+      {
+        "keyword": "英語 接続詞",
+        "normalized": "英語 接続詞",
+        "monthlySearches": 12100,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "理由と結果の書き分けに限る。"
+      },
+      {
+        "keyword": "英語 進行形",
+        "normalized": "英語 進行 形",
+        "monthlySearches": 1000,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "習慣か、いま進行中かを扱う。"
+      },
+      {
+        "keyword": "仮定法 使い分け",
+        "normalized": "仮定 法 使い分け",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "現実にある余地と仮定の対比を扱う。"
+      },
+      {
+        "keyword": "英語 ほとんど",
+        "normalized": "英語 ほとんど",
+        "monthlySearches": 140,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "ほぼ成立と、ほぼ全部を比べる。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "実践 日本人の英語",
+        "intent": "本が扱う英作文の問題を確認する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "英作文 コツ",
+        "intent": "短い日本語から言い直す箇所を選ぶ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "英作文 例文",
+        "intent": "写真展の各場面で着目する違いを探す",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "英作文 コツ",
+        "intent": "下書きと実際の出来事を照合する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "英作文 練習問題",
+        "intent": "写真展の案内や報告を英語で書き分ける",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "日本人の英語 実践",
+        "intent": "書誌と本文を確認できた範囲を区別する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "実践 日本人の英語 目次",
+        "intent": "12章の中から気になる言葉を探す",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "マーク ピーターセン 本",
+        "intent": "著者のどの本を扱い何を参照したかを確かめる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "英作文 例文",
+        "intent": "同じ日本語が異なる英文になる理由を見る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "実践 日本人の英語",
+        "intent": "著者の意図とガイド独自の解説の出所を区別する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-start",
+        "keyword": "実践 日本人の英語",
+        "intent": "英作文の本が、妙な日本語から始まる理由",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-roles",
+        "keyword": "英語 の of",
+        "intent": "写真の裏に、姉の名前を書く欄が三つある",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-recipient",
+        "keyword": "マイ問題 英語",
+        "intent": "my print と a print for me、違うのは受け取りの前後だけではない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-article",
+        "keyword": "冠詞 a the 違い",
+        "intent": "「初めて言うから a」では困るとき",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-search",
+        "keyword": "英語 進行形",
+        "intent": "受付表の「捜索中」と「発見」を取り違えない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-space",
+        "keyword": "仮定法 使い分け",
+        "intent": "壁の余白を測る前と、測った後の「もし」",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-only",
+        "keyword": "only 位置",
+        "intent": "「姉だけ」と「一枚だけ」では、記者の質問が変わる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-almost",
+        "keyword": "almost most 違い",
+        "intent": "閉幕の晩、箱に何枚残っている？",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-reason",
+        "keyword": "英語 接続詞",
+        "intent": "雨が降った、写真を移した。二つはどうつながる？",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-voice",
+        "keyword": "I think 使い方",
+        "intent": "「と思います」を消すと困るのは誰か",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-role",
+        "keyword": "英語 の of",
+        "intent": "人と写真の関係",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-recipient",
+        "keyword": "my と for me 違い",
+        "intent": "今ある物とこれから頼む物",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-shared",
+        "keyword": "冠詞 a the 違い",
+        "intent": "相手も同じ物を指せるか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-progress",
+        "keyword": "look for find 違い",
+        "intent": "探したか、見つけたか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-possibility",
+        "keyword": "仮定法 使い分け",
+        "intent": "実現の見込み",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-focus",
+        "keyword": "英語 副詞 位置",
+        "intent": "どこまで意味が変わるか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-degree",
+        "keyword": "英語 ほとんど",
+        "intent": "あと少しと、ほぼ全部",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-cause",
+        "keyword": "英語 接続詞",
+        "intent": "前後の出来事を何で結ぶか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-stance",
+        "keyword": "I think 使い方",
+        "intent": "書き手の確かさ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-entry",
+        "keyword": "英語 の of",
+        "intent": "身近な日本語から、姉は撮影者か、どの一枚を指すかを解く。",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-wall",
+        "keyword": "仮定法 使い分け",
+        "intent": "探している途中と見つかった後、空きがあるかもしれない時とない時で書き分ける。",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-sales",
+        "keyword": "英語 副詞 位置",
+        "intent": "「だけ」と「ほとんど」を動かすと、同じ写真展の報告から別の数字が浮かぶ。",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-news",
+        "keyword": "I think 使い方",
+        "intent": "時間の順序と理由を分け、意見を求められているのか、確かな案内が必要なのかを見直す。",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.hanmoto.com/bd/isbn/9784004314202",
+        "note": "対象の著者・版と、短い日本語を英語にするときの難しさを確認。"
+      },
+      {
+        "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784004314202",
+        "note": "12項目の目次を確認。CiNiiと同じBOOKデータベースの内容であり、独立した本文資料には数えない。"
+      },
+      {
+        "url": "https://www.kyokyo-u.ac.jp/library/kuelibnews202208.pdf#page=1",
+        "note": "大学図書館の推薦記事にある my の具体的な解説を、本文紹介と編集部作例を分ける手がかりにした。"
+      }
+    ],
+    "angle": "前著とは分け、写真展の受付票、応募者名簿、売上と照らして、英文としては正しくても事実と違う一文を発見できるようにした。"
+  }
+}

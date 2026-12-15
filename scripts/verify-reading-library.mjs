@@ -1,5 +1,6 @@
 import { readdirSync,readFileSync } from "node:fs";
 import assert from "node:assert/strict";
+import ts from "typescript";
 const dir=new URL("../src/data/reading-library/",import.meta.url);
 const seen=new Set(),isbns=new Set(),primaryKeywords=new Set();
 function unique(items,field){const ids=items.map(item=>item[field]);assert(ids.every(id=>typeof id==="string"&&id.length>0));assert.equal(new Set(ids).size,ids.length,"Duplicate "+field);return new Set(ids);}
@@ -243,6 +244,56 @@ function validate(b){
  enforceAcceptance(b);
  if(b.status!=="accepted")assert(b.gaps.length>0,"Unverified dossier must disclose unresolved work");
 }
-for(const filename of readdirSync(dir).filter(f=>f.endsWith(".json"))){const book=JSON.parse(readFileSync(new URL(filename,dir),"utf8"));validate(book);if(process.argv.includes("--seo-report")){console.log("\n"+book.title+" ["+book.status+"] /library/"+book.slug+"/");console.log(book.seo.title+"\n"+book.seo.description+"\n"+book.seo.angle+"\n"+book.seo.competitionNote);console.table(book.seo.keywords.map(({keyword,monthlySearches,adsCompetitionIndex,suggestHits,role})=>({keyword,monthlySearches,adsCompetitionIndex,suggestHits,role})));console.table(book.seo.targets.map(({anchor,keyword,evidence})=>({anchor,keyword,evidence})));}}
+const books = new Map(readdirSync(dir).filter(file=>file.endsWith(".json")).map(file=>[file,JSON.parse(readFileSync(new URL(file,dir),"utf8"))]));
+// Fail on missing wiring before Next builds the whole site.
+const loadTs = name => ts.createSourceFile(name,readFileSync(new URL("../src/lib/"+name,import.meta.url),"utf8"),ts.ScriptTarget.Latest,true);
+function declaration(source,name){
+ const matches=source.statements.filter(ts.isVariableStatement).flatMap(statement=>Array.from(statement.declarationList.declarations)).filter(decl=>ts.isIdentifier(decl.name)&&decl.name.text===name);
+ assert.equal(matches.length,1,"Expected a single "+name+" declaration");
+ return matches[0].initializer;
+}
+const registry=loadTs("reading-library.ts");
+const imports=new Map();
+for(const stmt of registry.statements.filter(ts.isImportDeclaration)){
+ const from=ts.isStringLiteral(stmt.moduleSpecifier)&&stmt.moduleSpecifier.text.match(/^@\/data\/reading-library\/([^/]+\.json)$/);
+ if(from&&stmt.importClause?.name)imports.set(stmt.importClause.name.text,from[1]);
+}
+const registered=declaration(registry,"allDossiers");
+assert(registered&&ts.isArrayLiteralExpression(registered),"Reading registry must be an explicit array");
+const fileCounts=new Map();
+for(const entry of registered.elements){
+ const file=ts.isIdentifier(entry)&&imports.get(entry.text);
+ assert(file&&books.has(file),"Unknown reading registry entry "+entry.getText());
+ fileCounts.set(file,(fileCounts.get(file)??0)+1);
+}
+for(const file of books.keys())assert.equal(fileCounts.get(file),1,"Expected one registry entry for "+file);
+const quick=declaration(loadTs("reading-quick-overviews.ts"),"quickOverviews");
+assert(quick&&ts.isObjectLiteralExpression(quick),"Quick overviews must be an explicit object");
+const overviews=new Map();
+for(const prop of quick.properties){
+ assert(ts.isPropertyAssignment(prop)&&(ts.isStringLiteral(prop.name)||ts.isIdentifier(prop.name)),"Invalid quick overview property");
+ assert(!overviews.has(prop.name.text),"Duplicate quick overview "+prop.name.text);
+ overviews.set(prop.name.text,prop.initializer);
+}
+const slugs=new Set(Array.from(books.values(),book=>book.slug));
+for(const key of overviews.keys())assert(slugs.has(key),"Overview has no reading dossier: "+key);
+for(const book of books.values()){
+ const overview=overviews.get(book.slug);
+ if(book.status!=="draft")assert(overview,"Missing quick overview for "+book.slug);
+ if(overview){
+  assert(ts.isArrayLiteralExpression(overview)&&overview.elements.length===3,"Invalid overview tuple for "+book.slug);
+  const [lead,summary,points]=overview.elements;
+  const nonempty=node=>ts.isStringLiteralLike(node)&&node.text.trim();
+  assert(nonempty(lead)&&nonempty(summary)&&ts.isArrayLiteralExpression(points)&&points.elements.length>=3&&points.elements.length<=5,"Expected a lead, overview and 3–5 points for "+book.slug);
+  const sectionIds=new Set(book.sections.map(section=>section.id)), anchors=new Set();
+  for(const point of points.elements){
+   assert(ts.isArrayLiteralExpression(point)&&point.elements.length===3&&point.elements.every(nonempty),"Invalid quick overview point for "+book.slug);
+   const id=point.elements[2].text;
+   assert(sectionIds.has(id)&&!anchors.has(id),"Missing or duplicate quick overview section "+book.slug+"#"+id);
+   anchors.add(id);
+  }
+ }
+}
+for(const book of books.values()){validate(book);if(process.argv.includes("--seo-report")){console.log("\n"+book.title+" ["+book.status+"] /library/"+book.slug+"/");console.log(book.seo.title+"\n"+book.seo.description+"\n"+book.seo.angle+"\n"+book.seo.competitionNote);console.table(book.seo.keywords.map(({keyword,monthlySearches,adsCompetitionIndex,suggestHits,role})=>({keyword,monthlySearches,adsCompetitionIndex,suggestHits,role})));console.table(book.seo.targets.map(({anchor,keyword,evidence})=>({anchor,keyword,evidence})));}}
 assert(seen.size>0);
 console.log("Reading library validation passed:",seen.size,"dossiers");

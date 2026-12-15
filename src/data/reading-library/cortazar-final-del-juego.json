@@ -1,0 +1,1902 @@
+{
+  "slug": "cortazar-final-del-juego",
+  "title": "遊戯の終わり",
+  "author": "フリオ・コルタサル",
+  "isbn": "9784003279021",
+  "edition": "木村榮一訳／岩波文庫（2012年6月刊）",
+  "kind": "fiction",
+  "timelineMode": "collection",
+  "status": "published",
+  "scope": "岩波文庫の全18篇を収録順に案内する。冒頭2篇はスペイン語版元の試し読み、表題作は原文の引用と研究を照合した。ほかの篇は研究や梗概をもとにした読みどころ。木村訳の全文や人名表記は未照合。詳しい解説には各篇の結末を含む。",
+  "question": "少女たちが彫像のまねをする遊びは、列車の窓から一通のメモが届くと、どう変わる？",
+  "thesis": "三人の少女は、列車が通るわずかな時間だけ、乗客に彫像の姿を見せる。ところが一人の乗客が自分の座る窓を知らせてくると、今度は少女たちが、その窓を見つめて待つ。見せる側と見る側が入れ替わる、この小さな事件には、巻頭の読書家や水槽に通う男の話をつなぐ鍵もある。",
+  "thesisRefs": [
+    "jp",
+    "excerpt",
+    "study",
+    "journal"
+  ],
+  "sources": [
+    {
+      "id": "jp",
+      "title": "遊戯の終わり（岩波文庫）｜BB09401952",
+      "publisher": "国立情報学研究所・CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BB09401952?l=ja",
+      "type": "対象版の目次",
+      "evidenceClass": "大学図書館書誌",
+      "accessNote": "「目次」の三部と全18篇。邦題と順序はこの目次を採用。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "ndl",
+      "title": "遊戯の終わり（岩波文庫 32-790-2）",
+      "publisher": "国立国会図書館サーチ",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I023679898",
+      "type": "対象版の書誌",
+      "evidenceClass": "国立図書館書誌",
+      "accessNote": "訳者、刊年、ISBNと1977年の国書刊行会版から加筆修正された旨。本文を閲覧したものではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "excerpt",
+      "title": "Final del juego｜Fragmento",
+      "publisher": "Penguin Libros",
+      "url": "https://www.penguinlibros.com/es/literatura-contemporanea/33494-libro-final-del-juego-9788466331852/fragmento",
+      "type": "スペイン語の試し読み",
+      "evidenceClass": "原文・版元公開分",
+      "accessNote": "巻頭の Continuidad de los parques と No se culpe a nadie。椅子の手触りと背、セーターの襟と袖を確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "study",
+      "title": "María Fernández Abril：El doble en Final del juego",
+      "publisher": "Centro Virtual Cervantes",
+      "url": "https://cvc.cervantes.es/literatura/tradicion_rupturas/fernandez.htm",
+      "type": "作品集の構成と分身の研究",
+      "evidenceClass": "研究論考",
+      "accessNote": "版の変遷と、彫像・花・水槽・病院・線路をめぐる分析を参照。第2部の並びは岩波版目次を優先。表題作の手紙の中身は確定しない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "journal",
+      "title": "Final del juego｜Editorial, vol. 17, n.º 3",
+      "publisher": "Revista Americana de Medicina Respiratoria",
+      "url": "https://www.ramr.org/articulos/volumen_17_numero_3/editorial/editorial_final_del_juego.php",
+      "type": "表題作の原文引用",
+      "evidenceClass": "雑誌の巻頭文に引かれた場面",
+      "accessNote": "列車から届く最初の紙片、少女の封筒、最後の演技と翌日の窓を原文引用で照合。巻頭文の解釈と作中で描かれた事実を区別した。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "letter",
+      "title": "Xóchitl Partida Salcido：De la inocencia al desafío",
+      "publisher": "Universidad Veracruzana",
+      "url": "https://www.uv.mx/dlh/files/2016/08/Xochitl-Partida-tesis-.pdf#page=153",
+      "type": "子どもの視点と語りの研究",
+      "evidenceClass": "博士論文・本文",
+      "accessNote": "表題作の語り手と読者が知り得ないことを扱う箇所。手紙には複数の推測が成り立つ。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "visit",
+      "title": "Final del juego (cuento)｜Resumen y análisis, parte 3",
+      "publisher": "GradeSaver",
+      "url": "https://www.gradesaver.com/final-del-juego-cuento/study-guide/summary-parte-3",
+      "type": "表題作の出来事の照合",
+      "evidenceClass": "学習用の二次資料",
+      "accessNote": "約束、訪問、手紙の受け渡し、くじを省く頼み、次の列車の順序を確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "outlines",
+      "title": "Final del juego｜Resumen",
+      "publisher": "GradeSaver",
+      "url": "https://www.gradesaver.com/final-del-juego/guia-de-estudio/summary",
+      "type": "全18篇の梗概",
+      "evidenceClass": "学習用の二次資料",
+      "accessNote": "各篇の舞台や出来事の手がかり。人物の正体・死因・手紙の内容など、この梗概だけでは確定しない点を断定しない。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "sections": [
+    {
+      "id": "book",
+      "heading": "同じ題名が、表紙と最後の一篇にある",
+      "stance": "短編集の見取り図",
+      "body": "岩波文庫は第1部に6篇、第2部に7篇、第3部に5篇。最後が、三人の少女と列車の乗客を描く「遊戯の終わり」だ。1956年のスペイン語初版は9篇で、最初は「殺虫剤」だった。1964年の増補版で先頭に「続いている公園」が加わる。今の並びなら、本の中に夢中になる男から始めて、車窓の向こうが気になって仕方のない少女たちで読み終えられる。",
+      "refs": [
+        "jp",
+        "ndl",
+        "study"
+      ]
+    },
+    {
+      "id": "chair",
+      "heading": "緑の椅子を、座る人と入ってくる人から描く",
+      "stance": "第1篇「続いている公園」",
+      "body": "男は読書の邪魔をされたくなくて、戸口に背を向けて座る。左手が緑のビロードをなでる。男が夢中になった小説の中では、刃物を持つ人物が家に入り、部屋をたどる。その先で見えるのは、緑の背もたれと、本を読む男の頭だ。もし二枚の絵にするなら、一枚目は布に触れる指の近景、二枚目は戸口からの遠景になる。男が見なくて済むようにした場所に、いま読者が立っている。",
+      "refs": [
+        "excerpt",
+        "study"
+      ]
+    },
+    {
+      "id": "sleeve",
+      "heading": "頭を入れたのは、ほんとうに襟？",
+      "stance": "第2篇「誰も悪くはない」",
+      "body": "外出前の男が青いセーターに頭と両腕を通す。手が出ない。頭のはずの位置に袖をかぶったのかもしれない。自分で着ているのに、外から全体を見られないから確かめられない。やがて外に出た右手と、まだ中にある左手が、別の生き物のように振る舞う。さっきまで読書家の指先をくつろがせていた布が、隣の篇では体の地図を奪う。",
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "id": "sound",
+      "heading": "泣き声は聞こえる。では、誰が泣いている？",
+      "stance": "第1部の残る4篇",
+      "body": "「いまいましいドア」の宿泊客は、赤ん坊の声に眠りを奪われる。隣室の女性が去っても音が残ると、聞こえたという確信と、出どころを知っているという確信が引き離される。「河」では寝室とセーヌの水が混じり、「殺虫剤」では庭の蟻を退治する道具に少年の嫉妬が入り込む。「バッカスの巫女たち」では指揮者より、熱狂の度を増す客席こそが気になってくる。次の一篇を、いちばん不安になった場所から選んでみよう。",
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "id": "flower",
+      "heading": "もう一度自分の人生を送りたいか",
+      "stance": "第7・8篇「キクラデス諸島の偶像」「黄色い花」",
+      "body": "発掘した古い像の複製を作る男。仲間は彼の変化を外から見ていられるつもりだったが、やがて同じ像に引き込まれる。続く「黄色い花」では、バスで出会った少年に、自分の過去をなぞる人生を見つけたと信じる男が登場する。苦しいことまで反復するなら、今回限りで十分だ。ところが、一輪の花を見て、こんなものまで二度と見られなくなるのか、と惜しくなる。分身の謎よりも、花一つで答えの変わる問いが切実だ。",
+      "refs": [
+        "jp",
+        "study"
+      ]
+    },
+    {
+      "id": "dinner",
+      "heading": "招待状に、もう食べた人から返事が来る",
+      "stance": "第9・10篇「夕食会」「楽団」",
+      "body": "食事に誘った人に、楽しい晩だったというお礼の手紙が届く。招いた側には、まだその晩が来ていない。「夕食会」の往復書簡をカレンダーに書き込むなら、同じ食事に「これから」と「済んだ」の印を付けることになる。「楽団」のずれはもっと身近だ。映画館に入った客が、思いもよらない楽団の演奏を見る羽目になる。こちらで噛み合わないのは、日付よりも、そこが何を楽しむ場所かという期待だ。",
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "id": "voice",
+      "heading": "友人を殺す側と、友人のために追う側",
+      "stance": "第11〜13篇「旧友」「動機」「牡牛」",
+      "body": "「旧友」では、仕事を命じる者と実行する者が番号で呼ばれる。ところが標的は、実行する男にとって知らない人ではない。「動機」では逆に、殺された友人のためだと言って、語り手が船の上で犯人を探す。いま彼を動かしているのも、最初と同じ友情なのか。最後の「牡牛」では病床のボクサーがかつての試合を振り返る。戦績表に載る勝敗と、自分の口で話したいこととの違いに耳を向けたい。",
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "id": "river",
+      "heading": "顔を思い出せない夢と、名を教えてくれない散歩",
+      "stance": "第14・15篇「水底譚」「昼食のあと」",
+      "body": "水辺の家で友を迎えた男が、同じ場所で水死体に出くわす夢を語る。夢では見えた顔が、起きたあとに思い出せない。「昼食のあと」では、家から連れ出すよう言われた相手が何者か、読者にははっきりしない。だが語り手はベンチに置き去りにしようとして、引き返す。顔がわからないこと、関係を言い表せないこと。この二つの謎に、同じ答えが必要なわけではない。後者では、戻るという行動が先に関係を見せてくれる。",
+      "refs": [
+        "jp",
+        "study",
+        "outlines"
+      ]
+    },
+    {
+      "id": "glass",
+      "heading": "水槽のガラスに、さっきまでの自分がいる",
+      "stance": "第16篇「山椒魚」",
+      "body": "パリの水族館へ何度も通い、水の中のアホロートルを見つめていた男がいる。こちら側に人間、向こう側に水生の両生類。一度この配置を描いたら、次は人も動物も消さずに、話している「私」の印だけをガラスの内側へ移してみる。そこから外の男が見える。人間のように考えられるのに、通じない。この不自由さが、視点をひっくり返す面白さのあとに残る。",
+      "refs": [
+        "jp",
+        "study",
+        "outlines"
+      ]
+    },
+    {
+      "id": "night",
+      "heading": "病院のほうを現実だと思った理由は？",
+      "stance": "第17篇「夜、あおむけにされて」",
+      "body": "バイクの事故に遭って病院へ運ばれる男と、アステカの人々に追われる男。病院の場面を先に読んだ私たちは、追われる夜を熱のせいで見る悪夢として片づけやすい。ところが、仰向けに運ばれる体の感じは両方にある。題名に書かれている姿勢だけでは、どちらで目を覚ましたのかが判別できない。最後に残るのは、最初に来た場面に、無意識に現実の札を貼っていた自分への驚きだ。",
+      "refs": [
+        "jp",
+        "study",
+        "outlines"
+      ]
+    },
+    {
+      "id": "window",
+      "heading": "二両目の三つ目の窓",
+      "stance": "第18篇「遊戯の終わり」｜遊びのルール",
+      "body": "線路わきで三人の少女がくじを引き、当たった一人が飾りを身につけて彫像やさまざまな仕草を演じる。観客は通りすがりの列車の乗客だ。ある日、車窓から飛んできた紙に、アリエルという名と、二両目の三つ目の窓という目印があった。劇場なら、観客が自分の席番号を書いて舞台に投げたようなもの。少女たちにも、列車が来たら真っ先に見たい場所ができる。",
+      "refs": [
+        "journal",
+        "study"
+      ]
+    },
+    {
+      "id": "letter",
+      "heading": "会いに来た日と、晴れ姿を見せた日は違う",
+      "stance": "表題作｜結末に触れる",
+      "body": "アリエルが一番気にかけるのは、体を動かしにくく、彫像を演じるとひときわ美しいレティシアだ。ところが彼が列車を降りて会いに来た日、いたのはほかの二人だけ。彼がレティシアのことを繰り返し尋ねると、預かった手紙が彼に渡る。翌日、今度はレティシアが、くじを引かずに自分に演じさせてほしいと頼む。彼女が身を反らす姿を、アリエルは窓から顔を出し、首を回してまで見送る。あの手紙ですぐに彼が目をそらした、とはいえない。",
+      "refs": [
+        "journal",
+        "visit",
+        "letter"
+      ]
+    },
+    {
+      "id": "absence",
+      "heading": "空いた窓に、誰の想像が映っているか",
+      "stance": "表題作｜最後の一場面",
+      "body": "演技の翌日、線路わきに来た二人が見たのは、いつもの三つ目の窓に彼がいないこと。車両の反対側で川を眺めている彼の姿は、二人が思い浮かべたものだ。あの手紙が別れの挨拶だったのか、自分の体のことを伝えたのかも、読者にはわからない。面白いのは、彫像を見せる遊びが終わったところで、今度は二人が座席に少年を置き、顔の向きまで決めて、一枚の絵を作っていることだ。",
+      "refs": [
+        "journal",
+        "letter",
+        "visit"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "book",
+      "sectionId": "book",
+      "claim": "表題作は旧来の最終篇。増補で巻頭の読書場面が加わった。",
+      "locator": "CiNiiの目次と Fernández Abril 論文冒頭の1956年版・増補版の列挙。最初と最後の対比は本ガイドの読み。",
+      "refs": [
+        "jp",
+        "ndl",
+        "study"
+      ]
+    },
+    {
+      "id": "chair",
+      "sectionId": "chair",
+      "claim": "読み始めには手触りで、末尾には背もたれの色と形で椅子が示される。",
+      "locator": "版元試読 Continuidad de los parques の冒頭の書斎と最終段落。襲撃後の出来事は描かれていない。",
+      "refs": [
+        "excerpt",
+        "study"
+      ]
+    },
+    {
+      "id": "sleeve",
+      "sectionId": "sleeve",
+      "claim": "男は襟と袖の取り違えを疑い、左右の手の動きを制御しきれなくなる。",
+      "locator": "版元試読 No se culpe a nadie で頭と腕を同時に入れる箇所から右手の出現まで。前篇の布との対比は独自の読み。",
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "id": "sound",
+      "sectionId": "sound",
+      "claim": "宿泊客の立てた説明は、隣の客が去っても消えない声に揺らぐ。",
+      "locator": "全篇梗概 Parte I の La puerta condenada ほか El río、Los venenos、Las Ménades。声の正体は決めない。",
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "id": "flower",
+      "sectionId": "flower",
+      "claim": "少年に自分の反復を見る男は花を見たあと、再びバスで分身を探す。",
+      "locator": "Fernández Abril の第2部、石像の複製から Una flor amarilla のバスと花へ続く分析。男の受け止め方であり、転生の証明ではない。",
+      "refs": [
+        "jp",
+        "study"
+      ]
+    },
+    {
+      "id": "dinner",
+      "sectionId": "dinner",
+      "claim": "「夕食会」では会食が過去か未来かについて、手紙の書き手が一致しない。",
+      "locator": "全篇梗概 Parte II、Sobremesa の招待と礼状、La banda の映画館。例のカレンダーは説明用の比喩。",
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "id": "voice",
+      "sectionId": "voice",
+      "claim": "第2部の終わりには、番号で呼ばれる男、船上で友の仇を探す人、試合を回想する選手が続く。",
+      "locator": "岩波版の順をCiNiiで、人物設定を全篇梗概 Parte II の Los amigos、El móvil、Torito で参照。",
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "id": "river",
+      "sectionId": "river",
+      "claim": "水辺で見た夢の語りと、公園のベンチを離れたあとに引き返す散歩が隣り合う。",
+      "locator": "全篇梗概 Parte III の Relato con un fondo de agua と Después del almuerzo。研究には同行者を兄弟と読む説もあるが、本文の明示とは扱わない。",
+      "refs": [
+        "jp",
+        "study",
+        "outlines"
+      ]
+    },
+    {
+      "id": "glass",
+      "sectionId": "glass",
+      "claim": "水槽の中へ移った意識は、人間の思考を保ちながら外の男に伝えられない。",
+      "locator": "Fernández Abril の Axolotl 節、パリの水族館と意思疎通の断絶。作図は読者向けの例。",
+      "refs": [
+        "jp",
+        "study",
+        "outlines"
+      ]
+    },
+    {
+      "id": "night",
+      "sectionId": "night",
+      "claim": "事故後の病院の場面と追跡される夜が交互に現れ、夢と現実の優先順位が揺らぐ。",
+      "locator": "Fernández Abril の La noche boca arriba、事故、担架と二つの場面の交替。現実の札は解説上の比喩。",
+      "refs": [
+        "jp",
+        "study",
+        "outlines"
+      ]
+    },
+    {
+      "id": "window",
+      "sectionId": "window",
+      "claim": "アリエルは最初の紙片で、自分の乗る車両と窓の位置を名乗る。",
+      "locator": "雑誌巻頭文で引用される最初の紙片と、Fernández Abril の表題作におけるくじと遊びの説明。",
+      "refs": [
+        "journal",
+        "study"
+      ]
+    },
+    {
+      "id": "letter",
+      "sectionId": "letter",
+      "claim": "手紙を渡したあとにも、アリエルは車窓からレティシアの演技を見ている。",
+      "locator": "訪問当日の受け渡しは個別梗概 Parte 3。続く演技とアリエルの首の動きは巻頭文の原文引用を参照。",
+      "refs": [
+        "journal",
+        "visit",
+        "letter"
+      ]
+    },
+    {
+      "id": "absence",
+      "sectionId": "absence",
+      "claim": "三つ目の窓の不在は目撃されたが、川を向く少年は二人が思い描いた姿。",
+      "locator": "雑誌巻頭文中の物語の末尾にある、見ることと想像することの動詞の違い。手紙の不確定性は Partida Salcido 博士論文の表題作論。絵という読みは本ガイド独自。",
+      "refs": [
+        "journal",
+        "letter",
+        "visit"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "entry",
+      "title": "第1部｜体で感じたことを信じていい？",
+      "summary": "緑の布、青い毛糸、壁の向こうの泣き声。ごく身近な感覚から話が動き出す。",
+      "sectionIds": [
+        "book",
+        "chair",
+        "sleeve",
+        "sound"
+      ],
+      "refs": [
+        "jp",
+        "ndl",
+        "study",
+        "excerpt",
+        "outlines"
+      ]
+    },
+    {
+      "id": "memory",
+      "title": "第2部｜二人に同じ出来事を話してもらうと",
+      "summary": "そっくりな人生や、まだ開かれていない食事のお礼。二つの話を重ねてずれを探す。",
+      "sectionIds": [
+        "flower",
+        "dinner",
+        "voice"
+      ],
+      "refs": [
+        "jp",
+        "study",
+        "outlines"
+      ]
+    },
+    {
+      "id": "swap",
+      "title": "第3部｜ここはどちら側？",
+      "summary": "水辺の夢、散歩の相手、水槽のガラス、病院のベッドから世界を見直す。",
+      "sectionIds": [
+        "river",
+        "glass",
+        "night"
+      ],
+      "refs": [
+        "jp",
+        "study",
+        "outlines"
+      ]
+    },
+    {
+      "id": "play",
+      "title": "表題作｜観客に名前がついた日",
+      "summary": "メモと手紙と一つの窓。誰が誰の姿を思い描くのか。",
+      "sectionIds": [
+        "window",
+        "letter",
+        "absence"
+      ],
+      "refs": [
+        "journal",
+        "study",
+        "visit",
+        "letter"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "ariel",
+      "name": "アリエル",
+      "label": "列車の窓の少年",
+      "explanation": "少女たちの遊びを見て、窓からメモを投げる。劇場にたとえれば、席番号を教えた客。",
+      "example": "最初は彼が少女を探す。次には彼が探される。",
+      "sectionIds": [
+        "window",
+        "letter",
+        "absence"
+      ],
+      "refs": [
+        "journal",
+        "study",
+        "visit",
+        "letter"
+      ]
+    },
+    {
+      "id": "girl",
+      "name": "レティシア",
+      "label": "彫像を演じる少女",
+      "explanation": "じっとしている姿で目を引く。直接会う誘いへの返事と、車窓の観客に見せたいものは、同じ方法では届けない。",
+      "example": "手紙を託した翌日は、自分で役を引き受ける。",
+      "sectionIds": [
+        "window",
+        "letter"
+      ],
+      "refs": [
+        "journal",
+        "study",
+        "visit",
+        "letter"
+      ]
+    },
+    {
+      "id": "narrator",
+      "name": "語り手の少女",
+      "label": "線路わきで見ている一人",
+      "explanation": "遊びの参加者でもある。アリエルがどこを見ているかはわかっても、考えたことまではわからない。",
+      "example": "窓の反対側にいるはずの少年を想像する。",
+      "sectionIds": [
+        "window",
+        "absence"
+      ],
+      "refs": [
+        "journal",
+        "study",
+        "letter",
+        "visit"
+      ]
+    },
+    {
+      "id": "other",
+      "name": "もう一人の少女",
+      "label": "手紙を預かる仲間",
+      "explanation": "原文では Holanda。会いに来た少年に、レティシアから預かった手紙を渡す。",
+      "example": "彼がレティシアのことを繰り返し尋ねたときに、封筒を渡す。",
+      "sectionIds": [
+        "letter"
+      ],
+      "refs": [
+        "journal",
+        "visit",
+        "letter"
+      ]
+    },
+    {
+      "id": "reader",
+      "name": "本を読む男",
+      "label": "「続いている公園」の書斎にいる",
+      "explanation": "椅子の位置を自分で選び、小説の中に入っていく。",
+      "example": "背中側の戸口に、ふだんは注意を向けない。",
+      "sectionIds": [
+        "chair"
+      ],
+      "refs": [
+        "excerpt",
+        "study"
+      ]
+    },
+    {
+      "id": "visitor",
+      "name": "小説の中の男",
+      "label": "家の中を進む人物",
+      "explanation": "小説に書かれているはずの人物。部屋をたどる先に読者の見覚えのあるものが出てくる。",
+      "example": "椅子の背を目印にすると、二つの場面がつながる。",
+      "sectionIds": [
+        "chair"
+      ],
+      "refs": [
+        "excerpt",
+        "study"
+      ]
+    },
+    {
+      "id": "aquarium",
+      "name": "水族館に通う男",
+      "label": "「山椒魚」で水槽を見つめる",
+      "explanation": "パリの水族館で、ガラスの向こうの生き物に引きつけられる。",
+      "example": "ガラスの内側からは、彼も見られる存在だ。",
+      "sectionIds": [
+        "glass"
+      ],
+      "refs": [
+        "jp",
+        "study",
+        "outlines"
+      ]
+    },
+    {
+      "id": "animal",
+      "name": "アホロートル",
+      "label": "水の中の両生類",
+      "explanation": "水槽で暮らす生き物。人間のように考える「私」が、こちら側から男を見るようになる。",
+      "example": "思考と言葉が相手に届くことを分けて考える。",
+      "sectionIds": [
+        "glass"
+      ],
+      "refs": [
+        "jp",
+        "study",
+        "outlines"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "ariel",
+      "to": "girl",
+      "label": "列車から彫像の姿を目で追う",
+      "refs": [
+        "journal",
+        "visit",
+        "letter"
+      ]
+    },
+    {
+      "from": "other",
+      "to": "ariel",
+      "label": "訪問時に手紙を渡す",
+      "refs": [
+        "journal",
+        "visit",
+        "letter"
+      ]
+    },
+    {
+      "from": "narrator",
+      "to": "ariel",
+      "label": "いつもの窓を探す",
+      "refs": [
+        "journal",
+        "letter",
+        "visit"
+      ]
+    },
+    {
+      "from": "reader",
+      "to": "visitor",
+      "label": "小説の中で行動を追う",
+      "refs": [
+        "excerpt",
+        "study"
+      ]
+    },
+    {
+      "from": "aquarium",
+      "to": "animal",
+      "label": "ガラス越しに見つめ続ける",
+      "refs": [
+        "jp",
+        "study",
+        "outlines"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "game",
+      "title": "表題作｜窓と線路の間",
+      "center": "ariel",
+      "members": [
+        "girl",
+        "other",
+        "narrator"
+      ],
+      "note": "同じアリエルでも、三人の少女から届くものが違う。"
+    },
+    {
+      "id": "park",
+      "title": "巻頭作｜椅子と戸口",
+      "center": "reader",
+      "members": [
+        "visitor"
+      ],
+      "note": "一人は座ったまま、もう一人は部屋を進む。"
+    },
+    {
+      "id": "tank",
+      "title": "山椒魚｜ガラスの内と外",
+      "center": "aquarium",
+      "members": [
+        "animal"
+      ],
+      "note": "見ていたはずの人が、見られる人になる。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "after",
+      "title": "「もう彼は見なくなった」は、いつから？",
+      "steps": [
+        {
+          "label": "訪問",
+          "text": "会いに来た彼が、少女の手紙を受け取る。",
+          "refs": [
+            "journal",
+            "visit",
+            "letter"
+          ]
+        },
+        {
+          "label": "その翌日",
+          "text": "彼は列車の窓から、少女の演技を見続けた。",
+          "refs": [
+            "journal",
+            "visit",
+            "letter"
+          ]
+        },
+        {
+          "label": "さらに翌日",
+          "text": "いつもの窓には姿がない。二人は川のほうを向く彼を想像する。",
+          "refs": [
+            "journal",
+            "letter",
+            "visit"
+          ]
+        }
+      ],
+      "limit": "確認できるのは一つの窓が空いたことまで。彼が以後ずっと見なかったことも、その理由もわからない。",
+      "refs": [
+        "journal",
+        "visit",
+        "letter"
+      ]
+    },
+    {
+      "id": "view",
+      "title": "同じ場面を描くのに、何を残せばいい？",
+      "steps": [
+        {
+          "label": "決まった位置",
+          "text": "読者の座る椅子、水槽のガラス、いつもの車窓のような目印を一つ決める。",
+          "refs": [
+            "excerpt",
+            "study",
+            "jp",
+            "outlines",
+            "journal"
+          ]
+        },
+        {
+          "label": "視線の向き",
+          "text": "座っている本人と戸口に来た人では、緑の布のどこが見えるかを比べる。",
+          "refs": [
+            "excerpt",
+            "study"
+          ]
+        },
+        {
+          "label": "空白",
+          "text": "人がいなくても、窓の位置が同じなら、そこに誰を期待したかわかる。",
+          "refs": [
+            "journal",
+            "letter",
+            "visit"
+          ]
+        }
+      ],
+      "limit": "三つの短編を読み比べるための作図法。全18篇が同じ仕掛けだと決めるものではない。",
+      "refs": [
+        "excerpt",
+        "study",
+        "jp",
+        "outlines",
+        "journal",
+        "letter",
+        "visit"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "paper",
+      "title": "列車から来たメモと、少女が託した手紙",
+      "context": "どちらも、ふだん直接は話せない二人の間を渡る紙だ。",
+      "sides": [
+        {
+          "label": "アリエルのメモ",
+          "support": "名と窓の位置を読者も知る。だから次の列車で探す場所が決まる。",
+          "limit": "場所はわかっても、その後の気持ちは読めない。",
+          "refs": [
+            "journal",
+            "study"
+          ]
+        },
+        {
+          "label": "レティシアの手紙",
+          "support": "渡される場面はあるが、読者は文面を読めない。",
+          "limit": "告白とも別れとも決められない。",
+          "refs": [
+            "journal",
+            "visit",
+            "letter"
+          ]
+        }
+      ],
+      "synthesis": "読める一枚が探す窓を決め、読めない一通が、その窓に彼がいない理由を考えさせる。",
+      "sectionIds": [
+        "window",
+        "letter",
+        "absence"
+      ],
+      "refs": [
+        "journal",
+        "study",
+        "visit",
+        "letter"
+      ]
+    },
+    {
+      "id": "back",
+      "title": "緑の椅子と列車の窓",
+      "context": "どちらも、同じ場所をもう一度見る話。",
+      "sides": [
+        {
+          "label": "続いている公園",
+          "support": "背もたれの向こうに人の頭が見える。",
+          "limit": "その先の行為までは描かれない。",
+          "refs": [
+            "excerpt",
+            "study"
+          ]
+        },
+        {
+          "label": "遊戯の終わり",
+          "support": "いつもの場所に顔が見えない。",
+          "limit": "想像した別の席を実際に見たのではない。",
+          "refs": [
+            "journal",
+            "letter",
+            "visit"
+          ]
+        }
+      ],
+      "synthesis": "いるとわかる驚きと、いないとわかる寂しさ。かつてそこにいたのが誰かを覚えているから、どちらも心に残る。",
+      "sectionIds": [
+        "chair",
+        "absence"
+      ],
+      "refs": [
+        "excerpt",
+        "study",
+        "journal",
+        "letter",
+        "visit"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "one",
+      "level": "foundation",
+      "q": "列車の遊びは全18篇を通じて進む？",
+      "a": "独立した短編のうち最後の一篇が、書名と同じ「遊戯の終わり」。",
+      "sectionIds": [
+        "book",
+        "window"
+      ],
+      "refs": [
+        "jp",
+        "ndl",
+        "study",
+        "journal"
+      ]
+    },
+    {
+      "id": "two",
+      "level": "foundation",
+      "q": "なぜ二両目の三つ目の窓を探せるの？",
+      "a": "アリエルが、窓から投げた紙に名前と位置を書いたから。",
+      "sectionIds": [
+        "window"
+      ],
+      "refs": [
+        "journal",
+        "study"
+      ]
+    },
+    {
+      "id": "three",
+      "level": "compare",
+      "q": "「夕食会」の二人が同じ食卓について食い違う点は？",
+      "a": "何を食べたか以前に、もう食事が済んだのか、これからなのかが一致しない。",
+      "sectionIds": [
+        "dinner"
+      ],
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "id": "four",
+      "level": "compare",
+      "q": "緑の椅子と水槽で、前後に分けて描くと何が変わる？",
+      "a": "目印は残る。椅子では座る人から近づく人へ、水槽では外から内へ、見る位置が動く。",
+      "sectionIds": [
+        "chair",
+        "glass"
+      ],
+      "refs": [
+        "excerpt",
+        "study",
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "id": "five",
+      "level": "synthesis",
+      "q": "手紙を受け取ったから、もう演技を見なかった。この読みの弱点は？",
+      "a": "手紙の翌日にも彼は演技を目で追った。空いた窓が出てくるのは、さらに翌日のこと。",
+      "sectionIds": [
+        "letter",
+        "absence"
+      ],
+      "refs": [
+        "journal",
+        "visit",
+        "letter"
+      ]
+    },
+    {
+      "id": "six",
+      "level": "synthesis",
+      "q": "川のほうを向いた少年の絵に「目撃」と書いていい？",
+      "a": "「想像」が正確。二人が見たのは彼のいない窓で、別の席にいた証拠はない。",
+      "sectionIds": [
+        "absence"
+      ],
+      "refs": [
+        "journal",
+        "letter",
+        "visit"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "tale-1",
+      "when": "第1篇｜続いている公園",
+      "event": "男の書斎で、小説の人物の行き先が気になり始める。",
+      "meaning": "椅子の手触りから背もたれの眺めへ。",
+      "refs": [
+        "jp",
+        "excerpt"
+      ]
+    },
+    {
+      "id": "tale-2",
+      "when": "第2篇｜誰も悪くはない",
+      "event": "青いセーターに頭と手を入れた男が、うまく外へ出られない。",
+      "meaning": "襟と袖は、内側から見分けられるか。",
+      "refs": [
+        "jp",
+        "excerpt"
+      ]
+    },
+    {
+      "id": "tale-3",
+      "when": "第3篇｜河",
+      "event": "夫婦の寝室に、パリを流れる川の光景が入り込む。",
+      "meaning": "寝室と水辺の距離を測る。",
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "id": "tale-4",
+      "when": "第4篇｜殺虫剤",
+      "event": "庭に持ち込まれた蟻退治の機械に、隣の少女をめぐる思いが重なる。",
+      "meaning": "蟻の退治と少年の嫉妬。",
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "id": "tale-5",
+      "when": "第5篇｜いまいましいドア",
+      "event": "ホテルで赤ん坊の泣き声に悩む客が、隣室に答えを求める。",
+      "meaning": "聞こえた事実と音の出どころ。",
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "id": "tale-6",
+      "when": "第6篇｜バッカスの巫女たち",
+      "event": "指揮者への熱狂で、観客の行動が変わる。",
+      "meaning": "舞台よりも客席が怖い。",
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "id": "tale-7",
+      "when": "第7篇｜キクラデス諸島の偶像",
+      "event": "発掘した像を複製する男に、仲間まで巻き込まれる。",
+      "meaning": "像を調べる側が変わっていく。",
+      "refs": [
+        "jp",
+        "study"
+      ]
+    },
+    {
+      "id": "tale-8",
+      "when": "第8篇｜黄色い花",
+      "event": "バスで少年を見た男が、自分の少年時代との一致に気づく。",
+      "meaning": "繰り返す人生を望むとき。",
+      "refs": [
+        "jp",
+        "study"
+      ]
+    },
+    {
+      "id": "tale-9",
+      "when": "第9篇｜夕食会",
+      "event": "手紙の相手が、これから開く食事会の礼を言う。",
+      "meaning": "招待とお礼の前後関係。",
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "id": "tale-10",
+      "when": "第10篇｜楽団",
+      "event": "映画館で客が出くわすのは、予想外の音楽の出し物だ。",
+      "meaning": "映画館で何を見るつもりだったか。",
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "id": "tale-11",
+      "when": "第11篇｜旧友",
+      "event": "番号で呼ばれる男にとって、命じられた仕事の標的は旧知の相手だ。",
+      "meaning": "番号で呼ぶ仕事と昔のつきあい。",
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "id": "tale-12",
+      "when": "第12篇｜動機",
+      "event": "友の仇を求める語り手が、船に乗り込んで手がかりを追う。",
+      "meaning": "復讐を始めた理由は最後まで同じか。",
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "id": "tale-13",
+      "when": "第13篇｜牡牛",
+      "event": "病床から、ボクサーが自分の試合を振り返る。",
+      "meaning": "戦績だけでは残らない声。",
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "id": "tale-14",
+      "when": "第14篇｜水底譚",
+      "event": "友人を招いた男が、家の近くを舞台とする夢を語る。",
+      "meaning": "水辺で夢に見た顔をうまく思い出せない。",
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "id": "tale-15",
+      "when": "第15篇｜昼食のあと",
+      "event": "散歩を言いつけられた語り手が、同行者を置き去りにしようとする。",
+      "meaning": "相手を名指さずに見せる関係。",
+      "refs": [
+        "jp",
+        "study",
+        "outlines"
+      ]
+    },
+    {
+      "id": "tale-16",
+      "when": "第16篇｜山椒魚",
+      "event": "水槽の生き物にひかれた男は、何度もそこへ通う。",
+      "meaning": "人と両生類を分ける一枚のガラス。",
+      "refs": [
+        "jp",
+        "study"
+      ]
+    },
+    {
+      "id": "tale-17",
+      "when": "第17篇｜夜、あおむけにされて",
+      "event": "バイク事故のあとの病院と、追われる夜が交互に現れる。",
+      "meaning": "同じ姿勢を二つの世界でたどる。",
+      "refs": [
+        "jp",
+        "study"
+      ]
+    },
+    {
+      "id": "tale-18",
+      "when": "第18篇｜遊戯の終わり",
+      "event": "少女たちの彫像遊びに、名前のわかる観客が現れる。",
+      "meaning": "くじ、窓、伝言、訪問とその後の二日を区別する。",
+      "refs": [
+        "jp",
+        "study",
+        "journal",
+        "visit",
+        "letter"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1篇",
+      "title": "続いている公園",
+      "state": "partial",
+      "note": "椅子の手触りから背もたれの眺めへ。原文試読を参照。",
+      "sectionIds": [
+        "chair"
+      ],
+      "refs": [
+        "jp",
+        "excerpt"
+      ]
+    },
+    {
+      "part": "第2篇",
+      "title": "誰も悪くはない",
+      "state": "partial",
+      "note": "襟と袖は、内側から見分けられるか。原文試読を参照。",
+      "sectionIds": [
+        "sleeve"
+      ],
+      "refs": [
+        "jp",
+        "excerpt"
+      ]
+    },
+    {
+      "part": "第3篇",
+      "title": "河",
+      "state": "partial",
+      "note": "寝室と水辺の距離を測る。梗概を参照。",
+      "sectionIds": [
+        "sound"
+      ],
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "part": "第4篇",
+      "title": "殺虫剤",
+      "state": "partial",
+      "note": "蟻の退治と少年の嫉妬。梗概を参照。",
+      "sectionIds": [
+        "sound"
+      ],
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "part": "第5篇",
+      "title": "いまいましいドア",
+      "state": "partial",
+      "note": "聞こえた事実と音の出どころ。梗概を参照。",
+      "sectionIds": [
+        "sound"
+      ],
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "part": "第6篇",
+      "title": "バッカスの巫女たち",
+      "state": "partial",
+      "note": "舞台よりも客席が怖い。梗概を参照。",
+      "sectionIds": [
+        "sound"
+      ],
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "part": "第7篇",
+      "title": "キクラデス諸島の偶像",
+      "state": "partial",
+      "note": "像を調べる側が変わっていく。研究を参照。",
+      "sectionIds": [
+        "flower"
+      ],
+      "refs": [
+        "jp",
+        "study"
+      ]
+    },
+    {
+      "part": "第8篇",
+      "title": "黄色い花",
+      "state": "partial",
+      "note": "繰り返す人生を望むとき。研究を参照。",
+      "sectionIds": [
+        "flower"
+      ],
+      "refs": [
+        "jp",
+        "study"
+      ]
+    },
+    {
+      "part": "第9篇",
+      "title": "夕食会",
+      "state": "partial",
+      "note": "招待とお礼の前後関係。梗概を参照。",
+      "sectionIds": [
+        "dinner"
+      ],
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "part": "第10篇",
+      "title": "楽団",
+      "state": "partial",
+      "note": "映画館で何を見るつもりだったか。梗概を参照。",
+      "sectionIds": [
+        "dinner"
+      ],
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "part": "第11篇",
+      "title": "旧友",
+      "state": "partial",
+      "note": "番号で呼ぶ仕事と昔のつきあい。梗概を参照。",
+      "sectionIds": [
+        "voice"
+      ],
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "part": "第12篇",
+      "title": "動機",
+      "state": "partial",
+      "note": "復讐を始めた理由は最後まで同じか。梗概を参照。",
+      "sectionIds": [
+        "voice"
+      ],
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "part": "第13篇",
+      "title": "牡牛",
+      "state": "partial",
+      "note": "戦績だけでは残らない声。梗概を参照。",
+      "sectionIds": [
+        "voice"
+      ],
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "part": "第14篇",
+      "title": "水底譚",
+      "state": "partial",
+      "note": "水辺で夢に見た顔をうまく思い出せない。梗概を参照。",
+      "sectionIds": [
+        "river"
+      ],
+      "refs": [
+        "jp",
+        "outlines"
+      ]
+    },
+    {
+      "part": "第15篇",
+      "title": "昼食のあと",
+      "state": "partial",
+      "note": "相手を名指さずに見せる関係。研究を参照。",
+      "sectionIds": [
+        "river"
+      ],
+      "refs": [
+        "jp",
+        "study",
+        "outlines"
+      ]
+    },
+    {
+      "part": "第16篇",
+      "title": "山椒魚",
+      "state": "partial",
+      "note": "人と両生類を分ける一枚のガラス。研究を参照。",
+      "sectionIds": [
+        "glass"
+      ],
+      "refs": [
+        "jp",
+        "study"
+      ]
+    },
+    {
+      "part": "第17篇",
+      "title": "夜、あおむけにされて",
+      "state": "partial",
+      "note": "同じ姿勢を二つの世界でたどる。研究を参照。",
+      "sectionIds": [
+        "night"
+      ],
+      "refs": [
+        "jp",
+        "study"
+      ]
+    },
+    {
+      "part": "第18篇",
+      "title": "遊戯の終わり",
+      "state": "partial",
+      "note": "くじ、窓、伝言、訪問とその後の二日を区別する。原文引用・研究と梗概を参照。",
+      "sectionIds": [
+        "window",
+        "letter",
+        "absence"
+      ],
+      "refs": [
+        "jp",
+        "study",
+        "journal",
+        "visit",
+        "letter"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "第1部｜第1〜6篇",
+      "question": "手に触れる布や耳に届く声だけで、外の様子がわかるか。",
+      "state": "冒頭2篇はスペイン語版元の試し読み、残りは梗概。",
+      "refs": [
+        "jp",
+        "ndl",
+        "study",
+        "excerpt",
+        "outlines"
+      ]
+    },
+    {
+      "label": "第2部｜第7〜13篇",
+      "question": "同じ像、同じ人生、同じ晩を二人はどう見るか。",
+      "state": "像と花は研究、ほか5篇は梗概。",
+      "refs": [
+        "jp",
+        "study",
+        "outlines"
+      ]
+    },
+    {
+      "label": "第3部｜第14〜18篇",
+      "question": "見ていることと、見えないところを想像することの違いは？",
+      "state": "梗概と研究。表題作は巻頭文のスペイン語原文引用とも照合。",
+      "refs": [
+        "jp",
+        "study",
+        "outlines",
+        "journal",
+        "visit",
+        "letter"
+      ]
+    }
+  ],
+  "gaps": [
+    "木村榮一訳の本文全体を照合していない。日本語の人名はスペイン語からの便宜的な表記。",
+    "邦題と収録順は全18篇を確認。梗概のみによる篇の細部や結末は、原文の精読に代わるものではない。",
+    "表題作の手紙の文面と、アリエルが最後にどの席にいたかは、読者に渡されない情報として扱った。"
+  ],
+  "seo": {
+    "title": "コルタサル『遊戯の終わり』のあらすじと解説｜表題作と全18篇",
+    "description": "コルタサル『遊戯の終わり』は、列車の乗客に彫像を演じる少女たちの物語であり、全18篇の短編集。岩波文庫の収録順と、巻頭「続いている公園」から表題作までの読みどころを紹介。",
+    "primaryKeyword": "コルタサル 遊戯の終わり",
+    "intro": "列車の窓から舞い込んだメモには、次にどの窓を見ればいいかが書かれていた。三人の少女の遊びが変わるこの瞬間から、緑の椅子や水槽が登場する別の短編も見えてくる。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Keywords Operator・Google 広告の日本語／日本、2025年12月〜2026年11月。月別系列が空の語は表示値0でも需要不明。",
+    "suggestSource": "Google 入力候補。書名・著者・収録作の5起点、前後展開の計15照会。候補一致と検索回数は別。",
+    "competitionNote": "競合は広告オークションの指標。自然検索の順位や難易度ではない。語順違いも加算しない。",
+    "keywords": [
+      {
+        "keyword": "遊戯の終わり",
+        "normalized": "遊戯 の 終わり",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "短編集と表題作に共通する邦題"
+      },
+      {
+        "keyword": "コルタサル 遊戯の終わり",
+        "normalized": "コルタサル 遊戯 の 終わり",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 3,
+        "suggestHits": 1,
+        "role": "primary",
+        "reason": "作品を著者名で特定し、両方の読み方を案内"
+      },
+      {
+        "keyword": "遊戯の終わり コルタサル",
+        "normalized": "遊戯 の 終わり コルタサル",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "語順違いの候補を同一ページへ。月別値なし。"
+      },
+      {
+        "keyword": "遊戯の終わり あらすじ",
+        "normalized": "遊戯 の 終わり あらすじ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "18篇を混ぜずに読む。月別値なし。"
+      },
+      {
+        "keyword": "遊戯の終わり 解説",
+        "normalized": "遊戯 の 終わり 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "手紙の前と後を見分ける。月別値なし。"
+      },
+      {
+        "keyword": "遊戯の終わり 考察",
+        "normalized": "遊戯 の 終わり 考察",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "空の窓が何を示すか。月別値なし。"
+      },
+      {
+        "keyword": "遊戯の終わり 岩波文庫",
+        "normalized": "遊戯 の 終わり 岩波 文庫",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "対象版と旧刊の違い。月別値なし。"
+      },
+      {
+        "keyword": "遊戯の終わり 収録作品",
+        "normalized": "遊戯 の 終わり 収録 作品",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "第1〜3部の収録順を確認。月別値なし。"
+      },
+      {
+        "keyword": "遊戯の終わり ネタバレ",
+        "normalized": "遊戯 の 終わり ネタバレ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "結末を含む箇所を区別。月別値なし。"
+      },
+      {
+        "keyword": "コルタサル",
+        "normalized": "コルタサル",
+        "monthlySearches": 320,
+        "adsCompetitionIndex": 3,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "著者全体を網羅しない"
+      },
+      {
+        "keyword": "フリオ コルタサル",
+        "normalized": "フリオ コルタサル",
+        "monthlySearches": 170,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 1,
+        "role": "rejected",
+        "reason": "作家の評伝ではない"
+      },
+      {
+        "keyword": "コルタサル 短編",
+        "normalized": "コルタサル 短編",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "一冊に絞った案内。月別値なし。"
+      },
+      {
+        "keyword": "続いている公園",
+        "normalized": "続い て いる 公園",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "冒頭の独立した短編"
+      },
+      {
+        "keyword": "続いている公園 解説",
+        "normalized": "続い て いる 公園 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "椅子を見る位置が変わる。月別値なし。"
+      },
+      {
+        "keyword": "続いている公園 あらすじ",
+        "normalized": "続い て いる 公園 あらすじ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "男と小説の人物の関係。月別値なし。"
+      },
+      {
+        "keyword": "続いている公園 考察",
+        "normalized": "続い て いる 公園 考察",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "末尾に書かれていないこと。月別値なし。"
+      },
+      {
+        "keyword": "コルタサル 続いている公園",
+        "normalized": "コルタサル 続い て いる 公園",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 5,
+        "role": "secondary",
+        "reason": "他の日本語作品との区別。月別値なし。"
+      },
+      {
+        "keyword": "コルタサル 山椒魚",
+        "normalized": "コルタサル 山椒魚",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "水槽を挟んだ語り。月別値なし。"
+      },
+      {
+        "keyword": "コルタサル アホロートル",
+        "normalized": "コルタサル アホロートル",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "原題の生き物を説明。月別値なし。"
+      },
+      {
+        "keyword": "夜 あおむけにされて",
+        "normalized": "夜 あおむけ に され て",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "第17篇を題名で探す"
+      },
+      {
+        "keyword": "夜 あおむけにされて 解説",
+        "normalized": "夜 あおむけ に され て 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "夢の判断を姿勢から考える。月別値なし。"
+      },
+      {
+        "keyword": "誰のせいでもない コルタサル",
+        "normalized": "誰 の せい でも ない コルタサル",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "対象版の邦題と異なる。月別値なし。"
+      },
+      {
+        "keyword": "黄色い花 コルタサル",
+        "normalized": "黄色い 花 コルタサル",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "花で願いが変わる理由。月別値なし。"
+      },
+      {
+        "keyword": "コルタサル 作品",
+        "normalized": "コルタサル 作品",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "全作品リストではない。月別値なし。"
+      },
+      {
+        "keyword": "コルタサル おすすめ",
+        "normalized": "コルタサル おすすめ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "収録作からの読み始め方。月別値なし。"
+      },
+      {
+        "keyword": "コルタサル 幻想文学",
+        "normalized": "コルタサル 幻想 文学",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "本作内の手法に限る。月別値なし。"
+      },
+      {
+        "keyword": "Final del juego",
+        "normalized": "final del juego",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "原題の照合"
+      },
+      {
+        "keyword": "Julio Cortázar",
+        "normalized": "julio cortázar",
+        "monthlySearches": 110,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "外国語の著者情報が主目的"
+      },
+      {
+        "keyword": "遊戯の終わり 木村榮一",
+        "normalized": "遊戯 の 終わり 木村 榮一",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "対象訳者を指定した確認。月別値なし。"
+      },
+      {
+        "keyword": "コルタサル 短編集",
+        "normalized": "コルタサル 短 編集",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 8,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "一冊から読むきっかけ"
+      },
+      {
+        "keyword": "コルタサル 遊戯の終わり あらすじ",
+        "normalized": "コルタサル 遊戯 の 終わり あらすじ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "表題作と全巻の筋を区別。月別値なし。"
+      },
+      {
+        "keyword": "コルタサル 遊戯の終わり 解説",
+        "normalized": "コルタサル 遊戯 の 終わり 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "最初と最後の対照。月別値なし。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "コルタサル 遊戯の終わり",
+        "intent": "読書家と列車の少女たちを結ぶ見方",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "遊戯の終わり 解説",
+        "intent": "三人の少女と乗客の役割",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "map",
+        "keyword": "遊戯の終わり 考察",
+        "intent": "誰の視線がどちらに向くか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "コルタサル 遊戯の終わり 解説",
+        "intent": "手紙のあとの順番を整理する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "コルタサル 遊戯の終わり あらすじ",
+        "intent": "物語と推測を区別する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "遊戯の終わり 岩波文庫",
+        "intent": "版と参照範囲を確認する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "遊戯の終わり 収録作品",
+        "intent": "18篇の収録順をたどる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "遊戯の終わり 木村榮一",
+        "intent": "翻訳と原文の資料を区別する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "遊戯の終わり あらすじ",
+        "intent": "独立した短編ごとに出来事をつかむ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "遊戯の終わり",
+        "intent": "二つの場面の違いをつかむ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "遊戯の終わり ネタバレ",
+        "intent": "結末の根拠となる箇所をたどる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-book",
+        "keyword": "コルタサル 遊戯の終わり",
+        "intent": "同じ題名が、表紙と最後の一篇にあるを読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-chair",
+        "keyword": "続いている公園",
+        "intent": "緑の椅子を、座る人と入ってくる人から描くを読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-sleeve",
+        "keyword": "コルタサル 短編",
+        "intent": "頭を入れたのは、ほんとうに襟？を読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-sound",
+        "keyword": "コルタサル 幻想文学",
+        "intent": "泣き声は聞こえる。では、誰が泣いている？を読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-flower",
+        "keyword": "黄色い花 コルタサル",
+        "intent": "もう一度自分の人生を送りたいかを読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-dinner",
+        "keyword": "コルタサル 短編集",
+        "intent": "招待状に、もう食べた人から返事が来るを読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-voice",
+        "keyword": "コルタサル 短編集",
+        "intent": "友人を殺す側と、友人のために追う側を読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-river",
+        "keyword": "コルタサル 短編集",
+        "intent": "顔を思い出せない夢と、名を教えてくれない散歩を読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-glass",
+        "keyword": "コルタサル 山椒魚",
+        "intent": "水槽のガラスに、さっきまでの自分がいるを読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-night",
+        "keyword": "夜 あおむけにされて",
+        "intent": "病院のほうを現実だと思った理由は？を読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-window",
+        "keyword": "遊戯の終わり あらすじ",
+        "intent": "二両目の三つ目の窓を読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-letter",
+        "keyword": "遊戯の終わり ネタバレ",
+        "intent": "会いに来た日と、晴れ姿を見せた日は違うを読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-absence",
+        "keyword": "遊戯の終わり 考察",
+        "intent": "空いた窓に、誰の想像が映っているかを読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-ariel",
+        "keyword": "遊戯の終わり 解説",
+        "intent": "アリエルの役割を見分ける",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-girl",
+        "keyword": "遊戯の終わり 解説",
+        "intent": "レティシアの役割を見分ける",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-narrator",
+        "keyword": "遊戯の終わり 考察",
+        "intent": "語り手の少女の役割を見分ける",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-other",
+        "keyword": "遊戯の終わり 解説",
+        "intent": "もう一人の少女の役割を見分ける",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-reader",
+        "keyword": "続いている公園 解説",
+        "intent": "本を読む男の役割を見分ける",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-visitor",
+        "keyword": "コルタサル 続いている公園",
+        "intent": "小説の中の男の役割を見分ける",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-aquarium",
+        "keyword": "コルタサル 山椒魚",
+        "intent": "水族館に通う男の役割を見分ける",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-animal",
+        "keyword": "コルタサル アホロートル",
+        "intent": "アホロートルの役割を見分ける",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-entry",
+        "keyword": "コルタサル 短編集",
+        "intent": "第1部｜体で感じたことを信じていい？を読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-memory",
+        "keyword": "コルタサル 短編集",
+        "intent": "第2部｜二人に同じ出来事を話してもらうとを読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-swap",
+        "keyword": "コルタサル 短編集",
+        "intent": "第3部｜ここはどちら側？を読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-play",
+        "keyword": "コルタサル 遊戯の終わり",
+        "intent": "表題作｜観客に名前がついた日を読む",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://ci.nii.ac.jp/ncid/BB09401952?l=ja",
+        "note": "邦題と収録順を調べられる大学図書館の目次。"
+      },
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I023679898",
+        "note": "訳者と旧版の関係を確かめられる書誌。"
+      }
+    ],
+    "angle": "表紙の題と同名の一篇を区別。一枚のメモと一通の手紙、同じ椅子を二方向から描く方法、窓の事実と想像を比べる。"
+  }
+}

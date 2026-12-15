@@ -1,0 +1,1427 @@
+{
+  "slug": "udagawa-working-with-others",
+  "title": "他者と働く",
+  "author": "宇田川元一",
+  "isbn": "9784910063010",
+  "edition": "ニューズピックス（NewsPicksパブリッシング）、2019年10月刊",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "副題は「『わかりあえなさ』から始める組織論」。版元が公開した序文・第1章の抜粋と全7章の目次を軸に、著者インタビューと専門誌の書評で補った。家具工場の注文は本書の事例ではなく、考え方を試すための架空の例。",
+  "question": "納期の空欄をなくしたら、どの注文にも「7月31日」と書かれた。どうして前より予定が見えなくなったのか？",
+  "thesis": "一方が正しいやり方を教えても、二人の間で起きている問題は残る。宇田川がいう対話は、相手を説得する前に、自分の応じ方が相手に何をさせているかに気づき、二人ができることを増やす試みだ。",
+  "thesisRefs": [
+    "intro",
+    "brothers",
+    "narrative",
+    "process"
+  ],
+  "sources": [
+    {
+      "id": "book",
+      "title": "他者と働く　ISBN 9784910063010",
+      "publisher": "日本出版インフラセンター（Books）",
+      "url": "https://www.books.or.jp/book-details/9784910063010",
+      "type": "出版書誌",
+      "evidenceClass": "書誌情報",
+      "accessNote": "著者、出版社、発行年月、ISBNを照合。本文の根拠には使わない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "intro",
+      "title": "『他者と働く』公開抜粋 #1｜知識や技術だけで解けない問題",
+      "publisher": "NewsPicksパブリッシング",
+      "url": "https://note.com/np_publishing/n/n413f72ef355c",
+      "type": "版元公開の書籍抜粋",
+      "evidenceClass": "本書本文の一部",
+      "accessNote": "序文の公開範囲。組織を人の関係から考える理由と対話の目的。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "brothers",
+      "title": "『他者と働く』公開抜粋 #2｜組織の問題が合理的に起きる理由",
+      "publisher": "NewsPicksパブリッシング",
+      "url": "https://note.com/np_publishing/n/n14a1b6e87592",
+      "type": "版元公開の書籍抜粋",
+      "evidenceClass": "本書本文の一部",
+      "accessNote": "兄弟経営の事例と、末尾の目次。本文で確認できる行動と、推測にとどまる心境を区別。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "tool",
+      "title": "『他者と働く』公開抜粋 #3｜仕事における道具的な関係",
+      "publisher": "NewsPicksパブリッシング",
+      "url": "https://note.com/np_publishing/n/nd41f71c56315",
+      "type": "版元公開の書籍抜粋",
+      "evidenceClass": "本書本文の一部",
+      "accessNote": "役割に沿った応答が仕事を助ける面と、その限界。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "patterns",
+      "title": "『他者と働く』公開抜粋 #4｜わかりあえない問題の四つの型",
+      "publisher": "NewsPicksパブリッシング",
+      "url": "https://note.com/np_publishing/n/n055c5e8ffdc9",
+      "type": "版元公開の書籍抜粋",
+      "evidenceClass": "本書本文の一部",
+      "accessNote": "適応課題のギャップ型・対立型・抑圧型・回避型の違い。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "narrative",
+      "title": "『他者と働く』公開抜粋 #6｜ナラティヴとは何か",
+      "publisher": "NewsPicksパブリッシング",
+      "url": "https://note.com/np_publishing/n/nb37914241b43",
+      "type": "版元公開の書籍抜粋",
+      "evidenceClass": "本書本文の一部",
+      "accessNote": "役割や職業倫理などが見方の前提を作る、という意味での用語法。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "interview",
+      "title": "宇田川元一インタビュー（1）｜立場で見方が変わる理由",
+      "publisher": "日本の人事部",
+      "url": "https://jinjibu.jp/article/detl/keyperson/2173/",
+      "type": "著者インタビュー",
+      "evidenceClass": "著者による解説",
+      "accessNote": "技術的問題と適応課題を著者が区別する箇所。 書籍の該当章そのものではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "process",
+      "title": "宇田川元一インタビュー（2）｜最初に準備を置く理由",
+      "publisher": "日本の人事部",
+      "url": "https://jinjibu.jp/article/detl/keyperson/2173/2/",
+      "type": "著者インタビュー",
+      "evidenceClass": "著者による解説",
+      "accessNote": "ハイフェッツの三つの過程との違いと、観察から介入を重ねる意味。 書籍の該当章そのものではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "power",
+      "title": "宇田川元一インタビュー（3）｜発言しづらさと立場の差",
+      "publisher": "日本の人事部",
+      "url": "https://jinjibu.jp/article/detl/keyperson/2173/3/",
+      "type": "著者インタビュー",
+      "evidenceClass": "著者による解説",
+      "accessNote": "ゼミでの教員の立場や、人事施策を受け取る側に著者が触れた箇所。 書籍の該当章そのものではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "review",
+      "title": "和田泰明「新刊ホンネ書評［178］『他者と働く』」",
+      "publisher": "WEB労政時報",
+      "url": "https://www.rosei.jp/readers/article/77120",
+      "type": "人事実務家の書評",
+      "evidenceClass": "第三者による解説",
+      "accessNote": "第3〜5章の実践領域、第6章の注意点、第7章の結びについて参照。本文の全例を確認したわけではない。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "sections": [
+    {
+      "id": "two-problems",
+      "heading": "空欄は消せても、見通しは手に入らない",
+      "stance": "技術的問題と適応課題",
+      "body": "7月の特注家具の注文票で、納期欄が空白のまま届く。入力を忘れるだけなら、保存時に警告を出せば済む。ところが必須にした途端、すべての欄に月末の日付が入ったらどうだろう。仕事の手順は改善したのに、何週目に車が何台要るかは相変わらずわからない。ここから先は、記入する人と使う人の間で何が起きているかを調べる必要がある。",
+      "refs": [
+        "intro",
+        "interview"
+      ]
+    },
+    {
+      "id": "two-dates",
+      "heading": "「10日ごろ」から、いつ「ごろ」が消えたか",
+      "stance": "ナラティヴ",
+      "body": "先月、工場は材料が予定どおり入れば10日ごろと答えた。営業の担当者は客に何度も電話をさせたくなくて、10日のお届けと伝えた。材料は遅れ、謝ることになったのは工場だった。営業からすれば日付は段取りの手掛かりだが、工場には責任を引き受ける署名に近い。役割や経験が作るこうした見方を、本書ではナラティヴと呼ぶ。「早く答えるほど親切」という営業の常識も、その一つにすぎない。",
+      "refs": [
+        "narrative",
+        "interview"
+      ]
+    },
+    {
+      "id": "colleague",
+      "heading": "弟がやめたのは、兄の採点だった",
+      "stance": "本書の事例",
+      "body": "第1章に登場するのは、家業をめぐって折り合わない兄弟だ。弟が兄を後継者として評価する位置にいる限り、兄の行動は合格か不合格かの材料になる。ところが弟が経営上の難題に一緒に取り組むようになると、兄は弟にとって共に仕事をする相手にもなった。兄の内心までわかったことにしなくても、この違いはわかる。対話は長く話し合ったかだけでは測れない。",
+      "refs": [
+        "brothers",
+        "tool"
+      ]
+    },
+    {
+      "id": "four-types",
+      "heading": "似た沈黙でも、起きていることは四通りある",
+      "stance": "適応課題の見分け方",
+      "body": "「早く相談して」と言う上司が、仮の見積もりを出した人を責めていれば、掲げた価値と実際の行動のずれ（ギャップ型）。配車を早く決めたい一方で納期の確実さも譲れないなら、守りたいものの衝突（対立型）。上司に反論できず黙っているなら抑圧型。過去の約束の扱いに触れたくなくて、入力画面の改修ばかり議論するなら回避型だ。同じ注文票からどれか一つに断定はできない。",
+      "refs": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "prepare",
+      "heading": "相手を観察する前に、自分の前提を一つ出す",
+      "stance": "① 準備",
+      "body": "「工場がちゃんと入力してくれれば済む」。この考えを抱えたまま現場を見に行くと、不手際の証拠ばかりが集まりやすい。宇田川は、ハイフェッツの観察・解釈・介入の手前に準備を置いた。まずは「日付を聞くくらい何でもない」という自分の前提を見つける。こちらもやりとりの当事者だと認めて初めて、営業が送ったメールも調べる対象に入る。",
+      "refs": [
+        "process",
+        "narrative"
+      ]
+    },
+    {
+      "id": "trace",
+      "heading": "伝票とメールを一件ずつ重ねる",
+      "stance": "② 観察 → ③ 解釈",
+      "body": "伝票には「材料が入れば10日ごろ」。客へのメールには「10日」。ここまでは観察できる。そこから「一度伝えると約束になるのが困るのかも」と読むのが解釈だ。前の一件を前にして、「こちらから返事をした後、工場では何がありましたか」と聞いてみる。返ってきたのが「そもそも仕入れ先から入荷日を聞けない」なら、営業への不信だけでは説明がつかない。",
+      "refs": [
+        "process"
+      ]
+    },
+    {
+      "id": "try",
+      "heading": "客に約束するのは、今は「回答する日」だけ",
+      "stance": "④ 介入 → 再び観察",
+      "body": "営業は「金曜までに納期をお知らせします」と客に伝える。工場から聞いた見込みの週は配車にだけ使い、工場と確かめた日を改めて客に伝える。肝心なのは注文欄を二つに増やすことより、仮の数字の使い道を営業自身が守ること。次の一件で、遅れそうだとわかった時点で工場から知らせが来たかを見よう。来なければ、何がまだ言いにくいのかを調べ直す。",
+      "refs": [
+        "process",
+        "brothers"
+      ]
+    },
+    {
+      "id": "authority",
+      "heading": "「早く相談しよう」には、みんな賛成したのに",
+      "stance": "第3〜5章の実践をつなぐ",
+      "body": "全員が早めの情報共有に賛成しても、「仮の日付を記録に残す」となれば反対が出るかもしれない。もし工場長がその記録を人事評価に使えるなら、正確な予想より、自分が不利にならない日を選ぶほうが安全だ。ここで早期共有の利点を何度説いても、評価する側の権限は変わらない。誰が記録を使えるのか、決められる側も動かないと、部下にばかり勇気を求めることになる。",
+      "refs": [
+        "brothers",
+        "review",
+        "power"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "片方だけが我慢するなら、何が増えたのか",
+      "stance": "第6〜7章の問い",
+      "body": "「もう急かしません」と営業が一人で客の催促を受け続けるなら、今度は営業が困る。反対に、丁寧に事情を聞いた末に、最初から決めていた日付を書かせるなら、工場に選ぶ余地はない。相手に合わせ切ることも、相手を従わせることも対話とは違う。工場は早めに懸念を伝えられ、営業は車の手配と客への説明を両立できる。そうして自分の側にも選択肢が増えたかを確かめたい。",
+      "refs": [
+        "review",
+        "intro"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "two-problems",
+      "sectionId": "two-problems",
+      "claim": "既存の知識で対応できる問題と、当事者の関係に手を入れる課題は重なりうる。",
+      "locator": "序文の問題提起と、著者インタビュー第1回の二つの問題の対比。注文票は独自例。",
+      "refs": [
+        "intro",
+        "interview"
+      ]
+    },
+    {
+      "id": "two-dates",
+      "sectionId": "two-dates",
+      "claim": "出来事を判断するときの当たり前には、仕事上の役割や倫理が影響する。",
+      "locator": "公開抜粋 #6 のナラティヴの定義。二つの日付の意味は本ガイドの読み替え。",
+      "refs": [
+        "narrative",
+        "interview"
+      ]
+    },
+    {
+      "id": "colleague",
+      "sectionId": "colleague",
+      "claim": "弟が兄とどう関わるかの変化が、言葉の量とは違う対話の例になる。",
+      "locator": "公開抜粋 #2 の兄弟経営の事例。心境ではなく、著者が説明している関わり方に限定。",
+      "refs": [
+        "brothers",
+        "tool"
+      ]
+    },
+    {
+      "id": "four-types",
+      "sectionId": "four-types",
+      "claim": "四つの型は、行動のずれ、優先事項の衝突、発言の難しさ、痛い論点の回避を区別する。",
+      "locator": "公開抜粋 #4 の四分類。工場での四場面は別々の仮説として作成。",
+      "refs": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "prepare",
+      "sectionId": "prepare",
+      "claim": "自分の見方の偏りと相手との隔たりに気づく準備を、著者は観察の前に置く。",
+      "locator": "著者インタビュー第2回で、ハイフェッツとの違いを述べる段落。",
+      "refs": [
+        "process",
+        "narrative"
+      ]
+    },
+    {
+      "id": "trace",
+      "sectionId": "trace",
+      "claim": "観察したことと相手の状況についての推測を分け、やりとりから見直す。",
+      "locator": "著者インタビュー第2回の観察・解釈・介入。会話と文面は説明用の創作。",
+      "refs": [
+        "process"
+      ]
+    },
+    {
+      "id": "try",
+      "sectionId": "try",
+      "claim": "介入は相手を変える指示に限らず、自分の行動を変えて応答を確かめることも含む。",
+      "locator": "著者インタビュー第2回の過程の反復と、公開抜粋 #2 の関係の変化。運用案は本ガイドの提案。",
+      "refs": [
+        "process",
+        "brothers"
+      ]
+    },
+    {
+      "id": "authority",
+      "sectionId": "authority",
+      "claim": "総論への賛成、正論の届かなさ、権力の差はそれぞれ別の角度から扱われる。",
+      "locator": "公開抜粋 #2 末尾の目次、専門誌書評の第3〜5章紹介、著者インタビュー第3回。評価の設定は仮定。",
+      "refs": [
+        "brothers",
+        "review",
+        "power"
+      ]
+    },
+    {
+      "id": "limits",
+      "sectionId": "limits",
+      "claim": "相手への迎合や自分の意見の押しつけを避ける意味は、自分自身の動き方が広がることにもある。",
+      "locator": "専門誌書評の第6・7章紹介と序文の対話の目的。判断基準の言い換えは本ガイドの解釈。",
+      "refs": [
+        "review",
+        "intro"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "technical",
+      "name": "技術的問題",
+      "label": "手順や道具で直る",
+      "explanation": "使える知識や手段がすでにあり、それを当てはめれば解ける問題。簡単という意味ではない。",
+      "example": "書き忘れだけなら、保存前の警告が効く。",
+      "refs": [
+        "interview",
+        "intro"
+      ],
+      "sectionIds": [
+        "two-problems"
+      ]
+    },
+    {
+      "id": "adaptive",
+      "name": "適応課題",
+      "label": "関係を変える必要がある",
+      "explanation": "一方の努力だけでは解消しにくく、当事者同士がこれまでと違う関わり方を見つける必要がある課題。",
+      "example": "本当の見通しを話した人ほど責められる。",
+      "refs": [
+        "patterns",
+        "interview"
+      ],
+      "sectionIds": [
+        "two-problems",
+        "four-types"
+      ]
+    },
+    {
+      "id": "narrative",
+      "name": "ナラティヴ",
+      "label": "持ち場ごとの常識",
+      "explanation": "自分の役割、経験、仕事の倫理を通して出来事に意味を与える枠組み。ここでいう物語は人に語る逸話とは違う。",
+      "example": "営業にとっての仮の予定が、工場には納期の確約に聞こえる。",
+      "refs": [
+        "narrative"
+      ],
+      "sectionIds": [
+        "two-dates",
+        "prepare"
+      ]
+    },
+    {
+      "id": "dialogue",
+      "name": "対話",
+      "label": "一緒にできることが変わる",
+      "explanation": "考えを完全に一致させることを条件にせず、これまでと違う関係を相手と作っていくこと。",
+      "example": "兄を評価する側から、共に経営の課題に向き合う側へ回る。",
+      "refs": [
+        "intro",
+        "brothers"
+      ],
+      "sectionIds": [
+        "colleague",
+        "limits"
+      ]
+    },
+    {
+      "id": "preparation",
+      "name": "準備",
+      "label": "自分の見方も疑う",
+      "explanation": "どちらか一方の理解が足りないと決めず、自分が問題をどう切り取っていたかに気づく。",
+      "example": "記入する人だけを見て、記入後の自分の返事を忘れていた。",
+      "refs": [
+        "process"
+      ],
+      "sectionIds": [
+        "prepare",
+        "trace"
+      ]
+    },
+    {
+      "id": "intervention",
+      "name": "介入",
+      "label": "仮説を行動で試す",
+      "explanation": "相手が置かれた状況の見立てに応じ、関わり方を変えてみる。結果は次の観察の材料になる。",
+      "example": "仮の日付をそのまま客に伝えないと決め、実際にその約束を守る。",
+      "refs": [
+        "process"
+      ],
+      "sectionIds": [
+        "trace",
+        "try",
+        "authority"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "technical",
+      "to": "adaptive",
+      "label": "同じ空欄に両方が潜む",
+      "refs": [
+        "interview",
+        "patterns"
+      ]
+    },
+    {
+      "from": "narrative",
+      "to": "adaptive",
+      "label": "常識が食い違う",
+      "refs": [
+        "narrative",
+        "patterns"
+      ]
+    },
+    {
+      "from": "adaptive",
+      "to": "dialogue",
+      "label": "関わり直す",
+      "refs": [
+        "intro",
+        "brothers"
+      ]
+    },
+    {
+      "from": "narrative",
+      "to": "dialogue",
+      "label": "違いを出発点にする",
+      "refs": [
+        "narrative",
+        "process"
+      ]
+    },
+    {
+      "from": "preparation",
+      "to": "dialogue",
+      "label": "自分の前提に気づく",
+      "refs": [
+        "process"
+      ]
+    },
+    {
+      "from": "dialogue",
+      "to": "intervention",
+      "label": "新しい応じ方を試す",
+      "refs": [
+        "process"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "diagnosis",
+      "title": "空欄の向こうにある問題",
+      "center": "adaptive",
+      "members": [
+        "technical",
+        "narrative",
+        "dialogue"
+      ],
+      "note": "記入を忘れたのか。書くと困るから書かなかったのか。"
+    },
+    {
+      "id": "response",
+      "title": "対話で変えられるもの",
+      "center": "dialogue",
+      "members": [
+        "narrative",
+        "preparation",
+        "intervention"
+      ],
+      "note": "見方の違いを消すより先に、見込みを受け取った自分の返事を変える。"
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "diagnose",
+      "title": "なぜ正しい手順で仕事が止まるのか",
+      "summary": "注文票と兄弟経営の話から、関係が作る問題を見分ける。",
+      "sectionIds": [
+        "two-problems",
+        "two-dates",
+        "colleague",
+        "four-types"
+      ],
+      "refs": [
+        "intro",
+        "brothers",
+        "patterns",
+        "narrative"
+      ]
+    },
+    {
+      "id": "experiment",
+      "title": "前回の返事を見直し、次の一件で試す",
+      "summary": "日付を使う側も当事者になる。四つの過程をたどる。",
+      "sectionIds": [
+        "prepare",
+        "trace",
+        "try"
+      ],
+      "refs": [
+        "process"
+      ]
+    },
+    {
+      "id": "test",
+      "title": "誰か一人に無理をさせていないか",
+      "summary": "権限の差と、片方の我慢に隠れた問題を点検する。",
+      "sectionIds": [
+        "authority",
+        "limits"
+      ],
+      "refs": [
+        "power",
+        "review",
+        "intro"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "safety",
+      "title": "なぜ入力を徹底すると、かえって見通しを失うのか",
+      "steps": [
+        {
+          "label": "目的",
+          "text": "欲しかったのは配車を考える手掛かりだった。",
+          "refs": [
+            "interview"
+          ]
+        },
+        {
+          "label": "経験",
+          "text": "早い段階の予想が客への約束に変わった。",
+          "refs": [
+            "narrative"
+          ]
+        },
+        {
+          "label": "反応",
+          "text": "確実な月末だけ答えれば、約束を守りやすい。",
+          "refs": [
+            "patterns"
+          ]
+        },
+        {
+          "label": "結果",
+          "text": "入力率は上がっても、配車を判断する材料は減る。",
+          "refs": [
+            "intro",
+            "interview"
+          ]
+        }
+      ],
+      "limit": "架空の工場で考えた一つの筋道。月末にしか出荷しない工場なら月末の日付に不自然さはない。",
+      "refs": [
+        "intro",
+        "patterns",
+        "narrative"
+      ]
+    },
+    {
+      "id": "return",
+      "title": "いつ、工場は再び見込みを言えるのか",
+      "steps": [
+        {
+          "label": "準備",
+          "text": "営業が自分の返信も問題の一部かもしれないと考える。",
+          "refs": [
+            "process"
+          ]
+        },
+        {
+          "label": "観察",
+          "text": "先月の伝票の但し書きと、客への返信を比べる。",
+          "refs": [
+            "process"
+          ]
+        },
+        {
+          "label": "解釈",
+          "text": "「見込み」と「約束」の混同が負担だったかを確かめる。",
+          "refs": [
+            "process",
+            "narrative"
+          ]
+        },
+        {
+          "label": "介入",
+          "text": "営業は確定前に納期を約束しない。次の受注で工場の応答を見る。",
+          "refs": [
+            "process"
+          ]
+        }
+      ],
+      "limit": "予想を外せば上司に責められるままなら、営業だけが変わっても厳しい。",
+      "refs": [
+        "process",
+        "power"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "form",
+      "title": "同じ空欄、違う直し方",
+      "context": "注文票の納期が空欄のまま届いた。",
+      "sides": [
+        {
+          "label": "書き忘れ",
+          "support": "本人も日付を決めており、電話ですぐ答えられた。",
+          "limit": "警告は役立つが、日付の意味までは決められない。",
+          "refs": [
+            "interview"
+          ]
+        },
+        {
+          "label": "見込みを出せない",
+          "support": "電話でなら教えられるが、書面にすると確約扱いされる。",
+          "limit": "口頭だけに逃げれば、また別の人が約束に使うかもしれない。",
+          "refs": [
+            "patterns",
+            "narrative"
+          ]
+        }
+      ],
+      "synthesis": "「口頭で答えたときと、書いたときで、その後の扱いは違いますか」と聞けば、違いを探れる。",
+      "refs": [
+        "interview",
+        "patterns"
+      ],
+      "sectionIds": [
+        "two-problems",
+        "two-dates",
+        "trace"
+      ]
+    },
+    {
+      "id": "promise",
+      "title": "金曜日に何を約束するか",
+      "context": "材料の入荷日はまだ決まらない。客には今日、返事が要る。",
+      "sides": [
+        {
+          "label": "金曜に届きます",
+          "support": "客は受け取りの予定を組める。",
+          "limit": "入荷が遅れると、客がその日のために空けた時間も失われる。",
+          "refs": [
+            "narrative"
+          ]
+        },
+        {
+          "label": "金曜に納期の見通しをご連絡します",
+          "support": "客は次の連絡をいつ待てばよいかがわかる。",
+          "limit": "金曜に必要な客には足りない。間に合わない可能性も今伝える必要がある。",
+          "refs": [
+            "process"
+          ]
+        }
+      ],
+      "synthesis": "約束の中身を分ければ、客を放置せずに工場の不確かな予想を守れる。客の期限まで後ろにずらせるわけではない。",
+      "refs": [
+        "process",
+        "narrative"
+      ],
+      "sectionIds": [
+        "try",
+        "limits"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "mistake",
+      "level": "foundation",
+      "q": "保存前の警告だけでよいのは、どんなとき？",
+      "a": "確定した日を入力し忘れるだけのとき。書くと困る事情までは警告で解消できない。",
+      "refs": [
+        "interview"
+      ],
+      "sectionIds": [
+        "two-problems"
+      ]
+    },
+    {
+      "id": "bias",
+      "level": "foundation",
+      "q": "観察を始める前になぜ「準備」が要る？",
+      "a": "何を見るかを自分の常識が決めてしまうから。工場の怠慢と決めていると営業の返信に目が向かない。",
+      "refs": [
+        "process"
+      ],
+      "sectionIds": [
+        "prepare"
+      ]
+    },
+    {
+      "id": "check",
+      "level": "compare",
+      "q": "「メールに『ごろ』がない」と「工場は怒っている」。観察できたのはどちら？",
+      "a": "メールの文面。怒っているかは別途確かめる必要がある。",
+      "refs": [
+        "process"
+      ],
+      "sectionIds": [
+        "trace"
+      ]
+    },
+    {
+      "id": "avoid",
+      "level": "compare",
+      "q": "責任の話を避けて画面の色を議論するのと、反論すると評価が下がりそうで黙るのはどう違う？",
+      "a": "前者は痛い論点を別の話に置き換える回避型。後者は言いにくさが発言を阻む抑圧型。二つが重なることもある。",
+      "refs": [
+        "patterns",
+        "power"
+      ],
+      "sectionIds": [
+        "four-types",
+        "authority"
+      ]
+    },
+    {
+      "id": "transfer",
+      "level": "synthesis",
+      "q": "部下が進捗を必ず「順調」と書く。上司として、報告を増やす前に何を調べる？",
+      "a": "過去に「遅れそう」と聞いたときの自分の返事をたどる。相談のつもりが叱責や低評価に変わったのなら、何を支援し、報告をどう扱うかを先に変えてみる。",
+      "refs": [
+        "process",
+        "power"
+      ],
+      "sectionIds": [
+        "trace",
+        "try",
+        "authority"
+      ]
+    },
+    {
+      "id": "unfair",
+      "level": "synthesis",
+      "q": "営業が一人で残業して配車を直し続ければ、もう対話は成功した？",
+      "a": "表面の混乱は減っても、営業が我慢しているだけかもしれない。早めに困り事を伝え合い、どちらにも従来なかった選択肢ができたかを見る。",
+      "refs": [
+        "intro",
+        "review"
+      ],
+      "sectionIds": [
+        "limits"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "はじめに・第1章",
+      "question": "仕事の正しさがなぜ衝突を生むのか。",
+      "state": "版元の公開本文を部分確認",
+      "refs": [
+        "intro",
+        "brothers",
+        "tool",
+        "patterns",
+        "narrative"
+      ]
+    },
+    {
+      "label": "第2章",
+      "question": "対話をどう始めるのか。",
+      "state": "著者自身の解説と目次",
+      "refs": [
+        "process",
+        "brothers"
+      ]
+    },
+    {
+      "label": "第3〜5章",
+      "question": "総論、正論、権力の差が何を妨げるのか。",
+      "state": "目次と専門誌書評、著者の関連発言",
+      "refs": [
+        "brothers",
+        "review",
+        "power"
+      ]
+    },
+    {
+      "label": "第6〜7章・おわりに",
+      "question": "相手の言うとおりにする以外の道はあるか。",
+      "state": "書評と序文で補足。結びの本文は未確認",
+      "refs": [
+        "intro",
+        "review",
+        "brothers"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "はじめに",
+      "title": "知識を持つことと、仕事を変えること",
+      "sectionIds": [
+        "two-problems",
+        "limits"
+      ],
+      "note": "序文の公開箇所から、対話の目的を確認。",
+      "state": "partial",
+      "refs": [
+        "intro"
+      ]
+    },
+    {
+      "part": "第1章",
+      "title": "合理的な行動が行き詰まりを作る",
+      "sectionIds": [
+        "two-problems",
+        "two-dates",
+        "colleague",
+        "four-types"
+      ],
+      "note": "版元の連載で兄弟の事例、役割、適応課題の四分類、ナラティヴを確認。",
+      "state": "partial",
+      "refs": [
+        "brothers",
+        "tool",
+        "patterns",
+        "narrative"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "対話を進める四つの過程",
+      "sectionIds": [
+        "prepare",
+        "trace",
+        "try"
+      ],
+      "note": "著者のインタビューで準備を加えた意図と過程の反復を照合。",
+      "state": "partial",
+      "refs": [
+        "brothers",
+        "process"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "方針に賛成しても実施に反対する理由",
+      "sectionIds": [
+        "authority"
+      ],
+      "note": "目次と書評でテーマを確認。注文票への適用は独自の例。",
+      "state": "partial",
+      "refs": [
+        "brothers",
+        "review"
+      ]
+    },
+    {
+      "part": "第4章",
+      "title": "正しさを説いても届かないとき",
+      "sectionIds": [
+        "authority",
+        "trace"
+      ],
+      "note": "章の主題を目次と書評で確認し、営業の正しさを例に考えた。",
+      "state": "partial",
+      "refs": [
+        "brothers",
+        "review"
+      ]
+    },
+    {
+      "part": "第5章",
+      "title": "権力と発言のしづらさ",
+      "sectionIds": [
+        "authority"
+      ],
+      "note": "章の主題を著者が別途語った立場の差と重ねた。",
+      "state": "partial",
+      "refs": [
+        "brothers",
+        "review",
+        "power"
+      ]
+    },
+    {
+      "part": "第6章",
+      "title": "対話が行き詰まる五つの罠",
+      "sectionIds": [
+        "limits"
+      ],
+      "note": "書評の挙げる五つのうち迎合と押しつけに絞った。",
+      "state": "partial",
+      "refs": [
+        "brothers",
+        "review"
+      ]
+    },
+    {
+      "part": "第7章",
+      "title": "自分の側にも選択肢が生まれる",
+      "sectionIds": [
+        "limits"
+      ],
+      "note": "結論の方向を書評と序文から読み取った。章内の議論の順は未確認。",
+      "state": "partial",
+      "refs": [
+        "brothers",
+        "review",
+        "intro"
+      ]
+    },
+    {
+      "part": "おわりに",
+      "title": "父と自分たちを振り返る結び",
+      "sectionIds": [],
+      "note": "目次で位置と主題だけを確認。序文から結びの内容を推定していない。",
+      "state": "missing",
+      "refs": [
+        "brothers"
+      ]
+    }
+  ],
+  "gaps": [
+    "全編の通読による章別要約ではない。第2章以降の本文、実践各章の事例の細部、終章から結びまでの展開は未照合。",
+    "家具店のやりとり、注文票、回答日の約束は理解を助けるための創作。本書で実証された対処法ではない。"
+  ],
+  "seo": {
+    "title": "宇田川元一『他者と働く』の要約｜納期の例でわかる適応課題と対話の4段階",
+    "description": "納期欄を必須にしたら、全件が月末になったのはなぜ？ 宇田川元一『他者と働く』の要点を、営業と工場の例で解説。技術的問題と適応課題の違い、ナラティヴ、対話の4段階をたどります。",
+    "primaryKeyword": "他者と働く",
+    "intro": "営業が工場から受け取った「10日ごろ」は、どこで客への「10日」という約束に変わったのか。二枚の記録を比べて、対話の始め方を考える。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads、日本・日本語、2025年12月〜2026年11月。2回の調査で58語を照会し、正規化後57件のうち月別12件の揃った34語を掲載。欠測は需要ゼロとしない。",
+    "suggestSource": "Google、日本・日本語。5語から15リクエストで得た候補のうち、空白を除いて一致した候補のヒット数。月間検索数とは別。",
+    "competitionNote": "競合指数はGoogle広告の競合性。検索結果への掲載難易度ではない。表記の近い語や著者単独の値は合算しない。",
+    "keywords": [
+      {
+        "keyword": "他者と働く",
+        "normalized": "他 者 と 働く",
+        "monthlySearches": 390,
+        "adsCompetitionIndex": 43,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "書名で本を特定し、著者名と例を併記する。"
+      },
+      {
+        "keyword": "他者と働く 要約",
+        "normalized": "他 者 と 働く 要約",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "未読の人が短時間で要点をつかむ。"
+      },
+      {
+        "keyword": "他者と働く 宇田川元一",
+        "normalized": "他 者 と 働く 宇田川 元 一",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 29,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "同じ書籍を指す表記として一ページで扱う。"
+      },
+      {
+        "keyword": "他者と働く わかりあえなさから始める組織論",
+        "normalized": "他 者 と 働く わかり あえ なさ から 始める 組織 論",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 32,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "同じ書籍を指す表記として一ページで扱う。"
+      },
+      {
+        "keyword": "わかりあえなさから始める組織論",
+        "normalized": "わかり あえ なさ から 始める 組織 論",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 52,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "同じ書籍を指す表記として一ページで扱う。"
+      },
+      {
+        "keyword": "宇田川元一",
+        "normalized": "宇田川 元 一",
+        "monthlySearches": 720,
+        "adsCompetitionIndex": 3,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "人物全般を探す語。"
+      },
+      {
+        "keyword": "宇田川元一 ナラティブ",
+        "normalized": "宇田川 元 一 ナラティブ",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "仕事上の見方の違いを例示する。"
+      },
+      {
+        "keyword": "宇田川元一 本",
+        "normalized": "宇田川 元 一 本",
+        "monthlySearches": 50,
+        "adsCompetitionIndex": 37,
+        "suggestHits": 3,
+        "role": "rejected",
+        "reason": "全著作の比較ではない。"
+      },
+      {
+        "keyword": "宇田川元一 他者と働く",
+        "normalized": "宇田川 元 一 他 者 と 働く",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 26,
+        "suggestHits": 4,
+        "role": "secondary",
+        "reason": "同じ書籍を指す表記として一ページで扱う。"
+      },
+      {
+        "keyword": "ナラティヴ",
+        "normalized": "ナラティヴ",
+        "monthlySearches": 40500,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "他分野や固有名を含み範囲が広い。"
+      },
+      {
+        "keyword": "技術的問題 適応課題",
+        "normalized": "技術 的 問題 適応 課題",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 4,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "適応課題を技術的問題と区別する補助語。"
+      },
+      {
+        "keyword": "適応課題",
+        "normalized": "適応 課題",
+        "monthlySearches": 260,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "適応課題を技術的問題と区別する補助語。"
+      },
+      {
+        "keyword": "適応課題とは",
+        "normalized": "適応 課題 と は",
+        "monthlySearches": 140,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "support",
+        "reason": "適応課題を技術的問題と区別する補助語。"
+      },
+      {
+        "keyword": "対話とは",
+        "normalized": "対話 と は",
+        "monthlySearches": 6600,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "対話一般の辞書的定義ではない。"
+      },
+      {
+        "keyword": "対話と議論の違い",
+        "normalized": "対話 と 議論 の 違い",
+        "monthlySearches": 50,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "議論との一般的な比較は対象外。"
+      },
+      {
+        "keyword": "対話の技法",
+        "normalized": "対話 の 技法",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 25,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "話し方の技法集ではない。"
+      },
+      {
+        "keyword": "組織開発 対話",
+        "normalized": "組織 開発 対話",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "組織での対話を一つの実践例に絞る。"
+      },
+      {
+        "keyword": "ナラティブアプローチ",
+        "normalized": "ナラティブ アプローチ",
+        "monthlySearches": 2900,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "臨床など他分野を広く含む。"
+      },
+      {
+        "keyword": "他者と働く 感想",
+        "normalized": "他 者 と 働く 感想",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "rejected",
+        "reason": "通読した人の感想を装わない。"
+      },
+      {
+        "keyword": "他者と働く ナラティブ",
+        "normalized": "他 者 と 働く ナラティブ",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "仕事上の見方の違いを例示する。"
+      },
+      {
+        "keyword": "ナラティブ 具体例",
+        "normalized": "ナラティブ 具体 例",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 7,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "仕事上の見方の違いを例示する。"
+      },
+      {
+        "keyword": "他者と働く 本",
+        "normalized": "他 者 と 働く 本",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 72,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "同じ書籍を指す表記として一ページで扱う。"
+      },
+      {
+        "keyword": "適応課題 技術的課題",
+        "normalized": "適応 課題 技術 的 課題",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 2,
+        "suggestHits": 3,
+        "role": "support",
+        "reason": "適応課題を技術的問題と区別する補助語。"
+      },
+      {
+        "keyword": "適応課題 技術的問題",
+        "normalized": "適応 課題 技術 的 問題",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "support",
+        "reason": "適応課題を技術的問題と区別する補助語。"
+      },
+      {
+        "keyword": "適応課題 例",
+        "normalized": "適応 課題 例",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "support",
+        "reason": "適応課題を技術的問題と区別する補助語。"
+      },
+      {
+        "keyword": "ロナルド ハイフェッツ 適応課題",
+        "normalized": "ロナルド ハイフェッツ 適応 課題",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 11,
+        "suggestHits": 1,
+        "role": "rejected",
+        "reason": "ハイフェッツの著作自体を解説するページではない。"
+      },
+      {
+        "keyword": "宇田川 他者と働く",
+        "normalized": "宇田川 他 者 と 働く",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 23,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "同じ書籍を指す表記として一ページで扱う。"
+      },
+      {
+        "keyword": "他者と働く 宇田川",
+        "normalized": "他 者 と 働く 宇田川",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 27,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "同じ書籍を指す表記として一ページで扱う。"
+      },
+      {
+        "keyword": "総論賛成各論反対",
+        "normalized": "総論 賛成 各論 反対",
+        "monthlySearches": 720,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "一般的な慣用表現としての検索を含む。"
+      },
+      {
+        "keyword": "総論賛成各論反対 意味",
+        "normalized": "総論 賛成 各論 反対 意味",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "言葉の辞書的な意味を探す語。"
+      },
+      {
+        "keyword": "ナラティヴアプローチとは",
+        "normalized": "ナラティヴ アプローチ と は",
+        "monthlySearches": 720,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "臨床上の技法の説明を主題にしない。"
+      },
+      {
+        "keyword": "他者と働く 書評",
+        "normalized": "他 者 と 働く 書評",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 14,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "独自の通読書評ではない。"
+      },
+      {
+        "keyword": "対話と会話の違い",
+        "normalized": "対話 と 会話 の 違い",
+        "monthlySearches": 4400,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "日常語の違いを論じる記事ではない。"
+      },
+      {
+        "keyword": "対話 組織",
+        "normalized": "対話 組織",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "組織での対話を一つの実践例に絞る。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "他者と働く 要約",
+        "intent": "納期欄から本の要点を読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "他者と働く ナラティブ",
+        "intent": "役割ごとの常識を知る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "他者と働く 関係図",
+        "intent": "対話と適応課題の関係を図で見る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "適応課題 例",
+        "intent": "問題の生まれ方と変え方を追う",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "他者と働く 理解度",
+        "intent": "別の職場の例で考える",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "他者と働く わかりあえなさから始める組織論",
+        "intent": "どこまでを解説したか確かめる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "他者と働く 目次",
+        "intent": "章ごとに根拠を調べる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "宇田川元一 他者と働く",
+        "intent": "版元と著者発言に戻る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "技術的問題 適応課題",
+        "intent": "同じ空欄に効く二つの方法を比べる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "他者と働く 出典",
+        "intent": "主張と根拠の対応を確認する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-two-problems",
+        "keyword": "適応課題 技術的問題",
+        "intent": "空欄は消せても、見通しは手に入らない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-two-dates",
+        "keyword": "他者と働く ナラティブ",
+        "intent": "「10日ごろ」から、いつ「ごろ」が消えたか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-colleague",
+        "keyword": "他者と働く 事例",
+        "intent": "弟がやめたのは、兄の採点だった",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-four-types",
+        "keyword": "他者と働く 適応課題 4タイプ",
+        "intent": "似た沈黙でも、起きていることは四通りある",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-prepare",
+        "keyword": "他者と働く 準備",
+        "intent": "相手を観察する前に、自分の前提を一つ出す",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-trace",
+        "keyword": "他者と働く 観察 解釈",
+        "intent": "伝票とメールを一件ずつ重ねる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-try",
+        "keyword": "他者と働く 介入",
+        "intent": "客に約束するのは、今は「回答する日」だけ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-authority",
+        "keyword": "他者と働く 権力",
+        "intent": "「早く相談しよう」には、みんな賛成したのに",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-limits",
+        "keyword": "他者と働く 対話の罠",
+        "intent": "片方だけが我慢するなら、何が増えたのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-technical",
+        "keyword": "技術的問題 適応課題",
+        "intent": "手順や道具で直る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-adaptive",
+        "keyword": "適応課題とは",
+        "intent": "関係を変える必要がある",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-narrative",
+        "keyword": "宇田川元一 ナラティブ",
+        "intent": "持ち場ごとの常識",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-dialogue",
+        "keyword": "対話 組織",
+        "intent": "一緒にできることが変わる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-preparation",
+        "keyword": "他者と働く 準備とは",
+        "intent": "自分の見方も疑う",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-intervention",
+        "keyword": "他者と働く 介入とは",
+        "intent": "仮説を行動で試す",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-diagnose",
+        "keyword": "適応課題",
+        "intent": "なぜ正しい手順で仕事が止まるのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-experiment",
+        "keyword": "他者と働く 対話 4つのプロセス",
+        "intent": "前回の返事を見直し、次の一件で試す",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-test",
+        "keyword": "組織開発 対話",
+        "intent": "誰か一人に無理をさせていないか",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.books.or.jp/book-details/9784910063010",
+        "note": "刊行情報を特定。"
+      },
+      {
+        "url": "https://note.com/np_publishing/n/nb37914241b43",
+        "note": "本書におけるナラティヴの使い方を版元の抜粋から把握。"
+      },
+      {
+        "url": "https://jinjibu.jp/article/detl/keyperson/2173/2/",
+        "note": "準備を加えた意図は著者インタビューで補う。"
+      },
+      {
+        "url": "https://www.rosei.jp/readers/article/77120",
+        "note": "実践章と対話の罠の位置づけを確認。"
+      }
+    ],
+    "angle": "「対話の大切さ」で終わらず、見込みが確約に変わる一件から、営業自身が次の返事をどう変えるかまでを示す。"
+  }
+}

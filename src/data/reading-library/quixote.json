@@ -1,0 +1,2313 @@
+{
+  "slug": "cervantes-don-quixote",
+  "title": "ドン・キホーテ",
+  "author": "セルバンテス",
+  "isbn": "9784003272114",
+  "edition": "岩波文庫・牛島信明訳（全6巻）",
+  "kind": "fiction",
+  "status": "draft",
+  "workScope": {
+    "id": "cervantes-don-quixote",
+    "parts": [
+      {
+        "part": 1,
+        "chapters": 52
+      },
+      {
+        "part": 2,
+        "chapters": 74
+      }
+    ],
+    "volumes": [
+      {
+        "name": "前篇一",
+        "part": 1,
+        "first": 1,
+        "last": 21,
+        "isbn": "9784003272114",
+        "refs": [
+          "v1",
+          "catalog"
+        ]
+      },
+      {
+        "name": "前篇二",
+        "part": 1,
+        "first": 22,
+        "last": 34,
+        "isbn": "9784003272121",
+        "refs": [
+          "v2",
+          "catalog"
+        ]
+      },
+      {
+        "name": "前篇三",
+        "part": 1,
+        "first": 35,
+        "last": 52,
+        "isbn": "9784003272138",
+        "refs": [
+          "v3",
+          "catalog"
+        ]
+      },
+      {
+        "name": "後篇一",
+        "part": 2,
+        "first": 1,
+        "last": 24,
+        "isbn": "9784003272145",
+        "refs": [
+          "v4",
+          "catalog"
+        ]
+      },
+      {
+        "name": "後篇二",
+        "part": 2,
+        "first": 25,
+        "last": 49,
+        "isbn": "9784003272152",
+        "refs": [
+          "v5",
+          "catalog"
+        ]
+      },
+      {
+        "name": "後篇三",
+        "part": 2,
+        "first": 50,
+        "last": 74,
+        "isbn": "9784003272169",
+        "refs": [
+          "v6",
+          "catalog"
+        ]
+      }
+    ]
+  },
+  "scope": "全作品（前篇52章、後篇74章、各序文）を完成対象とする。原語公開版の目次と9章の重点箇所を今回確認。全巻本文の精読・牛島訳固有の表現・独立査読は未完。ISBNは第1巻を代表値として登録、全6巻の対応は巻別構成に記載。",
+  "question": "人は物語によって生き方を作るとき、他者の現実や自分の名声とどう向き合うのか。",
+  "thesis": "騎士道物語を現実へ持ち込む読者の冒険は、後篇で自分自身が読まれる物語の主人公の冒険へ変わる。善意と結果、認識と他者の判断、名声と自己像の緊張が全作品を理解する入口になる。現時点の編集上の仮説であり、全章の検収を経て確定する。",
+  "thesisRefs": [
+    "p1-early",
+    "p2-book",
+    "p2-dulcinea",
+    "p2-fake",
+    "p2-end"
+  ],
+  "sources": [
+    {
+      "id": "catalog",
+      "title": "岩波文庫・牛島信明訳 全6巻",
+      "publisher": "中央大学図書館・書誌資料",
+      "url": "https://ufinity.library.chuo-u.ac.jp/iwjs0002opc/catdbl.do?hidden_return_link=true&pkey=BB00857568",
+      "type": "書誌",
+      "checked": "2026-12-15",
+      "evidenceClass": "書誌",
+      "accessNote": "346–375行。全6巻のISBNと前後篇の原題。各巻本文は未取得。"
+    },
+    {
+      "id": "toc1",
+      "title": "前篇・原語版目次",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/html/",
+      "type": "原語目次",
+      "checked": "2026-12-15",
+      "evidenceClass": "原語公開本文（確認範囲）",
+      "accessNote": "36–228行、全52章。目次だけでは本文の論証・場面確認としない。"
+    },
+    {
+      "id": "toc2",
+      "title": "後篇・原語版目次",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/",
+      "type": "原語目次",
+      "checked": "2026-12-15",
+      "evidenceClass": "原語公開本文（確認範囲）",
+      "accessNote": "14–289行、全74章と序文。"
+    },
+    {
+      "id": "p1-early",
+      "title": "前篇第4・8章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/html/05f86699-4b53-4d9b-8ab8-b40ab63fb0b3_2.html",
+      "type": "原語本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "原語公開本文（確認範囲）",
+      "accessNote": "第4章675–698行、第8章942–957行。"
+    },
+    {
+      "id": "p2-book",
+      "title": "後篇第2・3章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_98.html",
+      "type": "原語本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "原語公開本文（確認範囲）",
+      "accessNote": "212行、283–290行：島の約束と既刊本の話。"
+    },
+    {
+      "id": "p2-dulcinea",
+      "title": "後篇第10章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_99.html",
+      "type": "原語本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "原語公開本文（確認範囲）",
+      "accessNote": "160–171行：三人の農婦を前にした主従の認識の差。"
+    },
+    {
+      "id": "p2-government",
+      "title": "後篇第57章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_108.html",
+      "type": "原語本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "原語公開本文（確認範囲）",
+      "accessNote": "393–399行：退任後のサンチョの自己評価と旅費。統治の全経過は未確認。"
+    },
+    {
+      "id": "p2-fake",
+      "title": "後篇第59章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_109.html",
+      "type": "原語本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "原語公開本文（確認範囲）",
+      "accessNote": "187–206行：別の続篇への反発と旅程変更。"
+    },
+    {
+      "id": "p2-end",
+      "title": "後篇第72・74章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_111.html",
+      "type": "原語本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "原語公開本文（確認範囲）",
+      "accessNote": "173–185行：タルフェの証言。275–303行：改名、遺言、サンチョの反応、死。"
+    },
+    {
+      "id": "v1",
+      "title": "前篇一",
+      "publisher": "書店掲載目次（岩波文庫）",
+      "url": "https://kw.maruzen.co.jp/ims/itemDetail.html?isbn=4003272110",
+      "type": "巻別書誌",
+      "checked": "2026-12-15",
+      "evidenceClass": "書誌・目次",
+      "accessNote": "第1–21章。"
+    },
+    {
+      "id": "v2",
+      "title": "前篇二",
+      "publisher": "書店掲載目次（岩波文庫）",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002969261",
+      "type": "巻別書誌",
+      "checked": "2026-12-15",
+      "evidenceClass": "書誌・目次",
+      "accessNote": "第22章から。前篇三が第35章からなので第34章まで。"
+    },
+    {
+      "id": "v3",
+      "title": "前篇三",
+      "publisher": "書店掲載目次（岩波文庫）",
+      "url": "https://books.rakuten.co.jp/rb/1316669/",
+      "type": "巻別書誌",
+      "checked": "2026-12-15",
+      "evidenceClass": "書誌・目次",
+      "accessNote": "113–130行：第35–52章。"
+    },
+    {
+      "id": "v4",
+      "title": "後篇一",
+      "publisher": "書店掲載目次（岩波文庫）",
+      "url": "https://www.yodobashi.com/product/100000009000471934/",
+      "type": "巻別書誌",
+      "checked": "2026-12-15",
+      "evidenceClass": "書誌・目次",
+      "accessNote": "672–676行：第24章で終了。"
+    },
+    {
+      "id": "v5",
+      "title": "後篇二",
+      "publisher": "書店掲載目次（岩波文庫）",
+      "url": "https://www.yodobashi.com/product/100000009000471935/",
+      "type": "巻別書誌",
+      "checked": "2026-12-15",
+      "evidenceClass": "書誌・目次",
+      "accessNote": "643行および688行：第25–49章。"
+    },
+    {
+      "id": "v6",
+      "title": "後篇三",
+      "publisher": "書店掲載目次（岩波文庫）",
+      "url": "https://kw.maruzen.co.jp/ims/itemDetail.html?itmCd=0177000261",
+      "type": "巻別書誌",
+      "checked": "2026-12-15",
+      "evidenceClass": "書誌・目次",
+      "accessNote": "第50–74章。"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "quixote",
+      "name": "ドン・キホーテ／アロンソ・キハーノ",
+      "label": "自己像・名声・他者の判断",
+      "explanation": "騎士として世界を解釈する一方、後篇では出版された自分の像に応答し、最終的には騎士の名前を捨てる。",
+      "example": "前篇8章と後篇3・59・74章。",
+      "refs": [
+        "p1-early",
+        "p2-book",
+        "p2-fake",
+        "p2-end"
+      ]
+    },
+    {
+      "id": "sancho",
+      "name": "サンチョ・パンサ",
+      "label": "従者から語りの共同制作者へ",
+      "explanation": "現実的な訂正をするが、島への期待と主人への忠誠を持つ。後篇では主人の信じる筋書きを自ら利用する。",
+      "example": "前篇8章、後篇10・57・74章。",
+      "refs": [
+        "p1-early",
+        "p2-dulcinea",
+        "p2-government",
+        "p2-end"
+      ]
+    },
+    {
+      "id": "andres",
+      "name": "アンドレス",
+      "label": "善意の実際の受益者",
+      "explanation": "救済者の自己評価に対して、介入の実効性を問い返す少年。",
+      "example": "前篇第4章。",
+      "refs": [
+        "p1-early"
+      ]
+    },
+    {
+      "id": "dulcinea",
+      "name": "ドゥルシネーア",
+      "label": "理想と認識の媒介",
+      "explanation": "主人公の行動を方向付ける理想の女性像。後篇では従者がその像を利用する。",
+      "example": "後篇10章で農婦と高貴な女性像が食い違う。",
+      "refs": [
+        "p2-dulcinea"
+      ]
+    },
+    {
+      "id": "carrasco",
+      "name": "サンソン・カラスコ",
+      "label": "既刊本の情報をもたらす人物",
+      "explanation": "主人公に印刷された冒険と評判について知らせる。",
+      "example": "後篇3章。",
+      "refs": [
+        "p2-book"
+      ]
+    },
+    {
+      "id": "tarfe",
+      "name": "ドン・アルバロ・タルフェ",
+      "label": "二つの小説の境界",
+      "explanation": "別の続篇で知った人物と今目の前の主人公の違いを証言する。",
+      "example": "後篇72章。",
+      "refs": [
+        "p2-end"
+      ]
+    },
+    {
+      "id": "cide",
+      "name": "シデ・ハメーテ・ベネンヘーリ",
+      "label": "物語内の著者",
+      "explanation": "後篇の人物が自分たちの物語を記録した人物として言及する。実在の作者セルバンテスとは区別する。",
+      "example": "後篇3章と59章。",
+      "refs": [
+        "p2-book",
+        "p2-fake"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "quixote",
+      "to": "andres",
+      "label": "善意の介入と失敗",
+      "refs": [
+        "p1-early"
+      ]
+    },
+    {
+      "from": "sancho",
+      "to": "quixote",
+      "label": "訂正・幻想の演出・忠誠",
+      "refs": [
+        "p1-early",
+        "p2-dulcinea",
+        "p2-end"
+      ]
+    },
+    {
+      "from": "quixote",
+      "to": "dulcinea",
+      "label": "理想への奉仕",
+      "refs": [
+        "p1-early",
+        "p2-dulcinea"
+      ]
+    },
+    {
+      "from": "sancho",
+      "to": "dulcinea",
+      "label": "理想像を利用",
+      "refs": [
+        "p2-dulcinea"
+      ]
+    },
+    {
+      "from": "carrasco",
+      "to": "quixote",
+      "label": "印刷された名声を伝える",
+      "refs": [
+        "p2-book"
+      ]
+    },
+    {
+      "from": "cide",
+      "to": "quixote",
+      "label": "物語内の記録",
+      "refs": [
+        "p2-book"
+      ]
+    },
+    {
+      "from": "tarfe",
+      "to": "quixote",
+      "label": "異なる続篇の人物ではないと証言",
+      "refs": [
+        "p2-end"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "andres",
+      "heading": "善意が現実の救済にならないとき",
+      "stance": "前篇第4章の読解",
+      "body": "主人公は少年の未払い賃金と虐待に介入する。少年自身は雇い主を信用できないと警告するが、騎士の誓いなら守られると主人公は判断する。立ち去った後、雇い主は約束を破り、少年への暴力を再開する。ここでは他人を助けたいという動機と、相手の生活条件を理解して実際に問題を解決する能力が区別される。自分が善人であることを確認するだけでは、救済の結果を確かめたことにはならない。",
+      "refs": [
+        "p1-early"
+      ]
+    },
+    {
+      "id": "windmill",
+      "heading": "風車：なぜサンチョの説明が届かないのか",
+      "stance": "前篇第8章の読解",
+      "body": "サンチョは見えている翼と石臼の働きを説明する。しかし主人公は、従者が冒険に不慣れなのだと考える。観察対象の違いだけでなく、経験の資格を誰が持つかについての判断が食い違う。騎士という自己像を支える説明の中では、身近な相手からの訂正そのものが信用されない。後篇ではこの関係が反転する。",
+      "refs": [
+        "p1-early",
+        "p2-dulcinea"
+      ]
+    },
+    {
+      "id": "book",
+      "heading": "自分が書物の登場人物であることを知る",
+      "stance": "後篇第3章の読解",
+      "body": "サンソン・カラスコは前篇の冒険がすでに印刷されていると知らせる。主人公が気にするのは、名声が善いものとして伝わっているかどうかである。前篇では騎士道物語の読者が自分の生活を物語化したが、後篇ではすでに読まれている自分の像にも応答する。カラスコの部数や翻訳についての発言は作中の台詞であり、実際の販売統計ではない。",
+      "refs": [
+        "p2-book"
+      ]
+    },
+    {
+      "id": "dulcinea",
+      "heading": "後篇でサンチョが主人の幻想を作る",
+      "stance": "後篇第10章と前篇第8章の比較",
+      "body": "前篇の風車では主人公が現実を騎士道の物語に変え、サンチョが訂正する。後篇で三人の農婦に出会う場面では、主人公の目には農婦しか見えず、サンチョが高貴な女性だと主張する。見えているものと語られるものが食い違うとき、どちらが幻想を作る側になるかが変化する。主人公の思考が後篇で全面的に正常になるという意味ではない。",
+      "refs": [
+        "p1-early",
+        "p2-dulcinea"
+      ]
+    },
+    {
+      "id": "government",
+      "heading": "サンチョの島の約束と退任後の自己評価",
+      "stance": "後篇第2・57章の対照",
+      "body": "サンチョは家を離れた理由を、島を与えるという約束に結び付ける。退任後の彼は、役職に就く前より財産が増えたわけではないと述べ、贈り物が賄賂に当たるかも気にしている。直後には公爵の家令から旅費を受け取っていることが語られるので、自己評価だけから清廉さの全てを確定することはできない。統治の実態と退任理由は第42〜53章の確認を要する。",
+      "refs": [
+        "p2-book",
+        "p2-government"
+      ]
+    },
+    {
+      "id": "fake",
+      "heading": "贋作が本物の物語を変えてしまう",
+      "stance": "後篇第59・72章の読解",
+      "body": "別の続篇で自分がサラゴサへ行ったと書かれていると知った主人公は、その記述を否定するためバルセローナへ旅程を変える。後には別の続篇の人物タルフェに、自分たちはその本の人物ではないと公的に証言するよう求める。文学の外の真実を証明するように見えるが、その証明もまた小説の中の出来事である。物語の真実性を誰が決めるかという問いが冒険そのものを動かす。",
+      "refs": [
+        "p2-fake",
+        "p2-end"
+      ]
+    },
+    {
+      "id": "ending",
+      "heading": "最後に正気へ戻ることは勝利なのか",
+      "stance": "後篇第74章の対照的な結末",
+      "body": "死の床で主人公は騎士の名前を捨てアロンソ・キハーノを名乗り、騎士道物語を否定する。だがサンチョは、牧人になって再び野へ出るという計画を持ち出して生き続けるよう促す。主人公の誤りを認める結末と、共に過ごした時間を失う悲しみが重なる。遺言には従者への報いが含まれ、語り手は主人公の人柄が好まれていたと述べる。単純な幻想の敗北という一語だけではこの両面を説明できない。",
+      "refs": [
+        "p2-end"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "reading",
+      "title": "読む側から読まれる側へ",
+      "steps": [
+        {
+          "label": "前篇",
+          "text": "主人公は騎士道的な自己像に従い他人の説明を退ける。",
+          "refs": [
+            "p1-early"
+          ]
+        },
+        {
+          "label": "後篇",
+          "text": "自分の冒険が印刷され、他者がその物語を知っていると分かる。",
+          "refs": [
+            "p2-book"
+          ]
+        },
+        {
+          "label": "転換",
+          "text": "別の続篇の記述を否定するため、自分の旅程を変更する。",
+          "refs": [
+            "p2-fake"
+          ]
+        },
+        {
+          "label": "結末",
+          "text": "騎士の名前を捨てるが、従者との関係は否定しない。",
+          "refs": [
+            "p2-end"
+          ]
+        }
+      ],
+      "limit": "確認済みの場面を結んだ編集上の仮説。全126章の構造分析は未完。",
+      "refs": [
+        "p1-early",
+        "p2-book",
+        "p2-fake",
+        "p2-end"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "アンドレスの場面では善意と救済の結果はどう異なるか。",
+      "a": "主人公は約束を取り付けたが、少年の危惧は現実になり、虐待が再開される。",
+      "refs": [
+        "p1-early"
+      ]
+    },
+    {
+      "q": "風車と農婦の場面で主従の役割はどう変わるか。",
+      "a": "前篇ではサンチョが誤認を訂正し、後篇ではサンチョが理想像を演出する。",
+      "refs": [
+        "p1-early",
+        "p2-dulcinea"
+      ]
+    },
+    {
+      "q": "別の続篇はなぜ旅程を変えさせるのか。",
+      "a": "主人公は別の本の記述と異なる行動を取ることで自分の真実性を証明しようとする。",
+      "refs": [
+        "p2-fake"
+      ]
+    },
+    {
+      "q": "最後の正気の回復を単純な勝利と読めないのはなぜか。",
+      "a": "騎士道物語の否定と、従者との別れ・忠実さへの評価が同時に示される。",
+      "refs": [
+        "p2-end"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "前篇一",
+      "question": "前篇第1〜21章の問い・論点を全作品の主題に接続する。",
+      "state": "制作中（未確認章あり）",
+      "refs": [
+        "v1",
+        "catalog"
+      ]
+    },
+    {
+      "label": "前篇二",
+      "question": "前篇第22〜34章の問い・論点を全作品の主題に接続する。",
+      "state": "制作中（未確認章あり）",
+      "refs": [
+        "v2",
+        "catalog"
+      ]
+    },
+    {
+      "label": "前篇三",
+      "question": "前篇第35〜52章の問い・論点を全作品の主題に接続する。",
+      "state": "制作中（未確認章あり）",
+      "refs": [
+        "v3",
+        "catalog"
+      ]
+    },
+    {
+      "label": "後篇一",
+      "question": "後篇第1〜24章の問い・論点を全作品の主題に接続する。",
+      "state": "制作中（未確認章あり）",
+      "refs": [
+        "v4",
+        "catalog"
+      ]
+    },
+    {
+      "label": "後篇二",
+      "question": "後篇第25〜49章の問い・論点を全作品の主題に接続する。",
+      "state": "制作中（未確認章あり）",
+      "refs": [
+        "v5",
+        "catalog"
+      ]
+    },
+    {
+      "label": "後篇三",
+      "question": "後篇第50〜74章の問い・論点を全作品の主題に接続する。",
+      "state": "制作中（未確認章あり）",
+      "refs": [
+        "v6",
+        "catalog"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "後篇 序文",
+      "title": "序文",
+      "sectionIds": [],
+      "note": "目次で存在を確認。序文の論証・風刺・出版文脈は今後の直接照合。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "前篇 序文",
+      "title": "序文",
+      "sectionIds": [],
+      "note": "目次で存在を確認。序文の論証・風刺・出版文脈は今後の直接照合。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第1章",
+      "title": "第1章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第2章",
+      "title": "第2章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第3章",
+      "title": "第3章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第4章",
+      "title": "救済の実効性",
+      "sectionIds": [
+        "andres"
+      ],
+      "note": "確認できた場面を解説へ接続。章全体の精読は未完。",
+      "state": "partial",
+      "refs": [
+        "toc1",
+        "p1-early"
+      ]
+    },
+    {
+      "part": "前篇 第5章",
+      "title": "第5章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第6章",
+      "title": "第6章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第7章",
+      "title": "第7章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第8章",
+      "title": "風車と訂正",
+      "sectionIds": [
+        "windmill",
+        "dulcinea"
+      ],
+      "note": "確認できた場面を解説へ接続。章全体の精読は未完。",
+      "state": "partial",
+      "refs": [
+        "toc1",
+        "p1-early",
+        "p2-dulcinea"
+      ]
+    },
+    {
+      "part": "前篇 第9章",
+      "title": "第9章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第10章",
+      "title": "第10章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第11章",
+      "title": "第11章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第12章",
+      "title": "第12章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第13章",
+      "title": "第13章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第14章",
+      "title": "第14章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第15章",
+      "title": "第15章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第16章",
+      "title": "第16章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第17章",
+      "title": "第17章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第18章",
+      "title": "第18章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第19章",
+      "title": "第19章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第20章",
+      "title": "第20章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第21章",
+      "title": "第21章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第22章",
+      "title": "第22章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第23章",
+      "title": "第23章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第24章",
+      "title": "第24章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第25章",
+      "title": "第25章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第26章",
+      "title": "第26章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第27章",
+      "title": "第27章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第28章",
+      "title": "第28章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第29章",
+      "title": "第29章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第30章",
+      "title": "第30章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第31章",
+      "title": "第31章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第32章",
+      "title": "第32章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第33章",
+      "title": "第33章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第34章",
+      "title": "第34章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第35章",
+      "title": "第35章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第36章",
+      "title": "第36章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第37章",
+      "title": "第37章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第38章",
+      "title": "第38章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第39章",
+      "title": "第39章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第40章",
+      "title": "第40章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第41章",
+      "title": "第41章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第42章",
+      "title": "第42章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第43章",
+      "title": "第43章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第44章",
+      "title": "第44章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第45章",
+      "title": "第45章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第46章",
+      "title": "第46章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第47章",
+      "title": "第47章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第48章",
+      "title": "第48章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第49章",
+      "title": "第49章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第50章",
+      "title": "第50章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第51章",
+      "title": "第51章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "前篇 第52章",
+      "title": "第52章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc1"
+      ]
+    },
+    {
+      "part": "後篇 第1章",
+      "title": "第1章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第2章",
+      "title": "島の約束",
+      "sectionIds": [
+        "government"
+      ],
+      "note": "確認できた場面を解説へ接続。章全体の精読は未完。",
+      "state": "partial",
+      "refs": [
+        "toc2",
+        "p2-book",
+        "p2-government"
+      ]
+    },
+    {
+      "part": "後篇 第3章",
+      "title": "既刊本を知る",
+      "sectionIds": [
+        "book"
+      ],
+      "note": "確認できた場面を解説へ接続。章全体の精読は未完。",
+      "state": "partial",
+      "refs": [
+        "toc2",
+        "p2-book"
+      ]
+    },
+    {
+      "part": "後篇 第4章",
+      "title": "第4章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第5章",
+      "title": "第5章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第6章",
+      "title": "第6章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第7章",
+      "title": "第7章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第8章",
+      "title": "第8章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第9章",
+      "title": "第9章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第10章",
+      "title": "農婦と理想の女性",
+      "sectionIds": [
+        "dulcinea"
+      ],
+      "note": "確認できた場面を解説へ接続。章全体の精読は未完。",
+      "state": "partial",
+      "refs": [
+        "toc2",
+        "p1-early",
+        "p2-dulcinea"
+      ]
+    },
+    {
+      "part": "後篇 第11章",
+      "title": "第11章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第12章",
+      "title": "第12章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第13章",
+      "title": "第13章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第14章",
+      "title": "第14章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第15章",
+      "title": "第15章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第16章",
+      "title": "第16章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第17章",
+      "title": "第17章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第18章",
+      "title": "第18章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第19章",
+      "title": "第19章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第20章",
+      "title": "第20章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第21章",
+      "title": "第21章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第22章",
+      "title": "第22章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第23章",
+      "title": "第23章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第24章",
+      "title": "第24章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第25章",
+      "title": "第25章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第26章",
+      "title": "第26章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第27章",
+      "title": "第27章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第28章",
+      "title": "第28章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第29章",
+      "title": "第29章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第30章",
+      "title": "第30章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第31章",
+      "title": "第31章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第32章",
+      "title": "第32章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第33章",
+      "title": "第33章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第34章",
+      "title": "第34章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第35章",
+      "title": "第35章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第36章",
+      "title": "第36章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第37章",
+      "title": "第37章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第38章",
+      "title": "第38章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第39章",
+      "title": "第39章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第40章",
+      "title": "第40章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第41章",
+      "title": "第41章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第42章",
+      "title": "第42章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第43章",
+      "title": "第43章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第44章",
+      "title": "第44章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第45章",
+      "title": "第45章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第46章",
+      "title": "第46章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第47章",
+      "title": "第47章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第48章",
+      "title": "第48章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第49章",
+      "title": "第49章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第50章",
+      "title": "第50章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第51章",
+      "title": "第51章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第52章",
+      "title": "第52章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第53章",
+      "title": "第53章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第54章",
+      "title": "第54章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第55章",
+      "title": "第55章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第56章",
+      "title": "第56章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第57章",
+      "title": "退任後の自己評価",
+      "sectionIds": [
+        "government"
+      ],
+      "note": "確認できた場面を解説へ接続。章全体の精読は未完。",
+      "state": "partial",
+      "refs": [
+        "toc2",
+        "p2-book",
+        "p2-government"
+      ]
+    },
+    {
+      "part": "後篇 第58章",
+      "title": "第58章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第59章",
+      "title": "別の続篇と旅程",
+      "sectionIds": [
+        "fake"
+      ],
+      "note": "確認できた場面を解説へ接続。章全体の精読は未完。",
+      "state": "partial",
+      "refs": [
+        "toc2",
+        "p2-fake",
+        "p2-end"
+      ]
+    },
+    {
+      "part": "後篇 第60章",
+      "title": "第60章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第61章",
+      "title": "第61章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第62章",
+      "title": "第62章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第63章",
+      "title": "第63章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第64章",
+      "title": "第64章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第65章",
+      "title": "第65章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第66章",
+      "title": "第66章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第67章",
+      "title": "第67章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第68章",
+      "title": "第68章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第69章",
+      "title": "第69章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第70章",
+      "title": "第70章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第71章",
+      "title": "第71章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第72章",
+      "title": "タルフェの証言",
+      "sectionIds": [
+        "fake"
+      ],
+      "note": "確認できた場面を解説へ接続。章全体の精読は未完。",
+      "state": "partial",
+      "refs": [
+        "toc2",
+        "p2-fake",
+        "p2-end"
+      ]
+    },
+    {
+      "part": "後篇 第73章",
+      "title": "第73章（本文調査待ち）",
+      "sectionIds": [],
+      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
+      "state": "missing",
+      "refs": [
+        "toc2"
+      ]
+    },
+    {
+      "part": "後篇 第74章",
+      "title": "本名・遺言・死",
+      "sectionIds": [
+        "ending"
+      ],
+      "note": "確認できた場面を解説へ接続。章全体の精読は未完。",
+      "state": "partial",
+      "refs": [
+        "toc2",
+        "p2-end"
+      ]
+    }
+  ],
+  "gaps": [
+    "全126章中、今回本文を部分確認した9章以外は本文未精査。前後篇序文も未確認扱い。全体完成・合格ではない。",
+    "牛島訳本文、批評・歴史資料、独立査読、実画面、SEO競合調査は未完。前篇22–52章、後篇の公爵夫妻・統治・敗北等の中核を今後制作する。"
+  ],
+  "timeline": [
+    {
+      "id": "early",
+      "when": "前篇4・8章",
+      "event": "少年への介入と風車の冒険。",
+      "meaning": "理想と結果、認識のずれ。",
+      "refs": [
+        "p1-early"
+      ]
+    },
+    {
+      "id": "publication",
+      "when": "後篇2・3章",
+      "event": "島の約束と出版された冒険が語られる。",
+      "meaning": "主従の動機と、読まれる自己。",
+      "refs": [
+        "p2-book"
+      ]
+    },
+    {
+      "id": "reverse",
+      "when": "後篇10章",
+      "event": "サンチョが農婦を理想の女性として紹介する。",
+      "meaning": "認識を操作する側の逆転。",
+      "refs": [
+        "p2-dulcinea"
+      ]
+    },
+    {
+      "id": "travel",
+      "when": "後篇59・72章",
+      "event": "別の続篇を否定しようと旅程を変え、証言を求める。",
+      "meaning": "物語が行動を変える。",
+      "refs": [
+        "p2-fake",
+        "p2-end"
+      ]
+    },
+    {
+      "id": "end",
+      "when": "後篇74章",
+      "event": "主人公は本名を名乗り、遺言を残す。",
+      "meaning": "幻想の否定と友情の価値が併存する。",
+      "refs": [
+        "p2-end"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "role",
+      "title": "風車と農婦：幻想を作る側の変化",
+      "context": "前篇第8章と後篇第10章を対比。",
+      "sides": [
+        {
+          "label": "前篇",
+          "support": "主人公が風車を巨人と判断しサンチョが訂正する。",
+          "limit": "主人公の全発言が誤りであるという意味ではない。",
+          "refs": [
+            "p1-early"
+          ]
+        },
+        {
+          "label": "後篇",
+          "support": "主人公には農婦に見え、サンチョが理想像を語る。",
+          "limit": "主人公が以後すべて正しく判断するという意味ではない。",
+          "refs": [
+            "p2-dulcinea"
+          ]
+        }
+      ],
+      "synthesis": "認識の誤りが一人の内面だけに由来するとは限らず、他者との関係の中でも生まれる。",
+      "refs": [
+        "p1-early",
+        "p2-dulcinea"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "andres",
+      "claim": "アンドレスは雇い主に戻されることを恐れるが、主人公は約束を信じて立ち去り、雇い主は再び少年を虐待する。",
+      "sectionId": "andres",
+      "locator": "前篇4章675–698行。",
+      "refs": [
+        "p1-early"
+      ]
+    },
+    {
+      "id": "windmill",
+      "claim": "サンチョは風車の構造を説明するが、主人公は従者が冒険に不慣れだとみなす。",
+      "sectionId": "windmill",
+      "locator": "前篇8章942–957行。後篇10章160–171行と比較。",
+      "refs": [
+        "p1-early",
+        "p2-dulcinea"
+      ]
+    },
+    {
+      "id": "book",
+      "claim": "カラスコは冒険が印刷されたと述べ、主人公は生きている間の良い評判に関心を示す。",
+      "sectionId": "book",
+      "locator": "後篇3章283–290行。",
+      "refs": [
+        "p2-book"
+      ]
+    },
+    {
+      "id": "dulcinea",
+      "claim": "後篇10章では主人公が農婦だと認識し、サンチョがドゥルシネーアの一行だと主張する。",
+      "sectionId": "dulcinea",
+      "locator": "後篇10章160–171行。",
+      "refs": [
+        "p1-early",
+        "p2-dulcinea"
+      ]
+    },
+    {
+      "id": "government",
+      "claim": "サンチョは島の約束を語り、退任後には利益を得なかったと説明する。ただし旅費として金銭を受け取る場面もある。",
+      "sectionId": "government",
+      "locator": "後篇2章212行、57章395–399行。",
+      "refs": [
+        "p2-book",
+        "p2-government"
+      ]
+    },
+    {
+      "id": "fake",
+      "claim": "贋作への反発でサラゴサ行きをやめ、タルフェに別の続篇の人物ではないと証言させる。",
+      "sectionId": "fake",
+      "locator": "後篇59章187–206行、72章173–185行。",
+      "refs": [
+        "p2-fake",
+        "p2-end"
+      ]
+    },
+    {
+      "id": "ending",
+      "claim": "主人公は騎士道物語を否定して本名を名乗る。サンチョは牧人になる計画を持ち出して生きるよう促し、主人公は彼の忠実さを遺言で評価する。",
+      "sectionId": "ending",
+      "locator": "後篇74章275–303行。",
+      "refs": [
+        "p2-end"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "identity",
+      "title": "騎士の自己像と他者",
+      "center": "quixote",
+      "members": [
+        "sancho",
+        "andres",
+        "dulcinea",
+        "carrasco",
+        "cide",
+        "tarfe"
+      ],
+      "note": "介入、従者、理想、名声、物語内の著者、別の物語との境界。"
+    }
+  ],
+  "seo": {
+    "title": "セルバンテス『ドン・キホーテ』小説全篇のあらすじ・人物・考察",
+    "description": "セルバンテスの小説『ドン・キホーテ』を前篇・後篇の全126章を対象に読解する資料室。風車、サンチョ、名声、贋作、結末を原文から考察し、全6巻の構成と未確認範囲を明示します。現在は調査中です。",
+    "primaryKeyword": "ドンキホーテ 小説",
+    "intro": "風車を巨人と見る騎士の物語は、後篇で自分が本の主人公になったことを知る物語へ変わります。前篇と後篇を一つの作品として読むための調査中のガイドです。",
+    "checkedAt": "2026-12-15",
+    "market": "JP / ja",
+    "demandSource": "Google Ads historical demand、前回の実測、12か月平均",
+    "suggestSource": "未取得",
+    "competitionNote": "広告競合指数であり自然検索難易度ではない。0は未計測を含む。量販店との混在を避け小説意図を優先。",
+    "keywords": [
+      {
+        "keyword": "ドンキホーテ 小説",
+        "normalized": "ドンキホーテ 小説",
+        "monthlySearches": 2400,
+        "adsCompetitionIndex": 5,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "作品全体・人物・論点の読解意図。サジェスト未取得。"
+      },
+      {
+        "keyword": "ドンキホーテ あらすじ",
+        "normalized": "ドンキホーテ あらすじ",
+        "monthlySearches": 4400,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品全体・人物・論点の読解意図。サジェスト未取得。"
+      },
+      {
+        "keyword": "ドンキホーテ セルバンテス",
+        "normalized": "ドンキホーテ セルバンテス",
+        "monthlySearches": 1300,
+        "adsCompetitionIndex": 4,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品全体・人物・論点の読解意図。サジェスト未取得。"
+      },
+      {
+        "keyword": "ドンキホーテ サンチョ パンサ",
+        "normalized": "ドンキホーテ サンチョ パンサ",
+        "monthlySearches": 260,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品全体・人物・論点の読解意図。サジェスト未取得。"
+      },
+      {
+        "keyword": "ドンキホーテ 風車 意味",
+        "normalized": "ドンキホーテ 風車 意味",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "作品全体・人物・論点の読解意図。サジェスト未取得。"
+      },
+      {
+        "keyword": "ドンキホーテ 前篇",
+        "normalized": "ドンキホーテ 前 篇",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "作品全体・人物・論点の読解意図。サジェスト未取得。"
+      },
+      {
+        "keyword": "ドンキホーテ マルセーラ",
+        "normalized": "ドンキホーテ マルセーラ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "作品全体・人物・論点の読解意図。サジェスト未取得。"
+      },
+      {
+        "keyword": "ドンキホーテ 考察",
+        "normalized": "ドンキホーテ 考察",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "作品全体・人物・論点の読解意図。サジェスト未取得。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "ドンキホーテ 考察",
+        "intent": "作品全体の読解",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "ドンキホーテ 登場人物",
+        "intent": "作品全体の読解",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "map",
+        "keyword": "ドンキホーテ 人物相関",
+        "intent": "作品全体の読解",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "ドンキホーテ 小説",
+        "intent": "作品全体の読解",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "ドンキホーテ 読解問題",
+        "intent": "作品全体の読解",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "ドンキホーテ 全巻",
+        "intent": "作品全体の読解",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "ドンキホーテ 章別",
+        "intent": "作品全体の読解",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "ドンキホーテ 原典",
+        "intent": "作品全体の読解",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "ドンキホーテ あらすじ",
+        "intent": "作品全体の読解",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "ドンキホーテ 前篇 後篇 違い",
+        "intent": "作品全体の読解",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "ドンキホーテ 原文",
+        "intent": "作品全体の読解",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-andres",
+        "keyword": "ドンキホーテ アンドレス",
+        "intent": "善意が現実の救済にならないとき",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-windmill",
+        "keyword": "ドンキホーテ 風車 意味",
+        "intent": "風車：なぜサンチョの説明が届かないのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-book",
+        "keyword": "ドンキホーテ 後篇 メタフィクション",
+        "intent": "自分が書物の登場人物であることを知る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-dulcinea",
+        "keyword": "ドンキホーテ ドゥルシネーア",
+        "intent": "後篇でサンチョが主人の幻想を作る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-government",
+        "keyword": "ドンキホーテ サンチョ 統治",
+        "intent": "サンチョの島の約束と退任後の自己評価",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-fake",
+        "keyword": "ドンキホーテ 贋作",
+        "intent": "贋作が本物の物語を変えてしまう",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-ending",
+        "keyword": "ドンキホーテ 結末",
+        "intent": "最後に正気へ戻ることは勝利なのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-quixote",
+        "keyword": "ドンキホーテ ドン・キホーテ／アロンソ・キハーノ",
+        "intent": "自己像・名声・他者の判断",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-sancho",
+        "keyword": "ドンキホーテ サンチョ パンサ",
+        "intent": "従者から語りの共同制作者へ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-andres",
+        "keyword": "ドンキホーテ アンドレス",
+        "intent": "善意の実際の受益者",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-dulcinea",
+        "keyword": "ドンキホーテ ドゥルシネーア",
+        "intent": "理想と認識の媒介",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-carrasco",
+        "keyword": "ドンキホーテ サンソン・カラスコ",
+        "intent": "既刊本の情報をもたらす人物",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-tarfe",
+        "keyword": "ドンキホーテ ドン・アルバロ・タルフェ",
+        "intent": "二つの小説の境界",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-cide",
+        "keyword": "ドンキホーテ シデ・ハメーテ・ベネンヘーリ",
+        "intent": "物語内の著者",
+        "evidence": "editorial_candidate"
+      }
+    ],
+    "serp": [],
+    "angle": "前後篇を別々のあらすじにせず、読み手から読まれる主人公への変化を中心にする。競合直接調査は未完。"
+  }
+}

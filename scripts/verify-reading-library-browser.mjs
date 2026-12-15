@@ -58,6 +58,13 @@ try {
       }else{assert.equal(await spoiler.count(),0);}
       await page.locator("#sources").waitFor();
       if(seo.kind==="fiction"){assert.equal(await page.locator("#timeline ol li").count(),seo.timeline.length);assert.equal(await page.locator("#timeline").isVisible(),true);if(seo.comparisons?.length)assert.equal(await page.locator("#comparisons .library-comparison").count(),seo.comparisons.length);if(seo.claimEvidence?.length)assert.equal(await page.locator("#claim-evidence .library-prose").count(),seo.claimEvidence.length);if(seo.relationGroups?.length)assert.equal(await page.locator(".library-hub-center").count(),seo.relationGroups.length);}
+      if(seo.themeGroups?.length){
+        const themes=page.locator("#arguments [data-theme]");assert.equal(await themes.count(),seo.themeGroups.length);
+        assert.equal(await page.locator(".library-theme-guide a[href^=\"#theme-\"]").count(),seo.themeGroups.length);
+        for(const g of seo.themeGroups){const group=page.locator("#theme-"+g.id);assert.deepEqual(await group.locator(".library-prose[id]").evaluateAll(els=>els.map(el=>el.id)),g.sectionIds.map(id=>"section-"+id));assert.deepEqual(await group.locator(".library-theme-index a").evaluateAll(els=>els.map(el=>el.getAttribute("href"))),g.sectionIds.map(id=>"#section-"+id));}
+        const first=seo.themeGroups[0];await page.locator(".library-theme-guide a[href=\"#theme-"+first.id+"\"]").click();assert.equal(new URL(page.url()).hash,"#theme-"+first.id);
+        await page.locator("#theme-"+first.id+" .library-theme-index a").first().click();assert.equal(new URL(page.url()).hash,"#section-"+first.sectionIds[0]);
+      }
       if(seo.workScope){
         const volumes=page.locator("#chapters details[data-volume]");
         assert.equal(await volumes.count(),seo.workScope.volumes.length);

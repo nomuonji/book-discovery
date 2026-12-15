@@ -85,7 +85,7 @@ try {
         await page.goto(base+href+target);
         await page.reload(); // Test a fresh document, not an already-open spoiler.
         await page.locator(target).waitFor({state:"visible"});
-        assert.equal(await page.locator("details.library-spoiler").getAttribute("open"),"");
+        if(seo.kind==="fiction")assert.equal(await page.locator("details.library-spoiler").getAttribute("open"),"");
         assert.equal(await page.locator(target).locator("xpath=ancestor::details[@data-evidence-theme]").getAttribute("open"),"");
         assert.equal(await page.locator(".library-evidence-group[open]").count(),1);
         await page.locator(target+" a[href='#section-"+evidence.sectionId+"']").click();
@@ -97,12 +97,16 @@ try {
         // No fragment: preserve the spoiler default, then explicitly choose an entry route.
         await page.goto(base+href);
         await page.reload();
-        assert.equal(await page.locator("details.library-spoiler").getAttribute("open"),null);
+        if(seo.kind==="fiction")assert.equal(await page.locator("details.library-spoiler").getAttribute("open"),null);
         await page.locator(".library-entry-nav a[href='#chapters']").click();
         await page.locator("#chapters").waitFor({state:"visible"});
-        const summary=await page.locator("[data-work-coverage]").textContent();
-        assert(summary.includes("全体確認 "+seo.chapterCoverage.filter(ch=>ch.state==="verified").length+"区分"));
-        assert(summary.includes("部分解説 "+seo.chapterCoverage.filter(ch=>ch.state==="partial").length+"区分"));
+        if(seo.workScope){
+          const summary=await page.locator("[data-work-coverage]").textContent();
+          assert(summary.includes("全体確認 "+seo.chapterCoverage.filter(ch=>ch.state==="verified").length+"区分"));
+          assert(summary.includes("部分解説 "+seo.chapterCoverage.filter(ch=>ch.state==="partial").length+"区分"));
+        }else{
+          assert.equal(await page.locator("#chapters details[data-chapter]").count(),seo.chapterCoverage.length);
+        }
       }
       if(seo.workScope){
         const volumes=page.locator("#chapters details[data-volume]");

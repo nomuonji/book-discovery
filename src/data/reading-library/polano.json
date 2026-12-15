@@ -560,7 +560,7 @@
       ]
     },
     {
-      "q": "なぜ最後の歌が東京の語り手に届くことが重要か。",
+      "q": "なぜ最後の歌がトキーオの語り手に届くことが重要か。",
       "a": "広場が地理的な場を越える共同活動として読める。歌詞の作者は確定しない。",
       "refs": [
         "ch6"
@@ -767,7 +767,7 @@
   "claimEvidence": [
     {
       "id": "labor",
-      "claim": "ファゼーロに日曜日がないことの意味：本文または研究抄録の確認箇所",
+      "claim": "ファゼーロは休日も雇い主のために働くと語り、終盤の若者は学習時間の不足を訴える。",
       "sectionId": "labor",
       "locator": "第一章75–111行、第六章826–834行",
       "refs": [
@@ -777,7 +777,7 @@
     },
     {
       "id": "clover",
-      "claim": "つめくさの灯は本当に地図になるのか：本文または研究抄録の確認箇所",
+      "claim": "少年たちは花の模様を数字と読むが、キューストは見間違いだと考え、音の方向を確かめようとする。",
       "sectionId": "clover",
       "locator": "第二章182–203行",
       "refs": [
@@ -786,7 +786,7 @@
     },
     {
       "id": "ownership",
-      "claim": "見つけた広場はなぜ理想の広場ではないのか：本文または研究抄録の確認箇所",
+      "claim": "テーモは広場をデストゥパーゴの所有と述べ、デストゥパーゴは演奏曲を強制する。",
       "sectionId": "ownership",
       "locator": "第三章325–351行、第六章822–824行",
       "refs": [
@@ -796,7 +796,7 @@
     },
     {
       "id": "rozaro",
-      "claim": "ファゼーロはなぜ語り手の家に逃げ込まないのか：本文または研究抄録の確認箇所",
+      "claim": "ファゼーロは自分が帰らないと姉がいじめられると述べ、キューストは役所の仕事に気を取られていたと振り返る。",
       "sectionId": "rozaro",
       "locator": "第二章170–174行、第三章460–474行",
       "refs": [
@@ -806,7 +806,7 @@
     },
     {
       "id": "police",
-      "claim": "警察の質問が示す立場の違い：本文または研究抄録の確認箇所",
+      "claim": "警部はファゼーロを農夫として扱い、キューストが隠していると疑う。",
       "sectionId": "police",
       "locator": "第四章525–553行",
       "refs": [
@@ -815,7 +815,7 @@
     },
     {
       "id": "failure",
-      "claim": "デストゥパーゴは単なる悪役なのか：本文または研究抄録の確認箇所",
+      "claim": "デストゥパーゴは薬品価格の変動による赤字と未届けの醸造に関する脅迫を説明する。本人の証言である。",
       "sectionId": "failure",
       "locator": "第五章697–730行",
       "refs": [
@@ -825,7 +825,7 @@
     },
     {
       "id": "skill",
-      "claim": "ファゼーロの失踪はなぜ転換点なのか：本文または研究抄録の確認箇所",
+      "claim": "ファゼーロは別の町で皮革加工を学び、帰郷後に仲間と工場で働くと語る。",
       "sectionId": "skill",
       "locator": "第六章737–759行",
       "refs": [
@@ -834,7 +834,7 @@
     },
     {
       "id": "reuse",
-      "claim": "失敗した会社の工場をなぜ使い直すのか：本文または研究抄録の確認箇所",
+      "claim": "若者は旧工場の乾燥罐と煙を利用する計画、薬屋への小規模販売と仲間への分配を相談する。",
       "sectionId": "reuse",
       "locator": "第五章719行、第六章808–821行",
       "refs": [
@@ -844,7 +844,7 @@
     },
     {
       "id": "education",
-      "claim": "学校に通えない若者はどう学ぶのか：本文または研究抄録の確認箇所",
+      "claim": "若者は学習時間不足を訴え、定期的に集まって互いに教える計画を提案する。",
       "sectionId": "education",
       "locator": "第六章826–834行",
       "refs": [
@@ -853,7 +853,7 @@
     },
     {
       "id": "distance",
-      "claim": "キューストはなぜ仲間に加入しないのか：本文または研究抄録の確認箇所",
+      "claim": "キューストは自分の身体的経験の違いから加入を思い直し、自分の仕事で貢献すると述べる。",
       "sectionId": "distance",
       "locator": "第六章828–845行",
       "refs": [
@@ -862,7 +862,7 @@
     },
     {
       "id": "cooperative",
-      "claim": "産業組合は自給自足とどう違うのか：本文または研究抄録の確認箇所",
+      "claim": "相互交換の構想と、三年後の産業組合による広域販売が本文に併存する。多田は改稿に伴う経済方式の転換を論じる。",
       "sectionId": "cooperative",
       "locator": "第六章835–837、892–893行、多田論文抄録",
       "refs": [
@@ -872,7 +872,7 @@
     },
     {
       "id": "song",
-      "claim": "最後に届く歌はなぜ共同体の象徴になるのか：本文または研究抄録の確認箇所",
+      "claim": "七年後の語り手は楽譜を受け取り、曲はファゼーロ作と推測するが歌詞の作者は判別できない。",
       "sectionId": "song",
       "locator": "第三章340–348行、第六章892–907行",
       "refs": [
@@ -882,7 +882,7 @@
     },
     {
       "id": "criticism",
-      "claim": "農村への共感は農本ナショナリズムなのか：本文または研究抄録の確認箇所",
+      "claim": "五嶋の論文抄録は本作の産業組合を地域社会構想に専念する農本主義に近いものと位置付ける。",
       "sectionId": "criticism",
       "locator": "第六章815–845行、五嶋論文抄録",
       "refs": [
@@ -934,7 +934,7 @@
   "seo": {
     "title": "宮沢賢治『ポラーノの広場』あらすじ・登場人物・産業組合の考察",
     "description": "宮沢賢治の童話『ポラーノの広場』の表題作を公開原文から解説。あらすじ、人物相関、つめくさの灯、労働と教育、産業組合、最後の歌の意味を比較し、底本と研究資料の確認範囲も示します。",
-    "primaryKeyword": "ポラーノの広場",
+    "primaryKeyword": "ポラーノの広場 あらすじ",
     "intro": "つめくさの灯と音を頼りに伝説の広場を探す少年たち。見つけた場所は、本当に彼らが求めたものなのでしょうか。表題作の主要場面を読み、幻想と政治・労働・教育のつながりを考えます。結末を含む解説は開閉できます。",
     "checkedAt": "2026-12-15",
     "market": "JP / ja",
@@ -948,8 +948,8 @@
         "monthlySearches": 3600,
         "adsCompetitionIndex": 2,
         "suggestHits": 0,
-        "role": "primary",
-        "reason": "題名の検索。ただし施設や音楽との混在に注意。"
+        "role": "secondary",
+        "reason": "施設・楽曲・作品の混在する題名検索。3,600を作品需要とみなさない。"
       },
       {
         "keyword": "ポラーノの広場 あらすじ",
@@ -957,7 +957,7 @@
         "monthlySearches": 90,
         "adsCompetitionIndex": 0,
         "suggestHits": 1,
-        "role": "secondary",
+        "role": "primary",
         "reason": "原作の読解意図に対応。未計測語も本文との適合を優先。"
       },
       {
@@ -1084,61 +1084,61 @@
       },
       {
         "anchor": "section-labor",
-        "keyword": "ポラーノの広場 ファゼーロに日曜日がないことの意味",
+        "keyword": "ポラーノの広場 労働 日曜日",
         "intent": "ファゼーロに日曜日がないことの意味",
         "evidence": "editorial_candidate"
       },
       {
         "anchor": "section-clover",
-        "keyword": "ポラーノの広場 つめくさ",
+        "keyword": "ポラーノの広場 つめくさ 意味",
         "intent": "つめくさの灯は本当に地図になるのか",
         "evidence": "editorial_candidate"
       },
       {
         "anchor": "section-ownership",
-        "keyword": "ポラーノの広場 見つけた広場はなぜ理想の広場ではないのか",
+        "keyword": "ポラーノの広場 広場 所有",
         "intent": "見つけた広場はなぜ理想の広場ではないのか",
         "evidence": "editorial_candidate"
       },
       {
         "anchor": "section-rozaro",
-        "keyword": "ポラーノの広場 ファゼーロはなぜ語り手の家に逃げ込まないのか",
+        "keyword": "ポラーノの広場 ロザーロ",
         "intent": "ファゼーロはなぜ語り手の家に逃げ込まないのか",
         "evidence": "editorial_candidate"
       },
       {
         "anchor": "section-police",
-        "keyword": "ポラーノの広場 警察の質問が示す立場の違い",
+        "keyword": "ポラーノの広場 警察署 意味",
         "intent": "警察の質問が示す立場の違い",
         "evidence": "editorial_candidate"
       },
       {
         "anchor": "section-failure",
-        "keyword": "ポラーノの広場 デストゥパーゴは単なる悪役なのか",
+        "keyword": "ポラーノの広場 デストゥパーゴ 会社",
         "intent": "デストゥパーゴは単なる悪役なのか",
         "evidence": "editorial_candidate"
       },
       {
         "anchor": "section-skill",
-        "keyword": "ポラーノの広場 ファゼーロの失踪はなぜ転換点なのか",
+        "keyword": "ポラーノの広場 ファゼーロ 失踪",
         "intent": "ファゼーロの失踪はなぜ転換点なのか",
         "evidence": "editorial_candidate"
       },
       {
         "anchor": "section-reuse",
-        "keyword": "ポラーノの広場 失敗した会社の工場をなぜ使い直すのか",
+        "keyword": "ポラーノの広場 工場 再利用",
         "intent": "失敗した会社の工場をなぜ使い直すのか",
         "evidence": "editorial_candidate"
       },
       {
         "anchor": "section-education",
-        "keyword": "ポラーノの広場 学校に通えない若者はどう学ぶのか",
+        "keyword": "ポラーノの広場 共同学習",
         "intent": "学校に通えない若者はどう学ぶのか",
         "evidence": "editorial_candidate"
       },
       {
         "anchor": "section-distance",
-        "keyword": "ポラーノの広場 キューストはなぜ仲間に加入しないのか",
+        "keyword": "ポラーノの広場 キュースト 加入しない 理由",
         "intent": "キューストはなぜ仲間に加入しないのか",
         "evidence": "editorial_candidate"
       },

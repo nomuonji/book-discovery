@@ -47,22 +47,22 @@
     {
       "id": "lecture",
       "title": "What Is History? I: The Historian and His Facts",
-      "publisher": "University of Richmond・History 331",
-      "url": "https://facultystaff.richmond.edu/~wstevens/history331texts/carr.html",
-      "type": "英語原著・第1講の授業用テキスト",
+      "publisher": "E. H. Carr／Penguin Classics（英語版案内）",
+      "url": "https://www.penguin.co.uk/books/13521/what-is-history-by-carr-e-h/9780141010205",
+      "type": "英語原著第1講・リンクは公式版元案内",
       "checked": "2026-12-16",
       "evidenceClass": "原著本文（英語）",
-      "accessNote": "冒頭の歴史家二人、菓子売りが二度出る箇所、外交文書と執筆過程、末尾の定義を照合。転記の乱れがあるため固有名と文脈を手掛かりにした。"
+      "accessNote": "冒頭の歴史家二人、菓子売りが二度出る箇所、外交文書と執筆過程、末尾の定義を照合。該当箇所はガイドの「主張と根拠」参照。リンク先は本文全文ではない。"
     },
     {
       "id": "original",
-      "title": "E. H. Carr, What Is History?（蔵書番号38553）",
-      "publisher": "Indira Gandhi National Centre for the Arts・Archaeological Survey of India 蔵書",
-      "url": "https://ignca.gov.in/Asi_data/38553.pdf#page=144",
-      "type": "英語原著・所蔵本の公開画像",
+      "title": "What Is History?：英語原著 第2〜6講の参照",
+      "publisher": "E. H. Carr／Palgrave Macmillan（英語版案内）",
+      "url": "https://link.springer.com/book/9780333977019",
+      "type": "英語原著の該当講・リンクは公式版元案内",
       "checked": "2026-12-16",
       "evidenceClass": "原著本文（英語）",
-      "accessNote": "第2〜6講の各該当箇所を抜粋照合。リンクは第6講の途中を開く。出典欄の頁数は紙面のノンブルで、PDFの通し番号や邦訳の頁数ではない。"
+      "accessNote": "英語原著の第2〜6講の該当箇所を照合。版元リンクは書誌と版情報で、照合資料の公開画像ではない。ガイドの頁は参照した英語版の紙面の番号。"
     },
     {
       "id": "japanese",

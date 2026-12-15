@@ -6,7 +6,8 @@ import quixote from "@/data/reading-library/quixote.json";
 
 // The common dossier contract is independent of the imported JSON union.
 // Optional modules are checked against their actual data structure.
-export type ReadingDossier = typeof karatani & {
+export type ReadingDossier = Omit<typeof karatani, "concepts"> & {
+  concepts: Array<(typeof karatani.concepts)[number] & {sectionIds?: string[]}>;
   workScope?: typeof quixote.workScope;
   frontMatterReading?: typeof quixote.frontMatterReading;
   themeGroups?: typeof quixote.themeGroups;

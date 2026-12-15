@@ -87,7 +87,7 @@
       }
     ]
   },
-  "scope": "全作品（前篇52章、後篇74章、各序文）を完成対象とする。原語公開版の目次と9章の重点箇所を今回確認。全巻本文の精読・牛島訳固有の表現・独立査読は未完。ISBNは第1巻を代表値として登録、全6巻の対応は巻別構成に記載。",
+  "scope": "全作品（前篇52章、後篇74章、各序文）を完成対象とする。原語公開版の目次と17章・前篇序文の重点箇所を部分確認。全巻本文の精読・牛島訳固有の表現・独立査読は未完。ISBNは第1巻を代表値として登録、全6巻の対応は巻別構成に記載。",
   "question": "人は物語によって生き方を作るとき、他者の現実や自分の名声とどう向き合うのか。",
   "thesis": "騎士道物語を現実へ持ち込む読者の冒険は、後篇で自分自身が読まれる物語の主人公の冒険へ変わる。善意と結果、認識と他者の判断、名声と自己像の緊張が全作品を理解する入口になる。現時点の編集上の仮説であり、全章の検収を経て確定する。",
   "thesisRefs": [
@@ -247,6 +247,76 @@
       "checked": "2026-12-15",
       "evidenceClass": "書誌・目次",
       "accessNote": "第50–74章。"
+    },
+    {
+      "id": "p1-prologue",
+      "title": "前篇・序文",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/html/05f86699-4b53-4d9b-8ab8-b40ab63fb0b3_2.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "51–70行。架空の賛辞・引用・注釈についての友人の助言。"
+    },
+    {
+      "id": "p1-narrator",
+      "title": "前篇第9・10章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/html/05f86699-4b53-4d9b-8ab8-b40ab63fb0b3_3.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "12–33行、50–62行。中断された物語の写本と翻訳、島の約束と法への認識。"
+    },
+    {
+      "id": "p1-golden",
+      "title": "前篇第11章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/html/05f86699-4b53-4d9b-8ab8-b40ab63fb0b3_3.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "109–121行。サンチョの着席と黄金時代の演説。"
+    },
+    {
+      "id": "p1-marcela",
+      "title": "前篇第14章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/html/05f86699-4b53-4d9b-8ab8-b40ab63fb0b3_3.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "703–716行。非難されたマルセーラ自身の反論。"
+    },
+    {
+      "id": "p1-sheep",
+      "title": "前篇第18章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/html/05f86699-4b53-4d9b-8ab8-b40ab63fb0b3_4.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "13–21、25–66行。宿での被害・羊群と想像上の軍勢。"
+    },
+    {
+      "id": "p1-machines",
+      "title": "前篇第20・21章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/html/05f86699-4b53-4d9b-8ab8-b40ab63fb0b3_4.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "287–300、344–365行。縮絨機の音、笑いと主従、洗面器の評価。"
+    },
+    {
+      "id": "p1-prisoners",
+      "title": "前篇第22章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/html/05f86699-4b53-4d9b-8ab8-b40ab63fb0b3_4.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "437–459、549–571行。司法と自由の議論、解放後の要求と拒絶。"
     }
   ],
   "concepts": [
@@ -326,6 +396,36 @@
         "p2-book",
         "p2-fake"
       ]
+    },
+    {
+      "id": "marcela",
+      "name": "マルセーラ",
+      "label": "他者の期待と自分の選択",
+      "explanation": "恋愛感情を向けられることと、それに応える義務を負うことを区別する。",
+      "example": "前篇第14章の自らの反論。",
+      "refs": [
+        "p1-marcela"
+      ]
+    },
+    {
+      "id": "gines",
+      "name": "ヒネス・デ・パサモンテ",
+      "label": "救済者の期待を拒む人物",
+      "explanation": "解放された囚人たちを代表して、追跡から逃れる必要を述べ、主人公の要求に異議を唱える。",
+      "example": "前篇第22章。",
+      "refs": [
+        "p1-prisoners"
+      ]
+    },
+    {
+      "id": "narrator",
+      "name": "写本を発見する語り手",
+      "label": "記録と翻訳を媒介する存在",
+      "explanation": "歴史の真実性を主張するが、記録者に対する自身の偏見を表明する。",
+      "example": "前篇第9章。",
+      "refs": [
+        "p1-narrator"
+      ]
     }
   ],
   "relations": [
@@ -386,6 +486,31 @@
       "label": "異なる続篇の人物ではないと証言",
       "refs": [
         "p2-end"
+      ]
+    },
+    {
+      "from": "narrator",
+      "to": "cide",
+      "label": "写本を発見し翻訳を依頼",
+      "refs": [
+        "p1-narrator"
+      ]
+    },
+    {
+      "from": "quixote",
+      "to": "gines",
+      "label": "自由の回復と返礼の要求",
+      "refs": [
+        "p1-prisoners"
+      ]
+    },
+    {
+      "from": "marcela",
+      "to": "gines",
+      "label": "他者の期待への拒絶（読解上の比較）",
+      "refs": [
+        "p1-marcela",
+        "p1-prisoners"
       ]
     }
   ],
@@ -455,6 +580,93 @@
       "body": "死の床で主人公は騎士の名前を捨てアロンソ・キハーノを名乗り、騎士道物語を否定する。だがサンチョは、牧人になって再び野へ出るという計画を持ち出して生き続けるよう促す。主人公の誤りを認める結末と、共に過ごした時間を失う悲しみが重なる。遺言には従者への報いが含まれ、語り手は主人公の人柄が好まれていたと述べる。単純な幻想の敗北という一語だけではこの両面を説明できない。",
       "refs": [
         "p2-end"
+      ]
+    },
+    {
+      "id": "prologue",
+      "heading": "序文：学識の体裁と文学の権威",
+      "stance": "前篇序文に基づく読解",
+      "body": "序文の友人は、名高い人物からの賛辞がなければ自分で作り、ラテン語の句や注釈を添えれば博識に見えると助言する。読者の評価を左右するのは、内容だけでなく誰の言葉として示されるかという体裁でもある。後に現れる写本・翻訳の仕掛けを考える入口になる。ただし、序文の風刺を歴史上のセルバンテスの出版行動そのものと同一視しない。",
+      "refs": [
+        "p1-prologue",
+        "p1-narrator"
+      ]
+    },
+    {
+      "id": "manuscript",
+      "heading": "中断された物語は誰の記録なのか",
+      "stance": "前篇第9章の語りの構造",
+      "body": "途中で止まった冒険を読み続けたい語り手は、トレドでアラビア文字の文書を買い、モリスコに翻訳を依頼する。物語は作者から読者へ直接届くのでなく、記録者・発見者・翻訳者の関係を介して届くという体裁を取る。語り手は歴史の公平さを求めながら、記録者の出自に偏見を示す。これは語り手の発言であり、作者自身の歴史観や民族についての事実ではない。後篇の既刊本や贋作の問題へつながる。",
+      "refs": [
+        "p1-narrator",
+        "p2-book",
+        "p2-fake"
+      ]
+    },
+    {
+      "id": "island-contract",
+      "heading": "島の約束はなぜ従者を冒険に結びつけるのか",
+      "stance": "前篇第10章と後篇の対照",
+      "body": "サンチョは勝利した主人に島の統治を求めるが、主人公は今回の冒険ではそのような報酬は得られないと説明する。またサンチョは現実の司法機関による追及を恐れるのに対し、主人公は騎士の物語にそのような例はないと応じる。従者は現実的でありながら、主人の語る将来の地位にも期待する。この二面性が後篇の統治と退任を読む前提になる。",
+      "refs": [
+        "p1-narrator",
+        "p2-government"
+      ]
+    },
+    {
+      "id": "golden-age",
+      "heading": "黄金時代を語る騎士と、同席を望まない従者",
+      "stance": "前篇第11章の演説と行動",
+      "body": "主人公は所有の区別がなく平和な黄金時代を賛美する。その直前、サンチョは名誉よりも実際の利益を求め、一緒に座ることを断ろうとするが、主人公は座らせる。平等や平和を称える言葉と、相手の望みを必ずしも聞かない行動が同じ場面に現れる。演説を作者による経済制度の提案と読むのではなく、理想と実践の緊張を読む。",
+      "refs": [
+        "p1-golden"
+      ]
+    },
+    {
+      "id": "marcela",
+      "heading": "マルセーラ：愛されることは愛し返す義務なのか",
+      "stance": "前篇第14章の人物の論証",
+      "body": "マルセーラはグリソストモの死について責められる。彼女は相手の愛情が自分の意思を拘束する根拠にはならず、自分は期待を抱かせる約束もしていないと反論する。生まれ持った美しさ、相手が抱く欲望、自分が選ぶ生活を区別する論証である。当時の貞節についての語彙で語られている点も残し、現代の自由論とそのまま同じものだとは断定しない。",
+      "refs": [
+        "p1-marcela"
+      ]
+    },
+    {
+      "id": "sheep",
+      "heading": "羊の群れ：物語の具体性は証拠になるのか",
+      "stance": "前篇第18章の認識と反証",
+      "body": "砂ぼこりでよく見えない時点では、サンチョも軍勢という説明を一時受け入れる。主人公は架空の騎士の名や出身地まで詳しく説明するが、群れに近づいて羊の声を聞いた従者は訂正する。具体的な物語が豊かに語られることと、その内容が観察によって支持されることは別である。ここでも主人公だけでなく、サンチョが一時的に信じた点を見落とさない。",
+      "refs": [
+        "p1-sheep"
+      ]
+    },
+    {
+      "id": "fulling",
+      "heading": "縮絨機の音：同じ現実に笑えるのになぜ対立するのか",
+      "stance": "前篇第20章の認識と主従関係",
+      "body": "夜の不気味な音の正体が布を加工する機械だと分かる。二人は一度は一緒に笑うが、サンチョが主人の大仰な言葉を繰り返してからかうと、主人公は怒り、暴力で応じる。風車の冒険とは異なり、ここでは同じ事実を認めることができている。それでも自己像を傷つける笑いを対等に受け入れることは難しい。認識の訂正だけでは主従の権力差は消えない。",
+      "refs": [
+        "p1-machines",
+        "p1-early"
+      ]
+    },
+    {
+      "id": "helmet",
+      "heading": "兜と洗面器：物の価値はどう決まるのか",
+      "stance": "前篇第21章の価値判断",
+      "body": "サンチョは床屋の洗面器として価値を認めるが、主人公は失われた部分が溶かされた高価な兜として理解する。形が似ていないという反証も、物の由来についての仮説で説明される。ただし主人公は当面の防具としての実用性も考える。完全な幻想と完全な現実主義の対立ではなく、物の用途・由来・価格・自己像の関係を読める。",
+      "refs": [
+        "p1-machines"
+      ]
+    },
+    {
+      "id": "galley",
+      "heading": "囚人を自由にした者は何を要求できるのか",
+      "stance": "前篇第22章の司法・自由・返礼",
+      "body": "主人公は意に反して連行される人々の自由を守ろうとする。サンチョと護送官は司法上の刑罰だと反論する。解放の後、主人公は恩への返礼として囚人たちにドゥルシネーアのもとへ行くよう求めるが、彼らは追跡を恐れ、別の返礼を提案する。主人公はそれを受け入れない。自由を回復させる行為と、自分の物語に従わせる行為の緊張が現れる。刑罰の正当性や個々の有罪を、この小説だけから確定するわけではない。",
+      "refs": [
+        "p1-prisoners",
+        "p1-marcela"
       ]
     }
   ],
@@ -530,6 +742,29 @@
       "refs": [
         "p2-end"
       ]
+    },
+    {
+      "q": "シデ・ハメーテと語り手の役割はなぜ区別すべきか。",
+      "a": "一方は物語内の記録者、もう一方は写本を発見して翻訳を依頼する媒介者であり、語り手の偏見や評価も記録そのものとは別だから。",
+      "refs": [
+        "p1-narrator"
+      ]
+    },
+    {
+      "q": "マルセーラの自由と囚人の解放から、返礼についてどんな問題が見えるか。",
+      "a": "相手への好意や援助が、自分の希望に相手を従わせる権利を当然に生むわけではない。",
+      "refs": [
+        "p1-marcela",
+        "p1-prisoners"
+      ]
+    },
+    {
+      "q": "縮絨機と風車で主人公の反応はどう違うか。",
+      "a": "縮絨機の正体は認めて笑うが、従者からの嘲笑には怒る。認識と主従関係は別の問題である。",
+      "refs": [
+        "p1-machines",
+        "p1-early"
+      ]
     }
   ],
   "coverage": [
@@ -591,12 +826,16 @@
   "chapterCoverage": [
     {
       "part": "前篇 序文",
-      "title": "序文",
-      "sectionIds": [],
-      "note": "目次で存在を確認。序文の論証・風刺・出版文脈は今後の直接照合。",
-      "state": "missing",
+      "title": "文学的権威の体裁",
+      "sectionIds": [
+        "prologue"
+      ],
+      "note": "原語本文の重点箇所を直接確認し解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-prologue",
+        "p1-narrator"
       ]
     },
     {
@@ -689,32 +928,44 @@
     },
     {
       "part": "前篇 第9章",
-      "title": "第9章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "写本と翻訳",
+      "sectionIds": [
+        "manuscript"
+      ],
+      "note": "原語本文の重点箇所を直接確認し解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-narrator",
+        "p2-book",
+        "p2-fake"
       ]
     },
     {
       "part": "前篇 第10章",
-      "title": "第10章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "島の約束と現実の司法",
+      "sectionIds": [
+        "island-contract"
+      ],
+      "note": "原語本文の重点箇所を直接確認し解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-narrator",
+        "p2-government"
       ]
     },
     {
       "part": "前篇 第11章",
-      "title": "第11章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "黄金時代と主従の実践",
+      "sectionIds": [
+        "golden-age"
+      ],
+      "note": "原語本文の重点箇所を直接確認し解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-golden"
       ]
     },
     {
@@ -739,12 +990,15 @@
     },
     {
       "part": "前篇 第14章",
-      "title": "第14章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "愛への返礼を拒む自由",
+      "sectionIds": [
+        "marcela"
+      ],
+      "note": "原語本文の重点箇所を直接確認し解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-marcela"
       ]
     },
     {
@@ -779,12 +1033,15 @@
     },
     {
       "part": "前篇 第18章",
-      "title": "第18章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "羊群と物語の具体性",
+      "sectionIds": [
+        "sheep"
+      ],
+      "note": "原語本文の重点箇所を直接確認し解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-sheep"
       ]
     },
     {
@@ -799,32 +1056,43 @@
     },
     {
       "part": "前篇 第20章",
-      "title": "第20章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "縮絨機と笑い",
+      "sectionIds": [
+        "fulling"
+      ],
+      "note": "原語本文の重点箇所を直接確認し解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-machines",
+        "p1-early"
       ]
     },
     {
       "part": "前篇 第21章",
-      "title": "第21章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "兜と洗面器",
+      "sectionIds": [
+        "helmet"
+      ],
+      "note": "原語本文の重点箇所を直接確認し解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-machines"
       ]
     },
     {
       "part": "前篇 第22章",
-      "title": "第22章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "司法と自由、返礼",
+      "sectionIds": [
+        "galley"
+      ],
+      "note": "原語本文の重点箇所を直接確認し解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-prisoners",
+        "p1-marcela"
       ]
     },
     {
@@ -1905,8 +2173,8 @@
     }
   ],
   "gaps": [
-    "全126章中、今回本文の重点箇所を確認した9章以外の117章は本文未精査。前後篇の序文も未確認。全体完成・合格ではない。",
-    "牛島訳本文、批評・歴史資料、独立査読、実画面、SEO競合調査は未完。前篇22–52章、後篇の公爵夫妻・統治・敗北等の中核を今後制作する。"
+    "全126章中、17章の重点箇所を部分確認。前篇序文も一部確認済み。109章と後篇序文は本文未精査。全体完成・合格ではない。",
+    "牛島訳本文、批評・歴史資料、独立査読、実画面、SEO競合調査は未完。前篇第23–52章、後篇の公爵夫妻・統治・敗北等の中核を今後制作する。"
   ],
   "timeline": [
     {
@@ -1984,6 +2252,34 @@
         "p1-early",
         "p2-dulcinea"
       ]
+    },
+    {
+      "id": "freedom",
+      "title": "自由を守ることと他者を従わせること",
+      "context": "前篇14章のマルセーラと22章の囚人の解放。",
+      "sides": [
+        {
+          "label": "マルセーラ",
+          "support": "自分が約束していない相手の期待への返礼を拒む。",
+          "limit": "恋愛をめぐる発言であり、刑罰についての議論ではない。",
+          "refs": [
+            "p1-marcela"
+          ]
+        },
+        {
+          "label": "解放された囚人たち",
+          "support": "救済者の要求より、自分たちが追跡を逃れる必要を優先する。",
+          "limit": "彼らの刑罰の当否やその後の行動の正当性まで保証しない。",
+          "refs": [
+            "p1-prisoners"
+          ]
+        }
+      ],
+      "synthesis": "他者の自由を尊重することと、その相手から望んだ返礼を受け取ることは区別すべきである。",
+      "refs": [
+        "p1-marcela",
+        "p1-prisoners"
+      ]
     }
   ],
   "claimEvidence": [
@@ -2053,6 +2349,93 @@
       "refs": [
         "p2-end"
       ]
+    },
+    {
+      "id": "prologue",
+      "claim": "序文では友人が賛辞の名義を作り、手近な引用や注釈を添える方法を提案する。",
+      "sectionId": "prologue",
+      "locator": "前篇序文51–70行。第9章19–33行と編集上の比較。",
+      "refs": [
+        "p1-prologue",
+        "p1-narrator"
+      ]
+    },
+    {
+      "id": "manuscript",
+      "claim": "語り手は中断した物語の続きとしてアラビア語の写本を発見し、翻訳を依頼する。シデ・ハメーテを記録者としつつ、その信頼性について偏見を示す。",
+      "sectionId": "manuscript",
+      "locator": "前篇9章12–33行。",
+      "refs": [
+        "p1-narrator",
+        "p2-book",
+        "p2-fake"
+      ]
+    },
+    {
+      "id": "island-contract",
+      "claim": "サンチョは島の統治を要求する。主人公は今回の冒険を島を得る種類のものではないと説明し、サンチョの司法への懸念も騎士道の論理で退ける。",
+      "sectionId": "island-contract",
+      "locator": "前篇10章50–62行。",
+      "refs": [
+        "p1-narrator",
+        "p2-government"
+      ]
+    },
+    {
+      "id": "golden-age",
+      "claim": "主人公はサンチョに自分のそばに座るよう強い、その後、私有の区別や争いのない黄金時代について語る。",
+      "sectionId": "golden-age",
+      "locator": "前篇11章109–121行。",
+      "refs": [
+        "p1-golden"
+      ]
+    },
+    {
+      "id": "marcela",
+      "claim": "マルセーラは愛された者に愛し返す義務はなく、自ら約束していない期待について責任を負うべきではないと主張する。",
+      "sectionId": "marcela",
+      "locator": "前篇14章703–716行。",
+      "refs": [
+        "p1-marcela"
+      ]
+    },
+    {
+      "id": "sheep",
+      "claim": "サンチョは軍勢だという説明を一時信じるが、後に羊の鳴き声を聞いて訂正する。主人公は従者の恐怖が感覚を乱すと述べる。",
+      "sectionId": "sheep",
+      "locator": "前篇18章25–66行。",
+      "refs": [
+        "p1-sheep"
+      ]
+    },
+    {
+      "id": "fulling",
+      "claim": "音の正体が縮絨機と分かり、二人は笑うが、サンチョが主人の言葉をまねて嘲笑すると主人公は彼を打つ。",
+      "sectionId": "fulling",
+      "locator": "前篇20章292–300行。",
+      "refs": [
+        "p1-machines",
+        "p1-early"
+      ]
+    },
+    {
+      "id": "helmet",
+      "claim": "主人公は洗面器の形を兜の一部が作り替えられた結果と説明し、防具として使うつもりだと述べる。",
+      "sectionId": "helmet",
+      "locator": "前篇21章344–360行。",
+      "refs": [
+        "p1-machines"
+      ]
+    },
+    {
+      "id": "galley",
+      "claim": "サンチョは囚人の連行を刑罰と説明する。主人公は解放後にドゥルシネーアへの報告を要求し、ヒネスは追跡の危険から拒絶する。",
+      "sectionId": "galley",
+      "locator": "前篇22章437–459、549–571行。マルセーラの反論は14章703–716行。",
+      "refs": [
+        "p1-prisoners",
+        "p1-marcela"
+      ]
     }
   ],
   "relationGroups": [
@@ -2069,6 +2452,26 @@
         "tarfe"
       ],
       "note": "介入、従者、理想、名声、物語内の著者、別の物語との境界。"
+    },
+    {
+      "id": "freedom",
+      "title": "自由と返礼の境界",
+      "center": "gines",
+      "members": [
+        "quixote",
+        "marcela"
+      ],
+      "note": "二人が直接出会うという意味ではなく、他者の期待を拒む論点の比較。"
+    },
+    {
+      "id": "text",
+      "title": "書物を成立させる媒介",
+      "center": "cide",
+      "members": [
+        "quixote",
+        "narrator"
+      ],
+      "note": "物語内の記録者・発見者・主人公。"
     }
   ],
   "seo": {
@@ -2304,6 +2707,78 @@
         "anchor": "concept-cide",
         "keyword": "ドンキホーテ シデ・ハメーテ・ベネンヘーリ",
         "intent": "物語内の著者",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-prologue",
+        "keyword": "ドンキホーテ 序文 権威",
+        "intent": "序文：学識の体裁と文学の権威",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-manuscript",
+        "keyword": "ドンキホーテ シデ ハメーテ 語り手",
+        "intent": "中断された物語は誰の記録なのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-island-contract",
+        "keyword": "ドンキホーテ サンチョ 島 約束",
+        "intent": "島の約束はなぜ従者を冒険に結びつけるのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-golden-age",
+        "keyword": "ドンキホーテ 黄金時代",
+        "intent": "黄金時代を語る騎士と、同席を望まない従者",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-marcela",
+        "keyword": "ドンキホーテ マルセーラ",
+        "intent": "マルセーラ：愛されることは愛し返す義務なのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-sheep",
+        "keyword": "ドンキホーテ 羊 軍勢",
+        "intent": "羊の群れ：物語の具体性は証拠になるのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-fulling",
+        "keyword": "ドンキホーテ 縮絨機",
+        "intent": "縮絨機の音：同じ現実に笑えるのになぜ対立するのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-helmet",
+        "keyword": "ドンキホーテ マンブリーノの兜",
+        "intent": "兜と洗面器：物の価値はどう決まるのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-galley",
+        "keyword": "ドンキホーテ 囚人 解放",
+        "intent": "囚人を自由にした者は何を要求できるのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-marcela",
+        "keyword": "ドンキホーテ マルセーラ",
+        "intent": "他者の期待と自分の選択",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-gines",
+        "keyword": "ドンキホーテ ヒネス・デ・パサモンテ",
+        "intent": "救済者の期待を拒む人物",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-narrator",
+        "keyword": "ドンキホーテ 写本を発見する語り手",
+        "intent": "記録と翻訳を媒介する存在",
         "evidence": "editorial_candidate"
       }
     ],

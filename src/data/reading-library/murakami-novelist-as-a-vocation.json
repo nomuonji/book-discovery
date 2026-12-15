@@ -1,0 +1,1538 @@
+{
+  "slug": "murakami-novelist-as-a-vocation",
+  "title": "職業としての小説家",
+  "author": "村上春樹",
+  "isbn": "9784101001692",
+  "edition": "新潮文庫（2016年9月）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "新潮文庫の全12回を見渡す読書案内。英訳の序文・第1、2、6回にあたる公開部分と、別著に書いた著者の回想を読み分けた。ほかの回では書評や講演主催者の記録に頼った箇所を示す。日本語版の通読に基づく要約ではない。",
+  "question": "毎日書く枚数を決める人が、なぜ結末は決めずに書き始めるのか。",
+  "thesis": "十枚書いたら、もっと書ける日でもやめる。翌朝また机に戻れるようにするためだ。そこで何が起きるかまで決めてしまう必要はない。予定外の出来事に合わせて、すでに書いた何百枚にも戻れる。村上春樹の仕事の単位は、今日書く十枚と、のちに読み返す一冊とで違う。",
+  "thesisRefs": [
+    "routine",
+    "sample",
+    "jp"
+  ],
+  "sources": [
+    {
+      "id": "routine",
+      "title": "Haruki Murakami: How I write my novels",
+      "publisher": "Penguin Books UK",
+      "url": "https://www.penguin.co.uk/discover/articles/murakami-writing-process-novelist-as-a-vocation",
+      "type": "本書からの英訳抜粋",
+      "evidenceClass": "著者本文・英訳",
+      "accessNote": "長編に取りかかる前の仕事の整理から、休止を挟んだ複数の書き直し、妻に初めて渡す時点まで。公開部分の先で妻がどう応じたかは扱わない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "jp",
+      "title": "『職業としての小説家』書誌・目次、中島京子「個人的な見解を正直に述べさせていただければ」",
+      "publisher": "新潮社／『波』2016年10月号",
+      "url": "https://www.shinchosha.co.jp/book/100169/",
+      "type": "日本語版書誌・書評",
+      "evidenceClass": "版元資料と作家による批評",
+      "accessNote": "紙版のISBN、刊行年月、全12回とあとがきの配列を確認。前半の講演口調と後半の人称に関する考察は評者の読みを含む。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "sample",
+      "title": "Novelist as a Vocation｜Contents・Foreword・Are Novelists Broad-Minded?",
+      "publisher": "Vintage／Penguin Books UK",
+      "url": "https://cdn.penguin.co.uk/dam-assets/books/9781529918359/9781529918359-sample.pdf",
+      "type": "英訳版の試し読み",
+      "evidenceClass": "著者本文・英訳と英語版目次",
+      "accessNote": "Philip Gabriel、Ted Goossen 訳。英語版の目次、序文と第1章の一部を確認。日本語版の第12回はこの目次にない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "jingu",
+      "title": "Novelist as a Vocation｜作家になった頃の回想",
+      "publisher": "Penguin Books Australia",
+      "url": "https://www.penguin.com.au/books/novelist-as-a-vocation-9781529918359/extracts/2841-novelist-as-a-vocation",
+      "type": "本書からの英訳抜粋",
+      "evidenceClass": "著者本文・英訳",
+      "accessNote": "神宮球場の光景、ヒルトンの打球と自分にも小説が書けるという思いを確認。試合の公式記録とは区別した。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "kitchen",
+      "title": "The Moment I Became a Novelist｜Wind/Pinball 英語版序文",
+      "publisher": "Literary Hub／村上春樹、Ted Goossen 訳",
+      "url": "https://lithub.com/haruki-murakami-the-moment-i-became-a-novelist/",
+      "type": "別の本に寄せた回想",
+      "evidenceClass": "著者の別稿・英訳",
+      "accessNote": "タイプライターで英語を試した分量、再び原稿用紙に向かう場面、執筆を本職とするまでの経緯を照合。『職業としての小説家』の一部として引用しない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "kawai",
+      "title": "村上春樹さんのエッセイと河合隼雄の思い出",
+      "publisher": "河合隼雄財団",
+      "url": "https://www.kawaihayao.jp/ja/information/publication/927.html",
+      "type": "2015年9月の刊行紹介",
+      "evidenceClass": "講演主催団体の記録",
+      "accessNote": "単行本の最終章と財団の賞の創設記念講演との関係を確認。「物語」の共有については財団側の紹介に拠る。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "craft",
+      "title": "Novelist as a Vocation｜各章をたどる英語版書評",
+      "publisher": "Bookreporter",
+      "url": "https://www.bookreporter.com/reviews/novelist-as-a-vocation",
+      "type": "書評",
+      "evidenceClass": "英訳に対する二次資料",
+      "accessNote": "観察と判断、体力、学校、読者、米国での刊行に携わった人々。章内の言い回しの復元や著者の全小説への一般化には使わない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "review",
+      "title": "Novelist as a Vocation｜M. A. Orthofer による批評",
+      "publisher": "the complete review",
+      "url": "https://www.complete-review.com/reviews/murakamih/novelist_as_vocation.htm",
+      "type": "英訳書評",
+      "evidenceClass": "批評と反論",
+      "accessNote": "文学賞と買い手の区別、翻訳出版の回想でどの点に説明が足りないと評者が考えたかを参照。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "music",
+      "title": "Novelist as Vocation by Haruki Murakami｜Walter Cummins 評",
+      "publisher": "California Review of Books",
+      "url": "https://calirb.com/novelist-as-vocation-by-haruki-murakami/",
+      "type": "英訳書評",
+      "evidenceClass": "音楽の例を伝える二次資料",
+      "accessNote": "第4回の独創性をめぐる音楽の例だけを参照。書評のエッセイ数は出版社の目次と一致しないため、回数と順序は各版の目次によった。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quota",
+      "heading": "まだ書ける日に、十枚でやめる",
+      "stance": "第6回｜著者の作業日誌を読む",
+      "body": "今日は朝から筆が進む。原稿用紙十枚のところで、もう一場面書けそうだ。ここでやめるのが村上春樹の流儀だ。書けない日の最低限としてなら、十枚という数字はわかりやすい。ところがそれは好調な日の上限でもある。二十枚書いた翌日を休みにする働き方でも、二日で二十枚。合計が同じでも、二日目の朝に机に向かうかどうかが違う。長編を書いているあいだ、村上が毎朝そろえるのは、この机にいる自分のほうだ。",
+      "refs": [
+        "routine"
+      ]
+    },
+    {
+      "id": "improv",
+      "heading": "予定表に結末の欄はない",
+      "stance": "第6回｜書いたせいで生じる矛盾",
+      "body": "朝の仕事には時刻も分量もある。けれども村上は、長編の初稿に入るとき、固定した筋書きも結末も持たないと述べている。すると、途中から人物の性格が変わったり、出来事の前後が合わなくなったりする。初稿の最初の百枚を整え尽くしてから先へ進むやり方では、その人物がずっと先で何をするかを知らずに、百枚分の手入れを終えてしまう。書き上げてから冒頭に戻る理由が、ここで一つわかる。",
+      "refs": [
+        "routine"
+      ]
+    },
+    {
+      "id": "surgery",
+      "heading": "一冊から切り離した原稿が、もう一冊になる",
+      "stance": "第6回｜初めの書き直し",
+      "body": "初稿を終えて、たいてい一週間ほど離れる。戻ると最初から最後まで読み、章に相当する長さでも、削ったり足したりする。『ねじまき鳥クロニクル』のために書いた大きな一部分は、全体に収まらず、切り離されて『国境の南、太陽の西』のもとになったという。ここで語られるのは原稿の出どころで、書店に並んだ順番ではない。しかも、取り除いた部分はたいていそれきりだとも本人は書き添える。別の長編が成立するほどの文章でも、その一冊には要らないことがある。",
+      "refs": [
+        "routine"
+      ]
+    },
+    {
+      "id": "breath",
+      "heading": "削り忘れたのか、息をつかせたのか",
+      "stance": "第6回｜二度目と三度目",
+      "body": "二度目は風景描写や会話の調子を細かく直す。三度目に気を配るのは、どこに力を込め、どこを緩めるか。たとえば手に汗を握る場面のあと、一人で台所を片づける三行があるとする。事件の進展だけを採点すれば三行は要らない。では、その三行を飛ばして次の事件を読んだとき、前の場面の怖さは残るだろうか。台所はこのガイドの仮例。抜き出した一段落の出来と、一冊の中で果たす仕事は違いうる、という村上の反論を試すためのものだ。",
+      "refs": [
+        "routine"
+      ]
+    },
+    {
+      "id": "drawer",
+      "heading": "引き出しに入れたのは原稿だけか",
+      "stance": "第6回と第10回｜読む順番",
+      "body": "三度ほど手を入れても、すぐに人には渡さない。できれば二週間から一か月ほど寝かせる。旅行をしたり翻訳に取り組んだりしてから戻ると、前は感じなかった弱さが見える。変わったのは、紙の上の文字より、それを見る人のほうだ。もう一度手を入れ、ようやく妻が最初の読者になる。第10回を紹介する書評では、村上はまず自分を楽しませるために書くという。何を面白いとするかを自分で決めることと、自分一人で出来を判定することは、別の話だ。",
+      "refs": [
+        "routine",
+        "craft"
+      ]
+    },
+    {
+      "id": "ring",
+      "heading": "誰でも上がれるプロレスのリング",
+      "stance": "第1回と第3回｜始まりと職業",
+      "body": "小説家は人に寛大か。英訳の冒頭で村上が持ち出すのは、誰でも上がれるプロレスのリングだ。読み書きができ、話を語れる人が、小説を書いてみるための特別な免許はない。難所はそこに残ることだ。第3回の書評によると、村上は自分の出発を助けた文学賞の役割を認めながら、その後も本を買ってくれる読者のほうに話を移す。受賞はある年の一度の決定。次の本を買うかどうかは、刊行のたびに決め直される。",
+      "refs": [
+        "sample",
+        "review",
+        "jp"
+      ]
+    },
+    {
+      "id": "double",
+      "heading": "二塁打では一行も書けない",
+      "stance": "第2回｜神宮球場の回想",
+      "body": "神宮球場。一回裏、ヤクルトの先頭打者デイブ・ヒルトンが左へ二塁打を放つ。バットの音が響き、周囲でまばらな拍手が起きる。そのとき急に、自分にも小説が書けると感じた。英訳抜粋で村上自身が思い出すのは、そう思った根拠のなさだ。ここで伝記を止めると天啓の話になる。別の序文まで進むと、その確信を持った人が、いざ書いた自分の原稿を読み、退屈してしまう。打球の音は文体までは授けてくれなかった。",
+      "refs": [
+        "jingu",
+        "kitchen"
+      ]
+    },
+    {
+      "id": "typewriter",
+      "heading": "英語で書いたのは、どこまでか",
+      "stance": "第2回を別の序文と照合｜文体の発見",
+      "body": "英語版『風の歌を聴け』『1973年のピンボール』の序文には、オリベッティのタイプライターが登場する。日本語で書いた試みがしっくりこず、手持ちの英語で冒頭を打ち直す。少ない語彙と構文でどうにか言おうとすると、文は短くなり、つなぎ方に独特の拍子が生まれた。本人が日本語に戻したと述べる分量は一章ほど。処女作を一冊まるごと英語で書いた、という話に広げると、その短い実験で日本語の書き方が変わったという肝心な点を逃す。",
+      "refs": [
+        "kitchen",
+        "jp"
+      ]
+    },
+    {
+      "id": "monk",
+      "heading": "「こんな音、聴いたことがない」から始める",
+      "stance": "第4回｜書評が伝える独創性の例",
+      "body": "独創性を語るのに、すでに独創的だと認められた作家を並べる代わりに、ある音楽を初めて聴いた自分に戻る。ウォルター・カミンズの書評が拾うのは、ビーチ・ボーイズ、ビートルズ、セロニアス・モンクだ。タイプライターの話では、自分の言葉をどう作ったかが問題だった。こちらは、それを初めて受け取る耳の話になる。自分では画期的だと思って書けた、という報告だけで独創性の話を終えられるだろうか。",
+      "refs": [
+        "music",
+        "kitchen",
+        "jp"
+      ]
+    },
+    {
+      "id": "observe",
+      "heading": "「親切な人」と書いたところで消えるもの",
+      "stance": "第5回と第8回｜書評をもとにした実験",
+      "body": "エレベーターの「開」を押して人を待っていた男が、着いた階では真っ先に降りた。これは本の逸話ではなく、ここで作った一行だ。男を親切、せっかちと先に分類すると、どちらかの動きが余る。第5回を紹介する書評によれば、村上はよく見て、判断は急がず、あとで記憶から取り出すという。同じ評者は、第8回に村上自身の学校教育への強い不満を読む。自分なら、この男について正解を一つ選ぶ問題と、次の一行を書く課題のどちらを出すだろう。",
+      "refs": [
+        "craft",
+        "jp"
+      ]
+    },
+    {
+      "id": "body",
+      "heading": "仕事を断るのに、翻訳は続ける",
+      "stance": "第6回と第7回｜時間と体力",
+      "body": "長編にかかる前に、村上は連載を休んだり、新しい仕事を断ったりする。ただし、締切のない自分のペースでの翻訳は、長編の合間にもする。本人の感覚では、違う頭の使い方が休息になる。第7回の書評が伝えるのは、何時間も机に向かう日々を支える体力と、本人が続けてきたランニングだ。翻訳を仕事、走ることを余暇と二分すると、どちらが次の日の執筆を支えているか、かえって見えにくくなる。",
+      "refs": [
+        "routine",
+        "craft"
+      ]
+    },
+    {
+      "id": "pronoun",
+      "heading": "二十年かけて「僕」の外へ",
+      "stance": "第9回｜中島京子の読み",
+      "body": "はじめから三人称を使う小説家はいくらでもいる。それなら、村上がそこへたどり着くまでに約二十年かけたと聞いて、遅いと言えばよいのか。中島京子の答えは違う。初期の「僕」によって初めて成立する作品があり、やがて「僕」の語れることだけでは足りなくなったのだ。さっきのエレベーターで、僕は先に降りた、と書けば、扉が閉まったあとの籠の中は見えない。そこに残された人の表情を書きたくなったところで、人称を選んだ代金がわかる。",
+      "refs": [
+        "jp",
+        "craft"
+      ]
+    },
+    {
+      "id": "abroad",
+      "heading": "海を渡るのは、原稿ひとりではない",
+      "stance": "第11回｜二つの英語書評の温度差",
+      "body": "日本の読者にレイモンド・カーヴァーを訳して届けた村上が、アメリカではカーヴァーと同じエージェントのアマンダ・アーバンらと仕事をする。英語版の書評が拾った、行きと帰りのある面白い縁だ。一方、オーソファーは、翻訳出版で作品がどう削られたり、別の訳を経由したりするかについて、もっと聞きたかったと評する。届くまでの人間関係がわかっても、向こうで読まれたページが手元の一冊と同じかは、別に調べる必要がある。",
+      "refs": [
+        "craft",
+        "review"
+      ]
+    },
+    {
+      "id": "hall",
+      "heading": "小さな会場に、いないはずの三、四十人",
+      "stance": "英語版序文と日本語版書評｜この本自身の文体",
+      "body": "この本の書き出しにも、タイプライターに似た工夫がある。英語版序文によると、ふつうのエッセイのつもりで書くと、声の調子が気になった。そこで小さな会場に三、四十人の聴き手を思い浮かべて書き直した。中島京子は、聴衆のいない部屋で丁寧な講演口調を打ち込む村上の姿を想像している。語尾を「です」に直せば済むのなら、客席の広さまで考えることはない。何人に、どれくらいの距離で話すかを変えたら、文章の声が変わった。",
+      "refs": [
+        "sample",
+        "jp"
+      ]
+    },
+    {
+      "id": "kawai",
+      "heading": "日本語版の最後には、本当に聴衆がいた",
+      "stance": "第12回｜二冊の目次を並べる",
+      "body": "英訳の目次は海外へ出ていく第11章で終わり、注に移る。新潮文庫はそのあとに、河合隼雄をしのぶ第12回を置く。河合隼雄財団によれば、もとは財団の二つの賞の創設を記念して村上が語った講演だ。財団は、二人が「物語」を身体で感じられるものとして共有していたことに触れる。空の客席を想像して書いた文章と、人を前に話した記憶とが、同じ一冊に入っている。日本語版を閉じるときには、最初の丁寧な声にも、もう一度耳を傾けたくなる。",
+      "refs": [
+        "jp",
+        "sample",
+        "kawai"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "days",
+      "title": "十枚と、一冊",
+      "summary": "十枚で切り上げる朝から、何度も初めに戻り、初めて人に見せる日まで。",
+      "sectionIds": [
+        "quota",
+        "improv",
+        "surgery",
+        "breath",
+        "drawer"
+      ],
+      "refs": [
+        "routine",
+        "craft"
+      ]
+    },
+    {
+      "id": "voice",
+      "title": "球場の音から自分の声へ",
+      "summary": "きっかけ、文体の発見、それを初めて聴く人。三つは同時にはやってこない。",
+      "sectionIds": [
+        "ring",
+        "double",
+        "typewriter",
+        "monk"
+      ],
+      "refs": [
+        "sample",
+        "kitchen",
+        "jingu",
+        "music",
+        "review"
+      ]
+    },
+    {
+      "id": "view",
+      "title": "何を覚え、誰に語らせるか",
+      "summary": "日常の観察が人物になるまでに、体力と語り手の視界が立ちはだかる。",
+      "sectionIds": [
+        "observe",
+        "body",
+        "pronoun"
+      ],
+      "refs": [
+        "jp",
+        "routine",
+        "craft"
+      ]
+    },
+    {
+      "id": "people",
+      "title": "本が渡る先の人々",
+      "summary": "外国の編集者、想像の聴衆、河合隼雄をしのぶ講演に集まった人。",
+      "sectionIds": [
+        "abroad",
+        "hall",
+        "kawai"
+      ],
+      "refs": [
+        "jp",
+        "sample",
+        "kawai",
+        "craft",
+        "review"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "pace",
+      "name": "一日十枚",
+      "label": "好調な日の上限",
+      "explanation": "長編の初稿で、日々の仕事量に目安を置く。速さの記録を狙うのではなく、翌朝の仕事を残す。",
+      "example": "今日の十一枚目をやめて、明日も同じ時間に机に向かう。",
+      "sectionIds": [
+        "quota",
+        "body"
+      ],
+      "refs": [
+        "routine"
+      ]
+    },
+    {
+      "id": "free",
+      "name": "即興",
+      "label": "結末を先に縛らない",
+      "explanation": "書き進めるうちに、人物の性格も出来事の順も動きうる。",
+      "example": "初めの人物像と後半の行動がつながらなくなる。",
+      "sectionIds": [
+        "improv",
+        "surgery"
+      ],
+      "refs": [
+        "routine"
+      ]
+    },
+    {
+      "id": "edit",
+      "name": "書き直し",
+      "label": "直す対象を変える",
+      "explanation": "全体の構成、個々の描写、読者の緊張の度合いへ、同じ原稿に向ける注意を移す。",
+      "example": "一冊分の着想になる文章を切ったり、逆にわざと息継ぎを残したりする。",
+      "sectionIds": [
+        "surgery",
+        "breath",
+        "drawer"
+      ],
+      "refs": [
+        "routine"
+      ]
+    },
+    {
+      "id": "distance",
+      "name": "時間を置く",
+      "label": "自分が別の読み手になる",
+      "explanation": "原稿を離れるうちに、自分が書いたときの熱から距離ができる。",
+      "example": "しばらくしまっておいた原稿に、以前は気づけなかった弱さが浮かぶ。",
+      "sectionIds": [
+        "drawer"
+      ],
+      "refs": [
+        "routine"
+      ]
+    },
+    {
+      "id": "sound",
+      "name": "文体",
+      "label": "何をどう鳴らすか",
+      "explanation": "使える言葉の数や、語りかける相手を変えると、自分の文の調子も変わる。",
+      "example": "オリベッティで英語を打つ、小さな講演会場を思い浮かべる。",
+      "sectionIds": [
+        "typewriter",
+        "hall",
+        "monk"
+      ],
+      "refs": [
+        "kitchen",
+        "sample",
+        "jp",
+        "music"
+      ]
+    },
+    {
+      "id": "eye",
+      "name": "人称",
+      "label": "語り手に見える範囲",
+      "explanation": "「僕」が立ち会えることは何か。誰を語り手にするかが、書ける場面の幅を変える。",
+      "example": "エレベーターを降りた「僕」が、扉の向こうで起きたことをどう知るか。",
+      "sectionIds": [
+        "observe",
+        "pronoun"
+      ],
+      "refs": [
+        "jp",
+        "craft"
+      ]
+    },
+    {
+      "id": "reader",
+      "name": "読者",
+      "label": "楽しむ人、試しに読む人、買う人",
+      "explanation": "原稿を最初に読む妻、書く自分、刊行のたびに本を選ぶ読者では、作品に接する時点が違う。",
+      "example": "自分が面白いと思って書いた原稿を、何度も直してから妻に渡す。",
+      "sectionIds": [
+        "drawer",
+        "ring",
+        "abroad"
+      ],
+      "refs": [
+        "routine",
+        "craft",
+        "review"
+      ]
+    },
+    {
+      "id": "audience",
+      "name": "聴衆",
+      "label": "想像の客席と現実の講演",
+      "explanation": "講演らしく書いたものと、実際の講演をもとにした文章は、成り立ちが違う。",
+      "example": "英語版序文で想像した三、四十人と、日本語版第12回の記念講演。",
+      "sectionIds": [
+        "hall",
+        "kawai"
+      ],
+      "refs": [
+        "sample",
+        "kawai",
+        "jp"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "pace",
+      "to": "free",
+      "label": "時間割は決め、物語は開けておく",
+      "refs": [
+        "routine"
+      ]
+    },
+    {
+      "from": "free",
+      "to": "edit",
+      "label": "即興で生じた矛盾を取りに戻る",
+      "refs": [
+        "routine"
+      ]
+    },
+    {
+      "from": "edit",
+      "to": "distance",
+      "label": "いったん離れて読みを変える",
+      "refs": [
+        "routine"
+      ]
+    },
+    {
+      "from": "edit",
+      "to": "reader",
+      "label": "一冊の中に息継ぎをつくる",
+      "refs": [
+        "routine"
+      ]
+    },
+    {
+      "from": "sound",
+      "to": "eye",
+      "label": "語り手を替えると届く場所が変わる",
+      "refs": [
+        "jp"
+      ]
+    },
+    {
+      "from": "sound",
+      "to": "audience",
+      "label": "聴き手を思い描いて調子を替える",
+      "refs": [
+        "sample",
+        "jp"
+      ]
+    },
+    {
+      "from": "sound",
+      "to": "reader",
+      "label": "文章の新しさは受け取る側にも起きる",
+      "refs": [
+        "music",
+        "jp"
+      ]
+    },
+    {
+      "from": "distance",
+      "to": "reader",
+      "label": "自分で読み直したのち人に手渡す",
+      "refs": [
+        "routine"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "revision",
+      "title": "同じ原稿への三つの目",
+      "center": "edit",
+      "members": [
+        "free",
+        "distance",
+        "reader"
+      ],
+      "note": "書きながら発見したもの、離れて見えたもの、読者に残す間を分ける。"
+    },
+    {
+      "id": "sound-map",
+      "title": "声を作る三つの条件",
+      "center": "sound",
+      "members": [
+        "eye",
+        "audience",
+        "reader"
+      ],
+      "note": "誰が語り、誰に話し、どんな耳で聞かれるか。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "steady",
+      "title": "一日の分量が同じなら、作品も型にはまるのか",
+      "steps": [
+        {
+          "label": "一定にするもの",
+          "text": "長編を続ける日々の分量。調子がよくても十枚が目安。",
+          "refs": [
+            "routine"
+          ]
+        },
+        {
+          "label": "未定にするもの",
+          "text": "初稿の途中で人物や結末がどう動くか。",
+          "refs": [
+            "routine"
+          ]
+        },
+        {
+          "label": "あとで引き受けるもの",
+          "text": "全体の食い違いは、最後まで書いてから冒頭に戻って直す。",
+          "refs": [
+            "routine"
+          ]
+        }
+      ],
+      "limit": "村上が長編で採る手順であり、筋を先に決める作家には自由がないという比較実験ではない。",
+      "refs": [
+        "routine",
+        "sample"
+      ]
+    },
+    {
+      "id": "auditory",
+      "title": "声を変えるのに語尾だけで足りるか",
+      "steps": [
+        {
+          "label": "語彙の制約",
+          "text": "英語で使える文の短さが、言葉をつなぐ工夫を生む。",
+          "refs": [
+            "kitchen"
+          ]
+        },
+        {
+          "label": "視界の制約",
+          "text": "「僕」の見える範囲が作品を成立させる一方、その範囲を超える必要も生じる。",
+          "refs": [
+            "jp"
+          ]
+        },
+        {
+          "label": "距離の制約",
+          "text": "話す相手の人数や場所を想像すると、エッセイの調子が変わった。",
+          "refs": [
+            "sample",
+            "jp"
+          ]
+        }
+      ],
+      "limit": "三つの例を結びつけたのはこのガイド。著者自身が三段階の作文法として提示したわけではない。",
+      "refs": [
+        "kitchen",
+        "jp",
+        "sample"
+      ]
+    },
+    {
+      "id": "witness",
+      "title": "なぜ日英二つの目次を比べるのか",
+      "steps": [
+        {
+          "label": "英訳の前書き",
+          "text": "小会場の聴き手を想像して、文章を書き直したと述べる。",
+          "refs": [
+            "sample"
+          ]
+        },
+        {
+          "label": "目次の差",
+          "text": "英語版は第11章の次が注。日本語版には河合隼雄をしのぶ回がある。",
+          "refs": [
+            "sample",
+            "jp"
+          ]
+        },
+        {
+          "label": "主催者の記録",
+          "text": "最後の第12回は、創設記念の席で話されたものと財団が伝えている。",
+          "refs": [
+            "kawai"
+          ]
+        }
+      ],
+      "limit": "目次から違いは確かめられるが、収録を決めた事情や、講演時の全発言がそのまま載ったかはわからない。",
+      "refs": [
+        "sample",
+        "jp",
+        "kawai"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "writers",
+      "title": "先生にもらった執筆法と読めるか",
+      "context": "毎日十枚というわかりやすい数字を、どこまで持ち帰るか。",
+      "sides": [
+        {
+          "label": "手順として読む",
+          "support": "上限と下限をそろえ、初稿と改稿を分ける。明日から試す内容がはっきりする。",
+          "limit": "誰もが連載を中断できるわけではない。",
+          "refs": [
+            "routine"
+          ]
+        },
+        {
+          "label": "一人の履歴として読む",
+          "support": "古いタイプライターや外国語の不自由さが、たまたまこの人の助けになった。",
+          "limit": "本人にしかできないと片づけると、書いたものと目指す声との違いに気づく工夫まで見落とす。",
+          "refs": [
+            "kitchen",
+            "jp"
+          ]
+        }
+      ],
+      "synthesis": "自分に借りられるのは、十枚という答えそのものより、好調の日にも同じ条件で働けるかという問いだ。",
+      "sectionIds": [
+        "quota",
+        "typewriter",
+        "body"
+      ],
+      "refs": [
+        "routine",
+        "kitchen",
+        "jp"
+      ]
+    },
+    {
+      "id": "first",
+      "title": "誰のために、いつ書くのか",
+      "context": "第10回の自己満足と、第6回で原稿を人に見せることは食い違うか。",
+      "sides": [
+        {
+          "label": "書き手として",
+          "support": "最初の基準は自分が面白いかどうかだと書評は伝える。",
+          "limit": "自分には伝わる箇所が初めて読む人にも伝わるとは限らない。",
+          "refs": [
+            "craft"
+          ]
+        },
+        {
+          "label": "本を渡す人として",
+          "support": "妻に原稿を渡す前に、長い休止と改稿を挟む。さらに刊行後には本を買う読者がいる。",
+          "limit": "妻の反応も売上も、最初から書く内容を決めていたことにはならない。",
+          "refs": [
+            "routine",
+            "review"
+          ]
+        }
+      ],
+      "synthesis": "書き始める動機と、原稿を検討する相手と、仕事を続けられる条件を分けて読む。",
+      "sectionIds": [
+        "drawer",
+        "ring",
+        "abroad"
+      ],
+      "refs": [
+        "craft",
+        "routine",
+        "review"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "cap",
+      "level": "foundation",
+      "q": "十枚より先も書けそうな日にはどうする？",
+      "a": "その日も十枚ほどで切り上げる。好調の日にも続けられるペースを守るためだ。",
+      "sectionIds": [
+        "quota"
+      ],
+      "refs": [
+        "routine"
+      ]
+    },
+    {
+      "id": "sound",
+      "level": "foundation",
+      "q": "神宮球場で得たものと、机で見つけたものは何か。",
+      "a": "球場では自分にも書けそうだという確信。机では、短い英語をつないで日本語に戻す過程で自分の文の拍子を見つけた。",
+      "sectionIds": [
+        "double",
+        "typewriter"
+      ],
+      "refs": [
+        "jingu",
+        "kitchen"
+      ]
+    },
+    {
+      "id": "chapter",
+      "level": "foundation",
+      "q": "デビュー作は全篇英語で書かれた、と言ってよいか。",
+      "a": "別稿で本人が英語から日本語に戻したと説明するのは一章ほど。全篇を英語で仕上げたことの根拠にはならない。",
+      "sectionIds": [
+        "typewriter"
+      ],
+      "refs": [
+        "kitchen"
+      ]
+    },
+    {
+      "id": "clock",
+      "level": "compare",
+      "q": "毎日二十枚と零枚を交互に書くことと、毎日十枚書くことの違いは？",
+      "a": "二日の枚数は同じでも、机に向かう日が変わる。村上が一定にしているのは一日の仕事のリズムだ。",
+      "sectionIds": [
+        "quota",
+        "body"
+      ],
+      "refs": [
+        "routine"
+      ]
+    },
+    {
+      "id": "loose",
+      "level": "compare",
+      "q": "三度目の見直しで、なぜ緊張を緩めるところをつくるのか。",
+      "a": "一冊を通して読者に息継ぎがなければ、緊迫した場面も効きにくい。一段落だけを見て無駄と決められない。",
+      "sectionIds": [
+        "breath",
+        "surgery"
+      ],
+      "refs": [
+        "routine"
+      ]
+    },
+    {
+      "id": "lift",
+      "level": "compare",
+      "q": "「男は親切だった」と最初に決めてしまうと、エレベーターの例の何が余る？",
+      "a": "皆を待った人が目的階では一番に降りたこと。二つの動きを両方残せば、急いだ理由を次の行で探せる。ガイドの作例。",
+      "sectionIds": [
+        "observe",
+        "pronoun"
+      ],
+      "refs": [
+        "craft",
+        "jp"
+      ]
+    },
+    {
+      "id": "colleague",
+      "level": "synthesis",
+      "q": "書き終わった原稿を人に見せるまでに、著者はどうやって自分を読者に近づける？",
+      "a": "何度か書き直してから数週間離れる。書いたときの勢いを忘れて読み、弱点を直す。それから、今度は本当に別の人である妻に渡す。",
+      "sectionIds": [
+        "improv",
+        "drawer"
+      ],
+      "refs": [
+        "routine"
+      ]
+    },
+    {
+      "id": "prize",
+      "level": "synthesis",
+      "q": "一度受賞しても、なぜリングに残れるとは言えないか。",
+      "a": "デビューを助けた賞と、次の本を買う読者とは別だ。原稿を仕上げる生活と、その都度読まれることの両方が必要になる。",
+      "sectionIds": [
+        "ring",
+        "quota",
+        "drawer"
+      ],
+      "refs": [
+        "sample",
+        "review",
+        "routine"
+      ]
+    },
+    {
+      "id": "editions",
+      "level": "synthesis",
+      "q": "全12回が架空の聴衆に向かって書かれた、と英語版の序文から言えるか。",
+      "a": "言えない。英語版の目次は11章。日本語版第12回のもとになった記念講演は主催財団が記録している。",
+      "sectionIds": [
+        "hall",
+        "kawai"
+      ],
+      "refs": [
+        "sample",
+        "jp",
+        "kawai"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "出発",
+      "question": "球場と机では別の何が起きたのか。",
+      "state": "本書の英訳抜粋とデビュー作英語版の別序文を対照",
+      "refs": [
+        "jingu",
+        "kitchen"
+      ]
+    },
+    {
+      "label": "長編制作",
+      "question": "毎日を決めても筋書きを決めないのはなぜか。",
+      "state": "著者の公開抜粋。最初の読者に渡すまで",
+      "refs": [
+        "routine"
+      ]
+    },
+    {
+      "label": "人物と読者",
+      "question": "「僕」の視界を出ることと読者の関係は。",
+      "state": "作家による日本語書評と英語版の複数の書評を参照",
+      "refs": [
+        "jp",
+        "craft",
+        "review"
+      ]
+    },
+    {
+      "label": "日本語版の終章",
+      "question": "想像した講演と実際の講演はどう異なるか。",
+      "state": "英語版と新潮文庫の目次、序文、記念講演の主催者記録を比較",
+      "refs": [
+        "sample",
+        "jp",
+        "kawai"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1回",
+      "title": "小説家のリング",
+      "sectionIds": [
+        "ring"
+      ],
+      "note": "英訳冒頭で、上がりやすさと残りにくさを分ける比喩を確認。",
+      "state": "partial",
+      "refs": [
+        "jp",
+        "sample"
+      ]
+    },
+    {
+      "part": "第2回",
+      "title": "神宮から書き始めるまで",
+      "sectionIds": [
+        "double",
+        "typewriter"
+      ],
+      "note": "球場は本書の英訳、英語を試した分量は別著序文で照合した。",
+      "state": "partial",
+      "refs": [
+        "jp",
+        "jingu",
+        "kitchen"
+      ]
+    },
+    {
+      "part": "第3回",
+      "title": "文学賞と次の一冊",
+      "sectionIds": [
+        "ring",
+        "drawer"
+      ],
+      "note": "賞が開いた入口と、その先で読者が本を選ぶことを、英語版の書評から読む。",
+      "state": "partial",
+      "refs": [
+        "jp",
+        "review"
+      ]
+    },
+    {
+      "part": "第4回",
+      "title": "初めて耳に届いた音楽",
+      "sectionIds": [
+        "monk"
+      ],
+      "note": "書評が挙げた音楽の例に限って紹介。独創性の条件の網羅ではない。",
+      "state": "partial",
+      "refs": [
+        "jp",
+        "music"
+      ]
+    },
+    {
+      "part": "第5回",
+      "title": "書くものを見つける",
+      "sectionIds": [
+        "observe"
+      ],
+      "note": "判断を保留し観察するという書評の指摘を、ガイド独自の一行で試した。",
+      "state": "partial",
+      "refs": [
+        "jp",
+        "craft"
+      ]
+    },
+    {
+      "part": "第6回",
+      "title": "長編に時間を使う",
+      "sectionIds": [
+        "quota",
+        "improv",
+        "surgery",
+        "breath",
+        "drawer",
+        "body"
+      ],
+      "note": "英訳抜粋で時間の確保、執筆量、改稿、妻に渡すまでを確認。",
+      "state": "partial",
+      "refs": [
+        "jp",
+        "routine"
+      ]
+    },
+    {
+      "part": "第7回",
+      "title": "体力と仕事の持続",
+      "sectionIds": [
+        "body"
+      ],
+      "note": "ランニングを扱う英語版書評を、長編執筆中に翻訳をする著者の話と対照。",
+      "state": "partial",
+      "refs": [
+        "jp",
+        "craft",
+        "routine"
+      ]
+    },
+    {
+      "part": "第8回",
+      "title": "学校という場所",
+      "sectionIds": [
+        "observe"
+      ],
+      "note": "自分が受けた教育への不満を英語版の書評で確認。授業をめぐる具体的な論述は未照合。",
+      "state": "partial",
+      "refs": [
+        "jp",
+        "craft"
+      ]
+    },
+    {
+      "part": "第9回",
+      "title": "登場人物と語り手",
+      "sectionIds": [
+        "pronoun"
+      ],
+      "note": "「僕」から三人称へという変化を中島京子がどう評価したかをたどる。",
+      "state": "partial",
+      "refs": [
+        "jp",
+        "craft"
+      ]
+    },
+    {
+      "part": "第10回",
+      "title": "書くときの相手",
+      "sectionIds": [
+        "drawer"
+      ],
+      "note": "自分の満足を重んじるという書評と、妻に原稿を手渡す第6回をつなぐ。",
+      "state": "partial",
+      "refs": [
+        "jp",
+        "craft",
+        "routine"
+      ]
+    },
+    {
+      "part": "第11回",
+      "title": "海外の編集者と翻訳",
+      "sectionIds": [
+        "abroad"
+      ],
+      "note": "米国出版の人間関係と、語られなかった翻訳上の問題を英語の二書評から対照。",
+      "state": "partial",
+      "refs": [
+        "jp",
+        "craft",
+        "review"
+      ]
+    },
+    {
+      "part": "第12回",
+      "title": "河合隼雄をしのぶ",
+      "sectionIds": [
+        "hall",
+        "kawai"
+      ],
+      "note": "単行本当時の講演主催者の紹介と日英の目次を確認。講演録全文とは対照していない。",
+      "state": "partial",
+      "refs": [
+        "jp",
+        "sample",
+        "kawai"
+      ]
+    }
+  ],
+  "gaps": [
+    "新潮文庫の本文全体とあとがきは逐語照合していない。英訳で読んだ箇所も日本語原文の引用には置き換えない。",
+    "第3〜5回、第7〜11回の一部は書評経由。特に学校論と独創性の全論点は原書で補いたい。",
+    "第12回の元の講演と書籍の異同、英訳版での収録判断の理由は確認できていない。"
+  ],
+  "claimEvidence": [
+    {
+      "id": "upper",
+      "claim": "一日十枚は書ける日の上限にもなる。",
+      "sectionId": "quota",
+      "locator": "英国版抜粋の冒頭、長編執筆の途中で翻訳を続ける話に続く段落。",
+      "refs": [
+        "routine"
+      ]
+    },
+    {
+      "id": "plan",
+      "claim": "初稿では結末を決めず、そのため生じた時間や人物の矛盾を手直しする。",
+      "sectionId": "improv",
+      "locator": "初稿後の約一週間の休みと、最初の書き直しを述べる二段落。",
+      "refs": [
+        "routine"
+      ]
+    },
+    {
+      "id": "south",
+      "claim": "別の長編になった削除箇所は、本人が挙げる例外である。",
+      "sectionId": "surgery",
+      "locator": "The Wind-Up Bird Chronicle と South of the Border, West of the Sun が出てくる段落の後半。",
+      "refs": [
+        "routine"
+      ]
+    },
+    {
+      "id": "slow",
+      "claim": "部分的に緊張を緩めることも三度目の調整のうちに入る。",
+      "sectionId": "breath",
+      "locator": "二度目の手直しから、ねじを締めたり緩めたりする比喩に移る段落。",
+      "refs": [
+        "routine"
+      ]
+    },
+    {
+      "id": "wife",
+      "claim": "妻に見せる直前に、原稿を寝かせて改めて手を入れる。",
+      "sectionId": "drawer",
+      "locator": "公開抜粋の末尾、引き出しに置く期間と最初の読み手を示す段落。",
+      "refs": [
+        "routine"
+      ]
+    },
+    {
+      "id": "crack",
+      "claim": "球場での転機は本人の回想として語られる。",
+      "sectionId": "double",
+      "locator": "オーストラリア版抜粋の後半、一回裏の Dave Hilton の打席。",
+      "refs": [
+        "jingu"
+      ]
+    },
+    {
+      "id": "one",
+      "claim": "別著序文で日本語に戻したと述べるのは英語で書いた一章ほど。",
+      "sectionId": "typewriter",
+      "locator": "オリベッティをしまい、原稿用紙と万年筆に戻る箇所。",
+      "refs": [
+        "kitchen"
+      ]
+    },
+    {
+      "id": "person",
+      "claim": "中島京子は人称の変化を技量の単純な優劣とは捉えない。",
+      "sectionId": "pronoun",
+      "locator": "新潮社掲載書評のうち、第九回の見出しを挙げて論じる段落。",
+      "refs": [
+        "jp"
+      ]
+    },
+    {
+      "id": "audience",
+      "claim": "英語版序文には三、四十人に語る場面を想像したとある。",
+      "sectionId": "hall",
+      "locator": "Vintage版 Foreword、エッセイの語調から小さな会場の話に移る箇所。",
+      "refs": [
+        "sample"
+      ]
+    },
+    {
+      "id": "last",
+      "claim": "日本語版第12回は実際の記念講演に由来し、英語版目次にはない。",
+      "sectionId": "kawai",
+      "locator": "新潮社の目次末尾、英訳 Contents の最終章から Notes、財団の2015年9月の記事の第12章紹介。",
+      "refs": [
+        "jp",
+        "sample",
+        "kawai"
+      ]
+    }
+  ],
+  "seo": {
+    "title": "村上春樹『職業としての小説家』を読む｜一日十枚、結末は未定",
+    "description": "村上春樹『職業としての小説家』を、十枚で切り上げる朝と何度も戻る改稿から読む。神宮球場の二塁打、英語で試した一章、河合隼雄をしのぶ日本語版の最終回まで、全12回の読書案内。",
+    "primaryKeyword": "職業としての小説家",
+    "intro": "今日はもう少し書けそうだ。そんな日にも十枚でやめる小説家が、長編の結末は書き始める前に決めない。その一見ちぐはぐな仕事のしかたを、初稿から最初の読者まで追いかける。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 2025-12〜2026-11",
+    "suggestSource": "Google autocomplete JP/ja 2026-12-16、4リクエスト",
+    "competitionNote": "広告の競合指数は自然検索の難易度ではない。検索数の推計が0の語は、目次や作品中の問いの整理に用いた。",
+    "keywords": [
+      {
+        "keyword": "職業としての小説家",
+        "normalized": "職業 として の 小説 家",
+        "monthlySearches": 390,
+        "adsCompetitionIndex": 25,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "作品名の検索。制作の実例から入る。"
+      },
+      {
+        "keyword": "村上春樹 職業としての小説家",
+        "normalized": "村上 春樹 職業 として の 小説 家",
+        "monthlySearches": 110,
+        "adsCompetitionIndex": 35,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "著者と作品の照合。"
+      },
+      {
+        "keyword": "職業としての小説家 感想",
+        "normalized": "職業 として の 小説 家 感想",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "中島京子による批評と解釈を分ける。"
+      },
+      {
+        "keyword": "職業としての小説家 文庫",
+        "normalized": "職業 として の 小説 家 文庫",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "日本語版と英語版の違いを伝える。"
+      },
+      {
+        "keyword": "村上春樹 文体",
+        "normalized": "村上 春樹 文体",
+        "monthlySearches": 390,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "一章の英語実験と人称を扱う。著者全般の文体論ではない。"
+      },
+      {
+        "keyword": "村上春樹 小説の書き方",
+        "normalized": "村上 春樹 小説 の 書き方",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 2,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "初稿と改稿を著者の手順で整理。"
+      },
+      {
+        "keyword": "村上春樹 神宮球場",
+        "normalized": "村上 春樹 神宮 球場",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "球場の回想とその後を対比。"
+      },
+      {
+        "keyword": "職業としての小説家 要約",
+        "normalized": "職業 として の 小説 家 要約",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "全体の問いを短く把握したい読者へ。"
+      },
+      {
+        "keyword": "職業としての小説家 目次",
+        "normalized": "職業 として の 小説 家 目次",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "全12回からの逆引き。"
+      },
+      {
+        "keyword": "職業としての小説家 文体",
+        "normalized": "職業 として の 小説 家 文体",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "この本の講演口調も扱う。"
+      },
+      {
+        "keyword": "職業としての小説家 名言",
+        "normalized": "職業 として の 小説 家 名言",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "rejected",
+        "reason": "語句の切り出しや名言の羅列は目的外。"
+      },
+      {
+        "keyword": "職業としての小説家 河合隼雄",
+        "normalized": "職業 として の 小説 家 河合 隼雄",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "日本語版最終回への案内。"
+      },
+      {
+        "keyword": "職業としての小説家 あらすじ",
+        "normalized": "職業 として の 小説 家 あらすじ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "小説の筋を探す人にはエッセイ集と説明。"
+      },
+      {
+        "keyword": "職業としての小説家 オリジナリティ",
+        "normalized": "職業 として の 小説 家 オリジナリティ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "音楽を例に受け手の耳を考える。"
+      },
+      {
+        "keyword": "職業としての小説家 考察",
+        "normalized": "職業 として の 小説 家 考察",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "枚数と自由、話し手と聴き手を対照。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "職業としての小説家",
+        "intent": "一日の分量と長編全体の自由を理解する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "村上春樹 小説の書き方",
+        "intent": "執筆過程の言葉を引く",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "職業としての小説家 文体",
+        "intent": "視点と語り口の関係を見る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "職業としての小説家 考察",
+        "intent": "手順の理由に反論してみる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "職業としての小説家 読書会",
+        "intent": "本を閉じて回想と解釈を区別する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "職業としての小説家 要約",
+        "intent": "扱った範囲と参照資料を点検する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "職業としての小説家 目次",
+        "intent": "全12回を個別に引く",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "職業としての小説家 文庫",
+        "intent": "文庫の書誌と公開抜粋を確認する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "職業としての小説家 感想",
+        "intent": "自分に借りられる工夫を考える",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "村上春樹 職業としての小説家",
+        "intent": "根拠と著者の別稿の違いを調べる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-quota",
+        "keyword": "職業としての小説家 一日十枚",
+        "intent": "まだ書ける日に、十枚でやめる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-improv",
+        "keyword": "村上春樹 結末 決めずに書く",
+        "intent": "予定表に結末の欄はない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-surgery",
+        "keyword": "村上春樹 ねじまき鳥 切り離した原稿",
+        "intent": "一冊から切り離した原稿が、もう一冊になる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-breath",
+        "keyword": "村上春樹 推敲",
+        "intent": "削り忘れたのか、息をつかせたのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-drawer",
+        "keyword": "職業としての小説家 推敲 最初の読者",
+        "intent": "引き出しに入れたのは原稿だけか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-ring",
+        "keyword": "職業としての小説家",
+        "intent": "誰でも上がれるプロレスのリング",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-double",
+        "keyword": "村上春樹 神宮球場",
+        "intent": "二塁打では一行も書けない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-typewriter",
+        "keyword": "村上春樹 文体",
+        "intent": "英語で書いたのは、どこまでか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-monk",
+        "keyword": "職業としての小説家 オリジナリティ",
+        "intent": "「こんな音、聴いたことがない」から始める",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-observe",
+        "keyword": "村上春樹 観察",
+        "intent": "「親切な人」と書いたところで消えるもの",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-body",
+        "keyword": "村上春樹 小説の書き方",
+        "intent": "仕事を断るのに、翻訳は続ける",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-pronoun",
+        "keyword": "村上春樹 文体",
+        "intent": "二十年かけて「僕」の外へ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-abroad",
+        "keyword": "村上春樹 海外出版",
+        "intent": "海を渡るのは、原稿ひとりではない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-hall",
+        "keyword": "職業としての小説家 文体",
+        "intent": "小さな会場に、いないはずの三、四十人",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-kawai",
+        "keyword": "職業としての小説家 河合隼雄",
+        "intent": "日本語版の最後には、本当に聴衆がいた",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-days",
+        "keyword": "村上春樹 小説の書き方",
+        "intent": "十枚と、一冊",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-voice",
+        "keyword": "村上春樹 神宮球場",
+        "intent": "球場の音から自分の声へ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-view",
+        "keyword": "村上春樹 文体",
+        "intent": "何を覚え、誰に語らせるか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-people",
+        "keyword": "職業としての小説家 河合隼雄",
+        "intent": "本が渡る先の人々",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-pace",
+        "keyword": "村上春樹 十枚",
+        "intent": "好調な日の上限",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-free",
+        "keyword": "村上春樹 即興",
+        "intent": "結末を先に縛らない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-edit",
+        "keyword": "村上春樹 小説の書き方",
+        "intent": "直す対象を変える",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-distance",
+        "keyword": "村上春樹 小説の書き方",
+        "intent": "自分が別の読み手になる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-sound",
+        "keyword": "村上春樹 文体",
+        "intent": "何をどう鳴らすか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-eye",
+        "keyword": "職業としての小説家 文体",
+        "intent": "語り手に見える範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-reader",
+        "keyword": "職業としての小説家 読者",
+        "intent": "楽しむ人、試しに読む人、買う人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-audience",
+        "keyword": "職業としての小説家 河合隼雄",
+        "intent": "想像の客席と現実の講演",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.shinchosha.co.jp/book/100169/",
+        "note": "新潮社の書誌と目次、講演口調を読み解く書評。"
+      },
+      {
+        "url": "https://www.penguin.co.uk/discover/articles/murakami-writing-process-novelist-as-a-vocation",
+        "note": "英国版で公開された、長編の執筆手順に関する本文。"
+      },
+      {
+        "url": "https://www.kawaihayao.jp/ja/information/publication/927.html",
+        "note": "日本語の第12回を主催した財団の記録。"
+      }
+    ],
+    "angle": "一日十枚という数字の前後を、初稿の即興と書き直しの順番から見る。日本語版だけにある最後の講演から、本全体の語り口を捉え直す。"
+  }
+}

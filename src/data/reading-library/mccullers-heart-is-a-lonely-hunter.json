@@ -1,0 +1,1771 @@
+{
+  "slug": "mccullers-heart-is-a-lonely-hunter",
+  "title": "心は孤独な狩人",
+  "author": "カーソン・マッカラーズ",
+  "isbn": "9784102042038",
+  "edition": "新潮文庫（マ-31-1）・村上春樹訳（2023年10月）",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "結末、自死、差別や暴力への言及があります。英語原著（1940年刊）の第11刷に基づく電子翻刻で、全3部の主要場面を確認。下記に参照版と章・場面を示します。村上春樹訳は新潮文庫の書誌と訳者の公開エッセイのみ参照し、訳文やあとがき全体は照合していません。",
+  "question": "四人が話をしに行く部屋で、いちばんよく聞く男は、誰に話を聞いてほしかったのか。",
+  "thesis": "四人はシンガーの部屋で、自分の話を受け取ってくれる人にようやく会ったと思う。そのシンガーも、別の町にいる友人なら自分を分かってくれると信じて、出さない手紙を書く。分かり合えなさは、言葉を交わせないことだけから生まれない。カフェの食卓、病室の口論、ミックのラジオを見比べると、相手のために実際にしたことと、相手を分かったつもりになったことを別々にたどれる。",
+  "thesisRefs": [
+    "original-edition"
+  ],
+  "sources": [
+    {
+      "id": "edition",
+      "title": "心は孤独な狩人（新潮文庫）",
+      "publisher": "新潮社",
+      "url": "https://www.shinchosha.co.jp/book/204203/",
+      "type": "対象版書誌",
+      "evidenceClass": "書誌",
+      "accessNote": "著者・村上春樹訳・文庫版の商品情報と作品紹介。 公式発売日は2023年9月28日、国会図書館書誌は2023年10月刊。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "ndl",
+      "title": "心は孤独な狩人　新潮文庫マ-31-1",
+      "publisher": "国立国会図書館サーチ",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033056872",
+      "type": "対象版書誌",
+      "evidenceClass": "書誌",
+      "accessNote": "2023年の文庫版・原題・著訳者・ISBN。2020年の単行本とは区別。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "murakami",
+      "title": "いちばん最後までとっておいた翻訳作品",
+      "publisher": "村上春樹／新潮社",
+      "url": "https://www.shinchosha.co.jp/harukimurakami/review/507181-e.html",
+      "type": "訳者の公開エッセイ",
+      "evidenceClass": "関係者による読解",
+      "accessNote": "翻訳に至った経緯と、シンガーが周囲の苦しみを引き受けるという読みを確認。文庫本文・訳者あとがきは別。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "original-edition",
+      "title": "Carson McCullers: Complete Novels（英語原著の書誌案内）",
+      "publisher": "Library of America",
+      "url": "https://www.loa.org/books/173-complete-novels/",
+      "type": "出版元の作品書誌",
+      "evidenceClass": "書誌リンク・照合版の記録",
+      "accessNote": "公開リンク先はLibrary of America版の収録作案内です。本文照合には、Houghton Mifflin Company（ボストン）の第11刷を底本とするDistributed Proofreaders Canadaの電子翻刻を参照しました。底本記載の著作権表記は1940年と1967年で、刷年は特定していません。原文を転載せず、公開ページでは部・章・場面の位置を示します。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nea",
+      "title": "The Heart Is a Lonely Hunter",
+      "publisher": "National Endowment for the Arts",
+      "url": "https://www.arts.gov/initiatives/nea-big-read/heart-lonely-hunter",
+      "type": "公的機関の読書案内",
+      "evidenceClass": "参考解説",
+      "accessNote": "人物の役割と南部の歴史背景を確認。小説中の街を伝記のコロンバスとそのまま同一視しない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "japan-preview",
+      "title": "心は孤独な狩人　試し読み",
+      "publisher": "新潮社",
+      "url": "https://www.shinchosha.co.jp/book/204203/preview/",
+      "type": "出版社公式の試読入口",
+      "evidenceClass": "アクセス先",
+      "accessNote": "公式の入口を確認したが、本案内の細部はこの試読に基づかない。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "sections": [
+    {
+      "id": "two-men",
+      "heading": "町にひとりになる前は、二人だった",
+      "stance": "第1部1章・二人の手",
+      "body": "町の朝を、二人は腕を組んで出勤する。勤務先で別れる前にはシンガーが友人の腕に触れ、顔を見ていく。やがてアントナプーロスは別の町の病院へ送られ、シンガーは下宿に移る。カフェで食事を頼むときには注文を書いて渡せる。何が欲しいか伝える方法を持たないわけではない。むしろ、友人に対してだけは手を休めず、言っておきたいことが次々に出てくる。この小説は、沈黙の聞き手を出す前に、その人がよく話す相手を出している。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "room",
+      "heading": "同じ部屋に行く四人が、同じ人に会っているとは限らない",
+      "stance": "第1部の訪問と第2部7〜9章",
+      "body": "ミックは音楽のある内面にシンガーを迎え入れる。ジェイクは自分が知った社会の仕組みを話し、医師は白人のシンガーを、自分の志を理解するほかにない相手として見る。ビフはほかの三人のような告白者というより観察する側にいて、シンガーが列車でどこへ行くのか疑問に思う。それぞれが何かを受け取るのは確かだが、受け取ったものは同じではない。誰かが黙っていることと、その人がこちらの説明に同意したことを一緒にすると、四人の見ている別々のシンガーが一つに見えてしまう。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "letter",
+      "heading": "紙に刻んだ言葉は、どこにしまわれるか",
+      "stance": "第2部7章・送らない手紙",
+      "body": "宝飾店で働くシンガーは、銀の皿に文字を刻むのと同じような注意で、友人宛ての手紙を書く。下宿に来る何人かの特徴を並べ、音楽を作りたい少女と社会を語るジェイクの口ぶりまで一つの長い話の中で隣り合わせにする。彼は何でも理解しているどころか、分からないから君になら話せると記す。ところが、語り手によれば彼は書いた手紙を投函しない。誰にも言葉がなかったのではない。読む人を決めて書いた言葉に、届く先がなかった。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "mick-radio",
+      "heading": "会が終わった夜に、はじめて音楽の時間が始まる",
+      "stance": "第2部1・5・9章・屋外と心の中の部屋",
+      "body": "自分の家の集まりを終わらせたミックは、通りで別の家のラジオを聞く。ベートーヴェンの音は窓から来るが、そこで終わらない。後に彼女は、音楽とシンガーを日常の奥の「心の中の部屋」に置く。学校や家族がある外側と違い、そこではもう聞こえない曲の続きを自分の時間で育てられる。ミックの孤独は、いつも救いを求めるだけの孤独ではない。人から離れていられる時間が、作りたい音を持つために不可欠でもある。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "mick-work",
+      "heading": "ラジオが自分のものになる。なのに、音楽は遠くなる",
+      "stance": "第2部14章と第3部3章・時間を稼ぎに出す",
+      "body": "家計が厳しくなり、ミックは店の仕事に就く。終盤ではシンガーのラジオが彼女の手元に残り、残りの分割払いを引き受ける。やっと気兼ねなく使える品物があるのに、働いて帰る生活では書きかけの曲は進まず、「心の中の部屋」から締め出されたように感じる。町で最初に深く音楽を聞いた夜には、自分のラジオすらなかった。小説はこの二つの順序を逆に並べ、音楽を持つには機械だけでなく、使い道を決められていない時間も要ると見せる。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "copeland",
+      "heading": "パーティーに来たのは、理解者か、それとも話せる白人か",
+      "stance": "第2部3・6・10章・医師の見ている壁",
+      "body": "コープランド医師は、シンガーを診療に伴い、自分の希望や苦境を話す。クリスマスの集まりでも、皆が帰ったあとに残った相手に、教える人や導く人が必要だと絞って語る。この信頼は単に孤独だから生まれるのではない。話を聞いてもらえる人種関係が稀な町なので、よく顔を見て聞く白人が特別に見える。黒人の息子ウィリーが収監中に受けた虐待を、ポーシャから聞く章が後に来る。同じ町でも、誰が何を訴えられるかは平等でない。だから医師の欲する聞き手を、優しい相談相手というだけでは説明できない。 さらにシンガーが書いた手紙は、医師ほど働く人を見たことがないと認める一方、ほかの黒人とは話し方が違うと例外扱いする。医師にとっての信頼と、シンガーに残っている人種的な類型化は、同じ関係の中にある。",
+      "refs": [
+        "original-edition",
+        "nea"
+      ]
+    },
+    {
+      "id": "politics",
+      "heading": "同じ聞き役を持つ二人が、直接話すと噛み合わない",
+      "stance": "第2部13章と第3部2章・聞いてもらうことと連帯",
+      "body": "ジェイクがシンガーを介して医師の家へ行く章では、貧しさも差別も看過できないはずの二人が、誰に何を訴えるかで対立する。医師は黒人がまとまってワシントンで声を上げる計画を持つ。ジェイクには、苦しみをまず労働と階級の仕組みの中で説明し、ウィリーたちの体験もそのために伝える案がある。互いが相手の優先順位を切り捨て始めると、共通の言葉を持つことがむしろ衝突を速める。シンガーのもとで話せた事実は、彼を経由すれば二人が同じ運動を作れるという証拠にはならなかった。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "portia",
+      "heading": "世の中を変える話の隣で、今夜を回している人",
+      "stance": "第1部5章・第2部9〜10章・第3部1章",
+      "body": "医師の娘ポーシャはケリー家で働き、昼食代のないミックたちの食事を取り分ける。父のところにはウィリーから知らせがないか尋ねに通い、家族の苦境を伝える。彼女が父といつも意見を共有しているわけではない。終盤でも、父を引き取る家族と、そこへ行きたくない父の間で言葉がぶつかる。この人を「医師とミックをつなぐ脇役」とだけ置くと、誰が実際に食事と知らせと移動の世話をしているかが消える。話を理解したという言明がなくても、相手のためにできることはある。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "other-signers",
+      "heading": "最後にも、同じ言葉で話せる人には会っている",
+      "stance": "第2部15章・友人の名を尋ねる",
+      "body": "訪問のために荷物を用意したシンガーは、病院の職員が書いた短い言葉で友人の死を知らされる。帰る前に、彼は手で話す三人を見かけて中に入り、挨拶して名乗る。彼らは迎え入れ、飲み物を頼む。それでも、友人を知っているかという問いに当てはまる人はいない。意思疎通の方法があることと、喪失を預けたい特定の人がいることは別だ。のちの彼の自死を、ろう者なら孤立するという短絡にも、ひとつの理由だけにも還元しない。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "biff",
+      "heading": "よく見る人は、すべて分かる人ではない",
+      "stance": "第1部2章・第2部8章・第3部2、4章",
+      "body": "カフェのビフは、誰がいつ来て何を頼み、目の前の相手がふだんとどう違うかを見る。だからシンガーの旅の理由が分からないことにも気づく。終盤にはジェイクに金を渡し、シンガーの葬儀を引き受ける。どちらも、相手の心を説明できたからするのではない。最後にカウンターのガラスに映るのは、お客ではなくビフ自身の顔だ。彼に一瞬ひらける他人へのまなざしは、すぐに恐れへ揺り戻される。朝を待つという最後の行動は、皆の孤独に答えを出した人の勝利には見えない。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "clock",
+      "heading": "一室に集まった話を、一日の四つの時刻へ解く",
+      "stance": "第3部の並べ方・構造の読解",
+      "body": "最後の部は1939年8月21日、朝の医師、午後のジェイク、夕方のミック、夜のビフの順に進む。中心の人物がいなくなっても、全員の人生が同じ結末へ収束するわけではない。医師は家族のもとへ移り、ジェイクは町を離れる支度をする。夕方のカフェではミックが働き続けていて、夜のカフェにはビフが残る。配置だけ見ると最後に四人をひとまとめにしているようで、実際は誰にも他の三人を語り切らせない。同じ日の時計は共有できても、胸のうちは共有されない。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "reading",
+      "heading": "受け止める人という読みと、別の向きに話す人という読み",
+      "stance": "訳者の見方と原著の対照",
+      "body": "村上春樹は公開エッセイで、周囲の苦しみをシンガーが沈黙のうちに吸収するような存在として読む。その線に沿えば、皆が見落としてきた苦しみを一時置ける部屋が実際にあったということになる。原著の手紙に目を向けると、彼自身も別の相手を理想の聞き手にしていて、その人には届かない言葉がある。どちらかを否定する必要はない。相手の苦しみを引き受けることはできるが、それだけで互いに見えない部分がなくなるわけではない。",
+      "refs": [
+        "murakami",
+        "original-edition"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "singer",
+      "name": "ジョン・シンガー",
+      "label": "聞かれる側ではない聞き手",
+      "explanation": "宝飾店で働くろう者。町で人の身の上を聞く一方、自分の言葉は離れた友人へ向ける。",
+      "example": "店の注文は紙で伝えるが、友人宛てに書いた手紙は投函しない。",
+      "refs": [
+        "original-edition"
+      ],
+      "sectionIds": [
+        "two-men",
+        "room",
+        "letter"
+      ]
+    },
+    {
+      "id": "spiros",
+      "name": "スピロス・アントナプーロス",
+      "label": "シンガーが語りかける友人",
+      "explanation": "共同生活をしていた友人。施設に移ってからもシンガーの想像と旅の行き先を占める。",
+      "example": "別れる前のシンガーは、書くときと違い、手を使って延々と語る。",
+      "refs": [
+        "original-edition"
+      ],
+      "sectionIds": [
+        "two-men",
+        "letter",
+        "other-signers"
+      ]
+    },
+    {
+      "id": "mick",
+      "name": "ミック・ケリー",
+      "label": "音楽と働く時間",
+      "explanation": "ケリー家の少女。音楽とシンガーを自分の内側に迎え入れ、後に家の事情で働く。",
+      "example": "人の家の前で音楽を聞けた夜と、自分の手元にラジオがある夕方。",
+      "refs": [
+        "original-edition"
+      ],
+      "sectionIds": [
+        "mick-radio",
+        "mick-work"
+      ]
+    },
+    {
+      "id": "copeland",
+      "name": "コープランド医師",
+      "label": "尊重と正義を求める人",
+      "explanation": "黒人の医師。個人の診療に留まらず町の差別に向き合おうとする。ポーシャとウィリーの父。",
+      "example": "教える人や導く人が要るとシンガーに語り、ジェイクには具体的な計画を提示する。",
+      "refs": [
+        "original-edition"
+      ],
+      "sectionIds": [
+        "copeland",
+        "politics"
+      ]
+    },
+    {
+      "id": "jake",
+      "name": "ジェイク・ブラウント",
+      "label": "自分の知った仕組みを語る人",
+      "explanation": "町に来た労働者。搾取の仕組みを伝え、同じ見方を持つと思った相手に近づく。",
+      "example": "差別をどう訴えるかで、医師と直接話したときには激しく食い違う。",
+      "refs": [
+        "original-edition"
+      ],
+      "sectionIds": [
+        "room",
+        "politics"
+      ]
+    },
+    {
+      "id": "biff",
+      "name": "ビフ・ブラノン",
+      "label": "見て、少し手を貸す人",
+      "explanation": "ニューヨーク・カフェの経営者。常連の表情や行動を観察するが、心の中まで読めるわけではない。",
+      "example": "ジェイクに旅の金を渡しても、ジェイクの考えを代弁しない。",
+      "refs": [
+        "original-edition"
+      ],
+      "sectionIds": [
+        "room",
+        "biff",
+        "clock"
+      ]
+    },
+    {
+      "id": "portia",
+      "name": "ポーシャ",
+      "label": "食べることと知らせを支える",
+      "explanation": "コープランド医師の娘で、ケリー家で働く。ミックの家計と自分の家族の危機が彼女を介して接する。",
+      "example": "昼食代のない子どもの食事を確保し、父とウィリーについて話す。",
+      "refs": [
+        "original-edition"
+      ],
+      "sectionIds": [
+        "portia",
+        "copeland"
+      ]
+    },
+    {
+      "id": "willie",
+      "name": "ウィリー",
+      "label": "政治の話の前に被害を受けた人",
+      "explanation": "コープランド医師の息子。収監中に受けた扱いが家族とジェイクの話を動かす。",
+      "example": "家族には身内の被害であり、ジェイクは外へ伝えるべき事例としても見る。",
+      "refs": [
+        "original-edition"
+      ],
+      "sectionIds": [
+        "copeland",
+        "politics",
+        "portia"
+      ]
+    },
+    {
+      "id": "inside",
+      "name": "心の中の部屋",
+      "label": "音楽を保つためのひとりの時間",
+      "explanation": "ミックが学校や家の用事と区別する心の領域。音楽もシンガーもここに置かれる。",
+      "example": "仕事を始めた彼女は、入ろうとしてもそこへ戻れないように感じる。",
+      "refs": [
+        "original-edition"
+      ],
+      "sectionIds": [
+        "mick-radio",
+        "mick-work"
+      ]
+    },
+    {
+      "id": "cafe",
+      "name": "ニューヨーク・カフェ",
+      "label": "語らなくても居合わせられる場所",
+      "explanation": "町の食事処の名前。店主ビフの視点から、町の人が出入りする様子と店を閉じたあとの静けさが見える。",
+      "example": "最初のシンガーはここに決まった注文を書いて渡し、最後はビフが朝を待つ。",
+      "refs": [
+        "original-edition"
+      ],
+      "sectionIds": [
+        "two-men",
+        "biff",
+        "clock"
+      ]
+    },
+    {
+      "id": "mail",
+      "name": "投函しない手紙",
+      "label": "語られる相手に届かない説明",
+      "explanation": "シンガーがアントナプーロスだけに向け、下宿を訪れる人たちへの自分の戸惑いを書く。",
+      "example": "四人の側からは語られない、聞き手の考え方が読者には現れる。",
+      "refs": [
+        "original-edition"
+      ],
+      "sectionIds": [
+        "letter",
+        "reading"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "singer",
+      "to": "spiros",
+      "label": "手で語り、離れてからも訪ねる",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "from": "singer",
+      "to": "mail",
+      "label": "友人宛てに書くが送らない",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "from": "mail",
+      "to": "spiros",
+      "label": "宛先とされたが届かない",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "from": "mick",
+      "to": "singer",
+      "label": "音楽のある内面に入れる",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "from": "copeland",
+      "to": "singer",
+      "label": "敬意を持って聞く相手と見る",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "from": "jake",
+      "to": "singer",
+      "label": "自分の社会論を聞いてくれると考える",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "from": "biff",
+      "to": "singer",
+      "label": "見つめるが、旅の理由は知らない",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "from": "copeland",
+      "to": "jake",
+      "label": "訴えかける相手とやり方をめぐって対立",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "from": "portia",
+      "to": "copeland",
+      "label": "父に家族の知らせを伝える",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "from": "portia",
+      "to": "mick",
+      "label": "家で働き、食事を取り分ける",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "from": "willie",
+      "to": "copeland",
+      "label": "息子の被害が公の訴えの切迫を増す",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "from": "mick",
+      "to": "inside",
+      "label": "音楽を思い返し、作り直す場所にする",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "from": "singer",
+      "to": "inside",
+      "label": "ミックの内側に迎え入れられる",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "from": "biff",
+      "to": "cafe",
+      "label": "入り口の開く時間を維持する",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "from": "singer",
+      "to": "cafe",
+      "label": "紙に書いた注文を出す",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "from": "mick",
+      "to": "cafe",
+      "label": "働いたあとの夕方に腰を下ろす",
+      "refs": [
+        "original-edition"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "room",
+      "title": "シンガーの部屋と、その部屋の外の宛先",
+      "center": "singer",
+      "members": [
+        "mick",
+        "copeland",
+        "jake",
+        "biff",
+        "spiros",
+        "mail"
+      ],
+      "note": "四人の矢印は聞いてほしい気持ちを表す。根拠を開いて、同意や理解を意味する矢印ではないことを確かめる。"
+    },
+    {
+      "id": "family",
+      "title": "家の中の援助と町への訴え",
+      "center": "copeland",
+      "members": [
+        "portia",
+        "willie",
+        "jake",
+        "singer"
+      ],
+      "note": "ポーシャの知らせ、ウィリーの被害、ジェイクの案、シンガーへの信頼をそれぞれ分けて見る。"
+    },
+    {
+      "id": "cafe",
+      "title": "カフェに居合わせるということ",
+      "center": "cafe",
+      "members": [
+        "biff",
+        "singer",
+        "mick"
+      ],
+      "note": "会話が少なくても何が起きるか。店主が見るもの、食べる人が欲しいもの、夕方の客が考えているものを重ねる。"
+    }
+  ],
+  "timelineSummary": [
+    {
+      "part": "第1部｜二人の別れ",
+      "text": "友人と暮らしていたシンガーが町でひとりになる。カフェと下宿を通して、ミック、ジェイク、コープランド医師、ビフが近くに現れる。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第2部｜手紙と行き違い",
+      "text": "四人が関わる同じ町で、ミックの音楽、ウィリーへの虐待、医師とジェイクの対立が進む。シンガーは訪ねてくる人たちとは違う相手を求め、友人の死を知る。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第3部｜別々の時刻",
+      "text": "残された四人の一日を朝から夜へ。誰かに話したことも、まだ言えないことも持ったまま、四人は同じ終わりを迎えない。",
+      "refs": [
+        "original-edition"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "friends",
+      "when": "冒頭",
+      "event": "二人のろう者が一緒に出勤する。友人が施設へ移り、シンガーは下宿へ。",
+      "meaning": "シンガーが話を聞く側になるより先に、彼から話しかける相手が示される。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "cafe",
+      "when": "暑い季節、カフェと下宿",
+      "event": "カフェの客としてジェイクやシンガーが現れ、ケリー家を通じミックがシンガーに近づく。",
+      "meaning": "町で話し始める場所と人物の関係を作る。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "outside",
+      "when": "秋、集まりの夜",
+      "event": "ミックは家の外で他人のラジオから交響曲を聞く。",
+      "meaning": "音楽を受け取るのに、立派な部屋や自分の機械は必要なかった。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "letters",
+      "when": "冬、シンガーの手紙",
+      "event": "友人に出さない手紙で、下宿に来る人々を語る。",
+      "meaning": "中心人物にされていた聞き手にも、別の宛先があると分かる。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "willie",
+      "when": "ウィリーの知らせが届く",
+      "event": "ポーシャが収監中の被害を医師に伝える。",
+      "meaning": "孤独が、話せる相手の少なさだけでなく、制度の中での人種差別を伴うと見える。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "argument",
+      "when": "医師を訪ねる夜",
+      "event": "ジェイクとコープランドは、何を訴え、誰に働きかけるかで決裂する。",
+      "meaning": "聞き手を共有していた二人が、相手の話を聞く側には回れない。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "job",
+      "when": "家計のためミックが就職",
+      "event": "家族で相談した後、彼女は店で働き始める。",
+      "meaning": "音楽を思う余裕は家計と労働時間から自由ではない。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "loss",
+      "when": "友人の死を知らされる",
+      "event": "シンガーは施設で訃報を受ける。手で話す三人に会ったあと、町に戻り自死する。",
+      "meaning": "会話が可能でも、自分の言葉を預けたかった人の代わりになるとは限らない。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "morning",
+      "when": "1939年8月21日・朝",
+      "event": "コープランド医師が家族に伴われて町を離れる。",
+      "meaning": "医師の計画と、病を抱えた人の現実は一致しない。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "afternoon",
+      "when": "同日・午後",
+      "event": "ジェイクは町を離れる用意をし、ビフから金を受け取る。",
+      "meaning": "相手の考えに同意しなくても、旅を支える行動はありうる。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "evening",
+      "when": "同日・夕方",
+      "event": "ミックは仕事の後にカフェに座り、音楽が以前のようには戻らないと感じる。",
+      "meaning": "手元にはラジオが残る。使う時間や音楽への集中は、品物と一緒には手に入らない。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "night",
+      "when": "同日・夜",
+      "event": "ビフはカウンターのガラスに自分の顔を見つけ、朝を待つ。",
+      "meaning": "観察者のまなざしが最後に自分へ返る。",
+      "refs": [
+        "original-edition"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "第1部（全5章）",
+      "question": "二人で暮らしたシンガーが、一人になってからどう見られるか。",
+      "state": "各章冒頭・主要場面",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "label": "第2部（全15章）",
+      "question": "部屋に通った人たちは、相手から何を受け取れたのか。",
+      "state": "各章冒頭・主要場面",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "label": "第3部（全4章）",
+      "question": "残された人の同じ一日を、なぜ朝から夜へ分けて語るのか。",
+      "state": "4章それぞれの主要場面",
+      "refs": [
+        "original-edition"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1部・第1章",
+      "title": "共同生活と別れ",
+      "sectionIds": [
+        "two-men"
+      ],
+      "note": "二人で出勤する朝と、施設へ移る友人にシンガーが語りかける別れ。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第1部・第2章",
+      "title": "カフェから見る客たち",
+      "sectionIds": [
+        "room",
+        "biff"
+      ],
+      "note": "ビフが、酔って話す男と、静かに食卓につく男に目を向ける。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第1部・第3章",
+      "title": "ミックの夏",
+      "sectionIds": [
+        "mick-radio"
+      ],
+      "note": "幼いきょうだいを連れて外へ出るミック。音がどんな仕方で彼女の時間に入るか。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第1部・第4章",
+      "title": "ジェイクが目を覚ます",
+      "sectionIds": [
+        "room",
+        "politics"
+      ],
+      "note": "不慣れな部屋でシンガーはすぐ通じ合えそうな相手に見える。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第1部・第5章",
+      "title": "コープランド家の異なる声",
+      "sectionIds": [
+        "copeland",
+        "portia"
+      ],
+      "note": "夜の診療と家族の会話。医師の理想とポーシャが運ぶ日々の話。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第2部・第1章",
+      "title": "ミックの集まりと他人のラジオ",
+      "sectionIds": [
+        "mick-radio"
+      ],
+      "note": "社交の夜を終えて外へ出た後、窓の外から初めて特別な音楽を聞く。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第2部・第2章",
+      "title": "ビフが目を向けるもの",
+      "sectionIds": [
+        "biff"
+      ],
+      "note": "開店中のカフェでの観察と、家に持ち帰る気がかり。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第2部・第3章",
+      "title": "診察につきそうシンガー",
+      "sectionIds": [
+        "copeland"
+      ],
+      "note": "医師は彼を同行させ、自分の目的を理解する相手と考える。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第2部・第4章",
+      "title": "階段ですれ違う医師とジェイク",
+      "sectionIds": [
+        "room",
+        "politics"
+      ],
+      "note": "二人は同じ部屋へ通うが、最初の接点だけでは共通点を見いだせない。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第2部・第5章",
+      "title": "内側と外側",
+      "sectionIds": [
+        "mick-radio"
+      ],
+      "note": "家族や学校に向かう時間と、内側で音楽が続く時間をミックが分ける。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第2部・第6章",
+      "title": "クリスマス、教師が要るという話",
+      "sectionIds": [
+        "copeland"
+      ],
+      "note": "医師が人を集めて話し、帰り際のシンガーにも考えを語る。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第2部・第7章",
+      "title": "宛先は一人",
+      "sectionIds": [
+        "letter",
+        "reading"
+      ],
+      "note": "誰が部屋を訪ね、本人には何が分からなかったか。出さない手紙を読む。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第2部・第8章",
+      "title": "ビフの「なぜ」",
+      "sectionIds": [
+        "biff"
+      ],
+      "note": "シンガーの列車での行き先が分からない。分からないまま持ち続ける観察者の問い。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第2部・第9章",
+      "title": "生活費の話と、頭の中の音",
+      "sectionIds": [
+        "mick-radio",
+        "mick-work",
+        "portia"
+      ],
+      "note": "家計が音楽のレッスンを圧迫する。内側に残る曲とポーシャの取り分ける食事。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第2部・第10章",
+      "title": "ポーシャの待っていた知らせ",
+      "sectionIds": [
+        "copeland",
+        "portia"
+      ],
+      "note": "ウィリーから知らせが途絶え、収監中に被害を受けたことが家族に伝わる。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第2部・第11章",
+      "title": "眠れないミック",
+      "sectionIds": [
+        "mick-radio"
+      ],
+      "note": "家の事情で居間に寝る。眠りと一人の空間まで家族の暮らしから自由ではない。節の全体の細部はここでは追わない。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第2部・第12章",
+      "title": "暑い季節の興行場",
+      "sectionIds": [
+        "politics"
+      ],
+      "note": "労働しながら話を続けるジェイク。町で言葉がどう受け取られるかを見る。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第2部・第13章",
+      "title": "世の中の話を直接する",
+      "sectionIds": [
+        "politics"
+      ],
+      "note": "医師を訪ねたジェイクと、何を誰に向けて訴えるかの食い違い。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第2部・第14章",
+      "title": "内側に戻れない。仕事の話が来る",
+      "sectionIds": [
+        "mick-work"
+      ],
+      "note": "ミックは心の中の部屋にとどまれず、家族で仕事の選択を話す。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第2部・第15章",
+      "title": "受け取ったのは会いに来た友人の訃報",
+      "sectionIds": [
+        "other-signers",
+        "reading"
+      ],
+      "note": "別の町で友人の死を知らされ、その後、手で話す三人に声をかける。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第3部・第1章",
+      "title": "朝｜医師が町を出る",
+      "sectionIds": [
+        "portia",
+        "clock"
+      ],
+      "note": "家族に伴われて町を離れる医師。訴えに向かう予定でなく、療養に向かう現実がある。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第3部・第2章",
+      "title": "午後｜ジェイクの旅支度",
+      "sectionIds": [
+        "politics",
+        "biff",
+        "clock"
+      ],
+      "note": "町を出ようとするジェイクに、ビフは旅の費用を渡す。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第3部・第3章",
+      "title": "夕方｜ミックがカフェにいる",
+      "sectionIds": [
+        "mick-work",
+        "clock"
+      ],
+      "note": "店で働く生活、手元に来たラジオ、まだ終わらない曲。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "part": "第3部・第4章",
+      "title": "夜｜ガラスの中の店主",
+      "sectionIds": [
+        "biff",
+        "clock"
+      ],
+      "note": "ビフは人々のことを考え、自分の顔を見、店の朝を待つ。",
+      "state": "partial",
+      "refs": [
+        "original-edition"
+      ]
+    }
+  ],
+  "gaps": [
+    "村上春樹訳の文庫本文・あとがき全体は未照合。日本語の読解文と図のラベルは本案内の記述であり、訳文の引用ではありません。訳者の見解は新潮社公開のエッセイを参照しました。",
+    "英語原著（1940年刊）は、Houghton Mifflin Company第11刷に基づくDistributed Proofreaders Canadaの電子翻刻で、全24章の冒頭と主要場面を照合しました。全段落の精査・異版照合はしていません。",
+    "登場人物の状態と選択を本文からたどり、病気や自死の原因を遡って一つに診断していません。時代の差別的な原文表現は転載していません。"
+  ],
+  "arguments": [
+    {
+      "id": "recipient",
+      "title": "誰もが話を聞いてほしいとき、誰が聞く側になるか",
+      "steps": [
+        {
+          "label": "最初の二人",
+          "text": "シンガーは友人に手で次々と話し、友人が別の町へ移る。",
+          "refs": [
+            "original-edition"
+          ]
+        },
+        {
+          "label": "町の四人",
+          "text": "それぞれが自分の欲しい理解を求めて同じ人に寄る。",
+          "refs": [
+            "original-edition"
+          ]
+        },
+        {
+          "label": "手紙",
+          "text": "シンガーの戸惑いが書かれるが、一人に宛てた手紙は送られない。",
+          "refs": [
+            "original-edition"
+          ]
+        },
+        {
+          "label": "読解",
+          "text": "誰かの聞き手であることと、自分にも聞き手がいることは別。",
+          "refs": [
+            "original-edition"
+          ]
+        }
+      ],
+      "limit": "人は一度もつながれないという結論ではない。ミックが手元に残るラジオを喜ぶことや、ビフの援助も作品にはある。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "listening",
+      "title": "話すことと助けることを分けて見る",
+      "steps": [
+        {
+          "label": "聞き手を共有",
+          "text": "医師とジェイクは、ともにシンガーへ自分の重要な話をする。",
+          "refs": [
+            "original-edition"
+          ]
+        },
+        {
+          "label": "直接話す",
+          "text": "何を訴えるべきか分かれ、同じ言語で話しても相手の立場を聞けない。",
+          "refs": [
+            "original-edition"
+          ]
+        },
+        {
+          "label": "別の媒介",
+          "text": "ポーシャは家族の知らせと食事を運ぶ。ビフはジェイクに金を渡す。",
+          "refs": [
+            "original-edition"
+          ]
+        },
+        {
+          "label": "残るもの",
+          "text": "相手の心を説明し切れなくてもできることがあるが、その援助もすべてを解決しない。",
+          "refs": [
+            "original-edition"
+          ]
+        }
+      ],
+      "limit": "ポーシャの援助だけで、ウィリーへの暴力や町の差別が解決するという読みではない。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "time",
+      "title": "音楽の夢にとって必要だったものを比べる",
+      "steps": [
+        {
+          "label": "窓の外",
+          "text": "ラジオを持っていないミックが、人の家の外で曲を受け取る。",
+          "refs": [
+            "original-edition"
+          ]
+        },
+        {
+          "label": "内側へ",
+          "text": "曲が記憶の中で続き、ミックが一人で音を考える時間になる。",
+          "refs": [
+            "original-edition"
+          ]
+        },
+        {
+          "label": "買えた後",
+          "text": "仕事をしてラジオの支払いを引き継いだ後、考える時間はむしろ狭まる。",
+          "refs": [
+            "original-edition"
+          ]
+        }
+      ],
+      "limit": "夢は終わったと断定せず、彼女自身の期待が夕方の章に残ることも読む。",
+      "refs": [
+        "original-edition"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "letters",
+      "title": "人の話を入れられる部屋には、主人自身の宛先もある",
+      "context": "下宿に向かう人々の視点と、シンガーが友人に語る視点を並べる。",
+      "sides": [
+        {
+          "label": "下宿の扉から",
+          "support": "ミックと医師とジェイクには、自分の言葉を聞く相手としてシンガーが見える。",
+          "limit": "訪ねた人たちは同じものを話さず、沈黙を同じ意味にも取らない。",
+          "refs": [
+            "original-edition"
+          ]
+        },
+        {
+          "label": "出さない手紙から",
+          "support": "シンガーは彼らの言葉に戸惑い、理解してくれると信じる友人に書く。",
+          "limit": "読み手はその手紙を読むが、宛先の友人に理解があったかは確認できない。",
+          "refs": [
+            "original-edition"
+          ]
+        }
+      ],
+      "synthesis": "どちらも、本当に分かったかを確かめにくい相手へ望みを置く。中心と周辺が入れ替わる。",
+      "refs": [
+        "original-edition"
+      ],
+      "sectionIds": [
+        "room",
+        "letter",
+        "reading"
+      ]
+    },
+    {
+      "id": "radios",
+      "title": "一人で持たなかったラジオと、一人で払うラジオ",
+      "context": "物は手に入っても、自分に使える時間は前より少ない。",
+      "sides": [
+        {
+          "label": "前半・外の窓",
+          "support": "機械は他人のものだが、聞き終えた後まで音楽が残る。",
+          "limit": "いつでも好きに聴けるわけではない。",
+          "refs": [
+            "original-edition"
+          ]
+        },
+        {
+          "label": "最後・自分のラジオ",
+          "support": "手元にあるが残りの支払いもあり、仕事の後に心の中で音楽を続けられない。",
+          "limit": "一時点の疲れで、将来も作れないと決まったわけではない。",
+          "refs": [
+            "original-edition"
+          ]
+        }
+      ],
+      "synthesis": "道具があることと、それを自由に使えることを分ける。",
+      "refs": [
+        "original-edition"
+      ],
+      "sectionIds": [
+        "mick-radio",
+        "mick-work"
+      ]
+    },
+    {
+      "id": "biff",
+      "title": "翻訳者の読みと、手紙の差し出す別の見方",
+      "context": "村上春樹の公開エッセイは聞き手に注目する。そこへ本人の手紙を重ねる。",
+      "sides": [
+        {
+          "label": "人々の苦しみを引き受ける人",
+          "support": "村上のエッセイのように、シンガーが静かに受け入れる場に注目する。",
+          "limit": "ひとりが他の全員を理解したとまでは読めない。",
+          "refs": [
+            "murakami"
+          ]
+        },
+        {
+          "label": "別の相手に理解を求める人",
+          "support": "本人の手紙には、周囲の人について分からない気持ちが書かれている。",
+          "limit": "それまでの聞く行為が無意味だったわけではない。",
+          "refs": [
+            "original-edition"
+          ]
+        }
+      ],
+      "synthesis": "人を慰められることと、慰め合えることは区別できる。一方向だけでも援助はあるが、対称な関係は自動で生まれない。",
+      "refs": [
+        "murakami",
+        "original-edition"
+      ],
+      "sectionIds": [
+        "other-signers",
+        "letter",
+        "reading"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "friend",
+      "level": "foundation",
+      "q": "シンガーの手紙の宛先と、手紙が届いたかを説明できるか。",
+      "a": "施設にいるアントナプーロス。シンガーは書くが投函しないと語られる。下宿に来る人々への戸惑いも彼に向ける。",
+      "refs": [
+        "original-edition"
+      ],
+      "sectionIds": [
+        "letter",
+        "two-men"
+      ]
+    },
+    {
+      "id": "cafe",
+      "level": "foundation",
+      "q": "ビフの店はどの町にあるか分からなくても、何という名で、誰との接点になるか。",
+      "a": "店名はニューヨーク・カフェ。作中の町の食事処で、ビフの観察の席であると同時に、シンガーの決まった食事、ミックの夕方の居場所になる。",
+      "refs": [
+        "original-edition"
+      ],
+      "sectionIds": [
+        "biff",
+        "clock"
+      ]
+    },
+    {
+      "id": "sequence",
+      "level": "foundation",
+      "q": "最終部は四人をどう並べているか。",
+      "a": "同じ一日の朝に医師、午後にジェイク、夕方にミック、夜にビフ。ひとつの出来事を全員で解決するのでなく、それぞれの続きに分かれる。",
+      "refs": [
+        "original-edition"
+      ],
+      "sectionIds": [
+        "clock"
+      ]
+    },
+    {
+      "id": "identity",
+      "level": "compare",
+      "q": "医師とジェイクは、何に不満があり、何を相手に聞いてもらえなかったか。",
+      "a": "ともに暮らしの不正に怒るが、医師は黒人の集団的な訴え、ジェイクは労働や階級を起点にした世論への働きかけを優先する。二人の対話では手段の違いも、何を先に扱うかも折り合わない。",
+      "refs": [
+        "original-edition"
+      ],
+      "sectionIds": [
+        "copeland",
+        "politics"
+      ]
+    },
+    {
+      "id": "radio",
+      "level": "compare",
+      "q": "他人の窓の下で音楽を聞いていたころより、自分でラジオを持ったころのほうがなぜ苦しいのか。",
+      "a": "道具は手に入るが、仕事と疲れのため音楽を思い返し曲を作る時間は狭まる。支払いの心配も消えない。",
+      "refs": [
+        "original-edition"
+      ],
+      "sectionIds": [
+        "mick-radio",
+        "mick-work"
+      ]
+    },
+    {
+      "id": "aid",
+      "level": "compare",
+      "q": "ポーシャとビフが人を助ける場面を一つずつ挙げ、相手を理解することとの違いを説明しよう。",
+      "a": "ポーシャは子どもの食事を取り分ける。ビフは町を出るジェイクに金を渡す。相手の考えと完全に一致しなくても、目の前の必要に気づいて行動できる。",
+      "refs": [
+        "original-edition"
+      ],
+      "sectionIds": [
+        "portia",
+        "biff"
+      ]
+    },
+    {
+      "id": "speech",
+      "level": "synthesis",
+      "q": "シンガーの孤立を「手で話せる相手がいなかったから」と要約してよいか。",
+      "a": "訃報の後で、手で話す三人に出会って挨拶している。それでも求めた特定の友人を失ったことは埋まらない。一つの理由で本人の心や行動を決めつけない。",
+      "refs": [
+        "original-edition"
+      ],
+      "sectionIds": [
+        "two-men",
+        "other-signers"
+      ]
+    },
+    {
+      "id": "wish",
+      "level": "synthesis",
+      "q": "シンガーの沈黙は、人々の話を全部理解していた証拠になるか。",
+      "a": "ならない。訪ねる側が自分なりに理解を感じるのは事実だが、シンガーは手紙で分からないという気持ちを認めていた。",
+      "refs": [
+        "original-edition"
+      ],
+      "sectionIds": [
+        "room",
+        "letter",
+        "reading"
+      ]
+    },
+    {
+      "id": "glass",
+      "level": "synthesis",
+      "q": "最後のガラスに映るビフの顔に、何を読むか。",
+      "a": "ここまで客を観察した人が自分の顔を見つけ、他人への共感と恐れの間で揺れる。人の孤独を全部説明する答えより、答えの出ないまま朝を迎える姿勢が残る。",
+      "refs": [
+        "original-edition"
+      ],
+      "sectionIds": [
+        "biff",
+        "clock"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "edition",
+      "claim": "対象は新潮文庫の村上春樹訳（ISBN 9784102042038）。",
+      "sectionId": "two-men",
+      "locator": "新潮社の商品情報、国会図書館書誌ID 033056872の著者・ISBN・原タイトル。",
+      "refs": [
+        "edition",
+        "ndl"
+      ]
+    },
+    {
+      "id": "sequence",
+      "claim": "シンガーと友人は一緒に出勤していた。友人が施設へ送られてから、シンガーは下宿に移る。",
+      "sectionId": "two-men",
+      "locator": "第1部第1章。二人の出勤、いとこが友人を施設へ移すと決める場面、引っ越したシンガーがカフェで紙に注文を書く場面。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "opening",
+      "claim": "友人と別れる前、シンガーは手を休めずに語り続ける。",
+      "sectionId": "two-men",
+      "locator": "第1部第1章。アントナプーロスが病院へ移る前の一週間、シンガーが別れを惜しんで手で話し続ける段落。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "singer-concept",
+      "claim": "シンガーの視点で見ると、来客たちの話を必ずしも分かってはいない。",
+      "sectionId": "room",
+      "locator": "第2部第7章、来客の特徴を封書の中で順に書いたあと、分からないから友人に書くと続く。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "envelope",
+      "claim": "手紙は別の町の友人宛てだが、書いても投函しない。",
+      "sectionId": "letter",
+      "locator": "第2部第7章。シンガーの手紙は投函されないと説明される段落と、勤務先で銀皿を彫ったあとに書く友人宛ての手紙。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "beethoven",
+      "claim": "ミックは集まりを終えた夜に、他人の家の窓の外でベートーヴェンを聞く。",
+      "sectionId": "mick-radio",
+      "locator": "第2部第1章末尾。玄関先で集まりの終わりを告げ、近所の人がカードをする家の窓に近づく場面。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "inside",
+      "claim": "ミックの心の中の部屋には音楽とシンガーがいる。",
+      "sectionId": "mick-radio",
+      "locator": "第2部第9章。学校のピアノを弾いた後、ミックがシンガーの勤め先へ向かう。音楽とシンガーがともに心の中の部屋に置かれる段落。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "wages",
+      "claim": "働き始めたミックはシンガーのラジオの分割払いを引き継ぐ。",
+      "sectionId": "mick-work",
+      "locator": "第2部第14章の家族で仕事を相談する場面から、第3部第3章のラジオの残金をミックが引き継いだと分かる段落へ。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "inner-room-lost",
+      "claim": "ミックは前のように心の中の部屋に入れず、曲が書きかけのままだと気づく。",
+      "sectionId": "mick-work",
+      "locator": "第3部第3章のミックが飲み物と甘いものを前に座る場面、書きかけの歌とラジオの支払いを考える直前。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "doctor-talk",
+      "claim": "医師は、白人のシンガーが自分の目的を理解すると考え、クリスマスの最後に必要な教育者について語る。",
+      "sectionId": "copeland",
+      "locator": "第2部第3章冒頭と第6章末尾。クリスマスの集まりで最後に残った相手に、教える人が必要だと訴える。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "willie",
+      "claim": "ポーシャは、きょうだいのウィリーが収監中に受けた被害を父に知らせる。",
+      "sectionId": "copeland",
+      "locator": "第2部第10章、ウィリーからの知らせを待つ冒頭と、その後の医師への説明。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "portia",
+      "claim": "ケリー家で働くポーシャは、昼食代の出ない子どもに残りの食事を取り分けた。",
+      "sectionId": "portia",
+      "locator": "第2部第9章冒頭、学校での昼食代と音楽のレッスンを続けられなくなった話で Portia が出る箇所。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "march",
+      "claim": "医師のワシントンへの構想と、ジェイクの訴え方は折り合わない。",
+      "sectionId": "politics",
+      "locator": "第2部第13章終盤、医師が計画を持ち出す発話の後、ジェイクが提案を返し、二人が言葉をぶつける結び。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "death-news",
+      "claim": "シンガーは病院を訪ね、職員が書いた言葉で友人の訃報を知る。",
+      "sectionId": "other-signers",
+      "locator": "第2部第15章の病院の受付。若い職員が紙に書き、シンガーが抱えてきた包みを持ったまま読む。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "signing",
+      "claim": "訃報を知った後、彼は手で話す三人に出会い、友人のことを尋ねる。",
+      "sectionId": "other-signers",
+      "locator": "第2部第15章の終盤、町で立ち寄ったビリヤード場。挨拶とアントナプーロスを知っているかの問答。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "two-bills",
+      "claim": "ビフは町を離れるジェイクに旅の金を渡す。",
+      "sectionId": "biff",
+      "locator": "第3部第2章終盤、ジェイクはいらないと言うがビフが封筒を渡す。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "glass",
+      "claim": "最終場面では、カウンターのガラスでビフが自分の顔を見る。",
+      "sectionId": "biff",
+      "locator": "第3部第4章。葬儀を思い返したビフが、カフェのカウンターのガラスに顔を見つける段落から、朝を待つ最後の文まで。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "one-day",
+      "claim": "第3部は1939年8月21日の朝・午後・夕方・夜の四章。",
+      "sectionId": "clock",
+      "locator": "第3部冒頭の日付と、朝・午後・夕方・夜の四つの章見出し。",
+      "refs": [
+        "original-edition"
+      ]
+    },
+    {
+      "id": "translator",
+      "claim": "村上はシンガーを、周囲の異なる苦しみを受け入れる人として読む。",
+      "sectionId": "reading",
+      "locator": "新潮社の訳者エッセイ、人物たちの苦悩の後、シンガーの沈黙に言及する段落。",
+      "refs": [
+        "murakami"
+      ]
+    }
+  ],
+  "seo": {
+    "title": "カーソン・マッカラーズ『心は孤独な狩人』あらすじ・相関図｜シンガーの届かない手紙を読む",
+    "description": "カーソン・マッカラーズ『心は孤独な狩人』を英語原著から解説。ミック、ジェイク、コープランド医師、ビフの関係を相関図でたどり、シンガーが出さなかった手紙と終幕の一日を読み直します。",
+    "primaryKeyword": "心は孤独な狩人",
+    "intro": "みんなが話をしに行くのはシンガーの部屋。では、その人が誰にも見せない手紙の宛先はどこか。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads 過去の指標（日本・日本語、2025年12月〜2026年11月）。正規化表記の月平均。",
+    "suggestSource": "Google 検索候補（心は孤独な狩人、心は孤独な狩人 シンガー、カーソンマッカラーズ）。候補内の出現回数であり検索回数ではない。",
+    "competitionNote": "広告競合指数は自然検索順位の難度ではない。映画と河野訳の指名検索は当解説の中心から外す。",
+    "keywords": [
+      {
+        "keyword": "心は孤独な狩人",
+        "normalized": "心 は 孤独 な 狩人",
+        "monthlySearches": 390,
+        "adsCompetitionIndex": 25,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "作品名。映画ではなく小説を扱い、村上訳は書誌を確認した範囲に限定。"
+      },
+      {
+        "keyword": "心は孤独な狩人 あらすじ",
+        "normalized": "心 は 孤独 な 狩人 あらすじ",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "三部を横断する物語の順序と聞き手の変化。"
+      },
+      {
+        "keyword": "心は孤独な狩人 解説",
+        "normalized": "心 は 孤独 な 狩人 解説",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "手紙、ラジオ、カフェのガラスをつないで読む。"
+      },
+      {
+        "keyword": "心は孤独な狩人 村上春樹",
+        "normalized": "心 は 孤独 な 狩人 村上 春樹",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 14,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "新潮文庫の版の同定と、公開エッセイの読み。"
+      },
+      {
+        "keyword": "心は孤独な狩人 登場人物",
+        "normalized": "心 は 孤独 な 狩人 登場 人物",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "検索候補は見えるが過去の広告データで量は観測できず。人物相関は読解上必要。"
+      },
+      {
+        "keyword": "心は孤独な狩人 映画",
+        "normalized": "心 は 孤独 な 狩人 映画",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "映画のキャスト・映像の解説ではない。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "心は孤独な狩人 解説",
+        "intent": "聞き手と話し手が入れ替わる構造",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "心は孤独な狩人 登場人物",
+        "intent": "シンガーの周りの人物と宛先",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "心は孤独な狩人 あらすじ",
+        "intent": "友人との離別から同日の夜までを読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "心は孤独な狩人 相関図",
+        "intent": "下宿・コープランド家・カフェのつながり",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "心は孤独な狩人 解説",
+        "intent": "会話と理解、助ける行為を区別する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "心は孤独な狩人 ラジオ",
+        "intent": "同じ品をめぐる前半と結末の違い",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "心は孤独な狩人 読書会",
+        "intent": "具体的な場面を使って自分で説明する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "心は孤独な狩人",
+        "intent": "原著3部の確認範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "心は孤独な狩人 構成",
+        "intent": "三部24章の根拠と読む順序",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "心は孤独な狩人 村上春樹",
+        "intent": "新潮文庫の版と公開資料を確かめる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "心は孤独な狩人 原文",
+        "intent": "手紙や最終頁の該当箇所へ戻る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-two-men",
+        "keyword": "心は孤独な狩人 あらすじ",
+        "intent": "町にひとりになる前は、二人だった",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-room",
+        "keyword": "心は孤独な狩人 登場人物",
+        "intent": "同じ部屋に行く四人が、同じ人に会っているとは限らない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-letter",
+        "keyword": "心は孤独な狩人 シンガー 手紙",
+        "intent": "紙に刻んだ言葉は、どこにしまわれるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-mick-radio",
+        "keyword": "心は孤独な狩人 ミック 音楽",
+        "intent": "会が終わった夜に、はじめて音楽の時間が始まる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-mick-work",
+        "keyword": "心は孤独な狩人 ラジオ",
+        "intent": "ラジオが自分のものになる。なのに、音楽は遠くなる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-copeland",
+        "keyword": "心は孤独な狩人 コープランド",
+        "intent": "パーティーに来たのは、理解者か、それとも話せる白人か",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-politics",
+        "keyword": "心は孤独な狩人 ジェイク",
+        "intent": "同じ聞き役を持つ二人が、直接話すと噛み合わない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-portia",
+        "keyword": "心は孤独な狩人 ポーシャ",
+        "intent": "世の中を変える話の隣で、今夜を回している人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-other-signers",
+        "keyword": "心は孤独な狩人 結末",
+        "intent": "最後にも、同じ言葉で話せる人には会っている",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-biff",
+        "keyword": "心は孤独な狩人 ビフ",
+        "intent": "よく見る人は、すべて分かる人ではない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-clock",
+        "keyword": "心は孤独な狩人 あらすじ",
+        "intent": "一室に集まった話を、一日の四つの時刻へ解く",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-reading",
+        "keyword": "心は孤独な狩人 村上春樹",
+        "intent": "受け止める人という読みと、別の向きに話す人という読み",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-singer",
+        "keyword": "心は孤独な狩人 ジョン・シンガー",
+        "intent": "聞かれる側ではない聞き手",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-spiros",
+        "keyword": "心は孤独な狩人 スピロス・アントナプーロス",
+        "intent": "シンガーが語りかける友人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-mick",
+        "keyword": "心は孤独な狩人 ミック・ケリー",
+        "intent": "音楽と働く時間",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-copeland",
+        "keyword": "心は孤独な狩人 コープランド医師",
+        "intent": "尊重と正義を求める人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-jake",
+        "keyword": "心は孤独な狩人 ジェイク・ブラウント",
+        "intent": "自分の知った仕組みを語る人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-biff",
+        "keyword": "心は孤独な狩人 ビフ・ブラノン",
+        "intent": "見て、少し手を貸す人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-portia",
+        "keyword": "心は孤独な狩人 ポーシャ",
+        "intent": "食べることと知らせを支える",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-willie",
+        "keyword": "心は孤独な狩人 ウィリー",
+        "intent": "政治の話の前に被害を受けた人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-inside",
+        "keyword": "心は孤独な狩人 心の中の部屋",
+        "intent": "音楽を保つためのひとりの時間",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-cafe",
+        "keyword": "心は孤独な狩人 ニューヨーク・カフェ",
+        "intent": "語らなくても居合わせられる場所",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-mail",
+        "keyword": "心は孤独な狩人 投函しない手紙",
+        "intent": "語られる相手に届かない説明",
+        "evidence": "editorial_candidate"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.shinchosha.co.jp/book/204203/",
+        "note": "新潮社で村上訳の版を区別し、概要を確認できる。こちらでは英語原著の場面へ戻す。"
+      },
+      {
+        "url": "https://www.arts.gov/initiatives/nea-big-read/heart-lonely-hunter",
+        "note": "公的な原著の読書案内は人物を個別に説明する。こちらは手紙の向きとラジオの二重性を相関図・対照で確認する。"
+      }
+    ],
+    "angle": "聞き手シンガーにも聞き手が欲しかった。送らない手紙を、同じ町で起きる援助・労働・語りと照らし、孤独を性格の説明に閉じ込めない。"
+  }
+}

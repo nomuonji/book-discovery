@@ -87,7 +87,7 @@
       }
     ]
   },
-  "scope": "全作品（前篇52章、後篇74章、各序文）が完成対象。71章と両篇序文に重点箇所の部分確認記録。今回取得した原文の位置と以前の記録を区別し、過去の根拠全件の再照合は未完。牛島訳本文と全巻の正式検収は未完。",
+  "scope": "全作品（前篇52章、後篇74章、各序文）が完成対象。80章と両篇序文に重点箇所の部分確認記録。今回取得した原文位置と以前の記録を区別し、過去の根拠全件の再照合は未完。牛島訳本文と全巻の正式検収は未完。",
   "question": "人は物語によって生き方を作るとき、他者の現実や自分の名声とどう向き合うのか。",
   "thesis": "騎士道物語を現実へ持ち込む読者の冒険は、後篇で自分自身が読まれる物語の主人公の冒険へ変わる。善意と結果、認識と他者の判断、名声と自己像の緊張が全作品を理解する入口になる。現時点の編集上の仮説であり、全章の検収を経て確定する。",
   "thesisRefs": [
@@ -547,6 +547,46 @@
       "checked": "2026-12-15",
       "evidenceClass": "同一原典の章別参照",
       "accessNote": "今回取得した抽出本文：13章10–21・33–43行、14章173–184行、15章185–190・193–203行。 章全体の精読ではない。"
+    },
+    {
+      "id": "p2-poetry",
+      "title": "後篇16章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_100.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回取得した抽出本文：258–264行。章全体の精読ではない。"
+    },
+    {
+      "id": "p2-lions",
+      "title": "後篇17・18章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_101.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回取得した抽出本文：17章45–66・82–85・94–113行、18章170–181・237–240行。章全体の精読ではない。"
+    },
+    {
+      "id": "p2-wedding",
+      "title": "後篇19〜21章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_101.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回取得した抽出本文：19章286–298行、20章337–343行、21章489–513行。章全体の精読ではない。"
+    },
+    {
+      "id": "p2-cave",
+      "title": "後篇22〜24章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_102.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回取得した抽出本文：22章8–12・33–58・59–74行、23章95–98・138–173行、24章188–191行。章全体の精読ではない。"
     }
   ],
   "concepts": [
@@ -1432,6 +1472,69 @@
         "p2-mirrors",
         "p2-revision"
       ]
+    },
+    {
+      "id": "poetry-autonomy",
+      "heading": "父親が望む学問と子どもの詩作はどう両立するか",
+      "stance": "後篇16章",
+      "body": "ドン・ディエゴは息子に法律や神学を学んでほしいが、主人公は徳を教えることと進路を強制することを区別する。生活のために学ぶ必要のない条件では本人の関心を尊重すべきだと述べる。騎士道を強く信奉する主人公にも、他者の選択を認める判断がある。ただし経済的余裕を前提とする発言で、無条件の自由教育論ではない。",
+      "refs": [
+        "p2-poetry"
+      ]
+    },
+    {
+      "id": "lion-valour",
+      "heading": "ライオンに勝ったことと勇気を示したことは同じか",
+      "stance": "後篇17章",
+      "body": "ディエゴは成功の見込みを欠く行為を無謀と判断する。ライオンが自ら争わなかった結果を、主人公は勇気の証明として受け取り、新たな名を名乗る。勇気そのもの、周囲への負担、相手の反応、後から語られる名誉を区別すると、本人の自己評価と出来事の意味がずれる仕組みが見える。",
+      "refs": [
+        "p2-lions"
+      ]
+    },
+    {
+      "id": "lorenzo-judgment",
+      "heading": "正気と狂気を一つの評価に還元できない理由",
+      "stance": "後篇18章",
+      "body": "ロレンソは主人公の騎士道への固執を疑いながら、文学的な議論を交わす。詩を褒められると喜ぶ彼自身も、語り手からお世辞の力を示す例として扱われる。人物を評価する側も自己愛から自由ではない。これは主人公の判断だけを笑えば済む作品ではないことを示す。",
+      "refs": [
+        "p2-lions"
+      ]
+    },
+    {
+      "id": "marriage-choice",
+      "heading": "結婚をめぐる原則と個別の正義はなぜ衝突するか",
+      "stance": "後篇19・21章",
+      "body": "キテリアとバシリオの関係をめぐり、主人公は当初、親が結婚相手の選択に関与する理由を説く。ところが当人同士が自由な意思を表明し結婚を再確認すると、主人公は二人を擁護する。原則の適用が具体的な状況によって変わる一例である。ただし策略を正当化する言葉が、現代的な意味での同意の倫理をすべて満たすわけではない。",
+      "refs": [
+        "p2-wedding"
+      ]
+    },
+    {
+      "id": "master-burden",
+      "heading": "主人の責任という自己像と従者の生活",
+      "stance": "後篇20章",
+      "body": "眠るサンチョに向かい、主人公は従者の生活を支えることが主人の負担だと語る。直後のサンチョの関心は食事に向かう。ここでは主従制の正当化を語る側と日々の必要を生きる側の視点が並ぶ。前篇の報酬問題や後篇の統治の議論を読むとき、主人公の自己評価をそのまま現実とみなさないことが重要になる。",
+      "refs": [
+        "p2-wedding"
+      ]
+    },
+    {
+      "id": "erudition-use",
+      "heading": "知識を増やすことと知恵を得ることの違い",
+      "stance": "後篇22章",
+      "body": "洞窟への案内人は多数の典拠を用いた著作計画を誇る。サンチョは役に立たない起源の問いを重ね、その知識欲を戯画化する。主人公も無益な調査を批判する。前篇の文学批評と同様に、情報の量や権威だけでは知的価値を保証しないという読解が可能になる。",
+      "refs": [
+        "p2-cave"
+      ]
+    },
+    {
+      "id": "cave-testimony",
+      "heading": "モンテシーノスの洞窟で何が本当に起きたのか",
+      "stance": "後篇23・24章",
+      "body": "主人公の体験談と同行者が測った時間は一致せず、サンチョは自ら作ったドルシネーアの魔法の話が再現されたことから疑う。さらに物語の翻訳者が伝えるシデ・ハメーテの注記は真偽の判断を読者に委ねる。体験者の確信、他者の観察、語り手の留保を分ける必要がある。夢・虚構・意図的な創作のどれかに決めつけると、この多層的な語りの機能を見失う。",
+      "refs": [
+        "p2-cave"
+      ]
     }
   ],
   "arguments": [
@@ -1617,13 +1720,27 @@
       "refs": [
         "p2-mirrors"
       ]
+    },
+    {
+      "q": "ライオンの場面ではなぜ、勇気を示したことと正しい行為をしたことを分ける必要があるか。",
+      "a": "危険に向かう意志が本物でも、その必要性や他者への負担、結果の解釈の正当性は別問題だから。",
+      "refs": [
+        "p2-lions"
+      ]
+    },
+    {
+      "q": "洞窟の語りについて、主人公の確信だけで事実を認定できないのはなぜか。",
+      "a": "同行者の時間の観察と食い違い、サンチョが知る虚構が現れ、語り手も真偽を留保するため。",
+      "refs": [
+        "p2-cave"
+      ]
     }
   ],
   "coverage": [
     {
       "label": "前篇一",
       "question": "前篇第1〜21章の問い・論点を全作品の主題に接続する。",
-      "state": "制作中（未確認章あり）",
+      "state": "重点箇所の部分確認 21/21章（正式検収前）",
       "refs": [
         "v1",
         "catalog"
@@ -1632,7 +1749,7 @@
     {
       "label": "前篇二",
       "question": "前篇第22〜34章の問い・論点を全作品の主題に接続する。",
-      "state": "制作中（未確認章あり）",
+      "state": "重点箇所の部分確認 13/13章（正式検収前）",
       "refs": [
         "v2",
         "catalog"
@@ -1641,7 +1758,7 @@
     {
       "label": "前篇三",
       "question": "前篇第35〜52章の問い・論点を全作品の主題に接続する。",
-      "state": "制作中（未確認章あり）",
+      "state": "重点箇所の部分確認 18/18章（正式検収前）",
       "refs": [
         "v3",
         "catalog"
@@ -1650,7 +1767,7 @@
     {
       "label": "後篇一",
       "question": "後篇第1〜24章の問い・論点を全作品の主題に接続する。",
-      "state": "制作中（未確認章あり）",
+      "state": "重点箇所の部分確認 24/24章（正式検収前）",
       "refs": [
         "v4",
         "catalog"
@@ -1659,7 +1776,7 @@
     {
       "label": "後篇二",
       "question": "後篇第25〜49章の問い・論点を全作品の主題に接続する。",
-      "state": "制作中（未確認章あり）",
+      "state": "重点箇所の部分確認 0/25章（正式検収前）",
       "refs": [
         "v5",
         "catalog"
@@ -1668,7 +1785,7 @@
     {
       "label": "後篇三",
       "question": "後篇第50〜74章の問い・論点を全作品の主題に接続する。",
-      "state": "制作中（未確認章あり）",
+      "state": "重点箇所の部分確認 4/25章（正式検収前）",
       "refs": [
         "v6",
         "catalog"
@@ -2643,92 +2760,110 @@
     },
     {
       "part": "後篇 第16章",
-      "title": "第16章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "父親が望む学問と子どもの詩作はどう両立するか",
+      "sectionIds": [
+        "poetry-autonomy"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-poetry"
       ]
     },
     {
       "part": "後篇 第17章",
-      "title": "第17章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "ライオンに勝ったことと勇気を示したことは同じか",
+      "sectionIds": [
+        "lion-valour"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-lions"
       ]
     },
     {
       "part": "後篇 第18章",
-      "title": "第18章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "正気と狂気を一つの評価に還元できない理由",
+      "sectionIds": [
+        "lorenzo-judgment"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-lions"
       ]
     },
     {
       "part": "後篇 第19章",
-      "title": "第19章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "結婚をめぐる原則と個別の正義はなぜ衝突するか",
+      "sectionIds": [
+        "marriage-choice"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-wedding"
       ]
     },
     {
       "part": "後篇 第20章",
-      "title": "第20章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "主人の責任という自己像と従者の生活",
+      "sectionIds": [
+        "master-burden"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-wedding"
       ]
     },
     {
       "part": "後篇 第21章",
-      "title": "第21章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "結婚をめぐる原則と個別の正義はなぜ衝突するか",
+      "sectionIds": [
+        "marriage-choice"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-wedding"
       ]
     },
     {
       "part": "後篇 第22章",
-      "title": "第22章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "知識を増やすことと知恵を得ることの違い",
+      "sectionIds": [
+        "erudition-use"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-cave"
       ]
     },
     {
       "part": "後篇 第23章",
-      "title": "第23章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "モンテシーノスの洞窟で何が本当に起きたのか",
+      "sectionIds": [
+        "cave-testimony"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-cave"
       ]
     },
     {
       "part": "後篇 第24章",
-      "title": "第24章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "モンテシーノスの洞窟で何が本当に起きたのか",
+      "sectionIds": [
+        "cave-testimony"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-cave"
       ]
     },
     {
@@ -3248,9 +3383,9 @@
     }
   ],
   "gaps": [
-    "全126章中71章の部分確認記録と両篇序文。残り55章は未確認。全作品の精読・重要claim監査・合格ではない。",
-    "牛島訳本文、研究批評・歴史資料、独立視点の全重要主張査読、改訂稿の実画面、SEO競合調査は未完。次は後篇の公爵夫妻・統治・敗北等の中核を優先し、全章の解説を補う。",
-    "今回追加した後篇4資料カードの指定位置は原語公開本文の抽出結果で直接照合した。以前の出典記録の全件再検証ではない。制作と分離した反証・照合の工程を行う。"
+    "全126章中80章の部分確認記録と両篇序文。残り46章は未確認。全作品の精読・重要claim監査・合格ではない。",
+    "牛島訳本文、研究批評・歴史資料、独立視点の全重要主張査読、改訂稿の実画面、SEO競合調査は未完。次は後篇25章以降の公爵夫妻・統治・敗北等の中核を優先する。",
+    "今回追加した後篇16〜24章の4資料カードの指定位置は原語公開本文の抽出結果で直接照合した。以前の出典記録の全件再検証ではない。制作と分離した反証・照合の工程を行う。"
   ],
   "timeline": [
     {
@@ -4053,6 +4188,69 @@
         "p2-mirrors",
         "p2-revision"
       ]
+    },
+    {
+      "id": "poetry-autonomy",
+      "claim": "父の希望と本人の適性を区別し、生活費を稼ぐ必要がない場合という条件を添えて詩作を擁護する。",
+      "sectionId": "poetry-autonomy",
+      "locator": "16章258–264行。",
+      "refs": [
+        "p2-poetry"
+      ]
+    },
+    {
+      "id": "lion-valour",
+      "claim": "ディエゴは勇気と無謀を区別し、ライオンは争わずに檻へ戻り、主人公は獅子の騎士と名乗る。",
+      "sectionId": "lion-valour",
+      "locator": "17章45–66・82–85・94–113行。",
+      "refs": [
+        "p2-lions"
+      ]
+    },
+    {
+      "id": "lorenzo-judgment",
+      "claim": "ロレンソは主人公に理性的な瞬間があると判断し、その賞賛を喜ぶ姿は語り手によって皮肉られる。",
+      "sectionId": "lorenzo-judgment",
+      "locator": "18章170–181・237–240行。",
+      "refs": [
+        "p2-lions"
+      ]
+    },
+    {
+      "id": "marriage-choice",
+      "claim": "第19章で親の選択権を擁護する主人公は、第21章でキテリアとバシリオの結婚を擁護する。",
+      "sectionId": "marriage-choice",
+      "locator": "19章286–298行、21章489–513行。",
+      "refs": [
+        "p2-wedding"
+      ]
+    },
+    {
+      "id": "master-burden",
+      "claim": "主人公は従者の生活を支える責任を語り、目覚めたサンチョは祝宴の食事に関心を向ける。",
+      "sectionId": "master-burden",
+      "locator": "20章337–343行。",
+      "refs": [
+        "p2-wedding"
+      ]
+    },
+    {
+      "id": "erudition-use",
+      "claim": "案内人の著作計画を聞いたサンチョは起源について奇問を発し、主人公は理解に寄与しない調査を批判する。",
+      "sectionId": "erudition-use",
+      "locator": "22章33–58行。",
+      "refs": [
+        "p2-cave"
+      ]
+    },
+    {
+      "id": "cave-testimony",
+      "claim": "主人公は洞窟内で三日を過ごしたと語るが同行者は一時間余りと述べ、シデ・ハメーテの注記は真偽を断定しない。",
+      "sectionId": "cave-testimony",
+      "locator": "23章95–98・138–173行、24章188–191行。",
+      "refs": [
+        "p2-cave"
+      ]
     }
   ],
   "relationGroups": [
@@ -4687,6 +4885,48 @@
         "anchor": "concept-teresa",
         "keyword": "ドンキホーテ テレサ パンサ",
         "intent": "家族の生活から出世を評価する人物",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-poetry-autonomy",
+        "keyword": "ドンキホーテ 詩 教育",
+        "intent": "父親が望む学問と子どもの詩作はどう両立するか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-lion-valour",
+        "keyword": "ドンキホーテ 獅子の騎士 勇気",
+        "intent": "ライオンに勝ったことと勇気を示したことは同じか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-lorenzo-judgment",
+        "keyword": "ドンキホーテ ロレンソ 正気 狂気",
+        "intent": "正気と狂気を一つの評価に還元できない理由",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-marriage-choice",
+        "keyword": "ドンキホーテ バシリオ キテリア 結婚",
+        "intent": "結婚をめぐる原則と個別の正義はなぜ衝突するか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-master-burden",
+        "keyword": "ドンキホーテ サンチョ 主従 責任",
+        "intent": "主人の責任という自己像と従者の生活",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-erudition-use",
+        "keyword": "ドンキホーテ 人文主義者 知識",
+        "intent": "知識を増やすことと知恵を得ることの違い",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-cave-testimony",
+        "keyword": "ドンキホーテ モンテシーノスの洞窟 意味",
+        "intent": "モンテシーノスの洞窟で何が本当に起きたのか",
         "evidence": "editorial_candidate"
       }
     ],

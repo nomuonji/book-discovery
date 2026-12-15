@@ -35,3 +35,52 @@
 .library-shelf-nav a span{font-size:.8rem;line-height:1.45;color:var(--muted)}
 .library-shelf-card h3{margin-top:0}
 .library-shelf-card p:last-child{margin-bottom:0}
+
+/* Shared reading-room identity, not a second standalone microsite. */
+.library-shell.reading-interior{max-width:1160px!important;padding-inline:clamp(16px,3vw,36px);line-height:1.85}
+.library-shell .library-breadcrumb{border-bottom:1px solid var(--border);padding-bottom:14px;margin-bottom:24px;font-size:.78rem}
+.library-index-masthead h1{font-size:clamp(2.3rem,5vw,4rem);margin:0;letter-spacing:-.06em;color:inherit}
+.library-index-masthead p{max-width:46rem}
+.library-masthead-links{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;font-size:.82rem;margin-top:12px}
+.library-masthead-links a{color:inherit;text-decoration:underline;text-underline-offset:4px}
+.library-index .library-shelf-nav{margin:0}
+.library-index section{margin:36px 0 48px}
+.library-index section>h2{padding:0 0 14px;border-bottom:2px solid var(--foreground);letter-spacing:-.045em}
+.library-shelf-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+.library-shelf-card{display:grid;grid-template-columns:minmax(84px,112px) minmax(0,1fr);gap:17px;padding:18px;min-width:0;background:var(--card);border:1px solid var(--border);border-top:3px solid var(--accent);align-items:start}
+.library-card-cover-link{display:block;min-width:0;text-decoration:none}
+.library-cover{aspect-ratio:5/7;width:100%;position:relative;background:#3a3039;color:#f7eadc;overflow:hidden;border:1px solid #9e8a80;box-shadow:4px 4px 0 #b9a99a}
+.library-cover-art{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:10% 12%;border-left:5px solid #b68477;overflow:hidden}
+.library-cover-art span{font:700 8px/1.4 var(--font-geist-mono),monospace;letter-spacing:.08em}
+.library-cover-art strong{font:650 clamp(.8rem,1.4vw,1.2rem)/1.45 "Yu Mincho","Hiragino Mincho ProN",serif;overflow-wrap:anywhere}
+.library-cover-art small{font-size:.7rem;line-height:1.35}
+.library-cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--card);color:transparent}
+.library-card-copy{min-width:0;display:flex;flex-direction:column;gap:6px}
+.library-card-copy p,.library-shell .library-card-copy p{margin:0}
+.library-card-copy h3,.library-shell .library-card-copy h3{font:700 clamp(1.12rem,2vw,1.42rem)/1.45 "Yu Mincho","Hiragino Mincho ProN",serif;margin:0;overflow-wrap:anywhere}
+.library-card-copy h3 a:hover{color:var(--accent);text-decoration:underline}
+.library-card-eyebrow{font-size:.67rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.library-card-author{font-size:.8rem;color:var(--muted)}
+.library-card-description{font-size:.84rem;line-height:1.7;color:var(--muted);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.library-card-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin-top:9px;font-size:.78rem;font-weight:700}
+.library-card-actions a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.library-card-actions .library-primary-link{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;background:var(--accent);color:#fff;text-decoration:none}
+.library-primary-link:hover{background:var(--accent-hover)}
+.library-book-hero{display:grid;grid-template-columns:minmax(120px,200px) minmax(0,1fr);gap:clamp(20px,4vw,52px);padding:clamp(18px,3vw,34px);margin:0 0 20px;background:var(--card);border:1px solid var(--border);border-top:5px solid var(--accent)}
+.library-book-jacket{max-width:200px;min-width:0}.library-book-jacket p{font-size:.7rem;line-height:1.55;color:var(--muted);margin:12px 0 0}
+.library-book-heading{min-width:0}.library-book-heading .reading-interior-kicker{margin-bottom:4px}
+.library-book-heading h1{font-size:clamp(1.8rem,4.5vw,3.4rem);margin:0 0 4px;letter-spacing:-.055em}
+.library-book-byline{color:var(--muted);font-weight:600}
+.library-book-facts{display:grid;gap:5px;font-size:.83rem;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:10px 0}
+.library-book-facts div{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:8px}.library-book-facts dt{color:var(--muted)}.library-book-facts dd{margin:0}
+.library-book-disclaimer{display:block;font-size:.65rem;color:var(--muted);margin-top:8px}
+.library-book-lead{font-size:clamp(.95rem,1.8vw,1.13rem);line-height:1.85;font-weight:600;margin-top:16px!important}
+.library-article>aside,.library-article>details,.library-article>section,.library-article>.library-entry-nav,.library-end-nav{max-width:920px;margin-inline:auto}
+.library-article section>h2{border-bottom:1px solid var(--border);padding-bottom:10px}
+.library-article .library-spoiler>summary,.library-article .library-fold[data-reading-details]>summary{border-left:4px solid var(--accent);padding:16px 18px;background:var(--card)}
+.library-end-nav{display:flex;flex-wrap:wrap;gap:12px 24px;border-top:1px solid var(--border);padding-top:22px;margin-top:32px}.library-end-nav a{color:var(--accent);font-weight:650;text-decoration:underline;text-underline-offset:3px}
+.library-home-section{margin-block:48px 64px}.library-home-section .library-shelf-grid{margin-top:24px}
+@media(max-width:720px){.library-shelf-grid{grid-template-columns:1fr;gap:12px}.library-shelf-card{grid-template-columns:80px minmax(0,1fr);padding:14px;gap:14px}.library-book-hero{grid-template-columns:100px minmax(0,1fr);gap:14px;padding:15px}.library-book-jacket p{font-size:.65rem}.library-book-heading h1{font-size:clamp(1.35rem,5.8vw,2rem)}.library-book-facts div{grid-template-columns:1fr;gap:0}.library-book-actions{gap:10px}.library-book-heading .reading-interior-kicker{font-size:.65rem}.library-book-lead{font-size:.9rem}.library-book-facts{font-size:.76rem}.library-card-description{-webkit-line-clamp:2}}
+@media(max-width:420px){.library-book-hero{grid-template-columns:78px minmax(0,1fr);gap:12px}.library-book-actions .library-primary-link{font-size:.75rem;padding:7px 8px}.library-book-jacket .library-cover-art span{font-size:6px}}
+
+.library-book-intro{grid-column:1/-1;border-top:1px solid var(--border);padding-top:12px}.library-book-intro .library-book-lead{margin:0!important;max-width:850px}.library-book-intro:empty{display:none}.library-book-intro h2{margin-top:0}.library-book-hero{row-gap:18px}@media(max-width:720px){.library-book-intro{padding-top:12px}.library-book-intro .library-book-lead{font-size:1rem}}

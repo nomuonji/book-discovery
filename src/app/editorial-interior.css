@@ -147,3 +147,5 @@ footer.border-t .border-\[var\(--border\)\]{border-color:#74616c!important}
 .reading-chapter-index li a small{color:#7b6d6c;font-size:11px}
 .reading-chapter-index li a>span:last-child{color:#9a6174}
 @media(max-width:750px){.reading-chapter-index{grid-template-columns:1fr;gap:18px}.reading-chapter-index li a{grid-template-columns:24px minmax(0,1fr) 16px}.reading-chapter-index li a small{grid-column:2;grid-row:2}.reading-chapter-index li a>span:last-child{grid-column:3;grid-row:1/3}}
+
+.reading-guide-bridge{border-top:4px solid var(--accent);border-bottom:1px solid var(--border);background:var(--card);padding:clamp(18px,3vw,30px)}.reading-guide-bridge .reading-inline-link{display:block;margin-top:12px;width:fit-content}

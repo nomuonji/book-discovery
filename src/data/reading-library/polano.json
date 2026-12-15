@@ -1,0 +1,1246 @@
+{
+  "slug": "miyazawa-polano-plaza",
+  "title": "ポラーノの広場",
+  "author": "宮沢賢治",
+  "isbn": "9784101092089",
+  "edition": "新潮文庫（表題作のみ）",
+  "kind": "fiction",
+  "status": "draft",
+  "scope": "青空文庫の公開原著（講談社文庫・天沢退二郎編底本）の表題作、全6区分の主要場面を参照。新潮文庫収録の残り16編、本文異同、初期稿は対象外。原稿の空白を補作しない。",
+  "question": "なぜ少年たちは、探していた伝説の広場を自分たちで作ることになるのか。",
+  "thesis": "幻想的な探索が、労働・教育・政治・生産の条件を共同で作り直す試みへ転じる。理想は単に発見される場所ではなく、異なる能力や生活条件をもつ者が実際の活動を組み立てる過程として描かれる。",
+  "thesisRefs": [
+    "ch1",
+    "ch2",
+    "ch3",
+    "ch6"
+  ],
+  "sources": [
+    {
+      "id": "edition",
+      "title": "ポラーノの広場",
+      "publisher": "新潮社",
+      "url": "https://www.shinchosha.co.jp/book/109208/",
+      "type": "対象版書誌",
+      "checked": "2026-12-15",
+      "evidenceClass": "書誌",
+      "accessNote": "ISBN9784101092089。童話17編を収録する文庫。対象は表題作のみ。"
+    },
+    {
+      "id": "text",
+      "title": "ポラーノの広場",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/000081/files/1935_19925.html",
+      "type": "公開原著",
+      "checked": "2026-12-15",
+      "evidenceClass": "本文",
+      "accessNote": "講談社文庫・天沢退二郎編を底本とする公開本文。新潮文庫の異同は未確認。原稿空白の注記を保持。"
+    },
+    {
+      "id": "tada",
+      "title": "「ポラーノの広場」論 : 初期形態と最終形態",
+      "publisher": "多田幸正『日本文学』37(3), 42–53, 1988",
+      "url": "https://www.jstage.jst.go.jp/article/nihonbungaku/37/3/37_KJ00009875083/_article/-char/ja/",
+      "type": "論文抄録",
+      "checked": "2026-12-15",
+      "evidenceClass": "第三者批評",
+      "accessNote": "鉛筆稿と黒インク修正稿、物々交換から産業組合への転換を論じる抄録のみ。"
+    },
+    {
+      "id": "goshima",
+      "title": "もの足りない農本主義",
+      "publisher": "五嶋千夏『日本文学』62(6), 36–47, 2013",
+      "url": "https://www.jstage.jst.go.jp/article/nihonbungaku/62/6/62_36/_article/-char/ja",
+      "type": "論文抄録",
+      "checked": "2026-12-15",
+      "evidenceClass": "第三者批評",
+      "accessNote": "『家の光』との比較から地域社会構想への近接性を論じる抄録のみ。"
+    },
+    {
+      "id": "ch1",
+      "title": "ポラーノの広場 第1区分",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/000081/files/1935_19925.html",
+      "type": "同一本文の章別参照",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一一次資料",
+      "accessNote": "山羊の返却、地図への関心、日曜も働くファゼーロ（29–111行）。"
+    },
+    {
+      "id": "ch2",
+      "title": "ポラーノの広場 第2区分",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/000081/files/1935_19925.html",
+      "type": "同一本文の章別参照",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一一次資料",
+      "accessNote": "つめくさの数字と音、語り手の懐疑、ミーロの探索（115–279行、特に182–203、261–279）。"
+    },
+    {
+      "id": "ch3",
+      "title": "ポラーノの広場 第3区分",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/000081/files/1935_19925.html",
+      "type": "同一本文の章別参照",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一一次資料",
+      "accessNote": "酒と水、広場の所有、演奏と権力、別れ（280–477行、特に325–351、458–476）。"
+    },
+    {
+      "id": "ch4",
+      "title": "ポラーノの広場 第4区分",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/000081/files/1935_19925.html",
+      "type": "同一本文の章別参照",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一一次資料",
+      "accessNote": "警察からの呼出しと失踪についての聴取（478–598行、特に525–553）。"
+    },
+    {
+      "id": "ch5",
+      "title": "ポラーノの広場 第5区分",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/000081/files/1935_19925.html",
+      "type": "同一本文の章別参照",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一一次資料",
+      "accessNote": "毒蛾、再会、会社の経営についての証言（599–730行、特に638–659、697–730）。"
+    },
+    {
+      "id": "ch6",
+      "title": "ポラーノの広場 第6区分",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/000081/files/1935_19925.html",
+      "type": "同一本文の章別参照",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一一次資料",
+      "accessNote": "ファゼーロの技能習得、廃工場、学習と協同、歌と後日談（731–907行）。"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "kust",
+      "name": "レオーノ・キュースト",
+      "label": "知識を持つが生活条件の異なる語り手",
+      "explanation": "地図や学習の支援を申し出る。農村の若者と同じ身体・生活経験を持たないと認め、自らの職業を続ける。善意と参加可能性を区別する人物。",
+      "example": "第六区分で加入を思い立つが考え直す。",
+      "refs": [
+        "ch1",
+        "ch6"
+      ]
+    },
+    {
+      "id": "fazero",
+      "name": "ファゼーロ",
+      "label": "探す者から作る者へ",
+      "explanation": "雇われて働く少年。失踪後、皮革工場で技能を身につけ、仲間と生産の計画を進める。語り手の救済だけで成立する成功ではない。",
+      "example": "日曜も働くと語る第一章と、技能を説明する第六章。",
+      "refs": [
+        "ch1",
+        "ch6"
+      ]
+    },
+    {
+      "id": "miro",
+      "name": "ミーロ",
+      "label": "歌と探索を担う仲間",
+      "explanation": "羊飼いで、周囲の変化に注意を向ける。後には食品加工の技能も共同の仕事に持ち込む。歌と生産をつなぐ存在。",
+      "example": "第二章の探索と第六章の工場計画。",
+      "refs": [
+        "ch2",
+        "ch6"
+      ]
+    },
+    {
+      "id": "rozaro",
+      "name": "ロザーロ",
+      "label": "雇用関係に拘束される姉",
+      "explanation": "ファゼーロが雇い主の元に戻ろうとする理由。彼女自身が望まない移動を求められていることは弟の説明を通じて分かる。",
+      "example": "第二・三章の弟の発言と第六章の工場参加の話。",
+      "refs": [
+        "ch2",
+        "ch3",
+        "ch6"
+      ]
+    },
+    {
+      "id": "destupago",
+      "name": "デストゥパーゴ",
+      "label": "所有と権力、経営の失敗",
+      "explanation": "県議員で会社を経営する人物。広場で威圧的に振る舞うが、後に薬品価格下落と会社の損失を説明する。その説明は本人の証言である。",
+      "example": "第三章の広場と第五章の再会。",
+      "refs": [
+        "ch1",
+        "ch3",
+        "ch5"
+      ]
+    },
+    {
+      "id": "temo",
+      "name": "テーモ",
+      "label": "雇用と政治的従属の結節点",
+      "explanation": "ファゼーロの雇い主であり、デストゥパーゴの集まりではその権威に従う。少年の自由時間と姉の選択を制約する。",
+      "example": "第一章の鞭と第三章の酒席での態度。",
+      "refs": [
+        "ch1",
+        "ch2",
+        "ch3"
+      ]
+    },
+    {
+      "id": "clover",
+      "name": "つめくさの灯",
+      "label": "伝説を読む手掛かり",
+      "explanation": "少年たちは花の数字を手掛かりとするが、キューストは見間違いを疑う。感覚の共有と解釈の不一致が共存する。",
+      "example": "第二章の数の読み取りと音の探索。",
+      "refs": [
+        "ch2"
+      ]
+    },
+    {
+      "id": "plaza",
+      "name": "ポラーノの広場",
+      "label": "発見対象から共同制作の目的へ",
+      "explanation": "伝説上の祝祭の場が政治家の酒席と重なることで失望が生まれる。若者たちは既存の場を奪い返すのではなく、新しい場を作ろうとする。",
+      "example": "第三章の所有の主張と第六章の共同制作。",
+      "refs": [
+        "ch3",
+        "ch6"
+      ]
+    },
+    {
+      "id": "factory",
+      "name": "旧工場",
+      "label": "失敗した資産を別の規模で使う場",
+      "explanation": "会社の失敗した設備を若者たちは小規模な生産に活用しようとする。価格変動のリスクは消えないが、生産目的と規模を再検討する。",
+      "example": "第五章の会社の説明と第六章の設備の相談。",
+      "refs": [
+        "ch5",
+        "ch6"
+      ]
+    },
+    {
+      "id": "study",
+      "name": "共同学習",
+      "label": "時間と知識へのアクセスの再設計",
+      "explanation": "働く若者は学校の学生と同じ時間を持てない。共通の本を読み、定期的に互いに教える構想を語る。",
+      "example": "第六章の学習時間についての対話。",
+      "refs": [
+        "ch6"
+      ]
+    },
+    {
+      "id": "song",
+      "name": "広場の歌",
+      "label": "共同体を持ち運ぶ形式",
+      "explanation": "権力者が音楽を支配する場面に対し、終盤では仲間自身の歌が生まれる。最後の楽譜は離れた語り手に届き、作者の一部は確定しない。",
+      "example": "第三章の演奏と第六章末尾の楽譜。",
+      "refs": [
+        "ch3",
+        "ch6"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "kust",
+      "to": "fazero",
+      "label": "地図・学習支援と異なる生活経験",
+      "refs": [
+        "ch1",
+        "ch6"
+      ]
+    },
+    {
+      "from": "fazero",
+      "to": "miro",
+      "label": "探索・共同生産の仲間",
+      "refs": [
+        "ch2",
+        "ch6"
+      ]
+    },
+    {
+      "from": "fazero",
+      "to": "rozaro",
+      "label": "姉を残せないという葛藤",
+      "refs": [
+        "ch3"
+      ]
+    },
+    {
+      "from": "temo",
+      "to": "fazero",
+      "label": "雇用と自由時間の制約",
+      "refs": [
+        "ch1"
+      ]
+    },
+    {
+      "from": "temo",
+      "to": "destupago",
+      "label": "権威への従属",
+      "refs": [
+        "ch2",
+        "ch3"
+      ]
+    },
+    {
+      "from": "destupago",
+      "to": "plaza",
+      "label": "集まりの所有・支配",
+      "refs": [
+        "ch3"
+      ]
+    },
+    {
+      "from": "destupago",
+      "to": "factory",
+      "label": "会社経営の失敗を説明",
+      "refs": [
+        "ch5"
+      ]
+    },
+    {
+      "from": "fazero",
+      "to": "factory",
+      "label": "設備の再利用と技能",
+      "refs": [
+        "ch6"
+      ]
+    },
+    {
+      "from": "fazero",
+      "to": "plaza",
+      "label": "探すことから作ることへ",
+      "refs": [
+        "ch6"
+      ]
+    },
+    {
+      "from": "plaza",
+      "to": "clover",
+      "label": "伝説と探索の手掛かり",
+      "refs": [
+        "ch2"
+      ]
+    },
+    {
+      "from": "kust",
+      "to": "study",
+      "label": "専門知識の提供",
+      "refs": [
+        "ch6"
+      ]
+    },
+    {
+      "from": "fazero",
+      "to": "study",
+      "label": "相互学習の提案",
+      "refs": [
+        "ch6"
+      ]
+    },
+    {
+      "from": "miro",
+      "to": "song",
+      "label": "歌う仲間",
+      "refs": [
+        "ch2",
+        "ch6"
+      ]
+    },
+    {
+      "from": "plaza",
+      "to": "song",
+      "label": "共有される文化活動",
+      "refs": [
+        "ch6"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "labor",
+      "heading": "ファゼーロに日曜日がないことの意味",
+      "stance": "第一章と終盤の学習時間を比較",
+      "body": "広場探しは自由時間を持つ人の遊びとは異なる。ファゼーロは他人の仕事に従わなければならず、後には仲間が学習時間の不足を語る。文化と教育に参加する自由は、労働時間を誰が決めるかという問題に接続する。",
+      "refs": [
+        "ch1",
+        "ch6"
+      ]
+    },
+    {
+      "id": "clover",
+      "heading": "つめくさの灯は本当に地図になるのか",
+      "stance": "第二章の感覚と判断",
+      "body": "花の数字を確信する少年と、それを見間違いと疑う語り手は同じ風景の異なる読み手である。やがて音が聞こえる。伝説をただ否定するのでも、無条件に信じるのでもない探索が、この作品の現実と幻想の接点になる。",
+      "refs": [
+        "ch2"
+      ]
+    },
+    {
+      "id": "ownership",
+      "heading": "見つけた広場はなぜ理想の広場ではないのか",
+      "stance": "第三章と第六章の対照",
+      "body": "祭りの楽しさが誰にでも開かれているとは限らない。酒を断る者への反応と、演奏を支配する政治家の態度を通じて、祝祭が権威への同調を要求する場に変わる。終盤の新しい広場は、参加者自身の目的を取り戻す試みとして読める。",
+      "refs": [
+        "ch3",
+        "ch6"
+      ]
+    },
+    {
+      "id": "rozaro",
+      "heading": "ファゼーロはなぜ語り手の家に逃げ込まないのか",
+      "stance": "第二・三章の家族関係",
+      "body": "弟は姉の不利益を恐れ、語り手の提案を受け入れない。個人を逃がすだけでは残された者の従属を解決できない。キュースト自身も役所の仕事へ意識が戻ったことを振り返る。善意を持つ観察者の限界が描かれる。",
+      "refs": [
+        "ch2",
+        "ch3"
+      ]
+    },
+    {
+      "id": "police",
+      "heading": "警察の質問が示す立場の違い",
+      "stance": "第四章の聴取",
+      "body": "警察はファゼーロを雇い主の農夫として把握し、語り手の行動を疑う。キューストが風景の記憶を示しても警部は証拠として受け取らない。行政上の分類、生活上の関係、当事者の見た世界は一致しない。",
+      "refs": [
+        "ch4"
+      ]
+    },
+    {
+      "id": "failure",
+      "heading": "デストゥパーゴは単なる悪役なのか",
+      "stance": "第五章の本人の証言と第三章の対照",
+      "body": "政治家は薬品価格の変化で事業が損失を出し、未届けの醸造を巡って部下に脅迫されたと説明する。語り手はその事情を知り同情もする。本人の説明をすべて客観的事実とみなす必要はないが、支配的な振る舞いの背後に経営と制度の圧力があることを読む手掛かりになる。",
+      "refs": [
+        "ch3",
+        "ch5"
+      ]
+    },
+    {
+      "id": "skill",
+      "heading": "ファゼーロの失踪はなぜ転換点なのか",
+      "stance": "第六章で明かされる本人の話",
+      "body": "少年は雇い主のところへ戻れず、別の土地で皮革加工の技能を身につける。帰郷後はその知識を仲間の仕事に使う。語り手が想像した被害と実際に本人から聞いた経緯は異なる。本人の行動を中心に置くと、単なる救出劇ではなくなる。",
+      "refs": [
+        "ch6"
+      ]
+    },
+    {
+      "id": "reuse",
+      "heading": "失敗した会社の工場をなぜ使い直すのか",
+      "stance": "第五・六章の経済的対照",
+      "body": "同じ設備でも、かつての会社と若者たちでは生産の規模、目的、販売先が違う。彼らは地元の需要や仲間への分配を考え、設備の再利用と複数の加工を相談する。収益性は計算で実証されていないが、資本の所有だけでなく使い方を変える構想が見える。",
+      "refs": [
+        "ch5",
+        "ch6"
+      ]
+    },
+    {
+      "id": "education",
+      "heading": "学校に通えない若者はどう学ぶのか",
+      "stance": "第六章の共同学習構想",
+      "body": "学習時間と指導者の不足を本人たちが挙げ、同じ本を読んで定期的に互いに教える方法を提案する。キューストは専門知識を提供し、必要な骨組みと仕事での学習を重視する。これは個人の意欲だけでなく、知識へのアクセスを共同で変える構想である。",
+      "refs": [
+        "ch6"
+      ]
+    },
+    {
+      "id": "distance",
+      "heading": "キューストはなぜ仲間に加入しないのか",
+      "stance": "第六章の自己限定",
+      "body": "語り手は一緒に働こうと思うが、自分の育ちと身体の経験が仲間とは異なると認める。代わりに自分の仕事で貢献しようとする。共同体への共感は全員を同一の生活に従わせることではない。なお、演説中に述べる能力増加の割合は実測値ではない。",
+      "refs": [
+        "ch6"
+      ]
+    },
+    {
+      "id": "cooperative",
+      "heading": "産業組合は自給自足とどう違うのか",
+      "stance": "本文と多田幸正1988年論文の抄録",
+      "body": "終盤の会話には相互交換の構想がある一方、後日談では製品の域外販売が語られる。多田は改稿に対応する経済構想の変化を論じる。共同体の理想が市場を全面的に拒むことと同じではない点が重要である。初期稿そのものと論文全文は未照合で、改稿過程の断定は避ける。",
+      "refs": [
+        "ch6",
+        "tada"
+      ]
+    },
+    {
+      "id": "song",
+      "heading": "最後に届く歌はなぜ共同体の象徴になるのか",
+      "stance": "第三章と第六章末尾の比較",
+      "body": "初めの音楽は権威者の都合に従わされるが、最後には仲間の経験から生まれた楽譜が離れて暮らす語り手に届く。曲についての推測と歌詞を書いた人物の不明さが残る。広場を特定の場所だけでなく、共有される活動と関係として読むことができる。",
+      "refs": [
+        "ch3",
+        "ch6"
+      ]
+    },
+    {
+      "id": "criticism",
+      "heading": "農村への共感は農本ナショナリズムなのか",
+      "stance": "五嶋千夏2013年論文抄録と本文",
+      "body": "五嶋は地域社会の形成を目指す農本的志向と、国家主義的な志向を区別する。本作の産業組合を前者に近いと論じる。本文でも小さな生産、勉強、音楽の構想が具体的に語られるが、ここから作者の政治思想のすべてを確定することはできない。",
+      "refs": [
+        "ch6",
+        "goshima"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "plaza",
+      "title": "伝説の発見から共同制作へ",
+      "steps": [
+        {
+          "label": "願い",
+          "text": "自由な祝祭を求める若者は現実には労働や権力に拘束される。",
+          "refs": [
+            "ch1",
+            "ch2"
+          ]
+        },
+        {
+          "label": "矛盾",
+          "text": "発見した集まりは権威者の目的に従属している。",
+          "refs": [
+            "ch3"
+          ]
+        },
+        {
+          "label": "転換",
+          "text": "技能を身につけ、設備と教育の使い方を自分たちで考える。",
+          "refs": [
+            "ch6"
+          ]
+        },
+        {
+          "label": "読解",
+          "text": "理想の場は共同の生産と学習、文化によって作られる。",
+          "refs": [
+            "ch6"
+          ]
+        }
+      ],
+      "limit": "物語の転換点から組み立てた読解。現実の組合経営の成功を保証するものではない。",
+      "refs": [
+        "ch3",
+        "ch6"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "つめくさの数字をめぐる見解の違いは何を示すか。",
+      "a": "少年たちの伝説の読みとキューストの懐疑が共存し、音を確かめる探索につながる。",
+      "refs": [
+        "ch2"
+      ]
+    },
+    {
+      "q": "なぜ既存の広場に参加するだけでは理想が実現しないか。",
+      "a": "音楽や飲食が権威者への同調に従属し、参加者の自由な文化活動になっていない。",
+      "refs": [
+        "ch3",
+        "ch6"
+      ]
+    },
+    {
+      "q": "ファゼーロの技能習得と語り手の支援はどう違うか。",
+      "a": "本人が習得した技能が生産を支え、語り手は専門知識や人脈を提供する。",
+      "refs": [
+        "ch6"
+      ]
+    },
+    {
+      "q": "旧工場の再利用は会社の失敗をなかったことにするか。",
+      "a": "価格変動の問題は残るが、若者は規模や目的、販路を変える構想を持つ。",
+      "refs": [
+        "ch5",
+        "ch6"
+      ]
+    },
+    {
+      "q": "なぜ最後の歌が東京の語り手に届くことが重要か。",
+      "a": "広場が地理的な場を越える共同活動として読める。歌詞の作者は確定しない。",
+      "refs": [
+        "ch6"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "第1〜3章",
+      "question": "理想の広場と現実の支配はどう衝突するか。",
+      "state": "主要場面を照合",
+      "refs": [
+        "ch1",
+        "ch2",
+        "ch3"
+      ]
+    },
+    {
+      "label": "第4〜6章",
+      "question": "失踪、事業の失敗、技能、協同はどう新しい広場へつながるか。",
+      "state": "主要場面を照合",
+      "refs": [
+        "ch4",
+        "ch5",
+        "ch6"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1章",
+      "title": "出会いと雇用関係",
+      "sectionIds": [
+        "labor"
+      ],
+      "note": "ファゼーロが働く条件と探索への願いを結びつける。（第1章の表記は編集上の要約。主要場面の確認範囲。）",
+      "state": "partial",
+      "refs": [
+        "ch1"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "つめくさのあかり",
+      "sectionIds": [
+        "clover",
+        "rozaro"
+      ],
+      "note": "伝説を検証する視点と姉の生活上の制約を示す。（第1章の表記は編集上の要約。主要場面の確認範囲。）",
+      "state": "partial",
+      "refs": [
+        "ch2"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "ポラーノの広場",
+      "sectionIds": [
+        "ownership",
+        "rozaro"
+      ],
+      "note": "祝祭の所有と排除、善意の限界を示す。（第1章の表記は編集上の要約。主要場面の確認範囲。）",
+      "state": "partial",
+      "refs": [
+        "ch3"
+      ]
+    },
+    {
+      "part": "第4章",
+      "title": "警察署",
+      "sectionIds": [
+        "police"
+      ],
+      "note": "制度が少年をどう認識するかを示す。（第1章の表記は編集上の要約。主要場面の確認範囲。）",
+      "state": "partial",
+      "refs": [
+        "ch4"
+      ]
+    },
+    {
+      "part": "第5章",
+      "title": "センダード市の毒蛾",
+      "sectionIds": [
+        "failure",
+        "reuse"
+      ],
+      "note": "政治家の説明によって、経営の失敗という別の要因を導入する。（第1章の表記は編集上の要約。主要場面の確認範囲。）",
+      "state": "partial",
+      "refs": [
+        "ch5"
+      ]
+    },
+    {
+      "part": "第6章",
+      "title": "風と草穂",
+      "sectionIds": [
+        "skill",
+        "reuse",
+        "education",
+        "distance",
+        "cooperative",
+        "song",
+        "criticism"
+      ],
+      "note": "当事者の技術と共同学習、文化活動が探索を共同制作に変える。（第1章の表記は編集上の要約。主要場面の確認範囲。）",
+      "state": "partial",
+      "refs": [
+        "ch6"
+      ]
+    }
+  ],
+  "gaps": [
+    "新潮文庫の表題作以外16編と本文異同は未確認。公開原著の主要場面の読解であり全段落の照合は未完。",
+    "多田・五嶋の論文は抄録のみ。初期稿との直接比較と歴史資料は今後の調査対象。",
+    "全重要主張の査読、採点、実画面の検収、日本語競合の検索順位確認は未実施。"
+  ],
+  "timeline": [
+    {
+      "id": "meeting",
+      "when": "第1章",
+      "event": "キューストがファゼーロと知り合う。",
+      "meaning": "日常の労働条件と伝説への関心が接続する。",
+      "refs": [
+        "ch1"
+      ]
+    },
+    {
+      "id": "search",
+      "when": "第2章",
+      "event": "三人が灯りと音を手掛かりに探索する。",
+      "meaning": "同じ風景を異なる視点から読む。",
+      "refs": [
+        "ch2"
+      ]
+    },
+    {
+      "id": "disappointment",
+      "when": "第3章",
+      "event": "集まりが権威者の酒席であることが分かる。",
+      "meaning": "理想と既存の所有関係が衝突する。",
+      "refs": [
+        "ch3"
+      ]
+    },
+    {
+      "id": "absence",
+      "when": "第4・5章",
+      "event": "少年の失踪が問題になり、語り手は政治家の説明を聞く。",
+      "meaning": "観察者の想像と当事者の事情を分ける。",
+      "refs": [
+        "ch4",
+        "ch5"
+      ]
+    },
+    {
+      "id": "build",
+      "when": "第6章",
+      "event": "ファゼーロが戻り、仲間が技能・設備・学習を組み合わせる。",
+      "meaning": "既存の場の探索から共同制作へ変わる。",
+      "refs": [
+        "ch6"
+      ]
+    },
+    {
+      "id": "after",
+      "when": "後日談",
+      "event": "産業組合の成立と離れた語り手への楽譜の到着が描かれる。",
+      "meaning": "生産と文化を共有する関係の持続。",
+      "refs": [
+        "ch6"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "plaza",
+      "title": "伝説の広場と、自分たちが作る広場",
+      "context": "第三章の酒席と第六章の相談を比較する。",
+      "sides": [
+        {
+          "label": "所有された祝祭",
+          "support": "主催者が飲食や演奏の選択を左右する。",
+          "limit": "集まりが存在するだけでは文化活動の自由を示さない。",
+          "refs": [
+            "ch3"
+          ]
+        },
+        {
+          "label": "共同制作される広場",
+          "support": "仲間は加工・学習・歌を自分たちで組み合わせようとする。",
+          "limit": "現実の経営の困難は後日談にも残る。",
+          "refs": [
+            "ch6"
+          ]
+        }
+      ],
+      "synthesis": "場所の有無よりも、活動を決める権限と共同の関係が核心になる。",
+      "refs": [
+        "ch3",
+        "ch6"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "labor",
+      "claim": "ファゼーロに日曜日がないことの意味：本文または研究抄録の確認箇所",
+      "sectionId": "labor",
+      "locator": "第一章75–111行、第六章826–834行",
+      "refs": [
+        "ch1",
+        "ch6"
+      ]
+    },
+    {
+      "id": "clover",
+      "claim": "つめくさの灯は本当に地図になるのか：本文または研究抄録の確認箇所",
+      "sectionId": "clover",
+      "locator": "第二章182–203行",
+      "refs": [
+        "ch2"
+      ]
+    },
+    {
+      "id": "ownership",
+      "claim": "見つけた広場はなぜ理想の広場ではないのか：本文または研究抄録の確認箇所",
+      "sectionId": "ownership",
+      "locator": "第三章325–351行、第六章822–824行",
+      "refs": [
+        "ch3",
+        "ch6"
+      ]
+    },
+    {
+      "id": "rozaro",
+      "claim": "ファゼーロはなぜ語り手の家に逃げ込まないのか：本文または研究抄録の確認箇所",
+      "sectionId": "rozaro",
+      "locator": "第二章170–174行、第三章460–474行",
+      "refs": [
+        "ch2",
+        "ch3"
+      ]
+    },
+    {
+      "id": "police",
+      "claim": "警察の質問が示す立場の違い：本文または研究抄録の確認箇所",
+      "sectionId": "police",
+      "locator": "第四章525–553行",
+      "refs": [
+        "ch4"
+      ]
+    },
+    {
+      "id": "failure",
+      "claim": "デストゥパーゴは単なる悪役なのか：本文または研究抄録の確認箇所",
+      "sectionId": "failure",
+      "locator": "第五章697–730行",
+      "refs": [
+        "ch3",
+        "ch5"
+      ]
+    },
+    {
+      "id": "skill",
+      "claim": "ファゼーロの失踪はなぜ転換点なのか：本文または研究抄録の確認箇所",
+      "sectionId": "skill",
+      "locator": "第六章737–759行",
+      "refs": [
+        "ch6"
+      ]
+    },
+    {
+      "id": "reuse",
+      "claim": "失敗した会社の工場をなぜ使い直すのか：本文または研究抄録の確認箇所",
+      "sectionId": "reuse",
+      "locator": "第五章719行、第六章808–821行",
+      "refs": [
+        "ch5",
+        "ch6"
+      ]
+    },
+    {
+      "id": "education",
+      "claim": "学校に通えない若者はどう学ぶのか：本文または研究抄録の確認箇所",
+      "sectionId": "education",
+      "locator": "第六章826–834行",
+      "refs": [
+        "ch6"
+      ]
+    },
+    {
+      "id": "distance",
+      "claim": "キューストはなぜ仲間に加入しないのか：本文または研究抄録の確認箇所",
+      "sectionId": "distance",
+      "locator": "第六章828–845行",
+      "refs": [
+        "ch6"
+      ]
+    },
+    {
+      "id": "cooperative",
+      "claim": "産業組合は自給自足とどう違うのか：本文または研究抄録の確認箇所",
+      "sectionId": "cooperative",
+      "locator": "第六章835–837、892–893行、多田論文抄録",
+      "refs": [
+        "ch6",
+        "tada"
+      ]
+    },
+    {
+      "id": "song",
+      "claim": "最後に届く歌はなぜ共同体の象徴になるのか：本文または研究抄録の確認箇所",
+      "sectionId": "song",
+      "locator": "第三章340–348行、第六章892–907行",
+      "refs": [
+        "ch3",
+        "ch6"
+      ]
+    },
+    {
+      "id": "criticism",
+      "claim": "農村への共感は農本ナショナリズムなのか：本文または研究抄録の確認箇所",
+      "sectionId": "criticism",
+      "locator": "第六章815–845行、五嶋論文抄録",
+      "refs": [
+        "ch6",
+        "goshima"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "support",
+      "title": "ファゼーロの生活と制作",
+      "center": "fazero",
+      "members": [
+        "kust",
+        "miro",
+        "rozaro",
+        "temo",
+        "factory",
+        "plaza",
+        "study"
+      ],
+      "note": "働く条件、家族、技能、協同。"
+    },
+    {
+      "id": "power",
+      "title": "政治と事業",
+      "center": "destupago",
+      "members": [
+        "temo",
+        "plaza",
+        "factory"
+      ],
+      "note": "雇用・広場・経営の結節点。"
+    },
+    {
+      "id": "culture",
+      "title": "広場の変化",
+      "center": "plaza",
+      "members": [
+        "destupago",
+        "fazero",
+        "clover",
+        "song"
+      ],
+      "note": "探索と所有から文化活動へ。"
+    }
+  ],
+  "seo": {
+    "title": "宮沢賢治『ポラーノの広場』あらすじ・登場人物・産業組合の考察",
+    "description": "宮沢賢治の童話『ポラーノの広場』の表題作を公開原文から解説。あらすじ、人物相関、つめくさの灯、労働と教育、産業組合、最後の歌の意味を比較し、底本と研究資料の確認範囲も示します。",
+    "primaryKeyword": "ポラーノの広場",
+    "intro": "つめくさの灯と音を頼りに伝説の広場を探す少年たち。見つけた場所は、本当に彼らが求めたものなのでしょうか。表題作の主要場面を読み、幻想と政治・労働・教育のつながりを考えます。結末を含む解説は開閉できます。",
+    "checkedAt": "2026-12-15",
+    "market": "JP / ja",
+    "demandSource": "Google Ads historical demand proxy, 12か月平均",
+    "suggestSource": "Google autocomplete, 2026-12-15",
+    "competitionNote": "広告競合指数。自然検索難易度ではない。主KWは施設・音楽・作品の混在需要。0は未計測を含む。近似語は合算しない。",
+    "keywords": [
+      {
+        "keyword": "ポラーノの広場",
+        "normalized": "ポラーノ の 広場",
+        "monthlySearches": 3600,
+        "adsCompetitionIndex": 2,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "題名の検索。ただし施設や音楽との混在に注意。"
+      },
+      {
+        "keyword": "ポラーノの広場 あらすじ",
+        "normalized": "ポラーノ の 広場 あらすじ",
+        "monthlySearches": 90,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "原作の読解意図に対応。未計測語も本文との適合を優先。"
+      },
+      {
+        "keyword": "ポラーノの広場 宮沢賢治",
+        "normalized": "ポラーノ の 広場 宮沢 賢治",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 6,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "原作の読解意図に対応。未計測語も本文との適合を優先。"
+      },
+      {
+        "keyword": "ポラーノの広場 考察",
+        "normalized": "ポラーノ の 広場 考察",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "support",
+        "reason": "原作の読解意図に対応。未計測語も本文との適合を優先。"
+      },
+      {
+        "keyword": "ポラーノの広場 意味",
+        "normalized": "ポラーノ の 広場 意味",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "support",
+        "reason": "原作の読解意図に対応。未計測語も本文との適合を優先。"
+      },
+      {
+        "keyword": "ポラーノの広場 登場人物",
+        "normalized": "ポラーノ の 広場 登場 人物",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "support",
+        "reason": "原作の読解意図に対応。未計測語も本文との適合を優先。"
+      },
+      {
+        "keyword": "ポラーノの広場 産業組合",
+        "normalized": "ポラーノ の 広場 産業 組合",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "原作の読解意図に対応。未計測語も本文との適合を優先。"
+      },
+      {
+        "keyword": "ポラーノの広場 歌",
+        "normalized": "ポラーノ の 広場 歌",
+        "monthlySearches": 50,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "原作の読解意図に対応。未計測語も本文との適合を優先。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "ポラーノの広場 意味",
+        "intent": "読解モジュール",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "ポラーノの広場 登場人物",
+        "intent": "読解モジュール",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "ポラーノの広場 人物相関図",
+        "intent": "読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "ポラーノの広場 あらすじ",
+        "intent": "読解モジュール",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "ポラーノの広場 考察",
+        "intent": "読解モジュール",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "ポラーノの広場 理想と現実",
+        "intent": "読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "ポラーノの広場 読解 問題",
+        "intent": "読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "ポラーノの広場 構成",
+        "intent": "読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "ポラーノの広場 章別",
+        "intent": "読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "ポラーノの広場 原文 根拠",
+        "intent": "読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "ポラーノの広場 研究 参考文献",
+        "intent": "読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-labor",
+        "keyword": "ポラーノの広場 ファゼーロに日曜日がないことの意味",
+        "intent": "ファゼーロに日曜日がないことの意味",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-clover",
+        "keyword": "ポラーノの広場 つめくさ",
+        "intent": "つめくさの灯は本当に地図になるのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-ownership",
+        "keyword": "ポラーノの広場 見つけた広場はなぜ理想の広場ではないのか",
+        "intent": "見つけた広場はなぜ理想の広場ではないのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-rozaro",
+        "keyword": "ポラーノの広場 ファゼーロはなぜ語り手の家に逃げ込まないのか",
+        "intent": "ファゼーロはなぜ語り手の家に逃げ込まないのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-police",
+        "keyword": "ポラーノの広場 警察の質問が示す立場の違い",
+        "intent": "警察の質問が示す立場の違い",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-failure",
+        "keyword": "ポラーノの広場 デストゥパーゴは単なる悪役なのか",
+        "intent": "デストゥパーゴは単なる悪役なのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-skill",
+        "keyword": "ポラーノの広場 ファゼーロの失踪はなぜ転換点なのか",
+        "intent": "ファゼーロの失踪はなぜ転換点なのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-reuse",
+        "keyword": "ポラーノの広場 失敗した会社の工場をなぜ使い直すのか",
+        "intent": "失敗した会社の工場をなぜ使い直すのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-education",
+        "keyword": "ポラーノの広場 学校に通えない若者はどう学ぶのか",
+        "intent": "学校に通えない若者はどう学ぶのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-distance",
+        "keyword": "ポラーノの広場 キューストはなぜ仲間に加入しないのか",
+        "intent": "キューストはなぜ仲間に加入しないのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-cooperative",
+        "keyword": "ポラーノの広場 産業組合",
+        "intent": "産業組合は自給自足とどう違うのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-song",
+        "keyword": "ポラーノの広場 歌",
+        "intent": "最後に届く歌はなぜ共同体の象徴になるのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-criticism",
+        "keyword": "ポラーノの広場 農本主義",
+        "intent": "農村への共感は農本ナショナリズムなのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-kust",
+        "keyword": "ポラーノの広場 レオーノ・キュースト",
+        "intent": "知識を持つが生活条件の異なる語り手",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-fazero",
+        "keyword": "ポラーノの広場 ファゼーロ",
+        "intent": "探す者から作る者へ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-miro",
+        "keyword": "ポラーノの広場 ミーロ",
+        "intent": "歌と探索を担う仲間",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-rozaro",
+        "keyword": "ポラーノの広場 ロザーロ",
+        "intent": "雇用関係に拘束される姉",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-destupago",
+        "keyword": "ポラーノの広場 デストゥパーゴ",
+        "intent": "所有と権力、経営の失敗",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-temo",
+        "keyword": "ポラーノの広場 テーモ",
+        "intent": "雇用と政治的従属の結節点",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-clover",
+        "keyword": "ポラーノの広場 つめくさの灯",
+        "intent": "伝説を読む手掛かり",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-plaza",
+        "keyword": "ポラーノの広場 ポラーノの広場",
+        "intent": "発見対象から共同制作の目的へ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-factory",
+        "keyword": "ポラーノの広場 旧工場",
+        "intent": "失敗した資産を別の規模で使う場",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-study",
+        "keyword": "ポラーノの広場 共同学習",
+        "intent": "時間と知識へのアクセスの再設計",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-song",
+        "keyword": "ポラーノの広場 広場の歌",
+        "intent": "共同体を持ち運ぶ形式",
+        "evidence": "editorial_candidate"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.shinchosha.co.jp/book/109208/",
+        "note": "短編集の商品紹介。表題作のみを独立して読む導線を検討。"
+      },
+      {
+        "url": "https://aozorashoin.com/title/1935",
+        "note": "公開本文。既存の全文提供と競わず、主要場面の読解を提供。"
+      },
+      {
+        "url": "https://dotbunko.com/read/polano.html",
+        "note": "全文とあらすじ。詳細な日本語競合比較は未完。"
+      }
+    ],
+    "angle": "表題作と短編集・施設・楽曲を分ける。伝説から共同制作へという転換を、雇用、失敗した設備の再利用、共同学習、歌の比較から説明する。"
+  }
+}

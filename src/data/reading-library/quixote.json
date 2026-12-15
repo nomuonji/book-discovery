@@ -87,7 +87,7 @@
       }
     ]
   },
-  "scope": "全作品（前篇52章、後篇74章、各序文）が完成対象。全126章と両篇序文の解説接続、109論点の制作側監査台帳を整備。原語全文の章別検収記録は前篇序文・全52章（末尾六篇と結語を含む）、後篇序文・全74章（墓碑銘・結語を含む）の全128区分。両献辞・前篇巻頭詩11区分・前篇刊行文書3区分・後篇刊行文書6区分も公開翻刻で制作側確認済み。初版現物の画像照合・版異同、牛島訳本文、独立査読、全巻の正式検収は未完。",
+  "scope": "全作品（前篇52章、後篇74章、各序文）が完成対象。全126章と両篇序文の解説接続、109論点の制作側監査台帳を整備。原語全文の章別検収記録は前篇序文・全52章（末尾六篇と結語を含む）、後篇序文・全74章（墓碑銘・結語を含む）の全128区分。両献辞・前篇巻頭詩11区分・前篇刊行文書3区分・後篇刊行文書6区分も公開翻刻で制作側確認済み。前後篇の読解底本を書誌で特定し、ロバの異同に関する研究と現行本文を部分照合。初版現物の画像照合・全編の校合、牛島訳本文、独立査読、全巻の正式検収は未完。",
   "question": "人は物語によって生き方を作るとき、他者の現実や自分の名声とどう向き合うのか。",
   "thesis": "騎士道物語を現実へ持ち込む読者は、後篇で自分自身が読まれる物語の主人公となる。しかし幻想の共同制作は前篇にもあり、後篇でも本人の誤認は続く。善意が相手の意思や生活に及ぼす結果、名声と自由、物語を共有する主従の友情という三つの緊張を全作品で追う。最後に騎士道物語を否定しても、二人の関係の価値まで否定されるわけではない。これは編集上の読解仮説であり、原語全章の制作側検収を経ても、作者の意図を確定するものではない。",
   "thesisRefs": [
@@ -860,6 +860,46 @@
       "checked": "2026-12-16",
       "evidenceClass": "別の公開翻刻による前篇巻頭文書の参照",
       "accessNote": "9–12行（価格）、16–20行（正誤証明）、24–35行（王の許可）。前篇の主たる読解底本では省略されている資料を補う。1604年付文書の翻刻を直接確認した範囲であり、初版現物の画像照合・異版全体の校合ではない。許可文中の承認文掲載の指示を、承認文の実物確認と混同しない。"
+    },
+    {
+      "id": "edition-base-p1",
+      "title": "前篇読解底本の書誌（La Lectura版）",
+      "url": "https://www.cervantesvirtual.com/obra/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/",
+      "type": "機関書誌",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "checked": "2026-12-16",
+      "evidenceClass": "機関書誌",
+      "accessNote": "12–32行：1999年電子版はマドリードのEdiciones de La Lectura 1911–1913年版に基づく。初版現物ではない。"
+    },
+    {
+      "id": "edition-base-p2",
+      "title": "後篇読解底本の書誌（Sevilla Arroyo編）",
+      "url": "https://www.cervantesvirtual.com/obra/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/",
+      "type": "機関書誌",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "checked": "2026-12-16",
+      "evidenceClass": "機関書誌",
+      "accessNote": "11–23行：Florencio Sevilla Arroyo編、2001年電子刊行。前篇と同一の編集底本とはいえない。"
+    },
+    {
+      "id": "edition-schevill",
+      "title": "Schevill版の校訂序文",
+      "url": "https://www.cervantesvirtual.com/obra-visor/don-qvixote-sic-de-la-mancha-primera-parte--0/html/ff66f1e2-82b1-11df-acc7-002185ce6064_217.html",
+      "type": "校訂序文の該当箇所",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "checked": "2026-12-16",
+      "evidenceClass": "校訂序文の該当箇所",
+      "accessNote": "34–54行：1605年初版複数個体の比較、1605年第2版・1607年ブリュッセル版・1608年第3版の異読、著者の改訂関与を否定する編集者の見解。個体画像・全異読表は未照合。"
+    },
+    {
+      "id": "edition-eisenberg",
+      "title": "Daniel Eisenberg『Estudios cervantinos』ロバの異同論",
+      "url": "https://www.cervantesvirtual.com/obra-visor/estudios-cervantinos-0/html/ffcdbca6-82b1-11df-acc7-002185ce6064_34.html",
+      "type": "研究本文の該当箇所",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "checked": "2026-12-16",
+      "evidenceClass": "研究本文の該当箇所",
+      "accessNote": "224–250行：1605年初版と第2版の相違、前篇23・30章の挿入、挿入後にも残る矛盾、挿入の著者性を支持する研究者の論証。後篇執筆年代の仮説は確定事実ではない。"
     }
   ],
   "concepts": [
@@ -2394,10 +2434,16 @@
       "id": "publication-history",
       "heading": "実際の出版史が物語の内部へ入り込む",
       "stance": "出版史・研究者の公開抄録／後篇の既存監査済み論点",
-      "body": "グラスゴー大学図書館の所蔵資料解説によれば、前篇は1605年、英訳は1612年、仏訳とアベジャネーダ名義の別続篇は1614年、セルバンテスの後篇は1615年に刊行された。O’Neill（2015）は公開抄録で、1613〜1616年のマドリード印刷所の作業日程を調べ、複数の出版物の並行制作が後篇の製作期間の長さを説明するという見解を示す。これは研究者の説明であり、別続篇だけが後篇の刊行時期を決定したとはいえない。本ガイドの読解では、こうした出版環境を既刊本や別続篇が作中に登場する構造と結びつける。論文全文は未確認。",
+      "body": "グラスゴー大学図書館の所蔵資料解説によれば、前篇は1605年、英訳は1612年、仏訳とアベジャネーダ名義の別続篇は1614年、セルバンテスの後篇は1615年に刊行された。O’Neill（2015）は公開抄録で、1613〜1616年のマドリード印刷所の作業日程を調べ、複数の出版物の並行制作が後篇の製作期間の長さを説明するという見解を示す。これは研究者の説明であり、別続篇だけが後篇の刊行時期を決定したとはいえない。本ガイドの読解では、こうした出版環境を既刊本や別続篇が作中に登場する構造と結びつける。論文全文は未確認。 読解底本について、前篇はLa Lectura版（1911〜1913年）の1999年電子化、後篇はSevilla Arroyo編（2001年）であり、初版の統一的な翻刻ではない。Eisenbergの研究では1605年の第2版で前篇23章の盗難と30章の回復が追加されたとされる。現行前篇の公開本文では23章23〜30行に盗難後に下馬する記述があり、30章295〜302行に回復が描かれる。補足があっても連続性の問題は残る。Schevillは初版の複数個体に印刷中の修正等による違いを認め、著者による改訂への関与を否定する見解を述べる。一方Eisenbergは挿入文の文体を根拠にセルバンテスの執筆と考える。両者の結論は研究者の見解であり、挿入の執筆と挿入位置の決定を区別する。後篇3・4・27章で作中人物や語り手が説明する不整合は、この問題を作品の内部から読む手がかりであって、現実の出版工程の直接証拠ではない。以上は書誌、公開本文と研究の該当箇所の照合であり、初版各個体と第2版の現物校合や牛島訳の採用本文の確認ではない。",
       "refs": [
         "history-print",
-        "history-press"
+        "history-press",
+        "edition-base-p1",
+        "edition-base-p2",
+        "edition-schevill",
+        "edition-eisenberg",
+        "p1-sierra",
+        "p1-dorotea"
       ]
     },
     {
@@ -3282,12 +3328,14 @@
       "sectionIds": [
         "retreat"
       ],
-      "note": "原語公開本文の章全体を制作側で確認（9–140行）。状況証拠の積み重ねと探索義務を補強。ロバの記述上の不整合は版比較未了として留保。 牛島訳・独立査読は未完。",
+      "note": "原語公開本文の章全体を制作側で確認（9–140行）。状況証拠の積み重ねと探索義務を補強。ロバの記述上の不整合について1605年第2版の挿入を研究本文と照合。現物校合・著者性の確定は未了。 牛島訳・独立査読は未完。",
       "state": "verified",
       "refs": [
         "toc1",
         "p1-sierra",
-        "p1-prisoners"
+        "p1-prisoners",
+        "edition-eisenberg",
+        "edition-schevill"
       ]
     },
     {
@@ -3382,13 +3430,15 @@
         "dorotea",
         "audience-report"
       ],
-      "note": "原語公開本文の章全体を制作側で確認（201–317行）。騎士自身の地理的指摘と周囲の説明補修、物語形式への選択的信頼、従者の報告の接続を確認。 牛島訳・独立査読は未完。",
+      "note": "原語公開本文の章全体を制作側で確認（201–317行）。騎士自身の地理的指摘と周囲の説明補修、物語形式への選択的信頼、従者の報告の接続を確認。 牛島訳・独立査読は未完。 ロバ回復295–302行は第2版の挿入に対応するという研究の指摘を確認。",
       "state": "verified",
       "refs": [
         "toc1",
         "p1-dorotea",
         "p2-dulcinea",
-        "p1-audience"
+        "p1-audience",
+        "edition-eisenberg",
+        "edition-schevill"
       ]
     },
     {
@@ -3785,11 +3835,13 @@
       "sectionIds": [
         "reader-corrections"
       ],
-      "note": "原語公開本文の章全体を制作側で確認（361–412行）。前篇の不整合への作中の応答、出版品質、参加条件を補強。実際の版比較は未完。 牛島訳・独立査読は未完。",
+      "note": "原語公開本文の章全体を制作側で確認（361–412行）。前篇の不整合への作中の応答、出版品質、参加条件を補強。版差について研究本文を照合。現物校合と著者性の確定は未了。 牛島訳・独立査読は未完。",
       "state": "verified",
       "refs": [
         "toc2",
-        "p2-revision"
+        "p2-revision",
+        "edition-eisenberg",
+        "edition-schevill"
       ]
     },
     {
@@ -4757,8 +4809,8 @@
     }
   ],
   "gaps": [
-    "原語全文の制作側検収記録128/128区分（全126章・両篇序文、末尾の詩・結語を含む）。分母外の巻頭22区分も公開翻刻で確認。初版現物の画像照合・異版全体の校合・牛島訳・独立査読・正式採点は未完。前篇の独立した承認文は今回の翻刻に収録されていない。",
-    "109論点の制作側監査台帳を整備。本文中心104件、研究5件。横断再点検でandres・government・defeat-cure・penance-pay・endingの5論点を補強。研究4資料は公開概要のみ。版異同・牛島訳・独立査読は未完。",
+    "原語全文の制作側検収記録128/128区分（全126章・両篇序文、末尾の詩・結語を含む）。分母外の巻頭22区分も公開翻刻で確認。前篇La Lectura版・後篇Sevilla Arroyo編と特定、ロバの版差を研究本文と部分照合済み。初版現物の画像照合・異版全体の校合・牛島訳・独立査読・正式採点は未完。前篇の独立した承認文は今回の翻刻に収録されていない。",
+    "109論点の制作側監査台帳を整備。本文中心104件、研究5件。横断再点検でandres・government・defeat-cure・penance-pay・endingの5論点を補強。研究4資料は公開概要のみ。版異同の現物校合・牛島訳・独立査読は未完。",
     "109論点の監査済み本文を基準に中心命題・論証・人物辞典・関係図・時系列・理解問題の横断整合を改善。これは制作側の整合検収であり、追加資料取得や独立査読ではない。検索順位・最新需要、全章検収後の横断再評価、牛島訳、独立査読、90点正式採点は未完。draft維持。"
   ],
   "timeline": [
@@ -6184,12 +6236,16 @@
     },
     {
       "id": "publication-history",
-      "claim": "所蔵資料解説は前後篇・英仏訳・別続篇の刊年を示す。O’Neillの公開抄録は並行印刷と後篇の製作期間の関係を論じる。",
+      "claim": "所蔵資料解説は前後篇・英仏訳・別続篇の刊年を示す。O’Neillの公開抄録は並行印刷と後篇の製作期間の関係を論じる。 前篇と後篇の電子版は異なる編集底本を持つ。研究は1605年第2版のロバ盗難・回復の挿入を示し、現行前篇23・30章に対応箇所がある。挿入の著者性・改訂への関与について見解が異なる。",
       "sectionId": "publication-history",
-      "locator": "グラスゴー大学所蔵資料解説62–69行、O’Neill公開Abstract（DOI 10.1093/library/16.1.3）。",
+      "locator": "グラスゴー大学所蔵資料解説62–69行、O’Neill公開Abstract（DOI 10.1093/library/16.1.3）。 前篇書誌12–32行、後篇書誌11–23行、Schevill序文34–54行、Eisenberg224–250行、前篇23章23–30行・30章295–302行（2026-12-16直接確認）。",
       "refs": [
         "history-print",
-        "history-press"
+        "history-press",
+        "edition-base-p1",
+        "edition-base-p2",
+        "edition-schevill",
+        "edition-eisenberg"
       ]
     },
     {
@@ -11502,32 +11558,66 @@
       },
       {
         "claimId": "publication-history",
-        "reviewedAt": "2026-12-15",
+        "reviewedAt": "2026-12-16",
         "status": "revised_after_research_check",
         "refs": [
           "history-print",
-          "history-press"
+          "history-press",
+          "edition-base-p1",
+          "edition-base-p2",
+          "edition-schevill",
+          "edition-eisenberg"
         ],
-        "locator": "グラスゴー大学所蔵資料解説62–69行、O’Neill公開Abstract（DOI 10.1093/library/16.1.3）。",
-        "finding": "大学所蔵資料の刊年を確認し、印刷期間の説明を研究者の主張に限定。",
-        "reviewedClaim": "所蔵資料解説は前後篇・英仏訳・別続篇の刊年を示す。O’Neillの公開抄録は並行印刷と後篇の製作期間の関係を論じる。",
-        "reviewedBody": "グラスゴー大学図書館の所蔵資料解説によれば、前篇は1605年、英訳は1612年、仏訳とアベジャネーダ名義の別続篇は1614年、セルバンテスの後篇は1615年に刊行された。O’Neill（2015）は公開抄録で、1613〜1616年のマドリード印刷所の作業日程を調べ、複数の出版物の並行制作が後篇の製作期間の長さを説明するという見解を示す。これは研究者の説明であり、別続篇だけが後篇の刊行時期を決定したとはいえない。本ガイドの読解では、こうした出版環境を既刊本や別続篇が作中に登場する構造と結びつける。論文全文は未確認。",
+        "locator": "グラスゴー大学所蔵資料解説62–69行、O’Neill公開Abstract（DOI 10.1093/library/16.1.3）。 前篇書誌12–32行、後篇書誌11–23行、Schevill序文34–54行、Eisenberg224–250行、前篇23章23–30行・30章295–302行（2026-12-16直接確認）。",
+        "finding": "前後篇の底本を特定し、現行本文のロバ挿入と研究者による版差・著者性の議論を区別。個体現物校合と牛島訳は未確認。",
+        "reviewedClaim": "所蔵資料解説は前後篇・英仏訳・別続篇の刊年を示す。O’Neillの公開抄録は並行印刷と後篇の製作期間の関係を論じる。 前篇と後篇の電子版は異なる編集底本を持つ。研究は1605年第2版のロバ盗難・回復の挿入を示し、現行前篇23・30章に対応箇所がある。挿入の著者性・改訂への関与について見解が異なる。",
+        "reviewedBody": "グラスゴー大学図書館の所蔵資料解説によれば、前篇は1605年、英訳は1612年、仏訳とアベジャネーダ名義の別続篇は1614年、セルバンテスの後篇は1615年に刊行された。O’Neill（2015）は公開抄録で、1613〜1616年のマドリード印刷所の作業日程を調べ、複数の出版物の並行制作が後篇の製作期間の長さを説明するという見解を示す。これは研究者の説明であり、別続篇だけが後篇の刊行時期を決定したとはいえない。本ガイドの読解では、こうした出版環境を既刊本や別続篇が作中に登場する構造と結びつける。論文全文は未確認。 読解底本について、前篇はLa Lectura版（1911〜1913年）の1999年電子化、後篇はSevilla Arroyo編（2001年）であり、初版の統一的な翻刻ではない。Eisenbergの研究では1605年の第2版で前篇23章の盗難と30章の回復が追加されたとされる。現行前篇の公開本文では23章23〜30行に盗難後に下馬する記述があり、30章295〜302行に回復が描かれる。補足があっても連続性の問題は残る。Schevillは初版の複数個体に印刷中の修正等による違いを認め、著者による改訂への関与を否定する見解を述べる。一方Eisenbergは挿入文の文体を根拠にセルバンテスの執筆と考える。両者の結論は研究者の見解であり、挿入の執筆と挿入位置の決定を区別する。後篇3・4・27章で作中人物や語り手が説明する不整合は、この問題を作品の内部から読む手がかりであって、現実の出版工程の直接証拠ではない。以上は書誌、公開本文と研究の該当箇所の照合であり、初版各個体と第2版の現物校合や牛島訳の採用本文の確認ではない。",
         "snapshot": {
-          "claim": "所蔵資料解説は前後篇・英仏訳・別続篇の刊年を示す。O’Neillの公開抄録は並行印刷と後篇の製作期間の関係を論じる。",
-          "locator": "グラスゴー大学所蔵資料解説62–69行、O’Neill公開Abstract（DOI 10.1093/library/16.1.3）。",
+          "claim": "所蔵資料解説は前後篇・英仏訳・別続篇の刊年を示す。O’Neillの公開抄録は並行印刷と後篇の製作期間の関係を論じる。 前篇と後篇の電子版は異なる編集底本を持つ。研究は1605年第2版のロバ盗難・回復の挿入を示し、現行前篇23・30章に対応箇所がある。挿入の著者性・改訂への関与について見解が異なる。",
+          "locator": "グラスゴー大学所蔵資料解説62–69行、O’Neill公開Abstract（DOI 10.1093/library/16.1.3）。 前篇書誌12–32行、後篇書誌11–23行、Schevill序文34–54行、Eisenberg224–250行、前篇23章23–30行・30章295–302行（2026-12-16直接確認）。",
           "claimRefs": [
             "history-print",
-            "history-press"
+            "history-press",
+            "edition-base-p1",
+            "edition-base-p2",
+            "edition-schevill",
+            "edition-eisenberg"
           ],
           "sectionId": "publication-history",
           "heading": "実際の出版史が物語の内部へ入り込む",
           "stance": "出版史・研究者の公開抄録／後篇の既存監査済み論点",
-          "body": "グラスゴー大学図書館の所蔵資料解説によれば、前篇は1605年、英訳は1612年、仏訳とアベジャネーダ名義の別続篇は1614年、セルバンテスの後篇は1615年に刊行された。O’Neill（2015）は公開抄録で、1613〜1616年のマドリード印刷所の作業日程を調べ、複数の出版物の並行制作が後篇の製作期間の長さを説明するという見解を示す。これは研究者の説明であり、別続篇だけが後篇の刊行時期を決定したとはいえない。本ガイドの読解では、こうした出版環境を既刊本や別続篇が作中に登場する構造と結びつける。論文全文は未確認。",
+          "body": "グラスゴー大学図書館の所蔵資料解説によれば、前篇は1605年、英訳は1612年、仏訳とアベジャネーダ名義の別続篇は1614年、セルバンテスの後篇は1615年に刊行された。O’Neill（2015）は公開抄録で、1613〜1616年のマドリード印刷所の作業日程を調べ、複数の出版物の並行制作が後篇の製作期間の長さを説明するという見解を示す。これは研究者の説明であり、別続篇だけが後篇の刊行時期を決定したとはいえない。本ガイドの読解では、こうした出版環境を既刊本や別続篇が作中に登場する構造と結びつける。論文全文は未確認。 読解底本について、前篇はLa Lectura版（1911〜1913年）の1999年電子化、後篇はSevilla Arroyo編（2001年）であり、初版の統一的な翻刻ではない。Eisenbergの研究では1605年の第2版で前篇23章の盗難と30章の回復が追加されたとされる。現行前篇の公開本文では23章23〜30行に盗難後に下馬する記述があり、30章295〜302行に回復が描かれる。補足があっても連続性の問題は残る。Schevillは初版の複数個体に印刷中の修正等による違いを認め、著者による改訂への関与を否定する見解を述べる。一方Eisenbergは挿入文の文体を根拠にセルバンテスの執筆と考える。両者の結論は研究者の見解であり、挿入の執筆と挿入位置の決定を区別する。後篇3・4・27章で作中人物や語り手が説明する不整合は、この問題を作品の内部から読む手がかりであって、現実の出版工程の直接証拠ではない。以上は書誌、公開本文と研究の該当箇所の照合であり、初版各個体と第2版の現物校合や牛島訳の採用本文の確認ではない。",
           "sectionRefs": [
             "history-print",
-            "history-press"
+            "history-press",
+            "edition-base-p1",
+            "edition-base-p2",
+            "edition-schevill",
+            "edition-eisenberg",
+            "p1-sierra",
+            "p1-dorotea"
           ],
           "sources": [
+            {
+              "id": "edition-base-p1",
+              "url": "https://www.cervantesvirtual.com/obra/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/",
+              "title": "前篇読解底本の書誌（La Lectura版）"
+            },
+            {
+              "id": "edition-base-p2",
+              "url": "https://www.cervantesvirtual.com/obra/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/",
+              "title": "後篇読解底本の書誌（Sevilla Arroyo編）"
+            },
+            {
+              "id": "edition-eisenberg",
+              "url": "https://www.cervantesvirtual.com/obra-visor/estudios-cervantinos-0/html/ffcdbca6-82b1-11df-acc7-002185ce6064_34.html",
+              "title": "Daniel Eisenberg『Estudios cervantinos』ロバの異同論"
+            },
+            {
+              "id": "edition-schevill",
+              "url": "https://www.cervantesvirtual.com/obra-visor/don-qvixote-sic-de-la-mancha-primera-parte--0/html/ff66f1e2-82b1-11df-acc7-002185ce6064_217.html",
+              "title": "Schevill版の校訂序文"
+            },
             {
               "id": "history-press",
               "url": "https://academic.oup.com/library/article-abstract/16/1/3/954979?login=false",
@@ -11537,6 +11627,16 @@
               "id": "history-print",
               "url": "https://www.gla.ac.uk/myglasgow/library/files/special/exhibns/hispanica/literature.html",
               "title": "グラスゴー大学図書館：初期刊本と続篇"
+            },
+            {
+              "id": "p1-dorotea",
+              "url": "https://www.cervantesvirtual.com/obra-visor/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/html/05f86699-4b53-4d9b-8ab8-b40ab63fb0b3_6.html",
+              "title": "前篇28〜30章"
+            },
+            {
+              "id": "p1-sierra",
+              "url": "https://www.cervantesvirtual.com/obra-visor/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/html/05f86699-4b53-4d9b-8ab8-b40ab63fb0b3_5.html",
+              "title": "前篇23・25・26章"
             }
           ]
         },
@@ -11549,6 +11649,22 @@
           {
             "id": "history-press",
             "scope": "abstract_only"
+          },
+          {
+            "id": "edition-base-p1",
+            "scope": "institutional_catalogue"
+          },
+          {
+            "id": "edition-base-p2",
+            "scope": "institutional_catalogue"
+          },
+          {
+            "id": "edition-schevill",
+            "scope": "article_passage"
+          },
+          {
+            "id": "edition-eisenberg",
+            "scope": "article_passage"
           }
         ]
       },
@@ -13282,11 +13398,13 @@
           "sectionIds": [
             "retreat"
           ],
-          "note": "原語公開本文の章全体を制作側で確認（9–140行）。状況証拠の積み重ねと探索義務を補強。ロバの記述上の不整合は版比較未了として留保。 牛島訳・独立査読は未完。",
+          "note": "原語公開本文の章全体を制作側で確認（9–140行）。状況証拠の積み重ねと探索義務を補強。ロバの記述上の不整合について1605年第2版の挿入を研究本文と照合。現物校合・著者性の確定は未了。 牛島訳・独立査読は未完。",
           "refs": [
             "toc1",
             "p1-sierra",
-            "p1-prisoners"
+            "p1-prisoners",
+            "edition-eisenberg",
+            "edition-schevill"
           ]
         },
         "claimSnapshots": [
@@ -13741,12 +13859,14 @@
             "dorotea",
             "audience-report"
           ],
-          "note": "原語公開本文の章全体を制作側で確認（201–317行）。騎士自身の地理的指摘と周囲の説明補修、物語形式への選択的信頼、従者の報告の接続を確認。 牛島訳・独立査読は未完。",
+          "note": "原語公開本文の章全体を制作側で確認（201–317行）。騎士自身の地理的指摘と周囲の説明補修、物語形式への選択的信頼、従者の報告の接続を確認。 牛島訳・独立査読は未完。 ロバ回復295–302行は第2版の挿入に対応するという研究の指摘を確認。",
           "refs": [
             "toc1",
             "p1-dorotea",
             "p2-dulcinea",
-            "p1-audience"
+            "p1-audience",
+            "edition-eisenberg",
+            "edition-schevill"
           ]
         },
         "claimSnapshots": [
@@ -15850,10 +15970,12 @@
           "sectionIds": [
             "reader-corrections"
           ],
-          "note": "原語公開本文の章全体を制作側で確認（361–412行）。前篇の不整合への作中の応答、出版品質、参加条件を補強。実際の版比較は未完。 牛島訳・独立査読は未完。",
+          "note": "原語公開本文の章全体を制作側で確認（361–412行）。前篇の不整合への作中の応答、出版品質、参加条件を補強。版差について研究本文を照合。現物校合と著者性の確定は未了。 牛島訳・独立査読は未完。",
           "refs": [
             "toc2",
-            "p2-revision"
+            "p2-revision",
+            "edition-eisenberg",
+            "edition-schevill"
           ]
         },
         "claimSnapshots": [

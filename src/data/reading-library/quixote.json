@@ -1214,6 +1214,54 @@
       "refs": [
         "p2-defeat"
       ]
+    },
+    {
+      "id": "cardenio",
+      "name": "カルデニオ",
+      "label": "分断された証言と再会",
+      "explanation": "ルシンダとの結婚を望むが、フェルナンドとの関係によって山中へ逃れる。ドロテーアの語る情報から知らなかった事情を知り、宿でルシンダと再会する。",
+      "example": "前篇28・36章。二人の語りが互いの知識を補う。",
+      "refs": [
+        "p1-dorotea",
+        "p1-reunion"
+      ]
+    },
+    {
+      "id": "luscinda",
+      "name": "ルシンダ",
+      "label": "結婚をめぐる意思と拘束",
+      "explanation": "カルデニオとの関係を守ろうとする女性。宿で自らの真実を主張し、フェルナンドに拘束されるが、ドロテーアらの訴えの後に解放される。",
+      "example": "前篇36章。本人の声と周囲の推測を分ける。",
+      "refs": [
+        "p1-dorotea",
+        "p1-reunion"
+      ]
+    },
+    {
+      "id": "priest",
+      "name": "村の司祭",
+      "label": "文学の選別と帰郷の演出",
+      "explanation": "床屋と書物を選別し、ドロテーアらと騎士を連れ帰るために物語を作る。捕虜の兄弟の再会では仲介も行う。",
+      "example": "前篇6・29・42・48章。目的と手段を分けて読む。",
+      "refs": [
+        "p1-books",
+        "p1-dorotea",
+        "p1-captive",
+        "p1-prison"
+      ]
+    },
+    {
+      "id": "barber",
+      "name": "村の床屋",
+      "label": "司祭との協力と帰郷計画",
+      "explanation": "司祭とともに書物を吟味し、騎士の信じる物語を利用する帰郷計画に加わる。宿で兜を争う別の床屋とは区別する。",
+      "example": "前篇6・27〜29・47章。",
+      "refs": [
+        "p1-books",
+        "p1-hearing",
+        "p1-dorotea",
+        "p1-canon"
+      ]
     }
   ],
   "relations": [
@@ -1470,6 +1518,66 @@
       "label": "治療と観客の楽しみの価値をめぐり対立",
       "refs": [
         "p2-defeat"
+      ]
+    },
+    {
+      "from": "cardenio",
+      "to": "luscinda",
+      "label": "互いを求め、宿で再会する",
+      "refs": [
+        "p1-reunion"
+      ]
+    },
+    {
+      "from": "fernando",
+      "to": "luscinda",
+      "label": "結婚をめぐり拘束し、訴えを受けて放す",
+      "refs": [
+        "p1-reunion"
+      ]
+    },
+    {
+      "from": "dorotea",
+      "to": "cardenio",
+      "label": "互いの証言から知らなかった事情を知る",
+      "refs": [
+        "p1-dorotea"
+      ]
+    },
+    {
+      "from": "priest",
+      "to": "quixote",
+      "label": "書物を選別し、帰郷のための虚構を作る",
+      "refs": [
+        "p1-books",
+        "p1-dorotea",
+        "p1-prison"
+      ]
+    },
+    {
+      "from": "barber",
+      "to": "priest",
+      "label": "書物の選別と帰郷計画に協力する",
+      "refs": [
+        "p1-books",
+        "p1-hearing",
+        "p1-dorotea"
+      ]
+    },
+    {
+      "from": "priest",
+      "to": "dorotea",
+      "label": "架空の姫を演じる計画を協力して進める",
+      "refs": [
+        "p1-dorotea"
+      ]
+    },
+    {
+      "from": "priest",
+      "to": "captive",
+      "label": "判事となった兄弟との再会を仲介する",
+      "refs": [
+        "p1-captive"
       ]
     }
   ],
@@ -2674,7 +2782,7 @@
       "steps": [
         {
           "label": "介入の限界",
-          "text": "アンドレス本人の警告より主人の約束を信じた介入は、被害を悪化させる。",
+          "text": "アンドレス本人の警告より雇主の約束を信じた介入は、被害を悪化させる。",
           "refs": [
             "p1-early",
             "p1-audience"
@@ -6691,6 +6799,38 @@
         "ana"
       ],
       "note": "旧隣人との再会と親子関係。政治的帰属と個人の関係を区別する。"
+    },
+    {
+      "id": "marriage",
+      "title": "宿の和解：結婚・身分・約束",
+      "center": "fernando",
+      "members": [
+        "dorotea",
+        "luscinda"
+      ],
+      "note": "フェルナンドの約束と拘束に対し二人の女性がそれぞれ意思を示す。カルデニオとの再会は下の関係一覧でも確認できる。"
+    },
+    {
+      "id": "reunion",
+      "title": "分かれていた証言の接続",
+      "center": "cardenio",
+      "members": [
+        "dorotea",
+        "luscinda"
+      ],
+      "note": "山中での語りの交換と宿での再会。伝聞・直接の発言・本人の推論を区別する。"
+    },
+    {
+      "id": "return-plan",
+      "title": "村へ戻す計画と他者の援助",
+      "center": "priest",
+      "members": [
+        "quixote",
+        "barber",
+        "dorotea",
+        "captive"
+      ],
+      "note": "騎士の帰郷を促す演出と捕虜の家族再会の仲介は、同じ司祭による異なる関わり方。"
     }
   ],
   "seo": {

@@ -1,43 +1,35 @@
-name: Reading library dependency candidate
+name: Reading library dependency candidate artifact transfer
 on:
   pull_request:
     branches: [reading-library-foundation]
     paths: ['.github/workflows/reading-library-dependency-candidate.yml']
 permissions:
-  contents: read
+  contents: write
+  actions: read
 jobs:
-  candidate:
+  transfer:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'reading-library-dependency-audit'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
         with:
-          node-version: '22'
-          cache: npm
-      - name: Generate bounded update
-        run: |
-          npm install --save-exact --package-lock-only --ignore-scripts next@16.5.1
-          npm install --save-dev --save-exact --package-lock-only --ignore-scripts eslint-config-next@16.5.1
-          npm audit fix --package-lock-only --ignore-scripts || true
-          npm ci
-          mkdir -p candidate
-          cp package.json package-lock.json candidate/
-          git diff -- package.json package-lock.json > candidate/dependency.patch
-          npm audit --json > candidate/audit-all.json || true
-          npm audit --omit=dev --json > candidate/audit-production.json || true
-          node -e 'for(const f of ["audit-all","audit-production"]){const a=require("./candidate/"+f+".json");if(a.error||!a.metadata)throw Error("Audit unavailable");console.log(f,JSON.stringify(a.metadata.vulnerabilities));for(const [n,v] of Object.entries(a.vulnerabilities||{}))console.log(n,v.severity,JSON.stringify(v.fixAvailable));}'
-      - run: npm run build
-      - run: npm run verify:seo
-      - run: npm run verify:descriptions
-      - run: npm install --no-save --package-lock=false playwright
-      - run: npx playwright install --with-deps chromium
-      - run: node scripts/verify-reading-library-browser.mjs
-      - uses: actions/upload-artifact@v4
-        if: always()
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/download-artifact@v4
         with:
           name: dependency-candidate
-          path: |
-            candidate/
-            reading-library-check/
-          if-no-files-found: error
+          run-id: 49446558243
+          github-token: ${{ github.token }}
+          path: /tmp/verified-candidate
+      - name: Preserve exact audited lockfile on isolated candidate branch
+        run: |
+          set -eu
+          cd /tmp/verified-candidate/candidate
+          printf '%s\n' '106a3ff2dcf4cbc36a92907721d86ab1a866c3d75636b7715d85b7c37b379322  package-lock.json' 'aeaf78dd6febe3801580293a744c7236ca08996f9f3fbd3dc1c59eca46cd98ff  package.json' | sha256sum --check
+          cd "$GITHUB_WORKSPACE"
+          cp /tmp/verified-candidate/candidate/package-lock.json package-lock.json
+          cp /tmp/verified-candidate/candidate/package.json package.json
+          git add -- package.json package-lock.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Preserve exact audited dependency candidate'
+          git push origin HEAD:refs/heads/reading-library-dependency-audit

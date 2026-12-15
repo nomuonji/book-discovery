@@ -1,0 +1,1164 @@
+{
+  "slug": "barnes-sense-of-an-ending",
+  "title": "終わりの感覚",
+  "author": "ジュリアン・バーンズ",
+  "isbn": "9784105900991",
+  "edition": "新潮クレスト・ブックス（土屋政雄訳、2012年）",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "新潮社の土屋政雄訳の試し読み pp.5–9と、米国出版社の英語原著冒頭を照合。後半は米国版の読書ガイドに掲載された箇所・設問、二部の設計は作者の回顧を使う。日本語版の後半、翻訳全体、結末の全場面は未照合。",
+  "question": "どうして、過去を調べる話なのに、いちばん危うくなるのが「自分はどんな人間か」という現在の答えなのか。",
+  "thesis": "感じのいい過去を思い出せないことより、昔の自分が書いた手紙を今の自分が読まなければならないことの方が痛い。バーンズは、思い出、残った書類、そこから言えることを別々にして、主人公が責任を自分の過去に戻すまでを描く。本稿では、書類が自己弁護を崩すことと、書類で他人の人生まで説明できることを区別して読む。",
+  "thesisRefs": [
+    "ja-excerpt",
+    "en-excerpt",
+    "reader-guide",
+    "barnes-essay"
+  ],
+  "sources": [
+    {
+      "id": "jp-edition",
+      "title": "『終わりの感覚』書籍情報",
+      "publisher": "新潮社",
+      "url": "https://www.shinchosha.co.jp/book/590099/",
+      "type": "日本語版公式書誌・梗概",
+      "checked": "2026-12-16",
+      "evidenceClass": "書誌と版元梗概",
+      "accessNote": "土屋政雄訳、ISBN 9784105900991、2012年刊。訳文のページではない。"
+    },
+    {
+      "id": "ja-excerpt",
+      "title": "『終わりの感覚』試し読み（pp.5–9）",
+      "publisher": "新潮社",
+      "url": "https://www.shinchosha.co.jp/book/590099/preview/",
+      "type": "日本語版公式試し読み",
+      "checked": "2026-12-16",
+      "evidenceClass": "対象版本文の公開抜粋",
+      "accessNote": "画像5枚を目視。p.5の断片、pp.6–8の学校と歴史の授業、p.9の腕時計。画像・訳文の転載なし。"
+    },
+    {
+      "id": "en-excerpt",
+      "title": "The Sense of an Ending — Excerpt (Vintage paperback)",
+      "publisher": "Penguin Random House Library Marketing",
+      "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780307947727",
+      "type": "英語原著公式試し読み",
+      "checked": "2026-12-16",
+      "evidenceClass": "原語本文の公開抜粋",
+      "accessNote": "ISBN 9780307947727。冒頭の記憶のリスト、教室、内向きの文字盤。後半全体は非公開。"
+    },
+    {
+      "id": "reader-guide",
+      "title": "The Sense of an Ending — Reader's Guide",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/214847/the-sense-of-an-ending-by-julian-barnes/readers-guide/",
+      "type": "米国版の公式読書ガイド",
+      "checked": "2026-12-16",
+      "evidenceClass": "版元梗概・設問・一部原文",
+      "accessNote": "設問4, 7–17、米国版 pp.13, 18, 61, 163 の引用箇所。本文の代用はせず、日本語版のページを付けない。"
+    },
+    {
+      "id": "barnes-essay",
+      "title": "Julian Barnes on The Sense of an Ending: 'I learned to do more by saying less'",
+      "publisher": "Julian Barnes／The Guardian",
+      "url": "https://www.theguardian.com/books/2021/jun/14/julian-barnes-on-the-sense-of-an-ending-i-learned-to-do-more-by-saying-less",
+      "type": "著者による2021年の制作回顧",
+      "checked": "2026-12-16",
+      "evidenceClass": "作者自身による構成説明",
+      "accessNote": "約40年を挟む二部、記憶とリアルタイムの異なる速度、読者に補わせる空白、旧題の説明。作品の解釈を唯一に決める資料ではない。"
+    },
+    {
+      "id": "booker",
+      "title": "The Sense of an Ending — The Booker Library",
+      "publisher": "The Booker Prizes",
+      "url": "https://thebookerprizes.com/the-booker-library/books/the-sense-of-an-ending",
+      "type": "公式受賞記録・原著書誌",
+      "checked": "2026-12-16",
+      "evidenceClass": "受賞機関の公式記録",
+      "accessNote": "2011年受賞、原著版の出版情報。掲載された書評を作者の意図とは扱わない。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reverse-water",
+      "heading": "冒頭で確かに見えたものは、何だったか",
+      "stance": "土屋訳 p.5・英原文冒頭からの読解",
+      "body": "二つの川が別々の姿で、冒頭の記憶に浮かぶ。一方は川が上流へ駆けるように見える。もう一方では、表面の波立ちで流れの向きが読み取れない。目に焼きついた情景なのに、見えた面と起きたことは同じではない。そのあと、鍵の向こうの情景は自分で見たものではないとトニー自身が明かす。情報が増えるほど視界が開けるのではなく、同じくらい鮮明だった断片の証拠としての強さがばらける。\n\n最初に読むなら、断片を時系列に直さないでおきたい。「何を見たか」と「どうして知っていると思うか」を分けて印を付ける。後で同じ手順を人の性格や手紙について試すと、冒頭が単なる暗示の束でなかったことが見える。",
+      "refs": [
+        "ja-excerpt",
+        "en-excerpt",
+        "reader-guide"
+      ]
+    },
+    {
+      "id": "school",
+      "heading": "教室でエイドリアンは、何から守ってくれなかったか",
+      "stance": "土屋訳 pp.6–9の会話と身振り",
+      "body": "ヘンリー八世の時代について教師が聞く。答えに窮した生徒は不穏だったといい、詳しく求められると、もっと不穏だったと言い直す。言葉が強くなっても、起きたことの説明は一つも増えない。エイドリアンは逆に、歴史上の事件でも何かが起きた以上のことを確かに言うのは難しい、という見方を出す。トニーたちは彼を面白がるが、仲間である印の、文字盤を腕の内側にした時計を彼は真似しない。\n\n新入りが真似しなかったことは身振りとして読める。一方、彼が何を考えたかまでは読めない。エイドリアンの慎重さを教室の名台詞として眺めるだけでなく、トニーが「自分たちはどんな友人だったか」を語るときの物差しにすると、同じページにある授業と腕時計がつながる。",
+      "refs": [
+        "ja-excerpt",
+        "en-excerpt",
+        "reader-guide"
+      ]
+    },
+    {
+      "id": "two-speeds",
+      "heading": "四十年ぶんを飛ばすと、なぜ調査が始まるのか",
+      "stance": "作者の構成説明と本稿の読み方",
+      "body": "作者によれば、前半は思い出が出てくる速さで進み、約四十年を挟む後半は現在の出来事を追う。前半のトニーは、どの数日を長く思い出し、どの数年を飛ばすかをほぼ一人で決められる。後半は法律家の知らせやヴェロニカの応答のように、他人がいつ何を返すかに付き合わなければならない。四十年は老いを示すだけの数字ではない。自分のペースで語れる過去と、相手の都合で進む現在を切り替える大きな空白だ。\n\n時系列を一列に並べてから、別の列に「読者が知る順」を置くとよい。後から知らされたことは、すべて新たに起きたことではない。昔の手紙は昔の出来事だが、今の自己像を揺らすのは再読する現在だ。",
+      "refs": [
+        "barnes-essay",
+        "reader-guide",
+        "jp-edition"
+      ]
+    },
+    {
+      "id": "documents",
+      "heading": "遺贈、日記、手紙。三つは違う役目を持つ",
+      "stance": "米国版読書ガイドをもとにした中盤以降の読解",
+      "body": "遺贈の知らせは、昔の交友にいま戻る理由を作る。日記はエイドリアンの側から確かめる手がかりに見えるが、ヴェロニカが引き渡しを拒み、トニーの期待どおりに全文が手に入るわけではない。トニー自身の手紙は、それらとは反対に、他の人の内面よりも、自分がその時どういう言葉を送りつけたかを確かめさせる。三つを一括して「真相のヒント」と呼ぶと、日記の入手へ向かう読書になって、現に手にした手紙の厄介さを見落とす。\n\n自分の古い言葉を読むことと、その言葉で人生がどう変わったかを知ることは別だ。手紙を読み返して後悔するトニーを、後悔したから無罪とも、手紙が残ったからすべての責任が明白とも読まない。記録が確かめる範囲の狭さが、むしろ責任の問いを鋭くする。",
+      "refs": [
+        "reader-guide",
+        "jp-edition"
+      ]
+    },
+    {
+      "id": "veronica",
+      "heading": "ヴェロニカが話さないのは、誰にとっての問題か",
+      "stance": "後半に関する解釈。動機の確定ではない",
+      "body": "読書ガイドは、ヴェロニカがトニーを臆病と評するのに対し、トニーは自分を穏やかだと考えている、と対照する。衝突を避ける行動を一方は気質として語り、もう一方は避けられた結果から見ているのかもしれない。同じ動きに二つの名前が付くところを押さえると、日記を拒む彼女を、主人公に説明を渡さない厄介な人と片づけにくくなる。\n\nただし、トニーの説明を疑いさえすればヴェロニカの内面が分かる、という逆転でもない。彼女を正しい語り手にすり替えず、彼には説明を当然に受け取る権利があるのか、こちらがその期待に乗っていなかったか、と読む。終盤の開示はその見直しを促すが、彼女のすべての判断の答え合わせではない。",
+      "refs": [
+        "reader-guide",
+        "barnes-essay"
+      ]
+    },
+    {
+      "id": "ending",
+      "heading": "結末で片づかないものは、謎より責任に近い",
+      "stance": "米国版の末尾と作者の回顧。結末の具体的な種明かしは省く",
+      "body": "冒頭の授業では、説明に困った生徒が同じ一言を強めて笑いを取る。末尾で再び強くなる不穏さは、今度は突き放して眺めていられない。米国版の最後に並ぶのは積み重なり、責任、そして不穏さだ。はじめは失敗した歴史の答えだった言葉が、終わりでは自分が関わった出来事をもはや眺めるだけではいられない感触に変わる。これは作者が唯一の答えを明示したという意味ではなく、冒頭の教室と読書ガイドの末尾を突き合わせた読みだ。\n\n旧題はその最後の言葉を使っていた、とバーンズは回顧する。現題を読むと、「結末が分かった手応え」を期待しがちだが、「終わったと思っていたことが、まだ自分につながっていると気づく感覚」と考えると、答えと不穏さが同時に残ってよい。",
+      "refs": [
+        "ja-excerpt",
+        "en-excerpt",
+        "reader-guide",
+        "barnes-essay"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "tony",
+      "name": "トニー・ウェブスター",
+      "label": "語り手",
+      "explanation": "若い頃の自分を回想し、老年には手元へ来る記録と他人の応答に向き合う。行為と行為につける名前を分けて読む。",
+      "example": "自分を穏やかと考える人物が、書いた当時の手紙を読み返す。",
+      "refs": [
+        "ja-excerpt",
+        "reader-guide"
+      ],
+      "sectionIds": [
+        "school",
+        "documents",
+        "veronica"
+      ]
+    },
+    {
+      "id": "adrian",
+      "name": "エイドリアン・フィン",
+      "label": "学生時代の友人",
+      "explanation": "教室で、歴史の出来事と語れることの間に距離を置く。後半では日記の書き手でもあり、彼にまつわる情報が別々の形で現れる。",
+      "example": "歴史の授業で十分な説明ができることを疑い、友人たちの時計の仕草も模倣しない。",
+      "refs": [
+        "ja-excerpt",
+        "en-excerpt",
+        "reader-guide"
+      ],
+      "sectionIds": [
+        "school",
+        "documents"
+      ]
+    },
+    {
+      "id": "veronica",
+      "name": "ヴェロニカ・フォード",
+      "label": "元恋人",
+      "explanation": "トニーの記憶の人物であると同時に、現在の依頼に自分で答える人物。彼女を情報の出し渋りでのみ評価すると、語り手の期待をそのまま引き受けることになる。",
+      "example": "トニーの自己評価に異を唱え、日記を渡さない。",
+      "refs": [
+        "reader-guide"
+      ],
+      "sectionIds": [
+        "documents",
+        "veronica"
+      ]
+    },
+    {
+      "id": "sarah",
+      "name": "サラ・フォード",
+      "label": "ヴェロニカの母",
+      "explanation": "遺贈により、過去と現在の時間を再び接続する。なぜそうしたかは、通知に金額や品物が並ぶことと別の問い。",
+      "example": "遺贈の知らせを受けたトニーが、何十年も前の人々を再びたどる。",
+      "refs": [
+        "jp-edition",
+        "reader-guide"
+      ],
+      "sectionIds": [
+        "two-speeds",
+        "documents"
+      ]
+    },
+    {
+      "id": "margaret",
+      "name": "マーガレット",
+      "label": "トニーの元妻",
+      "explanation": "昔の交友と同じ位置にいない現在側の関係。彼の老年を過去への調査だけで代表させないための対照となる。",
+      "example": "英語版の版元梗概では、離婚後もトニーと元妻の関係は穏やかとされる。",
+      "refs": [
+        "en-excerpt",
+        "reader-guide"
+      ],
+      "sectionIds": [
+        "two-speeds",
+        "veronica"
+      ]
+    },
+    {
+      "id": "remembering",
+      "name": "鮮明さと目撃",
+      "label": "冒頭の読解軸",
+      "explanation": "鮮明な輪郭を持つ記憶に、本人が実際に見ていないものも混ざる。鮮明さを情報源と取り違えない。",
+      "example": "鍵の向こうの情景について、本人が見ていないと断る。",
+      "refs": [
+        "ja-excerpt",
+        "en-excerpt"
+      ],
+      "sectionIds": [
+        "reverse-water",
+        "school"
+      ]
+    },
+    {
+      "id": "bequest",
+      "name": "遺贈の知らせ",
+      "label": "現在を動かす書類",
+      "explanation": "トニーが過去へ戻る発端。遺される品について伝えることと、遺した人の意図が分かることは別。",
+      "example": "日記が対象になることは分かっても、なぜ今それを自分に、は決まらない。",
+      "refs": [
+        "jp-edition",
+        "reader-guide"
+      ],
+      "sectionIds": [
+        "two-speeds",
+        "documents"
+      ]
+    },
+    {
+      "id": "diary",
+      "name": "エイドリアンの日記",
+      "label": "探すが届かない記録",
+      "explanation": "友人側の記録に期待が集まるが、相手が所持していることは全文へのアクセスを保証しない。",
+      "example": "ヴェロニカがトニーに引き渡すことを拒む。",
+      "refs": [
+        "reader-guide"
+      ],
+      "sectionIds": [
+        "documents",
+        "veronica"
+      ]
+    },
+    {
+      "id": "letter",
+      "name": "トニーの手紙",
+      "label": "自分の行為の記録",
+      "explanation": "書いた時点の言葉が、後年のどんな人間だったかという説明と対立する。書いたことを示しても、他人がそれをどう受け取ったかまでは示さない。",
+      "example": "相手の日記を求めていたトニーが、自分が送った言葉を読み直す。",
+      "refs": [
+        "reader-guide"
+      ],
+      "sectionIds": [
+        "two-speeds",
+        "documents",
+        "ending"
+      ]
+    },
+    {
+      "id": "unrest",
+      "name": "不穏さ",
+      "label": "冒頭と末尾に戻る言葉",
+      "explanation": "教室で一般的すぎる答えとして強められる言葉が、最後には責任と並ぶ。二つの用例の距離を測ると、終わりに残るのが何かを見やすい。",
+      "example": "同じ英語の語が末尾と旧題にあったことは作者自身が述べている。",
+      "refs": [
+        "ja-excerpt",
+        "en-excerpt",
+        "reader-guide",
+        "barnes-essay"
+      ],
+      "sectionIds": [
+        "school",
+        "ending"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "tony",
+      "to": "adrian",
+      "label": "友人だったと現在から語る",
+      "refs": [
+        "ja-excerpt",
+        "en-excerpt"
+      ]
+    },
+    {
+      "from": "tony",
+      "to": "veronica",
+      "label": "昔の恋人に現在、日記を求める",
+      "refs": [
+        "reader-guide"
+      ]
+    },
+    {
+      "from": "tony",
+      "to": "sarah",
+      "label": "遺贈を受け、過去に戻る",
+      "refs": [
+        "jp-edition",
+        "reader-guide"
+      ]
+    },
+    {
+      "from": "tony",
+      "to": "margaret",
+      "label": "離婚後も関係が続く",
+      "refs": [
+        "en-excerpt",
+        "reader-guide"
+      ]
+    },
+    {
+      "from": "tony",
+      "to": "remembering",
+      "label": "目撃ではないことまで鮮明に思い出す",
+      "refs": [
+        "ja-excerpt",
+        "en-excerpt"
+      ]
+    },
+    {
+      "from": "tony",
+      "to": "bequest",
+      "label": "知らせをきっかけに調べ始める",
+      "refs": [
+        "jp-edition",
+        "reader-guide"
+      ]
+    },
+    {
+      "from": "tony",
+      "to": "diary",
+      "label": "他者側の記録を求める",
+      "refs": [
+        "reader-guide"
+      ]
+    },
+    {
+      "from": "tony",
+      "to": "letter",
+      "label": "昔の自分が送ったものを読み直す",
+      "refs": [
+        "reader-guide"
+      ]
+    },
+    {
+      "from": "tony",
+      "to": "unrest",
+      "label": "終盤で責任と並べて感じ取る",
+      "refs": [
+        "reader-guide"
+      ]
+    },
+    {
+      "from": "veronica",
+      "to": "diary",
+      "label": "手元の記録をトニーへ渡すことを拒む",
+      "refs": [
+        "reader-guide"
+      ]
+    },
+    {
+      "from": "adrian",
+      "to": "diary",
+      "label": "トニーが探す記録の書き手",
+      "refs": [
+        "reader-guide"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "people",
+      "title": "トニーの自己像は、誰と会うとずれるか",
+      "center": "tony",
+      "members": [
+        "adrian",
+        "veronica",
+        "sarah",
+        "margaret"
+      ],
+      "note": "同じ「トニーの知り合い」でも、学校での友人、元恋人、遺贈する人、いまも関係が続く元妻では、語り手の過去を照らす向きが違う。"
+    },
+    {
+      "id": "records",
+      "title": "覚えていること・探すもの・残っていたもの",
+      "center": "tony",
+      "members": [
+        "remembering",
+        "bequest",
+        "diary",
+        "letter",
+        "unrest"
+      ],
+      "note": "思い出は鮮明さ、遺贈は調査の始まり、日記はアクセスの困難、手紙は自分の言葉、末尾は残った責任を示す。図の矢印は発生順ではなく、トニーにとっての違った働き。"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "frames",
+      "when": "語られる順：冒頭",
+      "event": "トニーは年代順ではない記憶を列べ、実際には見ていなかった断片もあると断る。",
+      "meaning": "年表の最初ではなく、まず証拠の読み方の練習が置かれる。",
+      "refs": [
+        "ja-excerpt",
+        "en-excerpt"
+      ]
+    },
+    {
+      "id": "schooltime",
+      "when": "出来事の順：学生時代",
+      "event": "エイドリアンが加わり、歴史の授業や仲間の腕時計の習慣が語られる。",
+      "meaning": "何かが起きたことと、それを説明できることの差が、トニーの親しい過去の話の中に出てくる。",
+      "refs": [
+        "ja-excerpt",
+        "en-excerpt"
+      ]
+    },
+    {
+      "id": "letter-sent",
+      "when": "出来事の順：若い頃",
+      "event": "トニーがエイドリアンとヴェロニカに手紙を送る。",
+      "meaning": "出来事は退職より前。物語上で重要になるのは、今のトニーの手に戻ってから。",
+      "refs": [
+        "reader-guide"
+      ]
+    },
+    {
+      "id": "bequest-arrives",
+      "when": "前半から約四十年を挟む：現在",
+      "event": "退職したトニーに、サラ・フォードの遺贈の知らせが来る。",
+      "meaning": "本人の意思だけで出入りしてきた過去が、他人の書類で現在に割り込む。",
+      "refs": [
+        "jp-edition",
+        "reader-guide",
+        "barnes-essay"
+      ]
+    },
+    {
+      "id": "letter-reread",
+      "when": "後半：再読",
+      "event": "日記の引き渡しをめぐる拒絶があり、トニーは昔の自分が送った手紙を読み返す。",
+      "meaning": "他人から答えを得るつもりだった調査が、自分の言葉に応答することに変わる（本稿の読解）。",
+      "refs": [
+        "reader-guide"
+      ]
+    },
+    {
+      "id": "end",
+      "when": "後半：終幕",
+      "event": "終盤の開示を経ても、結びには積み重なり、責任、不穏さが残る。",
+      "meaning": "真相が多少見えたことと、責任の問いが終わったことは同じではない。開示の具体的内容は省略。",
+      "refs": [
+        "reader-guide",
+        "barnes-essay"
+      ]
+    }
+  ],
+  "timelineSummary": [
+    {
+      "part": "第一部",
+      "text": "思い出が先、暦があと。断片から学校の過去へ移る物語で、トニーが何を語り、どこを省くかを見る。",
+      "refs": [
+        "ja-excerpt",
+        "en-excerpt",
+        "barnes-essay"
+      ]
+    },
+    {
+      "part": "第二部",
+      "text": "通知、応答、記録の現在へ。出来事としては昔の手紙が、読者の知る順では後から効いてくる。",
+      "refs": [
+        "reader-guide",
+        "barnes-essay"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "evidence-order",
+      "title": "鮮明な記憶から、狭いけれど確かな記録へ",
+      "steps": [
+        {
+          "label": "鮮明でも、見たとは限らない",
+          "text": "冒頭で、トニーは情景を鮮明に列べたあと、自分で見たものではないものがそこに混ざると明かす。",
+          "refs": [
+            "ja-excerpt",
+            "en-excerpt"
+          ]
+        },
+        {
+          "label": "若いトニーの記録は若いトニーに差し戻す",
+          "text": "手紙は、現在の話しぶりでは消せない、自分が人に向けて書いた言葉を残す。他の人の気持ちを明かす資料とは違う。",
+          "refs": [
+            "reader-guide"
+          ]
+        },
+        {
+          "label": "分からなさは責任を消さない",
+          "text": "結果の全経路は分からないとしても、送った言葉を今どう受け止めるかは他人に任せられない。末尾の不穏さは、問いが自分の側に戻った印と読める。",
+          "refs": [
+            "reader-guide",
+            "barnes-essay"
+          ]
+        }
+      ],
+      "limit": "一人称に意図的な嘘があると一括判定する考えではない。手紙の本文全体と、受け取った人のその後の行動の因果は、参照できた資料からは確定しない。",
+      "refs": [
+        "ja-excerpt",
+        "en-excerpt",
+        "reader-guide",
+        "barnes-essay"
+      ]
+    },
+    {
+      "id": "two-speeds-proof",
+      "title": "過去を好きな順に語れる人が、現在では人の返事を待つ",
+      "steps": [
+        {
+          "label": "語る順を握っている",
+          "text": "冒頭の断片と学生時代の移行は暦より連想に近い。作者も前半の動きを記憶の速度と呼んでいる。",
+          "refs": [
+            "ja-excerpt",
+            "en-excerpt",
+            "barnes-essay"
+          ]
+        },
+        {
+          "label": "相手が返す順に切り替わる",
+          "text": "約四十年飛んだ先で、遺贈が届く。ヴェロニカの側には何を渡さないかを決める余地がある。",
+          "refs": [
+            "reader-guide",
+            "barnes-essay"
+          ]
+        },
+        {
+          "label": "読者にも空白が残る",
+          "text": "作者は読者に空白を補わせると説明する。だからといって、筋がすべて言い当てられることが正解ではない。何を補ったかを意識すると、トニーの補い方も見分けられる。",
+          "refs": [
+            "reader-guide",
+            "barnes-essay"
+          ]
+        }
+      ],
+      "limit": "二部の速度差は作者の説明。前半が全部主観、後半が全部客観だという意味にはならず、現在の出来事にもトニーの視点がある。",
+      "refs": [
+        "ja-excerpt",
+        "en-excerpt",
+        "reader-guide",
+        "barnes-essay"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "documents-do",
+      "title": "遺贈の通知／日記／手紙で、分かることはどう違うか",
+      "context": "一つの正解へ導く三枚のヒントではない。何かが起きたこと、誰かの視点に触れること、自分がしたことを知ることを、別々の書類が担う。",
+      "sides": [
+        {
+          "label": "遺贈の通知",
+          "support": "昔の交友が今のトニーに関わること、探す日記があることを知らせる。",
+          "limit": "サラがなぜトニーに遺したかは通知だけでは説明できない。",
+          "refs": [
+            "jp-edition",
+            "reader-guide"
+          ]
+        },
+        {
+          "label": "エイドリアンの日記",
+          "support": "トニー以外の言葉が残った可能性を開く。",
+          "limit": "入手への期待と閲覧できる内容は別。全文・個々の文言はこのガイドでは照合していない。",
+          "refs": [
+            "reader-guide"
+          ]
+        },
+        {
+          "label": "トニーの手紙",
+          "support": "トニーが昔どういう言葉を送ったかを、今のトニーに読ませる。",
+          "limit": "一通の手紙から、受け手の全行動や全結果を説明することはできない。",
+          "refs": [
+            "reader-guide"
+          ]
+        }
+      ],
+      "synthesis": "「他人の記録なら分かるはず」と「自分の記録ならこう書いたことだけは動かない」の差が、調査を自己像の修正へ変える。",
+      "sectionIds": [
+        "two-speeds",
+        "documents",
+        "ending"
+      ],
+      "refs": [
+        "jp-edition",
+        "reader-guide"
+      ]
+    },
+    {
+      "id": "two-lanes",
+      "title": "年月を追う／明かされる順に追う",
+      "context": "同じ手紙に「当時送る」「後年読む」の二つの日付を置くと、前半で終わったように見える過去が、後半の現在へ戻ってくる。",
+      "sides": [
+        {
+          "label": "物語内の年月",
+          "support": "学校で出会う → 若い頃の交友と手紙 → 長い間隔 → 退職後の通知・再読。",
+          "limit": "過去の行為を起きた位置に置けるが、トニーや読者がいつ見方を変えるかは描けない。",
+          "refs": [
+            "ja-excerpt",
+            "reader-guide",
+            "barnes-essay"
+          ]
+        },
+        {
+          "label": "読者に出てくる順",
+          "support": "冒頭の順不同の断片 → 学生の過去 → 現在の知らせ → 昔の手紙の再読 → 末尾の不穏さ。",
+          "limit": "空白を強く感じる一方、語られた位置と実際に起きた時点を取り違えやすい。",
+          "refs": [
+            "ja-excerpt",
+            "en-excerpt",
+            "reader-guide",
+            "barnes-essay"
+          ]
+        }
+      ],
+      "synthesis": "読者は「起きた時点」を追うだけでなく、「語り手が認めざるを得なくなる時点」を追える。",
+      "sectionIds": [
+        "reverse-water",
+        "two-speeds",
+        "documents"
+      ],
+      "refs": [
+        "ja-excerpt",
+        "en-excerpt",
+        "reader-guide",
+        "barnes-essay"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "rivers",
+      "claim": "二つの川の表面は流れの方向を同じようには伝えない。トニーの冒頭のリストには直接目撃でない情景もある。",
+      "sectionId": "reverse-water",
+      "locator": "土屋訳試し読み p.5、英原文 Excerpt 冒頭の記憶のリスト。後年のセヴァーン河の再認識は読書ガイド設問8が示す。",
+      "refs": [
+        "ja-excerpt",
+        "en-excerpt",
+        "reader-guide"
+      ]
+    },
+    {
+      "id": "classroom",
+      "claim": "ヘンリー八世の授業で、説明を強調して繰り返す生徒と、出来事を語る限界を出すエイドリアンが対照される。",
+      "sectionId": "school",
+      "locator": "土屋訳試し読み pp.7–8。学校で語り手の履歴が問われる別の発言は米国版 p.13（読書ガイド設問4）。",
+      "refs": [
+        "ja-excerpt",
+        "en-excerpt",
+        "reader-guide"
+      ]
+    },
+    {
+      "id": "watches",
+      "claim": "仲間たちは文字盤を内側に向けるが、エイドリアンは真似しない。",
+      "sectionId": "school",
+      "locator": "土屋訳試し読み p.9、英原文 Excerpt の教室後の時計の段落。動機は不明。",
+      "refs": [
+        "ja-excerpt",
+        "en-excerpt"
+      ]
+    },
+    {
+      "id": "speeds",
+      "claim": "作者は約四十年を挟む二部を、回想の速度と現在進行の速度として説明した。",
+      "sectionId": "two-speeds",
+      "locator": "作者回顧の冒頭約50ページ・約40年の空白の段落と、前後半の二つの速度を述べる段落。ページ数は作者の概数であって土屋訳のページ指定ではない。",
+      "refs": [
+        "barnes-essay"
+      ]
+    },
+    {
+      "id": "different-documents",
+      "claim": "遺贈の通知、日記、トニー本人が昔送った手紙の役目は異なる。",
+      "sectionId": "documents",
+      "locator": "米国版ガイド Introduction と設問12–14。品物を介する行為と、その動機や結果を区別するのは本稿の読み。",
+      "refs": [
+        "jp-edition",
+        "reader-guide"
+      ]
+    },
+    {
+      "id": "self-account",
+      "claim": "穏やかだというトニーの自己評価と、臆病というヴェロニカの評は一致しない。",
+      "sectionId": "veronica",
+      "locator": "米国版読書ガイド設問7・15–16。それぞれの人物の評価であり、後半の土屋訳の語を引用したものではない。",
+      "refs": [
+        "reader-guide"
+      ]
+    },
+    {
+      "id": "unrest-bookend",
+      "claim": "教室で使われた不穏さを表す英語と、責任に続く末尾の語は重なる。",
+      "sectionId": "ending",
+      "locator": "英原文 Excerpt のヘンリー八世の授業、米国版 p.163（読書ガイド設問17）。旧題と末尾の関係は作者回顧の題名の段落。",
+      "refs": [
+        "ja-excerpt",
+        "en-excerpt",
+        "reader-guide",
+        "barnes-essay"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第一部",
+      "title": "記憶の断片から学生時代へ",
+      "note": "土屋訳の実際の公開本文 pp.5–9と対応する英語冒頭を照合。前半全体の訳文を読んだという意味ではない。歴史論の後続の発言は米国版 pp.13・18、p.61の参照がある読書ガイドから。",
+      "state": "partial",
+      "sectionIds": [
+        "reverse-water",
+        "school",
+        "two-speeds"
+      ],
+      "refs": [
+        "ja-excerpt",
+        "en-excerpt",
+        "reader-guide",
+        "barnes-essay"
+      ]
+    },
+    {
+      "part": "第二部",
+      "title": "知らせが来る現在、読み返す過去",
+      "note": "作者の後半の速度の説明と米国版ガイド設問7・11–17、米国版末尾 p.163 を使用。土屋訳のページは未特定。謎解きの細部・動機は断定しない。",
+      "state": "partial",
+      "sectionIds": [
+        "two-speeds",
+        "documents",
+        "veronica",
+        "ending"
+      ],
+      "refs": [
+        "jp-edition",
+        "reader-guide",
+        "barnes-essay"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "対象の日本語版",
+      "question": "どの版のどこまで照合したか",
+      "state": "新潮社の公式書誌と土屋訳の公式試し読み pp.5–9 を確認。未公開の日本語後半は未照合。",
+      "refs": [
+        "jp-edition",
+        "ja-excerpt"
+      ]
+    },
+    {
+      "label": "二部構成・主要論点",
+      "question": "前半の回想と後半のヒントはどうつながるか",
+      "state": "英語原著の公開冒頭、版元の抜粋・設問、作者の制作回顧から、記憶と記録の扱いを確認。連続する全文校合ではない。",
+      "refs": [
+        "en-excerpt",
+        "reader-guide",
+        "barnes-essay"
+      ]
+    },
+    {
+      "label": "書誌・受賞",
+      "question": "読む本と映画版を混同していないか",
+      "state": "2011年の小説と2012年の土屋訳を対象とする。受賞はThe Booker Prizesで確認。映画の筋は採用しない。",
+      "refs": [
+        "jp-edition",
+        "booker"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "what-was-seen",
+      "level": "foundation",
+      "q": "冒頭のトニーがはっきり思い出したものは、全部その場で見たものか。",
+      "a": "違う。実際に見ていない情景もリストに入ると、彼自身が明かす。輪郭の鮮明さと直接目撃は違う。",
+      "sectionIds": [
+        "reverse-water"
+      ],
+      "refs": [
+        "ja-excerpt",
+        "en-excerpt"
+      ]
+    },
+    {
+      "id": "watch",
+      "level": "foundation",
+      "q": "腕時計の文字盤を内側に向けなかったのは誰か。それだけで彼の気持ちは分かるか。",
+      "a": "エイドリアン。模倣しなかったことと、なぜそうしたかは別。読者に分かるのはまずその身振りの差まで。",
+      "sectionIds": [
+        "school"
+      ],
+      "refs": [
+        "ja-excerpt",
+        "en-excerpt"
+      ]
+    },
+    {
+      "id": "two-hints",
+      "level": "compare",
+      "q": "日記とトニーの手紙を同じ『昔の記録』と呼ぶと、どんな違いを見失うか。",
+      "a": "日記は他人の視点を知りたいという期待を集めるが、入手できる範囲が問題になる。手紙は、トニーが確かめたくない自分自身の行為を見せる。",
+      "sectionIds": [
+        "documents",
+        "veronica"
+      ],
+      "refs": [
+        "reader-guide"
+      ]
+    },
+    {
+      "id": "two-dates",
+      "level": "compare",
+      "q": "手紙の重要さを説明したいとき、なぜ『書いた時』と『読み返した時』の両方が要るか。",
+      "a": "手紙は若い時の言葉を残す一方、日頃の自己像が揺らぐのは現在の再読である。物語は昔の行為を新しく起こすのではなく、その見え方を変える。",
+      "sectionIds": [
+        "two-speeds",
+        "documents"
+      ],
+      "refs": [
+        "reader-guide",
+        "barnes-essay"
+      ]
+    },
+    {
+      "id": "should-know",
+      "level": "synthesis",
+      "q": "ヴェロニカは日記を渡すべきだと感じたら、その反応自体をどう読み直せるか。",
+      "a": "彼女はトニーの調査に必要な人物だが、トニーの都合で記録を開示するべきだとは限らない。相手の動機は知らないまま、主人公と同じ期待を自分が持ったことを吟味できる。",
+      "sectionIds": [
+        "documents",
+        "veronica"
+      ],
+      "refs": [
+        "reader-guide",
+        "barnes-essay"
+      ]
+    },
+    {
+      "id": "ending-answer",
+      "level": "synthesis",
+      "q": "『よく分からないから最後は無責任だ』という読みと、本稿の読みはどこで分かれるか。",
+      "a": "因果のすべてを確かめられないことと、自分が書いた言葉を引き受けられないことは別。末尾は全容が見えたと宣言せず、なお責任が残ると読める。",
+      "sectionIds": [
+        "documents",
+        "ending"
+      ],
+      "refs": [
+        "reader-guide",
+        "barnes-essay"
+      ]
+    }
+  ],
+  "gaps": [
+    "土屋政雄訳の本文を照合できたのは新潮社試し読み pp.5–9。後半の訳語やページ、どの言葉で終わるかは確認していない。",
+    "遺贈と手紙、終末の米国版ページ番号は公式読書ガイドの選択的な抜粋と設問による。各文書の内容全文、受け手の行動の厳密な因果、サラとヴェロニカの最終的な動機は保留する。登場人物の評は事実認定ではない。",
+    "需給調査は検索候補の観測まで。月間検索数と広告競合は未計測で、ゼロとは判定していない。"
+  ],
+  "seo": {
+    "title": "『終わりの感覚』解説｜バーンズの手紙・記憶・結末を読む",
+    "description": "ジュリアン・バーンズ『終わりの感覚』を土屋政雄訳の冒頭、英語版の資料、著者の回顧から読む。冒頭の川、約四十年の空白、日記と手紙の違いを図と比較でたどり、結末に残る問いを考える。",
+    "primaryKeyword": "終わりの感覚 小説",
+    "intro": "上流へ駆けるような川は覚えている。でも、あの鍵の向こうは見ていない。『終わりの感覚』は、そんな記憶から始まる。約四十年後、トニーに返ってくるのは友人の完全な説明ではなく、昔の自分の言葉。人物相関と二つの時間の順番を使い、彼は何が分かったのか、どこから先は分からないのかを一緒に追う。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads 過去の指標（日本・日本語、2025年12月〜2026年11月の月間平均、2026年12月16日取得）。",
+    "suggestSource": "Google 検索候補 / JP・日本語（観測した文字列のみを次に記録）。",
+    "competitionNote": "月次明細が返らない語は未確認。広告競合指数は自然検索の順位難度ではない。サジェスト出現と検索回数を分ける。",
+    "keywords": [
+      {
+        "keyword": "終わりの感覚 小説",
+        "normalized": "終わり の 感覚 小説",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 11,
+        "suggestHits": 1,
+        "role": "primary",
+        "reason": "短縮タイトルだけでは映画と混ざる。小説という指定は候補欄で確認し、入口に使う。"
+      },
+      {
+        "keyword": "終わりの感覚 あらすじ",
+        "normalized": "終わりの感覚 あらすじ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "候補欄で確認。出来事と読者に明かされる順を区別し、筋の完全な代替にはしない。"
+      },
+      {
+        "keyword": "ジュリアン バーンズ 終わりの感覚",
+        "normalized": "ジュリアン バーンズ 終わり の 感覚",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 2,
+        "suggestHits": 1,
+        "role": "support",
+        "reason": "入力時の候補として確認。作品と著者を特定する書誌意図。"
+      },
+      {
+        "keyword": "終わりの感覚 ネタバレ",
+        "normalized": "終わり の 感覚 ネタバレ",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "support",
+        "reason": "候補欄で確認。冒頭を読む人と結末を考えたい人を、導入と後半の読解で分ける。完全なネタバレ要約は提供しない。"
+      },
+      {
+        "keyword": "終わりの感覚 解説",
+        "normalized": "終わりの感覚 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "3語の指定検索では候補なし。ページの独自の目的に対応する編集上の語。"
+      },
+      {
+        "keyword": "終わりの感覚 映画",
+        "normalized": "終わりの感覚 映画",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "rejected",
+        "reason": "候補欄で確認したが映画版は本文読解と別。主語に入れない。"
+      },
+      {
+        "keyword": "終わりの感覚 文庫",
+        "normalized": "終わりの感覚 文庫",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "rejected",
+        "reason": "候補欄で確認したが対象は新潮クレスト・ブックスの書誌。文庫版を確認していない。"
+      },
+      {
+        "keyword": "終わりの感覚",
+        "normalized": "終わり の 感覚",
+        "monthlySearches": 210,
+        "adsCompetitionIndex": 5,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "広い書名検索は参考値。小説・著者固有の意図を主KWに保つ。"
+      },
+      {
+        "keyword": "終わりの感覚 書評",
+        "normalized": "終わり の 感覚 書評",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "冒頭と後半の資料・手紙をどう読むかという読書後の意図。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "終わりの感覚 小説",
+        "intent": "トニーの自己像と資料の食い違いを読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "終わりの感覚 登場人物",
+        "intent": "主要人物と日記・手紙の役目を確認する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "map",
+        "keyword": "終わりの感覚 人物相関図",
+        "intent": "トニーを中心に、人物と資料の関わりを分けて見る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "終わりの感覚 記憶 責任",
+        "intent": "もっともらしい回想と残った記録の区別を読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "終わりの感覚 読書会 質問",
+        "intent": "根拠や責任についての読書会で使える問いを選ぶ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "終わりの感覚 新潮社 土屋政雄",
+        "intent": "対象の和訳版、読める範囲、読めない範囲を確かめる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "終わりの感覚 第一部 第二部",
+        "intent": "約四十年の空白を挟む二部の役割をつかむ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "ジュリアン バーンズ 終わりの感覚",
+        "intent": "新潮社の試し読み、原文、版元ガイドへ移る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "終わりの感覚 あらすじ",
+        "intent": "出来事とトニーがそれを知る順を区別してたどる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "終わりの感覚 書評",
+        "intent": "何を証明できる資料かを比べる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "終わりの感覚 原文 根拠",
+        "intent": "土屋訳と米国版ガイドの出典箇所を確認する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-reverse-water",
+        "keyword": "終わりの感覚 冒頭 川",
+        "intent": "冒頭の情景と目撃・推測の差を読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-school",
+        "keyword": "終わりの感覚 歴史の授業",
+        "intent": "生徒の言葉、腕時計、時間のつながりを見る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-two-speeds",
+        "keyword": "終わりの感覚 小説 二部構成",
+        "intent": "記憶と現在の速度の違いを読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-documents",
+        "keyword": "終わりの感覚 遺贈 手紙",
+        "intent": "三つの書類ができることを分けて読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-veronica",
+        "keyword": "終わりの感覚 ヴェロニカ",
+        "intent": "トニーの視点とは違う呼び方の意味を考える",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-ending",
+        "keyword": "終わりの感覚 ネタバレ",
+        "intent": "種明かしの羅列ではなく、不穏さから結末を読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-tony",
+        "keyword": "終わりの感覚 トニー",
+        "intent": "自分の回想を更新する主人公を確認する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-adrian",
+        "keyword": "終わりの感覚 エイドリアン",
+        "intent": "学生時代の友人と記録の書き手を結びつける",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-veronica",
+        "keyword": "終わりの感覚 ヴェロニカ 人物",
+        "intent": "元恋人の視点と動機の限界を確認する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-sarah",
+        "keyword": "終わりの感覚 サラ・フォード 遺贈",
+        "intent": "母親からの遺贈が持つ役目を確認する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-margaret",
+        "keyword": "終わりの感覚 マーガレット",
+        "intent": "別れた妻の現在の立場を確認する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-remembering",
+        "keyword": "終わりの感覚 記憶 目撃",
+        "intent": "目撃と想起を分けて覚える",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-bequest",
+        "keyword": "終わりの感覚 遺贈の知らせ",
+        "intent": "過去へ戻る仕掛けを確認する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-diary",
+        "keyword": "終わりの感覚 エイドリアン 日記",
+        "intent": "探す物と読める範囲を確認する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-letter",
+        "keyword": "終わりの感覚 トニー 手紙 再読",
+        "intent": "書いた行為と後から読む行為を分ける",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-unrest",
+        "keyword": "終わりの感覚 不穏さ 旧題",
+        "intent": "教室・末尾・旧題の関係を確認する",
+        "evidence": "editorial_candidate"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.shinchosha.co.jp/book/590099/",
+        "note": "対象の土屋訳を同定できる公式ページ。書誌と粗筋、試し読みへの入口であって比較教材ではない。"
+      },
+      {
+        "url": "https://www.library.pref.ishikawa.lg.jp/shosho/detail/bib/1100000618319",
+        "note": "公共図書館で版の書誌を照合できる。人物と記録の読み分けは扱わない。"
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/books/214847/the-sense-of-an-ending-by-julian-barnes/readers-guide/",
+        "note": "作品別の読書会設問と一部引用がある英語版のガイド。参照資料であり、土屋訳の冒頭照合や視覚化は本稿で別に行う。"
+      }
+    ],
+    "angle": "主人公を嘘つきと呼んで終えず、思い出の鮮明さ・出来事の証拠・行為の責任を分ける。時系列と明かされる順の二列、遺贈・日記・手紙の比較、実際の土屋訳の冒頭ページを往復できる読書ガイド。"
+  }
+}

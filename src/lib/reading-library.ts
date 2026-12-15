@@ -15,6 +15,12 @@ import new_azuma_philosophy_of_the_tourist from "@/data/reading-library/azuma-ph
 import new_jacobs_death_and_life from "@/data/reading-library/jacobs-death-and-life.json";
 import new_miyatake_gaikotsu_yo_wa_kiken_jinbutsu_nari from "@/data/reading-library/miyatake-gaikotsu-yo-wa-kiken-jinbutsu-nari.json";
 import new_walser_poetenleben from "@/data/reading-library/walser-poetenleben.json";
+import new_barnes_sense_of_an_ending from "@/data/reading-library/barnes-sense-of-an-ending.json";
+import new_murakami_novelist_as_a_vocation from "@/data/reading-library/murakami-novelist-as-a-vocation.json";
+import new_mccullers_heart_is_a_lonely_hunter from "@/data/reading-library/mccullers-heart-is-a-lonely-hunter.json";
+import new_fukuyama_end_of_history from "@/data/reading-library/fukuyama-end-of-history.json";
+import new_kokubun_ethics_of_leisure_and_boredom from "@/data/reading-library/kokubun-ethics-of-leisure-and-boredom.json";
+import new_anderson_imagined_communities from "@/data/reading-library/anderson-imagined-communities.json";
 
 // The common dossier contract is independent of the imported JSON union.
 // Optional modules are checked against their actual data structure.
@@ -33,7 +39,7 @@ export type ReadingDossier = Omit<typeof karatani, "concepts" | "quiz"> & {
 };
 // Editorial publication is separate from formal acceptance. Unpublished drafts remain preview-only.
 export const isReadingLibraryPreview = process.env.READING_LIBRARY_PREVIEW === "1";
-const allDossiers: ReadingDossier[] = [karatani, rur, gatsby, polano, quixote, new_buzzati_tartar_steppe, new_sade_justine, new_nakae_chomin_ichinen_yuhan, new_khayyam_rubaiyat, new_carr_what_is_history, new_freud_moses_and_monotheism, new_valery_degas_danse_dessin, new_hippocrates_ancient_medicine_nine, new_azuma_philosophy_of_the_tourist, new_jacobs_death_and_life, new_miyatake_gaikotsu_yo_wa_kiken_jinbutsu_nari, new_walser_poetenleben];
+const allDossiers: ReadingDossier[] = [karatani, rur, gatsby, polano, quixote, new_buzzati_tartar_steppe, new_sade_justine, new_nakae_chomin_ichinen_yuhan, new_khayyam_rubaiyat, new_carr_what_is_history, new_freud_moses_and_monotheism, new_valery_degas_danse_dessin, new_hippocrates_ancient_medicine_nine, new_azuma_philosophy_of_the_tourist, new_jacobs_death_and_life, new_miyatake_gaikotsu_yo_wa_kiken_jinbutsu_nari, new_walser_poetenleben, new_barnes_sense_of_an_ending, new_murakami_novelist_as_a_vocation, new_mccullers_heart_is_a_lonely_hunter, new_fukuyama_end_of_history, new_kokubun_ethics_of_leisure_and_boredom, new_anderson_imagined_communities];
 export const readingLibrary = allDossiers.filter(book => isReadingLibraryPreview || book.status === "accepted" || book.status === "published");
 export const hasReadingLibrary = readingLibrary.length > 0;
 // Next static export requires a parameter even when the public library is empty.

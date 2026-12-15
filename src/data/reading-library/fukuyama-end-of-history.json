@@ -1,0 +1,2005 @@
+{
+  "slug": "fukuyama-end-of-history",
+  "title": "歴史の終わり",
+  "author": "フランシス・フクヤマ",
+  "isbn": "9784837958000",
+  "edition": "三笠書房・2020年新版 上下（渡部昇一 訳・解説／佐々木毅 新版解説）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "日本語新版上下（上9784837958000／下9784837958017）を一作品として扱い、原著全5部31章と両巻の目次を照合。本文の読解はPenguin英語版（2020年）の抜粋（著者序論 pp. xi–xxiii、第1章 pp. 3–12、第2章 p. 13からp. 21の途中まで）に基づく。第3〜31章は、著者が序論で予告する論点と目次から案内し、該当章の本文を読んだとは扱わない。2021年公刊講演と2026年の発言は後年の説明として区別する。日本語訳の文面・解説は未確認。",
+  "question": "豊かになれば民主主義に向かうのか。向かったとして、人はそこで満足するのか。",
+  "thesis": "本書には二つの段差がある。豊かで教育の行き届いた国になっても、市民が自由に統治へ参加できるとは限らない。自由と平等を制度にしても、人が対等であることだけで満足するとは限らない。著者の序論後半では、どちらの段差も飛び越えていない。",
+  "thesisRefs": [
+    "intro",
+    "last"
+  ],
+  "sources": [
+    {
+      "id": "upper",
+      "title": "新版『歴史の終わり』上巻",
+      "publisher": "三笠書房",
+      "url": "https://www.mikasashobo.co.jp/c/books/?id=100580000",
+      "type": "日本語版の書誌",
+      "checked": "2026-12-16",
+      "evidenceClass": "書誌",
+      "accessNote": "9784837958000。渡部昇一訳・解説、佐々木毅解説。配本2020年8月28日。"
+    },
+    {
+      "id": "lower",
+      "title": "新版『歴史の終わり』下巻",
+      "publisher": "三笠書房",
+      "url": "https://www.mikasashobo.co.jp/c/books/?id=100580100",
+      "type": "日本語版の書誌",
+      "checked": "2026-12-16",
+      "evidenceClass": "書誌",
+      "accessNote": "9784837958017。上巻と同じ原著の続き。"
+    },
+    {
+      "id": "upper-toc",
+      "title": "新版『歴史の終わり』上巻の収録目次",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BC02229554",
+      "type": "巻別構成・書誌",
+      "checked": "2026-12-16",
+      "evidenceClass": "書誌",
+      "accessNote": "第I・II部と第III部の最初の3章。書名・巻・目次の照合のみ。"
+    },
+    {
+      "id": "lower-toc",
+      "title": "新版『歴史の終わり』下巻の収録目次",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BC02229601",
+      "type": "巻別構成・書誌",
+      "checked": "2026-12-16",
+      "evidenceClass": "書誌",
+      "accessNote": "第III部承前と第IV・V部。書名・巻・目次の照合のみ。"
+    },
+    {
+      "id": "toc",
+      "title": "The End of History and the Last Man｜目次",
+      "publisher": "Penguin Books",
+      "url": "https://www.penguin.co.uk/books/13399/the-end-of-history-and-the-last-man-by-fukuyama-francis/9780241991039",
+      "type": "英語版の目次の参照位置",
+      "checked": "2026-12-16",
+      "evidenceClass": "版元書誌（該当本文非掲載）",
+      "accessNote": "2020年Penguin版（ISBN 9780241991039）の試し読みPDFを版元書誌と照合。pp. vii–viiiで全31章の部・章と開始ページを確認。 リンク先は英語版の版元書誌。該当箇所への直接リンクではない。"
+    },
+    {
+      "id": "intro",
+      "title": "By Way of an Introduction｜歴史・近代科学・承認",
+      "publisher": "Penguin Books",
+      "url": "https://www.penguin.co.uk/books/13399/the-end-of-history-and-the-last-man-by-fukuyama-francis/9780241991039",
+      "type": "英語版の序論（前半）の参照位置",
+      "checked": "2026-12-16",
+      "evidenceClass": "版元書誌（該当本文非掲載）",
+      "accessNote": "pp. xi–xviii。出来事と大文字の歴史、歴史の二つの駆動力。原著の後半はこの前付と個別章を区別。 リンク先は英語版の版元書誌。該当箇所への直接リンクではない。"
+    },
+    {
+      "id": "last",
+      "title": "By Way of an Introduction｜共同体と最後の人間",
+      "publisher": "Penguin Books",
+      "url": "https://www.penguin.co.uk/books/13399/the-end-of-history-and-the-last-man-by-fukuyama-francis/9780241991039",
+      "type": "英語版の序論（後半）の参照位置",
+      "checked": "2026-12-16",
+      "evidenceClass": "版元書誌（該当本文非掲載）",
+      "accessNote": "pp. xix–xxiii。著者自身による第IV部と第V部の問題提起。第IV・V部本文の照合とは異なる。 リンク先は英語版の版元書誌。該当箇所への直接リンクではない。"
+    },
+    {
+      "id": "opening",
+      "title": "Our Pessimism / The Weakness of Strong States I｜公開範囲",
+      "publisher": "Penguin Books",
+      "url": "https://www.penguin.co.uk/books/13399/the-end-of-history-and-the-last-man-by-fukuyama-francis/9780241991039",
+      "type": "英語版・第1章と第2章の掲載部分の参照位置",
+      "checked": "2026-12-16",
+      "evidenceClass": "版元書誌（該当本文非掲載）",
+      "accessNote": "第1章 pp. 3–12、続く第2章 pp. 13–21の公開部分。PDFはp. 21の途中で終わる。ここから先の章は未確認。 リンク先は英語版の版元書誌。該当箇所への直接リンクではない。"
+    },
+    {
+      "id": "article",
+      "title": "The End of History? (1989)",
+      "publisher": "The National Interest／JSTOR",
+      "url": "https://www.jstor.org/stable/24027184",
+      "type": "元の論文の公刊書誌",
+      "checked": "2026-12-16",
+      "evidenceClass": "書誌",
+      "accessNote": "1989年Summer号、pp. 3–18。1992年の全31章の書籍とは別。論文の目録資料。"
+    },
+    {
+      "id": "lecture",
+      "title": "Thirty Years after The End of History? EAFIT Lecture",
+      "publisher": "Co-herencia / Universidad EAFIT",
+      "url": "https://publicaciones.eafit.edu.co/index.php/co-herencia/es/article/download/6968/5172/23189#page=1",
+      "type": "著者講演の公刊本文（2021年）",
+      "checked": "2026-12-16",
+      "evidenceClass": "著者の後年説明",
+      "accessNote": "pp. 15–19の英語講演記録。初期議論の二つの駆動力、国家形成、政治の衰退の後年の区別。英語本文を公開配信ページで確認。"
+    },
+    {
+      "id": "interview",
+      "title": "Francis Fukuyama Still Believes The End of History – But AI Could Change It",
+      "publisher": "Carnegie Endowment for International Peace",
+      "url": "https://carnegieendowment.org/podcasts/the-world-unpacked/francis-fukuyama-still-believes-the-end-of-history-but-ai-could-change-it",
+      "type": "著者インタビュー（2026年）",
+      "checked": "2026-12-16",
+      "evidenceClass": "著者の後年説明",
+      "accessNote": "書き起こしの冒頭、民主主義の内部の緊張と中国の体制が反証となる条件を述べる部分。2020年新版の本文でない。"
+    },
+    {
+      "id": "memoir",
+      "title": "The Beginning of the End of History",
+      "publisher": "Francis Fukuyama／Persuasion",
+      "url": "https://www.persuasion.community/p/the-beginning-of-the-end-of-history",
+      "type": "2026年回想録の許諾抜粋",
+      "checked": "2026-12-16",
+      "evidenceClass": "著者の後年説明",
+      "accessNote": "許諾を明示した本人の回想。コジェーヴの仮説が何によって反証されるか、選挙と憲法上の制約の違いを説明。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "clock",
+      "heading": "ニュースが続くことと、歴史が終わることは矛盾するか",
+      "stance": "序論 pp. xi–xiii｜小文字の出来事と大文字の歴史",
+      "body": "戦争も政権交代もなくなると言ったのなら、翌朝のニュース一つで間違いが分かる。だがフクヤマが序論で問うのは、政治の正しさを支える原理の競争に行き先があるか、ということだ。いま自由民主主義が実現していない国、そこから後退する国があっても、原理としてそれよりよい候補があるかは別の問いになる。逆に、原理は完璧で実施だけが悪いと毎回答えると、何が起きても反証できない。読み始める前に、どうなれば原理側の弱点と認めるかを持っておきたい。",
+      "refs": [
+        "intro",
+        "interview"
+      ]
+    },
+    {
+      "id": "pessimism",
+      "heading": "著者は二十世紀を見て、なぜすぐ「進歩」と言わないのか",
+      "stance": "第1章 pp. 3–12｜技術の蓄積と政治の破局",
+      "body": "科学が病気や貧困を減らすこと。貿易が戦争を割に合わなくすること。十九世紀末の人は、この二つからよりよい政治を期待できた。第1章は、世界大戦とホロコーストを、知識が増えることと人をまともに扱うことがいっしょには進まない事例として置く。本書は楽観を宣言して始まるのではない。そんな二十世紀を通っても制度の進歩と言えるものがあるなら、それはどの仕組みによるかと問う。",
+      "refs": [
+        "opening",
+        "intro"
+      ]
+    },
+    {
+      "id": "cortes",
+      "heading": "武力を持つ国が、議会の拍手で自分の体制を終える",
+      "stance": "第2章 pp. 13–21｜強い国家の弱さ",
+      "body": "フランコ体制下の議会は、自分の後継を選挙で選ばせることにつながる法律を、自分で可決した。フクヤマはその動きを、物理的な強制力が尽きたのではなく、一部の旧体制側まで従来の統治を正当化できなくなった例として挙げる。だからといって、国民がただ待っていたわけではない。同じ説明に投票による支持や政党、市民社会、経済的な変化が入る。倒れた強国を見るとき、武力、統治能力、統治をよしとする理由を混同しない。",
+      "refs": [
+        "opening"
+      ]
+    },
+    {
+      "id": "engines",
+      "heading": "工場ができても、投票箱が届くとは限らない",
+      "stance": "序論 pp. xiv–xviii｜二つの歴史の説明",
+      "body": "科学知識は蓄積され、工業化する社会は都市や教育、広い市場を持つようになる。ここまでは、計算して欲しいものを手に入れようとする人でも説明できる。だが技術に強い国が権威主義のままだった例を、著者自身が挙げる。なら、なぜ市民として対等に扱えという要求が出てくるのか。そのもう一つの説明に、他人に尊厳を認めてほしいという承認が来る。二つの説明は自動的に連結する工程ではない。経済の説明が政治の手前で止まるから、承認を持ち出す必要がある。",
+      "refs": [
+        "intro",
+        "lecture"
+      ]
+    },
+    {
+      "id": "vcr",
+      "heading": "同じビデオデッキを持つ二国は、同じ政治になるか",
+      "stance": "第II部の見取り図｜序論pp. xiv–xvi・原著第9〜12章の章題",
+      "body": "第9章がビデオデッキにちなんだ題で、第12章には民主主義を支える人がいる。間にあるのは、似た製品を求めることと、同じ統治を望むことの隔たりだ。会社が電話を配り、生活が便利になった。そこから選挙の自由を認めるかどうかは、電話の仕様書には書いていない。章題と序論を結んだ読解で、ビデオデッキが登場する個別の論証や比較データを読んだわけではない。",
+      "refs": [
+        "toc",
+        "upper-toc",
+        "intro"
+      ]
+    },
+    {
+      "id": "recognition",
+      "heading": "承認は、褒められることより条件が厳しい",
+      "stance": "序論 pp. xvi–xviii｜気概と対等",
+      "body": "豊かな生活ができても、子ども扱いされ、自分の生活を左右する決定から締め出されていたら納得できない。著者が用いるテューモスとは、自分や大切なものに価値があると感じ、その価値を認めよと求める気概に近い。軽んじられたときには怒り、自分でその価値に届かなければ恥を感じる。人気投票で好かれることと、書類に異議を出せる一人の市民と見なされることは、同じ承認ではない。",
+      "refs": [
+        "intro",
+        "lecture"
+      ]
+    },
+    {
+      "id": "master",
+      "heading": "命令で敬意を取りつけると、その敬意はなぜ足りないのか",
+      "stance": "序論 pp. xvi–xviii｜主人と奴隷",
+      "body": "著者が借りるヘーゲルの話では、主人は従うようにさせた相手から承認を受ける。しかし相手が対等な判断をできる人間だと認めていないなら、その人の判断はなぜ主人にとって価値があるのか。支配する側も、対等な人から認められるものを手にできていない。法で互いを独立した人として認めることには、この欠けを埋める理屈がある。これは歴史上の一回の出来事を復元したのではなく、承認の形を説明する哲学上の物語。",
+      "refs": [
+        "intro"
+      ]
+    },
+    {
+      "id": "loyalty",
+      "heading": "自由主義は、自由主義でない理由にも支えられるか",
+      "stance": "序論 pp. xix–xx｜共同体への愛着",
+      "body": "市民の権利は、その人がどの町や宗教や家族に属するかで決まらない。一方、人が組合や地域の組織を作り、面倒な手続きを引き受けるのは、自分たちの場所だという愛着があるからかもしれない。著者はここに、自由主義の原理だけでは説明できない支えを見つける。愛着は仲間を助ける理由にも、仲間でない人を排除する理由にもなる。集団への自負をゼロにするのでなく、どこから不平等扱いに変わるかが問題になる。",
+      "refs": [
+        "last",
+        "lower-toc"
+      ]
+    },
+    {
+      "id": "twoworlds",
+      "heading": "「脱歴史世界」は、国際対立がなくなる世界ではない",
+      "stance": "序論 p. xx｜第IV部の予告",
+      "body": "国には自国の利益だけでなく、ふさわしい扱いを受けたいという要求がある、と著者は序論で考える。他方で、自由民主主義国どうしでは、何を統治の正当な原理とするかの差を小さくできるかもしれない。両方を並べると「世界中の争いが終わる」という読みにはならない。これは第IV部へ向けた著者の見通しであり、二国間なら必ず平和だとか、現在の国際関係をすべて説明できるという検証結果ではない。",
+      "refs": [
+        "last",
+        "lower-toc"
+      ]
+    },
+    {
+      "id": "leftright",
+      "heading": "左からは『まだ平等でない』、右からは『平等だけで足りるのか』",
+      "stance": "序論 pp. xxii–xxiii｜第V部への二つの異議",
+      "body": "誰もが法の上で対等でも、地位や収入の差のために特定の人の声がいつも見落とされるなら、平等な承認は届いていない。序論の第一の異議はこれだ。第二の異議は逆向きで、全員を同じように認めても、危険を冒してすぐれたものを作った人が求める承認までは満たせないと問う。一つは同等の扱いを実現するほうに押し、もう一つは同等の扱いを十分とみなしてよいかを押し返す。",
+      "refs": [
+        "last"
+      ]
+    },
+    {
+      "id": "lastman",
+      "heading": "「最後の人間」は、民主主義にたどり着いた英雄ではない",
+      "stance": "序論 pp. xxii–xxiii＋2026年著者発言｜平等と卓越",
+      "body": "最後の人間は、仕事や暮らしを安定させる能力はあるのに、満足を超えて何かを成し遂げたいとは思わなくなる。序論はニーチェの像を借りて、こんな人が増えた社会は理想なのかと問う。逆に、他人より上に立ちたい気持ちが強すぎれば、対等な制度を壊せる。野心は、研究や芸術でよい仕事をする動機にも、力を握って人を従わせる動機にもなる。著者の問いは、両極のどちらを選べばいいかではなく、野心の行き先を制度がどう受け持てるかだ。",
+      "refs": [
+        "last",
+        "interview"
+      ]
+    },
+    {
+      "id": "revisions",
+      "heading": "何十年後かの本人は、何を追加したか",
+      "stance": "2021年公刊講演 pp. 17–19・2026年許諾抜粋｜初版との区別",
+      "body": "公開講演でフクヤマは、選挙とは別に、公務を私物化しないで実行できる国家を作るのが難しいと後年になって認識したと述べる。また制度が後退し、友人や親族のために使われるようになる政治の衰退を、後の二冊に加えたと言う。回想では、選挙によって選ばれた側が、選挙を口実に憲法で権力を抑える仕組みを壊す場合を挙げる。これは原著に未来の説明を読み込むのでなく、原著に薄かった論点を後続のものとして見分ける手掛かりになる。",
+      "refs": [
+        "lecture",
+        "memoir"
+      ]
+    },
+    {
+      "id": "falsifier",
+      "heading": "反証になるのは、強権国家の存在か、それとも別の制度の成功か",
+      "stance": "2026年インタビュー・許諾抜粋｜読み手用の試験",
+      "body": "権威主義国家が一つ残るだけでは、自由民主主義より優れた政治の原理が存在することまでは示さない。だが別の原理で、豊かさだけでなく住民の望む尊厳や政治への関与をよりよく実現し、長く続く社会があるならどうか。後年の著者は、中国について経済と権威主義を組み合わせた代替モデルと認め、その優位が持続すると分かれば自説は間違いになると答える。これは中国についての現在の予測ではない。どんな証拠なら意見を変えるか、仮説の読み方を見えるようにした箇所だ。",
+      "refs": [
+        "memoir",
+        "interview"
+      ]
+    },
+    {
+      "id": "editions",
+      "heading": "1989年の疑問符、1992年の副題、2020年の上下",
+      "stance": "書誌と原著目次｜何を読んでいるか",
+      "body": "短い論文の表題には疑問符がある。書籍の英語題には『最後の人間』が足されており、最後の部の五章がその問題を扱う。三笠書房の新版上巻は第III部の途中で切れ、下巻はそこから始まる。上巻で結論を見つけたと思って止めると、下巻にある『そこで人は本当に満足するか』が抜ける。2020年の英語版目次にある二つの後記と、日本語新版の佐々木毅・渡部昇一の解説も、同じ文書ではない。",
+      "refs": [
+        "article",
+        "toc",
+        "upper-toc",
+        "lower-toc",
+        "upper",
+        "lower"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "claims",
+      "title": "まず、何を予測した本なのか",
+      "summary": "終わるのは出来事か、政治の原理の競争か。楽観を宣言していない章と、タイトルの違いから確かめる。",
+      "sectionIds": [
+        "clock",
+        "pessimism",
+        "cortes",
+        "editions"
+      ],
+      "refs": [
+        "intro",
+        "opening",
+        "article",
+        "toc"
+      ]
+    },
+    {
+      "id": "mechanisms",
+      "title": "豊かさと、対等に扱われること",
+      "summary": "二つの駆動力を分けて読んでから、なぜ主人にも対等な相手が必要かを考える。",
+      "sectionIds": [
+        "engines",
+        "vcr",
+        "recognition",
+        "master"
+      ],
+      "refs": [
+        "intro",
+        "toc",
+        "lecture"
+      ]
+    },
+    {
+      "id": "tensions",
+      "title": "だれもが対等な社会は、全員を満足させるか",
+      "summary": "集団と国に広がる承認、左と右から届く反論、平穏でも満足しない人。下巻の問いから読む。",
+      "sectionIds": [
+        "loyalty",
+        "twoworlds",
+        "leftright",
+        "lastman"
+      ],
+      "refs": [
+        "last",
+        "lower-toc"
+      ]
+    },
+    {
+      "id": "critique",
+      "title": "35年後の本人と、どんな反証が可能か",
+      "summary": "国家形成と衰退を後から足した話と、中国の体制を例に何が起きれば仮説が敗れるかを分ける。",
+      "sectionIds": [
+        "revisions",
+        "falsifier"
+      ],
+      "refs": [
+        "lecture",
+        "memoir",
+        "interview"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "history",
+      "name": "大文字の歴史",
+      "label": "政治原理の長い変化",
+      "explanation": "事件の発生記録とは別に、よりよい統治の原理へ向かう一つの過程を描けるかを問う。",
+      "example": "戦争一件だけでは、原理の競争に別の終着候補があるかまでは分からない。",
+      "refs": [
+        "intro",
+        "article",
+        "interview"
+      ],
+      "sectionIds": [
+        "clock",
+        "editions",
+        "falsifier"
+      ]
+    },
+    {
+      "id": "science",
+      "name": "近代科学",
+      "label": "社会を似通った形に変える力",
+      "explanation": "蓄積できる知識が工業、都市、教育、市場の似た仕組みをつくると著者は見る。政治的自由が生じる点までは説明できない。",
+      "example": "経済が発展しても、意思決定を異議なく受け入れる人ばかりとは限らない。",
+      "refs": [
+        "intro",
+        "opening"
+      ],
+      "sectionIds": [
+        "pessimism",
+        "engines",
+        "vcr"
+      ]
+    },
+    {
+      "id": "legitimacy",
+      "name": "正統性",
+      "label": "支配を受け入れる理由",
+      "explanation": "命令を強制できることと、命令する資格があると相手も考えることは違う。",
+      "example": "フランコ体制の議会では、旧制度の終わりにつながる法案が可決された。",
+      "refs": [
+        "opening",
+        "last"
+      ],
+      "sectionIds": [
+        "cortes",
+        "twoworlds"
+      ]
+    },
+    {
+      "id": "recognition",
+      "name": "承認",
+      "label": "自分が独立した人として扱われること",
+      "explanation": "尊厳や価値を認めよという欲求。序論には、支配する人と支配される人の不均衡から対等な相互承認へ移る筋がある。",
+      "example": "行政に質問でき、理由を聞けることは、人気があることとは違う。",
+      "refs": [
+        "intro",
+        "last"
+      ],
+      "sectionIds": [
+        "recognition",
+        "master",
+        "leftright"
+      ]
+    },
+    {
+      "id": "thymos",
+      "name": "テューモス",
+      "label": "怒り、恥、自負を持ち出す気概",
+      "explanation": "欲望を持つこと、最短距離で手に入れる計算だけでは説明できない。プラトンの魂の区分を著者が参照する。",
+      "example": "得な条件を提示されても、侮辱を受け入れたくないために断る。",
+      "refs": [
+        "intro",
+        "last",
+        "lecture"
+      ],
+      "sectionIds": [
+        "recognition",
+        "lastman"
+      ]
+    },
+    {
+      "id": "democracy",
+      "name": "自由民主主義",
+      "label": "参加する権利と、権力を制限する仕組み",
+      "explanation": "著者は法の支配と基本権を伴う制度を論じる。後年は、選挙による承認と立憲的な制約を分けて論じた。",
+      "example": "選挙で選ばれても、反対意見への手続きを一人でなくせるわけではない。",
+      "refs": [
+        "intro",
+        "last",
+        "memoir"
+      ],
+      "sectionIds": [
+        "engines",
+        "leftright",
+        "revisions"
+      ]
+    },
+    {
+      "id": "loyalty",
+      "name": "所属への愛着",
+      "label": "制度が必要とし、制御も必要な力",
+      "explanation": "自分の地域や制度への誇りが協力を支えるが、相手を集団で値踏みする危険もある。",
+      "example": "地域のボランティアをする理由と、よそ者を会議から排除する理由は同じ愛着に見えることがある。",
+      "refs": [
+        "last"
+      ],
+      "sectionIds": [
+        "loyalty",
+        "twoworlds"
+      ]
+    },
+    {
+      "id": "lastman",
+      "name": "最後の人間",
+      "label": "安全を手にしたあとに残る問い",
+      "explanation": "不足や危険のない生活に満足し、何かで秀でたい気持ちを失った人間像として、著者はニーチェを引く。",
+      "example": "誰かを見下さない社会と、競って腕を上げたい人のいる社会は両立するか。",
+      "refs": [
+        "last",
+        "interview"
+      ],
+      "sectionIds": [
+        "lastman",
+        "leftright"
+      ]
+    },
+    {
+      "id": "superiority",
+      "name": "優越願望",
+      "label": "対等ではなく、優れていると認めてほしい",
+      "explanation": "承認の要求には自分も対等だという声と、自分は他よりすぐれているという声がある。どちらも制度の働きに関係する。",
+      "example": "学問やスポーツの競争と、支配して他人に頭を下げさせることを区別する。",
+      "refs": [
+        "intro",
+        "last"
+      ],
+      "sectionIds": [
+        "master",
+        "lastman"
+      ]
+    },
+    {
+      "id": "decay",
+      "name": "政治の衰退",
+      "label": "前に進むとされる制度が私物化される",
+      "explanation": "後年の著者が、制度が発展するばかりでなく後退もすると明示的に加えた視点。初版の章を意味しない。",
+      "example": "縁故で採用が決まり、公務を担う者が強い人へ利益を戻す。",
+      "refs": [
+        "lecture",
+        "memoir"
+      ],
+      "sectionIds": [
+        "revisions",
+        "falsifier"
+      ]
+    },
+    {
+      "id": "countermodel",
+      "name": "代替モデル",
+      "label": "反証には比較の基準がいる",
+      "explanation": "違う体制が存在するだけでなく、異なる原理で、長く持続し、住民の要求をよりよく満たすか。",
+      "example": "市場の豊かさと、異議を唱えられることを別々に比べる。",
+      "refs": [
+        "interview",
+        "memoir",
+        "intro"
+      ],
+      "sectionIds": [
+        "clock",
+        "falsifier"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "science",
+      "to": "history",
+      "label": "技術の蓄積と市場の同質化で一つの方向を説明する",
+      "refs": [
+        "intro"
+      ]
+    },
+    {
+      "from": "recognition",
+      "to": "history",
+      "label": "富の説明が届かない政治への参加要求を説明する",
+      "refs": [
+        "intro"
+      ]
+    },
+    {
+      "from": "countermodel",
+      "to": "history",
+      "label": "長く機能する別の原理があれば終着点を問い直す",
+      "refs": [
+        "interview",
+        "memoir"
+      ]
+    },
+    {
+      "from": "science",
+      "to": "democracy",
+      "label": "経済が似ても、政治の自由は自動ではない",
+      "refs": [
+        "intro",
+        "lecture"
+      ]
+    },
+    {
+      "from": "recognition",
+      "to": "democracy",
+      "label": "市民の尊厳を権利として公に扱う",
+      "refs": [
+        "intro"
+      ]
+    },
+    {
+      "from": "legitimacy",
+      "to": "democracy",
+      "label": "旧体制の正しさを信じなくなると選挙へ移る余地ができる",
+      "refs": [
+        "opening"
+      ]
+    },
+    {
+      "from": "decay",
+      "to": "democracy",
+      "label": "選挙の勝者が、権力の制約を壊すこともある",
+      "refs": [
+        "lecture",
+        "memoir"
+      ]
+    },
+    {
+      "from": "thymos",
+      "to": "recognition",
+      "label": "自分にふさわしい扱いを求め、違えば怒る",
+      "refs": [
+        "intro"
+      ]
+    },
+    {
+      "from": "loyalty",
+      "to": "recognition",
+      "label": "所属への誇りで協力し、集団に閉じれば排除もする",
+      "refs": [
+        "last"
+      ]
+    },
+    {
+      "from": "superiority",
+      "to": "recognition",
+      "label": "同じ扱いではなく、上だと認められたい",
+      "refs": [
+        "last"
+      ]
+    },
+    {
+      "from": "lastman",
+      "to": "recognition",
+      "label": "平等な扱いと暮らしの安定で満足する人間像を問い直す",
+      "refs": [
+        "last",
+        "interview"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "historical",
+      "title": "歴史を動かす二つの力と、反証の入口",
+      "center": "history",
+      "members": [
+        "science",
+        "recognition",
+        "countermodel"
+      ],
+      "note": "発展を説明する二つの理由と、仮説を崩しうる比較対象を同じ図に置く。"
+    },
+    {
+      "id": "institutions",
+      "title": "市場から投票箱へは、自動でつながらない",
+      "center": "democracy",
+      "members": [
+        "science",
+        "recognition",
+        "legitimacy",
+        "decay"
+      ],
+      "note": "経済が便利になること、支配を認めること、公の制約が残ることを区別する。衰退は後年の概念。"
+    },
+    {
+      "id": "dignity",
+      "title": "承認は、同じ方向にだけ働かない",
+      "center": "recognition",
+      "members": [
+        "thymos",
+        "loyalty",
+        "superiority",
+        "lastman"
+      ],
+      "note": "平等な尊厳から、誇り、所属、卓越の要求が枝分かれする。どれも同じ仕方で満たせるわけではない。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "twogaps",
+      "title": "豊かさから自由へ、自由から満足へ、二つの段差を渡る",
+      "steps": [
+        {
+          "label": "近代化の説明",
+          "text": "科学知識がたまり、学びや都市や市場の仕組みが似てくる。",
+          "refs": [
+            "intro"
+          ]
+        },
+        {
+          "label": "第一の段差",
+          "text": "高度に工業化した国にも権威主義がある。自由や権利を求める理由を、承認で別に説明する。",
+          "refs": [
+            "intro"
+          ]
+        },
+        {
+          "label": "第二の段差",
+          "text": "平等な承認の制度があっても、現実には見落とされる人がいる。あるいは、優れた者として認められたい人が枠からはみ出す。",
+          "refs": [
+            "last"
+          ]
+        },
+        {
+          "label": "閉じない",
+          "text": "著者は対等な権利の価値を主張しながら、それが全員を満足させ、制度が永続するとは言い切らない。",
+          "refs": [
+            "last"
+          ]
+        }
+      ],
+      "limit": "原著の序論にある第II・III・V部の案内を編集上並べたもの。各部の論証を全て検証した記録ではない。",
+      "refs": [
+        "intro",
+        "last"
+      ]
+    },
+    {
+      "id": "government",
+      "title": "強い国が体制を手放す話を、武力だけで説明しない",
+      "steps": [
+        {
+          "label": "残る力",
+          "text": "著者の事例では、旧体制の一部は発言力を保ったまま、民主的な手続きへ移る交渉に参加する。",
+          "refs": [
+            "opening"
+          ]
+        },
+        {
+          "label": "理由が変わる",
+          "text": "統治する資格があるという確信まで軍や議会が共有し続けるとは限らない。",
+          "refs": [
+            "opening"
+          ]
+        },
+        {
+          "label": "市民側から見る",
+          "text": "スペインの記述では、市民の投票や体制変革への支持が、選挙へ移る働きとしても示される。",
+          "refs": [
+            "opening"
+          ]
+        },
+        {
+          "label": "説明の限界",
+          "text": "後年の著者は、選挙を開くこととは別に、私物化されない国家を組み立てる難しさを追加した。",
+          "refs": [
+            "lecture"
+          ]
+        }
+      ],
+      "limit": "スペイン情勢の網羅的な因果の独立検証ではなく、著者の説明の構造と後年の区別を比べる。",
+      "refs": [
+        "opening",
+        "lecture"
+      ]
+    },
+    {
+      "id": "refutation",
+      "title": "反証するなら、まず何を比べるか",
+      "steps": [
+        {
+          "label": "何の終わりか",
+          "text": "ニュースがなくなるという予言ではなく、政治原理の候補を比べる。",
+          "refs": [
+            "intro"
+          ]
+        },
+        {
+          "label": "尺度を先に揃える",
+          "text": "短期の国力、暮らしの豊かさ、尊厳への応答、住民の意思決定への参加、制度の持続を同じものにしない。",
+          "refs": [
+            "memoir"
+          ]
+        },
+        {
+          "label": "条件を読む",
+          "text": "後年のインタビューで、権威主義を含む制度が長期に優位を示すなら仮説は誤りになる、と著者は言う。",
+          "refs": [
+            "interview"
+          ]
+        },
+        {
+          "label": "反証の範囲を決める",
+          "text": "ひとつの制度の失敗と、人類史全体に方向がないという論点は別の段階で扱う。",
+          "refs": [
+            "intro"
+          ]
+        }
+      ],
+      "limit": "現在の民主主義国や中国の実績を採点していない。後年の問いを1992年各章の結論に置き換えない。",
+      "refs": [
+        "intro",
+        "memoir",
+        "interview"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "two-motors",
+      "title": "豊かになる理由と、声を持ちたい理由は同じか",
+      "context": "第II部と第III部を著者序論から比較。",
+      "sides": [
+        {
+          "label": "科学と経済",
+          "support": "学習した知識は蓄積でき、技術は生産や生活を似せていく。",
+          "limit": "工業化が進んでも、自由に発言し参加できる政治が必然にはならない。",
+          "refs": [
+            "intro"
+          ]
+        },
+        {
+          "label": "尊厳の承認",
+          "support": "欲しい物がそろっていても、他人から劣った存在として扱われることを拒み、市民として認められたい。",
+          "limit": "自分の尊厳を求める声がそのまま全員の尊厳に広がるとは限らない。集団への愛着も反対方向に働きうる。",
+          "refs": [
+            "intro",
+            "last"
+          ]
+        }
+      ],
+      "synthesis": "工業化が承認の要求を後押しする場合があっても、倫理や政治を収入だけの言い換えにはしない。",
+      "sectionIds": [
+        "engines",
+        "recognition",
+        "loyalty"
+      ],
+      "refs": [
+        "intro",
+        "last"
+      ]
+    },
+    {
+      "id": "opposed",
+      "title": "平等が足りないのか、平等だけでは足りないのか",
+      "context": "序論が第V部に置く二つの異議。",
+      "sides": [
+        {
+          "label": "対等さが実際には届かない",
+          "support": "法に同じ権利があっても、社会経済上の差で、見てもらえる人と無視される人が生まれる。",
+          "limit": "制度の原理が誤りなのか、原理を実現しきれていないのかで処方が異なる。",
+          "refs": [
+            "intro",
+            "last"
+          ]
+        },
+        {
+          "label": "対等さのほかに卓越を求める",
+          "support": "別格の努力や、他人より優れた働きをしたことを認めてほしい気持ちは、均等な権利の配布では終わらない。",
+          "limit": "卓越の承認と、他人を従わせる特権の両方を許す必要はない。",
+          "refs": [
+            "last",
+            "interview"
+          ]
+        }
+      ],
+      "synthesis": "一方は同じ資格を実質でも求め、もう一方は同じ資格を与えるだけでは人の志が足りないと見る。同じ不満ではない。",
+      "sectionIds": [
+        "leftright",
+        "lastman"
+      ],
+      "refs": [
+        "intro",
+        "last",
+        "interview"
+      ]
+    },
+    {
+      "id": "inside-outside",
+      "title": "制度の外からの敗北と、内側からの空洞化",
+      "context": "2026年本人の二種類の問題と、序論の見通しを照合。",
+      "sides": [
+        {
+          "label": "競合する原理が現れる",
+          "support": "自由民主主義より長く続き、住民をより満足させる制度が見つかれば、終着点の主張が揺らぐ。",
+          "limit": "災害や一回の敗戦のような外的な事情と、別の原理の持続的な優位は同じ証拠ではない。",
+          "refs": [
+            "interview",
+            "memoir"
+          ]
+        },
+        {
+          "label": "勝った側が自由を削る",
+          "support": "有権者が選んだ人が、選ばれたことを根拠に、裁判や反対意見への制約を切っていく。",
+          "limit": "選挙を実施することと、制度内の牽制を残すことを区別する。",
+          "refs": [
+            "memoir",
+            "lecture"
+          ]
+        }
+      ],
+      "synthesis": "他の体制を観察するのと同じくらい、自分たちの体制が自分の約束を守れるかを問う。",
+      "sectionIds": [
+        "clock",
+        "revisions",
+        "falsifier"
+      ],
+      "refs": [
+        "interview",
+        "memoir",
+        "lecture"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "event",
+      "level": "foundation",
+      "q": "戦争が起きるだけで、著者のいう終わりが否定されるか？",
+      "a": "その一事からは否定されない。出来事の有無でなく、よりよく持続する政治の原理が別にあるかという問いだから。",
+      "refs": [
+        "intro"
+      ],
+      "sectionIds": [
+        "clock"
+      ]
+    },
+    {
+      "id": "two",
+      "level": "foundation",
+      "q": "工業化を説明する近代科学のあとで、なぜ承認を持ち出す？",
+      "a": "工業化が自由な統治に結びつくと限らないため。尊厳ある市民として意思決定へ加わりたい理由には別の説明が要る。",
+      "refs": [
+        "intro"
+      ],
+      "sectionIds": [
+        "engines",
+        "recognition"
+      ]
+    },
+    {
+      "id": "split",
+      "level": "foundation",
+      "q": "日本語新版下巻は第IV部から始まる？",
+      "a": "始まりは第III部の続き。原著16章にあたる内容から入り、その後に第IV・V部が来る。",
+      "refs": [
+        "upper-toc",
+        "lower-toc",
+        "toc"
+      ],
+      "sectionIds": [
+        "editions"
+      ]
+    },
+    {
+      "id": "force",
+      "level": "compare",
+      "q": "軍や議会が命令を出せる力と、その命令が正しいと信じられる理由はどう違う？",
+      "a": "前者は強制力や統治能力。後者は正統性。旧制度に前者が残っても、後者を失えば同じ仕方での支配を続けにくい。",
+      "refs": [
+        "opening"
+      ],
+      "sectionIds": [
+        "cortes"
+      ]
+    },
+    {
+      "id": "unequal",
+      "level": "compare",
+      "q": "平等な承認への左と右からの異議は、どちらも『平等をもっと実現せよ』か？",
+      "a": "同じではない。一方は平等が経済・社会では実現していないと批判し、もう一方は平等な扱いだけでは卓越への欲求を満たせないと問う。",
+      "refs": [
+        "last"
+      ],
+      "sectionIds": [
+        "leftright",
+        "lastman"
+      ]
+    },
+    {
+      "id": "both",
+      "level": "compare",
+      "q": "選挙で勝った政権が、裁判や憲法の制約を無効にすると何が崩れる？",
+      "a": "選挙があるという民主的契機だけでは止められず、権力を法で制限する自由主義的な契機が崩れる。後年の著者が強調する区別。",
+      "refs": [
+        "memoir",
+        "lecture"
+      ],
+      "sectionIds": [
+        "revisions"
+      ]
+    },
+    {
+      "id": "deference",
+      "level": "synthesis",
+      "q": "全員に従わせることができる主人が、対等な承認だけは得られないのはなぜ？",
+      "a": "判断が尊重されない相手に敬意を強制しても、対等な人が自分を認める価値までは手に入らない。",
+      "refs": [
+        "intro"
+      ],
+      "sectionIds": [
+        "master",
+        "recognition"
+      ]
+    },
+    {
+      "id": "falsify",
+      "level": "synthesis",
+      "q": "権威主義国が豊かになったという観察で、何が崩れ、何がまだ決まらない？",
+      "a": "豊かになれば必然的に民主化するという説は崩しうる。代替体制が長期に市民の尊厳と望みをより満たし、終着点の別候補になるかはまだ別の比較。",
+      "refs": [
+        "intro",
+        "memoir",
+        "interview"
+      ],
+      "sectionIds": [
+        "falsifier",
+        "engines"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "日本語新版 上巻",
+      "question": "近代化の説明から、なぜ承認の話に進むのか。",
+      "state": "原著第1〜15章。英語版の序論と第1章、第2章の掲載部分に基づき、残る章は目次と序論の案内。",
+      "refs": [
+        "upper",
+        "upper-toc",
+        "toc",
+        "intro",
+        "opening"
+      ]
+    },
+    {
+      "label": "日本語新版 下巻",
+      "question": "平等な承認を掲げる社会は、何から支えられ、何から崩れうるか。",
+      "state": "原著第16〜31章。目次と英語版序論後半で論点を案内。各章本文は未閲覧。",
+      "refs": [
+        "lower",
+        "lower-toc",
+        "toc",
+        "last"
+      ]
+    },
+    {
+      "label": "論文から後年の説明まで",
+      "question": "何を変えて、何を再度問い直したか。",
+      "state": "1989年論文の書誌、1992年の書籍、2021年公刊講演と2026年本人の説明を区別。",
+      "refs": [
+        "article",
+        "toc",
+        "lecture",
+        "memoir",
+        "interview"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "上巻／第1章",
+      "title": "第I部・進歩への悲観",
+      "note": "原著の章開始 p. 3。英語版本文 pp. 3–12を試し読みで確認。本ガイドは第1章の発問と主な論拠を扱う。",
+      "state": "partial",
+      "refs": [
+        "opening",
+        "toc",
+        "upper-toc"
+      ],
+      "sectionIds": [
+        "pessimism"
+      ]
+    },
+    {
+      "part": "上巻／第2章",
+      "title": "第I部・強い国家の弱さ I",
+      "note": "原著の章開始 p. 13。英語版本文 pp. 13–21は公開。p. 22とそれ以後は未確認。",
+      "state": "partial",
+      "refs": [
+        "opening",
+        "toc",
+        "upper-toc"
+      ],
+      "sectionIds": [
+        "cortes"
+      ]
+    },
+    {
+      "part": "上巻／第3章",
+      "title": "第I部・強い国家の弱さ II",
+      "note": "原著の章開始 p. 23。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "upper-toc",
+        "intro"
+      ],
+      "sectionIds": [
+        "cortes"
+      ]
+    },
+    {
+      "part": "上巻／第4章",
+      "title": "第I部・自由主義の広がり",
+      "note": "原著の章開始 p. 39。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "upper-toc",
+        "intro"
+      ],
+      "sectionIds": [
+        "clock"
+      ]
+    },
+    {
+      "part": "上巻／第5章",
+      "title": "第II部・普遍史の構想",
+      "note": "原著の章開始 p. 55。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "upper-toc",
+        "intro"
+      ],
+      "sectionIds": [
+        "engines"
+      ]
+    },
+    {
+      "part": "上巻／第6章",
+      "title": "第II部・欲望の仕組み",
+      "note": "原著の章開始 p. 71。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "upper-toc",
+        "intro"
+      ],
+      "sectionIds": [
+        "engines"
+      ]
+    },
+    {
+      "part": "上巻／第7章",
+      "title": "第II部・歴史の逆流をめぐる問い",
+      "note": "原著の章開始 p. 82。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "upper-toc",
+        "intro"
+      ],
+      "sectionIds": [
+        "engines"
+      ]
+    },
+    {
+      "part": "上巻／第8章",
+      "title": "第II部・蓄積の論理",
+      "note": "原著の章開始 p. 89。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "upper-toc",
+        "intro"
+      ],
+      "sectionIds": [
+        "engines"
+      ]
+    },
+    {
+      "part": "上巻／第9章",
+      "title": "第II部・ビデオデッキの勝利",
+      "note": "原著の章開始 p. 98。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "upper-toc",
+        "intro"
+      ],
+      "sectionIds": [
+        "vcr"
+      ]
+    },
+    {
+      "part": "上巻／第10章",
+      "title": "第II部・教育から見る体制",
+      "note": "原著の章開始 p. 109。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "upper-toc",
+        "intro"
+      ],
+      "sectionIds": [
+        "vcr"
+      ]
+    },
+    {
+      "part": "上巻／第11章",
+      "title": "第II部・前に立てた問いへの答え",
+      "note": "原著の章開始 p. 126。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "upper-toc",
+        "intro"
+      ],
+      "sectionIds": [
+        "engines"
+      ]
+    },
+    {
+      "part": "上巻／第12章",
+      "title": "第II部・民主主義を担う人",
+      "note": "原著の章開始 p. 131。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "upper-toc",
+        "intro"
+      ],
+      "sectionIds": [
+        "vcr"
+      ]
+    },
+    {
+      "part": "上巻／第13章",
+      "title": "第III部・威信をめぐる原初の争い",
+      "note": "原著の章開始 p. 143。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "upper-toc",
+        "intro"
+      ],
+      "sectionIds": [
+        "master"
+      ]
+    },
+    {
+      "part": "上巻／第14章",
+      "title": "第III部・最初の人間",
+      "note": "原著の章開始 p. 153。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "upper-toc",
+        "intro"
+      ],
+      "sectionIds": [
+        "master"
+      ]
+    },
+    {
+      "part": "上巻／第15章",
+      "title": "第III部・ブルガリアでの休暇",
+      "note": "原著の章開始 p. 162。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "upper-toc",
+        "intro"
+      ],
+      "sectionIds": [
+        "recognition"
+      ]
+    },
+    {
+      "part": "下巻／第16章",
+      "title": "第III部・赤い頬の野獣",
+      "note": "原著の章開始 p. 171。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "lower-toc",
+        "intro"
+      ],
+      "sectionIds": [
+        "recognition"
+      ]
+    },
+    {
+      "part": "下巻／第17章",
+      "title": "第III部・気概の盛衰",
+      "note": "原著の章開始 p. 181。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "lower-toc",
+        "intro"
+      ],
+      "sectionIds": [
+        "recognition"
+      ]
+    },
+    {
+      "part": "下巻／第18章",
+      "title": "第III部・主人と奴隷",
+      "note": "原著の章開始 p. 192。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "lower-toc",
+        "intro"
+      ],
+      "sectionIds": [
+        "master"
+      ]
+    },
+    {
+      "part": "下巻／第19章",
+      "title": "第III部・普遍的で同質的な国家",
+      "note": "原著の章開始 p. 199。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "lower-toc",
+        "intro"
+      ],
+      "sectionIds": [
+        "leftright"
+      ]
+    },
+    {
+      "part": "下巻／第20章",
+      "title": "第IV部・冷たい怪物",
+      "note": "原著の章開始 p. 211。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "lower-toc",
+        "last"
+      ],
+      "sectionIds": [
+        "loyalty"
+      ]
+    },
+    {
+      "part": "下巻／第21章",
+      "title": "第IV部・労働と気概",
+      "note": "原著の章開始 p. 223。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "lower-toc",
+        "last"
+      ],
+      "sectionIds": [
+        "loyalty"
+      ]
+    },
+    {
+      "part": "下巻／第22章",
+      "title": "第IV部・憤懣と敬意の帝国",
+      "note": "原著の章開始 p. 235。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "lower-toc",
+        "last"
+      ],
+      "sectionIds": [
+        "loyalty"
+      ]
+    },
+    {
+      "part": "下巻／第23章",
+      "title": "第IV部・国際政治の現実主義を問う",
+      "note": "原著の章開始 p. 245。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "lower-toc",
+        "last"
+      ],
+      "sectionIds": [
+        "twoworlds"
+      ]
+    },
+    {
+      "part": "下巻／第24章",
+      "title": "第IV部・権力を持たない人の力",
+      "note": "原著の章開始 p. 254。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "lower-toc",
+        "last"
+      ],
+      "sectionIds": [
+        "twoworlds"
+      ]
+    },
+    {
+      "part": "下巻／第25章",
+      "title": "第IV部・国益",
+      "note": "原著の章開始 p. 266。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "lower-toc",
+        "last"
+      ],
+      "sectionIds": [
+        "twoworlds"
+      ]
+    },
+    {
+      "part": "下巻／第26章",
+      "title": "第IV部・太平洋の連合へ",
+      "note": "原著の章開始 p. 276。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "lower-toc",
+        "last"
+      ],
+      "sectionIds": [
+        "twoworlds"
+      ]
+    },
+    {
+      "part": "下巻／第27章",
+      "title": "第V部・自由の王国",
+      "note": "原著の章開始 p. 287。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "lower-toc",
+        "last"
+      ],
+      "sectionIds": [
+        "leftright"
+      ]
+    },
+    {
+      "part": "下巻／第28章",
+      "title": "第V部・最後の人間",
+      "note": "原著の章開始 p. 300。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "lower-toc",
+        "last"
+      ],
+      "sectionIds": [
+        "lastman"
+      ]
+    },
+    {
+      "part": "下巻／第29章",
+      "title": "第V部・自由と不平等",
+      "note": "原著の章開始 p. 313。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "lower-toc",
+        "last"
+      ],
+      "sectionIds": [
+        "leftright"
+      ]
+    },
+    {
+      "part": "下巻／第30章",
+      "title": "第V部・権利と義務",
+      "note": "原著の章開始 p. 322。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "lower-toc",
+        "last"
+      ],
+      "sectionIds": [
+        "lastman"
+      ]
+    },
+    {
+      "part": "下巻／第31章",
+      "title": "第V部・精神を繰り返し駆り立てるもの",
+      "note": "原著の章開始 p. 328。章本文は未確認。部の問いを著者序論から確かめ、対応する読解を開く。",
+      "state": "missing",
+      "refs": [
+        "toc",
+        "lower-toc",
+        "last"
+      ],
+      "sectionIds": [
+        "lastman"
+      ]
+    }
+  ],
+  "gaps": [
+    "第3〜31章と2020年英語版の後記本文は確認していない。特定できた原著ページ番号は開始位置を示すもので、閲覧済みの意味ではない。",
+    "渡部昇一訳・解説、佐々木毅の新版解説は書誌でのみ確認。日本語訳の語の選択や各巻のページ番号は照合していない。",
+    "著者による歴史的事例の解釈を整理した。個々の転換期について独立した歴史資料の検証や、現代の政体の優劣の判定はしていない。",
+    "後年の講演・インタビューは初版の考えの振り返りであって、初版の章本文の代わりにしない。"
+  ],
+  "claimEvidence": [
+    {
+      "id": "read-clock",
+      "claim": "歴史の終わりは、戦争や大事件の無発生を指さない。",
+      "sectionId": "clock",
+      "locator": "序論 pp. xi–xiii。大事件の例から「歴史」の異なる使い方へ転じる段落。後年の著者が代替候補を問う冒頭発言と比較。",
+      "refs": [
+        "intro",
+        "interview"
+      ]
+    },
+    {
+      "id": "read-pessimism",
+      "claim": "第1章は、科学や貿易が進歩を保証するとした期待が二十世紀で崩れたことから始まる。",
+      "sectionId": "pessimism",
+      "locator": "第1章 pp. 3–7。十九世紀の二つの楽観と、初期の二十世紀の体験をたどる。",
+      "refs": [
+        "opening"
+      ]
+    },
+    {
+      "id": "read-cortes",
+      "claim": "フランコ体制の制度を終わらせた法律の採決に、その体制の議会が参加した。",
+      "sectionId": "cortes",
+      "locator": "第2章 p. 19。フランコ死後の妥協・議会の採決と市民の支持。p. 21の権威主義の正統性についての著者のまとめ。",
+      "refs": [
+        "opening"
+      ]
+    },
+    {
+      "id": "read-engines",
+      "claim": "科学による近代化は、民主主義を必要とする経済法則にはならない。",
+      "sectionId": "engines",
+      "locator": "序論 pp. xiv–xvi。二つの駆動力を予告した後、資本主義と権威主義が併存する事例を挙げ、承認の説明へ。",
+      "refs": [
+        "intro",
+        "lecture"
+      ]
+    },
+    {
+      "id": "read-vcr",
+      "claim": "消費生活が似ることと、民主的な統治への要求は同じ論点ではない。",
+      "sectionId": "vcr",
+      "locator": "英語版目次、第9〜12章の章題と序論 pp. xv–xvi。例に出した電話は本ガイドのたとえ。",
+      "refs": [
+        "toc",
+        "intro"
+      ]
+    },
+    {
+      "id": "read-recognition",
+      "claim": "テューモスは、自らに価値があり、他者の扱いがそれにふさわしいかを問う気概として出る。",
+      "sectionId": "recognition",
+      "locator": "序論 pp. xvi–xviiのプラトンへの参照と怒り・恥・自負の説明。講演 p. 17の承認の再説明。",
+      "refs": [
+        "intro",
+        "lecture"
+      ]
+    },
+    {
+      "id": "read-master",
+      "claim": "支配される側だけでなく、支配者の受ける承認にも欠けがある。",
+      "sectionId": "master",
+      "locator": "序論 pp. xvii–xviiiの主人と奴隷の関係から、権利による相互承認への段落。",
+      "refs": [
+        "intro"
+      ]
+    },
+    {
+      "id": "read-loyalty",
+      "claim": "自由な制度は、地域や集団への自負のように普遍的とは限らない承認に支えられる場合がある。",
+      "sectionId": "loyalty",
+      "locator": "序論 pp. xix–xx。トクヴィルの結社や共同体への愛着、諸国の労働倫理を扱う段落。",
+      "refs": [
+        "last"
+      ]
+    },
+    {
+      "id": "read-twoworlds",
+      "claim": "承認は国内の権利に限らず、国家の威信や国際的な対立を読む視点としても出る。",
+      "sectionId": "twoworlds",
+      "locator": "序論 p. xx〜xxiの国際政治についての著者の見取り図と第IV部目次。",
+      "refs": [
+        "last",
+        "toc"
+      ]
+    },
+    {
+      "id": "read-leftright",
+      "claim": "第V部の二つの異議は、平等な承認の未実現と平等な承認それ自体の十分性を分ける。",
+      "sectionId": "leftright",
+      "locator": "序論 pp. xxii–xxiii。左からの批判を示す段落、続くニーチェの批判。",
+      "refs": [
+        "last"
+      ]
+    },
+    {
+      "id": "read-lastman",
+      "claim": "最後の人間の満足と、すぐれた者として認められたい欲求との衝突が残る。",
+      "sectionId": "lastman",
+      "locator": "序論 pp. xxii–xxiii。ニーチェを引く箇所と、それに続く複数の問い。2026年取材で著者は末尾五章を制度の内部の問題として再説明。",
+      "refs": [
+        "last",
+        "interview"
+      ]
+    },
+    {
+      "id": "read-revisions",
+      "claim": "政治の衰退と国家形成を、後年になって加えたと本人がいう。",
+      "sectionId": "revisions",
+      "locator": "2021年公刊講演 pp. 17–19。2011年・2014年の二冊と、その際に加えた国家形成・政治の衰退。2026年許諾抜粋後半は選挙による権力の制約破壊。",
+      "refs": [
+        "lecture",
+        "memoir"
+      ]
+    },
+    {
+      "id": "read-falsifier",
+      "claim": "著者は、中国の代替モデルの優位が持続するなら自説は間違いになると答える。",
+      "sectionId": "falsifier",
+      "locator": "Carnegieの書き起こし冒頭、聞き手が中国の長期の持続を尋ねる段落。回想はコジェーヴの説を反証する条件を述べる。",
+      "refs": [
+        "interview",
+        "memoir"
+      ]
+    },
+    {
+      "id": "read-editions",
+      "claim": "原著の第III部は日本語新版の上下巻にまたがる。",
+      "sectionId": "editions",
+      "locator": "CiNii Books 上巻ISBN 9784837958000の第III部最初の三章、下巻9784837958017の承前から第V部。原著目次の第13〜19章。",
+      "refs": [
+        "upper-toc",
+        "lower-toc",
+        "toc"
+      ]
+    }
+  ],
+  "seo": {
+    "title": "フクヤマ『歴史の終わり』上下の要約と解説｜承認・最後の人間・反証",
+    "description": "フランシス・フクヤマ『歴史の終わり』新版上下を、確認した原著序論と第1・2章の抜粋から解説。近代化しても民主主義になるとは限らない理由、承認と最後の人間、仮説の反証条件を、確認範囲とともにたどる。",
+    "primaryKeyword": "フランシス フクヤマ 歴史の終わり",
+    "intro": "経済の発展と民主主義を、一つの矢印でつながない。何を歴史の終わりと呼んだか、後半の「最後の人間」はどんな危うさを示すかを、二つの問いから読みます。上下の境目は第III部の途中です。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads historical demand proxy, JP / ja, 2025-12〜2026-11",
+    "suggestSource": "Google autocomplete, JP / ja, 2026-12-16 JST（3語・6リクエスト）",
+    "competitionNote": "広告競合は0〜100の広告指標で、自然検索の難度ではない。非表示または0を返した語は正の計測値を確認できない。補完の出現は検索量にならず、近似語も合計しない。",
+    "angle": "話題を当てる予言ゲームではなく、民主主義の原理、制度の維持、住民の満足を分け、反証の条件を読む。上下を31章の案内で一つに結ぶ。",
+    "keywords": [
+      {
+        "keyword": "フランシス フクヤマ 歴史の終わり",
+        "normalized": "フランシス フクヤマ 歴史 の 終わり",
+        "monthlySearches": 260,
+        "adsCompetitionIndex": 10,
+        "suggestHits": 2,
+        "role": "primary",
+        "reason": "著者名込みで、ゲームなどの別意図から書籍の読者を分ける。"
+      },
+      {
+        "keyword": "フクヤマ 歴史の終わり",
+        "normalized": "フクヤマ 歴史 の 終わり",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 5,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "著者名の短い表記で同じ本を探す。"
+      },
+      {
+        "keyword": "歴史の終わり 要約",
+        "normalized": "歴史 の 終わり 要約",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "新版上下、第I〜V部、結論の理解を求める。"
+      },
+      {
+        "keyword": "歴史の終わり 批判",
+        "normalized": "歴史 の 終わり 批判",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "原理の反証条件と内側の批判を分けて知りたい。"
+      },
+      {
+        "keyword": "歴史の終わり 反証",
+        "normalized": "歴史 の 終わり 反証",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "終わった歴史の意味と反証条件を区別する。 月間の正の計測値は未確認。"
+      },
+      {
+        "keyword": "歴史の終わり 最後の人間",
+        "normalized": "歴史 の 終わり 最後 の 人間",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "元論文より本書の第五部の問題に関心がある。 月間の正の計測値は未確認。"
+      },
+      {
+        "keyword": "歴史の終わり テューモス",
+        "normalized": "歴史 の 終わり テューモス",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "気概が承認にどうつながるかを知りたい。 月間の正の計測値は未確認。"
+      },
+      {
+        "keyword": "歴史の終わり 中国",
+        "normalized": "歴史 の 終わり 中国",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "著者の後年の代替モデルへの見方を読む。 月間の正の計測値は未確認。"
+      },
+      {
+        "keyword": "歴史の終わり 民主主義",
+        "normalized": "歴史 の 終わり 民主 主義",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "民主主義と自由主義の二重の要件を知る。 月間の正の計測値は未確認。"
+      },
+      {
+        "keyword": "歴史の終わり 承認",
+        "normalized": "歴史 の 終わり 承認",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "本文で用いる承認を一般的な称賛と区別する。 月間の正の計測値は未確認。"
+      },
+      {
+        "keyword": "歴史の終わり 上下",
+        "normalized": "歴史 の 終わり 上下",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "上下の境界と全体の対応を知りたい。 月間の正の計測値は未確認。"
+      },
+      {
+        "keyword": "歴史の終わり 新版",
+        "normalized": "歴史 の 終わり 新版",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "2020年日本語新版の巻別ISBNに対応する。 月間の正の計測値は未確認。"
+      },
+      {
+        "keyword": "歴史の終わり ヘーゲル",
+        "normalized": "歴史 の 終わり ヘーゲル",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "主人と奴隷の承認を著者がどう読むかを確認する。 月間の正の計測値は未確認。"
+      },
+      {
+        "keyword": "歴史の終わり あらすじ",
+        "normalized": "歴史 の 終わり あらすじ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "小説の筋を提供する形式ではない。実質的な要約へ接続する。 月間の正の計測値は未確認。"
+      },
+      {
+        "keyword": "歴史の終わり",
+        "normalized": "歴史 の 終わり",
+        "monthlySearches": 3600,
+        "adsCompetitionIndex": 2,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "補完候補にゲーム、攻略、PS5、Steamが出る。単独語の検索数を書籍の需要として足さない。"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.mikasashobo.co.jp/c/books/?id=100580000",
+        "note": "版元の商品情報と上巻の主題。原著前書きと下巻の反論へ結ぶ点が別。"
+      },
+      {
+        "url": "https://www.mikasashobo.co.jp/c/books/?id=100580100",
+        "note": "版元の商品情報と下巻の主題。初期の主張と最後の人間を一ページに配置する。"
+      },
+      {
+        "url": "https://naniwoyomu.com/19303/",
+        "note": "新版・旧版の書誌を併記する目次紹介。根拠照合では蔵書機関の目次を使用した。"
+      },
+      {
+        "url": "https://www.dir.co.jp/report/research/economics/outlook/20181023_020382.pdf#page=2",
+        "note": "2018年の米中経済分析へ仮説を応用。こちらは現状の政策評価でなく本の読み分け。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "歴史の終わり 要約",
+        "intent": "経済と承認という二つの説明をつなぐ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "歴史の終わり 承認",
+        "intent": "承認と気概を用語から引き直す",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "map",
+        "keyword": "歴史の終わり テューモス",
+        "intent": "概念と制度がどう依存するかを見る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "フクヤマ 歴史の終わり",
+        "intent": "上下をつなぐ問いを読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "歴史の終わり 理解 確認",
+        "intent": "何をもって反証とするかを答える",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "歴史の終わり 上下",
+        "intent": "巻の分割と出典の確認範囲を見分ける",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "歴史の終わり 新版",
+        "intent": "第I〜V部と31章の扉を探す",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "歴史の終わり 原著",
+        "intent": "公開本文と公刊講演へ飛ぶ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "歴史の終わり 批判",
+        "intent": "異なる異議と対抗仮説を比較する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "フランシス フクヤマ 歴史の終わり",
+        "intent": "主張を原著と後年の発言へ戻って確かめる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-clock",
+        "keyword": "歴史の終わり 意味",
+        "intent": "ニュースが続くことと、歴史が終わることは矛盾するか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-pessimism",
+        "keyword": "歴史の終わり 悲観",
+        "intent": "著者は二十世紀を見て、なぜすぐ「進歩」と言わないのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-cortes",
+        "keyword": "フクヤマ 強い国家の弱さ",
+        "intent": "武力を持つ国が、議会の拍手で自分の体制を終える",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-engines",
+        "keyword": "歴史の終わり 民主主義",
+        "intent": "工場ができても、投票箱が届くとは限らない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-vcr",
+        "keyword": "フクヤマ ビデオデッキ",
+        "intent": "同じビデオデッキを持つ二国は、同じ政治になるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-recognition",
+        "keyword": "歴史の終わり 承認",
+        "intent": "承認は、褒められることより条件が厳しい",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-master",
+        "keyword": "歴史の終わり ヘーゲル",
+        "intent": "命令で敬意を取りつけると、その敬意はなぜ足りないのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-loyalty",
+        "keyword": "フクヤマ 結社",
+        "intent": "自由主義は、自由主義でない理由にも支えられるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-twoworlds",
+        "keyword": "歴史の終わり 脱歴史世界",
+        "intent": "「脱歴史世界」は、国際対立がなくなる世界ではない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-leftright",
+        "keyword": "歴史の終わり 左右の批判",
+        "intent": "左からは『まだ平等でない』、右からは『平等だけで足りるのか』",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-lastman",
+        "keyword": "歴史の終わり 最後の人間",
+        "intent": "「最後の人間」は、民主主義にたどり着いた英雄ではない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-revisions",
+        "keyword": "フクヤマ 政治の衰退",
+        "intent": "何十年後かの本人は、何を追加したか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-falsifier",
+        "keyword": "歴史の終わり 反証",
+        "intent": "反証になるのは、強権国家の存在か、それとも別の制度の成功か",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-editions",
+        "keyword": "歴史の終わり 新版 上下",
+        "intent": "1989年の疑問符、1992年の副題、2020年の上下",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-history",
+        "keyword": "大文字の歴史",
+        "intent": "政治原理の長い変化",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-science",
+        "keyword": "フクヤマ 近代科学",
+        "intent": "社会を似通った形に変える力",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-legitimacy",
+        "keyword": "フクヤマ 正統性",
+        "intent": "支配を受け入れる理由",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-recognition",
+        "keyword": "フクヤマ 承認",
+        "intent": "自分が独立した人として扱われること",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-thymos",
+        "keyword": "歴史の終わり テューモス",
+        "intent": "怒り、恥、自負を持ち出す気概",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-democracy",
+        "keyword": "フクヤマ 自由民主主義",
+        "intent": "参加する権利と、権力を制限する仕組み",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-loyalty",
+        "keyword": "フクヤマ 共同体",
+        "intent": "制度が必要とし、制御も必要な力",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-lastman",
+        "keyword": "最後の人間 フクヤマ",
+        "intent": "安全を手にしたあとに残る問い",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-superiority",
+        "keyword": "フクヤマ 優越願望",
+        "intent": "対等ではなく、優れていると認めてほしい",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-decay",
+        "keyword": "フクヤマ 政治の衰退",
+        "intent": "前に進むとされる制度が私物化される",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-countermodel",
+        "keyword": "歴史の終わり 中国",
+        "intent": "反証には比較の基準がいる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-claims",
+        "keyword": "歴史の終わり 要約",
+        "intent": "まず、何を予測した本なのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-mechanisms",
+        "keyword": "歴史の終わり 近代化",
+        "intent": "豊かさと、対等に扱われること",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-tensions",
+        "keyword": "歴史の終わり 最後の人間",
+        "intent": "だれもが対等な社会は、全員を満足させるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-critique",
+        "keyword": "歴史の終わり 批判",
+        "intent": "35年後の本人と、どんな反証が可能か",
+        "evidence": "demand_checked"
+      }
+    ]
+  }
+}

@@ -5106,6 +5106,10 @@
       "refs": [
         "p1-early",
         "p2-dulcinea"
+      ],
+      "sectionIds": [
+        "windmill",
+        "dulcinea"
       ]
     },
     {
@@ -5134,6 +5138,10 @@
       "refs": [
         "p1-marcela",
         "p1-prisoners"
+      ],
+      "sectionIds": [
+        "marcela",
+        "galley"
       ]
     },
     {
@@ -5166,6 +5174,11 @@
         "p1-dorotea",
         "p1-canon",
         "p1-prison"
+      ],
+      "sectionIds": [
+        "imitation",
+        "dorotea",
+        "cage"
       ]
     },
     {
@@ -5196,6 +5209,10 @@
       "refs": [
         "p1-inn-body",
         "p1-audience"
+      ],
+      "sectionIds": [
+        "hospitality",
+        "andres"
       ]
     },
     {
@@ -5226,6 +5243,10 @@
         "p1-canon",
         "p1-prison",
         "p1-defense"
+      ],
+      "sectionIds": [
+        "canon",
+        "fiction-pleasure"
       ]
     },
     {
@@ -5255,6 +5276,11 @@
       "refs": [
         "p2-revision",
         "p2-mirrors"
+      ],
+      "sectionIds": [
+        "household",
+        "wages",
+        "squire-affection"
       ]
     },
     {
@@ -5286,6 +5312,11 @@
         "crit-martin",
         "p2-return-critique",
         "p2-end"
+      ],
+      "sectionIds": [
+        "comedy-reception",
+        "ducal-judgment",
+        "ending"
       ]
     },
     {
@@ -5316,6 +5347,10 @@
         "p1-early",
         "p1-audience",
         "p2-return-critique"
+      ],
+      "sectionIds": [
+        "andres",
+        "penance-pay"
       ]
     },
     {
@@ -5346,6 +5381,10 @@
         "p1-early",
         "p1-golden",
         "translation-honda"
+      ],
+      "sectionIds": [
+        "sancho-entry",
+        "publication-history"
       ]
     },
     {
@@ -5374,6 +5413,12 @@
       "refs": [
         "p2-defeat",
         "p2-end"
+      ],
+      "sectionIds": [
+        "carrasco-reversal",
+        "defeat-cure",
+        "word-after-defeat",
+        "ending"
       ]
     },
     {
@@ -5412,6 +5457,12 @@
         "p2-judgments",
         "p2-final-government",
         "p2-counsel"
+      ],
+      "sectionIds": [
+        "equity-justice",
+        "governor-evidence",
+        "judgment-limit",
+        "bridge-paradox"
       ]
     }
   ],

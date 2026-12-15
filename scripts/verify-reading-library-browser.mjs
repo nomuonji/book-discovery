@@ -52,10 +52,13 @@ try {
       if(seo.kind==="fiction"){
         assert((await page.locator("main h1").textContent()).includes(seo.title));
         assert.equal(await spoiler.getAttribute("open"),null);
+        // The conclusion-bearing thesis must not leak above the spoiler disclosure.
+        const thesis=page.locator("[data-reading-thesis]");assert.equal(await thesis.count(),1);assert.equal(await thesis.isVisible(),false);assert.equal(await page.locator(".library-hero [data-reading-thesis]").count(),0);assert.equal((await thesis.textContent()).includes(seo.thesis),true);
         assert.equal(await page.locator("#sources").isVisible(),false);
         await spoiler.locator(":scope > summary").click();
         assert.equal(await spoiler.getAttribute("open"),"");
-      }else{assert.equal(await spoiler.count(),0);}
+        assert.equal(await thesis.isVisible(),true);
+      }else{assert.equal(await spoiler.count(),0);assert.equal(await page.locator(".library-hero [data-reading-thesis]").count(),1);assert.equal(await page.locator("[data-reading-thesis]").isVisible(),true);}
       await page.locator("#sources").waitFor();
       if(seo.kind==="fiction"){assert.equal(await page.locator("#timeline ol li").count(),seo.timeline.length);assert.equal(await page.locator("#timeline").isVisible(),true);if(seo.comparisons?.length)assert.equal(await page.locator("#comparisons .library-comparison").count(),seo.comparisons.length);if(seo.claimEvidence?.length)assert.equal(await page.locator("#claim-evidence .library-prose").count(),seo.claimEvidence.length);if(seo.relationGroups?.length)assert.equal(await page.locator(".library-hub-center").count(),seo.relationGroups.length);}
       if(seo.comparisons?.length){

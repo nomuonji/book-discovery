@@ -51,18 +51,46 @@
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/12726570-L.jpg",
       "asin": "4102114025",
-      "descriptionJa": "「真に重大な哲学の問題はただ一つ、自殺である」——この衝撃的な一文から始まるカミュの哲学的エッセイ。人生に意味はない。それでも生きる価値はあるのか。岩を押し上げては転がり落ちるシーシュポスの神話に、カミュは意外な答えを見出す。",
-      "whyReadJa": "実存主義の入口として最適。短く、文学的で、絶望の底から希望を掘り起こす力がある。ニーチェやサルトルに進む前の最初の一冊に。",
+      "descriptionJa": "1942年刊の哲学的エッセイ。意味や理由を求める人間と、その求めに答えない世界との関係から、どう生きるかを問う。自殺という問いから議論を始め、理性の限界や哲学的な飛躍を検討し、神話のシーシュポスを通して不条理を自覚して生きる姿を考察する。",
+      "whyReadJa": "『異邦人』の背後にある不条理の考え方を言葉で追いたい人へ。自己啓発書や実存主義全体の入門書ではない。カミュ自身は実存主義という分類を拒んでいたため、サルトルとの共通点と違いにも注目できる。",
       "tags": [
         "不条理",
         "実存主義",
         "フランス哲学",
         "エッセイ"
       ],
-      "selectionReasonJa": "実存主義の入口として最適なカミュの哲学的エッセイ。",
+      "selectionReasonJa": "不条理を人生の無意味さだけに還元しない。意味を求める人間と世界との関係から、生き方を考える議論を読むための一冊。",
       "titleEn": "The Myth of Sisyphus",
-      "descriptionEn": "There is but one truly serious philosophical problem, and that is suicide. So begins Camus's philosophical essay, one of the twentieth century's most influential works. If life holds no meaning, is it still worth living? Returning to the ancient myth of Sisyphus, the man condemned by the gods to push a boulder uphill only to watch it roll back down for eternity, Camus finds an unexpected answer: the absurd is not a reason for despair but the very ground of a defiant, self-willed joy in living.",
-      "whyReadEn": "The ideal gateway into existentialism. Short, literary, and capable of digging hope up from the depths of despair. If you are about to move on to Nietzsche or Sartre, this is the essential first book, one you can finish in a single sitting."
+      "descriptionEn": "Camus's 1942 essay asks how to live when the human demand for intelligibility meets a world that does not answer it. It examines the limits of reason and philosophical escapes before returning to the mythical figure of Sisyphus.",
+      "whyReadEn": "For readers interested in the philosophical argument behind The Stranger. This is not a self-help manual or a survey of existentialism, a label Camus disputed.",
+      "sources": [
+        {
+          "label": "Penguin Random House：書籍紹介",
+          "url": "https://www.penguinrandomhouse.com/books/23470/the-myth-of-sisyphus-by-albert-camus/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy：Camus 第3節",
+          "url": "https://plato.stanford.edu/entries/camus/"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "不条理の問い、逃避への批判、最後の神話の役割を順に追う。",
+        "spoilerScope": "哲学的論点と結末の神話の役割。",
+        "sections": [
+          {
+            "heading": "不条理はどこにあるのか",
+            "body": "意味や説明を求める人間と、その要求に応じない世界との関係に注目する。日常の気分の落ち込みと哲学上の不条理を同一視せず、問いの設定をつかむ。"
+          },
+          {
+            "heading": "答えを得ることと問いから逃げること",
+            "body": "理性の限界や、その限界を超えた説明への飛躍についての批判を追う。著者が退けている考えと、自身の立場として示す考えを別々にメモする。"
+          },
+          {
+            "heading": "最後の神話から前半へ戻る",
+            "body": "岩を押す労働の反復だけでなく、自分の境遇を意識していることに注目する。『異邦人』の小説表現や『反抗的人間』の社会的な問題への展開と比較できる。個人の苦痛を我慢すべきという助言として読む必要はない。"
+          }
+        ]
+      }
     },
     {
       "slug": "thus-spoke-zarathustra",

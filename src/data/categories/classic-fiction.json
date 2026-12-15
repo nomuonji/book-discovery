@@ -1854,9 +1854,9 @@
         "小説",
         "日本文学"
       ],
-      "descriptionJa": "先生と私の交流、そして先生の告白「私のこの過去」。孤独と罪、近代日本の知識人の内面を描いた、夏目漱石の最高傑作。日本文学の古典として、最も読み継がれる作品の一つ。",
-      "whyReadJa": "日本文学の古典中の古典。孤独と人間の内面を描く普遍性で、世界文学としても読まれる。",
-      "selectionReasonJa": "夏目漱石の最高傑作。日本近代文学の金字塔として、海外でも高く評価される。",
+      "descriptionJa": "1914年刊の夏目漱石の小説。上「先生と私」、中「両親と私」、下「先生と遺書」の三部からなる。青年が先生と呼ぶ人物との交流を描く前半に対し、後半は先生が青年に残した手紙を通して過去を語る。親しい相手について何を知り、何を知らずにいたのかという問いが、語りの転換によって浮かぶ。",
+      "whyReadJa": "人物の行動だけでなく、それを誰の視点から知るのかに関心がある人へ。上・中の青年の観察を読んでから、下で先生自身の説明と照合したい。結末を知っている場合も前半で何が伏せられていたかを確かめられる。",
+      "selectionReasonJa": "三部構成と語り手の交替を手がかりに、人間関係の理解と自己説明の距離を読む日本近代文学。",
       "tags": [
         "日本文学",
         "孤独",
@@ -1864,9 +1864,37 @@
         "夏目漱石"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/3970410-L.jpg",
-      "descriptionEn": "The friendship between 'I' and Sensei, and Sensei's confession: 'my past.' Depicting solitude, guilt, and the inner life of the modern Japanese intellectual, Soseki's masterpiece. One of the most widely read classics of Japanese literature.",
-      "whyReadEn": "The classic of Japanese classics. Its universality in portraying solitude and the inner life makes it world literature.",
-      "asin": "B0H768SCCQ"
+      "descriptionEn": "Soseki's 1914 novel comprises three parts: Sensei and I, My Parents and I, and Sensei and His Testament. The first two follow a young narrator; the final part takes the form of Sensei's letter recounting his past. The shift in voice changes what the reader can know.",
+      "whyReadEn": "For readers interested in perspective, withheld knowledge and the limits of understanding another person. Compare the young narrator's observations with Sensei's own account.",
+      "asin": "B0H768SCCQ",
+      "sources": [
+        {
+          "label": "青空文庫：こころ本文",
+          "url": "https://www.aozora.gr.jp/cards/000148/files/773_14560.html"
+        },
+        {
+          "label": "国立国会図書館：刊本目次",
+          "url": "https://lab.ndl.go.jp/dl/book/906330?page=2"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "「私」が誰を指しているかを確かめながら、同じ人物について知り得る情報がどう変わるかを追う。",
+        "spoilerScope": "三部構成と語りの形式。核心となる過去の出来事や結末は明かさない。",
+        "sections": [
+          {
+            "heading": "上・先生と私：外から見る先生",
+            "body": "鎌倉での出会いから始まり、青年が先生に近づいていく。先生の言葉と青年がそこから推測したことを分け、親しさと理解の違いに注目する。"
+          },
+          {
+            "heading": "中・両親と私：帰省中の距離",
+            "body": "父の病気や家族との生活が描かれるなかで、東京にいる先生との関係がどう意識されるかを読む。青年が家族と先生の双方について何を知り、何を知らないかを比べる。"
+          },
+          {
+            "heading": "下・先生と遺書：説明する側に移る",
+            "body": "先生自身の手紙になると、同じ一人称でも語る人物が変わる。前半に出てきた言葉や行動を読み返し、後半の説明で理解できたことと、なお説明しきれないことを区別する。"
+          }
+        ]
+      }
     },
     {
       "slug": "the-life-of-the-mind",

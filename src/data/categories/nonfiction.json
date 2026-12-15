@@ -479,8 +479,8 @@
         "ノンフィクション",
         "科学"
       ],
-      "descriptionJa": "脳の障害によって「見えているのに分からない」患者たち——妻を帽子と間違えた男性、自分を忘れ続ける男。神経科医サックスは、医学の症例報告を文学の域に高めた。人間の意識と脳の不思議を、優しい眼差しで描く。",
-      "whyReadJa": "脳科学入門として最も読まれている古典。医学の枠を超えた、人間性の探求として読める。",
+      "descriptionJa": "神経科医オリヴァー・サックスが、知覚や記憶、身体感覚などに変化を経験する人々の臨床記録をまとめた1985年の著作。題名の症例だけでなく、機能の喪失、過剰、変容した体験、知的障害のある人々の世界という四部を通じ、障害と生活の関係を描く。",
+      "whyReadJa": "脳の機能だけでなく、患者が何を経験し、どう暮らすかという臨床記録の視点に関心がある人へ。現代の神経学の教科書や自己診断用の症状一覧を求める場合は別の資料が必要になる。",
       "tags": [
         "脳科学",
         "心理学",
@@ -488,10 +488,38 @@
         "人間"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/6986188-L.jpg",
-      "selectionReasonJa": "脳と人間性を優しく描く、医学ノンフィクションの古典。",
+      "selectionReasonJa": "個々の症例から診断基準や発生頻度は導けない。臨床記録の観察と著者の解釈を区別して読むための一冊。",
       "titleEn": "The Man Who Mistook His Wife for a Hat",
-      "descriptionEn": "Patients whose brain disorders leave them able to see but unable to understand — a man who mistakes his wife for a hat, a man who keeps forgetting himself. Neurologist Oliver Sacks elevated the medical case report to the level of literature, portraying the mysteries of human consciousness and the brain with a gentle eye.",
-      "whyReadEn": "The most widely read classic introduction to neuroscience. Read it as an exploration of humanity that goes far beyond medicine."
+      "descriptionEn": "Oliver Sacks's 1985 collection of clinical narratives describes changes in perception, memory, bodily experience and other aspects of patients' lives. Its four parts organize stories around losses, excesses, altered experiences and the lives of people with intellectual disabilities.",
+      "whyReadEn": "For readers interested in the relationship between neurological observations and everyday experience. This historical collection is not a current diagnostic manual or a prevalence survey.",
+      "sources": [
+        {
+          "label": "Oliver Sacks公式サイト：作品紹介",
+          "url": "https://www.oliversacks.com/oliver-sacks-books/the-man-who-mistook-his-wife-for-a-hat/"
+        },
+        {
+          "label": "BMJ：書評・四部構成",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2190246/"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "症状の珍しさより、観察された変化と患者本人の生活の記述を分けて読む。",
+        "spoilerScope": "四部構成と表題症例の入口。",
+        "sections": [
+          {
+            "heading": "四部を読み分ける",
+            "body": "Losses、Excesses、Transports、The World of the Simpleという原書の四部を手がかりにする。機能を失う場合だけでなく、過剰な反応や変容した経験も扱う構成に注目する。"
+          },
+          {
+            "heading": "表題症例を読むときの問い",
+            "body": "物の見え方と、それが何であるかを認識することを区別する。著者が何を観察したか、患者の行動や言葉をどう解釈したかを読み分ける。"
+          },
+          {
+            "heading": "臨床記録の限界",
+            "body": "個々の症例から診断基準や発生頻度は導けない。1985年の記述や用語には時代的背景がある。現代の医療判断には最新の専門資料と専門家への相談が必要で、身近な人を物語中の症例に当てはめない。"
+          }
+        ]
+      }
     },
     {
       "slug": "stumbling-on-happiness",

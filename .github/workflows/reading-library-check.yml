@@ -49,8 +49,12 @@ jobs:
       - run: npm run verify:seo
       - run: npm run verify:descriptions
       - run: npm run seo:library > reading-library-check/seo-report.txt
-      - run: npm install --no-save --package-lock=false playwright
-      - run: npx playwright install --with-deps chromium
+      # Install browser tooling outside the app dependency graph: npm ci already resolved it.
+      - name: Install isolated pinned Playwright
+        run: |
+          npm install --prefix "$RUNNER_TEMP/reading-library-browser" --no-save --package-lock=false playwright@1.58.2
+          ln -s "$RUNNER_TEMP/reading-library-browser/node_modules/playwright" node_modules/playwright
+          "$RUNNER_TEMP/reading-library-browser/node_modules/.bin/playwright" install --with-deps chromium
       - run: node scripts/verify-reading-library-browser.mjs
       - uses: actions/upload-artifact@v4
         if: always()

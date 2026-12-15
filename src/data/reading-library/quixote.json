@@ -785,7 +785,7 @@
       "url": "https://www.gla.ac.uk/myglasgow/library/files/special/exhibns/hispanica/literature.html",
       "type": "大学図書館の所蔵資料解説",
       "evidenceClass": "書誌・出版史",
-      "accessNote": "62–69行。1605年版、1612年英訳、1614年仏訳・別続篇、1615年後篇。",
+      "accessNote": "2026-12-15再取得、所蔵資料解説62–69行。初版・翻訳・別続篇の刊年を確認。",
       "checked": "2026-12-15"
     },
     {
@@ -795,7 +795,7 @@
       "url": "https://www.cambridge.org/core/books/abs/companion-to-don-quixote/introduction/457A12D0D4AC5286E82CDC5B2DC0C19A",
       "type": "研究書の公開概要",
       "evidenceClass": "研究者による解釈",
-      "accessNote": "449–455行の公開Summary。章全文は未確認。",
+      "accessNote": "2026-12-15再取得、公開Summary451–453行。喜劇という前提、悲哀・深さの両立、人物造形の重視。章全文未確認。",
       "checked": "2026-12-15"
     },
     {
@@ -805,7 +805,7 @@
       "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-cervantes/humor-and-violence-in-cervantes/ECA2075209F4E60C0F43DAE37F0CF430",
       "type": "研究書の公開概要",
       "evidenceClass": "研究者による解釈・批評史",
-      "accessNote": "12–15行。Bloomのロマン主義的読解の紹介と、笑いと暴力の関係という問題設定。Bloom原著・章全文は未確認。",
+      "accessNote": "2026-12-15再取得、公開Summary466–471行。Bloomのロマン主義的立場を紹介し、笑いと暴力の関係を研究課題に設定。Bloom原著・章全文未確認。",
       "checked": "2026-12-15"
     },
     {
@@ -815,17 +815,17 @@
       "url": "https://onlinelibrary.wiley.com/doi/10.1111/rest.70044",
       "type": "学術論文（公開本文）",
       "evidenceClass": "歴史的背景・研究者による解釈",
-      "accessNote": "2026-07-01公開。86–96行、359–391行を重点確認。追放の歴史、ゾライダ・リコーテ・アナの言語・信仰・帰属。論文全節の精読ではない。",
+      "accessNote": "2026-07-01公開。2026-12-15再取得、公開本文90–94・368–382・389–392行。追放、リコーテの信仰の曖昧さ、アナの自己説明、受容の条件の分析。論文全節の精読ではない。",
       "checked": "2026-12-15"
     },
     {
       "id": "crit-law",
       "title": "Contreras Aguirre & Miranda Montecinos (2018), Don Quijote y su visión de la justicia y el derecho",
-      "publisher": "CES Derecho 9(1), 3–12 / OpenAlex掲載抄録",
-      "url": "https://openalex.org/W2883604656",
-      "type": "学術論文の公開抄録（書誌DB）",
+      "publisher": "CES Derecho 9(1), 3–12 / Dialnet公開PDF",
+      "url": "https://dialnet.unirioja.es/descarga/articulo/6537331.pdf",
+      "type": "学術論文（公開本文）",
       "evidenceClass": "研究者による解釈",
-      "accessNote": "39–43行。DOI 10.21615/cesder.9.1.1。掲載誌のページ取得不能のため抄録のみ確認。",
+      "accessNote": "DOI 10.21615/cesder.9.1.1。2026-12-15に全10頁のPDFを取得。抄録p.3、第二スコラ学p.6、衡平p.8、慈悲p.8–10の該当本文を確認。p.8画像確認済み、p.9画像取得不可だが抽出本文確認。全節精読ではない。",
       "checked": "2026-12-15"
     },
     {
@@ -835,7 +835,7 @@
       "url": "https://www.cambridge.org/core/journals/pmla/article/abs/cervantes-and-courtly-love-the-grisostomomarcela-episode-of-don-quixote/A1EE19ED5E8F1F9015D315D1C5676CA2",
       "type": "学術論文の公開抄録・注",
       "evidenceClass": "研究者による解釈",
-      "accessNote": "442–444行、518–523行。宮廷風恋愛・牧歌文学の自由という文脈。全文未確認。",
+      "accessNote": "2026-12-15再取得、公開Abstract441–443行。宮廷風恋愛への風刺、ペトラルカ風の詩のパロディー、牧歌の自由という主題。論文全文未確認。",
       "checked": "2026-12-15"
     },
     {
@@ -845,7 +845,7 @@
       "url": "https://academic.oup.com/library/article-abstract/16/1/3/954979?login=false",
       "type": "学術論文の公開抄録",
       "evidenceClass": "出版史の研究",
-      "accessNote": "24–26行。マドリード印刷所の並行制作と1615年刊行物の関係。全文未確認。",
+      "accessNote": "2026-12-15にOxford Academicの検索取得公開Abstract（DOI 10.1093/library/16.1.3）を確認。1613–1616年のマドリード印刷所の並行制作と後篇の製作期間についての著者の説明。直接ページ取得不可、論文全文未確認。",
       "checked": "2026-12-15"
     }
   ],
@@ -2338,61 +2338,48 @@
     {
       "id": "publication-history",
       "heading": "実際の出版史が物語の内部へ入り込む",
-      "stance": "出版史と後篇3・59・62・72章",
-      "body": "前篇の刊行は1605年、アベジャネーダ名義の別続篇は1614年、セルバンテスの後篇は1615年である。グラスゴー大学所蔵資料の解説では、後篇刊行前に英訳・仏訳も登場していた。読者がすでに前篇を知るという仕掛けは、こうした現実の読書市場に重なる。O’Neill（2015）は、当時の印刷所が複数の仕事を並行処理していたことを指摘する。後篇刊行の時期を贋作への反発だけで説明するのは適切でない。出版史の事実と、後篇が出版を自己言及的に利用するという読解を区別する。",
+      "stance": "出版史・研究者の公開抄録／後篇の既存監査済み論点",
+      "body": "グラスゴー大学図書館の所蔵資料解説によれば、前篇は1605年、英訳は1612年、仏訳とアベジャネーダ名義の別続篇は1614年、セルバンテスの後篇は1615年に刊行された。O’Neill（2015）は公開抄録で、1613〜1616年のマドリード印刷所の作業日程を調べ、複数の出版物の並行制作が後篇の製作期間の長さを説明するという見解を示す。これは研究者の説明であり、別続篇だけが後篇の刊行時期を決定したとはいえない。本ガイドの読解では、こうした出版環境を既刊本や別続篇が作中に登場する構造と結びつける。論文全文は未確認。",
       "refs": [
         "history-print",
-        "history-press",
-        "p2-fake",
-        "p2-barcelona",
-        "p2-end"
+        "history-press"
       ]
     },
     {
       "id": "comedy-reception",
       "heading": "喜劇としての騎士と、理想を追う英雄としての騎士",
-      "stance": "批評史・全巻横断",
-      "body": "Anthony Closeは喜劇を作品の基本形式とする立場をとり、深さは二人の人物造形にもあると考える。Adrienne L. Martínが紹介するHarold Bloomは、主人公を英雄として評価するロマン主義的な読みに立つ。両者の対立は、風車の失敗や公爵家の悪戯を笑いとして捉えるか、敗北後の約束や友情の価値を重視するかという読みの違いに関係する。喜劇であることは悲哀を排除せず、英雄性を認めることも介入による被害を正当化しない。研究者の立場を紹介した上で、このガイドでは両方の場面を照合する。",
+      "stance": "批評史・公開概要に限定",
+      "body": "Anthony Closeは公開序論で喜劇を出発点とし、優れた喜劇が悲哀や深い思考を含むことを認める。作品の深さは主に二人の人物造形とそこに表れる人生観にあるという立場である。一方Adrienne L. Martínは公開概要で、Harold Bloomが騎士を愚者より英雄として読むロマン主義的立場を紹介し、笑いと暴力の関係を研究課題に置く。ここから本ガイドは、騎士の失敗を笑うことと敗北後の約束や友情を評価することを両立させて読む。後半はガイド独自の読解であり、両研究者による個々の場面の評価を代弁するものではない。章全文とBloomの原著は未確認。",
       "refs": [
         "crit-close",
-        "crit-martin",
-        "p1-early",
-        "p2-return-critique",
-        "p2-defeat",
-        "p2-end"
+        "crit-martin"
       ]
     },
     {
       "id": "pastoral-context",
       "heading": "マルセーラの自由を牧歌文学の伝統から読む",
-      "stance": "前篇12〜14章・文学史",
-      "body": "Iventosch（1974）はこの挿話を、宮廷風恋愛へのパロディーとルネサンス牧歌文学における自由の問題に位置づける。したがってマルセーラの発言は、現代の自己決定の理念から共感できるだけでなく、当時の文学が恋愛と苦悩をどのように語っていたかに対する応答として読める。現代の権利論を作者にそのまま帰属させず、既存の恋愛物語の形式と本人の反論のずれに注目する。",
+      "stance": "文学史・前篇12〜14章への接続",
+      "body": "Iventosch（1974）の公開抄録は、マルセーラとグリソストモの挿話を宮廷風恋愛の伝統への風刺として位置づけ、グリソストモの詩をペトラルカ風のパロディー、挿話全体をルネサンス牧歌文学の自由の主題に関係づける。本ガイドでは、本人不在で形成された評価にマルセーラが反論する場面を、現代の自己決定の問題だけでなく当時の恋愛文学への応答としても読む。抄録だけから論文の個別の論証や作者の意図の全体を確定しない。",
       "refs": [
-        "crit-marcela",
-        "p1-marcela",
-        "p1-rumor"
+        "crit-marcela"
       ]
     },
     {
       "id": "morisco-history",
       "heading": "モリスコ追放と、誰が帰属を証明しなければならないか",
-      "stance": "歴史的背景・前篇40〜41章／後篇54・63章",
-      "body": "モリスコとは、イベリア半島のムスリムを出自とするキリスト教改宗者とその子孫を指す歴史的な呼称である。1609〜1614年の追放は前篇と後篇の刊行の間に起きた。Blakemore（2026）は、服装・言語・血統によって差異が固定される仕組みを、セルバンテスらの作品から検討している。リコーテのスペイン語と旧友との親愛、アナの信仰についての自己説明を対照すると、個人が何を信じるかと社会が何者と認定するかの違いが見える。同論文の読みには、差別的な区別を揺るがす表現と、それを再生産する表現が併存するという留保がある。作中人物の発言から作者の追放政策への賛否を一義的に確定しない。",
+      "stance": "歴史的背景・後篇54・63章",
+      "body": "モリスコは改宗したイベリア半島の旧ムスリム人口の子孫を指す歴史的呼称であり、1609〜1614年に追放が行われた。Blakemore（2026）は、言語や習俗、系譜が帰属を判断する指標とされる表現を検討する。リコーテは自分の信仰を娘ほど確かなものとして語らず、アナは自身のカトリック信仰や言語・習俗を説明する。同論文は、二人への受容の違いを宗教的・文化的同質性の要求と関連づける一方、差異を固定化する表現と揺るがす表現が共存すると論じる。作者の追放政策への賛否を一義的に確定しない。",
       "refs": [
-        "crit-morisco",
-        "p2-ricote-return",
-        "p2-barcelona"
+        "crit-morisco"
       ]
     },
     {
       "id": "natural-law-context",
       "heading": "サンチョへの助言は近代的法思想なのか",
-      "stance": "後篇42・43・51章・法思想史",
-      "body": "Contreras AguirreとMiranda Montecinos（2018）は、統治への助言を近代的な権利思想ではなく、アリストテレス・トマス的自然法を継承した第二スコラ学の系譜に置く。これは同論文の主張であって、作者の直接の哲学的所属を証明するものではない。後篇42章の衡平や慈悲、51章での難問への対応を読み返すと、条文の機械的適用とは異なる判断が描かれる。現代の司法制度や立証原則と同じものとして扱わず、当時の徳と正義についての考え方を理解する入口にする。",
+      "stance": "法思想史・後篇42・51章",
+      "body": "Contreras AguirreとMiranda Montecinos（2018）は、統治への助言を古典的な正義・法の伝統に位置づける。第二スコラ学を経由したアリストテレス・トマス的自然法との関連を論じ、衡平については一般的な法文が例外的な事例で不正な結果を生む場合の修正と説明する。慈悲については正義と両立し得るものとして分析し、後篇51章の判断と結びつける。これは同論文の法思想史的解釈であり、現代の司法制度の説明や作者の哲学的所属の確定ではない。",
       "refs": [
-        "crit-law",
-        "p2-counsel",
-        "p2-final-government"
+        "crit-law"
       ]
     }
   ],
@@ -4505,9 +4492,9 @@
     }
   ],
   "gaps": [
-    "全126章・両篇序文の重点箇所を解説に接続済み。全章の精読、重要claim監査、作品全体の理解に必要な論点の独立検収は未完。部分確認を正式合格とは扱わない。",
-    "全109論点・8テーマを維持。本文中心104件の監査台帳を整備。残り研究資料5件、全章精読・実画面・SEO・牛島訳・独立査読は未完。",
-    "今回の原文再監査は後篇50〜74章の指定箇所。公開原語本文の抽出結果を使用。章全体の精読・独立査読ではない。"
+    "全126章・両篇序文の重点箇所を解説に接続済み。109論点の制作側監査台帳を整備したが、全章精読と独立検収は未完。",
+    "本文中心104件、研究関連5件の監査台帳を整備。研究4資料は公開抄録・概要に限定（O’Neill、Close、Martín、Iventosch）。法思想・モリスコ研究は本文指定箇所を確認。",
+    "牛島訳本文・各章全体の精読・独立査読、実画面の読者体験とSEO競合調査、90点基準の正式採点は未完。draft維持。"
   ],
   "timeline": [
     {
@@ -5797,62 +5784,49 @@
     },
     {
       "id": "publication-history",
-      "claim": "1605年の前篇と1615年の後篇の間に1614年の別続篇が刊行された。並行印刷に関する研究もある。",
+      "claim": "所蔵資料解説は前後篇・英仏訳・別続篇の刊年を示す。O’Neillの公開抄録は並行印刷と後篇の製作期間の関係を論じる。",
       "sectionId": "publication-history",
-      "locator": "グラスゴー大学所蔵資料解説62–69行、O’Neill論文公開抄録24–26行。作中の対抗は後篇59・62・72章の既存確認箇所。",
+      "locator": "グラスゴー大学所蔵資料解説62–69行、O’Neill公開Abstract（DOI 10.1093/library/16.1.3）。",
       "refs": [
         "history-print",
-        "history-press",
-        "p2-fake",
-        "p2-barcelona",
-        "p2-end"
+        "history-press"
       ]
     },
     {
       "id": "comedy-reception",
-      "claim": "Closeは喜劇を基礎としつつ深さを認める。Martínの公開概要はBloomの英雄的・ロマン主義的解釈を紹介している。",
+      "claim": "Closeは喜劇を前提に人物造形の深さを認める。MartínはBloomのロマン主義的立場を紹介し、笑いと暴力の関係を論点にする。",
       "sectionId": "comedy-reception",
-      "locator": "Close公開Summary450–453行、Martín公開Summary12–15行。Bloom原著は未確認。",
+      "locator": "Close公開Summary451–453行、Martín公開Summary466–471行。",
       "refs": [
         "crit-close",
-        "crit-martin",
-        "p1-early",
-        "p2-return-critique",
-        "p2-defeat",
-        "p2-end"
+        "crit-martin"
       ]
     },
     {
       "id": "pastoral-context",
-      "claim": "Iventoschの公開抄録はマルセーラ挿話を宮廷風恋愛の風刺と牧歌文学の自由の主題に関連づける。",
+      "claim": "Iventoschの公開抄録は宮廷風恋愛の風刺、ペトラルカ風の詩のパロディー、牧歌文学の自由の主題を論じる。",
       "sectionId": "pastoral-context",
-      "locator": "PMLA公開抄録442–444行、注15（518–523行）。",
+      "locator": "Iventosch公開Abstract441–443行。",
       "refs": [
-        "crit-marcela",
-        "p1-marcela",
-        "p1-rumor"
+        "crit-marcela"
       ]
     },
     {
       "id": "morisco-history",
-      "claim": "Blakemoreは追放の時期と、言語・文化・系譜による集団化を論じ、リコーテとアナを比較している。",
+      "claim": "Blakemoreは1609〜1614年の追放と帰属の指標を論じ、リコーテとアナの信仰についての表現や受容の条件を比較する。",
       "sectionId": "morisco-history",
-      "locator": "公開論文86–96、366–391行。",
+      "locator": "Blakemore公開本文90–94・368–382・389–392行。",
       "refs": [
-        "crit-morisco",
-        "p2-ricote-return",
-        "p2-barcelona"
+        "crit-morisco"
       ]
     },
     {
       "id": "natural-law-context",
-      "claim": "2018年論文の抄録は、助言に古典的な正義・法の構想が見られるという立場を示す。",
+      "claim": "同論文は古典的法思想の系譜から衡平・慈悲を分析し、慈悲について後篇51章でのサンチョの判断と関連づける。",
       "sectionId": "natural-law-context",
-      "locator": "OpenAlex掲載抄録39–43行、後篇42・51章の既存確認箇所。論文全文未確認。",
+      "locator": "Contreras Aguirre・Miranda Montecinos（2018）PDF pp.3,6,8–10（抽出39–42、154–167、248–339行）。",
       "refs": [
-        "crit-law",
-        "p2-counsel",
-        "p2-final-government"
+        "crit-law"
       ]
     }
   ],
@@ -7160,7 +7134,7 @@
     }
   ],
   "claimAudit": {
-    "method": "制作側の指定原文照合。独立査読・章全体精読ではない。現行の主張・本文・見出し・根拠位置・出典ID/URL/題名を監査時点のスナップショットと照合する。旧8件のメタデータは現行値の基準化であり今回の再確認ではない。priorReportedは旧報告のみで有効監査に数えない。",
+    "method": "制作側の指定原文照合。独立査読・章全体精読ではない。現行の主張・本文・見出し・根拠位置・出典ID/URL/題名を監査時点のスナップショットと照合する。旧8件のメタデータは現行値の基準化であり今回の再確認ではない。priorReportedは旧報告のみで有効監査に数えない。 研究関連5件は研究資料の確認範囲に限定した別種の監査とし、evidenceScopesで所蔵解説・公開抄録・論文本文指定箇所を区別する。",
     "priorReported": [],
     "records": [
       {
@@ -10830,6 +10804,230 @@
           ]
         },
         "snapshotBasis": "primary_check"
+      },
+      {
+        "claimId": "publication-history",
+        "reviewedAt": "2026-12-15",
+        "status": "revised_after_research_check",
+        "refs": [
+          "history-print",
+          "history-press"
+        ],
+        "locator": "グラスゴー大学所蔵資料解説62–69行、O’Neill公開Abstract（DOI 10.1093/library/16.1.3）。",
+        "finding": "大学所蔵資料の刊年を確認し、印刷期間の説明を研究者の主張に限定。",
+        "reviewedClaim": "所蔵資料解説は前後篇・英仏訳・別続篇の刊年を示す。O’Neillの公開抄録は並行印刷と後篇の製作期間の関係を論じる。",
+        "reviewedBody": "グラスゴー大学図書館の所蔵資料解説によれば、前篇は1605年、英訳は1612年、仏訳とアベジャネーダ名義の別続篇は1614年、セルバンテスの後篇は1615年に刊行された。O’Neill（2015）は公開抄録で、1613〜1616年のマドリード印刷所の作業日程を調べ、複数の出版物の並行制作が後篇の製作期間の長さを説明するという見解を示す。これは研究者の説明であり、別続篇だけが後篇の刊行時期を決定したとはいえない。本ガイドの読解では、こうした出版環境を既刊本や別続篇が作中に登場する構造と結びつける。論文全文は未確認。",
+        "snapshot": {
+          "claim": "所蔵資料解説は前後篇・英仏訳・別続篇の刊年を示す。O’Neillの公開抄録は並行印刷と後篇の製作期間の関係を論じる。",
+          "locator": "グラスゴー大学所蔵資料解説62–69行、O’Neill公開Abstract（DOI 10.1093/library/16.1.3）。",
+          "claimRefs": [
+            "history-print",
+            "history-press"
+          ],
+          "sectionId": "publication-history",
+          "heading": "実際の出版史が物語の内部へ入り込む",
+          "stance": "出版史・研究者の公開抄録／後篇の既存監査済み論点",
+          "body": "グラスゴー大学図書館の所蔵資料解説によれば、前篇は1605年、英訳は1612年、仏訳とアベジャネーダ名義の別続篇は1614年、セルバンテスの後篇は1615年に刊行された。O’Neill（2015）は公開抄録で、1613〜1616年のマドリード印刷所の作業日程を調べ、複数の出版物の並行制作が後篇の製作期間の長さを説明するという見解を示す。これは研究者の説明であり、別続篇だけが後篇の刊行時期を決定したとはいえない。本ガイドの読解では、こうした出版環境を既刊本や別続篇が作中に登場する構造と結びつける。論文全文は未確認。",
+          "sectionRefs": [
+            "history-print",
+            "history-press"
+          ],
+          "sources": [
+            {
+              "id": "history-press",
+              "url": "https://academic.oup.com/library/article-abstract/16/1/3/954979?login=false",
+              "title": "John O’Neill (2015), The Printing of the Second Part of Don Quijote and Ocho comedias"
+            },
+            {
+              "id": "history-print",
+              "url": "https://www.gla.ac.uk/myglasgow/library/files/special/exhibns/hispanica/literature.html",
+              "title": "グラスゴー大学図書館：初期刊本と続篇"
+            }
+          ]
+        },
+        "snapshotBasis": "research_scope_check",
+        "evidenceScopes": [
+          {
+            "id": "history-print",
+            "scope": "institutional_catalogue"
+          },
+          {
+            "id": "history-press",
+            "scope": "abstract_only"
+          }
+        ]
+      },
+      {
+        "claimId": "comedy-reception",
+        "reviewedAt": "2026-12-15",
+        "status": "revised_after_research_check",
+        "refs": [
+          "crit-close",
+          "crit-martin"
+        ],
+        "locator": "Close公開Summary451–453行、Martín公開Summary466–471行。",
+        "finding": "Closeの見解を喜劇と深さの両立に限定し、Bloomを二次的紹介として区別。",
+        "reviewedClaim": "Closeは喜劇を前提に人物造形の深さを認める。MartínはBloomのロマン主義的立場を紹介し、笑いと暴力の関係を論点にする。",
+        "reviewedBody": "Anthony Closeは公開序論で喜劇を出発点とし、優れた喜劇が悲哀や深い思考を含むことを認める。作品の深さは主に二人の人物造形とそこに表れる人生観にあるという立場である。一方Adrienne L. Martínは公開概要で、Harold Bloomが騎士を愚者より英雄として読むロマン主義的立場を紹介し、笑いと暴力の関係を研究課題に置く。ここから本ガイドは、騎士の失敗を笑うことと敗北後の約束や友情を評価することを両立させて読む。後半はガイド独自の読解であり、両研究者による個々の場面の評価を代弁するものではない。章全文とBloomの原著は未確認。",
+        "snapshot": {
+          "claim": "Closeは喜劇を前提に人物造形の深さを認める。MartínはBloomのロマン主義的立場を紹介し、笑いと暴力の関係を論点にする。",
+          "locator": "Close公開Summary451–453行、Martín公開Summary466–471行。",
+          "claimRefs": [
+            "crit-close",
+            "crit-martin"
+          ],
+          "sectionId": "comedy-reception",
+          "heading": "喜劇としての騎士と、理想を追う英雄としての騎士",
+          "stance": "批評史・公開概要に限定",
+          "body": "Anthony Closeは公開序論で喜劇を出発点とし、優れた喜劇が悲哀や深い思考を含むことを認める。作品の深さは主に二人の人物造形とそこに表れる人生観にあるという立場である。一方Adrienne L. Martínは公開概要で、Harold Bloomが騎士を愚者より英雄として読むロマン主義的立場を紹介し、笑いと暴力の関係を研究課題に置く。ここから本ガイドは、騎士の失敗を笑うことと敗北後の約束や友情を評価することを両立させて読む。後半はガイド独自の読解であり、両研究者による個々の場面の評価を代弁するものではない。章全文とBloomの原著は未確認。",
+          "sectionRefs": [
+            "crit-close",
+            "crit-martin"
+          ],
+          "sources": [
+            {
+              "id": "crit-close",
+              "url": "https://www.cambridge.org/core/books/abs/companion-to-don-quixote/introduction/457A12D0D4AC5286E82CDC5B2DC0C19A",
+              "title": "Anthony Close, A Companion to Don Quixote, Introduction"
+            },
+            {
+              "id": "crit-martin",
+              "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-cervantes/humor-and-violence-in-cervantes/ECA2075209F4E60C0F43DAE37F0CF430",
+              "title": "Adrienne L. Martín, Humor and violence in Cervantes"
+            }
+          ]
+        },
+        "snapshotBasis": "research_scope_check",
+        "evidenceScopes": [
+          {
+            "id": "crit-close",
+            "scope": "abstract_only"
+          },
+          {
+            "id": "crit-martin",
+            "scope": "abstract_only"
+          }
+        ]
+      },
+      {
+        "claimId": "pastoral-context",
+        "reviewedAt": "2026-12-15",
+        "status": "revised_after_research_check",
+        "refs": [
+          "crit-marcela"
+        ],
+        "locator": "Iventosch公開Abstract441–443行。",
+        "finding": "牧歌文学の自由とペトラルカ風の詩のパロディーの関係を抄録の範囲で明示。",
+        "reviewedClaim": "Iventoschの公開抄録は宮廷風恋愛の風刺、ペトラルカ風の詩のパロディー、牧歌文学の自由の主題を論じる。",
+        "reviewedBody": "Iventosch（1974）の公開抄録は、マルセーラとグリソストモの挿話を宮廷風恋愛の伝統への風刺として位置づけ、グリソストモの詩をペトラルカ風のパロディー、挿話全体をルネサンス牧歌文学の自由の主題に関係づける。本ガイドでは、本人不在で形成された評価にマルセーラが反論する場面を、現代の自己決定の問題だけでなく当時の恋愛文学への応答としても読む。抄録だけから論文の個別の論証や作者の意図の全体を確定しない。",
+        "snapshot": {
+          "claim": "Iventoschの公開抄録は宮廷風恋愛の風刺、ペトラルカ風の詩のパロディー、牧歌文学の自由の主題を論じる。",
+          "locator": "Iventosch公開Abstract441–443行。",
+          "claimRefs": [
+            "crit-marcela"
+          ],
+          "sectionId": "pastoral-context",
+          "heading": "マルセーラの自由を牧歌文学の伝統から読む",
+          "stance": "文学史・前篇12〜14章への接続",
+          "body": "Iventosch（1974）の公開抄録は、マルセーラとグリソストモの挿話を宮廷風恋愛の伝統への風刺として位置づけ、グリソストモの詩をペトラルカ風のパロディー、挿話全体をルネサンス牧歌文学の自由の主題に関係づける。本ガイドでは、本人不在で形成された評価にマルセーラが反論する場面を、現代の自己決定の問題だけでなく当時の恋愛文学への応答としても読む。抄録だけから論文の個別の論証や作者の意図の全体を確定しない。",
+          "sectionRefs": [
+            "crit-marcela"
+          ],
+          "sources": [
+            {
+              "id": "crit-marcela",
+              "url": "https://www.cambridge.org/core/journals/pmla/article/abs/cervantes-and-courtly-love-the-grisostomomarcela-episode-of-don-quixote/A1EE19ED5E8F1F9015D315D1C5676CA2",
+              "title": "Herman Iventosch (1974), Cervantes and Courtly Love: The Grisóstomo-Marcela Episode of Don Quixote"
+            }
+          ]
+        },
+        "snapshotBasis": "research_scope_check",
+        "evidenceScopes": [
+          {
+            "id": "crit-marcela",
+            "scope": "abstract_only"
+          }
+        ]
+      },
+      {
+        "claimId": "morisco-history",
+        "reviewedAt": "2026-12-15",
+        "status": "revised_after_research_check",
+        "refs": [
+          "crit-morisco"
+        ],
+        "locator": "Blakemore公開本文90–94・368–382・389–392行。",
+        "finding": "前篇の未検証範囲を見出しから除外し、リコーテとアナの信仰への評価の違いを研究本文で確認。",
+        "reviewedClaim": "Blakemoreは1609〜1614年の追放と帰属の指標を論じ、リコーテとアナの信仰についての表現や受容の条件を比較する。",
+        "reviewedBody": "モリスコは改宗したイベリア半島の旧ムスリム人口の子孫を指す歴史的呼称であり、1609〜1614年に追放が行われた。Blakemore（2026）は、言語や習俗、系譜が帰属を判断する指標とされる表現を検討する。リコーテは自分の信仰を娘ほど確かなものとして語らず、アナは自身のカトリック信仰や言語・習俗を説明する。同論文は、二人への受容の違いを宗教的・文化的同質性の要求と関連づける一方、差異を固定化する表現と揺るがす表現が共存すると論じる。作者の追放政策への賛否を一義的に確定しない。",
+        "snapshot": {
+          "claim": "Blakemoreは1609〜1614年の追放と帰属の指標を論じ、リコーテとアナの信仰についての表現や受容の条件を比較する。",
+          "locator": "Blakemore公開本文90–94・368–382・389–392行。",
+          "claimRefs": [
+            "crit-morisco"
+          ],
+          "sectionId": "morisco-history",
+          "heading": "モリスコ追放と、誰が帰属を証明しなければならないか",
+          "stance": "歴史的背景・後篇54・63章",
+          "body": "モリスコは改宗したイベリア半島の旧ムスリム人口の子孫を指す歴史的呼称であり、1609〜1614年に追放が行われた。Blakemore（2026）は、言語や習俗、系譜が帰属を判断する指標とされる表現を検討する。リコーテは自分の信仰を娘ほど確かなものとして語らず、アナは自身のカトリック信仰や言語・習俗を説明する。同論文は、二人への受容の違いを宗教的・文化的同質性の要求と関連づける一方、差異を固定化する表現と揺るがす表現が共存すると論じる。作者の追放政策への賛否を一義的に確定しない。",
+          "sectionRefs": [
+            "crit-morisco"
+          ],
+          "sources": [
+            {
+              "id": "crit-morisco",
+              "url": "https://onlinelibrary.wiley.com/doi/10.1111/rest.70044",
+              "title": "Elizabeth Liliann Blakemore (2026), Articulating morisco Difference in Lope de Vega and Cervantes"
+            }
+          ]
+        },
+        "snapshotBasis": "research_scope_check",
+        "evidenceScopes": [
+          {
+            "id": "crit-morisco",
+            "scope": "article_passage"
+          }
+        ]
+      },
+      {
+        "claimId": "natural-law-context",
+        "reviewedAt": "2026-12-15",
+        "status": "revised_after_research_check",
+        "refs": [
+          "crit-law"
+        ],
+        "locator": "Contreras Aguirre・Miranda Montecinos（2018）PDF pp.3,6,8–10（抽出39–42、154–167、248–339行）。",
+        "finding": "抄録から本文の指定箇所へ証拠を更新。古典的衡平と慈悲の論証を確認。",
+        "reviewedClaim": "同論文は古典的法思想の系譜から衡平・慈悲を分析し、慈悲について後篇51章でのサンチョの判断と関連づける。",
+        "reviewedBody": "Contreras AguirreとMiranda Montecinos（2018）は、統治への助言を古典的な正義・法の伝統に位置づける。第二スコラ学を経由したアリストテレス・トマス的自然法との関連を論じ、衡平については一般的な法文が例外的な事例で不正な結果を生む場合の修正と説明する。慈悲については正義と両立し得るものとして分析し、後篇51章の判断と結びつける。これは同論文の法思想史的解釈であり、現代の司法制度の説明や作者の哲学的所属の確定ではない。",
+        "snapshot": {
+          "claim": "同論文は古典的法思想の系譜から衡平・慈悲を分析し、慈悲について後篇51章でのサンチョの判断と関連づける。",
+          "locator": "Contreras Aguirre・Miranda Montecinos（2018）PDF pp.3,6,8–10（抽出39–42、154–167、248–339行）。",
+          "claimRefs": [
+            "crit-law"
+          ],
+          "sectionId": "natural-law-context",
+          "heading": "サンチョへの助言は近代的法思想なのか",
+          "stance": "法思想史・後篇42・51章",
+          "body": "Contreras AguirreとMiranda Montecinos（2018）は、統治への助言を古典的な正義・法の伝統に位置づける。第二スコラ学を経由したアリストテレス・トマス的自然法との関連を論じ、衡平については一般的な法文が例外的な事例で不正な結果を生む場合の修正と説明する。慈悲については正義と両立し得るものとして分析し、後篇51章の判断と結びつける。これは同論文の法思想史的解釈であり、現代の司法制度の説明や作者の哲学的所属の確定ではない。",
+          "sectionRefs": [
+            "crit-law"
+          ],
+          "sources": [
+            {
+              "id": "crit-law",
+              "url": "https://dialnet.unirioja.es/descarga/articulo/6537331.pdf",
+              "title": "Contreras Aguirre & Miranda Montecinos (2018), Don Quijote y su visión de la justicia y el derecho"
+            }
+          ]
+        },
+        "snapshotBasis": "research_scope_check",
+        "evidenceScopes": [
+          {
+            "id": "crit-law",
+            "scope": "article_passage"
+          }
+        ]
       }
     ]
   }

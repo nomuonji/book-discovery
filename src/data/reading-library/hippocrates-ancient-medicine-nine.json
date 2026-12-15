@@ -1,0 +1,1272 @@
+{
+  "slug": "hippocrates-ancient-medicine-nine",
+  "title": "古い医術について 他八篇",
+  "author": "ヒポクラテス",
+  "isbn": "9784003390115",
+  "edition": "岩波文庫（小川政恭訳・1963年）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "小川政恭訳・岩波文庫（青901-1）の九篇を対象に、出版社・NDL目次と公開の古典本文・旧訳を照合。複数の書き手を含むヒポクラテス集典の一選集で、全集でも本人一人の統一理論でもない。小川訳の版面・訳注は未照合。古代医学の思想史として読み、現代の診断・服薬・治療や処置の手順には使わない。",
+  "question": "医者なしで治る人がいるなら、医術はただの偶然か。古代の医家たちは、何を根拠に反論したのか。",
+  "thesis": "この九篇にあるのは、完成した医学というより、医術を他人に説明できる技にしようとする試みだ。土地の違い、患者の時間、見えるもの、理屈、費用、守秘をそれぞれの書き手が問題にする。同じ巻で、単純な仮説を疑う声と四体液で組み立てる声がぶつかっている。そこを消さずに読むと、観察が多いことと、説明が正しいことの距離が見える。",
+  "thesisRefs": [
+    "ancient",
+    "art",
+    "nature",
+    "epidemics-i",
+    "precepts",
+    "oath"
+  ],
+  "sources": [
+    {
+      "id": "publisher",
+      "title": "古い医術について 他八編（青901-1）",
+      "publisher": "岩波書店",
+      "url": "https://www.iwanami.co.jp/book/b246985.html",
+      "type": "対象版の刊行情報",
+      "evidenceClass": "出版社書誌",
+      "accessNote": "小川政恭訳、岩波文庫、1963年7月、ISBN 9784003390115。ここから現物の訳文を読んだわけではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "ndl",
+      "title": "古い医術について : 他8篇",
+      "publisher": "国立国会図書館サーチ",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000039-I1379963",
+      "type": "書誌・目次",
+      "evidenceClass": "書誌",
+      "accessNote": "NDL PID 1379963。目次と書誌を確認。デジタル本文は一般インターネット公開ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "iwanami-guide",
+      "title": "環境のなかで人間と病をみる",
+      "publisher": "岩波書店（山本貴光）",
+      "url": "https://note.com/iwanaminote/n/n3691f07fc30d",
+      "type": "小川訳の全九篇目次と読書案内",
+      "evidenceClass": "出版社記事",
+      "accessNote": "九篇の題名・順序、巻末付録、『古い医術』と『流行病 一』の小川訳の短い掲載抜粋を参照。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "new-edition",
+      "title": "ヒポクラテス医学論集（青901-2）",
+      "publisher": "国立情報学研究所・CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BC18909194",
+      "type": "別の選集の目次",
+      "evidenceClass": "書誌",
+      "accessNote": "國方栄二編訳、ISBN 9784003390122。共通七篇に加え法・箴言・夢について、附録の伝記類。流行病一・三はこの新版の目次にない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "airs",
+      "title": "On Airs, Waters, and Places",
+      "publisher": "MIT Internet Classics Archive（Francis Adams英訳）",
+      "url": "https://classics.mit.edu/Hippocrates/airwatpl.1.1.html",
+      "type": "空気、水、場所についての公開本文",
+      "evidenceClass": "一次資料・旧英訳",
+      "accessNote": "第1章（季節・風・水・地形・暮らしを訪問先で見る）を確認。地域性の議論は第16章の立法・統治への言及も参照。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "airs-law",
+      "title": "On Airs, Waters, and Places, §16",
+      "publisher": "MIT Internet Classics Archive（Francis Adams英訳）",
+      "url": "https://classics.mit.edu/Hippocrates/airwatpl.16.16.html",
+      "type": "空気、水、場所についての箇所別参照",
+      "evidenceClass": "一次資料・同一旧英訳",
+      "accessNote": "第16章の気候と統治の両方への言及。民族性の一般化を現代の事実とは扱わない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "sacred",
+      "title": "On the Sacred Disease",
+      "publisher": "MIT Internet Classics Archive（Francis Adams英訳）",
+      "url": "https://classics.mit.edu/Hippocrates/sacred.html",
+      "type": "神聖病についての公開本文",
+      "evidenceClass": "一次資料・旧英訳",
+      "accessNote": "冒頭の呼称と自然の原因、異様さを基準にする説明への反例、終結部の神的／人間的の双方への言及。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "ancient",
+      "title": "De prisca medicina / Ancient Medicine",
+      "publisher": "Perseus Digital Library（W. H. S. Jones英訳）",
+      "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0627.tlg001.perseus-eng4%3A1/",
+      "type": "古い医術についての公開本文",
+      "evidenceClass": "一次資料・旧英訳",
+      "accessNote": "第1節、病・死を一つ二つの原理に絞る仮定への批判。古い技術の経験と精度の限界はAdams版も参照。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "ancient-practice",
+      "title": "On Ancient Medicine",
+      "publisher": "Project Gutenberg（Francis Adams英訳）",
+      "url": "https://www.gutenberg.org/files/72583/72583-h/72583-h.htm#Page_137",
+      "type": "古い医術についての箇所別参照",
+      "evidenceClass": "一次資料・別旧英訳",
+      "accessNote": "第9、12–15、20節。身体の感覚と精度の限界、温冷を抽出した単一の説明への疑義。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "art",
+      "title": "De l’art / De arte",
+      "publisher": "Wikisource（Émile Littré仏訳・第6巻）",
+      "url": "https://fr.wikisource.org/wiki/Hippocrate_-_%C5%92uvres_compl%C3%A8tes,_traduction_Littr%C3%A9,_1839/Tome_VI/De_l%E2%80%99art",
+      "type": "技術についての公開本文",
+      "evidenceClass": "一次資料・旧仏訳",
+      "accessNote": "第3、4–7、11節。医術の定義、自然回復と偶然の反論、見えにくいものの推理。見出しの要約と本文を区別。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nature",
+      "title": "De la nature de l’homme",
+      "publisher": "Wikisource（Émile Littré仏訳・第6巻）",
+      "url": "https://fr.wikisource.org/wiki/Hippocrate_-_%C5%92uvres_compl%C3%A8tes,_traduction_Littr%C3%A9,_1839/Tome_VI/De_la_nature_de_l%E2%80%99homme",
+      "type": "人間の自然性についての公開本文",
+      "evidenceClass": "一次資料・旧仏訳",
+      "accessNote": "第2、4–5、9節。単一物質への反論、四体液の区別、広く同時に発する病と個別の生活の区別。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "epidemics-i",
+      "title": "Epidemics, Book I",
+      "publisher": "Project Gutenberg（Francis Adams英訳、Vol. 1）",
+      "url": "https://www.gutenberg.org/files/72583/72583-h/72583-h.htm#Page_309",
+      "type": "流行病 一の公開本文",
+      "evidenceClass": "一次資料・旧英訳",
+      "accessNote": "第1巻13節「14症例」第I例、印刷頁309。第1巻のタソス島の季節・町と個々の日付の記述を区別。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "epidemics-iii",
+      "title": "Epidemics, Book III",
+      "publisher": "Project Gutenberg（Francis Adams英訳、Vol. 1）",
+      "url": "https://www.gutenberg.org/files/72583/72583-h/72583-h.htm#Page_340",
+      "type": "流行病 三の公開本文",
+      "evidenceClass": "一次資料・同一英訳書の別巻",
+      "accessNote": "第3巻16–17節、17節16症例の第I例。印刷頁339–340。原集典の第3巻であり、第1巻の次に載ることを第2巻と取り違えない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "precepts",
+      "title": "Precepts / Παραγγελίαι",
+      "publisher": "Perseus Digital Library（W. H. S. Jones、1923年）",
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0627/tlg051/tlg0627.tlg051.perseus-eng2.xml",
+      "type": "医師の心得の公開本文",
+      "evidenceClass": "一次資料・旧英訳TEI",
+      "accessNote": "section 1–2、4、6–8。観察、報酬、貧しい旅人への援助、同業者の助力。翻訳者注はnote要素で区別。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "oath",
+      "title": "The Oath",
+      "publisher": "MIT Internet Classics Archive（Francis Adams英訳）",
+      "url": "https://classics.mit.edu/Hippocrates/hippooath.html",
+      "type": "誓いの公開本文",
+      "evidenceClass": "一次資料・旧英訳",
+      "accessNote": "神々への宣誓、教授する相手の制約、患者への責務、秘密を漏らさない規定。現代の宣言・法律を述べる文書ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "multi-author",
+      "title": "Medical writers from the Hippocratic corpus",
+      "publisher": "Cambridge University Press（Michael Gagarin・Paul Woodruff編）",
+      "url": "https://www.cambridge.org/core/books/abs/early-greek-political-thought-from-homer-to-the-sophists/medical-writers-from-the-hippocratic-corpus/77A6ECCC2AD9FA8F8C7DEF5EDA70B458",
+      "type": "古典資料集の公開概要",
+      "evidenceClass": "研究上の補助資料",
+      "accessNote": "著者が複数、各篇の成立年や著者の同定が難しいとの編集上の説明。公開概要のみ参照。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "environment",
+      "name": "場所と季節",
+      "label": "人を取り巻く条件",
+      "explanation": "住民の個々の体調だけでなく、水、風、土地、季節・習慣を見ようとする。違いに気づく入り口であって、そのまま因果の答えではない。",
+      "example": "初めて来た町では、患者だけを見てすぐに結論せず、どの方角から風が入るかを見る。",
+      "refs": [
+        "airs",
+        "airs-law"
+      ],
+      "sectionIds": [
+        "strange-town",
+        "first-record"
+      ]
+    },
+    {
+      "id": "cause-and-name",
+      "name": "呼び名と原因",
+      "label": "驚くことと説明することを分ける",
+      "explanation": "病の目立ち方を説明に取り違えず、似た現象との比較で、原因に関する言葉の意味を問い直す。",
+      "example": "珍しさだけが神聖さの根拠なら、別の驚く病にも同じ名をつけなければならない。",
+      "refs": [
+        "sacred"
+      ],
+      "sectionIds": [
+        "strange-name"
+      ]
+    },
+    {
+      "id": "licensed-inference",
+      "name": "観察からの推論",
+      "label": "測りきれなくても説明をやめない",
+      "explanation": "決めた理屈ですべてを説明するのでなく、手元の経験・比較から精度を上げる。観察から引き出せる範囲は別に問う。",
+      "example": "身体の感覚を手がかりにしても、一回の反応で全員の説明にはならない。",
+      "refs": [
+        "ancient",
+        "ancient-practice"
+      ],
+      "sectionIds": [
+        "body-measure",
+        "four-humors"
+      ]
+    },
+    {
+      "id": "chance",
+      "name": "技と偶然",
+      "label": "専門家の在不在と技の有無は違う",
+      "explanation": "医者なしの回復を、専門家がいないから手がかりもない、と即断しない発想。何が回復させたかはさらに別の問い。",
+      "example": "回復を見て、医者を呼ばなかったことや直前の行為をそのまま原因とは言わない。",
+      "refs": [
+        "art"
+      ],
+      "sectionIds": [
+        "medicine-or-luck"
+      ]
+    },
+    {
+      "id": "four-model",
+      "name": "四体液という模型",
+      "label": "見分けられることと理論の正しさ",
+      "explanation": "血など四つの体液とその関係で説明する古代のモデル。成分を異なるものとして見分ける観察と、その四種類が病を支配する推論を区別する。",
+      "example": "異なる色を見分けることができても、その色だけで病気の構造全体までは決まらない。",
+      "refs": [
+        "nature",
+        "ancient"
+      ],
+      "sectionIds": [
+        "four-humors",
+        "body-measure"
+      ]
+    },
+    {
+      "id": "record-time",
+      "name": "症例の時間",
+      "label": "同じ症状でも、いつ何のあとに出たか",
+      "explanation": "症状を種類だけで並べず、日にちと前後の変化も観察して書く。結末は始めの印象と同じとは限らない。",
+      "example": "タソスの患者の一時的な軽快は回復の結末ではなく、その後の悪化と同じ記録にある。",
+      "refs": [
+        "epidemics-i",
+        "epidemics-iii"
+      ],
+      "sectionIds": [
+        "first-record",
+        "third-record"
+      ]
+    },
+    {
+      "id": "explain-record",
+      "name": "観察と事後の見立て",
+      "label": "まず何が起きたか、次になぜと考えたか",
+      "explanation": "記録者が時間順の観察に付ける説明は、記録そのものから区別して評価できる。",
+      "example": "二十日目の解熱と二十四日目の再発は記録。百二十日目に死んだ原因についての説明は、それらからの推定。",
+      "refs": [
+        "epidemics-iii",
+        "art"
+      ],
+      "sectionIds": [
+        "third-record",
+        "medicine-or-luck"
+      ]
+    },
+    {
+      "id": "patient-trust",
+      "name": "患者から預かる信頼",
+      "label": "診療の中だけでなく費用や秘密にも現れる",
+      "explanation": "知識を持つ人が、病気や費用について不安にある相手にどう向き合うかという問題。",
+      "example": "費用の話を先に出して見捨てると思わせることや、他人の家で知った秘密を漏らすことが問われる。",
+      "refs": [
+        "precepts",
+        "oath"
+      ],
+      "sectionIds": [
+        "fees-and-help",
+        "oath-barriers"
+      ]
+    },
+    {
+      "id": "teaching",
+      "name": "技を誰に伝えるか",
+      "label": "師弟の結びつきと入門条件",
+      "explanation": "『誓い』では誰にでも自由に技を教えるのではない。患者を世話する責務と技を伝える相手の限定が並ぶ。",
+      "example": "師やその子、約束を交わした弟子とその他を区別する。",
+      "refs": [
+        "oath"
+      ],
+      "sectionIds": [
+        "oath-barriers",
+        "companion-edition"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "licensed-inference",
+      "to": "environment",
+      "label": "人だけでなく暮らしと土地に観察を広げる",
+      "refs": [
+        "ancient",
+        "airs"
+      ]
+    },
+    {
+      "from": "licensed-inference",
+      "to": "cause-and-name",
+      "label": "珍しいという印象を因果と混同しない",
+      "refs": [
+        "ancient",
+        "sacred"
+      ]
+    },
+    {
+      "from": "licensed-inference",
+      "to": "four-model",
+      "label": "観察と、観察をまとめる模型の距離を問う",
+      "refs": [
+        "ancient",
+        "nature"
+      ]
+    },
+    {
+      "from": "record-time",
+      "to": "environment",
+      "label": "個人の経過と、地域の季節を併記する",
+      "refs": [
+        "epidemics-i",
+        "airs"
+      ]
+    },
+    {
+      "from": "record-time",
+      "to": "explain-record",
+      "label": "日付で並べてから原因説明を別に置く",
+      "refs": [
+        "epidemics-iii"
+      ]
+    },
+    {
+      "from": "record-time",
+      "to": "chance",
+      "label": "良くなった一時点だけで技の成功にしない",
+      "refs": [
+        "epidemics-iii",
+        "art"
+      ]
+    },
+    {
+      "from": "patient-trust",
+      "to": "teaching",
+      "label": "誓いは患者だけでなく師弟にも約束する",
+      "refs": [
+        "oath"
+      ]
+    },
+    {
+      "from": "patient-trust",
+      "to": "chance",
+      "label": "見立てが難しければ権威より同業者の助力",
+      "refs": [
+        "precepts",
+        "art"
+      ]
+    },
+    {
+      "from": "patient-trust",
+      "to": "record-time",
+      "label": "一時的な軽快を看板にする者を疑う",
+      "refs": [
+        "precepts",
+        "epidemics-iii"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "strange-town",
+      "heading": "知らない町で医者が最初に見るもの",
+      "stance": "古典本文の読解",
+      "body": "この篇の書き出しでは、診る相手に会う前に町の向きや風を見て、季節、水、土地、住民の暮らしを調べる。今ここで出会った症状を、人間一般の同じ型にすぐはめ込まないためだ。ところが後半では、気候や統治を使って地域の人々の性質にまで一般化する。土地を確かめようとする慎重な姿勢が、集団全体を説明できることの保証にはならない。前半の何を問うかと、後半のどこまで答えが出たかを分けて読める。",
+      "refs": [
+        "airs",
+        "airs-law",
+        "multi-author"
+      ]
+    },
+    {
+      "id": "strange-name",
+      "heading": "「神聖病」：珍しさは原因を説明していない",
+      "stance": "古典本文の読解",
+      "body": "異様に見えるから特別に神が関わる、という説明に対し、書き手は他にも驚くような病があるのになぜ同じ呼び方をしないのかと問う。見た人の驚きは現実でも、それをそのまま病因の根拠にはできない。そこで他の病と同じように成り立ちを説明しようとする。ただし、この書き手は「何も神的でない」と宣言するわけではない。病を特別な一件として祭り上げることと、世界に神性を認めることを区別している。代わりに立てた古代の身体説を、今の病名や病因に置き換えるのも避けたい。",
+      "refs": [
+        "sacred",
+        "oath"
+      ]
+    },
+    {
+      "id": "body-measure",
+      "heading": "「古い医術」は仮説そのものを禁じたのか",
+      "stance": "古典本文の読解",
+      "body": "温かいか冷たいか、乾いているか湿っているかの一、二項目で病や死を一律に説明する相手に、書き手は異議を唱える。人が暮らしのなかで得た経験には、似た条件でも取り扱いや身体の反応が違うという積み重ねがある。数字で完全に予測できないから技ではない、とも言わない。身体の感覚以外に頼れる絶対の尺度がない場で、誤差を小さくする技として擁護する。推論を捨てる話ではなく、反応を見ないまま単純な理屈のほうを先に正しいと決めるなという論争だ。",
+      "refs": [
+        "ancient",
+        "ancient-practice"
+      ]
+    },
+    {
+      "id": "medicine-or-luck",
+      "heading": "医者のいない回復は、医術を反証するか",
+      "stance": "古典本文と編集上の反論",
+      "body": "『技術について』の論敵は、医者に頼らず回復した人もいる、と言う。書き手は、医者がいなくても、人がたまたま医術の選ぶ行いをしたのかもしれないと返す。専門家の存在と、専門家が身につける技は別だという切り分けには力がある。しかし「似た行いをしたのだろう」を成功事例に当てるだけなら、何が効いたのかを独立に確かめられない。治せない場合があるという限界も最初に定義に含めるが、専門家に都合よく失敗を除いていないかは別に問える。現代の患者選別を教える箇所としては読まない。",
+      "refs": [
+        "art",
+        "epidemics-i"
+      ]
+    },
+    {
+      "id": "four-humors",
+      "heading": "四体液説は、仮説を批判するページの隣にある",
+      "stance": "古典本文と編集上の比較",
+      "body": "『人間の自然性について』も、血だけ、胆汁だけ、と一つの物質で人間を説明する見方には反対する。ところが自分の答えには血・粘液・黄胆汁・黒胆汁の四つを置き、その混ざり方や偏りから病を語る。見て分かる色や性質の違いも根拠に挙げるので、理屈だけで話を運ぶつもりではない。そこで区別したいのは『見分けられるものがある』と『その四つで健康と病を説明できる』の間だ。前者は後者を直ちに証明しない。集典が一人の著者の教科書だと思うと、この重要な食い違いを見落とす。",
+      "refs": [
+        "nature",
+        "ancient",
+        "multi-author"
+      ]
+    },
+    {
+      "id": "first-record",
+      "heading": "『流行病 一』：町の天候と、一人の三日目",
+      "stance": "古典の症例記録の読解",
+      "body": "第1巻はタソスの季節や地域の様子と、個々の患者の経過を別の解像度で書く。第I例フィリスコスは三日目の朝から昼には熱がないように見えたのに、夕方には熱が強まり、六日目に死んだと記録される。『途中で少し良く見えた』という不都合な細部を消さないため、一行の結末だけでは失われる違いが見える。症例集は治った話だけを並べる宣伝ではない。ただし、同じ季節に天候と病の記録があることだけで、その病の原因や治療の効果を立証したわけではない。",
+      "refs": [
+        "epidemics-i",
+        "airs"
+      ]
+    },
+    {
+      "id": "third-record",
+      "heading": "『流行病 三』：二十日目の改善は結末ではない",
+      "stance": "古典の症例記録の読解",
+      "body": "第3巻の十六症例の最初では、パロス出身の患者に、十日目の軽快、十四日目の発熱、二十日目の解熱と二十四日目の再発が記され、百二十日目の死まで追う。同じ『熱が下がる』という記述でも、終点に置くか長い経過の途中に置くかで読みが変わる。直前の節で書き手は、記録から判断できるようになること自体を術の一部と考える。読む側は、観察された順番と、記録者が最後に付した原因の見立てを同じ欄に入れないほうがよい。",
+      "refs": [
+        "epidemics-iii"
+      ]
+    },
+    {
+      "id": "fees-and-help",
+      "heading": "『医師の心得』が見る、診察料と助けを呼ぶ判断",
+      "stance": "古典本文の読解",
+      "body": "何を知っているかだけでなく、誰によい仕事をするかがここで問われる。報酬の話を先に持ち出すと、合意できなければ見捨てられると患者に思わせかねない。書き手は相手の事情を見て無料で助ける場合も考え、手に負えない時に別の医師を招くことは恥にならないと言う。富裕な人の一時的な軽快で看板を売り、悪化すると助けを呼ばない者を責める箇所とつながる。費用の制度論というより、評判を守ることと患者を助けることを区別した職業上の文章だ。",
+      "refs": [
+        "precepts",
+        "epidemics-iii"
+      ]
+    },
+    {
+      "id": "oath-barriers",
+      "heading": "『誓い』は、患者への約束と技の入門条件の両方を含む",
+      "stance": "古典本文の読解",
+      "body": "よく知られる患者の利益や秘密を守る規定だけを読むと、冒頭の半分が見えない。語り手は神々の前で誓い、まず師を家族のように遇し、技を教える相手を限定する。後半になって、患者の家へ入るときに何のために入るのか、そこで見聞きしたことをどう扱うのかを約束する。家の内に入る特別な立場と、技を内輪で継承する仕組みが同じ誓いの中にある。現代の宣誓文や法規を古文の条項で置き換えず、どの関係を守ろうとする文書かをまず読む。",
+      "refs": [
+        "oath",
+        "precepts"
+      ]
+    },
+    {
+      "id": "companion-edition",
+      "heading": "小川訳の九篇と國方編訳の十篇、何が違うのか",
+      "stance": "書誌に基づく比較",
+      "body": "このガイドの対象は小川政恭訳。目次は『空気、水、場所について』から始まり、『神聖病』『古い医術』『技術』『人間の自然性』、続いて『流行病』一・三、『医師の心得』『誓い』と進む。國方栄二編訳『ヒポクラテス医学論集』は七篇を共有するが、『流行病』一・三は目次に含まず、『法』『箴言』『夢について』と伝記類を収録する。症例の時間を続けて読みたいか、箴言や夢の扱いにも進みたいかで本の選択が違う。日本語訳同士の文面を比較したのではなく、収録内容の比較である。",
+      "refs": [
+        "publisher",
+        "ndl",
+        "iwanami-guide",
+        "new-edition"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "against-easy-cause",
+      "title": "珍しい、だから神のせい、で止まらない",
+      "steps": [
+        {
+          "label": "観察",
+          "text": "目立つ病はほかにもある。ある人が驚いたことは観察できる。",
+          "refs": [
+            "sacred"
+          ]
+        },
+        {
+          "label": "反例",
+          "text": "珍しさが原因の証拠なら、同じく異様な例にも同じ理由を適用できるはずだ。",
+          "refs": [
+            "sacred"
+          ]
+        },
+        {
+          "label": "代替",
+          "text": "自然の成り立ちを説明しようとする。土地、暮らし、時間など、比較しうる手がかりに目が向く。",
+          "refs": [
+            "sacred",
+            "airs",
+            "epidemics-i"
+          ]
+        },
+        {
+          "label": "限度",
+          "text": "比較できるものを増やしても、原因についての新しい仮説は自動的に正しくならない。",
+          "refs": [
+            "ancient",
+            "nature"
+          ]
+        }
+      ],
+      "limit": "九篇から引いた編集上の論証。古代の病因論を支持する結論ではない。",
+      "refs": [
+        "sacred",
+        "airs",
+        "nature",
+        "ancient"
+      ]
+    },
+    {
+      "id": "what-counts",
+      "title": "回復を見つけることと、医術の手柄にすること",
+      "steps": [
+        {
+          "label": "疑問",
+          "text": "医者がいなくても回復する。その例は技がない証拠だろうか。",
+          "refs": [
+            "art"
+          ]
+        },
+        {
+          "label": "応答",
+          "text": "専門家がいないことは、専門家なら行ったことと同じ条件がなかったことを意味しない。",
+          "refs": [
+            "art"
+          ]
+        },
+        {
+          "label": "難点",
+          "text": "回復した後になって成功例だけを拾うと、途中での軽快や失敗を見落とす。",
+          "refs": [
+            "epidemics-iii",
+            "precepts"
+          ]
+        },
+        {
+          "label": "照合",
+          "text": "症例記録は失敗や再発も残す。ただし原因帰属は別に検討する。",
+          "refs": [
+            "epidemics-i",
+            "epidemics-iii"
+          ]
+        }
+      ],
+      "limit": "『技術について』を症例記録と突き合わせた批評。ここから特定の治療の効果や現代の検証方法を導いたとはしない。",
+      "refs": [
+        "art",
+        "epidemics-i",
+        "epidemics-iii",
+        "precepts"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "town",
+      "level": "foundation",
+      "q": "知らない町に入ってすぐ水・風・暮らしを見るのはなぜか。",
+      "a": "患者の状態を、その人の身体だけでなく時期や場所、生活と結びつけて見るため。ただしそれらが原因と確定したわけではない。",
+      "refs": [
+        "airs"
+      ],
+      "sectionIds": [
+        "strange-town"
+      ]
+    },
+    {
+      "id": "false-explanation",
+      "level": "foundation",
+      "q": "病が珍しいことから、なぜ原因は決められないのか。",
+      "a": "珍しさは観察者の驚きである。他にも同じくらい驚く病がある以上、今回だけ原因が例外的とする根拠にはならない。",
+      "refs": [
+        "sacred"
+      ],
+      "sectionIds": [
+        "strange-name"
+      ]
+    },
+    {
+      "id": "record-endpoint",
+      "level": "compare",
+      "q": "『流行病』の症例を「二十日目に熱が下がった」で切り取ると失うものは何か。",
+      "a": "後の日付の再発と転帰。途中の改善と長期的な結末を一つにせず、原因の推定も観察とは分ける。",
+      "refs": [
+        "epidemics-iii"
+      ],
+      "sectionIds": [
+        "third-record",
+        "first-record"
+      ]
+    },
+    {
+      "id": "old-and-humors",
+      "level": "compare",
+      "q": "『古い医術』が仮定を批判する一方、四体液説が載るのはなぜ両方読めるのか。",
+      "a": "一人のまとまった理論ではない。両者は一元論にも反対するが、経験主体の説明と、経験で見分けたものを四種類で型にする説明では、推論の段階が違う。",
+      "refs": [
+        "ancient",
+        "nature",
+        "multi-author"
+      ],
+      "sectionIds": [
+        "body-measure",
+        "four-humors"
+      ]
+    },
+    {
+      "id": "other-explanation",
+      "level": "synthesis",
+      "q": "患者が医者なしで回復した場合、『技術について』の書き手はどう反論し、あなたは何が足りないと指摘できるか。",
+      "a": "専門家がいなくても技が選ぶ条件に偶然合った可能性を主張する。だが前後に同じ行いがあったという説明だけでは、何も変えなくても良くなった可能性を取り除けない。",
+      "refs": [
+        "art",
+        "epidemics-iii"
+      ],
+      "sectionIds": [
+        "medicine-or-luck",
+        "third-record"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "比較して読む五篇",
+      "question": "土地を見て、病名を疑い、身体を説明する根拠は何か。",
+      "state": "冒頭・主張の中心箇所を確認。",
+      "refs": [
+        "airs",
+        "sacred",
+        "ancient",
+        "art",
+        "nature"
+      ]
+    },
+    {
+      "label": "症例を読む二篇",
+      "question": "一時点ではなく経過で記すと、診断者の見立てと何が分かれるか。",
+      "state": "第1・第3巻の個別例と概要を確認。",
+      "refs": [
+        "epidemics-i",
+        "epidemics-iii"
+      ]
+    },
+    {
+      "label": "医師の振る舞いを読む二篇",
+      "question": "患者、師弟、協力を頼む医師に対して何を約束するか。",
+      "state": "『誓い』全文・『医師の心得』主要箇所を確認。",
+      "refs": [
+        "precepts",
+        "oath"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第一篇",
+      "title": "空気、水、場所について",
+      "sectionIds": [
+        "strange-town"
+      ],
+      "note": "§1と§16を確認。環境と制度の説明を対照。全地域の記述を網羅しない。",
+      "state": "partial",
+      "refs": [
+        "airs",
+        "airs-law"
+      ]
+    },
+    {
+      "part": "第二篇",
+      "title": "神聖病について",
+      "sectionIds": [
+        "strange-name"
+      ],
+      "note": "冒頭と終結部の主張。歴史的病名を現在の診断名と同一視しない。",
+      "state": "partial",
+      "refs": [
+        "sacred"
+      ]
+    },
+    {
+      "part": "第三篇",
+      "title": "古い医術について",
+      "sectionIds": [
+        "body-measure"
+      ],
+      "note": "§1、9、12–15、20を中心に、仮定と観察の距離を読む。",
+      "state": "partial",
+      "refs": [
+        "ancient",
+        "ancient-practice"
+      ]
+    },
+    {
+      "part": "第四篇",
+      "title": "技術について",
+      "sectionIds": [
+        "medicine-or-luck"
+      ],
+      "note": "§3–7を中心に、技が存在するか、偶然とどう区別するかを読む。",
+      "state": "partial",
+      "refs": [
+        "art"
+      ]
+    },
+    {
+      "part": "第五篇",
+      "title": "人間の自然性について",
+      "sectionIds": [
+        "four-humors"
+      ],
+      "note": "§2、4–5を中心に、四体液モデルを組み立てる箇所を読む。",
+      "state": "partial",
+      "refs": [
+        "nature"
+      ]
+    },
+    {
+      "part": "第六篇",
+      "title": "流行病 一",
+      "sectionIds": [
+        "first-record"
+      ],
+      "note": "第1巻第13節・第I例と季節の記述。全14例への注釈ではない。",
+      "state": "partial",
+      "refs": [
+        "epidemics-i"
+      ]
+    },
+    {
+      "part": "第七篇",
+      "title": "流行病 三",
+      "sectionIds": [
+        "third-record"
+      ],
+      "note": "第3巻第16–17節・十六例のうち第I例。すべての症例を解説したものではない。",
+      "state": "partial",
+      "refs": [
+        "epidemics-iii"
+      ]
+    },
+    {
+      "part": "第八篇",
+      "title": "医師の心得",
+      "sectionIds": [
+        "fees-and-help"
+      ],
+      "note": "§4、6–8を中心に費用、生活事情、診療を分けもつことを読む。",
+      "state": "partial",
+      "refs": [
+        "precepts"
+      ]
+    },
+    {
+      "part": "第九篇",
+      "title": "誓い",
+      "sectionIds": [
+        "oath-barriers"
+      ],
+      "note": "旧英訳全文の誓約の構成を確認。諸本の比較や現代の法的扱いは対象外。",
+      "state": "partial",
+      "refs": [
+        "oath"
+      ]
+    }
+  ],
+  "gaps": [
+    "小川政恭訳本文・訳注・巻末作品目録の全文は未照合。ここでは書誌・目次を同定し、九篇の主張・事例を公開古典本文と旧訳で読む。",
+    "書き手の同定、本文の伝承、旧訳間の異同は網羅していない。全症例の内容を逐一整理せず、『流行病』第1・第3巻をまたぐ論点を代表箇所から解説。",
+    "古代医術の史料であり、現代の診断・投薬・治療・処置の助言や手順として使えない。人体や地域住民についての古い説明を現代の事実としない。",
+    "國方栄二編訳『ヒポクラテス医学論集』とは収録範囲の対照まで。共通七篇以外の本文解説をこの版の範囲に含めていない。"
+  ],
+  "comparisons": [
+    {
+      "id": "postulate-and-fluid",
+      "title": "経験の擁護と四体液説はどうすれ違うか",
+      "context": "『古い医術について』と『人間の自然性について』は単純な一元論を疑う点で重なるが、何を根拠と認めるかが同じではない。",
+      "sides": [
+        {
+          "label": "まず経験と比較から",
+          "support": "『古い医術』は、温冷などを最初に置き残りの事例をそれで説明し尽くそうとする議論を拒む。",
+          "limit": "個人差を丁寧に見るだけでも、原因の一般化に進むには追加の推論が要る。",
+          "refs": [
+            "ancient",
+            "ancient-practice"
+          ]
+        },
+        {
+          "label": "複数の体液から組み立てる",
+          "support": "『人間の自然性』は単一物質説を退け、比較で分かる性質の差を手がかりに、四体液の理論を置く。",
+          "limit": "性質の違いの認識と、病因について理論全体が正しいかは別。",
+          "refs": [
+            "nature"
+          ]
+        }
+      ],
+      "synthesis": "一人の著者が前言を撤回したと考えるより、複数の文章が同じ収集名のもとで、説得に違う証拠を使ったと読む。",
+      "sectionIds": [
+        "body-measure",
+        "four-humors"
+      ],
+      "refs": [
+        "ancient",
+        "nature",
+        "multi-author"
+      ]
+    },
+    {
+      "id": "sacred-and-oath",
+      "title": "神聖病の自然化と、神々に向ける誓いは矛盾か",
+      "context": "神が言葉に出るというだけで、二篇が同じ役割を神に与えたとは言えない。",
+      "sides": [
+        {
+          "label": "病の原因を問う",
+          "support": "ある病だけが特に神聖だという呼び名と、それを治すという職能を批判する。",
+          "limit": "神的という表現を完全に排した近代的な世俗医学に読み替えない。",
+          "refs": [
+            "sacred"
+          ]
+        },
+        {
+          "label": "同業者と患者への約束を置く",
+          "support": "神々を証人にして誓い、師弟や訪問する家での守るべき限界を定める。",
+          "limit": "神に誓うことそれ自体は、個々の病の原因を説明していない。",
+          "refs": [
+            "oath"
+          ]
+        }
+      ],
+      "synthesis": "自然か神かの二択より、原因を説明する際の言葉と、約束に重みを与える際の言葉を比べるほうが正確。",
+      "sectionIds": [
+        "strange-name",
+        "oath-barriers"
+      ],
+      "refs": [
+        "sacred",
+        "oath"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "env-factors",
+      "claim": "冒頭は季節・風・水のほか土地、住民の生活習慣も見るよう求める。",
+      "sectionId": "strange-town",
+      "locator": "Adams英訳 Part 1 冒頭、知らない町へ入る人の観察。統治と気候はPart 16。",
+      "refs": [
+        "airs",
+        "airs-law"
+      ]
+    },
+    {
+      "id": "nothing-special",
+      "claim": "この病だけが他より神聖という根拠を、別の驚く病を引いて疑う。",
+      "sectionId": "strange-name",
+      "locator": "Adams英訳 On the Sacred Disease 第1段落以降、および終結部。",
+      "refs": [
+        "sacred"
+      ]
+    },
+    {
+      "id": "simple-postulate",
+      "claim": "熱冷・乾湿など一つ二つの原理に原因を縮める仮説に批判が向かう。",
+      "sectionId": "body-measure",
+      "locator": "Jones英訳 §1、Adams英訳第9、12–15、20節。",
+      "refs": [
+        "ancient",
+        "ancient-practice"
+      ]
+    },
+    {
+      "id": "without-physician",
+      "claim": "医者なしの回復から医術がないとはいえない、と反論する。",
+      "sectionId": "medicine-or-luck",
+      "locator": "Littré仏訳『De l’art』§4–6、とくに§5。",
+      "refs": [
+        "art"
+      ]
+    },
+    {
+      "id": "visible-and-model",
+      "claim": "血・粘液・黄胆汁・黒胆汁を区別し、その混合を病と健康の説明に使う。",
+      "sectionId": "four-humors",
+      "locator": "Littré仏訳『De la nature de l’homme』§2、4–5。",
+      "refs": [
+        "nature"
+      ]
+    },
+    {
+      "id": "philiscus",
+      "claim": "フィリスコスは三日目の朝に熱がないように見え、同日の夕方に再び高まり、六日目に死ぬ。",
+      "sectionId": "first-record",
+      "locator": "Adams英訳 Book I §13 Case I、印刷頁309。",
+      "refs": [
+        "epidemics-i"
+      ]
+    },
+    {
+      "id": "parian",
+      "claim": "十日目の軽快後も熱が戻り、二十日目の解熱後にも再発。日付で追うことで一時の軽快と転帰が分かれる。",
+      "sectionId": "third-record",
+      "locator": "Adams英訳 Book III §17 Sixteen Cases, Case I、印刷頁340。",
+      "refs": [
+        "epidemics-iii"
+      ]
+    },
+    {
+      "id": "fees",
+      "claim": "『医師の心得』は料金の交渉の時機を問い、ときに無償援助し、難しい場合は同業者を頼ってよいと述べる。",
+      "sectionId": "fees-and-help",
+      "locator": "Jones英訳 Precepts §4、6、8。数字はTEIのsection n。",
+      "refs": [
+        "precepts"
+      ]
+    },
+    {
+      "id": "two-promises",
+      "claim": "『誓い』には守秘、患者の利益、教育を受ける人の制限が含まれる。",
+      "sectionId": "oath-barriers",
+      "locator": "Adams英訳 The Oath、冒頭から教授の約束、家へ入る段落と終盤の守秘条項。",
+      "refs": [
+        "oath"
+      ]
+    },
+    {
+      "id": "edition-edge",
+      "claim": "小川訳は『流行病』一・三を含み、國方編訳は『箴言』『夢について』等を含む。",
+      "sectionId": "companion-edition",
+      "locator": "岩波書店の小川訳全九篇目次、CiNii Books BC18909194の内容細目。",
+      "refs": [
+        "iwanami-guide",
+        "new-edition"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "things-seen",
+      "title": "何を見るかと、それで何を言えるか",
+      "center": "licensed-inference",
+      "members": [
+        "environment",
+        "cause-and-name",
+        "four-model"
+      ],
+      "note": "町、病の呼び名、体液。見る対象は違うが、観察事実と説明の間を確かめる問いは共通する。"
+    },
+    {
+      "id": "record-long",
+      "title": "一枚の症状より、変わる順番を読む",
+      "center": "record-time",
+      "members": [
+        "environment",
+        "explain-record",
+        "chance"
+      ],
+      "note": "土地の記録と個人の日付を結び、出来事の後先と原因を分ける。矢印は頁間の読み筋であり医学的因果ではない。"
+    },
+    {
+      "id": "trust",
+      "title": "持っている知識を、誰のために使うか",
+      "center": "patient-trust",
+      "members": [
+        "teaching",
+        "chance",
+        "record-time"
+      ],
+      "note": "教える範囲、他の医師を招く判断、一時の好転を自分の成功にしないこと。同じ医術でも、振る舞いの基準は知識だけでは決まらない。"
+    }
+  ],
+  "seo": {
+    "title": "ヒポクラテス『古い医術について 他八篇』の要旨と読解ガイド",
+    "description": "岩波文庫『古い医術について 他八篇』全9篇を、公開古典本文をもとに解説。神聖病、四体液説、『流行病』の症例、ヒポクラテスの誓いを、観察と推論を区別しながら読みます。",
+    "intro": "医者がいないときにも人は回復する。それなら医術は運とどう違うのか。小川政恭訳の岩波文庫に収録された九篇を、観察の場所と時間、説明の限界、医師が交わす約束の三つから読みます。仮説を疑う篇と四体液の理論を立てる篇を並べると、「合理的な古代医学」のひとことでは片づかない議論が見えてきます。",
+    "primaryKeyword": "ヒポクラテス 古い医術について",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "検索量・広告競合は未計測。候補とSERPは編集判断の参考で、需要実測ではない。",
+    "suggestSource": "Googleサジェスト JP/ja（2026-12-16 JST）で六つのクエリにHTTP 200。suggestHitsは完全一致表記を観測したクエリ数。語順違いは別候補。",
+    "competitionNote": "monthlySearches・adsCompetitionIndexの0は未計測の入力値。自然検索難易度や需要ゼロを示さない。",
+    "keywords": [
+      {
+        "keyword": "ヒポクラテス 古い医術について",
+        "normalized": "ヒポクラテス 古い医術 について",
+        "role": "primary",
+        "reason": "著者と表題で選集を特定。候補完全一致を観測。",
+        "suggestHits": 1,
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0
+      },
+      {
+        "keyword": "古い医術について ヒポクラテス",
+        "normalized": "古い医術 について ヒポクラテス",
+        "role": "secondary",
+        "reason": "同じ読書意図の語順違い。表題だけを入力した時の候補を観測。独立ページを作らない。",
+        "suggestHits": 1,
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0
+      },
+      {
+        "keyword": "古い医術について 他八篇",
+        "normalized": "古い医術 について 他八篇",
+        "role": "secondary",
+        "reason": "小川訳の範囲を特定。サジェスト応答は空、書誌で意図を判断。",
+        "suggestHits": 0,
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0
+      },
+      {
+        "keyword": "ヒポクラテス 神聖病について",
+        "normalized": "ヒポクラテス 神聖病 について",
+        "role": "secondary",
+        "reason": "篇の原典と主題を索引。完全一致候補を観測。",
+        "suggestHits": 1,
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0
+      },
+      {
+        "keyword": "ヒポクラテス 流行病",
+        "normalized": "ヒポクラテス 流行病",
+        "role": "support",
+        "reason": "本文一・三の区別。検索需要は未計測。",
+        "suggestHits": 0,
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0
+      },
+      {
+        "keyword": "ヒポクラテスの誓いとは",
+        "normalized": "ヒポクラテス の 誓い とは",
+        "role": "support",
+        "reason": "誓いの出典と構成の古典読解。誓いの元クエリから候補を観測。",
+        "suggestHits": 1,
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0
+      },
+      {
+        "keyword": "ヒポクラテスの誓い ドラマ",
+        "normalized": "ヒポクラテス の 誓い ドラマ",
+        "role": "rejected",
+        "reason": "候補を観測したが、同名作品の配信・人物相関は古典読解と不一致。",
+        "suggestHits": 1,
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "ヒポクラテス 古い医術について",
+        "intent": "本の問いと論証の要点",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "ヒポクラテス 医学 思想",
+        "intent": "環境・推論・症例・職業上の規範を区別",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "map",
+        "keyword": "ヒポクラテス 医学 観察",
+        "intent": "観察の対象と、推論から生まれる説明を図でつかむ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "古い医術について 要旨",
+        "intent": "仮説批判と医術の擁護を論証順で読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "ヒポクラテス 読解",
+        "intent": "観察事実と原因推定を区別する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "古い医術について 他八篇",
+        "intent": "九篇の収録範囲",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "古い医術について 目次",
+        "intent": "岩波の九篇の順序と本ガイドの対応",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "ヒポクラテス 古い医術について 原文",
+        "intent": "公開古典本文と確認範囲",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "ヒポクラテス 四体液説",
+        "intent": "四体液と仮説批判、神聖病と誓いの差",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "ヒポクラテス 原文",
+        "intent": "章・症例・節の根拠場所を確かめる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-strange-town",
+        "keyword": "空気 水 場所について ヒポクラテス",
+        "intent": "季節や水・社会条件への観察が何を意味するか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-strange-name",
+        "keyword": "ヒポクラテス 神聖病について",
+        "intent": "異様さと自然の原因を分ける論法",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-body-measure",
+        "keyword": "古い医術について 要旨",
+        "intent": "古代の仮説批判を読み違えない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-medicine-or-luck",
+        "keyword": "ヒポクラテス 技術について",
+        "intent": "よくなった理由は医術か偶然か",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-four-humors",
+        "keyword": "人間の自然性について 四体液説",
+        "intent": "四体液理論と観察事実の違い",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-first-record",
+        "keyword": "ヒポクラテス 流行病",
+        "intent": "第1巻の町の状況と個別症例",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-third-record",
+        "keyword": "ヒポクラテス 流行病 三",
+        "intent": "第3巻で再発・転帰の読解",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-fees-and-help",
+        "keyword": "ヒポクラテス 医師の心得",
+        "intent": "任せる技、費用を相談すること",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-oath-barriers",
+        "keyword": "ヒポクラテスの誓いとは",
+        "intent": "師弟と患者の約束を古典本文から解説",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-companion-edition",
+        "keyword": "ヒポクラテス医学論集 古い医術について 違い",
+        "intent": "岩波文庫二選集の収録篇比較",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-environment",
+        "keyword": "空気 水 場所について ヒポクラテス",
+        "intent": "土地・季節と説明できる範囲",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-cause-and-name",
+        "keyword": "ヒポクラテス 神聖病について",
+        "intent": "驚いた現象と病因",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-licensed-inference",
+        "keyword": "古い医術について 経験",
+        "intent": "経験と推論の扱い",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-chance",
+        "keyword": "ヒポクラテス 技術について",
+        "intent": "偶然の回復は反証か",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-four-model",
+        "keyword": "ヒポクラテス 四体液説",
+        "intent": "古代の仮説をどう見るか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-record-time",
+        "keyword": "ヒポクラテス 流行病",
+        "intent": "時間による症例の違い",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-explain-record",
+        "keyword": "ヒポクラテス 症例記録",
+        "intent": "観察と事後の帰属",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-patient-trust",
+        "keyword": "ヒポクラテス 医師の心得",
+        "intent": "報酬・受診者への姿勢・医師間協力",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-teaching",
+        "keyword": "ヒポクラテスの誓いとは",
+        "intent": "技を伝える相手の限定",
+        "evidence": "editorial_candidate"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.iwanami.co.jp/book/b246985.html",
+        "note": "小川訳の書誌と概要。こちらは九篇の対応と古典本文の箇所を示す。"
+      },
+      {
+        "url": "https://note.com/iwanaminote/n/n3691f07fc30d",
+        "note": "岩波の連載は環境と感染症に重点。このガイドでは仮説批判と四体液の対立、古い症例の観察と原因推定、誓いと患者の信頼を編み直す。"
+      },
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000039-I1379963",
+        "note": "小川訳の所蔵と目次。購入・作品レビューを探す意図と本文を読みたい意図を混同しない。"
+      }
+    ],
+    "angle": "「医学の父」の伝記や医学の助言ではなく、九篇を医術の証拠をめぐる論争として整理する。町から症例、費用と守秘までを別の解像度で読み、別選集・同名のドラマと切り分ける。"
+  }
+}

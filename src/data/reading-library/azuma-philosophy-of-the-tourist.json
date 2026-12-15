@@ -1,0 +1,1730 @@
+{
+  "slug": "azuma-philosophy-of-the-tourist",
+  "title": "観光客の哲学 増補版",
+  "author": "東浩紀",
+  "isbn": "9784907188498",
+  "edition": "ゲンロン叢書013・増補版（2023年6月）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "2023年増補版の公式目次、出版社が公開する英訳各章の冒頭、東浩紀本人の草稿・連載・インタビューを区別して参照。増補版の全本文、特に補遺二章の版面は未照合です。",
+  "question": "知らない町でたまたま人に会う。その出会いを、帰ったあとも続く関係にできるか。",
+  "thesis": "観光客は仲間になろうとも、敵を倒そうともせずに、ほかの人の暮らしに近づく。東が見ているのは、予定外の出会いが関係の行き先を変える可能性だ。ところが、出会いが偶然であることと、関係が長く続くことは別だ。その間をどう渡るかで、旅の話が家族の話に変わる。",
+  "thesisRefs": [
+    "tourism",
+    "politics",
+    "interview",
+    "correctability"
+  ],
+  "sources": [
+    {
+      "id": "edition",
+      "title": "観光客の哲学 増補版",
+      "publisher": "ゲンロン",
+      "url": "https://shop.genron.co.jp/products/22113",
+      "type": "対象版・公式目次",
+      "checked": "2026-12-16",
+      "evidenceClass": "書誌",
+      "accessNote": "ISBN、叢書、発売年月、前付け四項目、二部八章と補遺二章を確認。"
+    },
+    {
+      "id": "catalog",
+      "title": "観光客の哲学（増補版）",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BD02760339",
+      "type": "対象版書誌",
+      "checked": "2026-12-16",
+      "evidenceClass": "書誌",
+      "accessNote": "2017年版の一部修正と、新しい序文・補遺の追加を識別するために使用。"
+    },
+    {
+      "id": "eng",
+      "title": "Philosophy of the Tourist",
+      "publisher": "Urbanomic",
+      "url": "https://www.urbanomic.com/book/philosophy-of-the-tourist/",
+      "type": "英訳版・公式目次",
+      "checked": "2026-12-16",
+      "evidenceClass": "書誌",
+      "accessNote": "2023年1月刊の英訳。増補版とは章番号がずれる。各章リンクのページ範囲は英訳書籍の範囲、ウェブ公開は冒頭のみ。"
+    },
+    {
+      "id": "preface",
+      "title": "Preface",
+      "publisher": "Urbanomic",
+      "url": "https://www.urbanomic.com/chapter/philosophy-of-the-tourist-preface/",
+      "type": "英訳・初版序文の公開箇所",
+      "checked": "2026-12-16",
+      "evidenceClass": "一次資料",
+      "accessNote": "編著・独立単行本としての経緯と、著者が位置付ける過去の仕事。"
+    },
+    {
+      "id": "pref-en",
+      "title": "『観光客の哲学』英語版序文",
+      "publisher": "東浩紀／webゲンロン",
+      "url": "https://webgenron.com/articles/gb076077_02",
+      "type": "著者序文の公開範囲",
+      "checked": "2026-12-16",
+      "evidenceClass": "一次資料",
+      "accessNote": "会社の運営と大学外での読者との接点、パンデミック後の主題の変化を確認。公開部分のみ。"
+    },
+    {
+      "id": "tourism",
+      "title": "1. Tourism",
+      "publisher": "Urbanomic",
+      "url": "https://www.urbanomic.com/chapter/philosophy-of-tourist-tourism/",
+      "type": "英訳・章冒頭",
+      "checked": "2026-12-16",
+      "evidenceClass": "一次資料",
+      "accessNote": "英訳1章、増補版1章に対応。「他者」の代わりに「観光客」から始める説明。"
+    },
+    {
+      "id": "derivative",
+      "title": "Supplement: On Derivative Works",
+      "publisher": "Urbanomic",
+      "url": "https://www.urbanomic.com/chapter/philosophy-of-tourist-supplement/",
+      "type": "英訳・節冒頭",
+      "checked": "2026-12-16",
+      "evidenceClass": "一次資料",
+      "accessNote": "英訳では補説、増補版では第2章。二次創作の定義と観光との類似の提案を確認。"
+    },
+    {
+      "id": "politics",
+      "title": "2. Politics and its Outside",
+      "publisher": "Urbanomic",
+      "url": "https://www.urbanomic.com/chapter/philosophy-of-tourist-politics-and-outside/",
+      "type": "英訳・章冒頭",
+      "checked": "2026-12-16",
+      "evidenceClass": "一次資料",
+      "accessNote": "英訳2章、増補版3章に対応。ルソーを政治と文学の両方から読み始める。"
+    },
+    {
+      "id": "draft",
+      "title": "『ゲンロン０ 観光客の哲学』草稿――第１部第３章「友敵、動物、匿名」より",
+      "publisher": "東浩紀／webゲンロン",
+      "url": "https://webgenron.com/articles/gb004_03",
+      "type": "刊行前の日本語草稿",
+      "checked": "2026-12-16",
+      "evidenceClass": "一次資料",
+      "accessNote": "公開範囲のみ。シュミットの友敵理論を説明し、「二次創作」としての哲学史読解を自ら説明する。製品版の文言を確かめたものではない。"
+    },
+    {
+      "id": "layers",
+      "title": "3. Stratified World",
+      "publisher": "Urbanomic",
+      "url": "https://www.urbanomic.com/chapter/philosophy-of-tourist-stratified-world/",
+      "type": "英訳・章冒頭",
+      "checked": "2026-12-16",
+      "evidenceClass": "一次資料",
+      "accessNote": "英訳3章、増補版4章に対応。家族→国家→世界という一方向の道筋を問う。"
+    },
+    {
+      "id": "postal",
+      "title": "4. Toward a Postal Multitude",
+      "publisher": "Urbanomic",
+      "url": "https://www.urbanomic.com/chapter/philosophy-of-tourist-toward-a-postal-multitude/",
+      "type": "英訳・章冒頭",
+      "checked": "2026-12-16",
+      "evidenceClass": "一次資料",
+      "accessNote": "英訳4章、増補版5章に対応。ナショナリズムとグローバリズムの併存、二層を往復する観光客を確認。"
+    },
+    {
+      "id": "family",
+      "title": "5. The Family",
+      "publisher": "Urbanomic",
+      "url": "https://www.urbanomic.com/chapter/philosophy-of-tourist-the-family/",
+      "type": "英訳・章冒頭",
+      "checked": "2026-12-16",
+      "evidenceClass": "一次資料",
+      "accessNote": "英訳5章、増補版6章に対応。家族を観光客の連帯の足場として提示する部分。"
+    },
+    {
+      "id": "uncanny",
+      "title": "6. The Uncanny",
+      "publisher": "Urbanomic",
+      "url": "https://www.urbanomic.com/chapter/philosophy-of-tourist-the-uncanny/",
+      "type": "英訳・章冒頭",
+      "checked": "2026-12-16",
+      "evidenceClass": "一次資料",
+      "accessNote": "英訳6章、増補版7章に対応。情報技術と不気味さの接続、未刊の構想と既刊の関係を確認。"
+    },
+    {
+      "id": "dost",
+      "title": "7. Dostoevsky’s Final Subject",
+      "publisher": "Urbanomic",
+      "url": "https://www.urbanomic.com/chapter/philosophy-of-tourist-dostoevsky/",
+      "type": "英訳・章冒頭",
+      "checked": "2026-12-16",
+      "evidenceClass": "一次資料",
+      "accessNote": "英訳7章、増補版8章に対応。ドストエフスキーを呼び込む問いのみ直接確認。"
+    },
+    {
+      "id": "interview",
+      "title": "「観光客」と「家族」を繋ぐはずだった「書かれざる章」とは",
+      "publisher": "東浩紀／ブクログ通信",
+      "url": "https://booklog.jp/hon/interview/azuma-hiroki-20170920",
+      "type": "2017年版についての著者インタビュー",
+      "checked": "2026-12-16",
+      "evidenceClass": "著者による刊行後の説明",
+      "accessNote": "参加しない観客の位置、持続、欠けた時間性の議論を著者本人の回答で確認。"
+    },
+    {
+      "id": "interview-b",
+      "title": "『ゲンロン0』とは「大きな間違い」？",
+      "publisher": "東浩紀／ブクログ通信",
+      "url": "https://booklog.jp/hon/interview/azuma-hiroki-20170921",
+      "type": "2017年版についての著者インタビュー",
+      "checked": "2026-12-16",
+      "evidenceClass": "著者による刊行後の説明",
+      "accessNote": "人生を制御し尽くせない偶然と、振り返って初めて作品に意味が生まれるという説明。"
+    },
+    {
+      "id": "touch",
+      "title": "観光客の哲学の余白に（9） 触視的平面の誕生",
+      "publisher": "東浩紀／webゲンロン",
+      "url": "https://webgenron.com/articles/gb021_01",
+      "type": "著者の関連連載・冒頭",
+      "checked": "2026-12-16",
+      "evidenceClass": "著者の別テキスト",
+      "accessNote": "タッチパネルに入力と出力が同居する議論。増補版第9章と同一の本文だとは見なさない。"
+    },
+    {
+      "id": "anxiety",
+      "title": "観光客の哲学の余白に（21） 郵便的不安と生権力",
+      "publisher": "東浩紀／webゲンロン",
+      "url": "https://webgenron.com/articles/gb051_01",
+      "type": "著者の関連連載・冒頭",
+      "checked": "2026-12-16",
+      "evidenceClass": "著者の別テキスト",
+      "accessNote": "蓋然性と確率を区別する公開部分を確認。増補版第10章の本文・結論を確認したものではない。"
+    },
+    {
+      "id": "correctability",
+      "title": "家族的なものとその敵（抜粋）──『訂正可能性の哲学』より",
+      "publisher": "東浩紀／webゲンロン",
+      "url": "https://webgenron.com/articles/article20230831_01",
+      "type": "姉妹編・本文の正規抜粋",
+      "checked": "2026-12-16",
+      "evidenceClass": "著者の別テキスト",
+      "accessNote": "観光客から家族への接続が弱かったという自己批判と、姉妹編での課題の立て直し。"
+    },
+    {
+      "id": "uno",
+      "title": "観光客の民主主義は可能か（抜粋）",
+      "publisher": "宇野重規・東浩紀／webゲンロン",
+      "url": "https://webgenron.com/articles/genron012_01",
+      "type": "2021年の対談・正規抜粋",
+      "checked": "2026-12-16",
+      "evidenceClass": "対談当事者による発言",
+      "accessNote": "固定的な構成員と、土地に中途半端に関わる人を比べる宇野の問い。制度案が提示されたとは扱わない。"
+    },
+    {
+      "id": "hui",
+      "title": "ケーニヒスベルク人の夢をたどる観光客",
+      "publisher": "ユク・ホイ（伊勢康平訳）／webゲンロン",
+      "url": "https://webgenron.com/articles/bookreview_019",
+      "type": "英訳刊行時の書評",
+      "checked": "2026-12-16",
+      "evidenceClass": "第三者による解釈",
+      "accessNote": "誤配の具体例と単なる機能不全の区別、観光客と柄谷の世界共和国との比較。引用頁は2017年版と明記されており、増補版の頁番号に流用しない。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "versions",
+      "heading": "増補版と英訳を混ぜないための読書地図",
+      "stance": "対象版の目次・出版社資料",
+      "body": "対象は2023年6月刊の増補版。第一部は観光から郵便的マルチチュードまでの五章、第二部は家族からドストエフスキーまでの三章。補遺に触視的平面と郵便的不安が加わる。英訳の目次では「二次創作」が番号を持たない補説のため、対応する章の番号がそこで一つずれる。英訳で参照先を探すときは番号でなく章題を見る。増補版固有の補遺は、まず東本人の公開連載から問題の入口だけつかむ。",
+      "refs": [
+        "edition",
+        "catalog",
+        "eng",
+        "touch",
+        "anxiety"
+      ]
+    },
+    {
+      "id": "tourist",
+      "heading": "観光客は、なぜ立派な世界市民でなくてよいか",
+      "stance": "第1章の英訳公開箇所と著者インタビュー",
+      "body": "異なる相手を尊重しようと言われても、人はいつも見知らぬ誰かと暮らしたいわけではない。東は、それでも休日には知らない土地へ出かける人から話を始める。目的が食事や見物なら、相手と同じ理念を持つ必要はないし、相手の共同体に入ると決める必要もない。この軽さを消して立派な越境者だけを残したら、そもそも近づきもしなかった人を取り逃がす。東がインタビューで認めるのは、集会に参加せず、近くを通ったから見に来た人のような、中途半端な位置だ。",
+      "refs": [
+        "tourism",
+        "interview",
+        "pref-en"
+      ]
+    },
+    {
+      "id": "derivative",
+      "heading": "原作を大切にすることと、原作を使って遊ぶこと",
+      "stance": "第2章の英訳抜粋と刊行前草稿",
+      "body": "二次創作は、既存の作品から人物や舞台を借り、元の筋とは別の物語を作る。東がこれを観光に似せるのは、所有者でも完全な部外者でもない読者が、借りたものを別の行き先に運ぶからだ。哲学史に対しても同じことをする。草稿で東は、自分が観光を読み込んだカントやその前後の哲学史を、厳密な注釈のつもりではなく二次創作として提示している。著者の意図が元からそうだった、という主張と、いまそう読むと問えることがある、という主張を分ければ、出典を大切にしながら別の読みを作れる。",
+      "refs": [
+        "derivative",
+        "draft"
+      ]
+    },
+    {
+      "id": "outside",
+      "heading": "友か敵か、と尋ねる前にいた人",
+      "stance": "第3章の英訳抜粋とシュミット論の草稿",
+      "body": "シュミットの友敵理論を東の草稿に沿って読むと、友と敵は趣味が合うかどうかの区別ではない。集団が自分たちの境界を意識するときに現れる政治的な区別だ。ところが、短時間だけ近くに寄って話を聞く人は、その境界の内外だけでは説明しにくい。東が聞こうとするのは、政治を全部やめる方法でなく、はじめから帰属を問うことで捕まえ損ねる関係のほうだ。同章冒頭のルソーの話も、政治の話をする人と、個々の生を描く文学者が一人の中にいる、という割り切れなさから始まる。",
+      "refs": [
+        "politics",
+        "draft",
+        "interview"
+      ]
+    },
+    {
+      "id": "layers",
+      "heading": "空港を一歩進むと、別の地図になる",
+      "stance": "第4〜5章の英訳抜粋を用いた読解例",
+      "body": "世界中から予約できる航空券を買い、着けばパスポートの列に並ぶ。これは本案内の例だが、一人が同じ日に通る二つの地図を想像しやすい。東のいうグローバルな仕組みが広がっても、国民国家の所属や権利の地図が消えるわけではない。家族から国家、国家から普遍的な世界へと一方向に進めば済む、という前提に第4章は疑問を置く。第5章の観光客は二層のどちらかに居を定めるのではなく、両方の地図の上を行き来する。その移動が誰にでも許されるとは限らない、という点は残る。",
+      "refs": [
+        "layers",
+        "postal"
+      ]
+    },
+    {
+      "id": "misdelivery",
+      "heading": "道を間違えた話が、旅の目的を変えるとき",
+      "stance": "第5章とユク・ホイの書評",
+      "body": "目的地を変更されたというだけでは、事故や行き違いで終わる。ユク・ホイは東の本を読んで、会いに行くつもりだった人よりもその途中で出会った別の人が記憶に残る、といった偶然に注目する。重要なのは予定の外に出たこと自体ではなく、その後どの人とどんな接点ができたかだ。検索でも、目当ての記事に最短でたどり着くことと、寄り道の先で次に読む本が決まることは違う。後者を説明するのが誤配の比喩であって、すべての不具合をありがたがる話ではない。",
+      "refs": [
+        "postal",
+        "hui",
+        "interview"
+      ]
+    },
+    {
+      "id": "duration",
+      "heading": "一度顔を出すことと、次の年も顔を合わせること",
+      "stance": "2017年の著者インタビューで補う第5章",
+      "body": "一日だけ大勢が集まることと、翌年にも合流できることは、別の条件で成り立つ。東は第5章の郵便的マルチチュードを、刊行後のインタビューでは、一斉に自分たちの連帯を確かめる形に対する、持続の原理として説明する。当日には何でもない知り合いだった人が、あとで振り返るとこの活動を続けてきた仲間だった。そうした関係は、初日に宣言できなかったという理由で偽物にはならない。同時に、あとで分かるということには、初日の期待が外れる余地も含まれる。",
+      "refs": [
+        "postal",
+        "interview"
+      ]
+    },
+    {
+      "id": "family",
+      "heading": "帰りの切符を持つ人に、なぜ家族の話をするのか",
+      "stance": "第6章の英訳抜粋・著者が後に述べた未接続",
+      "body": "旅先の付き合いは切り上げられる。家族は対照的に、誰と出会うかも、その後に何が起きるかも一人では決められず、離れにくい。東が第6章で家族に期待するのは、同じ思想を持つ人を選び直すことではなく、予想外に引き受けた関係を続けられる足場だ。ただし、切り上げられる関係から切り上げにくい関係にどう移るのかが難しい。東自身が2017年には時間性を論じる章を書けなかったと話し、2023年の別著では両部を十分に結べなかったと明記した。書いていない橋を、きれいに架かったことにしない。",
+      "refs": [
+        "family",
+        "interview",
+        "correctability"
+      ]
+    },
+    {
+      "id": "uncanny",
+      "heading": "知っているものが、知らない顔をする",
+      "stance": "第7章の英訳公開箇所・問いの組み立て",
+      "body": "東は、オタクについての仕事が、本来は情報社会の大きな構想の一部だったと振り返る。その構想では、情報技術の本質を、現実から離れた別世界よりも、不気味さの経験から捉えようとしていた。読解の入口として、毎日使う写真アプリに、すっかり忘れていた知人の写真が突然出てくるところを考えたい。遠い世界へ行ったのではないのに、自分の記憶の近くに、自分の指示では出てこなかったものがある。これは本案内の例であり、章の後半にどう家族論がつながるかは抜粋だけからは決めない。",
+      "refs": [
+        "uncanny",
+        "family"
+      ]
+    },
+    {
+      "id": "dostoevsky",
+      "heading": "結びでドストエフスキーに向かう理由",
+      "stance": "第8章の英訳公開箇所・確かめられた範囲",
+      "body": "第8章の冒頭で東は、信仰や正義を失った時代に暴力に向かわずに済むか、という問いでドストエフスキーを読む。ここで論じられるのは、旅の自由と家族の温かさを礼賛するだけでは残る暗い側面だ。同じ社会で、偶然の出会いがゆるい関係につながることも、孤立した恨みが深まることもありうる。『悪霊』『地下室の手記』などを呼び出す理由は公開冒頭で読めるが、最終的にどの人物や作品のどの場面で論を着地させるかまでは確かめていない。",
+      "refs": [
+        "dost",
+        "postal"
+      ]
+    },
+    {
+      "id": "touch",
+      "heading": "画面は見る場所か、触ると返事がくる場所か",
+      "stance": "第9章の入口｜著者の関連連載",
+      "body": "連載の東は、映画の画面を見ている場面と、タッチパネルに触れて表示が変わる場面を分ける。前者では映像を受け取り、後者では同じ面が働きかけを受け取って変化する。地図アプリでは、いま表示されている地図が、次に指を動かせる場所を示す。こちらの操作が表示を変え、その表示がまた次の操作を促す。見る側だけが能動的で、見られる側は受け身だという図式を、身近な反例から疑える。この接点は著者の連載で確認したもので、第9章全体の要約ではない。",
+      "refs": [
+        "edition",
+        "touch"
+      ]
+    },
+    {
+      "id": "anxiety",
+      "heading": "もう決まっていることを知らないのか、まだ何も決まっていないのか",
+      "stance": "第10章の入口｜著者の関連連載",
+      "body": "落とした鍵がどこかにあるのに場所を知らないことと、明日どの人がその鍵を見つけるかまだ決まっていないことは、どちらも分からない。しかし東の連載が区別するのは、手元の証拠が足りないという不確かさと、出来事のほうが未決定であるという不確かさだ。鍵の例は本案内のもの。手元の情報を増やせば済む問題と、誰が何に出会うかまで一人では決められない世界で行動する問題を混同しない。第10章が連載の論証をどう組み替えたかまでは未確認。",
+      "refs": [
+        "edition",
+        "anxiety"
+      ]
+    },
+    {
+      "id": "counter",
+      "heading": "訪ねる自由が、迎える側の負担になるとき",
+      "stance": "書評と対談を踏まえた本案内の反問",
+      "body": "国境の外にも付き合いを作れるという点で、ホイは東の観光客と柄谷の世界共和国を並べる。ただし前者は個人から、後者は国家間の枠組みから考え始めると読む。別の角度から宇野重規は、土地に関わりながら住民ではない人を民主主義がどう扱うかと問う。二つを合わせても、短時間だけ関わる人が、そこに残る人と同じ決定権を持つべきだとはただちに言えない。誰が来られるか、誰が会うことを断れるか、誰が翌年の費用を負うか。この三つに答えるには、観光客の比喩だけでは足りない。",
+      "refs": [
+        "hui",
+        "uno",
+        "layers"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "tourist",
+      "name": "観光客",
+      "label": "帰属を決めずに訪ねる",
+      "explanation": "東の議論では、友にも敵にも割り切れない、一時的な訪問者が連帯の別の形を考える入口になる。",
+      "example": "集会に賛同を表明せず、通りかかったから話を聞いていく人。",
+      "refs": [
+        "tourism",
+        "interview",
+        "correctability"
+      ],
+      "sectionIds": [
+        "tourist",
+        "outside"
+      ]
+    },
+    {
+      "id": "friend",
+      "name": "友／敵",
+      "label": "誰が自分たちの側か",
+      "explanation": "シュミットの政治の区別を東が説明する際の対概念。単なる相性ではなく、公的な集団の境界に関わる。",
+      "example": "観光客に来訪の目的よりも立場を尋ねると、その人の一時的な接点を見落とす。",
+      "refs": [
+        "draft",
+        "interview"
+      ],
+      "sectionIds": [
+        "outside"
+      ]
+    },
+    {
+      "id": "derivatives",
+      "name": "二次創作",
+      "label": "借りたものを別の筋へ運ぶ",
+      "explanation": "既存作品の人物や舞台を使い、元とは違う物語を作る。東は自分の哲学史の読み方にもこの比喩を使う。",
+      "example": "ある思想家の正解を再現することと、その文章から新しい問いを作ることを分ける。",
+      "refs": [
+        "derivative",
+        "draft"
+      ],
+      "sectionIds": [
+        "derivative"
+      ]
+    },
+    {
+      "id": "dual",
+      "name": "二層構造",
+      "label": "交通の地図と帰属の地図",
+      "explanation": "グローバルな仕組みの拡大と、国民国家を単位とする仕組みが併存する。どちらかが他方を消す物語ではない。",
+      "example": "同じ空港で世界規模の予約と国境の手続きが並ぶ（本案内の例）。",
+      "refs": [
+        "layers",
+        "postal"
+      ],
+      "sectionIds": [
+        "layers",
+        "counter"
+      ]
+    },
+    {
+      "id": "misdelivery",
+      "name": "誤配",
+      "label": "予定外の受け手とつながる",
+      "explanation": "意図と行き先のずれが新しい関係を生む可能性。目的地に着けないこと全部を価値とは呼ばない。",
+      "example": "目的の本より、書棚の隣にあった別の本が次の関心を決める（本案内の例）。",
+      "refs": [
+        "postal",
+        "hui"
+      ],
+      "sectionIds": [
+        "misdelivery",
+        "duration"
+      ]
+    },
+    {
+      "id": "multitude",
+      "name": "郵便的マルチチュード",
+      "label": "その場の一致から逆算しない連帯",
+      "explanation": "東は、誰もが今すぐ同じ目的を声に出すことから始めるのとは違う関係を構想する。",
+      "example": "初対面のときは後の協力を知らなかった人たちが、一緒にやってきた過程をあとで言葉にする。",
+      "refs": [
+        "postal",
+        "interview"
+      ],
+      "sectionIds": [
+        "misdelivery",
+        "duration"
+      ]
+    },
+    {
+      "id": "time",
+      "name": "事後性",
+      "label": "意味は後ろからも変わる",
+      "explanation": "東が刊行後の説明で強調した、行為の意味を後で認識し直す時間。最初から確実に予定できるわけではない。",
+      "example": "昔の仕事の断片が、新しい仕事をした後になって前史に見えてくる。",
+      "refs": [
+        "interview",
+        "interview-b"
+      ],
+      "sectionIds": [
+        "duration",
+        "family"
+      ]
+    },
+    {
+      "id": "family",
+      "name": "家族",
+      "label": "選び切れない相手と続く",
+      "explanation": "血縁家族に戻れという短絡ではなく、恣意的に選び直せない関係に持続の足場を探している。",
+      "example": "いまの賛成や好みだけでは結び付きを説明できず、相手との時間の後に何を引き受けるかが問われる。",
+      "refs": [
+        "family",
+        "interview",
+        "correctability"
+      ],
+      "sectionIds": [
+        "family",
+        "counter"
+      ]
+    },
+    {
+      "id": "uncanny",
+      "name": "不気味なもの",
+      "label": "近くにあるのに思い通りでない",
+      "explanation": "東は、情報技術を現実から切れた別空間に還元するのでなく、不気味さの経験から考える旧構想を紹介する。",
+      "example": "知っているはずの写真の集まりから、思い出していなかった人が現れる（本案内の例）。",
+      "refs": [
+        "uncanny"
+      ],
+      "sectionIds": [
+        "uncanny"
+      ]
+    },
+    {
+      "id": "touch",
+      "name": "触視的平面",
+      "label": "見る面が入力も受け取る",
+      "explanation": "東の連載では、見ることと触って画面を変えることが同じ面で起こる。",
+      "example": "地図を拡大して新しい入口を見付け、表示された入口が次の操作を導く（本案内の例）。",
+      "refs": [
+        "touch"
+      ],
+      "sectionIds": [
+        "touch"
+      ]
+    },
+    {
+      "id": "anxiety",
+      "name": "郵便的不安",
+      "label": "結果のほうも開かれている",
+      "explanation": "著者の関連連載から見る入口。情報が足りないだけの不確かさとは別に、出来事がまだ決まっていない不確かさを扱う。",
+      "example": "行き先を調べるのと、旅先で誰との付き合いが始まるかを前もって決めるのとは違う（本案内の例）。",
+      "refs": [
+        "anxiety",
+        "interview"
+      ],
+      "sectionIds": [
+        "anxiety",
+        "duration"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "tourist",
+      "to": "friend",
+      "label": "属するか敵対するかに回収されない",
+      "refs": [
+        "draft",
+        "correctability"
+      ]
+    },
+    {
+      "from": "tourist",
+      "to": "dual",
+      "label": "二つの仕組みを横切る",
+      "refs": [
+        "postal"
+      ]
+    },
+    {
+      "from": "derivatives",
+      "to": "tourist",
+      "label": "既存の場所に一時立ち入る点が似る",
+      "refs": [
+        "derivative"
+      ]
+    },
+    {
+      "from": "tourist",
+      "to": "misdelivery",
+      "label": "予定外の接点をもつ",
+      "refs": [
+        "hui",
+        "postal"
+      ]
+    },
+    {
+      "from": "misdelivery",
+      "to": "multitude",
+      "label": "接点を組み替える作用として読まれる",
+      "refs": [
+        "hui",
+        "interview"
+      ]
+    },
+    {
+      "from": "multitude",
+      "to": "time",
+      "label": "その場で結束を確定しない",
+      "refs": [
+        "interview"
+      ]
+    },
+    {
+      "from": "time",
+      "to": "family",
+      "label": "時間の経過が橋になると著者は説明",
+      "refs": [
+        "interview",
+        "correctability"
+      ]
+    },
+    {
+      "from": "multitude",
+      "to": "family",
+      "label": "持続の手がかりを探す",
+      "refs": [
+        "family",
+        "interview"
+      ]
+    },
+    {
+      "from": "tourist",
+      "to": "family",
+      "label": "偶然は共通でも離れやすさは逆",
+      "refs": [
+        "family",
+        "correctability"
+      ]
+    },
+    {
+      "from": "touch",
+      "to": "uncanny",
+      "label": "見慣れた画面との関係を問い直す（本案内の比較）",
+      "refs": [
+        "touch",
+        "uncanny"
+      ]
+    },
+    {
+      "from": "time",
+      "to": "anxiety",
+      "label": "先の関係を確定できない（本案内の読解）",
+      "refs": [
+        "anxiety",
+        "interview"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "threshold",
+      "title": "来訪の入口：右の三つとどう関わるか",
+      "center": "tourist",
+      "members": [
+        "friend",
+        "dual",
+        "derivatives"
+      ],
+      "note": "友か敵か、国境を越えたか、作品を借りたか。帰属を証明せずにほかの場所へ触れる仕方を比べる。"
+    },
+    {
+      "id": "stay",
+      "title": "帰った後：偶然の接点から残る関係へ",
+      "center": "multitude",
+      "members": [
+        "misdelivery",
+        "time",
+        "family"
+      ],
+      "note": "出会うことと関係が続くことの間に、何を置けばいいか。"
+    },
+    {
+      "id": "uncertainty",
+      "title": "時間があるから、あとで意味も変わる",
+      "center": "time",
+      "members": [
+        "multitude",
+        "family",
+        "anxiety"
+      ],
+      "note": "その場で決め切れないことを、行動を避ける理由にも、行動する余地にもできる。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "outside",
+      "title": "味方を増やすのではなく、味方かどうかを聞かない",
+      "steps": [
+        {
+          "label": "出発",
+          "text": "他者を尊重せよという命令にうんざりする人も、個人的な目的で暮らしの外へ出かける。",
+          "refs": [
+            "tourism"
+          ]
+        },
+        {
+          "label": "仕組み",
+          "text": "旅先で売買に参加することと、同じ政治共同体の成員になることは別々に起こる。",
+          "refs": [
+            "layers",
+            "postal"
+          ]
+        },
+        {
+          "label": "帰結",
+          "text": "立場を決めていない訪問者が近づける入口を、政治と関係ない雑音として消さない。",
+          "refs": [
+            "interview",
+            "correctability"
+          ]
+        },
+        {
+          "label": "留保",
+          "text": "近づけることは、議決や長期の責任をすでに担うことではない。",
+          "refs": [
+            "uno",
+            "hui"
+          ]
+        }
+      ],
+      "limit": "旅する人の善意を仮定しなくても成り立つ読み。ただし移動の格差や土地に生活する人の権利を解消するものではない。",
+      "refs": [
+        "tourism",
+        "postal",
+        "interview",
+        "uno"
+      ]
+    },
+    {
+      "id": "staying",
+      "title": "出会いが続く仕組みは、どうやって始まるか",
+      "steps": [
+        {
+          "label": "偶然",
+          "text": "たまたま見聞きしたことが、次の相手や行き先を変える。",
+          "refs": [
+            "hui"
+          ]
+        },
+        {
+          "label": "時間",
+          "text": "その場で相手と同じ目的を宣言しなくても、後で振り返ると関係になっていることがある。",
+          "refs": [
+            "interview"
+          ]
+        },
+        {
+          "label": "引受け",
+          "text": "東は、偶然出会った相手が簡単には取り替えられないことを、家族という言葉で考える。",
+          "refs": [
+            "family",
+            "correctability"
+          ]
+        },
+        {
+          "label": "切れ目",
+          "text": "観光客なら帰れる。家族の関係からは帰れないこともある。この違いは、偶然という共通点だけでは埋まらない。",
+          "refs": [
+            "interview",
+            "correctability"
+          ]
+        }
+      ],
+      "limit": "時間を挟む筋道は著者のインタビューを手がかりにした再構成。増補版に失われた章が収録されたとは言わない。",
+      "refs": [
+        "hui",
+        "interview",
+        "family",
+        "correctability"
+      ]
+    },
+    {
+      "id": "inputs",
+      "title": "二つの補遺を、結論ではなく問いから読む",
+      "steps": [
+        {
+          "label": "見る／触る",
+          "text": "画面から情報を受け取るだけでなく、同じ面で介入して表示を変えられる。",
+          "refs": [
+            "touch"
+          ]
+        },
+        {
+          "label": "知らない／決まっていない",
+          "text": "こちらの情報が不足する場合と、そもそも結果がまだ決まっていない場合を区別する。",
+          "refs": [
+            "anxiety"
+          ]
+        },
+        {
+          "label": "共通の問い",
+          "text": "相手は観察するだけの対象か、接触の後にこちらの予想を変えうる相手か。これは二つの連載を並べた本案内の問いで、東の統一的な定式ではない。",
+          "refs": [
+            "touch",
+            "anxiety"
+          ]
+        }
+      ],
+      "limit": "触視的平面の議論から確率論が導かれるわけではない。二章の正式な本文は要照合。",
+      "refs": [
+        "edition",
+        "touch",
+        "anxiety"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "maps",
+      "title": "同じ場所の二枚の地図",
+      "context": "同じ空港で予約と入国審査を経験する例（本案内の例）を二つに分ける。",
+      "sides": [
+        {
+          "label": "グローバルな仕組み",
+          "support": "国をまたいで交通手段や商品を探せる。",
+          "limit": "契約できることは入国・滞在できることを保証しない。",
+          "refs": [
+            "layers",
+            "postal"
+          ]
+        },
+        {
+          "label": "国民国家の仕組み",
+          "support": "所属によって権利や資格が異なる。",
+          "limit": "国境があっても経済的・文化的な接触がゼロになるわけではない。",
+          "refs": [
+            "layers",
+            "postal",
+            "uno"
+          ]
+        }
+      ],
+      "synthesis": "どちらかの地図が正しいのではなく、同じ人が同じ日に重ねて通る。観光客は重なりを見えるものにする。",
+      "refs": [
+        "layers",
+        "postal",
+        "uno"
+      ],
+      "sectionIds": [
+        "layers",
+        "tourist",
+        "counter"
+      ]
+    },
+    {
+      "id": "stay-or-go",
+      "title": "帰れる関係と、帰っても続く関係",
+      "context": "東が第1部から第2部へ移るときの飛躍を見逃さない。",
+      "sides": [
+        {
+          "label": "観光客",
+          "support": "短時間だけ関わるから、まだ仲間でない人にも近づける。",
+          "limit": "短時間も歓迎されない場合はあり、時間の短さから相互性は生まれない。",
+          "refs": [
+            "tourism",
+            "correctability"
+          ]
+        },
+        {
+          "label": "家族をモデルにした関係",
+          "support": "相手をそのつど選び直せず、未確定の先も引き受ける。",
+          "limit": "続くこと自体は善ではない。離れられなさが負担になりうる。",
+          "refs": [
+            "family",
+            "correctability",
+            "interview"
+          ]
+        }
+      ],
+      "synthesis": "偶然は両方にある。長く続くために必要な条件こそ、橋の上で考えたい。",
+      "refs": [
+        "interview",
+        "correctability"
+      ],
+      "sectionIds": [
+        "duration",
+        "family",
+        "counter"
+      ]
+    },
+    {
+      "id": "scale",
+      "title": "国家間の枠組みからか、行き先がずれる個人からか",
+      "context": "ユク・ホイによる比較。柄谷と東の全思想を二分するという意味ではない。",
+      "sides": [
+        {
+          "label": "柄谷行人の世界共和国",
+          "support": "ホイは平和を考えるための国家間の枠組みを出発点と読む。",
+          "limit": "個人の出会いを考えないという意味ではない。",
+          "refs": [
+            "hui"
+          ]
+        },
+        {
+          "label": "東浩紀の観光客",
+          "support": "ホイは越境する個人の形象からネットワークの変更可能性を探ると読む。",
+          "limit": "個人の訪問だけで制度や平和をつくれるとは示していない。",
+          "refs": [
+            "hui",
+            "postal",
+            "uno"
+          ]
+        }
+      ],
+      "synthesis": "何を守る規則がいるかという問いと、誰に近づけるかという問いを別々に受け取ると、一方を他方の代用品にしなくて済む。",
+      "refs": [
+        "hui",
+        "uno",
+        "postal"
+      ],
+      "sectionIds": [
+        "layers",
+        "misdelivery",
+        "counter"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "version",
+      "level": "foundation",
+      "q": "英訳の第4章に対応する増補版の章を、章題から見つけよう。",
+      "a": "Toward a Postal Multitude は「郵便的マルチチュードへ」。増補版の第5章。英訳で二次創作が番号のない補説になっており、番号をそのまま追うとずれる。",
+      "refs": [
+        "edition",
+        "eng",
+        "postal"
+      ],
+      "sectionIds": [
+        "versions"
+      ]
+    },
+    {
+      "id": "outsider",
+      "level": "foundation",
+      "q": "事情を見に来ただけの人が、友か敵かの二択から外れるのはなぜか。",
+      "a": "その場に顔を出すことと、運動への全面的な賛同・反対を表明することは同じでないから。政治ではないと思われた接点にも可能性がある。",
+      "refs": [
+        "interview",
+        "draft"
+      ],
+      "sectionIds": [
+        "tourist",
+        "outside"
+      ]
+    },
+    {
+      "id": "duplicate",
+      "level": "foundation",
+      "q": "東のいう二次創作は、どうして原作を丸写しすることではないのか。",
+      "a": "人物や舞台を借りつつ、元とは違う筋を作る。哲学史についても、著者自身の答えと、借りた言葉がいま役に立つ問いを取り違えない。",
+      "refs": [
+        "derivative",
+        "draft"
+      ],
+      "sectionIds": [
+        "derivative"
+      ]
+    },
+    {
+      "id": "airport",
+      "level": "compare",
+      "q": "空港で航空券の購入と入国審査が同時にあるとき、どの二つの層を見ているか。",
+      "a": "世界をまたぐ市場・流通と、国家が管轄する所属・資格。予約できることと、滞在が許されることは別。",
+      "refs": [
+        "layers",
+        "postal"
+      ],
+      "sectionIds": [
+        "layers"
+      ]
+    },
+    {
+      "id": "chance",
+      "level": "compare",
+      "q": "予定した電車に乗れなかった。いつそれを単なる失敗でなく「誤配」による関係と読めるか。",
+      "a": "乗れなかった事実だけでは失敗だが、その結果別の相手に会い、何に関わるかまで後で変わったなら、接点が組み替わったと説明できる。",
+      "refs": [
+        "hui",
+        "interview"
+      ],
+      "sectionIds": [
+        "misdelivery",
+        "duration"
+      ]
+    },
+    {
+      "id": "family",
+      "level": "compare",
+      "q": "観光客と家族がどちらも「偶然」から始まりうるのに、本書で接続が難しいのはなぜか。",
+      "a": "訪ねる人は帰れるが、家族を連帯の模型にすると、帰ったあとにも続く、相手を選び直せない時間が問題になる。東も両部の橋を十分には書けなかったと説明している。",
+      "refs": [
+        "family",
+        "interview",
+        "correctability"
+      ],
+      "sectionIds": [
+        "family",
+        "duration"
+      ]
+    },
+    {
+      "id": "host",
+      "level": "synthesis",
+      "q": "一日だけ訪れる人も町の決定に参加できる、と本書から直ちに結論してよいか。",
+      "a": "訪問という接点に価値があることと、そこでの決定権を誰が持つべきかは別。去った後の負担を誰が負うか、住民側が断れるかも考えなければならない。",
+      "refs": [
+        "uno",
+        "hui",
+        "layers"
+      ],
+      "sectionIds": [
+        "counter",
+        "layers"
+      ]
+    },
+    {
+      "id": "surface",
+      "level": "synthesis",
+      "q": "紙の地図とスマホの地図で、表示が次の行動に働き返す仕方を比べよう。",
+      "a": "どちらも進路を決める助けになる。スマホでは同じ画面への操作が次の表示を変え、それを見てさらに操作する。触視的平面の連載では、表示と入力の同居が出発点になる。",
+      "refs": [
+        "touch"
+      ],
+      "sectionIds": [
+        "touch"
+      ]
+    },
+    {
+      "id": "uncertain",
+      "level": "synthesis",
+      "q": "「きっともう出会っていたが知らなかった」と「まだ誰に会うか決まっていない」を分けると、何が見えるか。",
+      "a": "前者は既に起きたことを十分に知らない状態。後者は出来事そのものが開かれている状態。情報を集めれば見えることと、行動して初めて何が起きるかが決まることを区別できる。",
+      "refs": [
+        "anxiety",
+        "interview"
+      ],
+      "sectionIds": [
+        "anxiety",
+        "duration"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "前付け",
+      "question": "この案内がいう「増補版」と「英訳版」はどう違うか。",
+      "state": "書誌・序文公開範囲",
+      "refs": [
+        "edition",
+        "catalog",
+        "eng",
+        "preface",
+        "pref-en"
+      ]
+    },
+    {
+      "label": "第1部",
+      "question": "出入りするだけの人が、二つの政治の地図をどう横切るか。",
+      "state": "英訳の各章冒頭と著者草稿を確認",
+      "refs": [
+        "tourism",
+        "derivative",
+        "politics",
+        "layers",
+        "postal",
+        "draft"
+      ]
+    },
+    {
+      "label": "第2部",
+      "question": "偶然の出会いに、なぜ続いてしまう関係が重ねられるか。",
+      "state": "英訳各章冒頭と著者の自己解説",
+      "refs": [
+        "family",
+        "uncanny",
+        "dost",
+        "interview",
+        "correctability"
+      ]
+    },
+    {
+      "label": "補遺",
+      "question": "画面への介入と、事態の未決定性から何を問えるか。",
+      "state": "目次・著者の関連連載冒頭のみ",
+      "refs": [
+        "edition",
+        "touch",
+        "anxiety"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "前付け・はじめに",
+      "title": "増補版で加わった入口",
+      "sectionIds": [
+        "versions"
+      ],
+      "note": "存在と収録順は公式目次で確認。増補版の「はじめに」本文は未照合。",
+      "state": "missing",
+      "refs": [
+        "edition",
+        "catalog"
+      ]
+    },
+    {
+      "part": "前付け・初版への序文",
+      "title": "一冊であり雑誌でもある",
+      "sectionIds": [
+        "versions"
+      ],
+      "note": "UrbanomicのPrefaceで著者が記す初版の経緯と過去著作の関係を確認。増補版の邦文では未照合。",
+      "state": "partial",
+      "refs": [
+        "edition",
+        "preface"
+      ]
+    },
+    {
+      "part": "前付け・中国語繁体字版への序文",
+      "title": "繁体字版への序文",
+      "sectionIds": [
+        "versions"
+      ],
+      "note": "収録を公式目次で確認。序文本文は未取得。",
+      "state": "missing",
+      "refs": [
+        "edition"
+      ]
+    },
+    {
+      "part": "前付け・英語版への序文",
+      "title": "大学の外へ哲学を届ける",
+      "sectionIds": [
+        "versions",
+        "tourist"
+      ],
+      "note": "webゲンロンの公開範囲で著者が観光客の概念を実践に結び付ける。未公開部分と増補版の版面は未照合。",
+      "state": "partial",
+      "refs": [
+        "edition",
+        "pref-en"
+      ]
+    },
+    {
+      "part": "第1章",
+      "title": "観光",
+      "sectionIds": [
+        "tourist"
+      ],
+      "note": "英訳冒頭。「他者を尊重しよう」という要請に疲れた人にも届く別の入口を考える。",
+      "state": "partial",
+      "refs": [
+        "tourism"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "二次創作",
+      "sectionIds": [
+        "derivative"
+      ],
+      "note": "英訳のSupplement冒頭と後章の刊行前草稿。既存作品の使い方から哲学史への比喩をつかむ。",
+      "state": "partial",
+      "refs": [
+        "derivative",
+        "draft"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "政治とその外部",
+      "sectionIds": [
+        "outside"
+      ],
+      "note": "ルソーの政治と文学は英訳冒頭、シュミットの友敵理論は刊行前草稿の公開範囲。章全体の論証は未取得。",
+      "state": "partial",
+      "refs": [
+        "politics",
+        "draft"
+      ]
+    },
+    {
+      "part": "第4章",
+      "title": "二層構造",
+      "sectionIds": [
+        "layers",
+        "counter"
+      ],
+      "note": "英訳冒頭で、家族・国家・普遍が一列につながるという想定の再検討を確認。",
+      "state": "partial",
+      "refs": [
+        "layers",
+        "postal"
+      ]
+    },
+    {
+      "part": "第5章",
+      "title": "郵便的マルチチュードへ",
+      "sectionIds": [
+        "misdelivery",
+        "duration"
+      ],
+      "note": "英訳冒頭で二層を往復する観光客、書評とインタビューで誤配と持続への解釈を確認。後者を章の直接引用と混同しない。",
+      "state": "partial",
+      "refs": [
+        "postal",
+        "hui",
+        "interview"
+      ]
+    },
+    {
+      "part": "第6章",
+      "title": "家族",
+      "sectionIds": [
+        "family",
+        "duration"
+      ],
+      "note": "英訳冒頭の家族という候補と、著者が後に述べた家族への接続の不足を対照する。",
+      "state": "partial",
+      "refs": [
+        "family",
+        "interview",
+        "correctability"
+      ]
+    },
+    {
+      "part": "第7章",
+      "title": "不気味なもの",
+      "sectionIds": [
+        "uncanny"
+      ],
+      "note": "英訳冒頭に現れる情報社会論の旧構想を確認。家族論と接続していく後半は未照合。",
+      "state": "partial",
+      "refs": [
+        "uncanny"
+      ]
+    },
+    {
+      "part": "第8章",
+      "title": "ドストエフスキーの最後の主体",
+      "sectionIds": [
+        "dostoevsky"
+      ],
+      "note": "英訳冒頭で文学へ向かう問いを確認。章が最後に提出する答えは未照合。",
+      "state": "partial",
+      "refs": [
+        "dost"
+      ]
+    },
+    {
+      "part": "第9章",
+      "title": "触視的平面について",
+      "sectionIds": [
+        "touch"
+      ],
+      "note": "増補版の本文は未取得。著者連載の公開範囲は主題への入口であり、章本文の代用ではない。",
+      "state": "missing",
+      "refs": [
+        "edition",
+        "touch"
+      ]
+    },
+    {
+      "part": "第10章",
+      "title": "郵便的不安について",
+      "sectionIds": [
+        "anxiety"
+      ],
+      "note": "増補版の本文は未取得。著者連載の公開範囲から不確かさを区別する導入だけを案内。",
+      "state": "missing",
+      "refs": [
+        "edition",
+        "anxiety"
+      ]
+    }
+  ],
+  "gaps": [
+    "2023年増補版の日本語全文は確認していません。英語版から扱うのは公開されている各章の冒頭で、リンクに記載の書籍頁を全部読めるわけではありません。",
+    "増補版の「はじめに」、繁体字版序文、第9・10章の本文は未取得です。章の存在・並びは公式目次に基づき、関連連載は論点への入口に限りました。",
+    "2016年の草稿、2017年刊行後発言、2023年の姉妹編、ユク・ホイの読みを、増補版本文の直接的な記述と区別しました。"
+  ],
+  "claimEvidence": [
+    {
+      "id": "edition",
+      "claim": "増補版の二部八章の後に補遺二章がある。",
+      "sectionId": "versions",
+      "locator": "ゲンロンの公式目次「補遺」まで、およびISBN情報の行。",
+      "refs": [
+        "edition",
+        "catalog"
+      ]
+    },
+    {
+      "id": "number",
+      "claim": "英訳は二次創作を番号のない補説に置く。増補版で章番号が一つずれる。",
+      "sectionId": "versions",
+      "locator": "Urbanomic Contents の On Derivative Works と直後の番号／ゲンロン目次第2・3章。",
+      "refs": [
+        "edition",
+        "eng"
+      ]
+    },
+    {
+      "id": "starting",
+      "claim": "東は抽象的な他者より、観光客から他者の哲学を始める。",
+      "sectionId": "tourist",
+      "locator": "Urbanomic「1. Tourism」公開抜粋の最終三段落。人々が他者に疲れたという診断から新しい入口を示す。",
+      "refs": [
+        "tourism"
+      ]
+    },
+    {
+      "id": "bystander",
+      "claim": "デモに参加を決めず、様子を見に行った人も観光客と考えうると東は答えている。",
+      "sectionId": "tourist",
+      "locator": "ブクログ通信・前編「『郵便的マルチチュード』と呼んだものは『持続可能な原理』」内、野次馬への回答。",
+      "refs": [
+        "interview"
+      ]
+    },
+    {
+      "id": "fanworks",
+      "claim": "東は二次創作を、既存の登場人物や舞台で異なる物語を作る行為として紹介する。",
+      "sectionId": "derivative",
+      "locator": "Urbanomic「Supplement: On Derivative Works」、2001年の著書を振り返った後の段落。",
+      "refs": [
+        "derivative"
+      ]
+    },
+    {
+      "id": "history",
+      "claim": "東は自分の観光を軸とする哲学史読解を二次創作として差し出す。",
+      "sectionId": "derivative",
+      "locator": "webゲンロン掲載草稿「第3章　友敵、動物、匿名」の冒頭、『政治的なものの概念』見出しの前。",
+      "refs": [
+        "draft"
+      ]
+    },
+    {
+      "id": "schmitt",
+      "claim": "東の草稿によれば、シュミットは政治的なものを友と敵の区別から説明した。",
+      "sectionId": "outside",
+      "locator": "webゲンロンの草稿『政治的なものの概念』の節、理論の紹介と判断の例が並ぶ段落。",
+      "refs": [
+        "draft"
+      ]
+    },
+    {
+      "id": "rousseau",
+      "claim": "英訳第2章は、ルソーが民主主義の思想家と恋愛を描く作家の両方であるという問いから始める。",
+      "sectionId": "outside",
+      "locator": "Urbanomic「2. Politics and its Outside」冒頭から Cassirer に触れる段落まで。",
+      "refs": [
+        "politics"
+      ]
+    },
+    {
+      "id": "linear",
+      "claim": "家族から国民、さらに世界市民へと進む一方向の図式に、東は疑問を投げかける。",
+      "sectionId": "layers",
+      "locator": "Urbanomic「3. Stratified World」冒頭、linear history の段落。",
+      "refs": [
+        "layers"
+      ]
+    },
+    {
+      "id": "crossing",
+      "claim": "二層の併存を前提として、観光客をその間を横切るものと呼ぶ。",
+      "sectionId": "layers",
+      "locator": "Urbanomic「4. Toward a Postal Multitude」内の What is the tourist? で始まる段落。",
+      "refs": [
+        "postal"
+      ]
+    },
+    {
+      "id": "bad-routing",
+      "claim": "ホイは、単なるシステムの機能不全と新しい接点を生む偶然を区別する。",
+      "sectionId": "misdelivery",
+      "locator": "ホイ書評、「なぜ誤配はひとつの抵抗になるのだろうか？」とその直後の東京行きを例にする二段落。",
+      "refs": [
+        "hui"
+      ]
+    },
+    {
+      "id": "duration",
+      "claim": "東が持続を郵便的マルチチュードの狙いとし、後から初めて関係の意味が分かると説明する。",
+      "sectionId": "duration",
+      "locator": "ブクログ通信前編「持続可能な原理」と「『後からしか分からない』ということは『間違えることもある』」。",
+      "refs": [
+        "interview"
+      ]
+    },
+    {
+      "id": "bridge",
+      "claim": "東は観光客から家族への接続を前著で十分に理論化できなかったと書く。",
+      "sectionId": "family",
+      "locator": "『訂正可能性の哲学』の公開抜粋「家族的なものとその敵」冒頭の前著を顧みる段落。",
+      "refs": [
+        "family",
+        "correctability"
+      ]
+    },
+    {
+      "id": "uncanny",
+      "claim": "東は情報技術の本質を不気味さで語ろうとした未刊の構想を振り返る。",
+      "sectionId": "uncanny",
+      "locator": "Urbanomic「6. The Uncanny」、working title と In a word で始まる段落。",
+      "refs": [
+        "uncanny"
+      ]
+    },
+    {
+      "id": "dost",
+      "claim": "第8章の英訳の冒頭は、確かな信仰や正義を失った時代の文学としてドストエフスキーを呼ぶ。",
+      "sectionId": "dostoevsky",
+      "locator": "Urbanomic「7. Dostoevsky’s Final Subject」冒頭の Why Dostoevsky?。",
+      "refs": [
+        "dost"
+      ]
+    },
+    {
+      "id": "touch",
+      "claim": "東の公開連載はタッチパネルを表示と入力の両方を担う面として扱う。",
+      "sectionId": "touch",
+      "locator": "webゲンロン「触視的平面の誕生」（連載9回）、タッチパネルの三つの特徴を示す冒頭。",
+      "refs": [
+        "touch"
+      ]
+    },
+    {
+      "id": "anxiety",
+      "claim": "東の公開連載は、認識の不確かさと出来事自体の未確定を区別する。",
+      "sectionId": "anxiety",
+      "locator": "webゲンロン「郵便的不安と生権力」（連載21回）、probability と蓋然性・確率の段落。",
+      "refs": [
+        "anxiety"
+      ]
+    },
+    {
+      "id": "karatani",
+      "claim": "ホイは、柄谷の世界共和国と東の観光客で、国家と個人という出発点が違うと論じる。",
+      "sectionId": "counter",
+      "locator": "『ケーニヒスベルク人の夢をたどる観光客』冒頭、カントとヘーゲルに関する比較の段落。",
+      "refs": [
+        "hui"
+      ]
+    },
+    {
+      "id": "democracy",
+      "claim": "宇野は、土地の固定的構成員を前提とする民主主義に、中途半端に関わる人の立場を問う。",
+      "sectionId": "counter",
+      "locator": "webゲンロン「観光客の民主主義は可能か」公開抜粋、宇野が論点を明示する冒頭。",
+      "refs": [
+        "uno"
+      ]
+    }
+  ],
+  "seo": {
+    "title": "東浩紀『観光客の哲学 増補版』の要約｜誤配・二層構造・家族を図で読む",
+    "description": "東浩紀『観光客の哲学 増補版』を、友でも敵でもない観光客、予定外の関係を生む誤配、なぜ家族が登場するのかという三つの問いから解説。公式目次と公開抜粋を確かめ、二つの補遺への入口も示します。",
+    "primaryKeyword": "観光客の哲学",
+    "intro": "見物に来ただけの人に、味方か敵かを先に聞かない。その小さな接点が帰った後も残るとしたら、何が起きているのか。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads 過去の指標（日本・日本語、2025年12月〜2026年11月）。正規化された表記での月平均。",
+    "suggestSource": "Google 検索候補（観光客の哲学、郵便的マルチチュード、東浩紀 誤配）。一致回数は提示された候補だけの集計。",
+    "competitionNote": "広告競合指数は自然検索順位の難度ではない。未計測の解説見出しは編集上の候補。",
+    "keywords": [
+      {
+        "keyword": "観光客の哲学",
+        "normalized": "観光 客 の 哲学",
+        "monthlySearches": 390,
+        "adsCompetitionIndex": 25,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "書名の中心需要。冒頭で2023年の増補版と確認範囲を示す。"
+      },
+      {
+        "keyword": "観光客の哲学 増補版",
+        "normalized": "観光 客 の 哲学 増補 版",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 24,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "新版の章構成と補遺を確認する意図。"
+      },
+      {
+        "keyword": "東浩紀 観光客の哲学",
+        "normalized": "東 浩紀 観光 客 の 哲学",
+        "monthlySearches": 50,
+        "adsCompetitionIndex": 21,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "著者と対象書の同定。"
+      },
+      {
+        "keyword": "観光客の哲学 要約",
+        "normalized": "観光 客 の 哲学 要約",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "友敵、誤配、家族を一つの問題として整理する。"
+      },
+      {
+        "keyword": "触視的平面",
+        "normalized": "触 視 的 平面",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "補遺第9章を関連連載から読み始める。"
+      },
+      {
+        "keyword": "訂正可能性の哲学",
+        "normalized": "訂正 可能 性 の 哲学",
+        "monthlySearches": 720,
+        "adsCompetitionIndex": 26,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "姉妹編の全文解説は別の検索意図。著者の自己批判の公開箇所のみ参照。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "観光客の哲学 要約",
+        "intent": "帰属の外で出会い、関係が残る条件をとらえる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "東浩紀 観光客 誤配",
+        "intent": "主要概念の定義と関係を把握する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "map",
+        "keyword": "観光客の哲学 関係図",
+        "intent": "友・敵から外れる人と二層を図で読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "東浩紀 観光客の哲学",
+        "intent": "各論点の前提、結論、留保を区別する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "観光客の哲学 比較",
+        "intent": "観光客と家族、国家と個人の出発点を比べる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "観光客の哲学 読書会",
+        "intent": "身近な出来事を使って概念を説明し直す",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "観光客の哲学 増補版",
+        "intent": "日本語版・英訳・連載で確かめた範囲を切り分ける",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "観光客の哲学 増補版",
+        "intent": "全10章と序文の位置を公式目次からたどる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "観光客の哲学",
+        "intent": "著者、版、正規抜粋への入口",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "観光客の哲学 根拠",
+        "intent": "具体的な各章の冒頭と著者発言へ戻る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-versions",
+        "keyword": "観光客の哲学 増補版",
+        "intent": "増補版と英訳を混ぜないための読書地図",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-tourist",
+        "keyword": "観光客の哲学 要約",
+        "intent": "観光客は、なぜ立派な世界市民でなくてよいか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-derivative",
+        "keyword": "観光客の哲学 二次創作",
+        "intent": "原作を大切にすることと、原作を使って遊ぶこと",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-outside",
+        "keyword": "観光客の哲学 友敵",
+        "intent": "友か敵か、と尋ねる前にいた人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-layers",
+        "keyword": "観光客の哲学 二層構造",
+        "intent": "空港を一歩進むと、別の地図になる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-misdelivery",
+        "keyword": "東浩紀 観光客 誤配",
+        "intent": "道を間違えた話が、旅の目的を変えるとき",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-duration",
+        "keyword": "郵便的マルチチュード",
+        "intent": "一度顔を出すことと、次の年も顔を合わせること",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-family",
+        "keyword": "観光客の哲学 家族",
+        "intent": "帰りの切符を持つ人に、なぜ家族の話をするのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-uncanny",
+        "keyword": "観光客の哲学 不気味なもの",
+        "intent": "知っているものが、知らない顔をする",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-dostoevsky",
+        "keyword": "観光客の哲学 ドストエフスキー",
+        "intent": "結びでドストエフスキーに向かう理由",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-touch",
+        "keyword": "触視的平面",
+        "intent": "画面は見る場所か、触ると返事がくる場所か",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-anxiety",
+        "keyword": "東浩紀 郵便的不安",
+        "intent": "もう決まっていることを知らないのか、まだ何も決まっていないのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-counter",
+        "keyword": "観光客の哲学 批判",
+        "intent": "訪ねる自由が、迎える側の負担になるとき",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-tourist",
+        "keyword": "観光客の哲学 観光客",
+        "intent": "帰属を決めずに訪ねる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-friend",
+        "keyword": "観光客の哲学 友／敵",
+        "intent": "誰が自分たちの側か",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-derivatives",
+        "keyword": "観光客の哲学 二次創作",
+        "intent": "借りたものを別の筋へ運ぶ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-dual",
+        "keyword": "観光客の哲学 二層構造",
+        "intent": "交通の地図と帰属の地図",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-misdelivery",
+        "keyword": "観光客の哲学 誤配",
+        "intent": "予定外の受け手とつながる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-multitude",
+        "keyword": "観光客の哲学 郵便的マルチチュード",
+        "intent": "その場の一致から逆算しない連帯",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-time",
+        "keyword": "観光客の哲学 事後性",
+        "intent": "意味は後ろからも変わる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-family",
+        "keyword": "観光客の哲学 家族",
+        "intent": "選び切れない相手と続く",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-uncanny",
+        "keyword": "観光客の哲学 不気味なもの",
+        "intent": "近くにあるのに思い通りでない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-touch",
+        "keyword": "触視的平面",
+        "intent": "見る面が入力も受け取る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-anxiety",
+        "keyword": "観光客の哲学 郵便的不安",
+        "intent": "結果のほうも開かれている",
+        "evidence": "editorial_candidate"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://shop.genron.co.jp/products/22113",
+        "note": "公式目次とISBNで対象版を識別できる。こちらでは増補版と英訳の章対応を付ける。"
+      },
+      {
+        "url": "https://booklog.jp/hon/interview/azuma-hiroki-20170920",
+        "note": "初版について著者が書かなかった接続を話している。初版・増補版・姉妹編をごちゃまぜにしない。"
+      },
+      {
+        "url": "https://webgenron.com/articles/bookreview_019",
+        "note": "先行書評にある誤配の反例と柄谷との比較を、図と読解に対応させる。"
+      }
+    ],
+    "angle": "観光客の価値を出会いの数で語らない。帰っても残る関係はどう始まるのか、著者自身が認めた第1部と第2部の切れ目を案内の軸にする。"
+  }
+}

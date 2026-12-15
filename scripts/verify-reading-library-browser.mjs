@@ -57,7 +57,7 @@ try {
         assert.equal(await spoiler.getAttribute("open"),"");
       }else{assert.equal(await spoiler.count(),0);}
       await page.locator("#sources").waitFor();
-      if(slug==="capek-rur"){assert.equal(await page.locator("#timeline ol li").count(),5);assert.equal(await page.locator("#timeline").isVisible(),true);assert.equal(await page.locator("#comparisons .library-comparison").count(),2);assert.equal(await page.locator("#claim-evidence .library-prose").count(),14);assert.equal(await page.locator(".library-hub-center").count(),4);}
+      if(slug==="capek-rur"){assert.equal(await page.locator("#timeline ol li").count(),5);assert.equal(await page.locator("#timeline").isVisible(),true);assert.equal(await page.locator("#comparisons .library-comparison").count(),2);assert.equal(await page.locator("#claim-evidence .library-prose").count(),seo.claimEvidence.length);assert.match(await page.locator("#concept-damon").textContent(),/原語版/);assert.equal(await page.locator(".library-hub-center").count(),4);}
       if(slug==="capek-rur"){
         const fold=page.locator("#relation-details");
         const edges=fold.locator(".library-edge");
@@ -65,7 +65,7 @@ try {
         assert.equal(await edges.first().isVisible(),false);
         const before=await page.evaluate(()=>document.documentElement.scrollHeight);
         await fold.locator("summary").click();
-        assert.equal(await edges.count(),13);
+        assert.equal(await edges.count(),seo.relations.length);
         assert.equal(await edges.first().isVisible(),true);
         const after=await page.evaluate(()=>document.documentElement.scrollHeight);
         assert(after>before,"Collapsing relation list should reduce the default reading length");

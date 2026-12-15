@@ -1444,13 +1444,13 @@
       "author": "Karl Marx",
       "authorJa": "カール・マルクス",
       "country": "ドイツ",
-      "year": 1846,
+      "year": 1932,
       "genre": [
         "哲学",
         "政治思想"
       ],
-      "descriptionJa": "「意識は生活を規定するのではなく、生活が意識を規定する」。唯物史観の宣言書として知られるマルクス=エンゲルスの共同著作。イデオロギーの社会的根源を暴き、後の社会理論の基盤を作った。",
-      "whyReadJa": "マルクス主義の核心的な概念（上部構造・下部構造）の出典。社会を批判的に見る視点の基本。",
+      "descriptionJa": "マルクスとエンゲルスが1845〜46年に執筆したドイツ哲学・社会主義への批判の草稿。現存する草稿全体が刊行されたのは1932年。完成した単一の体系書ではなく、生活の物質的条件、分業、所有、支配的な観念などをめぐる複数の論考を後世の編集によって読む作品である。",
+      "whyReadJa": "思想の内容だけでなく、思想が成立する社会的条件を考えたい人へ。後年のマルクスの経済学をそのまま要約した本ではない。まずフォイエルバッハ章の論点を追い、版による草稿の配列の違いに注意する。",
       "tags": [
         "唯物史観",
         "イデオロギー",
@@ -1458,11 +1458,39 @@
         "マルクス"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/14918283-L.jpg",
-      "selectionReasonJa": "唯物史観を宣言した、マルクス=エンゲルスの共同著作。",
+      "selectionReasonJa": "1845〜46年の共同草稿と1932年の全体刊行を区別し、観念・生産・社会関係の結びつきを読むための一冊。",
       "titleEn": "The German Ideology",
-      "descriptionEn": "It is not consciousness that determines life, but life that determines consciousness. This joint work of Marx and Engels, known as the manifesto of the materialist conception of history, inverts the relation between ideas and social existence. Exposing the social roots of ideology, it laid the foundation of later social theory and remains the clearest statement of historical materialism and the base-superstructure model.",
-      "whyReadEn": "The source of Marxism's core concepts, base and superstructure, and the clearest statement of historical materialism. It is the basics of a critical view of society, and much shorter in spirit than its reputation suggests. Read it before the Manifesto.",
-      "asin": "440602591X"
+      "descriptionEn": "Marx and Engels drafted this critique of German philosophy and socialism in 1845–46. The surviving manuscripts were first published in full in 1932. Rather than a finished systematic treatise, it brings together arguments about material life, division of labor, property and dominant ideas.",
+      "whyReadEn": "For readers interested in the social conditions of ideas. Start with the Feuerbach chapter and distinguish its arguments from Marx's later economic writings; editorial arrangements of the manuscripts can differ.",
+      "asin": "440602591X",
+      "sources": [
+        {
+          "label": "Marx/Engels Internet Archive：フォイエルバッハ章の目次・書誌",
+          "url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01.htm"
+        },
+        {
+          "label": "International Review of Social History：草稿と刊行史",
+          "url": "https://doi.org/10.1017/S0020859000002029"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "観念そのものへの批判と、観念を生む生活条件への問いを読み分ける。",
+        "spoilerScope": "フォイエルバッハ章の構成と刊行史。",
+        "sections": [
+          {
+            "heading": "最初に版と年代を確認する",
+            "body": "1845〜46年は執筆時期であり、現存する草稿全体が刊行されたのは1932年。読んでいる版がどの草稿をどの順序に並べているか、解説や目次を確認する。"
+          },
+          {
+            "heading": "物質的な生活から考える",
+            "body": "フォイエルバッハ章の唯物論的方法の前提と歴史の基礎条件に関する箇所を読む。観念についての主張と、生活を維持する生産や社会関係についての主張を区別する。"
+          },
+          {
+            "heading": "分業・所有・支配的観念をつなぐ",
+            "body": "同章の支配階級と支配的観念、分業、国家・法と所有の関係という論点を追う。後年の著作の用語を先回りして当てはめず、この草稿で何が論証されているかを確かめる。"
+          }
+        ]
+      }
     },
     {
       "slug": "the-communist-manifesto",

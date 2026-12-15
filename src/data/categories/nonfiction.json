@@ -639,8 +639,8 @@
         "ノンフィクション",
         "科学"
       ],
-      "descriptionJa": "メンデルからCRISPRまで、遺伝学の全歴史を、自らの家族の精神疾患の歴史と重ねながら描く大著。ヒトゲノムが私たちに何を約束し、何を脅かすのか——「運命」をめぐる科学と哲学の対話。",
-      "whyReadJa": "『がんの皇帝』の著者による、遺伝子の決定版歴史書。生命科学の全体像を掴みたい人に。",
+      "descriptionJa": "2016年刊の科学史ノンフィクション。医師・研究者のシッダールタ・ムカジーは、遺伝の仕組みをめぐる研究史を、家族の病気をめぐる自身の問いや遺伝学の社会的・倫理的な問題と重ねる。メンデルの研究から遺伝子操作技術までを扱うが、現在の研究成果を網羅する最新の教科書ではない。",
+      "whyReadJa": "遺伝学の発見史と、発見が個人や社会に及ぼす意味を一緒に考えたい人へ。遺伝的な可能性と発症を区別することが重要になる。病気の個別リスクや遺伝子検査の判断には別の専門資料が必要。",
       "tags": [
         "科学",
         "遺伝子",
@@ -648,10 +648,38 @@
         "歴史"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/11320163-L.jpg",
-      "selectionReasonJa": "遺伝子の全歴史を家族の歴史と重ねて描く、生命科学の決定版。",
+      "selectionReasonJa": "科学史・家族の経験・技術の倫理という三つの視点から遺伝を読み解く2016年の著作。",
       "titleEn": "The Gene: An Intimate History",
-      "descriptionEn": "A sweeping history of genetics, from Mendel to CRISPR, interwoven with the author's own family history of mental illness. What does the human genome promise us, and what does it threaten? A dialogue between science and philosophy over the meaning of 'fate.'",
-      "whyReadEn": "The definitive history of the gene, from the author of The Emperor of All Maladies. For anyone who wants the big picture of life science."
+      "descriptionEn": "Mukherjee's 2016 history of genetics combines scientific discovery with questions raised by his family's experience of illness and the social and ethical consequences of genetic knowledge. It is a historical account, not a current clinical or comprehensive genetics textbook.",
+      "whyReadEn": "For readers who want to connect the history of heredity with questions about risk, identity and ethics. Distinguish genetic susceptibility from diagnosis and present-day medical guidance.",
+      "sources": [
+        {
+          "label": "Simon & Schuster：書籍紹介と抜粋",
+          "url": "https://www.simonandschuster.com/books/The-Gene/Siddhartha-Mukherjee/9781476733500"
+        },
+        {
+          "label": "Columbia University：著者インタビュー",
+          "url": "https://www.cuimc.columbia.edu/news/new-book-siddhartha-mukherjee-details-history-gene"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "著者の家族史、科学の発見、技術の利用という三つの問いを分ける。",
+        "spoilerScope": "作品の主題と著者の問題設定。",
+        "sections": [
+          {
+            "heading": "家族の経験は科学上の問いの出発点",
+            "body": "著者は大学のインタビューで、家族の経験と遺伝学の歴史を結びつけた理由を説明している。遺伝的な可能性と発症を区別する。家族の物語だけから原因や発症率を確定しない。"
+          },
+          {
+            "heading": "遺伝の仕組みを知ることと予測すること",
+            "body": "メンデルの研究を扱う出版社の抜粋を入口に、形質の受け継がれ方を説明する研究と、個々人の将来を予測する問題を読み分ける。遺伝子・環境・偶然の関係も著者の問題意識である。"
+          },
+          {
+            "heading": "技術が可能にすることと、許容すること",
+            "body": "CRISPRへの関心が執筆動機の一つだったと著者は語る。ゲノムを変えられるという技術的可能性と、それをどこまで利用すべきかという倫理的判断は別の問い。2016年の記述を現行の医療・規制情報として使わない。"
+          }
+        ]
+      }
     },
     {
       "slug": "the-emperor-of-all-maladies",
@@ -1066,8 +1094,8 @@
         "ノンフィクション",
         "科学"
       ],
-      "descriptionJa": "宇宙開発の陰で、計算を担った黒人女性数学者たち。「色付きの計算機室」で働いた彼女たちの実績と、人種と性別の二重の壁。映画『ドリーム』の原作。",
-      "whyReadJa": "人種差別と性差別の壁を越えた科学者たちの物語。",
+      "descriptionJa": "2016年刊の歴史ノンフィクション。第二次世界大戦期から宇宙開発の時代にかけて、NACAと後継のNASAで働いた黒人女性たちの仕事を描く。ドロシー・ヴォーン、メアリー・ジャクソン、キャサリン・ジョンソン、クリスティーン・ダーデンの軌跡を通じ、計算・研究・技術職と人種・性別による制度的な制約の関係を読む。映画『ドリーム』の原作。",
+      "whyReadJa": "宇宙飛行の成功だけでなく、その前段階の計算や航空研究、職務の分担に関心がある人へ。映画の場面を史実としてそのまま覚えるのではなく、NASAの人物資料と照らすと、人物ごとの時代と仕事内容を区別できる。",
       "tags": [
         "科学",
         "女性",
@@ -1075,10 +1103,46 @@
         "宇宙"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/10661694-L.jpg",
-      "selectionReasonJa": "宇宙開発を支えた黒人女性数学者たちを描く、映画『ドリーム』の原作。",
+      "selectionReasonJa": "計算担当者から技術者への職務の変化や、研究組織における機会の違いを追う科学技術史。",
       "titleEn": "Hidden Figures",
-      "descriptionEn": "Behind the space program stood Black women mathematicians who did the computing. This is the story of the women who worked in the 'colored computers' room, their accomplishments, and the double wall of race and gender they faced. The basis of the film Hidden Figures.",
-      "whyReadEn": "The story of scientists who broke through the walls of racism and sexism."
+      "descriptionEn": "Shetterly's 2016 nonfiction book follows Dorothy Vaughan, Mary Jackson, Katherine Johnson and Christine Darden through the history of aeronautical research and the space program. Their careers illuminate different kinds of computing and engineering work as well as institutional barriers at NACA and NASA.",
+      "whyReadEn": "For readers interested in the work behind aerospace achievements and the changing opportunities within research organizations. Compare the book with NASA's biographical records rather than treating film scenes as documentary evidence.",
+      "sources": [
+        {
+          "label": "HarperCollins提供書籍紹介（Google Books）",
+          "url": "https://books.google.com/books?id=26mpCgAAQBAJ"
+        },
+        {
+          "label": "NASA：Dorothy Vaughan",
+          "url": "https://www.nasa.gov/centers-and-facilities/langley/dorothy-j-vaughan/"
+        },
+        {
+          "label": "NASA：Mary Jackson",
+          "url": "https://www.nasa.gov/history/mary-w-jackson/"
+        },
+        {
+          "label": "NASA：2024年議会金メダルと書籍の位置づけ",
+          "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hidden-figures-honored-with-congressional-gold-medals/"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "人物の名前だけでなく、勤務時期、組織、職務を区別して読む。",
+        "spoilerScope": "人物の職歴と本の歴史的な範囲。映画の場面の再現はしない。",
+        "sections": [
+          {
+            "heading": "NACAの計算担当者からNASAへ",
+            "body": "NASAのヴォーンの資料では、1943年の採用、1949年の監督職、1958年の組織移行後のFORTRANの仕事を確認できる。人間の計算担当者と電子計算機の導入という変化を、組織の変化と区別して読む。"
+          },
+          {
+            "heading": "計算と実験と技術職",
+            "body": "NASAのジャクソンの資料では1951年の計算部門への採用、後の風洞実験への関与、技術職への訓練が示される。計算担当者から技術者への職務の変化を、一つの肩書で全員を説明せずに追う。"
+          },
+          {
+            "heading": "四人の軌跡と映画の違い",
+            "body": "出版社の紹介は四人を軸にしている。NASAの2024年顕彰資料ではジョンソンは数学者、ダーデンは航空技術者として記されている。映画の登場人物や演出だけで本全体と史実を判断しない。"
+          }
+        ]
+      }
     },
     {
       "slug": "the-order-of-genius",

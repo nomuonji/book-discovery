@@ -1,7 +1,7 @@
 import { readdirSync,readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 const dir=new URL("../src/data/reading-library/",import.meta.url);
-const seen=new Set(),isbns=new Set();
+const seen=new Set(),isbns=new Set(),primaryKeywords=new Set();
 function unique(items,field){const ids=items.map(item=>item[field]);assert(ids.every(id=>typeof id==="string"&&id.length>0));assert.equal(new Set(ids).size,ids.length,"Duplicate "+field);return new Set(ids);}
 function validate(b){
  assert.match(b.slug,/^[a-z0-9-]+$/); assert(!seen.has(b.slug));seen.add(b.slug);
@@ -10,6 +10,17 @@ function validate(b){
  assert(["draft","accepted"].includes(b.status));assert(b.scope&&b.question&&b.thesis);
  const sources=unique(b.sources,"id"),nodes=unique(b.concepts,"id"),sections=unique(b.sections,"id");
  unique(b.chapterCoverage,"part");unique(b.arguments,"id");
+ const seo=b.seo;assert(seo&&seo.title&&seo.description&&seo.primaryKeyword&&seo.intro&&seo.checkedAt&&seo.angle,"Missing SEO plan");
+ assert(seo.title.includes(b.author.split("・").at(-1))||seo.title.includes(b.author),"SEO title must identify the author");
+ assert(!primaryKeywords.has(seo.primaryKeyword),"Duplicate primary keyword");primaryKeywords.add(seo.primaryKeyword);
+ unique(seo.keywords,"keyword");assert(seo.keywords.some(k=>k.keyword===seo.primaryKeyword&&k.role==="primary"));
+ for(const k of seo.keywords){assert(["primary","secondary","support","rejected"].includes(k.role));assert(k.reason&&k.normalized);assert(k.monthlySearches>=0&&Number.isInteger(k.monthlySearches));assert(k.adsCompetitionIndex>=0&&k.adsCompetitionIndex<=100);}
+ const moduleIds=["reasoning","concepts","map","arguments","quiz","coverage","chapters","sources",...(b.timeline?.length?["timeline"]:[]),...(b.comparisons?.length?["comparisons"]:[]),...(b.claimEvidence?.length?["claim-evidence"]:[])];
+ const targets=unique(seo.targets,"anchor");const expected=[...moduleIds,...b.sections.map(s=>"section-"+s.id),...b.concepts.map(c=>"concept-"+c.id)];
+ assert.equal(targets.size,expected.length,"SEO target count mismatch");for(const id of expected)assert(targets.has(id),"SEO missing target "+id);
+ for(const t of seo.targets){assert(t.keyword&&t.intent&&["demand_checked","editorial_candidate"].includes(t.evidence));if(t.evidence==="demand_checked")assert(seo.keywords.some(k=>k.keyword===t.keyword&&k.role!=="rejected"));}
+ for(const s of seo.serp)assert.equal(new URL(s.url).protocol,"https:");
+
  for(const s of b.sources){assert.equal(new URL(s.url).protocol,"https:");assert(s.publisher&&s.type&&s.checked&&s.evidenceClass&&s.accessNote);}
  const refs=[{refs:b.thesisRefs},...b.concepts,...b.sections,...b.relations,...b.quiz,...b.coverage,...b.chapterCoverage,...b.arguments,...b.arguments.flatMap(a=>a.steps),...(b.timeline??[]),...(b.claimEvidence??[]),...(b.comparisons??[]),...(b.comparisons??[]).flatMap(c=>c.sides)];
  for(const item of refs){assert(Array.isArray(item.refs)&&item.refs.length>0,"Missing source reference");assert.equal(new Set(item.refs).size,item.refs.length,"Duplicate source reference");for(const ref of item.refs)assert(sources.has(ref),"Unknown source "+ref);}

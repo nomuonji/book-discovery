@@ -50,6 +50,23 @@ try {
       }else{assert.equal(await spoiler.count(),0);}
       await page.locator("#sources").waitFor();
       if(slug==="capek-rur"){assert.equal(await page.locator("#timeline ol li").count(),5);assert.equal(await page.locator("#timeline").isVisible(),true);assert.equal(await page.locator("#comparisons .library-comparison").count(),2);assert.equal(await page.locator("#claim-evidence .library-prose").count(),14);assert.equal(await page.locator(".library-hub-center").count(),4);}
+      if(slug==="capek-rur"){
+        const fold=page.locator("#relation-details");
+        const edges=fold.locator(".library-edge");
+        assert.equal(await fold.getAttribute("open"),null);
+        assert.equal(await edges.first().isVisible(),false);
+        const before=await page.evaluate(()=>document.documentElement.scrollHeight);
+        await fold.locator("summary").click();
+        assert.equal(await edges.count(),13);
+        assert.equal(await edges.first().isVisible(),true);
+        const after=await page.evaluate(()=>document.documentElement.scrollHeight);
+        assert(after>before,"Collapsing relation list should reduce the default reading length");
+        console.log(JSON.stringify({slug,width,defaultHeight:before,expandedHeight:after,savedPixels:after-before}));
+        await fold.locator("summary").click();
+        assert.equal(await edges.first().isVisible(),false);
+        await page.locator("#map").screenshot({path:"reading-library-check/"+slug+"-"+width+"-map.png"});
+        await page.locator("#comparisons").screenshot({path:"reading-library-check/"+slug+"-"+width+"-comparisons.png"});
+      }
       await page.screenshot({path:"reading-library-check/"+slug+"-"+width+"-initial.png",fullPage:true});
       const result=await page.evaluate(()=>{
         const anchors=[...document.querySelectorAll('main a[href^="#"]')];

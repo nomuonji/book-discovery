@@ -1,25 +1,26 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { readingLibrary, findReadingDossier, type ReadingDossier } from "@/lib/reading-library";
+import { readingLibrary, findReadingDossier, EMPTY_LIBRARY_SLUG, type ReadingDossier } from "@/lib/reading-library";
 import { buildMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
 import { webPageNode, breadcrumbListNode } from "@/lib/jsonld";
 import "../library.css";
 
 type Props = {params: Promise<{slug:string}>};
-export function generateStaticParams(){return readingLibrary.map(book=>({slug:book.slug}));}
+export function generateStaticParams(){return readingLibrary.length ? readingLibrary.map(book=>({slug:book.slug})) : [{slug:EMPTY_LIBRARY_SLUG}];}
 export const dynamicParams = false;
 export async function generateMetadata({params}:Props) {
   const book=findReadingDossier((await params).slug);
-  if(!book) return {title:"Not found"};
+  if(!book) return buildMetadata({title:"公開準備中",description:"現在公開できる書籍の読解ガイドはありません。各作品について原典と解説内容の確認を進め、品質基準を満たしたものから公開します。",path:"/library",robots:{index:false,follow:false}});
   return {...buildMetadata({title:book.seo.title,description:book.seo.description,path:"/library/"+book.slug,robots:{index:book.status==="accepted",follow:true}}),keywords:book.seo.keywords.filter(k=>k.role==="primary"||k.role==="secondary").map(k=>k.keyword)};
 }
 function Sources({book,refs}:{book:ReadingDossier;refs:string[]}) {
   return <span className="library-cites" aria-label="対応する出典">{refs.map(ref=><a key={ref} href={"#source-"+ref}>[{book.sources.findIndex(s=>s.id===ref)+1}]</a>)}</span>;
 }
 export default async function ReadingPage({params}:Props) {
-  const book=findReadingDossier((await params).slug);
-  if(!book) notFound();
+  const slug=(await params).slug;
+  const book=findReadingDossier(slug);
+  if(!book){if(slug===EMPTY_LIBRARY_SLUG && !readingLibrary.length)return <article className="library-shell"><h1>公開準備中</h1><Link href="/library/">ライブラリへ戻る</Link></article>;notFound();}
   const heading = `${book.author}『${book.title}』${book.kind==="fiction"?"のあらすじ・登場人物・考察":"の要旨と解説"}`;
   const path = "/library/"+book.slug;
   const timeline = book.timeline ?? [];

@@ -46,6 +46,6 @@ function validate(b){
  }
  if(b.status==="draft")assert(b.gaps.length>0,"Draft must disclose unresolved work");
 }
-for(const filename of readdirSync(dir).filter(f=>f.endsWith(".json"))){validate(JSON.parse(readFileSync(new URL(filename,dir),"utf8")));}
+for(const filename of readdirSync(dir).filter(f=>f.endsWith(".json"))){const book=JSON.parse(readFileSync(new URL(filename,dir),"utf8"));validate(book);if(process.argv.includes("--seo-report")){console.log("\n"+book.title+" ["+book.status+"] /library/"+book.slug+"/");console.log(book.seo.title+"\n"+book.seo.description+"\n"+book.seo.angle+"\n"+book.seo.competitionNote);console.table(book.seo.keywords.map(({keyword,monthlySearches,adsCompetitionIndex,suggestHits,role})=>({keyword,monthlySearches,adsCompetitionIndex,suggestHits,role})));console.table(book.seo.targets.map(({anchor,keyword,evidence})=>({anchor,keyword,evidence})));}}
 assert(seen.size>0);
 console.log("Reading library validation passed:",seen.size,"dossiers");

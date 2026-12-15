@@ -10,3 +10,5 @@
 
 /* Do not stretch small relationship groups to the height of the largest group. */
 .library-hubs{align-items:start;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}.library-hub{align-self:start}.library-hub:has(.library-hub-branch:nth-child(6)){grid-column:1/-1}.library-hub-branches{align-items:start}.library-hub-branch>a{line-height:1.5}.library-hub-branch p{margin-bottom:6px}
+
+.library-theme-guide{margin:40px 0}.library-theme{margin:40px 0;scroll-margin-top:120px}.library-theme>header{background:var(--card);border-left:3px solid var(--accent);padding:18px 20px}.library-theme>header h3{font-size:1.5rem}.library-theme-index{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:8px 16px;margin:16px 0;padding:12px;border:1px solid var(--border)}.library-theme-index a{color:var(--accent);text-decoration:underline;text-underline-offset:3px;line-height:1.5}.library-theme .library-prose h4{font-size:1.15rem;font-weight:700;line-height:1.5;margin:8px 0}.library-theme-guide .library-card:hover{border-color:var(--accent)}

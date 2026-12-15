@@ -13,6 +13,7 @@ export type ReadingDossier = Omit<typeof karatani, "concepts" | "quiz"> & {
   frontMatterReading?: typeof quixote.frontMatterReading;
   themeGroups?: typeof quixote.themeGroups;
   timeline?: typeof rur.timeline;
+  timelineSummary?: Array<{part:string;text:string;refs:string[]}>;
   comparisons?: Array<(typeof rur.comparisons)[number] & {sectionIds?: string[]}>;
   claimEvidence?: typeof rur.claimEvidence;
   relationGroups?: typeof rur.relationGroups;

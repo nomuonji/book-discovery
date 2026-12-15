@@ -57,6 +57,33 @@ function checkAuditRegression(b){
  const research=b.claimAudit.records.find(x=>x.status==="revised_after_research_check");if(research){const copy=structuredClone(b);delete copy.claimAudit.records.find(x=>x.claimId===research.claimId).evidenceScopes;assert.throws(()=>claimAuditReport(copy),/Research audit requires explicit access scope/);}
 }
 
+function enforceChapterReading(b){
+ if(b.slug!=="cervantes-don-quixote"&&!b.chapterReading)return;
+ const review=b.chapterReading;
+ assert(review?.method&&Array.isArray(review.records),"Chapter reading ledger missing");
+ const records=unique(review.records,"part");
+ for(const ch of b.chapterCoverage){
+   const r=review.records.find(x=>x.part===ch.part);
+   assert.equal(records.has(ch.part),ch.state==="verified","Chapter verified state requires full-text record: "+ch.part);
+   if(!r)continue;
+   assert(r.reviewedAt&&r.outline&&r.finding&&r.first>0&&r.last>=r.first&&r.ranges.length,"Chapter review incomplete");
+   const source=b.sources.find(x=>x.id===r.source);
+   assert(source&&ch.refs.includes(r.source)&&source.url===r.sourceUrl,"Chapter review source changed");
+   let cursor=r.first;
+   for(const [first,last] of r.ranges){assert(Number.isInteger(first)&&Number.isInteger(last)&&first>=r.first&&last<=r.last&&first<=last&&first>=cursor-1&&first<=cursor+1,"Chapter review range gap");cursor=last+1;}
+   assert.equal(cursor,r.last+1,"Chapter review endpoint missing");
+   assert.deepEqual(r.snapshot,{part:ch.part,title:ch.title,sectionIds:ch.sectionIds,note:ch.note,refs:ch.refs},"Chapter review snapshot changed");
+   const claims=b.claimAudit.records.filter(a=>ch.sectionIds.includes(a.claimId));
+   assert(claims.length>0,"Missing chapter-linked claim audit");
+   assert.deepEqual(r.claimSnapshots,claims.map(a=>({claimId:a.claimId,snapshot:a.snapshot})),"Chapter-linked audit changed");
+ }
+ assert(review.records.every(r=>b.chapterCoverage.some(ch=>ch.part===r.part)),"Unknown chapter review");
+ const test=structuredClone(b),partial=test.chapterCoverage.find(c=>c.state==="partial");
+ if(partial){partial.state="verified";assert.throws(()=>checkChapterReadingState(test),/Chapter verified state requires/);}
+ function checkChapterReadingState(copy){const ids=new Set(copy.chapterReading.records.map(r=>r.part));for(const ch of copy.chapterCoverage)assert.equal(ids.has(ch.part),ch.state==="verified","Chapter verified state requires full-text record");}
+ console.log("Full-text chapter review:",b.slug,review.records.length+"/"+b.chapterCoverage.length);
+}
+
 function validate(b){
  assert.match(b.slug,/^[a-z0-9-]+$/);assert.notEqual(b.slug,"unpublished-library","Reserved slug"); assert(!seen.has(b.slug));seen.add(b.slug);
  assert.match(b.isbn,/^\d{13}$/);assert(!isbns.has(b.isbn));isbns.add(b.isbn);
@@ -121,6 +148,7 @@ function validate(b){
  for(const claim of b.claimEvidence??[]){assert(sections.has(claim.sectionId)&&claim.locator&&claim.claim,"Missing claim location");}
  if(b.claimEvidence)unique(b.claimEvidence,"id");
  if(b.claimAudit||b.slug==="cervantes-don-quixote"){const audit=claimAuditReport(b);enforceClaimAudit(b,audit);if(b.claimAudit){checkAuditRegression(b);console.log("Claim audit:",b.slug,JSON.stringify(Object.fromEntries(Object.entries(audit).map(([k,v])=>[k,v.length]))));if(process.argv.includes("--audit-report"))console.log(JSON.stringify(audit,null,2));}}
+ enforceChapterReading(b);
  if(b.comparisons)unique(b.comparisons,"id");
  for(const comp of b.comparisons??[]){assert(comp.sides.length>=2&&comp.synthesis);for(const side of comp.sides)assert(side.label&&side.support&&side.limit);}
  if(b.relationGroups)unique(b.relationGroups,"id");

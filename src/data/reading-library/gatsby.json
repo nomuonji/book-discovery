@@ -1,0 +1,1314 @@
+{
+  "slug": "fitzgerald-great-gatsby",
+  "title": "グレート・ギャツビー",
+  "author": "スコット・フィッツジェラルド",
+  "isbn": "9784124035049",
+  "edition": "中央公論新社・村上春樹訳（2006年11月）",
+  "kind": "fiction",
+  "status": "draft",
+  "scope": "1925年英語原著（Project Gutenberg #64317）の全9章から主要場面を直接参照した作品単位の読解ガイド。村上春樹訳は書誌のみ確認し、訳文・訳者解説は未確認。映画・舞台版のあらすじではない。",
+  "question": "ギャツビーはなぜ、富を手に入れても望んだ人生を手に入れられないのか。",
+  "thesis": "富による自己形成の可能性と、家柄・他者の自由・時間の不可逆性の限界が交差する小説。出来事を語るニック自身の階級的位置と判断を考えると、単なる恋愛悲劇や成功神話の否定に収まらない。",
+  "thesisRefs": [
+    "ch1",
+    "ch6",
+    "ch7",
+    "ch9"
+  ],
+  "sources": [
+    {
+      "id": "edition",
+      "title": "村上春樹翻訳ライブラリー グレート・ギャツビー",
+      "publisher": "中央公論新社",
+      "url": "https://www.chuko.co.jp/tanko/2006/11/403504.html",
+      "type": "対象版書誌",
+      "checked": "2026-12-15",
+      "evidenceClass": "書誌",
+      "accessNote": "2006年11月刊、ISBN9784124035049。村上訳本文は未確認。"
+    },
+    {
+      "id": "original",
+      "title": "The Great Gatsby, ebook #64317",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
+      "type": "英語原著",
+      "checked": "2026-12-15",
+      "evidenceClass": "一次資料",
+      "accessNote": "1925年作品。全9章の公開本文。主要場面を直接確認。同一原著の各章参照は独立資料ではない。"
+    },
+    {
+      "id": "cain",
+      "title": "American Dreaming: Really Reading The Great Gatsby",
+      "publisher": "William E. Cain, Society 57 (2020), 453–470",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7467143/",
+      "type": "学術論文",
+      "checked": "2026-12-15",
+      "evidenceClass": "第三者批評",
+      "accessNote": "公開本文の要旨、富・声・無責任さの分析を確認。"
+    },
+    {
+      "id": "mccann",
+      "title": "Careful People: Nick Carraway on Class and Authority—Then and Now",
+      "publisher": "Sean McCann, American Literary History 37(4), 1008–1032",
+      "url": "https://academic.oup.com/alh/article-abstract/37/4/1008/8482964",
+      "type": "学術論文",
+      "checked": "2026-12-15",
+      "evidenceClass": "第三者批評（要旨のみ）",
+      "accessNote": "2026年2月13日公開。ニックの階級と権威に関する要旨のみ確認。全文の論証は未確認。"
+    },
+    {
+      "id": "catalog",
+      "title": "グレート・ギャツビー",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BA79155591",
+      "type": "図書館書誌",
+      "checked": "2026-12-15",
+      "evidenceClass": "書誌",
+      "accessNote": "訳者・版・ISBNを照合。"
+    },
+    {
+      "id": "ch1",
+      "title": "The Great Gatsby — Chapter 1",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
+      "type": "英語原著・章別参照",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一一次資料",
+      "accessNote": "冒頭45–80行と章末309行：語りの姿勢・両地区・緑の光。"
+    },
+    {
+      "id": "ch2",
+      "title": "The Great Gatsby — Chapter 2",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
+      "type": "英語原著・章別参照",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一一次資料",
+      "accessNote": "314行付近と512–525行：灰の谷、マートルの階級願望、ニックの両義性。"
+    },
+    {
+      "id": "ch3",
+      "title": "The Great Gatsby — Chapter 3",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
+      "type": "英語原著・章別参照",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一一次資料",
+      "accessNote": "章末756–840行：パーティ後の事故、ジョーダンと責任。"
+    },
+    {
+      "id": "ch4",
+      "title": "The Great Gatsby — Chapter 4",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
+      "type": "英語原著・章別参照",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一一次資料",
+      "accessNote": "1072–1118行：ジョーダンによる過去の説明と邸宅の目的。"
+    },
+    {
+      "id": "ch5",
+      "title": "The Great Gatsby — Chapter 5",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
+      "type": "英語原著・章別参照",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一一次資料",
+      "accessNote": "1336–1343行：再会後に緑の光の意味が変化。"
+    },
+    {
+      "id": "ch6",
+      "title": "The Great Gatsby — Chapter 6",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
+      "type": "英語原著・章別参照",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一一次資料",
+      "accessNote": "1413–1424行と1629–1636行：改名・自己形成、過去の再現。"
+    },
+    {
+      "id": "ch7",
+      "title": "The Great Gatsby — Chapter 7",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
+      "type": "英語原著・章別参照",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一一次資料",
+      "accessNote": "1824–1827行と2339–2345行：デイジーの声と富、事故の運転者。"
+    },
+    {
+      "id": "ch8",
+      "title": "The Great Gatsby — Chapter 8",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
+      "type": "英語原著・章別参照",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一一次資料",
+      "accessNote": "2385–2404行、2561–2565行：離れない理由、過去の自己呈示、広告と神。"
+    },
+    {
+      "id": "ch9",
+      "title": "The Great Gatsby — Chapter 9",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
+      "type": "英語原著・章別参照",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一一次資料",
+      "accessNote": "2644行、2770–2775行、2803–2815行、2863–2875行：父、葬儀、責任、最後の比喩。"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "gatsby",
+      "name": "ジェイ・ギャツビー",
+      "label": "自己を作り直す者",
+      "explanation": "貧しい出自を越えて自分を理想化する。デイジーとの再会は富の獲得だけでなく、理想の自己が過去に成立していたことを確かめる試みになる。",
+      "example": "第6章の改名と過去再現の主張。",
+      "refs": [
+        "ch6",
+        "ch8"
+      ]
+    },
+    {
+      "id": "nick",
+      "name": "ニック・キャラウェイ",
+      "label": "物語を選び直す語り手",
+      "explanation": "判断を控えると宣言する一方、特定の人々を厳しく裁き、ギャツビーを例外化する。彼自身も裕福な家の援助を受ける。",
+      "example": "第1章冒頭と第9章のトム夫妻評。",
+      "refs": [
+        "ch1",
+        "ch9",
+        "mccann"
+      ]
+    },
+    {
+      "id": "daisy",
+      "name": "デイジー・ブキャナン",
+      "label": "人間であると同時に階級の象徴にされる",
+      "explanation": "ギャツビーの理想の対象だが、自分の生活と家族をもつ。彼女の声に富を聞く場面は、恋愛と階級的欲望を分離しにくくする。",
+      "example": "第7章の声の比喩と運転についての告白。",
+      "refs": [
+        "ch7",
+        "ch8"
+      ]
+    },
+    {
+      "id": "tom",
+      "name": "トム・ブキャナン",
+      "label": "継承された特権を守る者",
+      "explanation": "裕福な家の出身で、他者を裁きながら自分の行為の結果から退く。ニックは結末で夫妻を責める。",
+      "example": "第1章の家柄と第9章の再会。",
+      "refs": [
+        "ch1",
+        "ch9"
+      ]
+    },
+    {
+      "id": "myrtle",
+      "name": "マートル・ウィルソン",
+      "label": "階級上昇を別の経路に求める者",
+      "explanation": "夫との生活に失望し、トムの身なりと消費生活に惹かれる。ギャツビーのように別の社会へ入ろうとするが、その立場には大きな非対称性がある。",
+      "example": "第2章の結婚時の服とトムとの出会いの回想。",
+      "refs": [
+        "ch2"
+      ]
+    },
+    {
+      "id": "george",
+      "name": "ジョージ・ウィルソン",
+      "label": "出来事の意味を誤認する者",
+      "explanation": "自動車修理業を営む。妻の死後、確かな事実と自分の推測を区別できず、広告の眼に道徳的な意味を投影する。",
+      "example": "第8章のマイケリスとの対話。",
+      "refs": [
+        "ch8"
+      ]
+    },
+    {
+      "id": "jordan",
+      "name": "ジョーダン・ベイカー",
+      "label": "情報を仲介し、責任を他者に委ねる者",
+      "explanation": "ニックにデイジーとギャツビーの過去を語り、再会を仲介する。運転の会話では他者が避けてくれることを期待する。",
+      "example": "第3章の運転談義と第4章の依頼。",
+      "refs": [
+        "ch3",
+        "ch4"
+      ]
+    },
+    {
+      "id": "cody",
+      "name": "ダン・コーディ",
+      "label": "富の世界への入口",
+      "explanation": "若いギャツビーが接近した富豪。彼との出会いが名乗り直しと自己形成の転換点になる。",
+      "example": "第6章のヨットの回想。",
+      "refs": [
+        "ch6"
+      ]
+    },
+    {
+      "id": "green",
+      "name": "緑の光",
+      "label": "距離によって意味を獲得する物",
+      "explanation": "デイジーの桟橋の光。接近できない時に希望を集中させ、再会によって一度日常の灯りに戻り、結末ではニックによってより広い歴史の比喩に変わる。",
+      "example": "第1・5・9章の三つの出現を比較。",
+      "refs": [
+        "ch1",
+        "ch5",
+        "ch9"
+      ]
+    },
+    {
+      "id": "eyes",
+      "name": "エクルバーグ博士の眼",
+      "label": "意味を投影される広告",
+      "explanation": "灰の谷に立つ広告。ジョージが神の視線と結びつける一方、マイケリスは広告だと指摘する。作者が神の実在を証明する場面ではない。",
+      "example": "第2章と第8章の対照。",
+      "refs": [
+        "ch2",
+        "ch8"
+      ]
+    },
+    {
+      "id": "class",
+      "name": "イースト・エッグとウェスト・エッグ",
+      "label": "金額だけでは測れない社会的位置",
+      "explanation": "二つの地区は地形が似ているが、ニックは社会的威信の違いを強調する。富を得ることと旧来の上流階級に承認されることは異なる。",
+      "example": "第1章の地理と家々の描写。",
+      "refs": [
+        "ch1",
+        "ch7"
+      ]
+    },
+    {
+      "id": "owl",
+      "name": "眼鏡の男（オウル・アイズ）",
+      "label": "虚飾と実在を見抜く観察者",
+      "explanation": "パーティ会場の書斎を見た男が、最後には葬儀にも現れる。華やかな交友の数と死後の関係の薄さを対照させる。",
+      "example": "第3章の書斎、第9章の雨の葬儀。",
+      "refs": [
+        "ch3",
+        "ch9"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "gatsby",
+      "to": "daisy",
+      "label": "再会と理想の過去の回復",
+      "refs": [
+        "ch4",
+        "ch6"
+      ]
+    },
+    {
+      "from": "daisy",
+      "to": "tom",
+      "label": "婚姻と既存の生活",
+      "refs": [
+        "ch1",
+        "ch7"
+      ]
+    },
+    {
+      "from": "tom",
+      "to": "myrtle",
+      "label": "非対称な愛人関係",
+      "refs": [
+        "ch2"
+      ]
+    },
+    {
+      "from": "myrtle",
+      "to": "george",
+      "label": "婚姻と生活への失望",
+      "refs": [
+        "ch2"
+      ]
+    },
+    {
+      "from": "jordan",
+      "to": "nick",
+      "label": "過去の情報と再会の仲介",
+      "refs": [
+        "ch4"
+      ]
+    },
+    {
+      "from": "nick",
+      "to": "gatsby",
+      "label": "親近感と批判を含む語り",
+      "refs": [
+        "ch1",
+        "ch9"
+      ]
+    },
+    {
+      "from": "cody",
+      "to": "gatsby",
+      "label": "富への入口と改名",
+      "refs": [
+        "ch6"
+      ]
+    },
+    {
+      "from": "gatsby",
+      "to": "green",
+      "label": "離れている間の希望",
+      "refs": [
+        "ch1",
+        "ch5"
+      ]
+    },
+    {
+      "from": "george",
+      "to": "eyes",
+      "label": "広告を道徳的な視線と解釈",
+      "refs": [
+        "ch8"
+      ]
+    },
+    {
+      "from": "gatsby",
+      "to": "class",
+      "label": "富を得ても残る承認の問題",
+      "refs": [
+        "ch1",
+        "ch7"
+      ]
+    },
+    {
+      "from": "owl",
+      "to": "gatsby",
+      "label": "来客から葬儀の参列者へ",
+      "refs": [
+        "ch3",
+        "ch9"
+      ]
+    },
+    {
+      "from": "nick",
+      "to": "tom",
+      "label": "特権と無責任さへの批判",
+      "refs": [
+        "ch9"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "narrator",
+      "heading": "ニックは信用できる語り手なのか",
+      "stance": "第1・2・9章の読解",
+      "body": "冒頭でニックは他人を簡単に裁かない人物として自分を紹介するが、結末では明確にトム夫妻を批判する。この矛盾は単に嘘つきだという意味ではない。彼は人々に惹かれながら距離を取り、その経験を後から選別して語る。読者は出来事とニックの評価を切り分けて読む必要がある。",
+      "refs": [
+        "ch1",
+        "ch2",
+        "ch9",
+        "mccann"
+      ]
+    },
+    {
+      "id": "class",
+      "heading": "新しい富と古い富はなぜ違うのか",
+      "stance": "第1・7章の読解",
+      "body": "ギャツビーとトムはどちらも富裕だが、前者の邸宅は獲得した成功を可視化し、後者の生活には家柄の保証がある。ギャツビーがデイジーの声を富と結びつけるとき、彼女への愛は承認への欲望と重なる。単純な金持ち対貧乏人では説明できない対立である。",
+      "refs": [
+        "ch1",
+        "ch7",
+        "cain"
+      ]
+    },
+    {
+      "id": "myrtle",
+      "heading": "マートルはなぜトムに惹かれたのか",
+      "stance": "第2章の読解",
+      "body": "マートルは夫が結婚式の服を借りていたことを失望の理由として語る。トムの身なりはその反対の世界を示す。ギャツビーにも階級を越える願望があるが、マートルは自らの富を蓄積するのでなく、トムとの関係を通じて別の生活を求める。社会的な移動経路の違いが二人の悲劇を結ぶ。",
+      "refs": [
+        "ch2",
+        "ch6"
+      ]
+    },
+    {
+      "id": "rumor",
+      "heading": "パーティはなぜギャツビーを孤独にするのか",
+      "stance": "第3・4・9章の読解",
+      "body": "大勢の来客が邸宅に集まっても、そのことは主催者を理解していることを意味しない。第4章で再会という目的が明らかになり、第9章では葬儀に来る人がほとんどいない。人を集める能力と、責任や関係を引き受けてくれる相手を得る能力の違いが示される。",
+      "refs": [
+        "ch3",
+        "ch4",
+        "ch9"
+      ]
+    },
+    {
+      "id": "green-light",
+      "heading": "緑の光の意味は三つの場面でどう変わるか",
+      "stance": "第1・5・9章を比較する独自読解",
+      "body": "最初はニックにも正体が分からない遠い光である。第5章の再会では、デイジーとの距離が消えて灯りの魔力も薄れる。最終章でニックは個人の夢を未来と過去の関係へ広げる。緑の光を一語で希望と定義するより、距離が変わると象徴の意味も変わることを読む方が重要だ。",
+      "refs": [
+        "ch1",
+        "ch5",
+        "ch9"
+      ]
+    },
+    {
+      "id": "self",
+      "heading": "ジェームズ・ガッツとジェイ・ギャツビー",
+      "stance": "第6・8章の読解",
+      "body": "改名は単なる偽名の使用ではなく、受け入れがたい出自から理想の自分を生み出す行為として語られる。若い頃の夢想はデイジーとの恋愛より前に存在した。彼女との再会によって、その夢想が現実の人生として正しかったと証明しようとしていると読むことができる。",
+      "refs": [
+        "ch6",
+        "ch8"
+      ]
+    },
+    {
+      "id": "past",
+      "heading": "ギャツビーはなぜ過去を繰り返したいのか",
+      "stance": "第6章末の対話",
+      "body": "ニックは過去を再現できないと指摘するが、ギャツビーは可能だと信じる。欲しているのは現在のデイジーとの関係だけではない。過去に成立した自分の理想を取り戻すことでもある。だから現在の彼女の経験や選択が、その理想からずれることを受け入れにくい。",
+      "refs": [
+        "ch6",
+        "ch7"
+      ]
+    },
+    {
+      "id": "accident",
+      "heading": "事故の責任と所有の誤認",
+      "stance": "第7・8章の読解",
+      "body": "事故を起こした車の所有者と運転者は異なる。ギャツビーはニックにデイジーが運転していたと明かし、代わりに責任を負う意向を示す。ジョージは限られた情報から相手を誤認する。誰が何を知っていたかを区別すると、結末が偶然だけでなく、階級差・愛情・責任の偏りから生じることが分かる。",
+      "refs": [
+        "ch7",
+        "ch8",
+        "ch9"
+      ]
+    },
+    {
+      "id": "eyes",
+      "heading": "エクルバーグ博士の眼は神なのか",
+      "stance": "第2・8章の読解",
+      "body": "看板は初めから人間を裁く神として出てくるわけではない。妻の死後にジョージがそこに神の視線を見いだし、別の人物は広告にすぎないと答える。商業的な図像が道徳的確信に変わる瞬間であり、正義が本当に働くという保証ではない。",
+      "refs": [
+        "ch2",
+        "ch8"
+      ]
+    },
+    {
+      "id": "ending",
+      "heading": "結末の意味：なぜニックはギャツビーを例外にするのか",
+      "stance": "第1・9章の読解",
+      "body": "ニックは最後にトム夫妻が富の中へ退き、他者に後始末を残したと裁く。他方でギャツビーの夢には特別な価値を認める。ただし彼の行為が無条件に正しいと言っているわけではない。最後の舟の比喩は、未来へ向かう努力が同時に過去に引き戻されるという両義性を残す。",
+      "refs": [
+        "ch1",
+        "ch9"
+      ]
+    },
+    {
+      "id": "criticism",
+      "heading": "アメリカンドリームの批判だけで十分か",
+      "stance": "Cain（2020）とMcCann（2026）の比較",
+      "body": "Cainは経済格差を重視しつつ、作品の言葉を精読する必要を説く。McCannの公開要旨はニックの自己正当化と階級的権威にも注目する。前者だけで階級移動の物語に還元せず、批判を語るニック自身の特権を検討すると読解が深まる。後者の論文本文の詳細な論証は未取得である。",
+      "refs": [
+        "cain",
+        "mccann",
+        "ch1",
+        "ch9"
+      ]
+    },
+    {
+      "id": "form",
+      "heading": "なぜ最初からギャツビーの過去を明かさないのか",
+      "stance": "語りの構成に関する独自読解",
+      "body": "最初に邸宅と光、次に噂、ジョーダンの回想、改名の経緯、最後の恋愛の背景という順で知識が増える。時系列通りに読むと自己形成の伝記になるが、小説の順序では外から見た成功が徐々に別の意味を帯びる。ニックの情報の入手経路にも注目したい。",
+      "refs": [
+        "ch1",
+        "ch4",
+        "ch6",
+        "ch8"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "dream",
+      "title": "自己形成と過去の回復は両立するのか",
+      "steps": [
+        {
+          "label": "出発",
+          "text": "出自から離れ理想の自己を名乗る。",
+          "refs": [
+            "ch6"
+          ]
+        },
+        {
+          "label": "条件",
+          "text": "富とデイジーとの関係が新しい自己の保証になる。",
+          "refs": [
+            "ch4",
+            "ch8"
+          ]
+        },
+        {
+          "label": "矛盾",
+          "text": "過去の関係を完全に再現しようとすると現在の他者の選択を受け入れにくくなる。",
+          "refs": [
+            "ch6",
+            "ch7"
+          ]
+        },
+        {
+          "label": "読解",
+          "text": "未来を作る自己形成が過去の回復に縛られる。",
+          "refs": [
+            "ch9"
+          ]
+        }
+      ],
+      "limit": "ニックの語りから組み立てた解釈。ギャツビーの全行動を唯一の動機に還元しない。",
+      "refs": [
+        "ch6",
+        "ch9"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "緑の光を単に希望の象徴と説明すると何を見落とすか。",
+      "a": "再会後には魔力が薄れ、結末ではニックが歴史と時間の比喩へ拡張する。距離と語りによる変化が重要。",
+      "refs": [
+        "ch1",
+        "ch5",
+        "ch9"
+      ]
+    },
+    {
+      "q": "ニックの批判はなぜ無条件に信頼できないのか。",
+      "a": "彼自身も特権を持ち、判断を控えるという自己紹介と終盤の裁きには緊張がある。出来事と評価を分ける必要がある。",
+      "refs": [
+        "ch1",
+        "ch9"
+      ]
+    },
+    {
+      "q": "ギャツビーとマートルの願望の共通点と違いは何か。",
+      "a": "どちらも出自や生活からの離脱を望む。前者は富を獲得して自己を作り直し、後者はトムとの関係を通じて別の生活へ接近する。",
+      "refs": [
+        "ch2",
+        "ch6"
+      ]
+    },
+    {
+      "q": "事故の責任を所有者だけで判断すると何を誤るか。",
+      "a": "所有者と運転者が異なる。ギャツビーが自ら引き受けようとする責任と実際の行為を区別する。",
+      "refs": [
+        "ch7"
+      ]
+    },
+    {
+      "q": "ギャツビーの成功を否定するだけでは結末を説明しきれないのはなぜか。",
+      "a": "ニックは夢を抱く力に価値を認める一方、過去に引き戻される時間の矛盾を語る。",
+      "refs": [
+        "ch1",
+        "ch9"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "第1〜3章",
+      "question": "富の外観と観察者はどう提示されるか。",
+      "state": "主要場面を確認",
+      "refs": [
+        "ch1",
+        "ch2",
+        "ch3"
+      ]
+    },
+    {
+      "label": "第4〜6章",
+      "question": "邸宅と夢の目的はどのように明らかになるか。",
+      "state": "主要場面を確認",
+      "refs": [
+        "ch4",
+        "ch5",
+        "ch6"
+      ]
+    },
+    {
+      "label": "第7〜9章",
+      "question": "責任、階級、時間の問題はどのように結末へ収束するか。",
+      "state": "主要場面を確認",
+      "refs": [
+        "ch7",
+        "ch8",
+        "ch9"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1章",
+      "title": "語り手と二つの地区",
+      "sectionIds": [
+        "narrator",
+        "class",
+        "green-light"
+      ],
+      "note": "主要場面に基づく編集上の読解案内。章題は原著の正式章題ではない。冒頭45–80行と章末309行：語りの姿勢・両地区・緑の光。",
+      "state": "partial",
+      "refs": [
+        "ch1"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "灰の谷と別の生活への欲望",
+      "sectionIds": [
+        "myrtle",
+        "eyes"
+      ],
+      "note": "主要場面に基づく編集上の読解案内。章題は原著の正式章題ではない。314行付近と512–525行：灰の谷、マートルの階級願望、ニックの両義性。",
+      "state": "partial",
+      "refs": [
+        "ch2"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "パーティと責任",
+      "sectionIds": [
+        "rumor"
+      ],
+      "note": "主要場面に基づく編集上の読解案内。章題は原著の正式章題ではない。章末756–840行：パーティ後の事故、ジョーダンと責任。",
+      "state": "partial",
+      "refs": [
+        "ch3"
+      ]
+    },
+    {
+      "part": "第4章",
+      "title": "過去の開示と再会の依頼",
+      "sectionIds": [
+        "rumor",
+        "form"
+      ],
+      "note": "主要場面に基づく編集上の読解案内。章題は原著の正式章題ではない。1072–1118行：ジョーダンによる過去の説明と邸宅の目的。",
+      "state": "partial",
+      "refs": [
+        "ch4"
+      ]
+    },
+    {
+      "part": "第5章",
+      "title": "再会と象徴の変化",
+      "sectionIds": [
+        "green-light"
+      ],
+      "note": "主要場面に基づく編集上の読解案内。章題は原著の正式章題ではない。1336–1343行：再会後に緑の光の意味が変化。",
+      "state": "partial",
+      "refs": [
+        "ch5"
+      ]
+    },
+    {
+      "part": "第6章",
+      "title": "改名と過去の再現",
+      "sectionIds": [
+        "self",
+        "past"
+      ],
+      "note": "主要場面に基づく編集上の読解案内。章題は原著の正式章題ではない。1413–1424行と1629–1636行：改名・自己形成、過去の再現。",
+      "state": "partial",
+      "refs": [
+        "ch6"
+      ]
+    },
+    {
+      "part": "第7章",
+      "title": "階級の衝突と事故",
+      "sectionIds": [
+        "class",
+        "accident"
+      ],
+      "note": "主要場面に基づく編集上の読解案内。章題は原著の正式章題ではない。1824–1827行と2339–2345行：デイジーの声と富、事故の運転者。",
+      "state": "partial",
+      "refs": [
+        "ch7"
+      ]
+    },
+    {
+      "part": "第8章",
+      "title": "希望の残存と誤認",
+      "sectionIds": [
+        "accident",
+        "eyes"
+      ],
+      "note": "主要場面に基づく編集上の読解案内。章題は原著の正式章題ではない。2385–2404行、2561–2565行：離れない理由、過去の自己呈示、広告と神。",
+      "state": "partial",
+      "refs": [
+        "ch8"
+      ]
+    },
+    {
+      "part": "第9章",
+      "title": "葬儀と語りの結末",
+      "sectionIds": [
+        "ending",
+        "narrator",
+        "criticism"
+      ],
+      "note": "主要場面に基づく編集上の読解案内。章題は原著の正式章題ではない。2644行、2770–2775行、2803–2815行、2863–2875行：父、葬儀、責任、最後の比喩。",
+      "state": "partial",
+      "refs": [
+        "ch9"
+      ]
+    }
+  ],
+  "gaps": [
+    "村上春樹訳の固有表現・訳者解説は未確認。原著全章の重要場面に絞った初稿であり、全段落の精読と全重要claim監査は未完了。",
+    "McCann論文の全文未取得。差別・ジェンダー・1920年代の社会史、複数批評の比較を追加検討する。",
+    "独立査読、個別採点、ブラウザ検収は未完了。"
+  ],
+  "timeline": [
+    {
+      "id": "self",
+      "when": "開幕以前",
+      "event": "若いギャツビーは出自を離れ、自己の理想を作る。",
+      "meaning": "恋愛だけではない欲望の出発点。",
+      "refs": [
+        "ch6"
+      ]
+    },
+    {
+      "id": "visit",
+      "when": "1922年・第1〜3章",
+      "event": "ニックが東部に移り住み、二つの富裕層の生活を観察する。",
+      "meaning": "語り手と社会的距離が設定される。",
+      "refs": [
+        "ch1",
+        "ch2",
+        "ch3"
+      ]
+    },
+    {
+      "id": "meeting",
+      "when": "第4〜5章",
+      "event": "ジョーダンが再会を仲介し、ギャツビーとデイジーが会う。",
+      "meaning": "邸宅と緑の光の意味が変わる。",
+      "refs": [
+        "ch4",
+        "ch5"
+      ]
+    },
+    {
+      "id": "past",
+      "when": "第6〜7章",
+      "event": "理想の過去と現在の関係が衝突する。",
+      "meaning": "富の獲得だけでは時間と他者を支配できない。",
+      "refs": [
+        "ch6",
+        "ch7"
+      ]
+    },
+    {
+      "id": "end",
+      "when": "第7〜9章",
+      "event": "事故と誤認から悲劇が生じ、ニックがその後を語る。",
+      "meaning": "責任の不均衡と過去への執着が浮き上がる。",
+      "refs": [
+        "ch7",
+        "ch8",
+        "ch9"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "dream",
+      "title": "恋愛悲劇か、自己形成の悲劇か",
+      "context": "原著の二つの読みを対照する編集上の比較。",
+      "sides": [
+        {
+          "label": "恋愛の喪失",
+          "support": "邸宅の目的はデイジーとの再会であり、ギャツビーは危機にも彼女から離れようとしない。",
+          "limit": "改名前後の夢想や階級の承認を説明しきれない。",
+          "refs": [
+            "ch4",
+            "ch8"
+          ]
+        },
+        {
+          "label": "自己形成の限界",
+          "support": "改名は恋愛より前であり、過去の回復は自分の理想に結びつく。",
+          "limit": "恋愛を階級欲望だけに還元すると相手への愛情を見落とす。",
+          "refs": [
+            "ch6",
+            "ch8"
+          ]
+        }
+      ],
+      "synthesis": "愛情と自己像が分離しにくいことが悲劇の特徴である。",
+      "refs": [
+        "ch6",
+        "ch8"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "nick",
+      "claim": "ニックは判断を控えると述べつつ、自らの限界も認める。",
+      "sectionId": "narrator",
+      "locator": "第1章45–55行。",
+      "refs": [
+        "ch1"
+      ]
+    },
+    {
+      "id": "myrtle",
+      "claim": "マートルは夫が結婚式の服を借りていたことへの失望を語る。",
+      "sectionId": "myrtle",
+      "locator": "第2章512–525行。",
+      "refs": [
+        "ch2"
+      ]
+    },
+    {
+      "id": "house",
+      "claim": "ジョーダンは邸宅がデイジーとの再会のためだったと説明する。",
+      "sectionId": "rumor",
+      "locator": "第4章1109–1118行。",
+      "refs": [
+        "ch4"
+      ]
+    },
+    {
+      "id": "green",
+      "claim": "再会の後で緑の光の特別な意味が薄れたとニックは推測する。",
+      "sectionId": "green-light",
+      "locator": "第5章1340–1343行。",
+      "refs": [
+        "ch5"
+      ]
+    },
+    {
+      "id": "name",
+      "claim": "ジェームズ・ガッツは17歳で改名する。",
+      "sectionId": "self",
+      "locator": "第6章1413–1424行。",
+      "refs": [
+        "ch6"
+      ]
+    },
+    {
+      "id": "past",
+      "claim": "ギャツビーは過去を再現できると主張する。",
+      "sectionId": "past",
+      "locator": "第6章1629–1636行。",
+      "refs": [
+        "ch6"
+      ]
+    },
+    {
+      "id": "money",
+      "claim": "ギャツビーはデイジーの声を富に結びつける。",
+      "sectionId": "class",
+      "locator": "第7章1824–1827行。",
+      "refs": [
+        "ch7"
+      ]
+    },
+    {
+      "id": "driver",
+      "claim": "ギャツビーはデイジーが運転したとニックに話し、自分が責任を負うと述べる。",
+      "sectionId": "accident",
+      "locator": "第7章2343–2345行。ギャツビーの証言。",
+      "refs": [
+        "ch7"
+      ]
+    },
+    {
+      "id": "eyes",
+      "claim": "ジョージが広告に神の視線を見いだす一方、マイケリスは広告だと応答する。",
+      "sectionId": "eyes",
+      "locator": "第8章2561–2565行。",
+      "refs": [
+        "ch8"
+      ]
+    },
+    {
+      "id": "ending",
+      "claim": "ニックはトム夫妻を裁き、最後の比喩を未来と過去の関係に広げる。",
+      "sectionId": "ending",
+      "locator": "第9章2863–2875行。",
+      "refs": [
+        "ch9"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "dream",
+      "title": "自己形成と恋愛",
+      "center": "gatsby",
+      "members": [
+        "daisy",
+        "cody",
+        "green",
+        "class",
+        "owl",
+        "nick"
+      ],
+      "note": "富、距離、他者との関係を同じ人物から比較する。"
+    },
+    {
+      "id": "privilege",
+      "title": "階級と責任",
+      "center": "tom",
+      "members": [
+        "daisy",
+        "myrtle",
+        "nick"
+      ],
+      "note": "婚姻、愛人関係、語り手の批判。"
+    },
+    {
+      "id": "loss",
+      "title": "誤認と喪失",
+      "center": "george",
+      "members": [
+        "myrtle",
+        "eyes"
+      ],
+      "note": "生活と広告に投影する意味。"
+    }
+  ],
+  "seo": {
+    "title": "フィッツジェラルド『グレート・ギャツビー』小説のあらすじ・登場人物・考察",
+    "description": "フィッツジェラルドの小説『グレート・ギャツビー』を英語原著から読むガイド。あらすじ、人物相関図、緑の光と階級、ニックの語り、結末の意味を根拠付きで解説し、村上春樹訳の確認範囲も明示します。",
+    "primaryKeyword": "グレートギャツビー 小説",
+    "intro": "1922年、東部へ来たニックは謎めいた富豪ギャツビーの近くに住み始めます。華やかな生活の奥に何があるのか。原作小説のあらすじと登場人物、緑の光や語り手の意味を整理します。結末を含む解説は開閉できます。",
+    "checkedAt": "2026-12-15",
+    "market": "JP / ja",
+    "demandSource": "Google Ads historical demand proxy, 12か月平均",
+    "suggestSource": "Google autocomplete, 2026-12-15",
+    "competitionNote": "広告競合指数0〜100。自然検索難易度ではない。0は未計測を含む。映画・舞台との混在需要を合算しない。",
+    "keywords": [
+      {
+        "keyword": "グレートギャツビー 小説",
+        "normalized": "グレート ギャツビー 小説",
+        "monthlySearches": 170,
+        "adsCompetitionIndex": 33,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "映画と区別した原作小説の読解意図"
+      },
+      {
+        "keyword": "グレートギャツビー あらすじ",
+        "normalized": "グレート ギャツビー あらすじ",
+        "monthlySearches": 880,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "作品理解の検索意図。語の近似・媒体混在に注意。"
+      },
+      {
+        "keyword": "グレートギャツビー 考察",
+        "normalized": "グレート ギャツビー 考察",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "作品理解の検索意図。語の近似・媒体混在に注意。"
+      },
+      {
+        "keyword": "グレートギャツビー 登場人物",
+        "normalized": "グレート ギャツビー 登場 人物",
+        "monthlySearches": 110,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "作品理解の検索意図。語の近似・媒体混在に注意。"
+      },
+      {
+        "keyword": "グレートギャツビー 結末",
+        "normalized": "グレート ギャツビー 結末",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "作品理解の検索意図。語の近似・媒体混在に注意。"
+      },
+      {
+        "keyword": "グレートギャツビー 緑の光",
+        "normalized": "グレート ギャツビー 緑 の 光",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "作品理解の検索意図。語の近似・媒体混在に注意。"
+      },
+      {
+        "keyword": "グレートギャツビー アメリカンドリーム",
+        "normalized": "グレート ギャツビー アメリカン ドリーム",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 6,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品理解の検索意図。語の近似・媒体混在に注意。"
+      },
+      {
+        "keyword": "グレートギャツビー ニック",
+        "normalized": "グレート ギャツビー ニック",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品理解の検索意図。語の近似・媒体混在に注意。"
+      },
+      {
+        "keyword": "グレートギャツビー タイトル 意味",
+        "normalized": "グレート ギャツビー タイトル 意味",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "作品理解の検索意図。語の近似・媒体混在に注意。"
+      },
+      {
+        "keyword": "グレートギャツビー 村上春樹",
+        "normalized": "グレート ギャツビー 村上 春樹",
+        "monthlySearches": 590,
+        "adsCompetitionIndex": 36,
+        "suggestHits": 2,
+        "role": "rejected",
+        "reason": "訳文比較・特定翻訳の購入意図には未対応"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "グレートギャツビー 主題",
+        "intent": "読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "グレートギャツビー 登場人物",
+        "intent": "読解モジュール",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "グレートギャツビー 人物相関図",
+        "intent": "読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "グレートギャツビー あらすじ",
+        "intent": "読解モジュール",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "グレートギャツビー 考察",
+        "intent": "読解モジュール",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "グレートギャツビー 恋愛 自己形成",
+        "intent": "読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "グレートギャツビー 読解 問題",
+        "intent": "読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "グレートギャツビー 構成",
+        "intent": "読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "グレートギャツビー 章別 あらすじ",
+        "intent": "読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "グレートギャツビー 英語 原文",
+        "intent": "読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "グレートギャツビー 参考文献",
+        "intent": "読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-narrator",
+        "keyword": "グレートギャツビー ニック",
+        "intent": "ニックは信用できる語り手なのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-class",
+        "keyword": "グレートギャツビー 階級",
+        "intent": "新しい富と古い富はなぜ違うのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-myrtle",
+        "keyword": "グレートギャツビー マートル",
+        "intent": "マートルはなぜトムに惹かれたのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-rumor",
+        "keyword": "グレートギャツビー パーティ 意味",
+        "intent": "パーティはなぜギャツビーを孤独にするのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-green-light",
+        "keyword": "グレートギャツビー 緑の光",
+        "intent": "緑の光の意味は三つの場面でどう変わるか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-self",
+        "keyword": "グレートギャツビー 改名",
+        "intent": "ジェームズ・ガッツとジェイ・ギャツビー",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-past",
+        "keyword": "グレートギャツビー 過去を繰り返す",
+        "intent": "ギャツビーはなぜ過去を繰り返したいのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-accident",
+        "keyword": "グレートギャツビー 事故 運転者",
+        "intent": "事故の責任と所有の誤認",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-eyes",
+        "keyword": "グレートギャツビー エクルバーグ 眼",
+        "intent": "エクルバーグ博士の眼は神なのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-ending",
+        "keyword": "グレートギャツビー 結末",
+        "intent": "結末の意味：なぜニックはギャツビーを例外にするのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-criticism",
+        "keyword": "グレートギャツビー アメリカンドリーム",
+        "intent": "アメリカンドリームの批判だけで十分か",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-form",
+        "keyword": "グレートギャツビー 語り手 構成",
+        "intent": "なぜ最初からギャツビーの過去を明かさないのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-gatsby",
+        "keyword": "グレートギャツビー ジェイ・ギャツビー",
+        "intent": "自己を作り直す者",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-nick",
+        "keyword": "グレートギャツビー ニック・キャラウェイ",
+        "intent": "物語を選び直す語り手",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-daisy",
+        "keyword": "グレートギャツビー デイジー・ブキャナン",
+        "intent": "人間であると同時に階級の象徴にされる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-tom",
+        "keyword": "グレートギャツビー トム・ブキャナン",
+        "intent": "継承された特権を守る者",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-myrtle",
+        "keyword": "グレートギャツビー マートル・ウィルソン",
+        "intent": "階級上昇を別の経路に求める者",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-george",
+        "keyword": "グレートギャツビー ジョージ・ウィルソン",
+        "intent": "出来事の意味を誤認する者",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-jordan",
+        "keyword": "グレートギャツビー ジョーダン・ベイカー",
+        "intent": "情報を仲介し、責任を他者に委ねる者",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-cody",
+        "keyword": "グレートギャツビー ダン・コーディ",
+        "intent": "富の世界への入口",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-green",
+        "keyword": "グレートギャツビー 緑の光",
+        "intent": "距離によって意味を獲得する物",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-eyes",
+        "keyword": "グレートギャツビー エクルバーグ博士の眼",
+        "intent": "意味を投影される広告",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-class",
+        "keyword": "グレートギャツビー イースト・エッグとウェスト・エッグ",
+        "intent": "金額だけでは測れない社会的位置",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-owl",
+        "keyword": "グレートギャツビー 眼鏡の男（オウル・アイズ）",
+        "intent": "虚飾と実在を見抜く観察者",
+        "evidence": "editorial_candidate"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.chuko.co.jp/tanko/2006/11/403504.html",
+        "note": "対象版の書誌・紹介。訳文解説ではない。"
+      },
+      {
+        "url": "https://www.sparknotes.com/lit/Gatsby/full-text/chapter-1/",
+        "note": "英語原文と学習ガイド。日本語の原著読解・階級と語りの比較で差別化を検討。"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7467143/",
+        "note": "原文の精読と格差の学術的議論。日本語の理解導線とは異なる。"
+      }
+    ],
+    "angle": "映画・舞台版と区別した小説の読解。緑の光の三段階、富と階級の差、ニックの判断の両義性を原文の場面に接続する。日本語SERPの上位本文比較は追加調査が必要。"
+  }
+}

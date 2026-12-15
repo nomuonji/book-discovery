@@ -45,9 +45,9 @@ try {
       assert((await page.title()).includes(seo.seo.title));
       assert.equal(await page.locator('meta[name="description"]').getAttribute("content"),seo.seo.description);
       const keywords=await page.locator('meta[name="keywords"]').getAttribute("content");assert(keywords.includes(seo.seo.primaryKeyword));
-      assert.equal((await page.locator('meta[name="robots"]').getAttribute("content")).includes("noindex"),seo.status!=="accepted");
+      assert.equal((await page.locator('meta[name="robots"]').getAttribute("content")).includes("noindex"),seo.status==="draft");
       for(const target of seo.seo.targets)assert.equal(await page.locator("[id="+JSON.stringify(target.anchor)+"]").count(),1,"SEO target missing "+target.anchor);
-      const sitemap=await (await page.request.get(base+"/sitemap.xml")).text();assert.equal(sitemap.includes("https://books.antonbase.com"+href),seo.status==="accepted");
+      const sitemap=await (await page.request.get(base+"/sitemap.xml")).text();assert.equal(sitemap.includes("https://books.antonbase.com"+href),seo.status!=="draft");
       if(seo.workScope){const scope=page.locator(".library-scope");const detail=scope.locator("details.library-scope-details");assert.equal(await page.locator("main h1").textContent(),seo.title);assert((await scope.locator(":scope > p").textContent()).includes("原著の代替ではありません"));assert.equal(await detail.getAttribute("open"),null);assert.equal(await detail.locator("[data-reading-scope]").isVisible(),false);assert.equal(await detail.locator("[data-reading-scope]").textContent(),seo.scope);await detail.locator("summary").click();assert.equal(await detail.locator("[data-reading-scope]").isVisible(),true);await detail.locator("summary").click();assert.equal(await detail.getAttribute("open"),null);}
       const spoiler=page.locator("details.library-spoiler");
       if(seo.kind==="fiction"){

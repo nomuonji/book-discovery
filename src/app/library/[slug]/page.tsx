@@ -5,6 +5,7 @@ import { buildMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
 import { webPageNode, breadcrumbListNode } from "@/lib/jsonld";
 import "../library.css";
+import { quickOverviews } from "@/lib/reading-quick-overviews";
 import { LibraryHashNavigation } from "../LibraryHashNavigation";
 
 type Props = {params: Promise<{slug:string}>};
@@ -49,6 +50,18 @@ export default async function ReadingPage({params}:Props) {
   const relationList = <div className="library-map" role="group" aria-label="概念・人物間の関係一覧">{book.relations.map(r=><div className="library-edge" key={r.from+"-"+r.to}><a href={"#concept-"+r.from}>{nameOf(r.from)}</a><span>{r.label}<Sources book={book} refs={r.refs}/><span aria-hidden="true"> →</span></span><a href={"#concept-"+r.to}>{nameOf(r.to)}</a></div>)}</div>;
   const renderEvidence = (e:typeof claims[number])=><article className="library-prose" key={e.id} id={"evidence-"+e.id}><h3>{e.claim}</h3><p>{e.locator}<Sources book={book} refs={e.refs}/></p><a className="library-link" href={"#section-"+e.sectionId}>対応する解説へ戻る</a></article>;
   const thesis = <p data-reading-thesis>{book.thesis}<Sources book={book} refs={book.thesisRefs}/></p>;
+  const overview = quickOverviews[book.slug];
+  const quickRead = overview ? <section id="quick-overview" data-quick-overview className="!my-6 max-w-[760px]">
+    <span className="library-kicker">短時間で全体を理解する</span>
+    <h2>一言でいうと</h2>
+    <p className="text-xl font-bold leading-relaxed">{overview[0]}</p>
+    <h2 className="!mt-6">本の全体像</h2>
+    <p>{overview[1]}</p>
+    <h2 className="!mt-6">押さえるべき3つのポイント</h2>
+    <ol className="library-argument">{overview[2].map(([label,body,id])=>{const item=sectionById.get(id);return <li key={id}><strong>{label}</strong><p>{body}</p>{item&&<a className="library-link text-sm" href={"#section-"+id}>詳しい解説・根拠</a>}</li>})}</ol>
+    <p className="text-sm">確認できた資料に基づく編集要約です。原著全体の精読を保証するものではありません。<a className="library-link" href="#sources">出典と未確認範囲</a></p>
+    <a className="library-link" href="#start">さらに詳しく知りたい方へ ↓</a>
+  </section> : null;
   const readingContent = <>
     <nav aria-label="ページ内目次" className="library-toc">{[["reasoning","論証の流れ"],["concepts","概念・人物辞典"],...(timeline.length ? [["timeline",isCollection?"収録順で読む":"物語の時系列"]] : []),["map","関係図"],["arguments","論点解説"],...(comparisons.length ? [["comparisons","比較読解"]] : []),["quiz","理解確認"],...(claims.length ? [["claim-evidence","主張と根拠"]] : []),["coverage","本全体の構成"],["chapters","章別確認範囲"],...(frontMatter?[["front-matter","巻頭資料"]]:[]),["sources","出典・未確認範囲"]].map(([id,label])=><a key={id} href={"#"+id}>{label}</a>)}</nav>
     <section id="start"><h2>まず、ここから読む</h2>{book.kind==="fiction"&&<div className="library-note"><strong>作品を貫く読解の仮説</strong>{thesis}</div>}<p>この本の中心的な問いを理解するための入口です。論証をたどった後、気になった概念や章に進めます。</p><div className="library-grid">{[{id:"reasoning",title:"01　どういう論理なのか",description:"問題設定から結論、成立限界までを追う。"},{id:"concepts",title:"02　用語と関係をつかむ",description:"固有の概念を具体例と関係図で確認する。"},{id:"arguments",title:"03　論点を深く読む",description:"著者の主張、批評、編集上の分析を区別して読む。"}].map(item=><a className="library-card block" key={item.id} href={"#"+item.id}><strong>{item.title}</strong><p>{item.description}</p></a>)}</div></section>
@@ -71,9 +84,9 @@ export default async function ReadingPage({params}:Props) {
     <JsonLd data={[{...webPageNode({name:heading,description:book.seo.description,path}),about:{"@type":"Book",name:book.title,isbn:workScope?workScope.volumes.map(v=>v.isbn):book.isbn,author:{"@type":"Person",name:book.author}},keywords:book.seo.keywords.filter(k=>k.role==="primary"||k.role==="secondary").map(k=>k.keyword)},breadcrumbListNode([{name:"ホーム",path:"/"},{name:"書籍理解ライブラリ",path:"/library"},{name:book.title,path}])]} />
     <nav className="library-breadcrumb"><Link href="/">ホーム</Link> / <Link href="/library/">書籍理解ライブラリ</Link></nav>
     <header className="library-hero"><span className="library-kicker">READING DOSSIER / {book.status === "accepted" ? "確認済" : book.status === "published" ? "公開版・確認範囲あり" : "制作中"}</span><h1>{workScope?book.title:heading}</h1>{workScope&&<p className="library-hero-subtitle">あらすじ・登場人物・考察</p>}<p>{book.author} ／ {book.edition} ／ {workScope?"巻別ISBNは章別案内":`ISBN ${book.isbn}`}</p><h2>{book.question}</h2>{book.kind!=="fiction"&&thesis}<p>{book.seo.intro}</p></header>
-    {workScope?<aside className="library-note library-scope" aria-label="調査範囲"><p><strong>調査範囲：</strong>全{workScope.volumes.length}巻・{workScope.parts.reduce((n,p)=>n+p.chapters,0)}章。{book.status!=="accepted"?"確認できた資料に基づく読解ガイドです。未確認範囲を以下に明示します。":"確認資料に基づく読解ガイドです。"} 原著の代替ではありません。</p><details className="library-scope-details"><summary>詳細な調査範囲と未確認事項</summary><p data-reading-scope>{book.scope}</p></details></aside>:<aside className="library-note"><strong>調査範囲</strong> {book.scope} 原著の代替ではなく、確認できた資料に基づく理解の手引きです。</aside>}
+    {workScope?<aside className="library-note library-scope" aria-label="調査範囲"><p><strong>調査範囲：</strong>全{workScope.volumes.length}巻・{workScope.parts.reduce((n,p)=>n+p.chapters,0)}章。{book.status!=="accepted"?"確認できた資料に基づく読解ガイドです。未確認範囲を以下に明示します。":"確認資料に基づく読解ガイドです。"} 原著の代替ではありません。</p><details className="library-scope-details"><summary>詳細な調査範囲と未確認事項</summary><p data-reading-scope>{book.scope}</p></details></aside>:<aside className="library-note"><details className="library-scope-details"><summary>調査範囲・原著との違い</summary><p>{book.scope} 原著の代替ではなく、確認できた資料に基づく理解の手引きです。</p></details></aside>}
     {themes.length>0&&<nav className="library-entry-nav" aria-label="目的別の読み始め方">{timeline.length>0?<a href="#timeline">{isCollection?"短編の順から":"あらすじから"}</a>:<a href="#reasoning">読み比べから</a>}<a href="#reading-routes">テーマから</a><a href="#chapters">章別に読む</a><a href="#claim-evidence">根拠を調べる</a>{book.kind==="fiction"&&<small>リンク先には結末を含む解説があります。</small>}</nav>}
-    {book.kind === "fiction" ? <details className="library-spoiler"><summary>ネタバレを含む解説を開く（結末・人物関係・理解確認）</summary>{readingContent}</details> : readingContent}
+    {book.kind === "fiction" ? <details className="library-spoiler"><summary>あらすじ・重要ポイントを読む（結末のネタバレあり）</summary>{quickRead}{readingContent}</details> : <>{quickRead}{readingContent}</>}
     <Link className="library-link" href="/library/">← ライブラリへ戻る</Link>
   </article>;
 }

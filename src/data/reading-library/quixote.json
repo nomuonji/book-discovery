@@ -87,7 +87,7 @@
       }
     ]
   },
-  "scope": "全作品（前篇52章、後篇74章、各序文）が完成対象。105章と両篇序文に重点箇所の部分確認記録。今回取得した原文位置と以前の記録を区別し、過去の根拠全件の再照合は未完。牛島訳本文と全巻の正式検収は未完。",
+  "scope": "全作品（前篇52章、後篇74章、各序文）が完成対象。全126章と両篇序文に重点箇所の部分確認記録。全章の精読・根拠全件の再照合・牛島訳本文・全巻の正式検収は未完。",
   "question": "人は物語によって生き方を作るとき、他者の現実や自分の名声とどう向き合うのか。",
   "thesis": "騎士道物語を現実へ持ち込む読者の冒険は、後篇で自分自身が読まれる物語の主人公の冒険へ変わる。善意と結果、認識と他者の判断、名声と自己像の緊張が全作品を理解する入口になる。現時点の編集上の仮説であり、全章の検収を経て確定する。",
   "thesisRefs": [
@@ -697,6 +697,86 @@
       "checked": "2026-12-15",
       "evidenceClass": "同一原典の章別参照",
       "accessNote": "今回直接閲覧した抽出本文：47章11–41行、48章139–143・170–175行、49章228–269・273–303行。全章精読ではない。"
+    },
+    {
+      "id": "p2-teresa-letter",
+      "title": "後篇50章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_107.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回直接閲覧した抽出本文：350–383行。全章精読ではない。"
+    },
+    {
+      "id": "p2-final-government",
+      "title": "後篇51〜53章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_108.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回直接閲覧した抽出本文：51章12–33・81–82、52章87–95・136–147、53章184–200行。全章精読ではない。"
+    },
+    {
+      "id": "p2-ricote-return",
+      "title": "後篇54〜56章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_108.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回直接閲覧した抽出本文：54章243–262、55章278–284・332–336、56章357–380行。全章精読ではない。"
+    },
+    {
+      "id": "p2-free-road",
+      "title": "後篇58・60・61章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_109.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回直接閲覧した抽出本文：58章11–15、60章260–271、61章338–347行。全章精読ではない。"
+    },
+    {
+      "id": "p2-barcelona",
+      "title": "後篇62・63章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_109.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回直接閲覧した抽出本文：62章472–489・497–519、63章603–607行。全章精読ではない。"
+    },
+    {
+      "id": "p2-defeat",
+      "title": "後篇64〜67章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_110.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回直接閲覧した抽出本文：64章9–29・40–42、65章46–49、66章85–93、67章143–147・169–171行。全章精読ではない。"
+    },
+    {
+      "id": "p2-final-burlesque",
+      "title": "後篇68・69章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_110.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回直接閲覧した抽出本文：68章175–179・227–230、69章236–240行。全章精読ではない。"
+    },
+    {
+      "id": "p2-return-critique",
+      "title": "後篇70・71・73章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_111.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回直接閲覧した抽出本文：70章8–27、71章82–85、73章200–216行。全章精読ではない。"
     }
   ],
   "concepts": [
@@ -1070,10 +1150,11 @@
       "id": "government",
       "heading": "サンチョの島の約束と退任後の自己評価",
       "stance": "後篇第2・57章の対照",
-      "body": "サンチョは家を離れた理由を、島を与えるという約束に結び付ける。退任後の彼は、役職に就く前より財産が増えたわけではないと述べ、贈り物が賄賂に当たるかも気にしている。直後には公爵の家令から旅費を受け取っていることが語られるので、自己評価だけから清廉さの全てを確定することはできない。統治の実態と退任理由は第42〜53章の確認を要する。",
+      "body": "サンチョは家を離れた理由を、島を与えるという約束に結び付ける。退任後の彼は、役職に就く前より財産が増えたわけではないと述べ、贈り物が賄賂に当たるかも気にしている。直後には公爵の家令から旅費を受け取っていることが語られるので、自己評価だけから清廉さの全てを確定することはできない。統治の実態は第42〜53章の重点箇所に接続した。退任は能力不足だけではなく、空腹・睡眠不足・悪戯による負担と、自由を取り戻す本人の決断から理解できる。",
       "refs": [
         "p2-book",
-        "p2-government"
+        "p2-government",
+        "p2-final-government"
       ]
     },
     {
@@ -1861,6 +1942,168 @@
       "refs": [
         "p2-actual-power"
       ]
+    },
+    {
+      "id": "teresa-status",
+      "heading": "手紙が家族の身分意識を変える",
+      "stance": "後篇50・52章",
+      "body": "公爵夫人の親しげな手紙と贈り物にテレサは喜ぶ。村の身分秩序への不満がそこに現れ、娘の持参金への期待にもつながる。夫妻の演出が城内を越え、事情を知らない家族の将来像まで変えてしまう。",
+      "refs": [
+        "p2-teresa-letter",
+        "p2-final-government"
+      ]
+    },
+    {
+      "id": "bridge-paradox",
+      "heading": "橋の逆説と、裁判で疑いが残るときの慈悲",
+      "stance": "後篇51章",
+      "body": "処罰の実施そのものが宣誓の真偽を変えるという難問で、サンチョは法文を機械的に適用する案の不可能性を認め、釈放を選ぶ。主人の助言を思い出した結果であり、独学の機転だけの勝利ではない。",
+      "refs": [
+        "p2-final-government",
+        "p2-counsel"
+      ]
+    },
+    {
+      "id": "petition-public",
+      "heading": "救済の訴えが宮廷の演劇を中断する",
+      "stance": "後篇52章",
+      "body": "ロドリゲスと娘が公の席に現れ、以前の依頼を繰り返す。公爵夫妻が新たな悪戯かと疑うところに、真剣な訴えさえ見世物と区別しにくくなった環境が示される。",
+      "refs": [
+        "p2-final-government",
+        "p2-actual-power"
+      ]
+    },
+    {
+      "id": "resign-freedom",
+      "heading": "出世を手放すことで回復する自由",
+      "stance": "後篇53・55章",
+      "body": "サンチョは役職と引き換えに失った食事、睡眠、生活の自由を重視し、退任する。帰路で穴に落ちて援助を求める姿は、地位も独立も他者への依存を完全にはなくせないことを示す。",
+      "refs": [
+        "p2-final-government",
+        "p2-ricote-return"
+      ]
+    },
+    {
+      "id": "ricote-conflict",
+      "heading": "友情と国王への忠誠の衝突",
+      "stance": "後篇54章",
+      "body": "リコーテは家族との再会の計画を語り、友人サンチョに協力を求める。サンチョは利益を断り、王への背信になるという判断を示す。個人的親愛があっても政治的帰属の境界を越えられるとは限らない。リコーテの発言を作者自身の見解と同一視しない。",
+      "refs": [
+        "p2-ricote-return"
+      ]
+    },
+    {
+      "id": "tosilos-agency",
+      "heading": "演出された決闘が演出者の意図から外れる",
+      "stance": "後篇56章",
+      "body": "替え玉のトシロスは戦いを続けるより結婚を選ぶ。公爵の計画は崩れ、母娘は替え玉を見抜くが、騎士は魔法による変化と解釈する。演出される人物だけでなく演じる側にも独自の意思がある。救済の成功と本人の思い込みは区別が必要である。",
+      "refs": [
+        "p2-ricote-return"
+      ]
+    },
+    {
+      "id": "gift-dependence",
+      "heading": "贈り物による豊かさは自由と両立するか",
+      "stance": "後篇58章",
+      "body": "城を出た騎士は贈り物の返礼義務が自由を拘束すると語る。サンチョは受け取った金銭が今後の生活を支えると応じる。自立の理想と具体的な経済条件を二人が別々に評価している。",
+      "refs": [
+        "p2-free-road"
+      ]
+    },
+    {
+      "id": "claudia-evidence",
+      "heading": "確信が行為を先取りすると何が失われるか",
+      "stance": "後篇60章",
+      "body": "クラウディアは相手の裏切りを信じて行動し、相手の否定を聞く時には取り返しがつかない。騎士の誤認が喜劇的な失敗を生む場面に対し、ここでは未確認の情報が不可逆な悲劇を生む。",
+      "refs": [
+        "p2-free-road"
+      ]
+    },
+    {
+      "id": "city-recognition",
+      "heading": "バルセロナで本物の主人公と認められる意味",
+      "stance": "後篇61章",
+      "body": "初めて見る海の驚きに続いて、街の人間は二人を贋作ではなくシデ・ハメーテの物語の人物として歓迎する。登場人物の自己同一性が、出版された本と読者の認知に依存するという後篇の仕掛けが明瞭になる。",
+      "refs": [
+        "p2-free-road",
+        "p2-fake"
+      ]
+    },
+    {
+      "id": "oracle-print",
+      "heading": "神託を聞く読者から出版の現場を見る読者へ",
+      "stance": "後篇62章",
+      "body": "話す頭部の曖昧な返答にサンチョは不満を示す。印刷所では騎士自身が翻訳者と語彙の対応について議論する。神秘的な言葉への期待と、文章が制作される現場への関心が並ぶ。言葉の権威だけで情報の価値を判断しない読解につながる。",
+      "refs": [
+        "p2-barcelona"
+      ]
+    },
+    {
+      "id": "ana-agency",
+      "heading": "アナ・フェリックスの語りにおける変装と生存",
+      "stance": "後篇63章",
+      "body": "アナは危険に置かれたグレゴリオを守るために、衣服と身分についての説明を工夫したと語る。騎士の変装や魔法が誤認を生む場面とは異なり、ここでは権力の下で他者を守る手段として虚構が用いられる。彼女の語る異文化像は作中の視点であり、一般的事実としない。",
+      "refs": [
+        "p2-barcelona"
+      ]
+    },
+    {
+      "id": "defeat-cure",
+      "heading": "敗北による治療と本人の価値の衝突",
+      "stance": "後篇64・65章",
+      "body": "白月の騎士は敗北の条件として一年の帰郷を求める。正体を明かしたカラスコは治療を目的にしたと説明する。本人のためという名目と本人が重視する人生のあり方が衝突する。以前の復讐の発言も踏まえ、善意だけに動機を還元しない。",
+      "refs": [
+        "p2-defeat",
+        "p2-mirrors"
+      ]
+    },
+    {
+      "id": "word-after-defeat",
+      "heading": "名誉を失っても約束を守るという徳",
+      "stance": "後篇66章",
+      "body": "敗北後の主人公は自分の慎重さの不足を認め、名誉を失っても約束を守る徳は残ると語る。騎士としての成功と人格的な価値が分かれる転換点である。サンチョの不運への助言も、主従の学びの方向が一方通行ではないことを示す。",
+      "refs": [
+        "p2-defeat"
+      ]
+    },
+    {
+      "id": "gratitude-burden",
+      "heading": "感謝や共感は他者への負担の要求を正当化するか",
+      "stance": "後篇67・68章",
+      "body": "騎士は恋愛と恩義を分け、アルティシドーラへの感謝を語る。一方でサンチョには自分の苦悩を共有し、ドルシネーアのために苦行するよう求める。忠誠や感謝という徳は、他者の身体や休息を当然の犠牲にしてよいという意味ではない。",
+      "refs": [
+        "p2-defeat",
+        "p2-final-burlesque"
+      ]
+    },
+    {
+      "id": "ducal-judgment",
+      "heading": "笑われる側だけでなく笑う側も狂っているのか",
+      "stance": "後篇69・70章",
+      "body": "公爵家ではアルティシドーラを死者に見せる舞台が設けられる。次章で仕掛けの経緯を明かしたシデ・ハメーテは、からかう側にも愚かさを認める。前篇の自己欺瞞から後篇の組織的な演出へ進んだ作品の批判が、観客の倫理にも向けられる。",
+      "refs": [
+        "p2-final-burlesque",
+        "p2-return-critique"
+      ]
+    },
+    {
+      "id": "penance-pay",
+      "heading": "犠牲を無償の義務から有償の仕事へ変える交渉",
+      "stance": "後篇71章",
+      "body": "サンチョは自分の身体的負担に報酬がないことを不満とし、騎士も対価を払う可能性を認める。ただし報酬が魔法を解く効果を損なわないかと迷う。救済の理想を維持するために誰が費用を負うかという前半からの問題が再び現れる。",
+      "refs": [
+        "p2-return-critique",
+        "p2-penance"
+      ]
+    },
+    {
+      "id": "omens-interpretation",
+      "heading": "不吉な兆しは誰の解釈によって成立するか",
+      "stance": "後篇73章",
+      "body": "騎士は子どもの言葉と逃げる兎をドルシネーアに関する不吉な予兆と捉える。サンチョは同じ出来事を反対の意味に読み直し、言葉の本来の事情も確認する。象徴的な読みが可能であることは、それが現実の証拠になることを意味しない。",
+      "refs": [
+        "p2-return-critique"
+      ]
     }
   ],
   "arguments": [
@@ -2097,6 +2340,35 @@
         "p2-actual-power",
         "p2-ducal-entry"
       ]
+    },
+    {
+      "q": "橋の逆説に対してサンチョは何を判断基準としたか。",
+      "a": "法文に従う二つの選択がともに矛盾するため、疑いがある場合に慈悲を優先するという主人の助言を適用した。",
+      "refs": [
+        "p2-final-government",
+        "p2-counsel"
+      ]
+    },
+    {
+      "q": "公爵家を出た二人は自由と豊かさをどう異なって評価するか。",
+      "a": "騎士は恩義による拘束からの自由を重視し、サンチョは生活を支える資金の価値を重視する。",
+      "refs": [
+        "p2-free-road"
+      ]
+    },
+    {
+      "q": "白月の騎士に敗れた後にも、主人公に残る徳は何か。",
+      "a": "騎士としての名誉を失っても、自分で引き受けた約束を履行するという徳は残る。",
+      "refs": [
+        "p2-defeat"
+      ]
+    },
+    {
+      "q": "公爵夫妻を批判する物語内の著者の言葉は、後篇の読みをどう変えるか。",
+      "a": "騎士と従者だけを笑う読みから、他者の思い込みを利用して娯楽を作る観客側の責任も問う読みへ移る。",
+      "refs": [
+        "p2-return-critique"
+      ]
     }
   ],
   "coverage": [
@@ -2148,7 +2420,7 @@
     {
       "label": "後篇三",
       "question": "後篇第50〜74章の問い・論点を全作品の主題に接続する。",
-      "state": "重点箇所の部分確認 4/25章（正式検収前）",
+      "state": "重点箇所の部分確認 25/25章（正式検収前）",
       "refs": [
         "v6",
         "catalog"
@@ -3550,72 +3822,93 @@
     },
     {
       "part": "後篇 第50章",
-      "title": "第50章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "手紙が家族の身分意識を変える",
+      "sectionIds": [
+        "teresa-status"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-teresa-letter",
+        "p2-final-government"
       ]
     },
     {
       "part": "後篇 第51章",
-      "title": "第51章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "橋の逆説と、裁判で疑いが残るときの慈悲",
+      "sectionIds": [
+        "bridge-paradox"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-final-government",
+        "p2-counsel"
       ]
     },
     {
       "part": "後篇 第52章",
-      "title": "第52章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "手紙が家族の身分意識を変える",
+      "sectionIds": [
+        "teresa-status",
+        "petition-public"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-teresa-letter",
+        "p2-final-government",
+        "p2-actual-power"
       ]
     },
     {
       "part": "後篇 第53章",
-      "title": "第53章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "出世を手放すことで回復する自由",
+      "sectionIds": [
+        "resign-freedom"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-final-government",
+        "p2-ricote-return"
       ]
     },
     {
       "part": "後篇 第54章",
-      "title": "第54章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "友情と国王への忠誠の衝突",
+      "sectionIds": [
+        "ricote-conflict"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-ricote-return"
       ]
     },
     {
       "part": "後篇 第55章",
-      "title": "第55章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "出世を手放すことで回復する自由",
+      "sectionIds": [
+        "resign-freedom"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-final-government",
+        "p2-ricote-return"
       ]
     },
     {
       "part": "後篇 第56章",
-      "title": "第56章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "演出された決闘が演出者の意図から外れる",
+      "sectionIds": [
+        "tosilos-agency"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-ricote-return"
       ]
     },
     {
@@ -3634,12 +3927,14 @@
     },
     {
       "part": "後篇 第58章",
-      "title": "第58章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "贈り物による豊かさは自由と両立するか",
+      "sectionIds": [
+        "gift-dependence"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-free-road"
       ]
     },
     {
@@ -3658,122 +3953,154 @@
     },
     {
       "part": "後篇 第60章",
-      "title": "第60章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "確信が行為を先取りすると何が失われるか",
+      "sectionIds": [
+        "claudia-evidence"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-free-road"
       ]
     },
     {
       "part": "後篇 第61章",
-      "title": "第61章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "バルセロナで本物の主人公と認められる意味",
+      "sectionIds": [
+        "city-recognition"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-free-road",
+        "p2-fake"
       ]
     },
     {
       "part": "後篇 第62章",
-      "title": "第62章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "神託を聞く読者から出版の現場を見る読者へ",
+      "sectionIds": [
+        "oracle-print"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-barcelona"
       ]
     },
     {
       "part": "後篇 第63章",
-      "title": "第63章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "アナ・フェリックスの語りにおける変装と生存",
+      "sectionIds": [
+        "ana-agency"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-barcelona"
       ]
     },
     {
       "part": "後篇 第64章",
-      "title": "第64章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "敗北による治療と本人の価値の衝突",
+      "sectionIds": [
+        "defeat-cure"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-defeat",
+        "p2-mirrors"
       ]
     },
     {
       "part": "後篇 第65章",
-      "title": "第65章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "敗北による治療と本人の価値の衝突",
+      "sectionIds": [
+        "defeat-cure"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-defeat",
+        "p2-mirrors"
       ]
     },
     {
       "part": "後篇 第66章",
-      "title": "第66章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "名誉を失っても約束を守るという徳",
+      "sectionIds": [
+        "word-after-defeat"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-defeat"
       ]
     },
     {
       "part": "後篇 第67章",
-      "title": "第67章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "感謝や共感は他者への負担の要求を正当化するか",
+      "sectionIds": [
+        "gratitude-burden"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-defeat",
+        "p2-final-burlesque"
       ]
     },
     {
       "part": "後篇 第68章",
-      "title": "第68章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "感謝や共感は他者への負担の要求を正当化するか",
+      "sectionIds": [
+        "gratitude-burden"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-defeat",
+        "p2-final-burlesque"
       ]
     },
     {
       "part": "後篇 第69章",
-      "title": "第69章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "笑われる側だけでなく笑う側も狂っているのか",
+      "sectionIds": [
+        "ducal-judgment"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-final-burlesque",
+        "p2-return-critique"
       ]
     },
     {
       "part": "後篇 第70章",
-      "title": "第70章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "笑われる側だけでなく笑う側も狂っているのか",
+      "sectionIds": [
+        "ducal-judgment"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-final-burlesque",
+        "p2-return-critique"
       ]
     },
     {
       "part": "後篇 第71章",
-      "title": "第71章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "犠牲を無償の義務から有償の仕事へ変える交渉",
+      "sectionIds": [
+        "penance-pay"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-return-critique",
+        "p2-penance"
       ]
     },
     {
@@ -3792,12 +4119,14 @@
     },
     {
       "part": "後篇 第73章",
-      "title": "第73章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "不吉な兆しは誰の解釈によって成立するか",
+      "sectionIds": [
+        "omens-interpretation"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-return-critique"
       ]
     },
     {
@@ -3815,9 +4144,9 @@
     }
   ],
   "gaps": [
-    "全126章中105章の部分確認記録と両篇序文。残り21章は未確認。全作品の精読・重要claim監査・合格ではない。",
-    "牛島訳本文、研究批評・歴史資料、独立視点の全重要主張査読、改訂稿の実画面、SEO競合調査は未完。次は後篇第三巻の未確認21章。",
-    "今回追加した後篇37〜49章の6資料カードの指定位置は原語公開本文の抽出結果を直接閲覧した。以前の出典全件の再検証ではない。制作と分離した反証・照合を行う。"
+    "全126章・両篇序文の重点箇所を解説に接続済み。全章の精読、重要claim監査、作品全体の理解に必要な論点の独立検収は未完。部分確認を正式合格とは扱わない。",
+    "次は全巻横断の構造化、重複解説の整理、過去の根拠位置の監査、研究批評・歴史資料との照合、実画面とSEO競合調査。牛島訳本文未確認。",
+    "今回追加した後篇第三巻の8資料カードの指定位置は原語公開本文の抽出結果を直接閲覧した。以前の出典全件の再検証ではない。"
   ],
   "timeline": [
     {
@@ -4899,6 +5228,168 @@
       "refs": [
         "p2-actual-power"
       ]
+    },
+    {
+      "id": "teresa-status",
+      "claim": "テレサは公爵夫人の待遇を村の上流階級と対比し、娘の婚資を夫の出世に期待する。",
+      "sectionId": "teresa-status",
+      "locator": "後篇50章350–383行、52章136–147行。",
+      "refs": [
+        "p2-teresa-letter",
+        "p2-final-government"
+      ]
+    },
+    {
+      "id": "bridge-paradox",
+      "claim": "処罰と釈放がともに矛盾を生む事例に、サンチョは疑わしい場合の慈悲を適用する。",
+      "sectionId": "bridge-paradox",
+      "locator": "後篇51章12–33行。",
+      "refs": [
+        "p2-final-government",
+        "p2-counsel"
+      ]
+    },
+    {
+      "id": "petition-public",
+      "claim": "母娘は公の場で騎士に援助を求め、夫妻は当初それを悪戯かと疑う。",
+      "sectionId": "petition-public",
+      "locator": "後篇52章87–95行。",
+      "refs": [
+        "p2-final-government",
+        "p2-actual-power"
+      ]
+    },
+    {
+      "id": "resign-freedom",
+      "claim": "退任時に以前の自由を求め、穴の中では昨日までの地位と現在の孤立を対比する。",
+      "sectionId": "resign-freedom",
+      "locator": "後篇53章184–200行、55章278–284行。",
+      "refs": [
+        "p2-final-government",
+        "p2-ricote-return"
+      ]
+    },
+    {
+      "id": "ricote-conflict",
+      "claim": "リコーテは協力の対価を申し出るが、サンチョは金銭と国王への忠誠を理由に拒む。",
+      "sectionId": "ricote-conflict",
+      "locator": "後篇54章243–262行。",
+      "refs": [
+        "p2-ricote-return"
+      ]
+    },
+    {
+      "id": "tosilos-agency",
+      "claim": "トシロスは決闘を拒み結婚を申し出て、母娘は替え玉だと訴える。",
+      "sectionId": "tosilos-agency",
+      "locator": "後篇56章357–380行。",
+      "refs": [
+        "p2-ricote-return"
+      ]
+    },
+    {
+      "id": "gift-dependence",
+      "claim": "騎士は恩義の拘束を論じ、サンチョは公爵家から受け取った旅費の実用性を指摘する。",
+      "sectionId": "gift-dependence",
+      "locator": "後篇58章11–15行。",
+      "refs": [
+        "p2-free-road"
+      ]
+    },
+    {
+      "id": "claudia-evidence",
+      "claim": "ヴィセンテは別の女性との結婚を否定し、クラウディアは自らの早まった行為を悔いる。",
+      "sectionId": "claudia-evidence",
+      "locator": "後篇60章260–271行。",
+      "refs": [
+        "p2-free-road"
+      ]
+    },
+    {
+      "id": "city-recognition",
+      "claim": "歓迎する人物は正統な物語と贋作を区別し、騎士も双方の本の読者だと推測する。",
+      "sectionId": "city-recognition",
+      "locator": "後篇61章338–347行。",
+      "refs": [
+        "p2-free-road",
+        "p2-fake"
+      ]
+    },
+    {
+      "id": "oracle-print",
+      "claim": "騎士は洞窟の真偽を質問し、サンチョは自明な返答に不満を表す。続いて印刷所で翻訳を話題にする。",
+      "sectionId": "oracle-print",
+      "locator": "後篇62章472–489・497–519行。",
+      "refs": [
+        "p2-barcelona"
+      ]
+    },
+    {
+      "id": "ana-agency",
+      "claim": "アナはグレゴリオを女性として装わせた経緯を説明する。",
+      "sectionId": "ana-agency",
+      "locator": "後篇63章603–607行。",
+      "refs": [
+        "p2-barcelona"
+      ]
+    },
+    {
+      "id": "defeat-cure",
+      "claim": "白月の騎士は一年の帰郷を条件にし、カラスコは以前からの治療計画を説明する。",
+      "sectionId": "defeat-cure",
+      "locator": "後篇64章18–29・40–42行、65章46–49行。",
+      "refs": [
+        "p2-defeat",
+        "p2-mirrors"
+      ]
+    },
+    {
+      "id": "word-after-defeat",
+      "claim": "サンチョが不運への忍耐を説き、騎士は自分の判断を振り返って約束の履行を重視する。",
+      "sectionId": "word-after-defeat",
+      "locator": "後篇66章85–93行。",
+      "refs": [
+        "p2-defeat"
+      ]
+    },
+    {
+      "id": "gratitude-burden",
+      "claim": "騎士は愛と感謝を区別し、次章では従者に苦悩の共有と苦行を要求する。",
+      "sectionId": "gratitude-burden",
+      "locator": "後篇67章143–147行、68章175–179行。",
+      "refs": [
+        "p2-defeat",
+        "p2-final-burlesque"
+      ]
+    },
+    {
+      "id": "ducal-judgment",
+      "claim": "死者を装う舞台の仕掛けが説明され、物語内の著者は嘲笑する側も愚かだと評する。",
+      "sectionId": "ducal-judgment",
+      "locator": "後篇69章236–240行、70章18–27行。",
+      "refs": [
+        "p2-final-burlesque",
+        "p2-return-critique"
+      ]
+    },
+    {
+      "id": "penance-pay",
+      "claim": "サンチョは無償の苦痛に抗議し、騎士は苦行への報酬を提案しつつ効果を懸念する。",
+      "sectionId": "penance-pay",
+      "locator": "後篇71章82–85行。",
+      "refs": [
+        "p2-return-critique",
+        "p2-penance"
+      ]
+    },
+    {
+      "id": "omens-interpretation",
+      "claim": "騎士が兆しを悲観的に解釈するのに対し、サンチョは別解釈を示して子どもの争いの理由を尋ねる。",
+      "sectionId": "omens-interpretation",
+      "locator": "後篇73章200–216行。",
+      "refs": [
+        "p2-return-critique"
+      ]
     }
   ],
   "relationGroups": [
@@ -5713,6 +6204,108 @@
         "anchor": "section-limits-coercion",
         "keyword": "ドンキホーテ サンチョ 統治 権力 限界",
         "intent": "命令する力と、人間の意思を支配する力は同じか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-teresa-status",
+        "keyword": "ドンキホーテ テレサ 手紙 身分",
+        "intent": "手紙が家族の身分意識を変える",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-bridge-paradox",
+        "keyword": "ドンキホーテ サンチョ 橋 逆説",
+        "intent": "橋の逆説と、裁判で疑いが残るときの慈悲",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-petition-public",
+        "keyword": "ドンキホーテ ロドリゲス 救済",
+        "intent": "救済の訴えが宮廷の演劇を中断する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-resign-freedom",
+        "keyword": "ドンキホーテ サンチョ 退任 自由",
+        "intent": "出世を手放すことで回復する自由",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-ricote-conflict",
+        "keyword": "ドンキホーテ リコーテ モリスコ",
+        "intent": "友情と国王への忠誠の衝突",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-tosilos-agency",
+        "keyword": "ドンキホーテ トシロス 決闘",
+        "intent": "演出された決闘が演出者の意図から外れる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-gift-dependence",
+        "keyword": "ドンキホーテ 自由 恩義",
+        "intent": "贈り物による豊かさは自由と両立するか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-claudia-evidence",
+        "keyword": "ドンキホーテ クラウディア 嫉妬",
+        "intent": "確信が行為を先取りすると何が失われるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-city-recognition",
+        "keyword": "ドンキホーテ バルセロナ 贋作",
+        "intent": "バルセロナで本物の主人公と認められる意味",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-oracle-print",
+        "keyword": "ドンキホーテ 話す頭 印刷所",
+        "intent": "神託を聞く読者から出版の現場を見る読者へ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-ana-agency",
+        "keyword": "ドンキホーテ アナフェリックス グレゴリオ",
+        "intent": "アナ・フェリックスの語りにおける変装と生存",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-defeat-cure",
+        "keyword": "ドンキホーテ 白月の騎士 敗北",
+        "intent": "敗北による治療と本人の価値の衝突",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-word-after-defeat",
+        "keyword": "ドンキホーテ 敗北 約束 名誉",
+        "intent": "名誉を失っても約束を守るという徳",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-gratitude-burden",
+        "keyword": "ドンキホーテ 感謝 サンチョ 苦行",
+        "intent": "感謝や共感は他者への負担の要求を正当化するか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-ducal-judgment",
+        "keyword": "ドンキホーテ 公爵夫妻 嘲笑 批判",
+        "intent": "笑われる側だけでなく笑う側も狂っているのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-penance-pay",
+        "keyword": "ドンキホーテ サンチョ 苦行 報酬",
+        "intent": "犠牲を無償の義務から有償の仕事へ変える交渉",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-omens-interpretation",
+        "keyword": "ドンキホーテ 帰郷 予兆 兎",
+        "intent": "不吉な兆しは誰の解釈によって成立するか",
         "evidence": "editorial_candidate"
       }
     ],

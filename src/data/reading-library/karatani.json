@@ -5,7 +5,7 @@
   "isbn": "9784006003234",
   "edition": "岩波現代文庫・2015年",
   "kind": "nonfiction",
-  "scope": "岩波現代文庫2015年版の書誌・目次を照合し、著者インタビュー、出版社概要、公開書評に基づいて交換様式論と四部の問題設定を解説。各章の詳細な論証・史料は未照合。後年の補足は本書の記述と区別する。",
+  "scope": "2015年岩波現代文庫版（2010年版に大幅加筆）の目次・書誌を確認。公開された著者の説明、出版社概要、書評により交換様式論の中核を理解するための読書ガイド。原著全章の本文を照合したものではなく、版固有の加筆内容も未確認。",
   "status": "draft",
   "question": "技術が進歩しても、なぜ国家による支配や資本による格差が残るのか。",
   "thesis": "社会を生産の方法だけでなく、人々を結びつける交換関係から捉え直す。国家・資本・ネーションを相互に支える構造として理解し、それを超える可能性を問う。",
@@ -16,7 +16,9 @@
       "publisher": "Duke University Press",
       "url": "https://www.dukeupress.edu/the-structure-of-world-history",
       "type": "英訳版出版社・概要と目次",
-      "checked": "2026-12-15"
+      "checked": "2026-12-15",
+      "evidenceClass": "出版社の概要",
+      "accessNote": "収録した主張に対応する範囲を参照。"
     },
     {
       "id": "interview",
@@ -24,7 +26,9 @@
       "publisher": "じんぶん堂",
       "url": "https://book.asahi.com/jinbun/article/15756518",
       "type": "著者インタビュー",
-      "checked": "2026-12-15"
+      "checked": "2026-12-15",
+      "evidenceClass": "著者の説明（刊行後の解釈を含む）",
+      "accessNote": "収録した主張に対応する範囲を参照。"
     },
     {
       "id": "review",
@@ -32,7 +36,9 @@
       "publisher": "American Historical Review",
       "url": "https://academic.oup.com/ahr/article-abstract/120/5/1851/2581584",
       "type": "学術書評・公開部分のみ",
-      "checked": "2026-12-15"
+      "checked": "2026-12-15",
+      "evidenceClass": "第三者の批評・読解",
+      "accessNote": "公開部分のみ。全文未確認。"
     },
     {
       "id": "nihon",
@@ -40,7 +46,9 @@
       "publisher": "日本大学法学部図書館",
       "url": "https://www.law.nihon-u.ac.jp/library/recommend/11726",
       "type": "大学教員による解説",
-      "checked": "2026-12-15"
+      "checked": "2026-12-15",
+      "evidenceClass": "第三者の批評・読解",
+      "accessNote": "収録した主張に対応する範囲を参照。"
     },
     {
       "id": "catalog",
@@ -48,7 +56,9 @@
       "publisher": "桐蔭学園図書館",
       "url": "https://opaclib.toin.ac.jp/iwjs0024jhs/catdbl.do?hidden_return_link=true&pkey=BB00213080",
       "type": "書誌・目次の直接確認",
-      "checked": "2026-12-15"
+      "checked": "2026-12-15",
+      "evidenceClass": "書誌・目次",
+      "accessNote": "目次の存在を裏づけるが、章の論証は裏づけない。"
     },
     {
       "id": "later2021",
@@ -56,7 +66,9 @@
       "publisher": "朝日新聞・好書好日",
       "url": "https://book.asahi.com/article/14353862",
       "type": "2021年の著者インタビュー",
-      "checked": "2026-12-15"
+      "checked": "2026-12-15",
+      "evidenceClass": "著者の説明（刊行後の解釈を含む）",
+      "accessNote": "収録した主張に対応する範囲を参照。"
     },
     {
       "id": "later2022",
@@ -64,7 +76,9 @@
       "publisher": "朝日新聞・じんぶん堂",
       "url": "https://book.asahi.com/jinbun/article/14748689",
       "type": "2022年の著者インタビュー（別著作）",
-      "checked": "2026-12-15"
+      "checked": "2026-12-15",
+      "evidenceClass": "著者の説明（刊行後の解釈を含む）",
+      "accessNote": "収録した主張に対応する範囲を参照。"
     },
     {
       "id": "later2025",
@@ -72,7 +86,9 @@
       "publisher": "朝日新聞・じんぶん堂",
       "url": "https://book.asahi.com/jinbun/article/15962003",
       "type": "2025年の回想（理論の変遷）",
-      "checked": "2026-12-15"
+      "checked": "2026-12-15",
+      "evidenceClass": "著者の説明（刊行後の解釈を含む）",
+      "accessNote": "収録した主張に対応する範囲を参照。"
     },
     {
       "id": "intro2017",
@@ -80,7 +96,9 @@
       "publisher": "柄谷行人公式サイト",
       "url": "https://www.kojinkaratani.com/jp/pdf/20171207_jp.pdf",
       "type": "著者自身の2017年公開論考（後年の理論説明）",
-      "checked": "2026-12-15"
+      "checked": "2026-12-15",
+      "evidenceClass": "著者の説明（刊行後の解釈を含む）",
+      "accessNote": "収録した主張に対応する範囲を参照。"
     },
     {
       "id": "kobayashi",
@@ -88,7 +106,9 @@
       "publisher": "小林一美・中国研究月報68巻11号（2014）",
       "url": "https://spc.jst.go.jp/cad/literatures/download/12451",
       "type": "歴史研究者による複数著作の書評",
-      "checked": "2026-12-15"
+      "checked": "2026-12-15",
+      "evidenceClass": "第三者の批評・読解",
+      "accessNote": "収録した主張に対応する範囲を参照。"
     },
     {
       "id": "noda",
@@ -96,7 +116,9 @@
       "publisher": "Hajime Noda（書評ゼミ）",
       "url": "https://note.com/hajime_noda/n/n143b26663d3f",
       "type": "補助的読解・学術査読なし",
-      "checked": "2026-12-15"
+      "checked": "2026-12-15",
+      "evidenceClass": "補助的な読解",
+      "accessNote": "個人書評。独立した学術的裏づけとして扱わない。"
     },
     {
       "id": "repetition2012",
@@ -104,7 +126,19 @@
       "publisher": "柄谷行人公式サイト（2012年講演）",
       "url": "https://www.kojinkaratani.com/en/talks/history-and-repetition-today.html",
       "type": "著者の公開講演・歴史反復仮説",
-      "checked": "2026-12-15"
+      "checked": "2026-12-15",
+      "evidenceClass": "著者の説明（刊行後の解釈を含む）",
+      "accessNote": "収録した主張に対応する範囲を参照。"
+    },
+    {
+      "id": "lucas",
+      "title": "Socialism as a Regulative Idea?",
+      "publisher": "Rob Lucas / New Left Review 94 (2015)",
+      "url": "https://newleftreview.org/issues/ii94/articles/rob-lucas-socialism-as-a-regulative-idea",
+      "type": "独立した批評（公開冒頭のみ）",
+      "checked": "2026-12-15",
+      "evidenceClass": "第三者の批評・読解",
+      "accessNote": "公開部分のみ。全文未確認。"
     }
   ],
   "concepts": [
@@ -491,6 +525,25 @@
       "refs": [
         "repetition2012"
       ]
+    },
+    {
+      "id": "intellectual-background",
+      "heading": "思想の出発点：国家を経済の影にしない",
+      "stance": "Rob Lucasによる2015年書評の公開冒頭・編集上の整理",
+      "body": "Lucasは柄谷の企てを、国家やネーションを十分に説明できないというマルクス理論への問題意識から捉える。柄谷が学んだ宇野弘蔵の経済学では、商人資本を手がかりとする交換の形式が重視された。この背景を知ると、単なる歴史区分の提案ではなく、経済的な関係をどう定義するかという論争に本書が介入していることが見えてくる。",
+      "refs": [
+        "lucas"
+      ]
+    },
+    {
+      "id": "nam",
+      "heading": "理論が運動と衝突するところ",
+      "stance": "Rob Lucasの書評公開冒頭と後年の著者説明の比較",
+      "body": "2000年に始まったNAMでは、協同組合の連携、消費者による不買、地域通貨などを通じて既存の市場の内側に異なる関係を作ることが目指された。後年の柄谷は協同組合をAの実践と位置づける。ここには実際に組織を作る戦略と、Dをどのように歴史に見いだすかという理論上の課題の違いがある。公開資料から運動の評価全体までは断定できない。",
+      "refs": [
+        "lucas",
+        "later2022"
+      ]
     }
   ],
   "quiz": [
@@ -541,9 +594,9 @@
     }
   ],
   "gaps": [
-    "世界貨幣の具体的な歴史的展開、各章の個別史料・論証は未照合",
-    "著者による書評への直接の応答は未確認",
-    "独立査読、最新版の実ビルド・ブラウザ検査、本人の実読評価"
+    "全12章と序説の対応表を作成したが、各章の原著の詳細論証は未照合。とくに世界貨幣の具体史、ネーションと美学、諸国家連邦の仕組み。",
+    "2015年版固有の加筆内容、著者による書評への直接の応答は未確認。",
+    "独立した制作レビュー、最新版実ビルド・実画面検査は未完了。"
   ],
   "coverage": [
     {
@@ -596,6 +649,217 @@
         "catalog",
         "interview",
         "repetition2012"
+      ]
+    }
+  ],
+  "thesisRefs": [
+    "publisher",
+    "interview",
+    "nihon"
+  ],
+  "chapterCoverage": [
+    {
+      "part": "序説",
+      "title": "交換様式論",
+      "sectionIds": [
+        "shift",
+        "comparison"
+      ],
+      "note": "理論の転換を解説。人間と自然の交換の詳細は未確認。",
+      "state": "partial",
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "part": "第1部 第1章",
+      "title": "定住革命",
+      "sectionIds": [
+        "sedentary"
+      ],
+      "note": "共有と互酬の差を説明。民族誌・社会契約論の詳細は未確認。",
+      "state": "partial",
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "part": "第1部 第2章",
+      "title": "贈与と呪術",
+      "sectionIds": [
+        "gift-magic"
+      ],
+      "note": "返礼の拘束を説明。呪術の比較史は未確認。",
+      "state": "partial",
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "part": "第2部 第1章",
+      "title": "国家",
+      "sectionIds": [
+        "triad"
+      ],
+      "note": "Bの支配・保護の枠組み。原都市国家や官僚制の論証は未確認。",
+      "state": "partial",
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "part": "第2部 第2章",
+      "title": "世界貨幣",
+      "sectionIds": [
+        "world-money"
+      ],
+      "note": "貨幣の交換力を解説。世界貨幣の個別史例・国家貨幣との区別は未確認。",
+      "state": "partial",
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "part": "第2部 第3章",
+      "title": "世界帝国",
+      "sectionIds": [
+        "world-empire",
+        "systems"
+      ],
+      "note": "世界システムの違いと中国史研究からの評価。ギリシア・ローマ等は未確認。",
+      "state": "partial",
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "part": "第2部 第4章",
+      "title": "普遍宗教",
+      "sectionIds": [
+        "religion"
+      ],
+      "note": "宗教とDの問題設定。各宗教の論証は未確認。",
+      "state": "partial",
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "part": "第3部 第1章",
+      "title": "近代国家",
+      "sectionIds": [
+        "triad"
+      ],
+      "note": "資本との相互補強。絶対主義・近代官僚制の具体論は未確認。",
+      "state": "partial",
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "part": "第3部 第2章",
+      "title": "産業資本",
+      "sectionIds": [
+        "industrial-capital"
+      ],
+      "note": "労働力商品を説明。産業資本成立の歴史的条件は未確認。",
+      "state": "partial",
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "part": "第3部 第3章",
+      "title": "ネーション",
+      "sectionIds": [
+        "triad"
+      ],
+      "note": "共同性の役割。想像力・美学・帝国主義の議論は未確認。",
+      "state": "partial",
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "part": "第3部 第4章",
+      "title": "アソシエーショニズム",
+      "sectionIds": [
+        "association",
+        "nam"
+      ],
+      "note": "実践とDの区別。世界同時革命などの論証は未確認。",
+      "state": "partial",
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "part": "第4部 第1章",
+      "title": "世界資本主義の段階と反復",
+      "sectionIds": [
+        "recurrence"
+      ],
+      "note": "覇権・反復の仮説。詳細な時代区分の検証は未確認。",
+      "state": "partial",
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "part": "第4部 第2章",
+      "title": "世界共和国へ",
+      "sectionIds": [
+        "d"
+      ],
+      "note": "自由と平等の回復という問題。カント・ヘーゲル比較や諸国家連邦の論証は未確認。",
+      "state": "partial",
+      "refs": [
+        "catalog"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "social-power",
+      "title": "社会を動かす力を、生産だけでなく交換から問う",
+      "steps": [
+        {
+          "label": "問題",
+          "text": "生産や所有の説明だけでは国家と共同体の独自の拘束を捉えにくい。",
+          "refs": [
+            "publisher",
+            "nihon",
+            "lucas"
+          ]
+        },
+        {
+          "label": "区別",
+          "text": "互酬、支配と保護、商品交換は、別々の仕方で他者との関係を拘束する。",
+          "refs": [
+            "interview"
+          ]
+        },
+        {
+          "label": "推論",
+          "text": "近代ではこれらの原理が組み合わさるため、市場だけの変革では国家や共同性の問題が残りうる。",
+          "refs": [
+            "publisher",
+            "nihon"
+          ]
+        },
+        {
+          "label": "結論",
+          "text": "社会の歴史を交換関係の組み合わせから理解し、三者を超える構想を問う。",
+          "refs": [
+            "publisher",
+            "interview"
+          ]
+        }
+      ],
+      "limit": "公開資料からの編集上の論証再構成。交換様式で説明できない歴史的要因や、Dの実現可能性は別に検証する必要がある。",
+      "refs": [
+        "review",
+        "publisher"
       ]
     }
   ]

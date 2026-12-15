@@ -49,6 +49,7 @@ try {
         assert.equal(await spoiler.getAttribute("open"),"");
       }else{assert.equal(await spoiler.count(),0);}
       await page.locator("#sources").waitFor();
+      if(slug==="capek-rur"){assert.equal(await page.locator("#timeline ol li").count(),5);assert.equal(await page.locator("#timeline").isVisible(),true);}
       await page.screenshot({path:"reading-library-check/"+slug+"-"+width+"-initial.png",fullPage:true});
       const result=await page.evaluate(()=>{
         const anchors=[...document.querySelectorAll('main a[href^="#"]')];

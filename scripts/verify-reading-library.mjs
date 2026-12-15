@@ -126,6 +126,32 @@ function enforceFrontMatter(b,regression=true){
  console.log("Front matter review:",b.slug,f.records.length);
 }
 
+// Independent review is optional by owner decision (2026-12-16).
+// An evidence-backed production-side review must still satisfy every acceptance gate.
+function enforceAcceptance(b){
+ if(b.status!=="accepted")return;
+ assert(b.chapterCoverage.every(ch=>ch.state==="verified"),"Core coverage remains incomplete");
+ const a=b.acceptance;
+ assert(a&&a.evidence&&a.reviewedAt&&["production_self_review","independent_review"].includes(a.reviewMethod)&&typeof a.reviewEvidence==="string"&&a.reviewEvidence.trim(),"Acceptance evidence required");
+ const weights=[30,25,20,15,10];assert(Array.isArray(a.axes)&&a.axes.length===5);
+ assert(a.axes.every(x=>typeof x==="number"&&x>=4&&x<=5),"All axes must be >=4/5");
+ assert(weights.reduce((sum,w,i)=>sum+w*a.axes[i]/5,0)>=90,"Total score below 90");
+ assert(Array.isArray(a.components)&&a.components.length>0&&a.components.every(x=>x.name&&x.evidence&&x.score>=4&&x.score<=5),"Component below 4/5 or missing evidence");
+ assert(a.gates&&["claims","coverage","rights","build","links","mobile","desktop"].every(k=>a.gates[k]===true),"All mandatory gates must pass");
+}
+function checkAcceptancePolicy(){
+ const fixture={status:"accepted",chapterCoverage:[{state:"verified"}],acceptance:{evidence:"fixture",reviewedAt:"2026-12-16",reviewMethod:"production_self_review",reviewEvidence:"fixture review",axes:[4.5,4.5,4.5,4.5,4.5],components:[{name:"fixture",evidence:"fixture evidence",score:4.5}],gates:Object.fromEntries(["claims","coverage","rights","build","links","mobile","desktop"].map(k=>[k,true]))}};
+ assert.doesNotThrow(()=>enforceAcceptance(fixture));
+ const reject=(mutate,pattern)=>{const b=structuredClone(fixture);mutate(b);assert.throws(()=>enforceAcceptance(b),pattern);};
+ reject(b=>{delete b.acceptance.reviewEvidence;},/Acceptance evidence required/);
+ reject(b=>{b.acceptance.axes=[4.4,4.4,4.4,4.4,4.4];},/Total score below 90/);
+ reject(b=>{b.acceptance.axes[0]=3.9;},/All axes/);
+ reject(b=>{b.acceptance.components[0].score=3.9;},/Component below/);
+ reject(b=>{b.acceptance.gates.mobile=false;},/All mandatory gates/);
+ reject(b=>{b.chapterCoverage[0].state="partial";},/Core coverage remains incomplete/);
+}
+checkAcceptancePolicy();
+
 function validate(b){
  assert.match(b.slug,/^[a-z0-9-]+$/);assert.notEqual(b.slug,"unpublished-library","Reserved slug"); assert(!seen.has(b.slug));seen.add(b.slug);
  assert.match(b.isbn,/^\d{13}$/);assert(!isbns.has(b.isbn));isbns.add(b.isbn);
@@ -200,15 +226,7 @@ function validate(b){
  if(b.relationGroups)unique(b.relationGroups,"id");
  for(const g of b.relationGroups??[]){assert(nodes.has(g.center)&&g.members.length>0);for(const m of g.members)assert(nodes.has(m)&&b.relations.some(r=>(r.from===g.center&&r.to===m)||(r.to===g.center&&r.from===m)),"Group edge missing");}
  for(const arg of b.arguments){assert(arg.steps.length>=3&&arg.limit);assert(arg.steps.every(s=>s.label&&s.text));}
- if(b.status==="accepted"){
-   assert(b.chapterCoverage.every(ch=>ch.state==="verified"),"Core coverage remains incomplete");
-   const a=b.acceptance;assert(a&&a.evidence&&a.reviewedAt&&a.independentReview,"Acceptance evidence required");
-   const weights=[30,25,20,15,10];assert(Array.isArray(a.axes)&&a.axes.length===5);
-   assert(a.axes.every(x=>typeof x==="number"&&x>=4&&x<=5),"All axes must be >=4/5");
-   assert(weights.reduce((sum,w,i)=>sum+w*a.axes[i]/5,0)>=90,"Total score below 90");
-   assert(Array.isArray(a.components)&&a.components.length>0&&a.components.every(x=>x.name&&x.evidence&&x.score>=4&&x.score<=5));
-   assert(a.gates&&["claims","coverage","rights","build","links","mobile","desktop"].every(k=>a.gates[k]===true),"All mandatory gates must pass");
- }
+ enforceAcceptance(b);
  if(b.status==="draft")assert(b.gaps.length>0,"Draft must disclose unresolved work");
 }
 for(const filename of readdirSync(dir).filter(f=>f.endsWith(".json"))){const book=JSON.parse(readFileSync(new URL(filename,dir),"utf8"));validate(book);if(process.argv.includes("--seo-report")){console.log("\n"+book.title+" ["+book.status+"] /library/"+book.slug+"/");console.log(book.seo.title+"\n"+book.seo.description+"\n"+book.seo.angle+"\n"+book.seo.competitionNote);console.table(book.seo.keywords.map(({keyword,monthlySearches,adsCompetitionIndex,suggestHits,role})=>({keyword,monthlySearches,adsCompetitionIndex,suggestHits,role})));console.table(book.seo.targets.map(({anchor,keyword,evidence})=>({anchor,keyword,evidence})));}}

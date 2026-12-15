@@ -71,6 +71,7 @@ try {
         assert(evidence,"Missing themed evidence");
         const target="#evidence-"+evidence.id;
         await page.goto(base+href+target);
+        await page.reload(); // Test a fresh document, not an already-open spoiler.
         await page.locator(target).waitFor({state:"visible"});
         assert.equal(await page.locator("details.library-spoiler").getAttribute("open"),"");
         assert.equal(await page.locator(target).locator("xpath=ancestor::details[@data-evidence-theme]").getAttribute("open"),"");
@@ -83,6 +84,7 @@ try {
         await page.locator(target).waitFor({state:"visible"});
         // No fragment: preserve the spoiler default, then explicitly choose an entry route.
         await page.goto(base+href);
+        await page.reload();
         assert.equal(await page.locator("details.library-spoiler").getAttribute("open"),null);
         await page.locator(".library-entry-nav a[href='#chapters']").click();
         await page.locator("#chapters").waitFor({state:"visible"});

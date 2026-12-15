@@ -1,0 +1,1488 @@
+{
+  "slug": "hamilton-rapture",
+  "title": "恍惚の哲学",
+  "author": "クリストファー・ハミルトン",
+  "isbn": "9784791778119",
+  "edition": "『恍惚の哲学 我を忘れて生きる極限の思考法』田畑暁生訳、青土社、2026年／原著 Rapture（2024年）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "青土社版の書誌・目次と、英語原著の序章と全七章の公開冒頭を照合。著者のインタビューと随筆から中心の問いをたどる。邦訳本文と原著各章の続きは未確認。コップと返信画面は解説用に作った例。",
+  "question": "我を忘れて絵に見入る人と、我を忘れて返信を待つ人。何が違うのだろう。",
+  "thesis": "あるものにすっかり心を奪われ、気がかりからしばし自由になる。そのとき、目の前のものを喜ぶ自分の感覚は、かえって鮮やかになる。この二つが同時に起こるところに、ハミルトンは恍惚の面白さを見る。",
+  "thesisRefs": [
+    "apa",
+    "essay",
+    "jp"
+  ],
+  "sources": [
+    {
+      "id": "jp",
+      "title": "恍惚の哲学　我を忘れて生きる極限の思考法",
+      "publisher": "青土社",
+      "url": "https://seidosha.co.jp/book/4161.html",
+      "type": "日本語版の案内",
+      "checked": "2026-12-16",
+      "evidenceClass": "版元書誌・目次",
+      "accessNote": "著者、訳者、ISBN、紹介文、章立てを確認。訳文の引用には用いない。"
+    },
+    {
+      "id": "bib",
+      "title": "恍惚の哲学：我を忘れて生きる極限の思考法（BD21189385）",
+      "publisher": "国立情報学研究所・CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BD21189385",
+      "type": "図書館書誌",
+      "checked": "2026-12-16",
+      "evidenceClass": "対象版の同定",
+      "accessNote": "田畑暁生訳と原題を照合。書誌の出版月と版元の発売日は区別した。"
+    },
+    {
+      "id": "cup",
+      "title": "Rapture｜Christopher Hamilton",
+      "publisher": "Columbia University Press",
+      "url": "https://cup.columbia.edu/book/rapture/9780231201551",
+      "type": "英語版の案内",
+      "checked": "2026-12-16",
+      "evidenceClass": "原著の版元・目次",
+      "accessNote": "刊行年、各章の題材と順序、著者の関連随筆を確認。"
+    },
+    {
+      "id": "text",
+      "title": "Rapture｜各章の公開冒頭",
+      "publisher": "Columbia University Press／JSTOR",
+      "url": "https://www.jstor.org/stable/10.7312/hami20154",
+      "type": "英語原著の一部",
+      "checked": "2026-12-16",
+      "evidenceClass": "本文冒頭・章別ページ範囲",
+      "accessNote": "序章と第1〜7章の各項目に表示される冒頭の範囲のみ。以下の頁は英語版各章の開始頁で、章全体を読んだ印ではない。"
+    },
+    {
+      "id": "apa",
+      "title": "Recently Published Book Spotlight: Rapture",
+      "publisher": "American Philosophical Association Blog",
+      "url": "https://blog.apaonline.org/2024/05/31/recently-published-book-spotlight-rapture/",
+      "type": "著者へのインタビュー",
+      "checked": "2026-12-16",
+      "evidenceClass": "著者本人の回答",
+      "accessNote": "執筆の動機、愛の例、ニーチェ、ルソー、映画、プティについて本人の説明を確認。本書本文とは区別した。"
+    },
+    {
+      "id": "essay",
+      "title": "The small pleasures in life can produce moments of rapture",
+      "publisher": "Psyche／Christopher Hamilton",
+      "url": "https://psyche.co/ideas/the-small-pleasures-in-life-can-produce-moments-of-rapture",
+      "type": "著者の随筆",
+      "checked": "2026-12-16",
+      "evidenceClass": "著者本人による別の文章",
+      "accessNote": "日差しと音楽の場面、気晴らしとの違い、プティの生き方から何を受け取るかを確認。"
+    },
+    {
+      "id": "musee",
+      "title": "Pierre Bonnard, Nu accroupi au tub",
+      "publisher": "Musée d’Orsay",
+      "url": "https://www.musee-orsay.fr/fr/oeuvres/nu-accroupi-au-tub-174094",
+      "type": "美術館の作品情報",
+      "checked": "2026-12-16",
+      "evidenceClass": "収蔵作品の記録",
+      "accessNote": "作者、画題、制作年（1918年）と登録番号 RF 2011 23 を確認。画面の何にひかれたかはハミルトン自身の話。"
+    },
+    {
+      "id": "review",
+      "title": "Christopher Hamilton: Rapture｜Andreas Matthias",
+      "publisher": "Daily Philosophy",
+      "url": "https://daily-philosophy.com/hamilton-rapture-review/",
+      "type": "批評",
+      "checked": "2026-12-16",
+      "evidenceClass": "書評者による異論",
+      "accessNote": "多様な経験をまとめる難しさ、畏敬やフローとの区別への疑問を参照。著者の主張と分けた。"
+    },
+    {
+      "id": "mclemee",
+      "title": "The Philosophy of Rapture｜Scott McLemee",
+      "publisher": "Inside Higher Ed",
+      "url": "https://www.insidehighered.com/opinion/views/intellectual-affairs/2024/06/28/review-christopher-hamiltons-rapture-opinion",
+      "type": "書評",
+      "checked": "2026-12-16",
+      "evidenceClass": "第三者による読解",
+      "accessNote": "宗教的な用法とシモーヌ・ヴェイユの位置づけ、ニーチェの回復に関する書評者の説明を参照。"
+    },
+    {
+      "id": "pw",
+      "title": "Rapture｜Christopher Hamilton",
+      "publisher": "Publishers Weekly",
+      "url": "https://www.publishersweekly.com/9780231201551",
+      "type": "書評",
+      "checked": "2026-12-16",
+      "evidenceClass": "第三者による内容紹介",
+      "accessNote": "映画、チェーホフの短編、ニーチェとプティについて書評で紹介された範囲を参照。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "double",
+      "heading": "自分を忘れたら、誰が喜んでいる？",
+      "stance": "著者が挙げるのは、人を愛する経験",
+      "body": "大切な人が面白い話をしてくれる。自分がどんな顔に見えるか、意識する暇もない。けれど相手と笑い合ううれしさは、よく分かる。ここで薄れたのは自分を外から眺める意識で、笑う当人までいなくなったわけではない。著者が愛し合う二人を例に説明する逆説を、会話に置き換えるとこうなる。",
+      "refs": [
+        "apa",
+        "essay"
+      ]
+    },
+    {
+      "id": "start",
+      "heading": "楽しい話なのに、冒頭はずいぶん暗い",
+      "stance": "序章から第1章へ",
+      "body": "年を重ねるほど、人の愚かさや残酷さを見過ごせなくなる。そんな話から本は始まる。だからこそ、ありふれた日々が喜びになることも説明したい。たとえばニーチェについて著者が目を向けるのは病気のすばらしさではなく、回復して、身の回りのものをふたたび楽しめることだ。つらさに見合うだけの喜びが必ず来る、という慰めとは違う。",
+      "refs": [
+        "text",
+        "apa",
+        "mclemee"
+      ]
+    },
+    {
+      "id": "animal",
+      "heading": "クマを愛しても、クマは同じように応えるか",
+      "stance": "第2章の映画から考える",
+      "body": "映画『グリズリーマン』が追うティモシー・トレッドウェルは、アラスカで十三度の夏をクマの近くで過ごし、自分で撮った映像を残した。彼は自分をクマの守り手と見ていた。ここで、愛し合う二人の例に戻ってみよう。一方がどれほど強くつながりを感じても、もう一方の気持ちをそれだけで知ることはできない。恍惚を信頼の証拠にしてよいだろうか。",
+      "refs": [
+        "text",
+        "apa",
+        "pw"
+      ]
+    },
+    {
+      "id": "water",
+      "heading": "ボナールの絵で、水の方が気になった",
+      "stance": "第3章で著者が覚えていること",
+      "body": "オルセー美術館でハミルトンが見たのは、ピエール・ボナールが1918年に描いた絵。そこに描かれた女性以上に、彼の目を引いたのは水差しから流れ落ちる水だった。作品名を覚えた人は、彼と同じ絵を探しに行ける。でも作品名からだけでは、何に目がくぎづけになるのかまでは分からない。このずれが、絵を見た人の話も聞きたくなる理由だ。",
+      "refs": [
+        "text",
+        "musee"
+      ]
+    },
+    {
+      "id": "garden",
+      "heading": "庭仕事をしていても、心は遊べる",
+      "stance": "第4章と、著者が別に語った舟の話",
+      "body": "第4章の入り口は、著者が毎年通うイングランド西部の静かな滞在先だ。庭の手入れをし、料理をする。一方、インタビューには、湖で舟の漂うままに身を任せたルソーが登場する。手を動かしているかどうかはまるで違う。どちらでも、次に何を達成するかを考えずに過ごす時間はありうる。",
+      "refs": [
+        "text",
+        "cup",
+        "apa"
+      ]
+    },
+    {
+      "id": "kiss",
+      "heading": "ひとつの接吻から、どれだけの物語を作れるか",
+      "stance": "第5章の二つの入り口",
+      "body": "章の始まりに出てくるのは、裏切りの合図になったユダの接吻だ。書評が紹介するチェーホフの短編『接吻』では、人違いで受けたキスが、受け手の中で恋の物語に育つ。ところがその空想はしぼんでしまう。同じしぐさにも、どんな意味があるのかは初めから決まっていない。自分にとって忘れがたい出来事が、相手にもそうだったとは限らない。",
+      "refs": [
+        "text",
+        "pw"
+      ]
+    },
+    {
+      "id": "absence",
+      "heading": "『自分が消える』には、いくつもの意味がある",
+      "stance": "第6章で立ち止まる",
+      "body": "章の冒頭では、ピーター・バーグマンと名乗る男性がアイルランドのホテルに現れる。本書が扱うもう一人、思想家シモーヌ・ヴェイユには、信仰のもとで自分の存在をどう捉えるかという問いがある。人が姿を消すこと、信仰の中で自分を退けること、何かに見入って我を忘れること。三つを同じ心理として片づけるのは早い。二人の関係を著者がどう結んだかは、章の続きに残る問いだ。",
+      "refs": [
+        "text",
+        "apa",
+        "mclemee"
+      ]
+    },
+    {
+      "id": "wire",
+      "heading": "綱を渡らなくても、プティに学べること",
+      "stance": "第7章と著者の随筆",
+      "body": "最終章でフィリップ・プティは、過去にうまくいったことの繰り返しに満足しない人として登場する。では私たちも極端なことをすべきなのか。著者の随筆が手渡すのは、もっと小さな問いだ。予想しなかったものに足を止める余裕が、自分の一日にあるだろうか。台所の光を見ていた人にとって、次の朝も同じ光を出すのが義務になったら、もう話は違ってくる。",
+      "refs": [
+        "text",
+        "essay",
+        "apa"
+      ]
+    },
+    {
+      "id": "test",
+      "heading": "返事を待つ一分と、光を眺める一分",
+      "stance": "この解説で作った見分け方",
+      "body": "画面を更新し続けていると、いつの間にか一分がたつ。光の輪を目で追っていても、一分がたつ。画面の方では、返事が来ないことがますます気になった。光の方では、返事が来ていないのに、そのことからひととき離れられた。見分けたいのは集中の強さより、何に縛られていて、そこから少しでも自由になったかだ。",
+      "refs": [
+        "essay",
+        "apa"
+      ]
+    },
+    {
+      "id": "challenge",
+      "heading": "ずいぶん違う経験を、一語で呼ぶ値打ちはあるか",
+      "stance": "書評からの反論",
+      "body": "ある人の静かな庭仕事と、別の人の危うい綱渡り。両方を恍惚と呼ぶと、見えなかった共通点に気づける。けれども、驚きで立ちすくむ畏敬や、作業に深く集中するフローと、どこで線を引けばいいのか。書評者のマティアスはこの難しさを指摘する。コップの例も、誰にでも通じる判定法にはならない。むしろ『私はあのとき、何を忘れ、何を強く感じたか』を言い直すのに使える。",
+      "refs": [
+        "review",
+        "apa"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "double",
+      "sectionId": "double",
+      "claim": "相手に心を奪われながら、同時に自分をいっそう強く感じうる。",
+      "locator": "APAで著者が愛し合う二人に触れる回答と、Psycheで冬の光と音楽を味わう場面の後の説明。笑い話は解説の例。",
+      "refs": [
+        "apa",
+        "essay"
+      ]
+    },
+    {
+      "id": "start",
+      "sectionId": "start",
+      "claim": "生のつらさを認めながら、回復で戻る日常の喜びを考える。",
+      "locator": "英語版序章冒頭（1頁）と第1章冒頭（25頁）。ニーチェの回復と苦しみへの留保はAPAの著者回答、McLemeeの書評。",
+      "refs": [
+        "text",
+        "apa",
+        "mclemee"
+      ]
+    },
+    {
+      "id": "animal",
+      "sectionId": "animal",
+      "claim": "映画の人物が自身を守り手と見ていたことと、動物側がどう応えたかは別の問題。",
+      "locator": "英語版第2章冒頭（43頁）で映画と本人の自己理解を確認。愛の例との対比はこの解説の問い。",
+      "refs": [
+        "text",
+        "apa",
+        "pw"
+      ]
+    },
+    {
+      "id": "water",
+      "sectionId": "water",
+      "claim": "水の流れに強くひかれたのは絵を見た著者であり、画家の狙いを述べたのではない。",
+      "locator": "英語版第3章冒頭（63頁）の美術館訪問。絵の同定はオルセー美術館の作品記録 RF 2011 23。",
+      "refs": [
+        "text",
+        "musee"
+      ]
+    },
+    {
+      "id": "garden",
+      "sectionId": "garden",
+      "claim": "庭仕事や料理のある滞在を起点に、物に触れる時間と物思いが扱われる。",
+      "locator": "英語版第4章冒頭（81頁）と英語版目次。ルソーの舟はAPAの著者回答を別例として対置。",
+      "refs": [
+        "text",
+        "cup",
+        "apa"
+      ]
+    },
+    {
+      "id": "kiss",
+      "sectionId": "kiss",
+      "claim": "第5章はユダの接吻から始まり、書評は人違いの接吻を描くチェーホフの例も取り上げる。",
+      "locator": "英語版第5章冒頭（97頁）。短編と空想の行方はPublishers Weeklyの書評で確認した範囲。",
+      "refs": [
+        "text",
+        "pw"
+      ]
+    },
+    {
+      "id": "absence",
+      "sectionId": "absence",
+      "claim": "男性の登場は第6章冒頭で確認できる。ヴェイユの信仰への関心を著者自身の信仰とは見なせない。",
+      "locator": "英語版第6章冒頭（115頁）、APAの著者回答とInside Higher Edのヴェイユ評。男性の動機は推測しない。",
+      "refs": [
+        "text",
+        "apa",
+        "mclemee"
+      ]
+    },
+    {
+      "id": "wire",
+      "sectionId": "wire",
+      "claim": "著者はプティの危険な行為の模倣と、その生き方の一面を普段の生活に迎えることを区別する。",
+      "locator": "英語版第7章冒頭（133頁）。プティから何を受け取るかはPsyche終盤とAPAの著者回答を参照。",
+      "refs": [
+        "text",
+        "essay",
+        "apa"
+      ]
+    },
+    {
+      "id": "test",
+      "sectionId": "test",
+      "claim": "注意を奪う気晴らしと、気がかりから自由になる喜びは必ずしも重ならない。",
+      "locator": "Psycheの著者随筆で日常の気晴らしと恍惚を区別する箇所。返信とコップは本文中の実例ではない。",
+      "refs": [
+        "essay",
+        "apa"
+      ]
+    },
+    {
+      "id": "challenge",
+      "sectionId": "challenge",
+      "claim": "畏敬やフローとの区別がどれほど明確かをめぐって、書評者から疑問が出ている。",
+      "locator": "Daily Philosophy掲載のAndreas Matthiasの批評。最後の読み方の提案はこの解説のもの。",
+      "refs": [
+        "review",
+        "apa"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "rapture",
+      "name": "恍惚",
+      "label": "我を忘れ、自分に戻る",
+      "explanation": "気がかりが遠のくのと、何かを味わう自分の感覚が鮮やかになるのとが重なる瞬間。",
+      "example": "手を動かすたびに壁で跳ねる光が面白くて、もう一度コップを傾ける。",
+      "refs": [
+        "apa",
+        "essay"
+      ],
+      "sectionIds": [
+        "double",
+        "water"
+      ]
+    },
+    {
+      "id": "absorption",
+      "name": "没頭",
+      "label": "何かに見入る",
+      "explanation": "ほかのことを考えなくなるほど、一つのものに注意が向く。楽しいとは限らない。",
+      "example": "まだ返事が来ないか、何度も画面に見入る。",
+      "refs": [
+        "essay",
+        "review"
+      ],
+      "sectionIds": [
+        "test",
+        "challenge"
+      ]
+    },
+    {
+      "id": "aliveness",
+      "name": "生きている実感",
+      "label": "喜びが鮮明になる",
+      "explanation": "自分がどう見えるかを点検することと、いま心から楽しんでいることは違う。",
+      "example": "笑っている自分の顔は想像しなくても、相手の話がたまらなくおかしいのは分かる。",
+      "refs": [
+        "apa",
+        "essay"
+      ],
+      "sectionIds": [
+        "double",
+        "start"
+      ]
+    },
+    {
+      "id": "release",
+      "name": "解放",
+      "label": "心配から離れる",
+      "explanation": "気がかりそのものが解決しなくても、ひととき心配に占領されずにいられる。",
+      "example": "返事は来ないままだが、光の輪を見ている間は待ちくたびれることもない。",
+      "refs": [
+        "essay",
+        "apa"
+      ],
+      "sectionIds": [
+        "test",
+        "double"
+      ]
+    },
+    {
+      "id": "reverie",
+      "name": "物思い",
+      "label": "行き先を決めずに漂う",
+      "explanation": "何を考え終えるかを先に決めず、物に触れたり景色を見たりしながら思いを遊ばせる。",
+      "example": "庭いじりの途中で、指の間でほどける土にふと気を取られる。",
+      "refs": [
+        "cup",
+        "text",
+        "apa"
+      ],
+      "sectionIds": [
+        "garden",
+        "wire"
+      ]
+    },
+    {
+      "id": "projection",
+      "name": "思い込み",
+      "label": "相手も同じだろうか",
+      "explanation": "自分の気持ちの強さを、相手の気持ちが分かった証拠にしてしまうこと。ここで二つの例を比べるための呼び名。",
+      "example": "忘れられない接吻だった。だから相手も自分が好きなはずだ、と考える。",
+      "refs": [
+        "pw",
+        "text"
+      ],
+      "sectionIds": [
+        "kiss",
+        "animal"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "absorption",
+      "to": "rapture",
+      "label": "夢中でも、それだけでは足りない",
+      "refs": [
+        "essay",
+        "review"
+      ]
+    },
+    {
+      "from": "rapture",
+      "to": "aliveness",
+      "label": "自分の感覚が際立つ",
+      "refs": [
+        "apa",
+        "essay"
+      ]
+    },
+    {
+      "from": "rapture",
+      "to": "release",
+      "label": "頭を離れなかった思いが遠のく",
+      "refs": [
+        "essay"
+      ]
+    },
+    {
+      "from": "reverie",
+      "to": "release",
+      "label": "行き先を決めずに過ごす一例",
+      "refs": [
+        "apa",
+        "text"
+      ]
+    },
+    {
+      "from": "absorption",
+      "to": "projection",
+      "label": "強い思いが相手の姿を隠すことも",
+      "refs": [
+        "text",
+        "pw"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "moment",
+      "title": "光に見入った一瞬を、三方から見る",
+      "center": "rapture",
+      "members": [
+        "absorption",
+        "release",
+        "aliveness"
+      ],
+      "note": "横に並んだ三つは、次々に進む段階ではない。心が何に向かい、何から離れ、何を感じていたかを問う。"
+    },
+    {
+      "id": "edge",
+      "title": "心を奪われた先に何があるか",
+      "center": "absorption",
+      "members": [
+        "rapture",
+        "projection"
+      ],
+      "note": "見入るほど自分の感覚が澄むことも、相手を見失うこともある。どちらか一つだけと決まってはいない。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "paradox",
+      "title": "「我を忘れた」と「自分を強く感じた」は矛盾しないか",
+      "steps": [
+        {
+          "label": "矛盾に見える",
+          "text": "自分を忘れたのなら、自分を感じることはできないはずだ。",
+          "refs": [
+            "apa",
+            "jp"
+          ]
+        },
+        {
+          "label": "忘れたもの",
+          "text": "会話に引き込まれて忘れたのは、自分がどんな顔で聞いているかという心配だった。",
+          "refs": [
+            "apa"
+          ]
+        },
+        {
+          "label": "強まったもの",
+          "text": "笑いがこみ上げてくる。話の面白さを感じているのは、ほかならぬ自分だ。",
+          "refs": [
+            "apa",
+            "essay"
+          ]
+        },
+        {
+          "label": "重ねてみる",
+          "text": "自分への気がかりと、その場を味わう力は別物だ。前者が薄れ、後者が強くなるのは、同じ瞬間でもおかしくない。",
+          "refs": [
+            "apa",
+            "essay"
+          ]
+        }
+      ],
+      "limit": "著者の愛の例を会話に置き換えた説明。矛盾をほどけても、どんな体験を恍惚と呼ぶべきか、その境界まで一つに決まるわけではない。",
+      "refs": [
+        "apa",
+        "essay",
+        "review"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "one-minute",
+      "title": "一分間、同じ台所で",
+      "context": "仕事の返事を待ちながら洗い物を終えた。ここから三通りの一分を想像してみよう。どれも解説のための架空の場面だ。",
+      "sides": [
+        {
+          "label": "返信画面を更新する",
+          "support": "気づけばもう一分。よそ見をする暇もなかった。",
+          "limit": "待つことから自由になったか。むしろ通知が気になって仕方がない。",
+          "refs": [
+            "essay"
+          ]
+        },
+        {
+          "label": "水滴を残さず拭く",
+          "support": "拭き跡を残さず、短い時間でコップを片づけた。",
+          "limit": "作業は上達した。でもこれだけでは、拭くのが楽しかったかさえ分からない。",
+          "refs": [
+            "review",
+            "essay"
+          ]
+        },
+        {
+          "label": "壁の光を動かす",
+          "support": "窓からの日がコップを抜け、傾けるたびに壁で光が跳ねる。あと一回だけ、と試したくなる。",
+          "limit": "返事はまだ来ない。それでも待つ苦しさは薄れ、目と指を使う喜びが残った。",
+          "refs": [
+            "essay",
+            "apa"
+          ]
+        }
+      ],
+      "synthesis": "一分は同じでも、注意を取られたこと、手際よく働けたこと、心配を離れて何かを味わえたことは違う。一つの動作で三つが重なることもある。",
+      "sectionIds": [
+        "test",
+        "double",
+        "challenge"
+      ],
+      "refs": [
+        "essay",
+        "apa",
+        "review"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "self",
+      "q": "会話に夢中の人が、忘れた自分と、忘れていない自分はどう違う？",
+      "a": "どんな顔をしているかという自分への気がかりは消えた。それでも相手と笑う喜びは自分で感じている。",
+      "sectionIds": [
+        "double"
+      ],
+      "refs": [
+        "apa"
+      ]
+    },
+    {
+      "id": "glass",
+      "q": "一分が短く感じた。それだけで恍惚だったと言い切れる？",
+      "a": "言い切れない。返信がますます気になった一分でも、時間は短く感じられる。",
+      "sectionIds": [
+        "test"
+      ],
+      "refs": [
+        "essay"
+      ]
+    },
+    {
+      "id": "bonnard",
+      "q": "流れる水に注目してほしかったのは、画家だと分かる？",
+      "a": "分からない。水に目がいったと書いたのはハミルトンだ。鑑賞した人の経験と作者の意図は違う。",
+      "sectionIds": [
+        "water"
+      ],
+      "refs": [
+        "text",
+        "musee"
+      ]
+    },
+    {
+      "id": "health",
+      "q": "喜びを取り戻せたなら、苦しんでよかった、とも言える？",
+      "a": "回復のうれしさを認めることと、それ以前の苦しみをよいこととみなすのは別だ。",
+      "sectionIds": [
+        "start"
+      ],
+      "refs": [
+        "apa",
+        "mclemee"
+      ]
+    },
+    {
+      "id": "mistake",
+      "q": "クマに寄り添う人と、人違いでキスされた人を、何で比べた？",
+      "a": "深く心を動かされた自分の側の経験から、相手の気持ちまで読み取ってよいか、という問いで比べた。",
+      "sectionIds": [
+        "animal",
+        "kiss"
+      ],
+      "refs": [
+        "text",
+        "pw"
+      ]
+    },
+    {
+      "id": "everyday",
+      "q": "綱渡りのような非日常を体験するのが本書の勧め？",
+      "a": "著者が随筆で強調するのは、危険をまねることよりも、普段の暮らしに思いがけない喜びを迎える余地を残すこと。",
+      "sectionIds": [
+        "wire",
+        "garden"
+      ],
+      "refs": [
+        "essay",
+        "apa"
+      ]
+    },
+    {
+      "id": "objection",
+      "q": "庭仕事も綱渡りも恍惚なら、かえって分からなくなることは？",
+      "a": "何が恍惚には当たらないのか。たとえば畏敬や深い集中との境界がぼやける、という批判が残る。",
+      "sectionIds": [
+        "challenge"
+      ],
+      "refs": [
+        "review"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "序章・第1章",
+      "question": "苦しみがあっても喜びを語れるのはなぜか。",
+      "state": "冒頭と回復の例",
+      "refs": [
+        "text",
+        "apa",
+        "mclemee"
+      ]
+    },
+    {
+      "label": "第2〜4章",
+      "question": "動物、絵、庭に心を奪われるとき、何を見ているか。",
+      "state": "映画・絵・滞在の場面",
+      "refs": [
+        "text",
+        "musee",
+        "apa"
+      ]
+    },
+    {
+      "label": "第5〜7章",
+      "question": "空想と現実をどう分け、他人の生から何を学べるか。",
+      "state": "各章の入口と著者が語るプティ",
+      "refs": [
+        "text",
+        "pw",
+        "essay"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "序章",
+      "title": "喜びについて書く理由",
+      "sectionIds": [
+        "start",
+        "double"
+      ],
+      "note": "英語版1頁の冒頭と、著者が語る執筆動機を参照。",
+      "state": "partial",
+      "refs": [
+        "text",
+        "apa"
+      ]
+    },
+    {
+      "part": "第1章",
+      "title": "ニーチェの病とイタリア",
+      "sectionIds": [
+        "start"
+      ],
+      "note": "25頁の冒頭と著者の回復の話。イタリアの具体的な土地ごとの議論は追っていない。",
+      "state": "partial",
+      "refs": [
+        "text",
+        "apa",
+        "mclemee"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "ヘルツォークの映画で人と動物を見る",
+      "sectionIds": [
+        "animal"
+      ],
+      "note": "43頁の冒頭から映画の対象と撮影者の立場を確認。",
+      "state": "partial",
+      "refs": [
+        "text",
+        "pw"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "ボナールの画面にひかれる",
+      "sectionIds": [
+        "water"
+      ],
+      "note": "63頁の冒頭に出る絵を所蔵館の記録と照合。",
+      "state": "partial",
+      "refs": [
+        "text",
+        "musee"
+      ]
+    },
+    {
+      "part": "第4章",
+      "title": "庭仕事と物思い",
+      "sectionIds": [
+        "garden"
+      ],
+      "note": "81頁の滞在先の情景と原著目次を確認。",
+      "state": "partial",
+      "refs": [
+        "text",
+        "cup"
+      ]
+    },
+    {
+      "part": "第5章",
+      "title": "接吻から始まる創造と愛",
+      "sectionIds": [
+        "kiss"
+      ],
+      "note": "97頁のユダの例と、書評が触れた人違いの接吻を対照。",
+      "state": "partial",
+      "refs": [
+        "text",
+        "pw"
+      ]
+    },
+    {
+      "part": "第6章",
+      "title": "人が消えることと無",
+      "sectionIds": [
+        "absence"
+      ],
+      "note": "115頁での男性の登場を確認。ヴェイユとの具体的な接続は未確認。",
+      "state": "partial",
+      "refs": [
+        "text",
+        "apa",
+        "mclemee"
+      ]
+    },
+    {
+      "part": "第7章",
+      "title": "プティから日常を見直す",
+      "sectionIds": [
+        "wire",
+        "challenge"
+      ],
+      "note": "133頁の冒頭と、著者本人が随筆で示したプティの読み方を区別。",
+      "state": "partial",
+      "refs": [
+        "text",
+        "essay",
+        "apa"
+      ]
+    }
+  ],
+  "gaps": [
+    "田畑暁生訳の本文と訳者による補足は未照合。章ごとの見出しや用語は、邦訳からの引用ではなく解説用の言い換え。",
+    "英語原著は序章と七章の冒頭に限る。特に第6章の二人の関係、各章の中盤での反論や結びまでは確かめていない。",
+    "コップ、返信画面、会話の例と、映画と短編の比較はこの解説のもの。体験を分類するために著者が作った検査ではない。"
+  ],
+  "seo": {
+    "title": "ハミルトン『恍惚の哲学』要約と解説｜我を忘れて、自分に戻るとは",
+    "description": "ハミルトン『恍惚の哲学』を、台所の光に見入る一分と、返信を待つ一分で読み解く。ニーチェの回復、ボナールの絵、プティの綱渡りから、夢中になるだけでは説明できない喜びを考える。",
+    "primaryKeyword": "恍惚の哲学",
+    "intro": "水差しから落ちる水と高所の綱渡りに、どんな共通点があるのか。著者が自分で語った「私」の二つの感じ方から読んでいく。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads 過去指標（日本2392・日本語1005、2025年12月〜2026年11月）で31語を照合。月別履歴が空の0は欠測で、検索がなかったという意味ではない。",
+    "suggestSource": "Googleの日本語検索候補。書名・著者名・副題で6照会、6件成功。副題込みの書名は2回出現。候補への出現回数は検索数とは別。",
+    "competitionNote": "書名の月間平均30・広告競合18。発売月以降の9〜11月は140、170、70。副題込みの月間平均10とは重ねて数えない。広告競合は自然検索の難易度ではない。",
+    "angle": "書名と要約を軸に、同じ一分でも心配から離れられたかという読み手自身の問いを置く。辞書的な『恍惚』一般や人名の検索数に寄せない。",
+    "keywords": [
+      {
+        "keyword": "恍惚の哲学",
+        "normalized": "恍惚 の 哲学",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 18,
+        "monthlyHistory": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          140,
+          170,
+          70
+        ],
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "日本語版の主書名。発売後の推移も確認。"
+      },
+      {
+        "keyword": "恍惚の哲学 要約",
+        "normalized": "恍惚 の 哲学 要約",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [],
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "未読者向けの短い要点に対応。"
+      },
+      {
+        "keyword": "恍惚の哲学 ハミルトン",
+        "normalized": "恍惚 の 哲学 ハミルトン",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [],
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "同名の本や概念一般との取り違えを防ぐ。"
+      },
+      {
+        "keyword": "我を忘れて生きる極限の思考法",
+        "normalized": "我 を 忘れ て 生きる 極限 の 思考 法",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [],
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "副題から探す人を対象版に案内。"
+      },
+      {
+        "keyword": "恍惚の哲学 我を忘れて生きる極限の思考法",
+        "normalized": "恍惚 の 哲学 我 を 忘れ て 生きる 極限 の 思考 法",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 11,
+        "monthlyHistory": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10
+        ],
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "検索候補と実測の両方がある副題込みの表記。"
+      },
+      {
+        "keyword": "恍惚の哲学 書評",
+        "normalized": "恍惚 の 哲学 書評",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [],
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "批評にある異論を著者の声と区別して示す。"
+      },
+      {
+        "keyword": "恍惚の哲学 感想",
+        "normalized": "恍惚 の 哲学 感想",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [],
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "個別の読後感を集めるページではない。"
+      },
+      {
+        "keyword": "恍惚の哲学 青土社",
+        "normalized": "恍惚 の 哲学 青土 社",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [],
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "対象版の書誌を確認できる。"
+      },
+      {
+        "keyword": "恍惚の哲学 ニーチェ",
+        "normalized": "恍惚 の 哲学 ニーチェ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [],
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "回復の例と出所に案内。"
+      },
+      {
+        "keyword": "恍惚の哲学 哲学",
+        "normalized": "恍惚 の 哲学 哲学",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [],
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "一般語や曖昧な表記のため、本書の要点を知る意図と区別する。"
+      },
+      {
+        "keyword": "恍惚 哲学",
+        "normalized": "恍惚 哲学",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [],
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "一般語や曖昧な表記のため、本書の要点を知る意図と区別する。"
+      },
+      {
+        "keyword": "恍惚の哲学 目次",
+        "normalized": "恍惚 の 哲学 目次",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [],
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "全章の題材と読めた範囲が分かる。"
+      },
+      {
+        "keyword": "恍惚の哲学 クリストファー",
+        "normalized": "恍惚 の 哲学 クリストファー",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [],
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "一般語や曖昧な表記のため、本書の要点を知る意図と区別する。"
+      },
+      {
+        "keyword": "クリストファー ハミルトン",
+        "normalized": "クリストファー ハミルトン",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          20,
+          20
+        ],
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "同姓の別人に注意し、著者同定にのみ使う。"
+      },
+      {
+        "keyword": "クリストファー ハミルトン 哲学",
+        "normalized": "クリストファー ハミルトン 哲学",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [],
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "一般語や曖昧な表記のため、本書の要点を知る意図と区別する。"
+      },
+      {
+        "keyword": "Christopher Hamilton Rapture",
+        "normalized": "christopher hamilton rapture",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [],
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "原著の冒頭と著者随筆にたどれる。"
+      },
+      {
+        "keyword": "田畑暁生",
+        "normalized": "田畑 暁生",
+        "monthlySearches": 2400,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [
+          170,
+          140,
+          140,
+          140,
+          170,
+          140,
+          170,
+          140,
+          110,
+          70,
+          110,
+          27100
+        ],
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "人物そのものを調べる意図が強く、本の要約とは違う。"
+      },
+      {
+        "keyword": "恍惚 意味",
+        "normalized": "恍惚 意味",
+        "monthlySearches": 6600,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [
+          4400,
+          5400,
+          4400,
+          4400,
+          5400,
+          6600,
+          8100,
+          9900,
+          8100,
+          8100,
+          8100,
+          6600
+        ],
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "一般語や曖昧な表記のため、本書の要点を知る意図と区別する。"
+      },
+      {
+        "keyword": "恍惚とは",
+        "normalized": "恍惚 と は",
+        "monthlySearches": 2400,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [
+          1900,
+          2400,
+          2400,
+          2900,
+          3600,
+          3600,
+          2400,
+          2400,
+          1900,
+          1900,
+          2400,
+          3600
+        ],
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "一般語や曖昧な表記のため、本書の要点を知る意図と区別する。"
+      },
+      {
+        "keyword": "恍惚感 とは",
+        "normalized": "恍惚 感 とは",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [
+          90,
+          50,
+          50,
+          30,
+          20,
+          40,
+          40,
+          30,
+          20,
+          30,
+          20,
+          20
+        ],
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "一般語や曖昧な表記のため、本書の要点を知る意図と区別する。"
+      },
+      {
+        "keyword": "我を忘れる",
+        "normalized": "我 を 忘れる",
+        "monthlySearches": 1000,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [
+          2900,
+          2400,
+          1600,
+          590,
+          390,
+          590,
+          590,
+          720,
+          480,
+          480,
+          480,
+          880
+        ],
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "一般語や曖昧な表記のため、本書の要点を知る意図と区別する。"
+      },
+      {
+        "keyword": "忘我とは",
+        "normalized": "忘我 と は",
+        "monthlySearches": 110,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [
+          140,
+          140,
+          110,
+          110,
+          90,
+          110,
+          110,
+          210,
+          110,
+          110,
+          110,
+          70
+        ],
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "一般語や曖昧な表記のため、本書の要点を知る意図と区別する。"
+      },
+      {
+        "keyword": "恍惚と没頭の違い",
+        "normalized": "恍惚 と 没頭 の 違い",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [],
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "返信と光の対照に使う補助的な問い。"
+      },
+      {
+        "keyword": "恍惚と陶酔の違い",
+        "normalized": "恍惚 と 陶酔 の 違い",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [],
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "一般語や曖昧な表記のため、本書の要点を知る意図と区別する。"
+      },
+      {
+        "keyword": "フィリップ プティ",
+        "normalized": "フィリップ プティ",
+        "monthlySearches": 880,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [
+          590,
+          720,
+          720,
+          480,
+          1000,
+          590,
+          2900,
+          720,
+          320,
+          720,
+          590,
+          480
+        ],
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "人物そのものを調べる意図が強く、本の要約とは違う。"
+      },
+      {
+        "keyword": "ピエール ボナール",
+        "normalized": "ピエール ボナール",
+        "monthlySearches": 2400,
+        "adsCompetitionIndex": 2,
+        "monthlyHistory": [
+          1900,
+          1900,
+          2400,
+          1900,
+          2400,
+          2400,
+          2400,
+          1900,
+          1900,
+          1900,
+          1900,
+          2400
+        ],
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "人物そのものを調べる意図が強く、本の要約とは違う。"
+      },
+      {
+        "keyword": "ヴェルナー ヘルツォーク",
+        "normalized": "ヴェルナー ヘルツォーク",
+        "monthlySearches": 880,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [
+          720,
+          590,
+          590,
+          880,
+          720,
+          1900,
+          1600,
+          1000,
+          880,
+          880,
+          590,
+          720
+        ],
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "人物そのものを調べる意図が強く、本の要約とは違う。"
+      },
+      {
+        "keyword": "ニーチェ イタリア",
+        "normalized": "ニーチェ イタリア",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [],
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "人物そのものを調べる意図が強く、本の要約とは違う。"
+      },
+      {
+        "keyword": "ニーチェ 病気",
+        "normalized": "ニーチェ 病気",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [
+          50,
+          50,
+          70,
+          40,
+          70,
+          70,
+          70,
+          50,
+          70,
+          140,
+          70,
+          50
+        ],
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "人物そのものを調べる意図が強く、本の要約とは違う。"
+      },
+      {
+        "keyword": "恍惚 本",
+        "normalized": "恍惚 本",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [],
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "一般語や曖昧な表記のため、本書の要点を知る意図と区別する。"
+      },
+      {
+        "keyword": "恍惚の哲学 解説",
+        "normalized": "恍惚 の 哲学 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "monthlyHistory": [],
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "図と具体例で中心の逆説を説明する。"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://seidosha.co.jp/book/4161.html",
+        "note": "版元は日本語版の副題と章立てを掲載。"
+      },
+      {
+        "url": "https://ci.nii.ac.jp/ncid/BD21189385",
+        "note": "図書館書誌で英語原題と翻訳者を確認できる。"
+      },
+      {
+        "url": "https://blog.apaonline.org/2024/05/31/recently-published-book-spotlight-rapture/",
+        "note": "著者が例を選んだ動機まで語る。日本語では要点と典拠をつなぐ。"
+      },
+      {
+        "url": "https://daily-philosophy.com/hamilton-rapture-review/",
+        "note": "書評から、本の紹介だけでは見えない異論に進める。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "恍惚の哲学",
+        "intent": "本の中心の問いと全体の運びを知る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "恍惚の哲学 解説",
+        "intent": "恍惚と我を忘れることの関係をたどる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "map",
+        "keyword": "恍惚の哲学 図解",
+        "intent": "同時に起こる経験を図で整理する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "恍惚の哲学 要約",
+        "intent": "矛盾のように見える二つの説明をつなぐ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "恍惚の哲学 理解",
+        "intent": "日常の例に当てはめて理解を確かめる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "恍惚の哲学 我を忘れて生きる極限の思考法",
+        "intent": "どの範囲の要点を扱っているか知る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "恍惚の哲学 目次",
+        "intent": "各章で扱われる人と場面を探す",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "Christopher Hamilton Rapture",
+        "intent": "原著と著者の解説を探す",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "恍惚と没頭の違い",
+        "intent": "同じ時間を過ごした三つの場面を照らし合わせる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "恍惚の哲学 ハミルトン",
+        "intent": "本の記述と解説用の例を区別する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-double",
+        "keyword": "我を忘れるとは ハミルトン",
+        "intent": "自分を忘れたら、誰が喜んでいる？",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-start",
+        "keyword": "恍惚の哲学 ニーチェ",
+        "intent": "楽しい話なのに、冒頭はずいぶん暗い",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-animal",
+        "keyword": "恍惚の哲学 グリズリーマン",
+        "intent": "クマを愛しても、クマは同じように応えるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-water",
+        "keyword": "恍惚の哲学 ボナール",
+        "intent": "ボナールの絵で、水の方が気になった",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-garden",
+        "keyword": "恍惚の哲学 庭",
+        "intent": "庭仕事をしていても、心は遊べる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-kiss",
+        "keyword": "恍惚の哲学 接吻",
+        "intent": "ひとつの接吻から、どれだけの物語を作れるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-absence",
+        "keyword": "恍惚の哲学 ヴェイユ",
+        "intent": "『自分が消える』には、いくつもの意味がある",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-wire",
+        "keyword": "恍惚の哲学 プティ",
+        "intent": "綱を渡らなくても、プティに学べること",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-test",
+        "keyword": "恍惚と没頭の違い",
+        "intent": "返事を待つ一分と、光を眺める一分",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-challenge",
+        "keyword": "恍惚の哲学 書評",
+        "intent": "ずいぶん違う経験を、一語で呼ぶ値打ちはあるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-rapture",
+        "keyword": "恍惚の哲学 恍惚",
+        "intent": "我を忘れ、自分に戻る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-absorption",
+        "keyword": "恍惚の哲学 没頭",
+        "intent": "何かに見入る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-aliveness",
+        "keyword": "恍惚の哲学 生きている実感",
+        "intent": "喜びが鮮明になる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-release",
+        "keyword": "恍惚の哲学 解放",
+        "intent": "心配から離れる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-reverie",
+        "keyword": "恍惚の哲学 物思い",
+        "intent": "行き先を決めずに漂う",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-projection",
+        "keyword": "恍惚の哲学 思い込み",
+        "intent": "相手も同じだろうか",
+        "evidence": "editorial_candidate"
+      }
+    ]
+  }
+}

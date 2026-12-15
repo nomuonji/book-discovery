@@ -1,0 +1,1322 @@
+{
+  "slug": "kondo-okiyama-seisaku-zukai",
+  "title": "政策図解",
+  "author": "近藤哲朗・沖山誠",
+  "isbn": "9784296000098",
+  "edition": "鈴木寛監修、日経BP、2023年12月刊、312頁",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "図解総研が期間限定で公開した本文から、導入、図の読み方、二つの章の代表例、結びを読む。駅で本を返す町は、実際の図書館の案内を手がかりに本ガイドが作った例。原著の図は転載していない。",
+  "question": "駅に返却ポストを置いたら、図書館に来る人が減った。これは失敗だろうか？",
+  "thesis": "政策の名前だけでは、誰のどんな行動を変えようとしているのか分からない。実施する側から、手段を通って、影響を受ける側までたどる。途中で「この人が抜けている」と気づいたら、そこからが議論の始まりだ。",
+  "thesisRefs": [
+    "text",
+    "method",
+    "author"
+  ],
+  "sources": [
+    {
+      "id": "text",
+      "title": "政策図解 #全文公開チャレンジ",
+      "publisher": "図解総研（note）",
+      "url": "https://note.com/bizgram/n/n9a587c22ec50",
+      "type": "著者側の公開本文",
+      "evidenceClass": "本文",
+      "accessNote": "校則の回想、図の読み方、未踏・個人情報保護法・家電エコポイント制度の各項、おわりにを参照。次の資料に公開期間の案内がある。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "release",
+      "title": "『政策図解』の全文を note で公開しました",
+      "publisher": "図解総研",
+      "url": "https://zukai.co/news/policymodel-free-to-read",
+      "type": "公開告知",
+      "evidenceClass": "著者側資料",
+      "accessNote": "2026年11月1日から2027年10月31日までの公開。刊行時点の制度説明と現在の制度は区別した。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "book",
+      "title": "政策図解（書籍）",
+      "publisher": "図解総研",
+      "url": "https://zukai.co/books/policymodel",
+      "type": "書誌・目次",
+      "evidenceClass": "著者側資料",
+      "accessNote": "著者・監修、全50例、二章の構成と各章の分野を照合。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "edition",
+      "title": "政策図解　近藤哲朗・沖山誠 著、鈴木寛 監修",
+      "publisher": "日経BP（版元ドットコム）",
+      "url": "https://www.hanmoto.com/bd/isbn/9784296000098",
+      "type": "出版情報",
+      "evidenceClass": "版元資料",
+      "accessNote": "ISBN、刊行月、頁数、章と分野を確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "method",
+      "title": "政策図解（フレームワーク）",
+      "publisher": "図解総研",
+      "url": "https://zukai.co/framework/policymodel",
+      "type": "方法の解説",
+      "evidenceClass": "著者側資料",
+      "accessNote": "三段の配置と矢印の役割を確認。駅のポストを使う道順は本ガイド独自の見取り図。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "author",
+      "title": "政策図解が本になりました",
+      "publisher": "近藤哲朗（チャーリー、note）",
+      "url": "https://note.com/tck/n/n680489a1c317",
+      "type": "著者解説",
+      "evidenceClass": "著者資料",
+      "accessNote": "ビジネスモデルの図と比べ、強制力の有無を描き分ける理由を参照。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "ipa",
+      "title": "未踏IT人材発掘・育成事業について",
+      "publisher": "情報処理推進機構（IPA）",
+      "url": "https://www.ipa.go.jp/jinzai/mitou/it/about.html",
+      "type": "実施者の説明",
+      "evidenceClass": "公的資料",
+      "accessNote": "本人の提案したテーマとプロジェクトマネージャーによる支援の関係を確認。未踏の全事業に同じ条件があるとはしていない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "eco",
+      "title": "家電エコポイント制度とは",
+      "publisher": "環境省・経済産業省・総務省",
+      "url": "https://www.env.go.jp/policy/ep_kaden/whats/index.html",
+      "type": "終了した制度の案内",
+      "evidenceClass": "公的資料",
+      "accessNote": "三つの目的、購入・申請・交換の区別、購入対象期間を確認。現在の申請案内ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "library",
+      "title": "よくある質問：返却した本が貸出中のままになっている場合",
+      "publisher": "横浜市立図書館",
+      "url": "https://www.city.yokohama.lg.jp/kurashi/kyodo-manabi/library/faq.html",
+      "type": "図書館の利用案内",
+      "evidenceClass": "自治体資料",
+      "accessNote": "青葉区の駅などで返却した場合に処理まで時間がかかり得る点のみ参照。来館者減少は横浜市の実績ではない。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "sections": [
+    {
+      "id": "scarf",
+      "heading": "マフラーに、なぜコートが要るのか",
+      "stance": "本の出発点",
+      "body": "寒い朝、首にマフラーを巻きたい。ところが学校指定のコートを着ていない生徒には、それが許されなかった。著者が冒頭で振り返る校則だ。生徒会長が先生たちに変更を求め、生徒の賛同も得て、やがてコートなしでも巻けるようになる。国の制度と校則では変え方が違う。それでも、規則を作った側が当然と思う条件が、当人にとって何を妨げているか、という入口は同じだ。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "key",
+      "heading": "図の真ん中では、名前の左右を読む",
+      "stance": "図の読み方",
+      "body": "本では九つのマスを使う。上の段には政策の影響を受ける人や組織、下の段には実施する行政機関がいる。中段の真ん中は政策名。その左が手段、右が目的だ。まず名前を指で隠し、左右だけで「何をして、何を変えたいのか」を言ってみよう。次に上の段を見る。こちらが想像した相手と、実際に働きかける相手は同じだろうか。",
+      "refs": [
+        "text",
+        "method",
+        "book"
+      ]
+    },
+    {
+      "id": "mitou",
+      "heading": "IT産業を育てる。では、支えるのは会社か、人か",
+      "stance": "第1章｜経済を支える",
+      "body": "ソフトウェアを作る会社に開発費を出す方法もあれば、まだ会社を持たない一人の作り手を見つける方法もある。「未踏」の項で焦点が当たるのは後者だ。たとえば未踏IT人材発掘・育成事業では、採択された人が自分で提案した開発に取り組み、経験豊富なプロジェクトマネージャーが支える。「IT産業」とだけ図に書けば、誰が自分の企画を試せるようになるかが消えてしまう。",
+      "refs": [
+        "text",
+        "ipa"
+      ]
+    },
+    {
+      "id": "choice",
+      "heading": "得をする人と、守る義務を負う人",
+      "stance": "第2章｜社会を支える",
+      "body": "省エネ家電を買えばポイントがもらえる。買わずに見送ることもできる。一方、個人情報を扱う事業者が、守るべき決まりを特典と引き換えに断るわけにはいかない。このとき、働きかけを受けるのは事業者でも、守りたいのは情報の持ち主の権利や利益だ。売り手と買い手のやり取りだけを描く図には収まりにくい。そこで本書は、強制力のある働きかけを別の矢印で描く。",
+      "refs": [
+        "text",
+        "author",
+        "method"
+      ]
+    },
+    {
+      "id": "appliances",
+      "heading": "省エネの話に、なぜテレビ放送が出てくるのか",
+      "stance": "一つの政策、三つの狙い",
+      "body": "家電エコポイント制度で対象になったのは、一定の条件を満たすテレビ、冷蔵庫、エアコン。省エネ製品への買い替えに加え、景気を支え、地上デジタル放送に対応するテレビを普及させる狙いもあった。テレビ一台の買い替えが三つの目的に関係する。ところが、売れた台数だけでは家庭の電気使用量は分からない。来年買うはずの一台を今年買っただけなら、二年間の購入台数も変わらない。",
+      "refs": [
+        "text",
+        "eco"
+      ]
+    },
+    {
+      "id": "before",
+      "heading": "駅で返せます、を一行の図にする",
+      "stance": "本ガイドの練習｜架空の町",
+      "body": "町の案内には「駅にも図書館の返却ポストを設置しました」とある。これを、通勤する人の帰り道に描き直してみよう。以前は〈駅 → 図書館 → 家〉。今は〈駅で本を返す → 家〉。目的が、返却だけのために出向く手間を省くことなら、図から図書館が一つ消えているのは狙いどおりだ。けれど、この図には借りた本の行き先がない。",
+      "refs": [
+        "method",
+        "text",
+        "library"
+      ]
+    },
+    {
+      "id": "route",
+      "heading": "返した人ではなく、一冊の本を追う",
+      "stance": "本ガイドの練習｜図を描き直す",
+      "body": "同じ夕方を、本の側から描く。〈駅の箱 → 回収する人 → 図書館での返却処理 → 予約した人の受け取り〉。読者は家に着いたが、本はまだ箱の中かもしれない。実際に横浜市は、青葉区の駅の返却ポストなどでは処理が済むまでに二、三日かかる場合があると案内している。これは返却処理の話で、予約者がその日数で受け取れるという意味ではない。",
+      "refs": [
+        "library",
+        "method"
+      ]
+    },
+    {
+      "id": "challenge",
+      "heading": "どの数字を見たら、失敗と言えるか",
+      "stance": "本ガイドの読み｜結びへ",
+      "body": "町の会議で来館者の減少を責められたら、まず、何のために来ていた人が減ったのかを聞きたい。返すための寄り道が減ったのか、本を選ぶ人まで減ったのか。予約した人を早く次の一冊に出会わせたいなら、返却後に次の人へ通知するまでの時間も調べよう。図を囲む人が増えるほど、最初の一枚に載らなかった仕事や目的が見えてくる。結びで著者が振り返る、分野の違う人たちと図を練り直した経験に通じる。",
+      "refs": [
+        "text",
+        "method",
+        "library"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "scarf",
+      "sectionId": "scarf",
+      "claim": "指定コートがマフラーの条件だったという回想が、決まりを問い直す入口になる。",
+      "locator": "公開本文「はじめに」の校則と生徒会長の回想。政策とのつなぎは本ガイドの読み。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "key",
+      "sectionId": "key",
+      "claim": "同じ形式が、分野をまたいで手段と目的を比べる手がかりになる。",
+      "locator": "図解総研の手法解説と公開本文の三段構成の説明。名前を隠す練習は本ガイド独自。",
+      "refs": [
+        "text",
+        "method",
+        "book"
+      ]
+    },
+    {
+      "id": "mitou",
+      "sectionId": "mitou",
+      "claim": "産業全体を育てる狙いと、直接支援を受ける開発者とは区別できる。",
+      "locator": "第1章「未踏」の設立経緯と、IPAの事業説明・プロジェクトマネージャーによる支援の項。",
+      "refs": [
+        "text",
+        "ipa"
+      ]
+    },
+    {
+      "id": "choice",
+      "sectionId": "choice",
+      "claim": "選べる特典と義務を描き分けると、義務を負う側のほかに守られる側も見える。",
+      "locator": "著者の刊行記事にある矢印の説明と第2章の個人情報保護法・家電エコポイント制度を比較。適用要件の解説ではない。",
+      "refs": [
+        "text",
+        "author",
+        "method"
+      ]
+    },
+    {
+      "id": "appliances",
+      "sectionId": "appliances",
+      "claim": "特典は一つでも、環境・景気・放送の三つの目的は同じ数字だけでは評価できない。",
+      "locator": "第2章「家電エコポイント制度」の三省の経緯と需要の先食い、環境省掲載の制度概要。二年間で一台というのは説明用の仮定。",
+      "refs": [
+        "text",
+        "eco"
+      ]
+    },
+    {
+      "id": "before",
+      "sectionId": "before",
+      "claim": "返す人の道順に直すと、減らしたい移動がどれかを言える。",
+      "locator": "著者の手段と目的の区別を使った独自例。町の案内と経路は創作。横浜市の資料は駅での返却の実例に限る。",
+      "refs": [
+        "method",
+        "text",
+        "library"
+      ]
+    },
+    {
+      "id": "route",
+      "sectionId": "route",
+      "claim": "ポストへの投入、返却処理、次の人の受け取りは別々の出来事だ。",
+      "locator": "横浜市立図書館「よくある質問」内の青葉区の地区センター・駅の返却ポストについての回答。予約者までの経路は架空の町での練習。",
+      "refs": [
+        "library",
+        "method"
+      ]
+    },
+    {
+      "id": "challenge",
+      "sectionId": "challenge",
+      "claim": "図は賛否の決着に使うより、食い違いを調べられる問いに変えるのに向く。",
+      "locator": "公開本文「おわりに」の省庁をまたぐ対話と図の制約、そこから本ガイドで考えた測り方。横浜市での効果を測ったものではない。",
+      "refs": [
+        "text",
+        "method",
+        "library"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "means",
+      "name": "手段",
+      "label": "何をするか",
+      "explanation": "目指す変化に手が届くよう、実施する側が選ぶ方法。方法が違えば、同じ目標でも影響の及ぶ人が変わる。",
+      "example": "返すための遠回りを減らすのに、駅に箱を置く。",
+      "refs": [
+        "method",
+        "text"
+      ],
+      "sectionIds": [
+        "key",
+        "before"
+      ]
+    },
+    {
+      "id": "goal",
+      "name": "目的",
+      "label": "どう変わってほしいか",
+      "explanation": "できたものの名前ではなく、その先で期待する変化。目的が複数なら、一つずつ取り出して考える。",
+      "example": "対象のテレビが広まることと、使う電気が減ること。",
+      "refs": [
+        "text",
+        "eco"
+      ],
+      "sectionIds": [
+        "appliances",
+        "key"
+      ]
+    },
+    {
+      "id": "recipient",
+      "name": "対象者",
+      "label": "誰の行動が変わるか",
+      "explanation": "図の上段に置く人や組織。支援を受ける人のほかに、決まりを守る側や、その決まりで守られる側にも目を向ける。",
+      "example": "自分の開発テーマを持ち込む個人。",
+      "refs": [
+        "method",
+        "ipa"
+      ],
+      "sectionIds": [
+        "key",
+        "mitou",
+        "choice"
+      ]
+    },
+    {
+      "id": "choice",
+      "name": "誘いと義務",
+      "label": "断れるのは誰か",
+      "explanation": "ある行動を選びたくなる特典と、守らなければならない決まりとを分ける。",
+      "example": "特典があっても、今の冷蔵庫を使い続けられる。",
+      "refs": [
+        "author",
+        "text",
+        "eco"
+      ],
+      "sectionIds": [
+        "choice",
+        "appliances"
+      ]
+    },
+    {
+      "id": "box",
+      "name": "駅の返却ポスト",
+      "label": "架空の町の分かれ道",
+      "explanation": "人がその場で本を手放せる箱。人と本を別々に追うと、どこで時間が節約され、どこで待ち時間が生じ得るかが分かる。",
+      "example": "電車を降りて本を入れ、家に直帰する。",
+      "refs": [
+        "library",
+        "method"
+      ],
+      "sectionIds": [
+        "before",
+        "route"
+      ]
+    },
+    {
+      "id": "returner",
+      "name": "返す人",
+      "label": "人の道順",
+      "explanation": "返すために立ち寄る場所がいくつあるかを見る。図書館に行かなくても用件が済むかが問題になる。",
+      "example": "帰り道で返せば、閉館時刻に合わせて電車を選ばずに済む。",
+      "refs": [
+        "library",
+        "method"
+      ],
+      "sectionIds": [
+        "before",
+        "challenge"
+      ]
+    },
+    {
+      "id": "pickup",
+      "name": "回収と処理",
+      "label": "本の道順",
+      "explanation": "箱と次の読者の間で、誰かが本を集め、図書館で記録を更新する。",
+      "example": "駅の箱に投入した直後は、画面上では貸出中かもしれない。",
+      "refs": [
+        "library"
+      ],
+      "sectionIds": [
+        "route",
+        "challenge"
+      ]
+    },
+    {
+      "id": "reader",
+      "name": "次の読者",
+      "label": "いつ受け取れるか",
+      "explanation": "図書館が返却を処理し、受け取る準備ができるのを待つ人。通知後、本人が取りに行くまでの時間もある。",
+      "example": "朝に通知が届いても、仕事のため土曜日まで取りに行けない。",
+      "refs": [
+        "library",
+        "method"
+      ],
+      "sectionIds": [
+        "route",
+        "challenge"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "means",
+      "to": "goal",
+      "label": "何を目指す？",
+      "refs": [
+        "method",
+        "text"
+      ]
+    },
+    {
+      "from": "means",
+      "to": "recipient",
+      "label": "誰に届く？",
+      "refs": [
+        "method",
+        "ipa"
+      ]
+    },
+    {
+      "from": "means",
+      "to": "choice",
+      "label": "断れる？",
+      "refs": [
+        "author",
+        "text"
+      ]
+    },
+    {
+      "from": "means",
+      "to": "box",
+      "label": "町の手段の例",
+      "refs": [
+        "method",
+        "library"
+      ]
+    },
+    {
+      "from": "box",
+      "to": "returner",
+      "label": "寄り道が減る",
+      "refs": [
+        "method",
+        "library"
+      ]
+    },
+    {
+      "from": "box",
+      "to": "pickup",
+      "label": "本を集める",
+      "refs": [
+        "library"
+      ]
+    },
+    {
+      "from": "pickup",
+      "to": "reader",
+      "label": "次の人へ渡す",
+      "refs": [
+        "library",
+        "method"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "method",
+      "title": "手段から三つの問いへ",
+      "center": "means",
+      "members": [
+        "goal",
+        "recipient",
+        "choice"
+      ],
+      "note": "何のために、誰に向けて、どれだけ選択を残すのか。同じ場所に特典と義務を順番に置いて比べてみよう。"
+    },
+    {
+      "id": "station",
+      "title": "駅から、人と本は別の道へ",
+      "center": "box",
+      "members": [
+        "returner",
+        "pickup"
+      ],
+      "note": "架空の町の見取り図。人は駅から家へ。本は駅の箱から図書館へ。人の時間が浮いても、本が早く届くとは決まらない。"
+    },
+    {
+      "id": "clock",
+      "title": "本がもう一度借りられるまで",
+      "center": "pickup",
+      "members": [
+        "box",
+        "reader"
+      ],
+      "note": "駅の箱に入った時刻と次の読者が受け取った時刻の間に、回収や返却処理が挟まる。"
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "rules",
+      "title": "決まりのどこに引っかかるか",
+      "summary": "学校のマフラーを手がかりに、図の中で人、手段、目的を探す。",
+      "sectionIds": [
+        "scarf",
+        "key"
+      ],
+      "refs": [
+        "text",
+        "method"
+      ]
+    },
+    {
+      "id": "agency",
+      "title": "三つの制度を同じ目で見る",
+      "summary": "個人の開発を支える、義務を課す、特典を付ける。相手に何をしてもらうのかが違う。",
+      "sectionIds": [
+        "mitou",
+        "choice",
+        "appliances"
+      ],
+      "refs": [
+        "text",
+        "ipa",
+        "author",
+        "eco"
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "駅に置いた箱を二通りに描く",
+      "summary": "本ガイドの練習。家へ帰る人と図書館へ戻る本を、別々に追いかける。",
+      "sectionIds": [
+        "before",
+        "route",
+        "challenge"
+      ],
+      "refs": [
+        "method",
+        "library",
+        "text"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "purchase",
+      "title": "テレビが一台売れた。買い物は一回増えたか",
+      "steps": [
+        {
+          "label": "見えたこと",
+          "text": "特典のある期間に、ある家族が対象のテレビを買ったとする。",
+          "refs": [
+            "eco",
+            "text"
+          ]
+        },
+        {
+          "label": "場合その一",
+          "text": "特典がなければ、その家族は古いテレビをずっと使っていた。ここでは購入が一回増えた。",
+          "refs": [
+            "text"
+          ]
+        },
+        {
+          "label": "場合その二",
+          "text": "来年の買い替えを今年に早めた。二年を通じて数えると、一台は一台のままだ。",
+          "refs": [
+            "text"
+          ]
+        },
+        {
+          "label": "比べる条件",
+          "text": "同じ購入記録でも、制度がなければどうしたはずか、いつまで数えるかで意味が違う。",
+          "refs": [
+            "text",
+            "eco"
+          ]
+        }
+      ],
+      "limit": "この家族は本ガイドの仮定。制度全体の景気への効果や省エネの実績を推計したものではない。",
+      "refs": [
+        "text",
+        "eco"
+      ]
+    },
+    {
+      "id": "visits",
+      "title": "来館者が減った町は、何を調べればよいか",
+      "steps": [
+        {
+          "label": "見えたこと",
+          "text": "駅のポストを設置した翌月、来館者が減った。",
+          "refs": [
+            "method",
+            "library"
+          ]
+        },
+        {
+          "label": "最初の問い",
+          "text": "返すためだけの来館が減ったのなら、余計な移動を省く狙いにはかなう。本を選びに来る人の減少とは分けたい。",
+          "refs": [
+            "method"
+          ]
+        },
+        {
+          "label": "別の立場",
+          "text": "予約した人にとっては、次の一冊を用意できたという知らせがいつ届くかも大切だ。",
+          "refs": [
+            "library",
+            "method"
+          ]
+        },
+        {
+          "label": "調べること",
+          "text": "返す人には、ポストがなければどこへ寄ったかを聞く。本については、回収から予約者への通知までの時間を確かめる。",
+          "refs": [
+            "method",
+            "library"
+          ]
+        }
+      ],
+      "limit": "架空の町での調べ方。季節や開館日数も変わる。ひと月の増減だけをポストのせいにはできない。",
+      "refs": [
+        "library",
+        "method"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "paths",
+      "title": "同じ駅、同じ一冊。何を追うかで、終点が変わる",
+      "context": "架空の町の広報「駅に返却ポストを設置しました」を二つの道順に直す。",
+      "sides": [
+        {
+          "label": "人を追う",
+          "support": "以前：駅 → 図書館 → 家。今：駅で返却 → 家。",
+          "limit": "本人の寄り道は消えるが、手を離れた本の所在は分からない。",
+          "refs": [
+            "method",
+            "library"
+          ]
+        },
+        {
+          "label": "本を追う",
+          "support": "駅の箱 → 回収 → 図書館で返却処理 → 次の人へ。",
+          "limit": "受け渡しの順は見えるが、それぞれ何時間かかるかは記録が要る。",
+          "refs": [
+            "library",
+            "method"
+          ]
+        }
+      ],
+      "synthesis": "「すぐ返せる」は人の道順の話。「すぐ借りられる」は本の道順の話だ。",
+      "refs": [
+        "method",
+        "library"
+      ],
+      "sectionIds": [
+        "before",
+        "route",
+        "challenge"
+      ]
+    },
+    {
+      "id": "power",
+      "title": "制度に関わった後、何を選べるか",
+      "context": "製品を買う人と、個人情報を扱う事業者を比べる。",
+      "sides": [
+        {
+          "label": "家電エコポイント",
+          "support": "対象製品を買い、申請すれば特典を得られた。買わない選択も残る。",
+          "limit": "特典を受けた人が全員、それを理由に買ったとは限らない。",
+          "refs": [
+            "eco",
+            "text"
+          ]
+        },
+        {
+          "label": "個人情報保護法",
+          "support": "情報を扱う側には、本人の権利や利益を守るための義務がある。",
+          "limit": "義務を描くだけでは、どんな利用ができるかや、実際に本人が守られたかまでは分からない。",
+          "refs": [
+            "text",
+            "author"
+          ]
+        }
+      ],
+      "synthesis": "働きかけの相手から、何が任意で何が義務なのか、さらに誰のためなのかをたどる。",
+      "refs": [
+        "text",
+        "author",
+        "eco"
+      ],
+      "sectionIds": [
+        "choice",
+        "appliances"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "coat",
+      "q": "校則の話で、何が変わったから寒さをしのげた？",
+      "a": "防寒具を配ったのではない。指定コートを着ることがマフラーの条件ではなくなった。",
+      "refs": [
+        "text"
+      ],
+      "sectionIds": [
+        "scarf"
+      ]
+    },
+    {
+      "id": "program",
+      "q": "「未踏はIT業界を支える」という説明には、何を一つ足したい？",
+      "a": "個人が提案した開発テーマに、経験者の支援が届くこと。業界名では、本人までの道筋が分からない。",
+      "refs": [
+        "text",
+        "ipa"
+      ],
+      "sectionIds": [
+        "mitou",
+        "key"
+      ]
+    },
+    {
+      "id": "power",
+      "q": "家電を買わないことと、情報を扱う側が決まりを守らないことは、同じように選べる？",
+      "a": "買わずに特典を見送る自由はある。法律上の義務は、特典に関心がなくても守る必要がある。",
+      "refs": [
+        "text",
+        "author",
+        "eco"
+      ],
+      "sectionIds": [
+        "choice"
+      ]
+    },
+    {
+      "id": "electricity",
+      "q": "テレビが以前より売れた。省エネにも成功したと言える？",
+      "a": "台数だけでは足りない。何から買い替え、家庭で実際に使う電気がどう変わったかを調べたい。",
+      "refs": [
+        "text",
+        "eco"
+      ],
+      "sectionIds": [
+        "appliances"
+      ]
+    },
+    {
+      "id": "delay",
+      "q": "駅で返したのに、まだ貸出中だ。すぐ紛失と判断していい？",
+      "a": "投入と図書館の処理の間に時間差があり得る。利用した図書館が案内している回収・処理の時期をまず確かめる。",
+      "refs": [
+        "library"
+      ],
+      "sectionIds": [
+        "route"
+      ]
+    },
+    {
+      "id": "reach",
+      "q": "読書の機会を増やすためのポストだったら、寄り道の回数だけを調べればいい？",
+      "a": "それは返却の手間を知る手がかり。借りるのをためらっていた人が新たに借りたか、なども調べたい。",
+      "refs": [
+        "method",
+        "library",
+        "text"
+      ],
+      "sectionIds": [
+        "before",
+        "challenge"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "導入　はじめに・図の読み方",
+      "question": "決まりは誰にどう働きかけるのか。",
+      "state": "校則の回想と記号の説明",
+      "refs": [
+        "text",
+        "method"
+      ]
+    },
+    {
+      "label": "第1章　経済を支える",
+      "question": "産業全体を育てるため、直接誰を支援するのか。",
+      "state": "人材育成の一例",
+      "refs": [
+        "book",
+        "text",
+        "ipa"
+      ]
+    },
+    {
+      "label": "第2章　社会を支える",
+      "question": "買い替えを促すことと、権利を守ることはどう違うか。",
+      "state": "情報の扱いと家電購入の例",
+      "refs": [
+        "book",
+        "text",
+        "eco"
+      ]
+    },
+    {
+      "label": "結び　おわりに",
+      "question": "誰が図を描き直すと、初めの図で抜けていたことが見えるか。",
+      "state": "著者の回想と本ガイドの応用",
+      "refs": [
+        "text",
+        "library",
+        "method"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "導入",
+      "title": "はじめに・図の読み方",
+      "sectionIds": [
+        "scarf",
+        "key"
+      ],
+      "note": "はじめにと図の読み方の説明を併せて整理。九つのマスや図版そのものは再掲していない。",
+      "state": "partial",
+      "refs": [
+        "text",
+        "method"
+      ]
+    },
+    {
+      "part": "第1章",
+      "title": "経済を支える",
+      "sectionIds": [
+        "mitou"
+      ],
+      "note": "六分野のうち「未踏」を取り上げた。産業を支えるほかの政策を網羅するものではない。",
+      "state": "partial",
+      "refs": [
+        "book",
+        "text",
+        "ipa"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "社会を支える",
+      "sectionIds": [
+        "choice",
+        "appliances"
+      ],
+      "note": "個人情報保護法と家電エコポイント制度を取り出し、手段や目的を比較。",
+      "state": "partial",
+      "refs": [
+        "book",
+        "text",
+        "eco"
+      ]
+    },
+    {
+      "part": "結び",
+      "title": "おわりに",
+      "sectionIds": [
+        "before",
+        "route",
+        "challenge"
+      ],
+      "note": "政策図解を練り上げた過程と、情報を絞ることの限界を参照。駅の例は原著にはない。",
+      "state": "partial",
+      "refs": [
+        "text",
+        "library",
+        "method"
+      ]
+    }
+  ],
+  "gaps": [
+    "全50例のうち、二つの章から三例を選んだ。紙の本の全頁、図の細部、全コラムまでは照合していない。",
+    "家電エコポイントは終了した制度。未踏の募集要件や個人情報保護法の現行の適用要件を説明するページではない。",
+    "返却ポストの町は架空。実在の横浜市の説明を用いたのは、投入から返却処理までの時間差に限る。"
+  ],
+  "seo": {
+    "title": "近藤哲朗・沖山誠『政策図解』要約｜返却ポストの例で学ぶ図の読み方",
+    "description": "近藤哲朗・沖山誠『政策図解』の要点を、初めて読む人向けに解説。未踏、個人情報保護法、家電エコポイントの違いをたどり、駅の返却ポストを人と本の二通りの道順に描き直します。",
+    "primaryKeyword": "政策図解",
+    "intro": "図書館への寄り道が一回減った人。その一冊をまだ待っている人。二人の道順から、政策の目的と手段を見分ける。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads、日本・日本語、2025年12月〜2026年11月。43入力に対して42件が返り、月別12件がそろう25語を記録。月別値がない語は需要ゼロとしていない。",
+    "suggestSource": "Googleサジェストは5起点・前後15回成功、12候補。「政策 図解 本」は6回出現。空白を除いた完全一致だけを各語に数えた。",
+    "competitionNote": "広告競合は自然検索の難しさではない。「政策 図解」は書名以外の意図も含み得る。書名と空白違いを足さず、「本」を添えた候補の検索数も推定しない。",
+    "angle": "図をどう読めばいいのかを、架空の町で駅のポストから人と本の行き先を分ける実習にした。著者の図版は使わず、三つの制度に戻って確かめられる。",
+    "keywords": [
+      {
+        "keyword": "政策図解",
+        "normalized": "政策 図解",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 17,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "著者名と本の題名、具体例による読み方を併記し、一般の政策図と区別する。"
+      },
+      {
+        "keyword": "家電エコポイント制度",
+        "normalized": "家電 エコ ポイント 制度",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "購入、普及、省エネの違いを読む事例。"
+      },
+      {
+        "keyword": "未踏事業",
+        "normalized": "未踏 事業",
+        "monthlySearches": 170,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "支援の相手を個人にする意味を示す。募集案内とは区別。"
+      },
+      {
+        "keyword": "近藤哲朗",
+        "normalized": "近藤 哲朗",
+        "monthlySearches": 90,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "図の着想を確かめられる著者本人の記事へつなぐ。"
+      },
+      {
+        "keyword": "沖山誠",
+        "normalized": "沖山 誠",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "共著者を含めた書誌を示す。"
+      },
+      {
+        "keyword": "図解総研",
+        "normalized": "図解 総研",
+        "monthlySearches": 170,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "手法と期間限定公開を確かめる窓口。"
+      },
+      {
+        "keyword": "政策 例",
+        "normalized": "政策 例",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "分野の異なる三例で手段を比べる。"
+      },
+      {
+        "keyword": "家電エコポイント",
+        "normalized": "家電 エコ ポイント",
+        "monthlySearches": 390,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "既に終了した施策の目的の違いを示す。"
+      },
+      {
+        "keyword": "鈴木寛",
+        "normalized": "鈴木 寛",
+        "monthlySearches": 1900,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "監修者の人物紹介とは検索意図が異なる。"
+      },
+      {
+        "keyword": "ポリグラム",
+        "normalized": "ポリグラム",
+        "monthlySearches": 320,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "単独では別分野と判別できない。"
+      },
+      {
+        "keyword": "政策とは",
+        "normalized": "政策 と は",
+        "monthlySearches": 2400,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "政策一般の定義を網羅しない。"
+      },
+      {
+        "keyword": "政策の作り方",
+        "normalized": "政策 の 作り方",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "政策形成の実務を網羅しない。"
+      },
+      {
+        "keyword": "政策立案",
+        "normalized": "政策 立案",
+        "monthlySearches": 210,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "既存の仕組みを読むことに絞る。"
+      },
+      {
+        "keyword": "政策立案とは",
+        "normalized": "政策 立案 と は",
+        "monthlySearches": 110,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "立案の定義や試験対策を扱わない。"
+      },
+      {
+        "keyword": "公共政策とは",
+        "normalized": "公共 政策 と は",
+        "monthlySearches": 480,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "学問分野の全体像とは異なる。"
+      },
+      {
+        "keyword": "ロジックモデル",
+        "normalized": "ロジック モデル",
+        "monthlySearches": 1900,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "似た目的でも本書の手法とは区別。"
+      },
+      {
+        "keyword": "アウトカム アウトプット",
+        "normalized": "アウトカム アウト プット",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "評価用語の辞書ではない。"
+      },
+      {
+        "keyword": "政策評価",
+        "normalized": "政策 評価",
+        "monthlySearches": 210,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "因果推論や行政手続の案内はしない。"
+      },
+      {
+        "keyword": "キャッシュレス 消費者還元事業",
+        "normalized": "キャッシュ レス 消費 者 還元 事業",
+        "monthlySearches": 50,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "今回は取り上げない。"
+      },
+      {
+        "keyword": "大学ファンド",
+        "normalized": "大学 ファンド",
+        "monthlySearches": 720,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "本書にあるが本ガイドでは扱わない。"
+      },
+      {
+        "keyword": "図解の作り方",
+        "normalized": "図解 の 作り方",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 10,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "デザイン一般の作図法は扱わない。"
+      },
+      {
+        "keyword": "教育訓練給付制度",
+        "normalized": "教育 訓練 給付 制度",
+        "monthlySearches": 27100,
+        "adsCompetitionIndex": 17,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "給付の利用や申請の意図に応えない。"
+      },
+      {
+        "keyword": "特許制度",
+        "normalized": "特許 制度",
+        "monthlySearches": 50,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "制度そのものの解説を行わない。"
+      },
+      {
+        "keyword": "行動変容",
+        "normalized": "行動 変容",
+        "monthlySearches": 3600,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "心理学や保健分野の一般論を扱わない。"
+      },
+      {
+        "keyword": "規制のサンドボックス制度",
+        "normalized": "規制 の サンド ボックス 制度",
+        "monthlySearches": 110,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "本書で扱うが、本ガイドの三例には含めない。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "政策図解",
+        "intent": "全体の狙いと三例をつかむ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "政策図解 用語",
+        "intent": "図を読むときの言葉を知る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "map",
+        "keyword": "政策図解 返却ポスト",
+        "intent": "駅から人と本を追いかける",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "家電エコポイント制度",
+        "intent": "買った時期が変わっただけの例を検討する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "政策図解 問題",
+        "intent": "自分の言葉で説明し直す",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "政策図解 内容",
+        "intent": "二つの章で何を扱うかを知る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "政策図解 目次",
+        "intent": "代表例の位置と確認した範囲を知る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "図解総研",
+        "intent": "公開本文や図の読み方に戻る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "政策 例",
+        "intent": "二つの立場や手段を比べる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "政策図解 出典",
+        "intent": "原著の箇所と本ガイドの独自例を分ける",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-scarf",
+        "keyword": "政策図解 校則",
+        "intent": "マフラーに、なぜコートが要るのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-key",
+        "keyword": "政策図解 読み方",
+        "intent": "図の真ん中では、名前の左右を読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-mitou",
+        "keyword": "未踏事業",
+        "intent": "IT産業を育てる。では、支えるのは会社か、人か",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-choice",
+        "keyword": "政策図解 強制の矢印",
+        "intent": "得をする人と、守る義務を負う人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-appliances",
+        "keyword": "家電エコポイント",
+        "intent": "省エネの話に、なぜテレビ放送が出てくるのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-before",
+        "keyword": "政策図解 目的と手段",
+        "intent": "駅で返せます、を一行の図にする",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-route",
+        "keyword": "政策図解 具体例",
+        "intent": "返した人ではなく、一冊の本を追う",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-challenge",
+        "keyword": "政策図解 注意点",
+        "intent": "どの数字を見たら、失敗と言えるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-means",
+        "keyword": "政策図解 手段",
+        "intent": "何をするか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-goal",
+        "keyword": "政策図解 目的",
+        "intent": "どう変わってほしいか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-recipient",
+        "keyword": "政策図解 対象者",
+        "intent": "誰の行動が変わるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-choice",
+        "keyword": "政策図解 誘いと義務",
+        "intent": "断れるのは誰か",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-box",
+        "keyword": "政策図解 駅の返却ポスト",
+        "intent": "架空の町の分かれ道",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-returner",
+        "keyword": "政策図解 返す人",
+        "intent": "人の道順",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-pickup",
+        "keyword": "政策図解 回収と処理",
+        "intent": "本の道順",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-reader",
+        "keyword": "政策図解 次の読者",
+        "intent": "いつ受け取れるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-rules",
+        "keyword": "政策図解 本",
+        "intent": "決まりのどこに引っかかるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-agency",
+        "keyword": "政策図解 事例",
+        "intent": "三つの制度を同じ目で見る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-practice",
+        "keyword": "政策図解 練習",
+        "intent": "駅に置いた箱を二通りに描く",
+        "evidence": "editorial_candidate"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://zukai.co/books/policymodel",
+        "note": "著者側の書籍案内で収録範囲を確認。"
+      },
+      {
+        "url": "https://www.hanmoto.com/bd/isbn/9784296000098",
+        "note": "版元の公開書誌で版を固定。"
+      },
+      {
+        "url": "https://note.com/bizgram/n/n9a587c22ec50",
+        "note": "著者側が期間限定で公開した本文。"
+      },
+      {
+        "url": "https://zukai.co/framework/policymodel",
+        "note": "原図を見る人のための公式の読み方。"
+      },
+      {
+        "url": "https://www.city.yokohama.lg.jp/kurashi/kyodo-manabi/library/faq.html",
+        "note": "実在の案内と架空の町の結果を分けて示す。"
+      }
+    ]
+  }
+}

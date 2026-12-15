@@ -3,6 +3,7 @@ import rur from "@/data/reading-library/capek-rur.json";
 import gatsby from "@/data/reading-library/gatsby.json";
 import polano from "@/data/reading-library/polano.json";
 import quixote from "@/data/reading-library/quixote.json";
+import goriot from "@/data/reading-library/goriot.json";
 
 // The common dossier contract is independent of the imported JSON union.
 // Optional modules are checked against their actual data structure.
@@ -20,7 +21,7 @@ export type ReadingDossier = Omit<typeof karatani, "concepts" | "quiz"> & {
 };
 // Drafts are available only in an explicitly requested local/CI preview.
 export const isReadingLibraryPreview = process.env.READING_LIBRARY_PREVIEW === "1";
-const allDossiers: ReadingDossier[] = [karatani, rur, gatsby, polano, quixote];
+const allDossiers: ReadingDossier[] = [karatani, rur, gatsby, polano, quixote, goriot];
 export const readingLibrary = allDossiers.filter(book => isReadingLibraryPreview || book.status === "accepted");
 export const hasReadingLibrary = readingLibrary.length > 0;
 // Next static export requires a parameter even when the public library is empty.

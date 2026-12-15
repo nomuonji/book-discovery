@@ -58,6 +58,21 @@ try {
       }else{assert.equal(await spoiler.count(),0);}
       await page.locator("#sources").waitFor();
       if(seo.kind==="fiction"){assert.equal(await page.locator("#timeline ol li").count(),seo.timeline.length);assert.equal(await page.locator("#timeline").isVisible(),true);if(seo.comparisons?.length)assert.equal(await page.locator("#comparisons .library-comparison").count(),seo.comparisons.length);if(seo.claimEvidence?.length)assert.equal(await page.locator("#claim-evidence .library-prose").count(),seo.claimEvidence.length);if(seo.relationGroups?.length)assert.equal(await page.locator(".library-hub-center").count(),seo.relationGroups.length);}
+      if(seo.workScope){
+        const volumes=page.locator("#chapters details[data-volume]");
+        assert.equal(await volumes.count(),seo.workScope.volumes.length);
+        assert.equal(await page.locator("#chapters details[data-chapter]").count(),seo.chapterCoverage.length);
+        assert.equal(await page.locator('#chapters details[data-state="missing"]').count(),seo.chapterCoverage.filter(ch=>ch.state==="missing").length);
+        for(const v of seo.workScope.volumes){
+          const fold=page.locator("#chapters details[data-volume="+JSON.stringify(v.isbn)+"]");
+          assert.equal(await fold.getAttribute("open"),null);
+          const chapter=fold.locator("details[data-chapter]").first();
+          assert.equal(await chapter.isVisible(),false);
+          await fold.locator(":scope > summary").click();
+          assert.equal(await chapter.isVisible(),true);
+          await fold.locator(":scope > summary").click();
+        }
+      }
       if(slug==="capek-rur")assert.match(await page.locator("#concept-damon").textContent(),/原語版/);
       if(slug==="fitzgerald-great-gatsby")assert.equal(await page.locator("#chapters details").count(),9);
       if(seo.relationGroups?.length){

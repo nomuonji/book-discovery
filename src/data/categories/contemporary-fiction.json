@@ -1530,8 +1530,8 @@
       "genre": [
         "小説"
       ],
-      "descriptionJa": "「美しい魂」の持ち主ムイシュキン公爵が、欲望と打算の渦巻くペテルブルク社会に現れる。完璧な善人は、この世界で何ができるのか。ドストエフスキーの理想と現実をめぐる大作。",
-      "whyReadJa": "「善人」の物語として、世界文学でも異色の傑作。罪と罰とは対照的な問い。",
+      "descriptionJa": "スイスで療養していたムイシュキン公爵がロシアへ帰り、列車で出会ったロゴージンらの人間関係に巻き込まれる長編。ナスターシャとアグラーヤをめぐる欲望、金銭、社会的評価が公爵の率直さや思いやりと衝突する。",
+      "whyReadJa": "善意が人を救うという前提を小説の中で試したい人へ。罪を犯した人物を中心に据える『罪と罰』に対し、本書では善良であろうとする人物と他者との関係が焦点になる。",
       "tags": [
         "ロシア文学",
         "善",
@@ -1539,11 +1539,39 @@
         "19世紀"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/11226648-L.jpg",
-      "selectionReasonJa": "「善人」を主役にした、ドストエフスキーの理想と現実をめぐる大作。",
+      "selectionReasonJa": "善意と他者の欲望が衝突する場面から、人を救うことの難しさを問う小説。",
       "titleEn": "The Idiot",
-      "descriptionEn": "Prince Myshkin, an innocent, almost saintly young man just returned from a Swiss sanatorium, appears in a St. Petersburg society seething with money, calculation, and destructive passions. Everyone who meets him is disarmed—and undone—by his honesty, including the two women between whom he cannot choose. What can a truly good man accomplish in a world that has no use for goodness? Dostoevsky's novel of ideals and reality, widely considered one of the summits of world fiction, asks the question with unbearable intensity.",
-      "whyReadEn": "As the story of a good man, a singular and astonishing masterpiece in world literature. It poses the question of Christ-like innocence in a modern, cynical world, in a sense the reverse of the question asked in Crime and Punishment. A book that stays with you for life.",
-      "asin": "4102010041"
+      "descriptionEn": "Prince Myshkin returns to Russia after treatment in Switzerland and becomes entangled with Rogozhin, whom he meets on the train, and the society surrounding Nastasya Filippovna and Aglaya. Money, reputation and desire test his candor and compassion.",
+      "whyReadEn": "Read it to explore whether sincere kindness can help when desires and social circumstances pull in different directions. Its central perspective contrasts with Crime and Punishment.",
+      "asin": "4102010041",
+      "sources": [
+        {
+          "label": "Project Gutenberg：英訳本文",
+          "url": "https://www.gutenberg.org/files/2638/2638-h/2638-h.htm"
+        },
+        {
+          "label": "Penguin Classics：The Idiot",
+          "url": "https://www.penguin.co.uk/books/35369/the-idiot-by-dostoyevsky-fyodor/9780140447927"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "同じ行為を周囲の人物がどう受け取るかを追う。",
+        "spoilerScope": "第一部冒頭の人物関係。結末は扱わない。",
+        "sections": [
+          {
+            "heading": "列車の出会いから読む",
+            "body": "第一部冒頭で公爵とロゴージンが列車に乗り合わせ、互いの来歴を話す。ナスターシャの名が二人にどんな意味を持つかを追うと、公爵の接し方とロゴージンの欲望の違いが見える。"
+          },
+          {
+            "heading": "人物を善悪に分けない",
+            "body": "ナスターシャが他者からどう扱われ、自分をどう語るかにも注目する。公爵の同情と相手が望むことが必ずしも一致しないという読み方を試す。登場人物の判断をすべて作者の結論とみなさない。"
+          },
+          {
+            "heading": "『罪と罰』との選び分け",
+            "body": "罪を正当化する思想とその後の心理なら『罪と罰』、善意や同情が人間関係で何をもたらすかなら『白痴』。前者を読んでいなくても列車の場面から始められる。"
+          }
+        ]
+      }
     },
     {
       "slug": "the-possessed",
@@ -1686,8 +1714,8 @@
       "genre": [
         "小説"
       ],
-      "descriptionJa": "未来の「教養の国カスタリア」。全ての学問と芸術を統合する「ガラス玉演戯」の達人が、精神の楽園から現実の世界へ降り立つ。ノーベル文学賞受賞、ヘッセ晩年の最高傑作。",
-      "whyReadJa": "知の世界と現実の狭間を生きる。ヘッセ思想の到達点。",
+      "descriptionJa": "架空のカスタリアを舞台に、学問と芸術を結ぶガラス玉演戯の名手ヨーゼフ・クネヒトの人生を描く1943年の小説。知的な制度の理想と、制度が社会から隔離される問題が交差する。ヘッセ自身は1946年にノーベル文学賞を受賞した。",
+      "whyReadJa": "学問や芸術の専門性を深めることと、社会の中で生かすことの間に葛藤を感じる人へ。知的制度の維持自体が目的になる危険も問う。",
       "tags": [
         "ドイツ",
         "教養",
@@ -1695,11 +1723,39 @@
         "ノーベル賞"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/11547809-L.jpg",
-      "selectionReasonJa": "知の世界と現実の狭間を描く、ヘッセ晩年の最高傑作。ノーベル賞。",
+      "selectionReasonJa": "教育と知的制度の理想、社会への責任の緊張を描く長編。",
       "titleEn": "The Glass Bead Game",
-      "descriptionEn": "In a distant future, the intellectual elite has withdrawn into Castalia, a province devoted entirely to the life of the mind, where the Glass Bead Game—a synthesis of all music, mathematics, and philosophy—is the highest art. Joseph Knecht, a genius of the Game, rises to the office of Magister Ludi at the very summit of this spiritual paradise. Then, at the height of his power, he asks whether a life of pure thought is enough, and prepares to leave the province for the world. Hesse's last great novel, for which he won the Nobel Prize, is a meditation on the life of the intellect and its limits.",
-      "whyReadEn": "A book about living between the world of knowledge and the demands of reality, written by a master at the end of his life. The summit of Hesse's thought, it asks whether the contemplative life can justify itself, and whether wisdom is of any use outside the game. Profound, serene, and inexhaustible.",
-      "asin": "B0H8PTG6NH"
+      "descriptionEn": "Hesse's 1943 novel follows Josef Knecht in Castalia, a fictional educational province whose Glass Bead Game links the arts and sciences. It explores intellectual institutions and their potential isolation. Hesse received the Nobel Prize in Literature in 1946.",
+      "whyReadEn": "For readers interested in the tension between specialized intellectual work and responsibility to the world outside it. Maintaining a learned institution can become an end in itself.",
+      "asin": "B0H8PTG6NH",
+      "sources": [
+        {
+          "label": "Suhrkamp：Das Glasperlenspiel 作品紹介",
+          "url": "https://www.suhrkamp.de/rights/book/hermann-hesse-the-glass-bead-game-fr-9783518365793"
+        },
+        {
+          "label": "ヘッセ博物館：1943年刊行と1946年受賞",
+          "url": "https://www.en.hessemontagnola.ch/nobel-prize"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "ゲームのルールではなく、知的制度と外部の関係を描いた小説として読む。",
+        "spoilerScope": "設定と伝記形式。結末は扱わない。",
+        "sections": [
+          {
+            "heading": "ゲームの理念と制度",
+            "body": "学問・芸術の構造上のつながりを表すゲームと、それを実践する教育機関を区別する。誰が学ぶ機会を得て、その学びを何のために維持するかを意識すると設定の意味が見えてくる。"
+          },
+          {
+            "heading": "知の制度と社会への責任",
+            "body": "クネヒトの伝記形式に注目し、制度内で評価されることと外の社会への責任の関係を追う。知の理想が官僚的な自己目的へ変わる緊張は出版社解説でも示されている。"
+          },
+          {
+            "heading": "読む前の期待を調整する",
+            "body": "ゲーム競技の娯楽小説ではなく、哲学的な教育小説や専門家と社会の距離をめぐる物語として選ぶ。1943年刊の本作と1946年の著者の受賞は別の事実として扱う。"
+          }
+        ]
+      }
     },
     {
       "slug": "the-siddhartha",

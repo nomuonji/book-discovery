@@ -557,8 +557,8 @@
         "ノンフィクション",
         "科学"
       ],
-      "descriptionJa": "外科医ガワンデが、医療・航空・建設の現場で「チェックリスト」が如何に事故を防いできたかを検証する。シンプルな道具が複雑な世界でなぜ有効なのか——「複雑さの時代の知恵」を考える。",
-      "whyReadJa": "「道具を増やすより仕組みを整える」ことの重要性。仕事や生活の質を上げる実践的な示唆に満ちる。",
+      "descriptionJa": "外科医ガワンデが、知識の不足とは別に、複雑な作業を確実に実施する難しさを扱う。医療、航空、建設の事例から、確認事項を絞ることと、チームが情報を共有する仕組みの役割を考える。",
+      "whyReadJa": "知識はあるのに引継ぎや確認で失敗する仕事に向く。長い手順書を作る本ではなく、どの場面で誰が何を確認するかを考える本。",
       "tags": [
         "医療",
         "科学",
@@ -566,10 +566,38 @@
         "仕事"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/8231866-L.jpg",
-      "selectionReasonJa": "複雑な世界でチェックリストが人を救う、実践的な知恵。",
+      "selectionReasonJa": "知識の習得と、必要な手順を確実に実行することの違いを考えるノンフィクション。",
       "titleEn": "The Checklist Manifesto",
-      "descriptionEn": "Surgeon Atul Gawande investigates how checklists have prevented disasters in medicine, aviation, and construction. Why does such a simple tool work so well in a complex world? A meditation on the wisdom needed in the age of complexity.",
-      "whyReadEn": "The case for arranging systems rather than adding tools. Full of practical lessons for raising the quality of your work and life."
+      "descriptionEn": "Gawande examines why complex work can fail even when the necessary knowledge is available. Examples from medicine, aviation and construction explore how concise checks and communication support execution.",
+      "whyReadEn": "For readers struggling with missed steps or handoffs rather than a lack of knowledge. The focus is designing checks around critical moments, not accumulating longer instructions.",
+      "sources": [
+        {
+          "label": "Macmillan：書籍紹介・著者本文抜粋",
+          "url": "https://academic.macmillan.com/academictrade/9780805091748/thechecklistmanifesto/"
+        },
+        {
+          "label": "NEJM：2009年手術安全チェックリスト研究",
+          "url": "https://www.nejm.org/doi/full/10.1056/nejmsa0810119"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "チェックリストの効果を無条件に一般化せず、確認する内容とタイミングに注目する。",
+        "spoilerScope": "事例の論点と読後の応用例。",
+        "sections": [
+          {
+            "heading": "チェック項目を増やす前に",
+            "body": "出版社の冒頭抜粋から、複雑な医療では知識が正しくても多くの作業を適切に実行するのが難しいという問題提起を読む。自分の仕事でも知識不足と確認忘れを分けると読書の目的が定まる。"
+          },
+          {
+            "heading": "医療の研究と一般化を分ける",
+            "body": "著者も参加した2009年の研究は19項目の手術安全チェックリスト導入プログラムを検討した。特定の医療環境の介入研究であり、あらゆる職場で同じ効果が出る保証ではない。"
+          },
+          {
+            "heading": "読後に試す：一つの引継ぎ",
+            "body": "社内資料の提出で版・添付・提出先の確認漏れがあるなら、この三点を提出直前に確認する試行を考える。手順書全体を作り直す前に結果を振り返る。これは読書を仕事に応用する編集上の例で、書籍中の実験ではない。"
+          }
+        ]
+      }
     },
     {
       "slug": "the-gene-an-intimate-history",

@@ -901,8 +901,8 @@
       "genre": [
         "哲学"
       ],
-      "descriptionJa": "善悪の概念はいったいどこから来たのか——ニーチェが道徳の「価値の起源」を歴史的にたどり、恨みと罪悪感の力学から奴隷道徳の成立を描いた書。現代の批判理論が必ず参照する、道徳哲学を破壊的に組み替えた古典。",
-      "whyReadJa": "「正しさ」を疑う力を養うための最強の教科書。フーコーの系譜学的方法はここから始まっている。",
+      "descriptionJa": "ニーチェが道徳的な評価そのものの由来と価値を問う1887年の三論文。第一論文は善悪の評価の転換、第二論文は負債・良心の疚しさ・罪責、第三論文は禁欲主義的理想を扱う。道徳の成立についての哲学的解釈であり、確定した歴史記述ではない。",
+      "whyReadJa": "正しい行為を教える倫理学より、なぜある行為が正しいと評価されるようになったかに関心がある人へ。価値判断の分類を追うなら第一論文、罪悪感なら第二論文を重視したい。",
       "tags": [
         "ドイツ哲学",
         "道徳哲学",
@@ -910,10 +910,38 @@
         "近代批判"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/9236701-L.jpg",
-      "selectionReasonJa": "道徳の起源を歴史的にたどり、批判理論の源泉となったニーチェの書。",
+      "selectionReasonJa": "道徳の起源と価値を分けて考えるための三論文。",
       "titleEn": "On the Genealogy of Morality",
-      "descriptionEn": "Where do the concepts of good and evil actually come from? Nietzsche traces the historical origin of moral values and depicts the formation of slave morality from the mechanics of ressentiment and guilt. A classic that every school of modern critical theory refers back to, it destructively remapped the study of morality, asking not whether moral judgments are true but who benefits from them.",
-      "whyReadEn": "The strongest textbook for cultivating the power to doubt what is taken to be right. Foucault's genealogical method begins here, and almost all critical theory descends from it. Short, vicious, and illuminating."
+      "descriptionEn": "Nietzsche investigates the emergence and value of moral evaluations. The first essay distinguishes systems of valuation; the second connects debt, guilt and bad conscience; the third examines ascetic ideals. These proposed histories are philosophical arguments, not settled historical findings.",
+      "whyReadEn": "Read the first essay for changing evaluations, the second for guilt, and the third for the meaning of suffering. This is a critique of morality rather than a guide to virtuous conduct.",
+      "sources": [
+        {
+          "label": "Project Gutenberg：英訳本文",
+          "url": "https://www.gutenberg.org/cache/epub/52319/pg52319-images.html"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy：Nietzsche",
+          "url": "https://plato.stanford.edu/entries/nietzsche/"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "評価の起源・罪責・苦痛の意味という問いを分けて読む。",
+        "spoilerScope": "中心概念と論文構成。",
+        "sections": [
+          {
+            "heading": "第一論文：善と悪・善と劣悪の区別",
+            "body": "第一論文10節を手がかりに、自分の価値を肯定することと、他者の否定から自分の価値を組み立てることの違いを追う。現実の人間を二種類に分類するための表ではない。"
+          },
+          {
+            "heading": "第二論文：罪と負債",
+            "body": "4〜8節の債権者・債務者の関係から後半の罪責の議論へ。金銭的な負債の処理と自己を罰する道徳的罪責を区別し、その移行がどう説明されるかを読む。"
+          },
+          {
+            "heading": "第三論文：苦痛に意味を与えること",
+            "body": "28節を一つの到達点として、禁欲主義的理想が苦痛に意味を与える議論を読む。道徳的評価の批判から、人が苦痛をどう理解するかという問いへ進む。『善悪の彼岸』との比較もできる。"
+          }
+        ]
+      }
     },
     {
       "slug": "simulacra-and-simulation",
@@ -1602,8 +1630,8 @@
         "哲学",
         "人類学"
       ],
-      "descriptionJa": "「贈与には必ず返礼が伴う」。原始社会の交換システムを分析し、贈与・受領・返礼の三つの義務が社会を結びつけることを示す。現代社会学・人類学・哲学（デリダの『贈与の時間』）の原点となった古典。",
-      "whyReadJa": "グレーバー『負債論』や経済人類学の理論的源泉。資本主義を相対化するための最重要人類学書。",
+      "descriptionJa": "モースが贈り物を個人の好意だけでなく、社会的な義務や交換の関係から考察した論考。ポリネシア、メラネシア、北米北西部や古い法制度を取り上げ、贈与と返礼に名誉・関係・集団の秩序が関わることを論じる。",
+      "whyReadJa": "市場取引と贈り物を同じ交換として扱えるのか、贈り物を断るとなぜ関係に影響するのかを考えたい人へ。交換の社会的な意味を比較するための本。",
       "tags": [
         "人類学",
         "贈与",
@@ -1611,10 +1639,38 @@
         "フランス"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/13073465-L.jpg",
-      "selectionReasonJa": "贈与が社会を結ぶことを示した、人類学の古典。",
+      "selectionReasonJa": "贈与をめぐる義務と社会関係を民族誌や法制度から考える論考。",
       "titleEn": "The Gift",
-      "descriptionEn": "Every gift entails a return. Analyzing exchange systems in archaic societies, Mauss shows that the three obligations, to give, to receive, and to repay, bind society together and create relations of prestige, alliance, and honor. A classic that stands at the origin of modern sociology, anthropology, and philosophy, it is the book behind a vast literature, from structuralism to Derrida's Given Time and Graeber's Debt.",
-      "whyReadEn": "The theoretical source of Graeber's Debt and of economic anthropology, and the most important anthropological work for relativizing capitalism. Short and elegant, it is one of the rare books that launched an entire field. Read it before or after Graeber."
+      "descriptionEn": "Mauss examines giving through obligations, prestige and collective institutions, discussing exchanges in Polynesia, Melanesia, northwestern North America and older legal systems.",
+      "whyReadEn": "Read it to compare market exchange with gifts that create and maintain relationships, not as a universal rule about every personal gift.",
+      "sources": [
+        {
+          "label": "UQAM：Essai sur le don 目次",
+          "url": "https://classiques.uqam.ca/classiques/mauss_marcel/socio_et_anthropo/2_essai_sur_le_don/essai_sur_le_don_tdm.html"
+        },
+        {
+          "label": "Routledge：The Gift",
+          "url": "https://www.routledge.com/the-gift-the-form-and-reason-for-exchange-in-archaic-societies-2nd-edition/mauss-halls/p/book/9780415267496"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "返礼の前後に生じる義務を区別する。",
+        "spoilerScope": "論文構成と中心論点。",
+        "sections": [
+          {
+            "heading": "贈る・受け取る・返す",
+            "body": "序論と第一章第三節を並べる。例えば招待を断る場合と贈答品への返礼を遅らせる場合を想像すると、等価交換だけでは説明しにくい関係が見える。これは読書用の現代的な例で、モースの調査事例ではない。"
+          },
+          {
+            "heading": "第二章：交換と名誉",
+            "body": "第二章では地域を変えて寛大さ・名誉・貨幣を論じる。誰がどんな関係で交換し、何が評価されるかを追い、贈り物の価値を価格だけで測れない理由を考える。"
+          },
+          {
+            "heading": "第三・第四章：法と現代社会",
+            "body": "第三章の古い法制度から第四章の結論へ進み、事例の比較と現代社会への提案を分けて読む。『負債論』と比較するなら、贈与の義務を中心にする本書と負債の歴史を広く扱う本の問いの違いに注目する。"
+          }
+        ]
+      }
     },
     {
       "slug": "the-division-of-labor",
@@ -2052,13 +2108,37 @@
         "近代哲学"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/6525465-L.jpg",
-      "descriptionJa": "「万人の万人に対する戦い」——自然状態にある人間は互いに敵であり、平和を求めて国家（リヴァイアサン）に権力を譲渡する。王権神授説を否定し、国家を人間の制作物として初めて体系的に論じた近代政治学の金字塔。主権、法、自由をめぐる議論の出発点。",
-      "whyReadJa": "「国家とは何か」をゼロから組み立てた近代政治学の祖。権力と自由を考えるすべての議論はここに遡る。",
-      "selectionReasonJa": "近代政治思想の起点。国家と主権を人間の制作物として論じた、政治学を生んだ最重要古典。",
-      "descriptionEn": "'The war of all against all'—in the state of nature, human beings are mutual enemies, and out of the desire for peace they transfer their power to a state, the Leviathan. Denying the divine right of kings, Hobbes was the first to systematically treat the state as a human artifact. This cornerstone of modern political science is the starting point of every argument about sovereignty, law, and liberty. Its portrait of human fear, reason, and the price of security remains uncomfortably alive today.",
-      "whyReadEn": "The founding father of modern political thought, building the state from scratch. Every argument about power, freedom, and order—from democracy to dictatorship—traces back to this book. It is the essential map of how authority is born.",
+      "descriptionJa": "ホッブズが人間の欲望・恐怖・理性の分析から、共通の権力を成立させる契約と主権の問題へ進む1651年の政治哲学書。国家の必要性だけでなく、臣民の自由と自己保存、宗教的権威の問題も扱う。",
+      "whyReadJa": "安全のための権力はどこから正当化され、臣民の自由はどこに残るかを考えたい人へ。国家成立を先に読みたいなら第13〜17章と第21章から。",
+      "selectionReasonJa": "政治秩序の成立と臣民の自由を、契約と自己保存から考える古典。",
+      "descriptionEn": "Hobbes develops an account of political authority from human desires, fears and reason, examining covenants, sovereignty, the liberty of subjects, self-preservation and religious authority.",
+      "whyReadEn": "Chapters 13–17 and 21 offer an entry point into the relation between security, the creation of commonwealths and the freedom subjects retain.",
       "titleEn": "Leviathan",
-      "asin": "B0H4LWNWXS"
+      "asin": "B0H4LWNWXS",
+      "sources": [
+        {
+          "label": "Project Gutenberg：Leviathan 英文本文",
+          "url": "https://www.gutenberg.org/cache/epub/3207/pg3207-images.html"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "秩序をつくる論理と、その中で残る自由を分けて読む。",
+        "spoilerScope": "第13〜21章の論点。",
+        "sections": [
+          {
+            "heading": "第13章から第17章へ",
+            "body": "第13章の自然状態を、常時戦闘している描写ではなく、共通権力がなく安全を期待できない条件として読む。第14・15章の自然法・契約を経て、第17章の共通権力の成立を確認する。"
+          },
+          {
+            "heading": "第21章：自由と自己保存",
+            "body": "法が規定しない行為の余地と自己保存に関わる抵抗の問題を追う。強い主権を認めることと、人間のあらゆる行動が命令されることは同義ではない。"
+          },
+          {
+            "heading": "次に読む本を選ぶ",
+            "body": "契約による政府の正当化を異なる立場から比較するならロック『統治二論』やルソー『社会契約論』へ。国家成立の議論と、宗教や聖書解釈を含む本書全体の読解は区別する。"
+          }
+        ]
+      }
     },
     {
       "slug": "the-social-contract",

@@ -61,6 +61,18 @@ try {
       if(slug==="capek-rur")assert.match(await page.locator("#concept-damon").textContent(),/原語版/);
       if(slug==="fitzgerald-great-gatsby")assert.equal(await page.locator("#chapters details").count(),9);
       if(seo.relationGroups?.length){
+        const hubs=page.locator(".library-hubs");
+        assert.equal(await hubs.evaluate(el=>getComputedStyle(el).alignItems),"start");
+        assert.equal(await hubs.locator(".library-hub").count(),seo.relationGroups.length);
+        if(width===1280){
+          for(const hub of await hubs.locator(".library-hub").all()){
+            if(await hub.locator(".library-hub-branch").count()>=6){
+              const gridWidth=await hubs.evaluate(el=>el.getBoundingClientRect().width);
+              const cardWidth=await hub.evaluate(el=>el.getBoundingClientRect().width);
+              assert(Math.abs(gridWidth-cardWidth)<2,"Large hub must use full row");
+            }
+          }
+        }
         const fold=page.locator("#relation-details");
         const edges=fold.locator(".library-edge");
         assert.equal(await fold.getAttribute("open"),null);

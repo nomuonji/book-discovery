@@ -2957,10 +2957,15 @@
   ],
   "quiz": [
     {
-      "q": "アンドレスの場面では善意と救済の結果はどう異なるか。",
-      "a": "主人公は約束を取り付けたが、少年の危惧は現実になり、虐待が再開される。",
+      "q": "アンドレスを見つけた騎士は何を要求し、その後少年はどうなったか。",
+      "a": "騎士は暴力を止め、雇主に未払い賃金の支払いを求める。少年の警告より雇主の誓いを信じて去り、その後少年は再び暴力を受ける。",
       "refs": [
         "p1-early"
+      ],
+      "id": "andres-first",
+      "level": "foundation",
+      "sectionIds": [
+        "andres"
       ]
     },
     {
@@ -2969,13 +2974,24 @@
       "refs": [
         "p1-early",
         "p2-dulcinea"
+      ],
+      "id": "windmill-dulcinea",
+      "level": "compare",
+      "sectionIds": [
+        "windmill",
+        "dulcinea"
       ]
     },
     {
-      "q": "別の続篇はなぜ旅程を変えさせるのか。",
-      "a": "主人公は別の本の記述と異なる行動を取ることで自分の真実性を証明しようとする。",
+      "q": "別の続篇を知った騎士は、どこへ行く予定をどこへ変更したか。",
+      "a": "サラゴサへ向かう予定をバルセローナへ変更した。別の続篇に描かれた旅程と異なる行動を取り、その記述を否定しようとした。",
       "refs": [
         "p2-fake"
+      ],
+      "id": "route-change",
+      "level": "foundation",
+      "sectionIds": [
+        "fake"
       ]
     },
     {
@@ -2983,6 +2999,12 @@
       "a": "騎士道物語を否定するが、語り手は二つの名のどちらでも愛されたと語る。従者への謝罪・精算と姪の相続条件も併存するため、過去の全否定や無条件の倫理的勝利とは読めない。",
       "refs": [
         "p2-end"
+      ],
+      "id": "ending-reading",
+      "level": "synthesis",
+      "sectionIds": [
+        "ending",
+        "identity"
       ]
     },
     {
@@ -2990,6 +3012,11 @@
       "a": "一方は物語内の記録者、もう一方は写本を発見して翻訳を依頼する媒介者であり、語り手の偏見や評価も記録そのものとは別だから。",
       "refs": [
         "p1-narrator"
+      ],
+      "id": "narrator-roles",
+      "level": "foundation",
+      "sectionIds": [
+        "manuscript"
       ]
     },
     {
@@ -2998,6 +3025,12 @@
       "refs": [
         "p1-marcela",
         "p1-prisoners"
+      ],
+      "id": "freedom-return",
+      "level": "compare",
+      "sectionIds": [
+        "marcela",
+        "galley"
       ]
     },
     {
@@ -3006,6 +3039,12 @@
       "refs": [
         "p1-machines",
         "p1-early"
+      ],
+      "id": "machines-windmill",
+      "level": "compare",
+      "sectionIds": [
+        "fulling",
+        "windmill"
       ]
     },
     {
@@ -3014,13 +3053,25 @@
       "refs": [
         "p1-sierra",
         "p1-early"
+      ],
+      "id": "penance-imitation",
+      "level": "compare",
+      "sectionIds": [
+        "imitation",
+        "windmill"
       ]
     },
     {
-      "q": "参事会員が騎士道物語を書き続けないのはなぜか。",
-      "a": "構成上の理想に従うことと、多くの読者や観客に支持されることの緊張を恐れたため。",
+      "q": "参事会員は騎士道物語の形式にどんな可能性を認め、なぜ自作を中断したのか。",
+      "a": "多様な人物・知識・文体を結びつけ、読者を楽しませながら教える可能性を認める。試作は好評だったと語るが、職分や市場での評価を懸念して中断した。",
       "refs": [
+        "p1-canon",
         "p1-prison"
+      ],
+      "id": "canon-market",
+      "level": "foundation",
+      "sectionIds": [
+        "canon"
       ]
     },
     {
@@ -3029,6 +3080,12 @@
       "refs": [
         "p1-canon",
         "p1-prison"
+      ],
+      "id": "cage-belief",
+      "level": "compare",
+      "sectionIds": [
+        "cage",
+        "windmill"
       ]
     },
     {
@@ -3037,21 +3094,42 @@
       "refs": [
         "p1-self",
         "p1-early"
+      ],
+      "id": "helmet-test",
+      "level": "compare",
+      "sectionIds": [
+        "self-making",
+        "windmill"
       ]
     },
     {
-      "q": "前篇末尾のサラゴサへの予告は後篇でどう扱われるか。",
-      "a": "別の続篇の存在によって主人公はその行程を否定し、旅程を変更する。",
+      "q": "前篇末尾の予告、後篇での旅程変更、実際の出版史を区別して、物語と出版の関係を説明せよ。",
+      "a": "前篇末尾はサラゴサでの活躍を伝承として語る。後篇では1614年刊の別続篇の記述を否定するため騎士が旅程を変える。出版された物語が登場人物の行動を変え、その行動が次の物語になる。ただし前篇執筆時から変更を計画していたとは証明できない。",
       "refs": [
         "p1-close",
-        "p2-fake"
+        "p2-fake",
+        "history-print"
+      ],
+      "id": "sequel-publication",
+      "level": "synthesis",
+      "sectionIds": [
+        "zaragoza",
+        "fake",
+        "publication-history"
       ]
     },
     {
-      "q": "アンドレスが再登場する場面は、なぜ最初の救済の評価に不可欠なのか。",
-      "a": "救済を受けた当人がその後の被害を語り、必要なものを求めるため。主人公の成功談だけでは分からなかった結果を確認できる。",
+      "q": "騎士はアンドレスを自分の功績の証人として紹介する。救済の成否を検証するには、誰の何を確認すべきか。",
+      "a": "少年自身の証言、賃金の実際の支払い、介入後の安全を確認する必要がある。再会した少年は被害の悪化を述べ、復讐より食料を求める。約束や救済者の自己評価だけで成功を判定してはいけない。",
       "refs": [
+        "p1-early",
         "p1-audience"
+      ],
+      "id": "andres-evidence",
+      "level": "synthesis",
+      "sectionIds": [
+        "andres",
+        "hospitality"
       ]
     },
     {
@@ -3059,13 +3137,24 @@
       "a": "同じ物語の受容でも、家庭や仕事の事情、恋愛への関心などで意味が異なる。",
       "refs": [
         "p1-audience"
+      ],
+      "id": "readers-motives",
+      "level": "foundation",
+      "sectionIds": [
+        "reading-community"
       ]
     },
     {
-      "q": "第45章の投票はなぜ客観的な判断とは言えないのか。",
+      "q": "前篇第45章の洗面器をめぐる投票はなぜ客観的な判断とはいえないか。",
       "a": "事情を知る者が共通の冗談のために同意しているから。持ち主の説明と補償の問題は別に残る。",
       "refs": [
         "p1-vote"
+      ],
+      "id": "vote-evidence",
+      "level": "compare",
+      "sectionIds": [
+        "manufactured-consensus",
+        "helmet"
       ]
     },
     {
@@ -3073,6 +3162,12 @@
       "a": "自身が望む移動を実現する一方で、父は拘束と娘との別れに苦しむ。彼女は父の解放も求めている。",
       "refs": [
         "p1-captive"
+      ],
+      "id": "zoraida-freedom",
+      "level": "compare",
+      "sectionIds": [
+        "zoraida-freedom",
+        "captive-family"
       ]
     },
     {
@@ -3080,6 +3175,12 @@
       "a": "読者の支持や魅力的な描写は読書の価値を示し得るが、それだけでは内容の事実性を証明しない。",
       "refs": [
         "p1-defense"
+      ],
+      "id": "fiction-truth",
+      "level": "synthesis",
+      "sectionIds": [
+        "canon",
+        "fiction-pleasure"
       ]
     },
     {
@@ -3088,6 +3189,12 @@
       "refs": [
         "p2-revision",
         "p2-retreat-wage"
+      ],
+      "id": "wage-demands",
+      "level": "foundation",
+      "sectionIds": [
+        "wages",
+        "wage-promise"
       ]
     },
     {
@@ -3096,6 +3203,12 @@
       "refs": [
         "p2-mirrors",
         "p2-defeat"
+      ],
+      "id": "carrasco-motives",
+      "level": "compare",
+      "sectionIds": [
+        "carrasco-reversal",
+        "defeat-cure"
       ]
     },
     {
@@ -3103,6 +3216,12 @@
       "a": "危険に向かう意志が本物でも、その必要性や他者への負担、結果の解釈の正当性は別問題だから。",
       "refs": [
         "p2-lions"
+      ],
+      "id": "lion-courage",
+      "level": "synthesis",
+      "sectionIds": [
+        "lion-valour",
+        "retreat-standards"
       ]
     },
     {
@@ -3110,6 +3229,11 @@
       "a": "同行者の時間の観察と食い違い、サンチョが知る虚構が現れ、語り手も真偽を留保するため。",
       "refs": [
         "p2-cave"
+      ],
+      "id": "cave-evidence",
+      "level": "synthesis",
+      "sectionIds": [
+        "cave-testimony"
       ]
     },
     {
@@ -3118,6 +3242,12 @@
       "refs": [
         "p2-puppet",
         "p2-ducal-entry"
+      ],
+      "id": "staged-evidence",
+      "level": "compare",
+      "sectionIds": [
+        "monkey-knowledge",
+        "ducal-stage"
       ]
     },
     {
@@ -3125,6 +3255,12 @@
       "a": "統治の約束を失うという圧力があり、本人は不本意な選択に条件を付けているため。",
       "refs": [
         "p2-penance"
+      ],
+      "id": "coerced-consent",
+      "level": "compare",
+      "sectionIds": [
+        "coerced-consent",
+        "penance-pay"
       ]
     },
     {
@@ -3132,13 +3268,24 @@
       "a": "事実認定を富や貧困、私怨に左右されずに行い、適切な場合は相手方に不当な害を与えない範囲で衡平と慈悲を認める。",
       "refs": [
         "p2-counsel"
+      ],
+      "id": "justice-mercy",
+      "level": "foundation",
+      "sectionIds": [
+        "equity-justice"
       ]
     },
     {
-      "q": "サンチョの金貨の裁判と金袋の裁判は、根拠の性質がどう異なるか。",
+      "q": "杖の金貨と金袋の裁判について、推測を確かめる証拠の違いを説明せよ。",
       "a": "前者は推測を物証で確かめるが、後者は異なる状況での抵抗能力から過去の被害を推測し、直接の立証を欠く。",
       "refs": [
         "p2-judgments"
+      ],
+      "id": "staff-purse",
+      "level": "compare",
+      "sectionIds": [
+        "governor-evidence",
+        "judgment-limit"
       ]
     },
     {
@@ -3147,6 +3294,12 @@
       "refs": [
         "p2-actual-power",
         "p2-ducal-entry"
+      ],
+      "id": "ducal-real",
+      "level": "compare",
+      "sectionIds": [
+        "ducal-stage",
+        "rodriguez-patronage"
       ]
     },
     {
@@ -3155,6 +3308,11 @@
       "refs": [
         "p2-final-government",
         "p2-counsel"
+      ],
+      "id": "bridge",
+      "level": "foundation",
+      "sectionIds": [
+        "bridge-paradox"
       ]
     },
     {
@@ -3162,6 +3320,11 @@
       "a": "騎士は恩義による拘束からの自由を重視し、サンチョは生活を支える資金の価値を重視する。",
       "refs": [
         "p2-free-road"
+      ],
+      "id": "freedom-wealth",
+      "level": "compare",
+      "sectionIds": [
+        "gift-dependence"
       ]
     },
     {
@@ -3169,6 +3332,12 @@
       "a": "騎士としての名誉を失っても、自分で引き受けた約束を履行するという徳は残る。",
       "refs": [
         "p2-defeat"
+      ],
+      "id": "promise-defeat",
+      "level": "foundation",
+      "sectionIds": [
+        "word-after-defeat",
+        "defeat-cure"
       ]
     },
     {
@@ -3176,6 +3345,12 @@
       "a": "騎士と従者だけを笑う読みから、他者の思い込みを利用して娯楽を作る観客側の責任も問う読みへ移る。",
       "refs": [
         "p2-return-critique"
+      ],
+      "id": "spectator-ethics",
+      "level": "synthesis",
+      "sectionIds": [
+        "ducal-judgment",
+        "ducal-stage"
       ]
     },
     {
@@ -3184,6 +3359,12 @@
       "refs": [
         "p1-prisoners",
         "p2-puppet"
+      ],
+      "id": "gines-change",
+      "level": "compare",
+      "sectionIds": [
+        "galley",
+        "monkey-knowledge"
       ]
     },
     {
@@ -3193,6 +3374,13 @@
         "p2-revision",
         "p2-teresa-letter",
         "p2-final-government"
+      ],
+      "id": "teresa-change",
+      "level": "compare",
+      "sectionIds": [
+        "household",
+        "teresa-status",
+        "government"
       ]
     },
     {
@@ -3201,6 +3389,12 @@
       "refs": [
         "p2-final-government",
         "p2-defeat"
+      ],
+      "id": "office-ambition",
+      "level": "synthesis",
+      "sectionIds": [
+        "government",
+        "resign-freedom"
       ]
     },
     {
@@ -3210,6 +3404,12 @@
         "p1-early",
         "p1-audience",
         "p2-return-critique"
+      ],
+      "id": "intervention-change",
+      "level": "synthesis",
+      "sectionIds": [
+        "andres",
+        "penance-pay"
       ]
     },
     {
@@ -3218,6 +3418,12 @@
       "refs": [
         "p1-early",
         "translation-honda"
+      ],
+      "id": "translation-voice",
+      "level": "synthesis",
+      "sectionIds": [
+        "publication-history",
+        "sancho-entry"
       ]
     },
     {
@@ -3226,6 +3432,11 @@
       "refs": [
         "p1-close",
         "translation-tomita"
+      ],
+      "id": "edition-variation",
+      "level": "synthesis",
+      "sectionIds": [
+        "publication-history"
       ]
     },
     {
@@ -3234,15 +3445,29 @@
       "refs": [
         "p2-defeat",
         "p2-end"
+      ],
+      "id": "defeat-recovery",
+      "level": "synthesis",
+      "sectionIds": [
+        "defeat-cure",
+        "ending"
       ]
     },
     {
-      "q": "杖の金貨、金袋、橋の逆説の三つの裁判を、証拠と処遇の観点から区別せよ。",
-      "a": "杖では物証で推測を確認する。金袋では別状況の抵抗から過去の被害を推測しており立証に限界がある。橋では法文の矛盾を解けないため慈悲を処遇の基準とする。慈悲自体は事実の証明ではない。",
+      "q": "三つの裁判を踏まえ、慈悲を理由とした処遇と事実認定を混同すると何が問題か。",
+      "a": "杖では物証で推測を確かめる。金袋では別状況での抵抗から過去の被害を推測し、立証には限界がある。橋では法文の矛盾に対し慈悲を処遇の基準とする。慈悲は証拠の不足を埋める事実の証明ではない。作中の機転を現代の裁判規範と同一視しない。",
       "refs": [
         "p2-judgments",
         "p2-final-government",
         "p2-counsel"
+      ],
+      "id": "three-judgments",
+      "level": "synthesis",
+      "sectionIds": [
+        "governor-evidence",
+        "judgment-limit",
+        "bridge-paradox",
+        "equity-justice"
       ]
     }
   ],

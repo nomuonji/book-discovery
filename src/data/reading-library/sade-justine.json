@@ -1,0 +1,1631 @@
+{
+  "slug": "sade-justine",
+  "title": "ジュスチーヌまたは美徳の不幸",
+  "author": "サド",
+  "isbn": "9784003259726",
+  "edition": "岩波文庫（赤597-2）・植田祐次訳、2001年1月",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "結末に触れます。性暴力と虐待を含む作品です。ここでは被害の細部ではなく、証言を聞く人の違いを追います。対象の日本語版は書誌を確認。本文の読解は1791年フランス語版の献辞と二部の主要箇所に基づきます。岩波訳の本文・訳注・底本との逐語照合はしていません。",
+  "question": "裁判で「自白」にされた沈黙が、宿屋では一晩の物語になる。二つの部屋で何が違ったのか。",
+  "thesis": "ジュスチーヌには身の上の説明を求められる場がいくつもある。判事は彼女の顔を見て、何も言わないうちに答えを書かせる。宿屋の客も顔を見て事情を想像するが、そこで本人に聞き直す。その一晩が動かすのは、判決だけではない。妹を助けたはずの姉が、最後には自分の生き方を裁き直す。",
+  "thesisRefs": [
+    "p1a",
+    "p2c"
+  ],
+  "sources": [
+    {
+      "id": "ndl",
+      "title": "ジュスチーヌまたは美徳の不幸（岩波文庫）",
+      "publisher": "国立国会図書館サーチ",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002959426",
+      "type": "対象版書誌",
+      "evidenceClass": "書誌",
+      "accessNote": "岩波書店、2001年1月、598頁、ISBN 4-00-325972-6。原題を確認。訳文を引用していない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "cinii",
+      "title": "ジュスチーヌまたは美徳の不幸　赤（32）597-2",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BA5005642X?l=ja",
+      "type": "対象版書誌",
+      "evidenceClass": "書誌",
+      "accessNote": "サド作、植田祐次訳、原題 Justine ou les malheurs de la vertu。岩波版の構成を原文のウェブ分割と同一視しない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "isbn",
+      "title": "ジュスチーヌまたは美徳の不幸　商品書誌",
+      "publisher": "紀伊國屋書店",
+      "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784003259726",
+      "type": "ISBN照合",
+      "evidenceClass": "書誌",
+      "accessNote": "商品コード9784003259726と著訳者を照合。内容説明は本文の根拠に使わない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "bnf",
+      "title": "Petite histoire de l’édition de Justine et Juliette de Sade",
+      "publisher": "フランス国立図書館（BnF）",
+      "url": "https://www.bnf.fr/fr/petite-histoire-de-ledition-de-justine-et-juliette-de-sade",
+      "type": "成立史・異稿",
+      "evidenceClass": "研究・解説",
+      "accessNote": "La Nouvelle Justine の節で1787年稿、1791年刊、1797年版の語りの違いを確認。異稿本文を通読した比較ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "kozul",
+      "title": "Mladen Kozul「Sade, le libertinage et la durée」",
+      "publisher": "Littérales 46（2019年）、パリ・ナンテール大学出版局",
+      "url": "https://journals.openedition.org/litterales/pdf/473#page=17",
+      "type": "研究論文",
+      "evidenceClass": "研究・解説",
+      "accessNote": "印刷頁144頁、1791年の最初の二書評に触れる段落を参照。当時の書評原紙や全読者の反応を確認したものではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "ded",
+      "title": "Justine, ou les Malheurs de la vertu（1791）｜献辞",
+      "publisher": "サド著・フランス語版Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Justine%2C_ou_les_Malheurs_de_la_vertu/d%C3%A9dicace",
+      "type": "原著の電子翻刻",
+      "evidenceClass": "原著本文",
+      "accessNote": "p.3から。コンスタンスに語りかける末尾の問い。 同じ版の掲載区間。頁はリンク先の範囲で、訳書の頁ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "p1a",
+      "title": "Justine, ou les Malheurs de la vertu（1791）｜第一部 ①",
+      "publisher": "サド著・フランス語版Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Justine%2C_ou_les_Malheurs_de_la_vertu/premi%C3%A8re_partie",
+      "type": "原著の電子翻刻",
+      "evidenceClass": "原著本文",
+      "accessNote": "pp.7–74。姉妹の離別、モンタルジの宿、本人が語り出す場面。 同じ版の掲載区間。頁はリンク先の範囲で、訳書の頁ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "p1b",
+      "title": "Justine, ou les Malheurs de la vertu（1791）｜第一部 ②",
+      "publisher": "サド著・フランス語版Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Justine%2C_ou_les_Malheurs_de_la_vertu/premi%C3%A8re_partie-2",
+      "type": "原著の電子翻刻",
+      "evidenceClass": "原著本文",
+      "accessNote": "pp.75–142。サン＝フロランとの逃走、リュザルシュでの申し出。 同じ版の掲載区間。頁はリンク先の範囲で、訳書の頁ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "p1c",
+      "title": "Justine, ou les Malheurs de la vertu（1791）｜第一部 ③",
+      "publisher": "サド著・フランス語版Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Justine%2C_ou_les_Malheurs_de_la_vertu/premi%C3%A8re_partie-3",
+      "type": "原著の電子翻刻",
+      "evidenceClass": "原著本文",
+      "accessNote": "pp.143–227。医師ロダンへの返答と財布の申し出。 同じ版の掲載区間。頁はリンク先の範囲で、訳書の頁ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "p1d",
+      "title": "Justine, ou les Malheurs de la vertu（1791）｜第一部 ④",
+      "publisher": "サド著・フランス語版Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Justine%2C_ou_les_Malheurs_de_la_vertu/premi%C3%A8re_partie-4",
+      "type": "原著の電子翻刻",
+      "evidenceClass": "原著本文",
+      "accessNote": "pp.228–283。修道院での最初の一か月に話を絞る断り。 同じ版の掲載区間。頁はリンク先の範囲で、訳書の頁ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "p2a",
+      "title": "Justine, ou les Malheurs de la vertu（1791）｜第二部 ①",
+      "publisher": "サド著・フランス語版Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Justine%2C_ou_les_Malheurs_de_la_vertu/seconde_partie",
+      "type": "原著の電子翻刻",
+      "evidenceClass": "原著本文",
+      "accessNote": "pp.1–62。ジェルナンド伯の館へ向かう道での問答。 同じ版の掲載区間。頁はリンク先の範囲で、訳書の頁ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "p2b",
+      "title": "Justine, ou les Malheurs de la vertu（1791）｜第二部 ②",
+      "publisher": "サド著・フランス語版Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Justine%2C_ou_les_Malheurs_de_la_vertu/seconde_partie-2",
+      "type": "原著の電子翻刻",
+      "evidenceClass": "原著本文",
+      "accessNote": "pp.63–133。ロランの申し出から人里を離れるまで。 同じ版の掲載区間。頁はリンク先の範囲で、訳書の頁ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "p2c",
+      "title": "Justine, ou les Malheurs de la vertu（1791）｜第二部 ③",
+      "publisher": "サド著・フランス語版Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Justine%2C_ou_les_Malheurs_de_la_vertu/seconde_partie-3",
+      "type": "原著の電子翻刻",
+      "evidenceClass": "原著本文",
+      "accessNote": "pp.134–191。ヴァルボワの援助、訊問、再会、国王の書状、嵐から末尾まで。 同じ版の掲載区間。頁はリンク先の範囲で、訳書の頁ではない。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "sections": [
+    {
+      "id": "versions",
+      "heading": "同じヒロイン、三つの作品。ここでは誰の声を聞くか",
+      "stance": "書誌と異稿の区別",
+      "body": "「美徳の不幸」で探すと、同じ主人公を描いた複数の異稿が見つかる。1787年稿の題は Les Infortunes de la vertu。岩波文庫の書誌にある原題は1791年刊の Justine ou les Malheurs de la vertu に当たる。さらに後の La Nouvelle Justine では語り方そのものが変わる。ここで手がかりにするのは、1791年版の主人公が、目の前の一人に向かって、言いよどんだり、話を切り上げたりできることだ。",
+      "refs": [
+        "ndl",
+        "cinii",
+        "isbn",
+        "bnf",
+        "p1d"
+      ]
+    },
+    {
+      "id": "inn",
+      "heading": "宿屋の客は、まず顔を見てしまう",
+      "stance": "第一部・モンタルジの宿",
+      "body": "両親を失い、修道院を出ることになった姉妹。姉ジュリエットはロルサンジュ伯爵夫人と名乗るまでに裕福になった。ある夕べ、彼女と連れのコルヴィルが馬車から降りる客を眺めていると、護送中の女性が現れる。顔つきと罪状がどうにも釣り合わない。コルヴィルは下級裁判所の間違いを疑い、夫人は護衛から聞くのをやめて、本人の口から聞きたいと言う。二人は宿に部屋を取り、縄を解かせ、食事を出す。女は名前と生い立ちを伏せる許しを求めてから語りだす。姉がまだ妹と確かめていない時点で、席も時間も用意される。",
+      "refs": [
+        "p1a",
+        "p2c"
+      ]
+    },
+    {
+      "id": "debt",
+      "heading": "なぜ、助けた相手にまたついていくのか",
+      "stance": "第一部と第二部・三度の「恩」",
+      "body": "ジュスチーヌは盗賊のもとからサン＝フロランを連れ出し、二十ルイを差し出す。余れば貧しい人に渡してほしい。人殺しで手に入れた金を持っていたくない、と言い添える。お金を手放す理由は、目の前の男を助けるためだけではなかった。相手の感謝は長続きしない。別の場面で、医師ロダンから治療の恩を盾に要求を突きつけられた彼女は、感謝はしているが、罪を犯してまで返せない、と財布を差し出す。自分は恩を返すつもりでいるから、他人の感謝にもそれだけの力があると期待する。倒れていたロランを介抱し、今度こそ安全だと思って彼の申し出を受けるとき、語り直している本人は、あのときもまだ信じていた、と距離を置く。信頼を裏切った責任は、信じた側にない。",
+      "refs": [
+        "p1b",
+        "p1c",
+        "p2b",
+        "p2c"
+      ]
+    },
+    {
+      "id": "constraint",
+      "heading": "「仕事を世話する」という言葉を、帰り道から読む",
+      "stance": "第二部・二つの館への道",
+      "body": "ジェルナンド伯の屋敷へ連れていかれる途中、彼女は、自分の幸せのためなら、なぜ無理に連れていくのかと尋ねる。夫人に仕える仕事だと聞き、自分も閉じ込められるのかと重ねて問うと、答えは肯定だ。ロランの場合は逆で、彼女は自分から手を貸して出発する。やがて人家も道も消え、目の前には近づき方すら見えない城がある。読者が確かめられるのは二人の雇い主の腹の内よりも、いま引き返せるかどうかだ。",
+      "refs": [
+        "p2a",
+        "p2b"
+      ]
+    },
+    {
+      "id": "selection",
+      "heading": "彼女は自分の話をどこで切ったか",
+      "stance": "第一部・修道院での回想",
+      "body": "修道院で何があったかを語る途中、彼女は夫人のほうを向く。最初の一か月の主な出来事だけを述べ、あとはそこを出られたきっかけに移りたい。同じことを繰り返せば話まで単調になるからだという。この断りには二つの時間がある。閉じ込められていた本人には毎日があり、それを聞く人には一晩しかない。語る順番と長さをせめて今は自分で決められる。その小さな自由が、判事の前で何が奪われたのかを際立たせる。",
+      "refs": [
+        "p1d",
+        "p1a",
+        "p2c"
+      ]
+    },
+    {
+      "id": "record",
+      "heading": "彼女は口を閉じた。書記の手は止まらない",
+      "stance": "第二部・訊問と護送中の回想",
+      "body": "サン＝フロランの証言として判事が伝えるのは、彼女が金品を奪い、彼の命を取るよう勧めたという筋書きだ。先ほどの逃走の話と、助ける側も奪う側も入れ替わっている。判事カルドヴィルは、彼女が黙ったことと、その表情をもって、これらを認めたと書記に記録させる。彼女が声を上げて抗議すると、今度は取り調べを続けられない状態だとして連れ戻させる。黙れば自白、抗議すれば打ち切り。宿と違って、どちらを選んでも彼女の説明が記録に残る余地はない。これは彼女が宿で伝える訊問の場面で、独立した裁判記録ではない。",
+      "refs": [
+        "p1b",
+        "p2c"
+      ]
+    },
+    {
+      "id": "reply",
+      "heading": "姉の涙と国王の書状は、同じものを変えたか",
+      "stance": "第二部・夜明けから名誉回復まで",
+      "body": "夜が明け、主人公は迎えが来たと話を終える。夫人が、テレーズと呼ばれているあなたはジュスチーヌ、私の妹ではないかと問う。相手もジュリエットと呼び返す。ここで初めて姉妹の名が応答になる。だが、二人が抱き合っても判決は消えない。コルヴィルが隣室で大法官に書き、やがて国王の書状が妹への訴追を取り払い、年金も与える。片やカルドヴィルとサン＝フロランには新たな役職と有力な家族の後ろ盾がある。ひとりの名誉を回復することと、加害者を裁くことは別々に進む。",
+      "refs": [
+        "p1a",
+        "p2c"
+      ]
+    },
+    {
+      "id": "thunder",
+      "heading": "雷が落ちなかった一文を覚えておく",
+      "stance": "第二部・訊問の末尾と嵐",
+      "body": "判事が平然と立ち去るのを見て、ジュスチーヌは、なぜ雷が彼を打たないのかと嘆く。後に夏の嵐が来る。おびえた姉が窓を閉めてほしいと頼み、妹は姉を安心させようと窓へ走って落雷で死ぬ。雷が二度現れるのに、一度目は罰を求める言葉の中、二度目は人を助けようとした動作の途中だ。もし雷が公平な裁きの道具なら、落ちる相手が違う。姉はその取り違えに見える出来事から、自分こそ生き方を変えなくてはならないと結論する。",
+      "refs": [
+        "p2c"
+      ]
+    },
+    {
+      "id": "reader",
+      "heading": "本を閉じるあなたは、宿のどちらの席にいるか",
+      "stance": "献辞と結び・二通りの読み",
+      "body": "献辞がコンスタンスに求める成功のしるしは、一滴の涙だ。最後の語り手も、妹の不幸に泣いた人に向かって、姉と同じ実りを得てほしいと呼びかける。姉は財産の多くを残し、パリのカルメル会に入る。妹への報いは天上に置かれた。姉を変えたのなら、物語は献辞の約束を果たしたとも読める。それでも、妹の死を姉を救うために必要だったと言い切っていいのか。そう語るのは、生きて自分の決断を説明できる姉だ。妹にその説明を聞き返すことは、もうできない。",
+      "refs": [
+        "ded",
+        "p2c"
+      ]
+    },
+    {
+      "id": "counter",
+      "heading": "一人でも善人が報われたら、題名は間違いか",
+      "stance": "第二部の反例と受容史",
+      "body": "グルノーブルのヴァルボワは旅支度を助けたあと、相手を幸福にできたことがすでに自分の幸福だと答える。結末でも、他人のために働いたコルヴィルは高い地位を得る。善行は必ず損になる、という法則なら二人が反例になる。一方、妹が受けた仕打ちはそのままだ。研究者ムラデン・コズルは、刊行当時の初期の二書評でも道徳的な読みは退けられなかったと指摘する。教訓を全部冗談扱いする前に、救いを受け取るのが当の本人でないという居心地の悪さを残してみたい。",
+      "refs": [
+        "p2c",
+        "kozul",
+        "ded"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "justine",
+      "name": "ジュスチーヌ（テレーズ）",
+      "label": "身の上を語る妹",
+      "explanation": "汚名を着せられて護送中の女性。自分の名を伏せたまま語り、最後に姉と互いの名を呼び合う。",
+      "example": "修道院の回想ではどこまで話すかを自分で決める。",
+      "refs": [
+        "p1a",
+        "p1d",
+        "p2c"
+      ],
+      "sectionIds": [
+        "inn",
+        "selection",
+        "reply"
+      ]
+    },
+    {
+      "id": "juliette",
+      "name": "ジュリエット（ロルサンジュ伯爵夫人）",
+      "label": "聞き手になる姉",
+      "explanation": "妹とは異なる暮らしを選んだ。宿の客、妹の保護者、自己の過去を問う人へと立場が変わる。",
+      "example": "嵐が去ったとき、コルヴィルに自分の決断を聞いてもらう。",
+      "refs": [
+        "p1a",
+        "p2c"
+      ],
+      "sectionIds": [
+        "inn",
+        "thunder",
+        "reader"
+      ]
+    },
+    {
+      "id": "corville",
+      "name": "コルヴィル",
+      "label": "話を公的な手続きへ移す人",
+      "explanation": "夫人の連れ。冤罪の可能性を考え、二人が再会した直後に大法官へ手紙を書く。",
+      "example": "感動の場をいったん離れ、別室で筆を執る。",
+      "refs": [
+        "p1a",
+        "p2c"
+      ],
+      "sectionIds": [
+        "reply",
+        "counter"
+      ]
+    },
+    {
+      "id": "judge",
+      "name": "カルドヴィル",
+      "label": "返答を先に書かせる判事",
+      "explanation": "コルヴィルとは別人。被告の沈黙を認めたしるしと決め、口を開けば審理を打ち切る。",
+      "example": "書記に表情まで自白の根拠とさせる。",
+      "refs": [
+        "p2c"
+      ],
+      "sectionIds": [
+        "record",
+        "thunder"
+      ]
+    },
+    {
+      "id": "florent",
+      "name": "サン＝フロラン",
+      "label": "二つの証言の分岐点",
+      "explanation": "妹が盗賊から救ったと語る男。判事の口から伝えられる彼の話では、彼女が襲う側にいる。",
+      "example": "同じ逃走を、誰が誰に金を差し出したかで比べられる。",
+      "refs": [
+        "p1b",
+        "p2c"
+      ],
+      "sectionIds": [
+        "debt",
+        "record"
+      ]
+    },
+    {
+      "id": "roland",
+      "name": "ロラン",
+      "label": "助けへの返礼を申し出る男",
+      "explanation": "介抱してくれた妹に、自分の城で働かないかと持ちかける。",
+      "example": "山へ進むほど、言葉で約束された安全を自分で確かめにくくなる。",
+      "refs": [
+        "p2b",
+        "p2c"
+      ],
+      "sectionIds": [
+        "debt",
+        "constraint"
+      ]
+    },
+    {
+      "id": "debt",
+      "name": "恩と返礼",
+      "label": "守る人と利用する人",
+      "explanation": "恩には報いたい、しかし何を求められても従うわけではない。妹が自分で引く境界は、他人の善意を保証しない。",
+      "example": "ロダンには財布を差し出す一方、言いなりになることを拒む。",
+      "refs": [
+        "p1b",
+        "p1c",
+        "p2b"
+      ],
+      "sectionIds": [
+        "debt",
+        "constraint"
+      ]
+    },
+    {
+      "id": "record",
+      "name": "自白の記録",
+      "label": "誰の言葉が残るのか",
+      "explanation": "本人の言い分と、書記に残させた供述とのずれ。どちらも宿で語られた回想を通じて知る。",
+      "example": "判事が去った後、妹の語りに雷への嘆きが残る。",
+      "refs": [
+        "p2c"
+      ],
+      "sectionIds": [
+        "record",
+        "reply",
+        "thunder"
+      ]
+    },
+    {
+      "id": "bolt",
+      "name": "雷",
+      "label": "二度現れる裁きの像",
+      "explanation": "判事を襲わないと嘆かれた雷が、姉のために窓へ走る妹に落ちる。姉はその光を今度は比喩として使う。",
+      "example": "姉は、悪人の一瞬の栄華を人の目をくらます光になぞらえる。",
+      "refs": [
+        "p2c"
+      ],
+      "sectionIds": [
+        "thunder",
+        "reader"
+      ]
+    },
+    {
+      "id": "constance",
+      "name": "コンスタンス",
+      "label": "献辞の宛先",
+      "explanation": "物語が始まる前に、その涙で作品の成否を判定する役を与えられる人。宿屋の登場人物ではない。",
+      "example": "巻末で、泣いた読者すべてが呼びかけの相手になる。",
+      "refs": [
+        "ded",
+        "p2c"
+      ],
+      "sectionIds": [
+        "reader",
+        "counter"
+      ]
+    },
+    {
+      "id": "reader",
+      "name": "読者",
+      "label": "姉の次に聞く人",
+      "explanation": "最後の語り手は、主人公に同情した読者に姉と同じ実りを望む。",
+      "example": "姉の改心に納得することと、妹の死を納得して引き受けることは同じだろうか。",
+      "refs": [
+        "ded",
+        "p2c"
+      ],
+      "sectionIds": [
+        "reader",
+        "counter"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "justine",
+      "to": "juliette",
+      "label": "名を伏せて身の上を語る",
+      "refs": [
+        "p1a",
+        "p2c"
+      ]
+    },
+    {
+      "from": "corville",
+      "to": "justine",
+      "label": "手紙で再調査を求める",
+      "refs": [
+        "p2c"
+      ]
+    },
+    {
+      "from": "judge",
+      "to": "justine",
+      "label": "沈黙を自白と扱う",
+      "refs": [
+        "p2c"
+      ]
+    },
+    {
+      "from": "judge",
+      "to": "record",
+      "label": "書記に記録を命じる",
+      "refs": [
+        "p2c"
+      ]
+    },
+    {
+      "from": "florent",
+      "to": "judge",
+      "label": "判事が証言として伝える",
+      "refs": [
+        "p2c"
+      ]
+    },
+    {
+      "from": "justine",
+      "to": "florent",
+      "label": "盗賊のもとから救い出す",
+      "refs": [
+        "p1b"
+      ]
+    },
+    {
+      "from": "justine",
+      "to": "roland",
+      "label": "介抱したのち申し出を受ける",
+      "refs": [
+        "p2b"
+      ]
+    },
+    {
+      "from": "justine",
+      "to": "debt",
+      "label": "返礼の限界を言葉にする",
+      "refs": [
+        "p1c"
+      ]
+    },
+    {
+      "from": "roland",
+      "to": "debt",
+      "label": "返礼として雇用を持ちかける",
+      "refs": [
+        "p2b"
+      ]
+    },
+    {
+      "from": "bolt",
+      "to": "judge",
+      "label": "期待された罰は落ちない",
+      "refs": [
+        "p2c"
+      ]
+    },
+    {
+      "from": "bolt",
+      "to": "justine",
+      "label": "窓を閉めようとした妹を打つ",
+      "refs": [
+        "p2c"
+      ]
+    },
+    {
+      "from": "juliette",
+      "to": "bolt",
+      "label": "自分への警告と読み替える",
+      "refs": [
+        "p2c"
+      ]
+    },
+    {
+      "from": "juliette",
+      "to": "corville",
+      "label": "別れの理由を語る",
+      "refs": [
+        "p2c"
+      ]
+    },
+    {
+      "from": "juliette",
+      "to": "reader",
+      "label": "結びで読者の手本とされる",
+      "refs": [
+        "p2c"
+      ]
+    },
+    {
+      "from": "constance",
+      "to": "reader",
+      "label": "一人への問いが読者全体へ開く",
+      "refs": [
+        "ded",
+        "p2c"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "voices",
+      "title": "同じ証言を前にした三人",
+      "center": "justine",
+      "members": [
+        "juliette",
+        "corville",
+        "judge"
+      ],
+      "note": "妹の顔から何かを読み取ったあと、誰が何を書き、誰が耳を傾けたか。"
+    },
+    {
+      "id": "aid",
+      "title": "恩を受けた人は、何を返すか",
+      "center": "justine",
+      "members": [
+        "florent",
+        "roland",
+        "debt"
+      ],
+      "note": "救い出した二人の男と、医師に対して妹自身が選んだ返礼とを比べる。"
+    },
+    {
+      "id": "light",
+      "title": "雷をめぐる三つの立場",
+      "center": "bolt",
+      "members": [
+        "judge",
+        "justine",
+        "juliette"
+      ],
+      "note": "打たれなかった判事、打たれた妹、意味を説明する姉。"
+    },
+    {
+      "id": "listening",
+      "title": "最後の呼びかけは誰に届くか",
+      "center": "reader",
+      "members": [
+        "constance",
+        "juliette"
+      ],
+      "note": "献辞の宛先と、物語の聞き手である姉が、結末で読者の席に重なる。"
+    }
+  ],
+  "timelineSummary": [
+    {
+      "part": "別れ",
+      "text": "家を失った姉妹は修道院を出て別々の道を選ぶ。姉ジュリエットは裕福な夫人となり、妹ジュスチーヌは人を助けるたびに相手への信頼を裏切られてゆく。",
+      "refs": [
+        "p1a",
+        "p1b",
+        "p2b"
+      ]
+    },
+    {
+      "part": "再会",
+      "text": "身に覚えのない罪で護送される妹が、宿で出会った夫人に名を伏せて過去を語る。明け方に互いの正体が分かり、夫人の連れの働きかけで妹の名誉が戻る。",
+      "refs": [
+        "p1a",
+        "p2c"
+      ]
+    },
+    {
+      "part": "嵐のあと",
+      "text": "姉の頼みで窓を閉めに走った妹が雷に打たれて死ぬ。姉は今度こそ自分が変わる必要があると考え、パリで修道生活に入る。",
+      "refs": [
+        "p2c"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "parting",
+      "when": "家の没落",
+      "event": "両親を失った姉妹は修道院を出る。姉は自由を喜び、妹は泣く。",
+      "meaning": "二人の方針が分かれる最初の場面。姉は後に自ら修道院へ向かう。",
+      "refs": [
+        "p1a",
+        "p2c"
+      ]
+    },
+    {
+      "id": "rescue",
+      "when": "盗賊のもとを脱出",
+      "event": "妹はサン＝フロランに危険を知らせ、逃走後には二十ルイを差し出す。",
+      "meaning": "同じ逃走が裁判では正反対の説明を与えられる。",
+      "refs": [
+        "p1b",
+        "p2c"
+      ]
+    },
+    {
+      "id": "medicine",
+      "when": "医師のもとで",
+      "event": "ロダンが治療の見返りを求めると、妹は手持ちの金を差し出し、要求を拒む。",
+      "meaning": "感謝することと命令に従うことの間に線を引く。",
+      "refs": [
+        "p1c"
+      ]
+    },
+    {
+      "id": "departure",
+      "when": "修道院から伯爵の館へ",
+      "event": "修道院を脱した後、妹は伯爵夫人の世話をするよう強いられる。",
+      "meaning": "勤め先の説明と本人が移動できる範囲は合わない。",
+      "refs": [
+        "p1d",
+        "p2a"
+      ]
+    },
+    {
+      "id": "castle",
+      "when": "ロランとの旅",
+      "event": "倒れたロランを助けた妹は、今度は自分から申し出を受け、山中の城へ向かう。",
+      "meaning": "似た状況でも、自分で選んだと思えると危険を疑いにくい。",
+      "refs": [
+        "p2b"
+      ]
+    },
+    {
+      "id": "helper",
+      "when": "グルノーブル",
+      "event": "ヴァルボワは旅立ちの支度を整え、妹を助けられたことが幸福だと答える。",
+      "meaning": "助けは必ず裏切りになる、という予想から外れる。",
+      "refs": [
+        "p2c"
+      ]
+    },
+    {
+      "id": "sentence",
+      "when": "訊問と有罪判決",
+      "event": "カルドヴィルが表情と沈黙を自白とさせる。妹は判決の確認のためパリへ送られる。",
+      "meaning": "ここまでは、次の宿で本人が明かす過去。",
+      "refs": [
+        "p2c"
+      ]
+    },
+    {
+      "id": "montargis",
+      "when": "モンタルジの一夜",
+      "event": "護送の途上で妹が宿の夫人たちに身の上を語る。夜明けに姉妹が名を呼び合う。",
+      "meaning": "語りの順序では旅の多くより宿が先に来る。読者はここで一晩の現在に戻る。",
+      "refs": [
+        "p1a",
+        "p2c"
+      ]
+    },
+    {
+      "id": "letter",
+      "when": "保護と名誉回復",
+      "event": "コルヴィルが手紙を書き、国王の書状が届く。妹に年金が与えられる。",
+      "meaning": "不正を取り消す働きかけには実効性がある。",
+      "refs": [
+        "p2c"
+      ]
+    },
+    {
+      "id": "storm",
+      "when": "夏の終わり",
+      "event": "姉が窓を閉めてほしいと頼む。駆け寄った妹が落雷で死ぬ。",
+      "meaning": "判事には落ちなかった雷がここで落ち、救出の結末を覆す。",
+      "refs": [
+        "p2c"
+      ]
+    },
+    {
+      "id": "carmel",
+      "when": "姉の旅立ち",
+      "event": "姉はコルヴィルと別れてカルメル会に入る。コルヴィルは高い公職に就く。",
+      "meaning": "妹の物語が終わったあとにも、聞き手の二人には異なる未来が続く。",
+      "refs": [
+        "p2c"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "testimony",
+      "title": "顔を見て判断した二人の違いは、どこに出るか",
+      "steps": [
+        {
+          "label": "手がかり",
+          "text": "宿の夫人も、判事も、女性の顔から内面を読み取ろうとする。",
+          "refs": [
+            "p1a",
+            "p2c"
+          ]
+        },
+        {
+          "label": "法廷",
+          "text": "判事の解釈は書記の記録になり、当人の抗議でも書き換わらない。",
+          "refs": [
+            "p2c"
+          ]
+        },
+        {
+          "label": "宿屋",
+          "text": "夫人は護衛の説明に納得せず、本人が名前を伏せるのも受け入れて耳を傾ける。",
+          "refs": [
+            "p1a"
+          ]
+        },
+        {
+          "label": "差",
+          "text": "読み違える危険はどちらにもある。違いは、読み取られた人がその解釈を訂正できるかどうかに現れる。",
+          "refs": [
+            "p1a",
+            "p2c"
+          ]
+        }
+      ],
+      "limit": "容貌が同情の入口になったことは残る。違う外見の人にも同じ一晩が与えられたかは分からない。",
+      "refs": [
+        "p1a",
+        "p2c"
+      ]
+    },
+    {
+      "id": "gratitude",
+      "title": "恩返しを期待する妹を、愚かだと片づけられるか",
+      "steps": [
+        {
+          "label": "差し出す",
+          "text": "サン＝フロランに命の危険を知らせ、さらに金を差し出す。",
+          "refs": [
+            "p1b"
+          ]
+        },
+        {
+          "label": "線を引く",
+          "text": "医師の要求は拒む。感謝を返すとしても、返し方を相手が一方的に決める権利までは認めない。",
+          "refs": [
+            "p1c"
+          ]
+        },
+        {
+          "label": "信じ直す",
+          "text": "助けたロランが恩を感じたなら自分は守られるはずだ、と彼女はまた考える。",
+          "refs": [
+            "p2b"
+          ]
+        },
+        {
+          "label": "例外を置く",
+          "text": "ヴァルボワは彼女を助けること自体が幸福だと答える。人が見返りなしに動く場面も物語の中にある。",
+          "refs": [
+            "p2c"
+          ]
+        }
+      ],
+      "limit": "過去を語る妹は当時の自分の甘さを認める。ただし、恩のある者なら信じられるという判断の危うさと、困った人を助ける価値は分けて考えられる。",
+      "refs": [
+        "p1b",
+        "p1c",
+        "p2b",
+        "p2c"
+      ]
+    },
+    {
+      "id": "two-endings",
+      "title": "国王の書状のところで小説が終わっていたら",
+      "steps": [
+        {
+          "label": "仮の結び",
+          "text": "訴追が取り消され、妹は笑うようになる。ここで閉じれば、丁寧に聞き、権力に働きかける人が不公正を直す話になる。",
+          "refs": [
+            "p2c"
+          ]
+        },
+        {
+          "label": "残る不均衡",
+          "text": "名誉が戻っても、判事たちは順調に新しい地位へ移る。嵐の前から帳尻は合っていない。",
+          "refs": [
+            "p2c"
+          ]
+        },
+        {
+          "label": "第二の結び",
+          "text": "落雷のあと、姉は妹の運命を自分の問題として受け取り、修道生活に入る。",
+          "refs": [
+            "p2c"
+          ]
+        },
+        {
+          "label": "読者への問い",
+          "text": "巻末で、妹への同情から何を持ち帰るかを問われるのは聞き手の側だ。献辞で問われた一滴の涙がここへ戻る。",
+          "refs": [
+            "ded",
+            "p2c"
+          ]
+        }
+      ],
+      "limit": "書状のところで閉じるのは読み比べのための仮定であり、実在する別の結末の紹介ではない。",
+      "refs": [
+        "ded",
+        "p2c"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "accounts",
+      "title": "あの二十ルイは、どちらへ動いたか",
+      "context": "盗賊から逃れた同じ二人を、二つの説明で追う。",
+      "sides": [
+        {
+          "label": "妹が宿で語ること",
+          "support": "彼女が危険を知らせて二人で脱出し、金に困った相手に二十ルイを差し出した。",
+          "limit": "現金を差し出したことだけで、逃走の全過程を第三者が裏付けたとはいえない。",
+          "refs": [
+            "p1b"
+          ]
+        },
+        {
+          "label": "判事が取り次ぐこと",
+          "support": "彼女が真っ先に金や財布を奪い、命まで奪うよう勧めたと、サン＝フロランが証言したという。",
+          "limit": "判事の伝聞を本人の回想の中で聞く。サン＝フロランの供述調書を読んでいるわけではない。",
+          "refs": [
+            "p2c"
+          ]
+        }
+      ],
+      "synthesis": "金を差し出す手が、次の話では金を奪う手になる。二つを同じ資格の証拠とみなさず、誰が誰の声を運んだかまでたどる。",
+      "refs": [
+        "p1b",
+        "p2c"
+      ],
+      "sectionIds": [
+        "debt",
+        "record"
+      ]
+    },
+    {
+      "id": "rooms",
+      "title": "話す人が途中で黙ったら",
+      "context": "判事の前と宿で「ここまで」と決める権限を比べる。",
+      "sides": [
+        {
+          "label": "訊問の場",
+          "support": "判事は沈黙の意味を決め、抗議が始まれば本人を退出させる。",
+          "limit": "経過を報告するのは主人公自身である。",
+          "refs": [
+            "p2c"
+          ]
+        },
+        {
+          "label": "宿の一晩",
+          "support": "主人公は名前を伏せ、修道院の話も最初の一か月に絞りたいと断る。",
+          "limit": "彼女は最後に聞き手の時間を奪ったことを謝る。何を話しても平気なわけではない。",
+          "refs": [
+            "p1a",
+            "p1d",
+            "p2c"
+          ]
+        }
+      ],
+      "synthesis": "話を聞くことには、どこで言葉を止めるかを本人に任せることも含まれる。",
+      "refs": [
+        "p1a",
+        "p1d",
+        "p2c"
+      ],
+      "sectionIds": [
+        "selection",
+        "record"
+      ]
+    },
+    {
+      "id": "judgment",
+      "title": "雷のあと、何が救われたのか",
+      "context": "同じ結末から生じる二つの読み。",
+      "sides": [
+        {
+          "label": "改心は実った",
+          "support": "献辞の呼びかけに応じるように、聞き手だった姉が財産に執着せず生活を変える。初期の書評にも道徳的読解の余地があった。",
+          "limit": "その変化が妹の被害を取り消すわけではない。",
+          "refs": [
+            "ded",
+            "p2c",
+            "kozul"
+          ]
+        },
+        {
+          "label": "公平さは崩れたまま",
+          "support": "妹が罰を望んだ判事は無事で、雷は姉を助けに走った妹を打つ。現世で善行が守られるという期待は破られる。",
+          "limit": "善い働きで地位を得るコルヴィルもおり、善行が必ず罰せられるという逆の法則にもできない。",
+          "refs": [
+            "p2c"
+          ]
+        }
+      ],
+      "synthesis": "姉が変わった事実と、妹に起きたことへの納得は一緒にしなくていい。姉が下した説明をそのまま読者の答えにする必要もない。",
+      "refs": [
+        "ded",
+        "p2c",
+        "kozul"
+      ],
+      "sectionIds": [
+        "thunder",
+        "reader",
+        "counter"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "versions",
+      "level": "foundation",
+      "q": "1787年稿、1791年刊、1797年版のどれを読解の中心にしたか。",
+      "a": "1791年刊。岩波版の書誌にある原題に対応し、主人公が夫人に直接身の上を語る形式を確かめられる。訳文の照合とは別。",
+      "refs": [
+        "ndl",
+        "bnf",
+        "p1a"
+      ],
+      "sectionIds": [
+        "versions"
+      ]
+    },
+    {
+      "id": "names",
+      "level": "foundation",
+      "q": "テレーズとロルサンジュ伯爵夫人は、どんな名前で互いを呼び直すか。",
+      "a": "夫人が相手をジュスチーヌではないかと問い、相手がジュリエットと呼び返す。夜明けの姉妹の再会だ。",
+      "refs": [
+        "p2c"
+      ],
+      "sectionIds": [
+        "inn",
+        "reply"
+      ]
+    },
+    {
+      "id": "two-men",
+      "level": "foundation",
+      "q": "コルヴィルとカルドヴィル。書記に命じたのはどちらで、大法官に書いたのはどちらか。",
+      "a": "判事カルドヴィルが自白を記録させる。コルヴィルは保護しようと大法官に書く。似た名の二人が、異なる効力をもつ文章を残す。",
+      "refs": [
+        "p2c"
+      ],
+      "sectionIds": [
+        "record",
+        "reply"
+      ]
+    },
+    {
+      "id": "money",
+      "level": "compare",
+      "q": "サン＝フロランの逃走を、金の動く向きだけで二通りに説明できるか。",
+      "a": "妹の話では彼女が二十ルイを差し出す。判事が伝える証言では、彼女が男から金を奪う。後者も妹の回想を通じて聞く点に注意。",
+      "refs": [
+        "p1b",
+        "p2c"
+      ],
+      "sectionIds": [
+        "debt",
+        "record"
+      ]
+    },
+    {
+      "id": "route",
+      "level": "compare",
+      "q": "ジェルナンド伯の館へ向かう道とロランの城への道で、妹が知ることはどう違うか。",
+      "a": "前者では自分も閉じ込められると問答で分かる。後者では自分から同行したあとで、家や道が消えていくのを目にする。",
+      "refs": [
+        "p2a",
+        "p2b"
+      ],
+      "sectionIds": [
+        "constraint",
+        "debt"
+      ]
+    },
+    {
+      "id": "cut",
+      "level": "compare",
+      "q": "修道院の回想を短くする断りは、法廷とのどんな違いを見せるか。",
+      "a": "宿では妹が省く範囲を自分で決められる。法廷では黙った意味を判事に決められ、抗議すると退けられる。",
+      "refs": [
+        "p1d",
+        "p2c"
+      ],
+      "sectionIds": [
+        "selection",
+        "record"
+      ]
+    },
+    {
+      "id": "letter",
+      "level": "synthesis",
+      "q": "名誉が戻った時点で、公平な結末になったと言えるか。",
+      "a": "妹への訴追の取り消しには実効性がある。ただし判事らが新たに地位を得る点が残る。被害者の回復と加害者の処罰を区別する。",
+      "refs": [
+        "p2c"
+      ],
+      "sectionIds": [
+        "record",
+        "reply"
+      ]
+    },
+    {
+      "id": "bolt",
+      "level": "synthesis",
+      "q": "結末の落雷を天罰の一語で説明すると、訊問の場面のどの言葉と食い違うか。",
+      "a": "妹は判事に雷が落ちないことを嘆いていた。実際に打たれるのは妹だ。姉が自分への警告と受け取ったことは、妹に罪があったことを示さない。",
+      "refs": [
+        "p2c"
+      ],
+      "sectionIds": [
+        "thunder",
+        "reader"
+      ]
+    },
+    {
+      "id": "morals",
+      "level": "synthesis",
+      "q": "「善人は必ず損をする」という要約を、二人の人物を使って直してみよう。",
+      "a": "ヴァルボワは援助自体に喜びを得る。コルヴィルは高い公職に就く。善意が報われることもあるのに、当の主人公には安全すら保証しない、というほうが正確だ。",
+      "refs": [
+        "p2c"
+      ],
+      "sectionIds": [
+        "counter",
+        "reader"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "献辞",
+      "question": "悪の繁栄を描きながら、誰の涙を求めるのか。",
+      "state": "主要箇所を確認",
+      "refs": [
+        "ded"
+      ]
+    },
+    {
+      "label": "第一部",
+      "question": "姉妹の別れ、宿の聞き手、妹が語る範囲をどう読むか。",
+      "state": "主要箇所を確認",
+      "refs": [
+        "p1a",
+        "p1b",
+        "p1c",
+        "p1d"
+      ]
+    },
+    {
+      "label": "第二部",
+      "question": "証言が逆転し、名誉が戻ったあとに雷が落ちるのはなぜか。",
+      "state": "主要箇所を確認",
+      "refs": [
+        "p2a",
+        "p2b",
+        "p2c"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "献辞",
+      "title": "コンスタンスの涙",
+      "sectionIds": [
+        "reader",
+        "counter"
+      ],
+      "note": "悪が勝つ物語をあえて示したあと、読み手の涙を成功のしるしに挙げる末尾を、結びの呼びかけと往復する。",
+      "state": "partial",
+      "refs": [
+        "ded"
+      ]
+    },
+    {
+      "part": "第一部 ①",
+      "title": "別々の道と宿屋の一晩",
+      "sectionIds": [
+        "versions",
+        "inn",
+        "reply"
+      ],
+      "note": "姉妹の離別、伯爵夫人とコルヴィルの宿泊、身元を伏せた回想の始まり。ここから本人の語りに移る。",
+      "state": "partial",
+      "refs": [
+        "p1a"
+      ]
+    },
+    {
+      "part": "第一部 ②",
+      "title": "サン＝フロランとの逃走",
+      "sectionIds": [
+        "debt",
+        "record"
+      ],
+      "note": "妹が危険を知らせて脱出したあと、二十ルイを差し出すまで。第二部の証言が反転させる方向を覚えておく。",
+      "state": "partial",
+      "refs": [
+        "p1b"
+      ]
+    },
+    {
+      "part": "第一部 ③",
+      "title": "治療の見返り",
+      "sectionIds": [
+        "debt"
+      ],
+      "note": "医師への感謝は認めながら要求を拒む。財布が何の代わりに差し出されるかを読む。",
+      "state": "partial",
+      "refs": [
+        "p1c"
+      ]
+    },
+    {
+      "part": "第一部 ④",
+      "title": "省略を申し出る声",
+      "sectionIds": [
+        "selection"
+      ],
+      "note": "最初の一か月に話を絞ると夫人に告げる場面。事件の途中で、話している宿の時間が顔を出す。",
+      "state": "partial",
+      "refs": [
+        "p1d"
+      ]
+    },
+    {
+      "part": "第二部 ①",
+      "title": "勤め先へ連れていかれる道",
+      "sectionIds": [
+        "constraint"
+      ],
+      "note": "誰に仕えるかではなく、外へ出られるかという本人の問いに注目する。",
+      "state": "partial",
+      "refs": [
+        "p2a"
+      ]
+    },
+    {
+      "part": "第二部 ②",
+      "title": "ロランの返礼と山道",
+      "sectionIds": [
+        "debt",
+        "constraint"
+      ],
+      "note": "ロランの招きに応じた経緯と、城へ近づく際の道の描写を追う。",
+      "state": "partial",
+      "refs": [
+        "p2b"
+      ]
+    },
+    {
+      "part": "第二部 ③",
+      "title": "訊問、夜明け、夏の嵐",
+      "sectionIds": [
+        "record",
+        "reply",
+        "thunder",
+        "reader",
+        "counter"
+      ],
+      "note": "ヴァルボワの援助、証言の取り扱い、姉妹の再会、国王の書状、落雷、最後の呼びかけ。語り手が妹から姉へ、さらに外側の語り手へと移る。",
+      "state": "partial",
+      "refs": [
+        "p2c"
+      ]
+    }
+  ],
+  "gaps": [
+    "岩波文庫の訳文・訳注・解説・底本は未照合。人名表記は読解のために原文から付したもので、植田訳の表記を保証しない。",
+    "原著の二部を便宜上、Wikisourceの掲載区間に分けて案内した。丸数字と見出しは本案内のもの。訳書の章立てではなく、各区間の全段落を精査したものでもない。",
+    "1787年稿・1797年版との違いはフランス国立図書館の解説に基づく。各異稿の本文比較や初期書評の原紙照合は行っていない。"
+  ],
+  "claimEvidence": [
+    {
+      "id": "bibliography",
+      "claim": "対象はサド作、植田祐次訳、岩波書店刊の文庫。",
+      "sectionId": "versions",
+      "locator": "国立国会図書館の書誌ID 000002959426、一般注記「原タイトル」／CiNii「書誌事項」／紀伊國屋書店「商品コード」。",
+      "refs": [
+        "ndl",
+        "cinii",
+        "isbn"
+      ]
+    },
+    {
+      "id": "versions",
+      "claim": "1791年版の一人称の回想を、後の『新ジュスチーヌ』にそのまま当てはめられない。",
+      "sectionId": "versions",
+      "locator": "BnF「La Nouvelle Justine ou les Malheurs de la vertu」節。1787年稿から語り方の変更までの段落。",
+      "refs": [
+        "bnf"
+      ]
+    },
+    {
+      "id": "promise",
+      "claim": "献辞は、コンスタンスの涙によって物語の成功を測ろうとする。",
+      "sectionId": "reader",
+      "locator": "献辞、結びの問いかけ。Constance への呼びかけが続く箇所で larme を探す。",
+      "refs": [
+        "ded"
+      ]
+    },
+    {
+      "id": "separation",
+      "claim": "姉妹は修道院を去るまでに一日の猶予を与えられ、姉は自由を喜ぶ。",
+      "sectionId": "inn",
+      "locator": "第一部①、両親の喪失の直後。vingt-quatre heures と、その次のジュリエットの動作。",
+      "refs": [
+        "p1a"
+      ]
+    },
+    {
+      "id": "hearing",
+      "claim": "夫人は護衛の説明だけで終わらず、本人の話を聞くことを求める。",
+      "sectionId": "inn",
+      "locator": "第一部①、Montargis の宿で、リヨンからの護送を説明した直後から、主人公が名前と出自を伏せたいと願う段落まで。",
+      "refs": [
+        "p1a"
+      ]
+    },
+    {
+      "id": "louis",
+      "claim": "妹はサン＝フロランに二十ルイを差し出し、残りを貧しい人に渡してほしいと言う。",
+      "sectionId": "debt",
+      "locator": "第一部②、Luzarches に入った直後、vingt louis のある発話。",
+      "refs": [
+        "p1b"
+      ]
+    },
+    {
+      "id": "rodin",
+      "claim": "妹は医師の恩を認めた上で、罪を犯すことはできないと財布を差し出す。",
+      "sectionId": "debt",
+      "locator": "第一部③、Rodin が回復に触れたあとの返答。bourse のある箇所。",
+      "refs": [
+        "p1c"
+      ]
+    },
+    {
+      "id": "cut",
+      "claim": "修道院の話を最初の一か月に絞ると、語り手自身が申し出る。",
+      "sectionId": "selection",
+      "locator": "第一部④、premier mois を含む段落。反復を避けて、そこを出る契機に話を進めたいと述べる。",
+      "refs": [
+        "p1d"
+      ]
+    },
+    {
+      "id": "court",
+      "claim": "伯爵夫人の世話をすると聞いた妹は、自分も閉じ込められるかと確認する。",
+      "sectionId": "constraint",
+      "locator": "第二部①、Gernande 伯爵の館が見える直前。使用人との問答中の captive。",
+      "refs": [
+        "p2a"
+      ]
+    },
+    {
+      "id": "castle",
+      "claim": "ロランの感謝を安全の裏付けと考えた妹が、やがて人里離れた城に着く。",
+      "sectionId": "constraint",
+      "locator": "第二部②、Roland が名乗る段落から、Virieu を経て城を目にする段落まで。",
+      "refs": [
+        "p2b"
+      ]
+    },
+    {
+      "id": "valbois",
+      "claim": "ヴァルボワは妹の幸福を助けられたこと自体が自分の喜びだと答える。",
+      "sectionId": "counter",
+      "locator": "第二部③、Valbois への別れの挨拶。妹が Grenoble を後にしたと語る直前。",
+      "refs": [
+        "p2c"
+      ]
+    },
+    {
+      "id": "confession",
+      "claim": "サン＝フロランの証言を持ち出した判事が、妹の沈黙と顔つきを自白として書き取らせる。",
+      "sectionId": "record",
+      "locator": "第二部③、訊問で Saint-Florent の名が出た次の段落。Cardoville が Greffier に命じる文。",
+      "refs": [
+        "p2c"
+      ]
+    },
+    {
+      "id": "identity",
+      "claim": "聞き手が妹の本名を問い、姉妹が名を呼び合う。コルヴィルは別室で手紙を書く。",
+      "sectionId": "reply",
+      "locator": "第二部③、主人公が護衛に呼ばれたと告げた後の対話。Juliette の呼び返しから Chancelier 宛ての手紙まで。",
+      "refs": [
+        "p2c"
+      ]
+    },
+    {
+      "id": "king",
+      "claim": "国王の書状により訴追は解かれ、年金が与えられる。一方、判事らは新たな役職を得ていた。",
+      "sectionId": "reply",
+      "locator": "第二部③、lettres du Roi の段落と直後の Cardoville と Saint-Florent の任地に触れた段落。",
+      "refs": [
+        "p2c"
+      ]
+    },
+    {
+      "id": "foudre",
+      "claim": "訊問を終える判事には落ちなかった雷が、窓に駆け寄った妹を打つ。",
+      "sectionId": "thunder",
+      "locator": "第二部③、訊問の最後と、夏の終わりに姉が妹に窓を閉めるよう頼む場面。共通語 foudre を二か所で照合。",
+      "refs": [
+        "p2c"
+      ]
+    },
+    {
+      "id": "sister",
+      "claim": "姉は改心した理由を説明してパリのカルメル会に入り、巻末では読み手にも同じ実りが望まれる。",
+      "sectionId": "reader",
+      "locator": "第二部③、結末の Carmélites、その次のコルヴィルの後日談、FIN 直前の三段落。",
+      "refs": [
+        "p2c"
+      ]
+    },
+    {
+      "id": "reviews",
+      "claim": "コズルによれば、1791年の初期二書評は道徳的に読む可能性を退けなかった。",
+      "sectionId": "counter",
+      "locator": "Mladen Kozul、印刷頁144頁、deux premiers comptes rendus を含む段落。当時の読者全体には一般化できない。",
+      "refs": [
+        "kozul"
+      ]
+    }
+  ],
+  "seo": {
+    "title": "『ジュスチーヌまたは美徳の不幸』あらすじと結末｜サドの小説で、雷はなぜ妹を打つのか",
+    "description": "サド『ジュスチーヌまたは美徳の不幸』を1791年の原著から読む。宿屋で一晩語った妹と聞き手の姉、判事の前での沈黙、落雷の結末を相関図と年表でたどり、三つの異稿を区別します。",
+    "primaryKeyword": "ジュスチーヌまたは美徳の不幸",
+    "intro": "訊問で判事は「自白」を書かせ、護送の途中で出会った夫人は一晩をかけて身の上を聞く。同じ人の顔を見たのに、何が違ったのだろう。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads 過去の指標（日本・日本語、2025年12月〜2026年11月）。表記を正規化した月平均。広告競合指数は自然検索の難易度ではない。",
+    "suggestSource": "Google 検索候補（ジュスチーヌ、ジュスティーヌ サド、美徳の不幸）。出現回数は取得した候補内での一致であり、検索回数ではない。",
+    "competitionNote": "書誌と短い紹介に対し、判事と宿の対照、二度の雷、異稿の選び分けを提供する。順位や流入は未測定。",
+    "keywords": [
+      {
+        "keyword": "ジュスチーヌまたは美徳の不幸",
+        "normalized": "ジュスチーヌ または 美徳 の 不幸",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "岩波文庫の表題と一致。異稿との混同を避け、原作と訳書の確認範囲を明示する。"
+      },
+      {
+        "keyword": "美徳の不幸",
+        "normalized": "美徳 の 不幸",
+        "monthlySearches": 320,
+        "adsCompetitionIndex": 3,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "三つの版の違いを入口で整理し、1791年版へ案内する。"
+      },
+      {
+        "keyword": "美徳の不幸 あらすじ",
+        "normalized": "美徳 の 不幸 あらすじ",
+        "monthlySearches": 50,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "姉妹の別れから嵐まで、語られる順と起きた順を区別する。"
+      },
+      {
+        "keyword": "サド 悪徳の栄え",
+        "normalized": "サド 悪徳 の 栄え",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "姉を主人公とする別作品の全文案内を求める意図とは違う。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "美徳の不幸 主題",
+        "intent": "証言によって聞き手の運命が変わる過程",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "ジュスチーヌ 登場人物",
+        "intent": "姉妹と二人の似た名前を見分ける",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "map",
+        "keyword": "美徳の不幸 相関図",
+        "intent": "証人・判事・聞き手の関係",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "美徳の不幸 考察",
+        "intent": "善行の報いをめぐる反例",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "ジュスチーヌ 読書会",
+        "intent": "読後に場面の根拠を自分で説明する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "美徳の不幸",
+        "intent": "どの異稿をどこまで扱ったか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "ジュスチーヌ 構成",
+        "intent": "原著二部のどこに戻ればいいか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "ジュスチーヌまたは美徳の不幸",
+        "intent": "原題、著訳者、版の同定",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "美徳の不幸 あらすじ",
+        "intent": "姉妹の再会と結末を時間順に追う",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "美徳の不幸 結末",
+        "intent": "落雷と姉の決断を別の角度から読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "ジュスチーヌ フランス語 原文",
+        "intent": "各場面を原文で探す手掛かり",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-versions",
+        "keyword": "美徳の不幸",
+        "intent": "同じヒロイン、三つの作品。ここでは誰の声を聞くか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-inn",
+        "keyword": "美徳の不幸 あらすじ",
+        "intent": "宿屋の客は、まず顔を見てしまう",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-debt",
+        "keyword": "ジュスチーヌ 感謝",
+        "intent": "なぜ、助けた相手にまたついていくのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-constraint",
+        "keyword": "ジュスチーヌ ロラン",
+        "intent": "「仕事を世話する」という言葉を、帰り道から読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-selection",
+        "keyword": "ジュスチーヌ 語り",
+        "intent": "彼女は自分の話をどこで切ったか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-record",
+        "keyword": "ジュスチーヌ 裁判",
+        "intent": "彼女は口を閉じた。書記の手は止まらない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-reply",
+        "keyword": "ジュスチーヌ 姉妹",
+        "intent": "姉の涙と国王の書状は、同じものを変えたか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-thunder",
+        "keyword": "美徳の不幸 結末",
+        "intent": "雷が落ちなかった一文を覚えておく",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-reader",
+        "keyword": "サド 美徳の不幸 解説",
+        "intent": "本を閉じるあなたは、宿のどちらの席にいるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-counter",
+        "keyword": "美徳の不幸 主題",
+        "intent": "一人でも善人が報われたら、題名は間違いか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-justine",
+        "keyword": "美徳の不幸 ジュスチーヌ",
+        "intent": "身の上を語る妹",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-juliette",
+        "keyword": "美徳の不幸 ジュリエット",
+        "intent": "聞き手になる姉",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-corville",
+        "keyword": "美徳の不幸 コルヴィル",
+        "intent": "話を公的な手続きへ移す人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-judge",
+        "keyword": "美徳の不幸 カルドヴィル",
+        "intent": "返答を先に書かせる判事",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-florent",
+        "keyword": "美徳の不幸 サン＝フロラン",
+        "intent": "二つの証言の分岐点",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-roland",
+        "keyword": "美徳の不幸 ロラン",
+        "intent": "助けへの返礼を申し出る男",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-debt",
+        "keyword": "美徳の不幸 恩と返礼",
+        "intent": "守る人と利用する人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-record",
+        "keyword": "美徳の不幸 自白の記録",
+        "intent": "誰の言葉が残るのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-bolt",
+        "keyword": "美徳の不幸 雷",
+        "intent": "二度現れる裁きの像",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-constance",
+        "keyword": "美徳の不幸 コンスタンス",
+        "intent": "献辞の宛先",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-reader",
+        "keyword": "美徳の不幸 読者",
+        "intent": "姉の次に聞く人",
+        "evidence": "editorial_candidate"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002959426",
+        "note": "国会図書館の書誌から原題を確認できる。読解の根拠は原著の場面へつなぐ。"
+      },
+      {
+        "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784003259726",
+        "note": "紀伊國屋書店で邦訳を識別できる。あらすじに加え、証言の順序と人物の名を可視化する。"
+      }
+    ],
+    "angle": "同じ女性の表情が、片や罪を認めた記録を生み、片や身の上を聞く一晩を生む。物語の中心を語り手の受難だけでなく聞き手の責任に置く。"
+  }
+}

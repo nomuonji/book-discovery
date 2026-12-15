@@ -1,0 +1,1494 @@
+{
+  "slug": "buzzati-tartar-steppe",
+  "title": "タタール人の砂漠",
+  "author": "ディーノ・ブッツァーティ",
+  "isbn": "9784003271919",
+  "edition": "岩波文庫・脇功訳（2013年4月）",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "岩波文庫版を探す人のための小説案内。冒頭はスペイン語訳、黒い点の一夜は英訳の公開抜粋で読み、中盤と結末は研究・解説を参照した。脇功訳の文言と頁は未照合。以下、結末に触れる。",
+  "question": "待ち望んでいたものが見えたのに、なぜドローゴは隣の男に見間違いだと言ってほしかったのか。",
+  "thesis": "ドローゴは、敵を迎えたい夜に、平原が空っぽであってほしいとも願う。待っていれば、いつか勇敢に笑える自分を何度でも思い描ける。現実にその時が来れば、笑えるかどうかは一度きりだ。彼がその顔を見せるのは、思い描いた晴れ舞台から降ろされたあとになる。",
+  "thesisRefs": [
+    "excerpt",
+    "coe",
+    "reid"
+  ],
+  "sources": [
+    {
+      "id": "jp",
+      "title": "『タタール人の砂漠』岩波文庫 32-719-1",
+      "publisher": "国立国会図書館サーチ",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I024369562",
+      "type": "対象版書誌",
+      "evidenceClass": "図書館書誌",
+      "accessNote": "2013年4月刊。原題、訳者、版の来歴を参照。書誌と紹介文は訳文そのものではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "edition",
+      "title": "『タタール人の砂漠』ISBN 9784003271919",
+      "publisher": "版元ドットコム／岩波書店",
+      "url": "https://www.hanmoto.com/bd/isbn/9784003271919",
+      "type": "対象版書誌",
+      "evidenceClass": "出版情報",
+      "accessNote": "書名、脇功訳、岩波文庫、ISBNを照合。本文の引用には使っていない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "opening",
+      "title": "El desierto de los Tártaros（Esther Benítez 訳）",
+      "publisher": "Alianza Editorial",
+      "url": "https://www.alianzaeditorial.es/primer_capitulo/el-desierto-de-los-tartaros.pdf",
+      "type": "正規試し読み",
+      "evidenceClass": "作品本文・スペイン語訳",
+      "accessNote": "印刷頁7–8の目次、9–10の鏡、20–21の勤務年数、23の地名の会話を確認。頁はこの版のもの。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "excerpt",
+      "title": "The Stronghold（Lawrence Venuti 訳）",
+      "publisher": "Literary Hub",
+      "url": "https://lithub.com/the-stronghold/",
+      "type": "公開抜粋",
+      "evidenceClass": "作品本文・英訳",
+      "accessNote": "New Redoubt に赴く場面から、王の空想、トロンクとの会話、明け方に馬と分かる箇所まで。脇訳の表記には置き換えていない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "coe",
+      "title": "Ada Coe, The Tartar Steppe by Dino Buzzati",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://www.ebsco.com/research-starters/history/tartar-steppe-dino-buzzati/",
+      "type": "作品解説",
+      "evidenceClass": "二次資料",
+      "accessNote": "The Novel 節の四か月の猶予、帰省と転属、モーロとの出会い、部屋と宿の描写を参照。物語後半はこの解説を介した要約。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "reid",
+      "title": "Tera Reid-Olds, The Tartar Steppe / Il deserto dei Tartari",
+      "publisher": "Humanities Institute",
+      "url": "https://humanitiesinstitute.org/__static/f55e7bd0918769a602d8eae4efebaaf8/tartar-steppe.pdf?dl=1",
+      "type": "読解資料",
+      "evidenceClass": "二次資料",
+      "accessNote": "1頁の読者の視点に関する指摘と Story の帰郷・退去を参照。資料冒頭の刊年は他資料と異なるため採用しない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "castelli",
+      "title": "Alberto Castelli, The Tartar Steppe: A Journey through a Limbo",
+      "publisher": "Quaderni d’italianistica 43(2)／ResearchGate 掲載版",
+      "url": "https://www.researchgate.net/publication/371341644_The_Tartar_Steppe_A_Journey_through_a_Limbo",
+      "type": "研究論文",
+      "evidenceClass": "論文本文",
+      "accessNote": "201頁の要旨と204–205頁の議論。希望と死の二つの意味を負う砂漠、および宿の位置づけを参照。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "venuti",
+      "title": "Lawrence Venuti, Crossing “The Tartar Steppe”: A New Buzzati",
+      "publisher": "Public Books",
+      "url": "https://www.publicbooks.org/crossing-the-tartar-steppe-a-new-buzzati/",
+      "type": "新英訳者による旧英訳との比較",
+      "evidenceClass": "訳者の解説",
+      "accessNote": "fiducia の反復、Stuart Hood 訳と自身の訳語の差、歴史的含意を強めたという説明に限って参照。作者による解説とは区別。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mirror",
+      "heading": "制服は新品なのに、鏡の顔はもう疲れている",
+      "stance": "冒頭のスペイン語訳を読む",
+      "body": "九月、まだ暗いうちに初めて将校の制服を着たジョヴァンニ・ドローゴは、石油ランプの明かりで鏡を見る。隣室では見送りのために母が起きだした。本人が何年も待った朝だ。なのに鏡にあるのは、疲れた笑み。学校を出るまで一日ずつ数えて減らした日々が、今度は二度と取り戻せない青春に見える。砦にはまだ着いていない。人生が始まる日を待つうちに、その人生を過ごしてしまうという話は、ここですでに一度終わっている。",
+      "refs": [
+        "opening"
+      ]
+    },
+    {
+      "id": "credit",
+      "heading": "二年を四年に数えるのは誰か",
+      "stance": "赴任の道中・作中人物の説明",
+      "body": "山道で出会ったオルティス大尉は、新任のドローゴも二年で去るつもりだろうと思っている。若い下級将校には、ここでの二年を年功のうえで四年と数えてもらえる利点があるのだ。ところがドローゴは初耳で、そもそも自分で志願していない。『昇進のために辺境を選んだ』と説明すれば、この会話のおかしみが消える。軍では二年が四年になる。冒頭の鏡を見た読者は、彼の青春にそんな割増がつかないことをもう知っている。 砦の北の砂漠についても、大尉はタタール人がいたという話を半ば伝説として語る。",
+      "refs": [
+        "opening"
+      ]
+    },
+    {
+      "id": "snow",
+      "heading": "四か月後、なぜ帰らなかったのか",
+      "stance": "作品解説と英訳抜粋を重ねる",
+      "body": "最初のバスティアーニ砦は、できればすぐに去りたい場所だ。四か月だけ残ることになり、いよいよ転属のために医師を訪ねる。そこで目に入るのは、冬の光を受けた雪の砦。毎日同じように聞いた音や見慣れた動作が、離れがたい美しさを帯びている。後の場面では構図が逆になる。雪の山々がどれほど美しくても、誰もそちらを向かない。皆が見つめるのは、まだ何もない北の平原だ。砦に引き留めた美しささえ、いつしか視野の外に押し出される。",
+      "refs": [
+        "coe",
+        "excerpt"
+      ]
+    },
+    {
+      "id": "king",
+      "heading": "空想から王を消すと、何が残るか",
+      "stance": "英訳抜粋・夕暮れの空想",
+      "body": "夕方になるたび、ドローゴは英雄になった自分の物語を少しずつ作り込む。倒れた自分をのぞき込んで褒めるのは国王その人だ。だが、この空想には短い版もある。自分一人が英雄でなくても、負傷しなくても、王が来なくてもいい。たった一度、本当の危険に向かっていくときに笑えたなら。それだけで一生満足できるかもしれない。彼の望みを人から認められることだけだと決める前に、この引き算を覚えておきたい。",
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "id": "spot",
+      "heading": "見えた、と言わないでほしい",
+      "stance": "英訳抜粋・夜から明け方へ",
+      "body": "平原に小さな黒い点が動いた気がする。ドローゴは目を休ませ、手近なバケツや鉤や腰掛けを見てから、また遠くを見る。まだ動いている。近くにいたトロンクも何かが動くのを見たと言う。そこでドローゴは、さっきの返事を相手が取り消してくれないかと思いながら、もう一度聞く。こちらまで彼の気持ちに足をすくわれる。王の賞賛を思い描いていた男が、今はたった一人の目撃者を持て余している。",
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "id": "horse",
+      "heading": "岩なら残念で、馬なら怖い",
+      "stance": "英訳抜粋と論文を照らす",
+      "body": "夜が更け、あれは黒い岩の見間違いだと納得しかけた途端、今度は苦いものがこみ上げる。大事な機会が自分だけを通り過ぎた気がするのだ。夜明けにトロンクから馬だと告げられると、やはり石と灌木しか見えなければいいと思う。岩、馬と答えが変わるたび、安堵と落胆の順番も入れ替わる。研究者カステッリは砂漠に希望と死の両面を見る。その両方を、ドローゴは一晩のうちに何度も行き来する。",
+      "refs": [
+        "excerpt",
+        "castelli"
+      ]
+    },
+    {
+      "id": "leave",
+      "heading": "帰省すれば、以前の自分に戻れるか",
+      "stance": "中盤のあらすじ・解説資料による",
+      "body": "着任から四年。オルティスに転属を勧められ、休暇で町に帰っても、母やかつて親しかったマリーアとの間に距離を感じる。その間に砦では人員削減に伴う転属が進み、ドローゴとオルティスが知った頃にはもう行き先が決まっている。母が取り持った町での面談も、事前の書類がなくてうまくいかない。四か月目には、去れるのに残った。今度は、去りたくなった時に同じ出口が開いていない。しかもその先にあるはずの町の暮らしも変わっていた。残った年数をすべて、最初の決断の繰り返しとして数えるわけにはいかない。",
+      "refs": [
+        "coe",
+        "reid"
+      ]
+    },
+    {
+      "id": "moro",
+      "heading": "山道で、いつの間にか年長の男になっている",
+      "stance": "道の反復・後半は作品解説による",
+      "body": "シメオーニが気づいた異変は、砂漠の向こうから延びてくる道だった。砦では、いよいよその日が近いという期待が戻る。ところが長い年月を経て道は放置されたように見える。四十歳になったドローゴが休暇を終えて砦に戻る途中、今度は赴任したてのモーロと出会う。かつてこの山道で新任だったのは自分だ。警告したいのに言えない。読者は、青年がどれほど老けたかを顔の描写で確かめる必要がない。同じ道で、会話のどちら側にいるかが入れ替わっている。",
+      "refs": [
+        "opening",
+        "coe"
+      ]
+    },
+    {
+      "id": "room",
+      "heading": "一人の部屋に、今度は三人が入れる",
+      "stance": "終盤のあらすじ・解説資料による",
+      "body": "五十四歳になったドローゴは病床にいる。ついに北から人々が進んでくるとの報せが届き、砦にも増援が向かう。こんな時こそ自分の居場所が必要だと思うのに、上官となったシメオーニから去るよう命じられる。彼の部屋には新たな将校が三人入れるというのだ。赴任の時には二年を四年に数えて人を招く話だった。今は一人分の部屋を三人分に数えて人を出す。どちらの計算にも、ドローゴがここで何を待ったかを記す欄はない。",
+      "refs": [
+        "opening",
+        "coe",
+        "reid"
+      ]
+    },
+    {
+      "id": "inn",
+      "heading": "襟を直す。そこに王はいない",
+      "stance": "結末のあらすじと本ガイドの解釈",
+      "body": "読者は、砦で何が起こるかを見届けられない。物語は増援とすれ違って山を下りる一人の男についていく。宿の窓からは砦どころか山も見えない。ドローゴは椅子で姿勢を整え、襟を直し、暗がりで死を前に微笑む。思い出したいのは、王を空想から消したあと、それでも一度はできてほしいと彼が願ったことだ。危険を前に笑う。場所も相手も違うのに、それだけが合っている。この一瞬を勇気と読めても、そのために数十年を失ってよかったとまでは言えない。",
+      "refs": [
+        "excerpt",
+        "coe",
+        "reid",
+        "castelli"
+      ]
+    },
+    {
+      "id": "trust",
+      "heading": "薄れるのは希望か、確信か",
+      "stance": "訳者が示した読み分け",
+      "body": "終盤で二度現れるイタリア語の fiducia を、旧英訳のスチュアート・フッドは hope、新英訳のローレンス・ヴェヌーティは confidence とした。希望が薄れると取れば、待ったものが来そうにない悲しさが際立つ。確信が揺らぐと取れば、それが来さえすれば人生に意味が生まれる、という前提まで疑い始めたのかもしれない。後者は新訳者が開こうとした読みだ。彼は歴史的な含みを強めた箇所も自ら明かしている。どちらが脇訳に近いかは、手元の一冊で確かめたい。",
+      "refs": [
+        "venuti"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "before",
+      "title": "砦へ行く前から始まったこと",
+      "summary": "鏡の顔、任期の数え方、初めて帰れる日の雪を並べる。",
+      "sectionIds": [
+        "mirror",
+        "credit",
+        "snow"
+      ],
+      "refs": [
+        "opening",
+        "coe",
+        "excerpt"
+      ]
+    },
+    {
+      "id": "night",
+      "title": "一晩だけをゆっくり読む",
+      "summary": "王の前で褒められる夕方の夢から、何もいないでほしい夜明けへ。",
+      "sectionIds": [
+        "king",
+        "spot",
+        "horse"
+      ],
+      "refs": [
+        "excerpt",
+        "castelli"
+      ]
+    },
+    {
+      "id": "after",
+      "title": "帰り道がなくなるまで",
+      "summary": "帰省、若い将校との出会い、退去を告げられる部屋。",
+      "sectionIds": [
+        "leave",
+        "moro",
+        "room"
+      ],
+      "refs": [
+        "coe",
+        "reid",
+        "opening"
+      ]
+    },
+    {
+      "id": "last",
+      "title": "宿に残ったもの",
+      "summary": "笑みの意味と、訳語ひとつで変わる迷いの深さ。",
+      "sectionIds": [
+        "inn",
+        "trust"
+      ],
+      "refs": [
+        "excerpt",
+        "coe",
+        "reid",
+        "castelli",
+        "venuti"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "drogo",
+      "name": "ドローゴ",
+      "label": "誰かに見せたい勇気",
+      "explanation": "辺境の砦に配属された新任将校。いつか自分の真価が分かる一日を思い描く。",
+      "example": "国王が褒めてくれる空想と、独りで襟を直す夜。",
+      "sectionIds": [
+        "mirror",
+        "king",
+        "inn"
+      ],
+      "refs": [
+        "opening",
+        "excerpt",
+        "coe",
+        "reid",
+        "castelli"
+      ]
+    },
+    {
+      "id": "ortiz",
+      "name": "オルティス",
+      "label": "未来の自分に出会う",
+      "explanation": "赴任の道で出会う古参の大尉。若い将校が砦で得られる待遇を説明し、やがてドローゴに転属を勧める。",
+      "example": "二年で去るのが普通という口ぶりの本人が、すでに長くここにいる。",
+      "sectionIds": [
+        "credit",
+        "leave",
+        "moro"
+      ],
+      "refs": [
+        "opening",
+        "coe",
+        "reid"
+      ]
+    },
+    {
+      "id": "moro",
+      "name": "モーロ",
+      "label": "かつての自分がやって来る",
+      "explanation": "新しく砦へ向かう若い将校。今度はドローゴが山道で先輩の側に立つ。",
+      "example": "かつての自分に届いたかもしれない忠告を、青年に言えずにいる。",
+      "sectionIds": [
+        "moro"
+      ],
+      "refs": [
+        "opening",
+        "coe"
+      ]
+    },
+    {
+      "id": "tronk",
+      "name": "トロンク",
+      "label": "黒い点の目撃者",
+      "explanation": "同じ夜を過ごす軍人。見えたものについての、短く正直な返事がドローゴの迷いをあらわにする。",
+      "example": "もう一度同じ質問をされる。夜明けに馬だと告げるのも彼だ。",
+      "sectionIds": [
+        "spot",
+        "horse"
+      ],
+      "refs": [
+        "excerpt",
+        "castelli"
+      ]
+    },
+    {
+      "id": "plain",
+      "name": "北の平原",
+      "label": "何もないから目を離せない",
+      "explanation": "美しい山々にも目をくれず人々が見つめる場所。いつか自分を英雄にするものと、自分を脅かすものが同じ方角から来る。",
+      "example": "岩だと思えば惜しくなり、馬だと聞くと岩のままがよかったと思う。",
+      "sectionIds": [
+        "snow",
+        "horse"
+      ],
+      "refs": [
+        "coe",
+        "excerpt",
+        "castelli"
+      ]
+    },
+    {
+      "id": "simeoni",
+      "name": "シメオーニ",
+      "label": "報せと退去をつなぐ人",
+      "explanation": "砂漠での動きにいち早く気づく将校。後には砦を率い、待ち望んだ日を前にしたドローゴに退去を命じる。",
+      "example": "新たな将校のための部屋に、病床のドローゴの居場所はない。",
+      "sectionIds": [
+        "moro",
+        "room"
+      ],
+      "refs": [
+        "opening",
+        "coe",
+        "reid"
+      ]
+    },
+    {
+      "id": "inn",
+      "name": "宿の椅子",
+      "label": "観客のいない晴れ舞台",
+      "explanation": "砦から離れた宿で、同僚にも王にも見せない仕草が残る。",
+      "example": "初めて制服を着る朝と、椅子で襟を直す夜。",
+      "sectionIds": [
+        "mirror",
+        "inn"
+      ],
+      "refs": [
+        "opening",
+        "excerpt",
+        "coe",
+        "reid",
+        "castelli"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "ortiz",
+      "to": "drogo",
+      "label": "新任の彼に二年の任期を説明する",
+      "refs": [
+        "opening"
+      ]
+    },
+    {
+      "from": "drogo",
+      "to": "moro",
+      "label": "山道でかつての自分を見つける",
+      "refs": [
+        "coe"
+      ]
+    },
+    {
+      "from": "drogo",
+      "to": "plain",
+      "label": "生涯を変える一日を待つ",
+      "refs": [
+        "excerpt",
+        "coe"
+      ]
+    },
+    {
+      "from": "tronk",
+      "to": "plain",
+      "label": "夜明けに馬だと分かる",
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "from": "tronk",
+      "to": "drogo",
+      "label": "同じものが見えると答え、彼を戸惑わせる",
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "from": "simeoni",
+      "to": "plain",
+      "label": "道が造られている兆しに気づく",
+      "refs": [
+        "coe"
+      ]
+    },
+    {
+      "from": "simeoni",
+      "to": "drogo",
+      "label": "病気の彼を砦から送り出す",
+      "refs": [
+        "coe",
+        "reid"
+      ]
+    },
+    {
+      "from": "drogo",
+      "to": "inn",
+      "label": "砦の見えない部屋で襟を直す",
+      "refs": [
+        "coe"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "road",
+      "title": "行きと帰りで変わる立場",
+      "center": "drogo",
+      "members": [
+        "ortiz",
+        "moro",
+        "simeoni",
+        "inn"
+      ],
+      "note": "赴任した青年は後輩を迎える側になり、最後には道を逆にたどる。"
+    },
+    {
+      "id": "gaze",
+      "title": "同じ平原を見る三人",
+      "center": "plain",
+      "members": [
+        "drogo",
+        "tronk",
+        "simeoni"
+      ],
+      "note": "英雄を夢見る人、馬を見分ける人、道の変化に気づく人。"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "uniform",
+      "when": "九月の朝",
+      "event": "ドローゴは初めて制服を着て、母のいる家を発つ。",
+      "meaning": "人生がいよいよ始まるはずの朝、鏡の顔は喜んでいない。",
+      "refs": [
+        "opening"
+      ]
+    },
+    {
+      "id": "arrival",
+      "when": "赴任の道",
+      "event": "オルティスに会い、砦の勤務と北の砂漠の話を聞く。",
+      "meaning": "二年働けば四年分の年功。彼自身はその待遇を知らずに来た。",
+      "refs": [
+        "opening"
+      ]
+    },
+    {
+      "id": "first-choice",
+      "when": "四か月後",
+      "event": "医師のもとへ行ったが、雪の砦に心をひかれて残る。",
+      "meaning": "離れたい場所が、離れたくない場所になる。",
+      "refs": [
+        "coe",
+        "reid"
+      ]
+    },
+    {
+      "id": "animal",
+      "when": "着任から約二年",
+      "event": "夜通し気になった黒い点の正体が、明け方に馬だと分かる。その後、馬を連れ戻そうとした若い兵士が命を落とす。",
+      "meaning": "待っていた大事件でなくても、人はもう死んでいる。",
+      "refs": [
+        "excerpt",
+        "coe",
+        "reid"
+      ]
+    },
+    {
+      "id": "home",
+      "when": "四年後の帰省",
+      "event": "町の暮らしに馴染めず、転属の機会を逃す。",
+      "meaning": "砦を離れる自由と帰る場所が同時に狭まる。",
+      "refs": [
+        "coe",
+        "reid"
+      ]
+    },
+    {
+      "id": "road",
+      "when": "人員削減の後",
+      "event": "北から延びる道が長年の関心事になる。",
+      "meaning": "事態が動いたように見えたことが、次の長い待機の始まりになる。",
+      "refs": [
+        "coe",
+        "reid"
+      ]
+    },
+    {
+      "id": "newcomer",
+      "when": "四十歳",
+      "event": "山道で新任のモーロと出会う。",
+      "meaning": "読者はここで、かつて同行した大尉の側に彼を見いだす。",
+      "refs": [
+        "coe"
+      ]
+    },
+    {
+      "id": "room",
+      "when": "五十四歳",
+      "event": "北からの進軍が伝わり、病気のドローゴは砦を去るよう命じられる。",
+      "meaning": "待った人と、実際にその場に居合わせる人が別になる。",
+      "refs": [
+        "coe",
+        "reid"
+      ]
+    },
+    {
+      "id": "smile",
+      "when": "帰路の宿",
+      "event": "山を下りた彼は、宿の暗い部屋で姿勢を整え、微笑む。",
+      "meaning": "砦での出来事ではなく、一人の表情に物語が帰着する。",
+      "refs": [
+        "coe",
+        "castelli"
+      ]
+    }
+  ],
+  "timelineSummary": [
+    {
+      "part": "赴任から最初の帰省まで",
+      "text": "早く去りたかった砦が離れがたくなり、早く帰りたかった町がよそよそしくなる。",
+      "refs": [
+        "opening",
+        "coe"
+      ]
+    },
+    {
+      "part": "道の工事から宿の夜まで",
+      "text": "北から延びる道を気にかけて年を重ねたドローゴは、ついに人々がその道を進んでくると、自分だけが反対向きに山を下りる。",
+      "refs": [
+        "coe",
+        "reid"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "初めての制服と山道",
+      "question": "人生の始まりを待つ癖はいつからあったか。",
+      "state": "西訳の試し読みで確認",
+      "refs": [
+        "opening"
+      ]
+    },
+    {
+      "label": "平原の一夜",
+      "question": "危険が去ると、なぜほっとしたままではいられないのか。",
+      "state": "英訳の公開抜粋で確認",
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "label": "帰省、道、退去、宿",
+      "question": "誰が去ることを決め、最後に何が自分で選べたか。",
+      "state": "研究・解説による筋の確認",
+      "refs": [
+        "coe",
+        "reid",
+        "castelli"
+      ]
+    },
+    {
+      "label": "翻訳による読みの違い",
+      "question": "希望と確信では、揺らぐものがどう違うか。",
+      "state": "新英訳者の論考で確認",
+      "refs": [
+        "venuti"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1章",
+      "title": "出発の朝",
+      "sectionIds": [
+        "mirror"
+      ],
+      "note": "スペイン語版の第1章冒頭、印刷頁9–10。下の場面別区分は章題ではない。",
+      "state": "partial",
+      "refs": [
+        "opening"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "赴任途中の会話",
+      "sectionIds": [
+        "credit"
+      ],
+      "note": "同版20–21、23頁。全30章の目次は同版7–8頁で確認。",
+      "state": "partial",
+      "refs": [
+        "opening"
+      ]
+    },
+    {
+      "part": "場面別 1",
+      "title": "雪の砦と最初の選択",
+      "sectionIds": [
+        "snow"
+      ],
+      "note": "冬の診察は作品解説、後の山と平原は公開英訳に基づく。",
+      "state": "partial",
+      "refs": [
+        "coe",
+        "reid",
+        "excerpt"
+      ]
+    },
+    {
+      "part": "場面別 2",
+      "title": "夕暮れから明け方まで",
+      "sectionIds": [
+        "king",
+        "spot",
+        "horse"
+      ],
+      "note": "英訳抜粋を通して空想と視線の変化を追った。岩波文庫版での章番号は未照合。",
+      "state": "partial",
+      "refs": [
+        "excerpt",
+        "castelli"
+      ]
+    },
+    {
+      "part": "場面別 3",
+      "title": "帰省と代替わり",
+      "sectionIds": [
+        "leave",
+        "moro"
+      ],
+      "note": "町での面談と砦の転属手続きは別の出来事。道の工事とモーロの登場も解説資料から。",
+      "state": "partial",
+      "refs": [
+        "coe",
+        "reid"
+      ]
+    },
+    {
+      "part": "場面別 4",
+      "title": "退去から宿まで",
+      "sectionIds": [
+        "room",
+        "inn"
+      ],
+      "note": "作品解説および論文で終幕の筋を確認。日本語の最終文を再現するものではない。",
+      "state": "partial",
+      "refs": [
+        "coe",
+        "reid",
+        "castelli"
+      ]
+    },
+    {
+      "part": "訳語の比較",
+      "title": "終盤の fiducia",
+      "sectionIds": [
+        "trust"
+      ],
+      "note": "新旧英訳の対比は新訳者の論考による。章別の通読ではない。",
+      "state": "partial",
+      "refs": [
+        "venuti"
+      ]
+    }
+  ],
+  "gaps": [
+    "岩波文庫の脇功訳は書誌のみ照合。人名のカナ表記、本文の言い回し、頁番号の一致は未確認。",
+    "全30章を通読した案内ではない。後半の経過と結末は二次資料に基づき、人物の内心や微笑の意味は解釈として示した。"
+  ],
+  "arguments": [
+    {
+      "id": "smiles",
+      "title": "三度の笑みを、誰が見ているか",
+      "steps": [
+        {
+          "label": "鏡の自分",
+          "text": "待っていた出発の日に、笑みの疲れを知るのは本人だ。",
+          "refs": [
+            "opening"
+          ]
+        },
+        {
+          "label": "想像の他人",
+          "text": "王に認められる物語を削っても、危険に笑って向き合いたいという願いだけは残す。",
+          "refs": [
+            "excerpt"
+          ]
+        },
+        {
+          "label": "誰もいない宿",
+          "text": "最後に襟を正す彼の前に、もはや王も仲間もいない。想像に残した最小の願いに、意外な場所で手が届く。",
+          "refs": [
+            "coe",
+            "excerpt"
+          ]
+        }
+      ],
+      "limit": "最後の笑みが自由の獲得なのか、軍人の振る舞いを身につけきった結果なのかは決めきれない。",
+      "refs": [
+        "opening",
+        "excerpt",
+        "coe"
+      ]
+    },
+    {
+      "id": "two-clocks",
+      "title": "同じ二年を二通りに数える",
+      "steps": [
+        {
+          "label": "学校の暦",
+          "text": "早く減ってほしかった日数は、終わった途端に二度と戻らない年数になる。",
+          "refs": [
+            "opening"
+          ]
+        },
+        {
+          "label": "砦の年功",
+          "text": "下級将校の年功は二倍に換算できても、帰省した町での人間関係は巻き戻せない。",
+          "refs": [
+            "opening",
+            "coe"
+          ]
+        },
+        {
+          "label": "部屋の定員",
+          "text": "いよいよその日が来たとき、一人の長い在任歴より、新たに三人が泊まれるという計算が勝る。",
+          "refs": [
+            "coe",
+            "reid"
+          ]
+        }
+      ],
+      "limit": "二年と三人は異なる場面の数。二つを重ねるのは本ガイドの読みであり、作中の明示的な等式ではない。",
+      "refs": [
+        "opening",
+        "coe",
+        "reid"
+      ]
+    },
+    {
+      "id": "both",
+      "title": "なぜ不安が消えると寂しくなるか",
+      "steps": [
+        {
+          "label": "まだ起きていない",
+          "text": "空想の中なら自分がどんな顔をするかは自分で決められる。",
+          "refs": [
+            "excerpt"
+          ]
+        },
+        {
+          "label": "起きたかもしれない",
+          "text": "他人にも見えたと知ると、今晩がその日になりそうで怖い。",
+          "refs": [
+            "excerpt"
+          ]
+        },
+        {
+          "label": "起きなかったのかもしれない",
+          "text": "岩だと思うと、今度は自分の出番を失ったことが惜しい。",
+          "refs": [
+            "excerpt",
+            "castelli"
+          ]
+        }
+      ],
+      "limit": "馬の場面だけで、その後のすべての行動を本人の怖さに帰すことはできない。転属の手続きや病気は別の制約だ。",
+      "refs": [
+        "excerpt",
+        "castelli"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "choice",
+      "title": "砦に残ったのは自分のせいか",
+      "context": "最初に残る日と、帰省から戻る日を分ける。",
+      "sides": [
+        {
+          "label": "自分で選んだ",
+          "support": "四か月目には、医師を訪ねたあとも砦を去らない。",
+          "limit": "最初から砦を志願したわけではない。",
+          "refs": [
+            "opening",
+            "coe"
+          ]
+        },
+        {
+          "label": "選びにくくなった",
+          "support": "転属の情報と必要な書類が間に合わず、町にもかつての親しさがない。",
+          "limit": "砦の生活に覚えた愛着まで、手続きのせいにはできない。",
+          "refs": [
+            "coe",
+            "reid"
+          ]
+        }
+      ],
+      "synthesis": "本人の選択と制度の制約は、同じ強さで何十年も続くのではなく、時期によって重みが変わる。",
+      "refs": [
+        "opening",
+        "coe",
+        "excerpt",
+        "reid"
+      ],
+      "sectionIds": [
+        "credit",
+        "snow",
+        "leave"
+      ]
+    },
+    {
+      "id": "courage",
+      "title": "最後の笑みは勝利なのか",
+      "context": "英雄の物語から褒賞を取り去ったあとに残る願いを比べる。",
+      "sides": [
+        {
+          "label": "望みを果たした",
+          "support": "死を前にしても笑えることが、英雄の空想に残した一つの願いだったと読める。",
+          "limit": "砦で人々と経験したかった出来事には参加できなかった。",
+          "refs": [
+            "excerpt",
+            "coe"
+          ]
+        },
+        {
+          "label": "身についた役を降りられない",
+          "support": "独りになっても襟を直す。軍人の身のこなしは砦の外までついてくる。",
+          "limit": "人に見せる必要が消えた中で、怖さに向き合った勇気も無視できない。",
+          "refs": [
+            "coe",
+            "venuti"
+          ]
+        }
+      ],
+      "synthesis": "最後の振る舞いに価値があることと、そこへ至る生涯が報われたことは別の問いになる。",
+      "refs": [
+        "opening",
+        "excerpt",
+        "coe",
+        "reid",
+        "castelli",
+        "venuti"
+      ],
+      "sectionIds": [
+        "mirror",
+        "king",
+        "inn",
+        "trust"
+      ]
+    },
+    {
+      "id": "desert",
+      "title": "砂漠は希望をくれるのか、奪うのか",
+      "context": "遠景が動いた瞬間と、動かないように思えた瞬間。",
+      "sides": [
+        {
+          "label": "何かが来てほしい",
+          "support": "気になる影が岩に過ぎないと思うと、大切な機会が去った気がする。",
+          "limit": "何かが動くと自分の出番を素直には喜べない。",
+          "refs": [
+            "excerpt"
+          ]
+        },
+        {
+          "label": "今は何も来ないでほしい",
+          "support": "トロンクの証言を聞き直し、明け方には石と灌木だけであってほしいと願う。",
+          "limit": "身の安全さえあればよいなら、空の平原に失望する理由がない。",
+          "refs": [
+            "excerpt"
+          ]
+        }
+      ],
+      "synthesis": "平原は同じままでも、彼がそこに欲しがるものは一晩で何度も反転する。",
+      "refs": [
+        "excerpt",
+        "castelli"
+      ],
+      "sectionIds": [
+        "spot",
+        "horse"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "mirror",
+      "level": "foundation",
+      "q": "赴任の朝、鏡の顔を見てドローゴが思い出すのは、どんな日々か。",
+      "a": "終わりまで一日ずつ数えた学校の日々。終わってみると、もう戻らない青春でもあった。",
+      "sectionIds": [
+        "mirror"
+      ],
+      "refs": [
+        "opening"
+      ]
+    },
+    {
+      "id": "years",
+      "level": "foundation",
+      "q": "オルティスが説明する二年と四年は、二つの任期の選択肢か。",
+      "a": "違う。下級将校が砦で過ごす二年を、年功では四年として扱うという話。",
+      "sectionIds": [
+        "credit"
+      ],
+      "refs": [
+        "opening"
+      ]
+    },
+    {
+      "id": "animal",
+      "level": "foundation",
+      "q": "夜明け、トロンクが明かす正体は何か。",
+      "a": "一頭の馬。すぐに大事件が始まるわけではないのに、ドローゴは何も見えないほうがよいと感じる。",
+      "sectionIds": [
+        "horse"
+      ],
+      "refs": [
+        "excerpt",
+        "castelli"
+      ]
+    },
+    {
+      "id": "kings",
+      "level": "compare",
+      "q": "国王が登場しない短い空想にも残る願いは何か。",
+      "a": "本当の危険を前に、一度でいいから笑っていられること。褒められるだけが目的だと読めない理由になる。",
+      "sectionIds": [
+        "king",
+        "inn"
+      ],
+      "refs": [
+        "excerpt",
+        "coe",
+        "reid",
+        "castelli"
+      ]
+    },
+    {
+      "id": "new",
+      "level": "compare",
+      "q": "モーロに出会う場面は、赴任の道と何が同じで、何が違うか。",
+      "a": "新任の将校と年長の将校が出会う山道は同じ。新任だったドローゴが、今度は古参の側にいる。",
+      "sectionIds": [
+        "credit",
+        "moro"
+      ],
+      "refs": [
+        "opening",
+        "coe"
+      ]
+    },
+    {
+      "id": "exit",
+      "level": "compare",
+      "q": "四か月後と四年後の二度の転属は、なぜ同じ失敗ではないのか。",
+      "a": "初めは愛着から残った。後には面談の準備不足や人事の行き違いで、移りたい時に機会をつかめない。",
+      "sectionIds": [
+        "snow",
+        "leave"
+      ],
+      "refs": [
+        "coe",
+        "excerpt",
+        "reid"
+      ]
+    },
+    {
+      "id": "counts",
+      "level": "synthesis",
+      "q": "赴任時の年功と退去時の部屋を並べると、何が見落とされているか。",
+      "a": "年功は割増でき、部屋の定員も数えられるが、本人が取り戻せない時間も、待ち続けた意味も、その数字には表れない。",
+      "sectionIds": [
+        "credit",
+        "room"
+      ],
+      "refs": [
+        "opening",
+        "coe",
+        "reid"
+      ]
+    },
+    {
+      "id": "ending",
+      "level": "synthesis",
+      "q": "最後の笑みを勇気と認めても、長い待機が正しかったとまでは言えないのはなぜか。",
+      "a": "宿での一度の振る舞いは、失われた町での関係や年月を返さない。いま何ができるかと、これまでの選択の是非は別に評価できる。",
+      "sectionIds": [
+        "mirror",
+        "leave",
+        "inn"
+      ],
+      "refs": [
+        "opening",
+        "coe",
+        "reid",
+        "excerpt",
+        "castelli"
+      ]
+    },
+    {
+      "id": "reader",
+      "level": "synthesis",
+      "q": "砦でその後何が起きたかを、読者に見せない効果は何か。",
+      "a": "読者も待っていた決着を取り上げられる。関心は北から来た人々の行方から、宿で死を迎えようとする一人の表情へ移る。",
+      "sectionIds": [
+        "room",
+        "inn"
+      ],
+      "refs": [
+        "opening",
+        "coe",
+        "reid",
+        "excerpt",
+        "castelli"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "mirror",
+      "sectionId": "mirror",
+      "claim": "制服を初めて着る朝に、終わった学校の日々と疲れた笑みが結びつく。",
+      "locator": "Benítez 訳・第1章、印刷頁9–10。ランプと鏡の段落から学校の回想へ。",
+      "refs": [
+        "opening"
+      ]
+    },
+    {
+      "id": "credit",
+      "sectionId": "credit",
+      "claim": "下級将校の二年が年功では四年に数えられるとの説明を、本人は知らなかった。",
+      "locator": "同・第2章、印刷頁20–21。二年という問いの反復から、志願していないという返答まで。地名の説明は23頁。",
+      "refs": [
+        "opening"
+      ]
+    },
+    {
+      "id": "snow",
+      "sectionId": "snow",
+      "claim": "最初の四か月後に残る判断と、後の雪山に目を向けない場面は別の時点に属する。",
+      "locator": "Coe「The Novel」初めの診察の段落。Venuti 訳抜粋、平原の三角形と雪の峰を描く箇所。",
+      "refs": [
+        "coe",
+        "excerpt"
+      ]
+    },
+    {
+      "id": "king",
+      "sectionId": "king",
+      "claim": "王の賞賛を省いた版の空想に、危険を前にした笑みが残る。",
+      "locator": "Venuti 訳抜粋。十月の夕暮れ、王が現れる段落と直後の二段落。",
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "id": "spot",
+      "sectionId": "spot",
+      "claim": "ドローゴは、同じ動きを見たというトロンクに否定してもらいたがる。",
+      "locator": "同抜粋。バケツ、鉤、腰掛けに視線を移した直後の問答。",
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "id": "horse",
+      "sectionId": "horse",
+      "claim": "影を岩と思うと失望し、馬と聞くと何もいない平原を望む。",
+      "locator": "同抜粋。修道女に似た岩の説明から霧、夜明けのトロンクの呼びかけまで。対照は Castelli 204–205頁。",
+      "refs": [
+        "excerpt",
+        "castelli"
+      ]
+    },
+    {
+      "id": "leave",
+      "sectionId": "leave",
+      "claim": "転属時期を逃した事情と、面談の準備不足は別々に伝えられる。",
+      "locator": "Coe「The Novel」着任四年後の休暇と人員削減。Reid-Olds 2頁 A Trip to Town。",
+      "refs": [
+        "coe",
+        "reid"
+      ]
+    },
+    {
+      "id": "moro",
+      "sectionId": "moro",
+      "claim": "若いモーロとの出会いは、かつてのオルティスとの出会いを反復する。",
+      "locator": "Coe「The Novel」道の十五年後と四十歳の帰路。対照は Benítez 訳第2章。",
+      "refs": [
+        "coe",
+        "opening"
+      ]
+    },
+    {
+      "id": "room",
+      "sectionId": "room",
+      "claim": "病床にあるドローゴの部屋が、新たに来る将校三人に使えるとされる。",
+      "locator": "Coe「The Novel」五十四歳の病状に続くシメオーニの退去命令。年功との対比は本ガイドの解釈。",
+      "refs": [
+        "coe"
+      ]
+    },
+    {
+      "id": "inn",
+      "sectionId": "inn",
+      "claim": "物語の関心は砦を離れ、宿で襟を直し微笑むドローゴに移る。",
+      "locator": "Coe「The Novel」末尾の二段落。Reid-Olds 1頁 Literary/Historical Notes の読者に関する記述。",
+      "refs": [
+        "coe",
+        "reid"
+      ]
+    },
+    {
+      "id": "trust",
+      "sectionId": "trust",
+      "claim": "反復される fiducia を二人の英訳者が異なる語で処理したと新訳者が述べている。",
+      "locator": "Venuti 論考。Hood の訳語を扱う中段と、自身の confidence の選択を説明する後段。",
+      "refs": [
+        "venuti"
+      ]
+    }
+  ],
+  "seo": {
+    "title": "『タタール人の砂漠』のあらすじと結末｜ブッツァーティが描く三つの笑み",
+    "description": "ブッツァーティ『タタール人の砂漠』のあらすじを赴任から宿の夜までたどります。ドローゴはなぜ砦に残ったのか。鏡、夕暮れの空想、結末の三つの笑みを比べます。",
+    "primaryKeyword": "タタール人の砂漠 あらすじ",
+    "intro": "一度でいいから、その時が来てほしい。なのに、平原の黒い点が動いた途端、どうか見間違いであってくれと思う。若い将校ドローゴが砦で過ごす数十年を、まず一晩の心変わりから読みます。結末まで扱います。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads historical metrics（日本・日本語、2025年12月〜2026年11月の月間平均）",
+    "suggestSource": "Google 検索候補（日本・日本語、2026年12月16日、書名を使った2回）",
+    "competitionNote": "広告競合指数は自然検索の難易度ではない。0は需要がないことを意味しない。映画・名言目的の数値を小説解説の需要には加えていない。",
+    "keywords": [
+      {
+        "keyword": "タタール人の砂漠",
+        "normalized": "タタール 人 の 砂漠",
+        "monthlySearches": 6600,
+        "adsCompetitionIndex": 11,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "書名検索には購入や映画の意図も含み得る。"
+      },
+      {
+        "keyword": "タタール人の砂漠 あらすじ",
+        "normalized": "タタール 人 の 砂漠 あらすじ",
+        "monthlySearches": 320,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "原作の筋と転換点を一緒に追える。"
+      },
+      {
+        "keyword": "タタール人の砂漠 名言",
+        "normalized": "タタール 人 の 砂漠 名言",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "rejected",
+        "reason": "邦訳の名言収集や引用を目的としない。"
+      },
+      {
+        "keyword": "タタール人の砂漠 映画",
+        "normalized": "タタール 人 の 砂漠 映画",
+        "monthlySearches": 140,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "rejected",
+        "reason": "映画版の筋と混ぜない。"
+      },
+      {
+        "keyword": "タタール人の砂漠 考察",
+        "normalized": "タタール 人 の 砂漠 考察",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "三度の笑みを比較する。"
+      },
+      {
+        "keyword": "タタール人の砂漠 結末",
+        "normalized": "タタール 人 の 砂漠 結末",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "宿の読解に対応。"
+      },
+      {
+        "keyword": "タタール人の砂漠 解説",
+        "normalized": "タタール 人 の 砂漠 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "公開訳と研究資料を区別。"
+      },
+      {
+        "keyword": "タタール人の砂漠 登場人物",
+        "normalized": "タタール 人 の 砂漠 登場 人物",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "山道で交代する人物の配置。"
+      },
+      {
+        "keyword": "タタール人の砂漠 小説",
+        "normalized": "タタール 人 の 砂漠 小説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "映画と区別し小説に限定。"
+      },
+      {
+        "keyword": "ブッツァーティ タタール人の砂漠",
+        "normalized": "ブッツァーティ タタール 人 の 砂漠",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 9,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "作者名を含む検索。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "タタール人の砂漠 考察",
+        "intent": "待つことと、一度きりの行動の違い",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "タタール人の砂漠 登場人物",
+        "intent": "人物と場所の確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "タタール人の砂漠 相関図",
+        "intent": "山道と平原を中心に人物をつなぐ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "タタール人の砂漠 考察",
+        "intent": "二つの時計と三つの表情を比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "タタール人の砂漠 読書会",
+        "intent": "答えを隠して読み返す",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "タタール人の砂漠 解説",
+        "intent": "どの場面をどの資料で確認したか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "タタール人の砂漠 章立て",
+        "intent": "確認した章と場面別の要約を区別",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "ブッツァーティ タタール人の砂漠",
+        "intent": "対象版と公開試し読みを探す",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "タタール人の砂漠 あらすじ",
+        "intent": "出発から帰路までを追う",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "タタール人の砂漠 考察",
+        "intent": "異なる解釈のどちらに何が残るか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "タタール人の砂漠 解説",
+        "intent": "記述の根拠をたどる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-mirror",
+        "keyword": "タタール人の砂漠 冒頭",
+        "intent": "制服は新品なのに、鏡の顔はもう疲れている",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-credit",
+        "keyword": "タタール人の砂漠 二年",
+        "intent": "二年を四年に数えるのは誰か",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-snow",
+        "keyword": "タタール人の砂漠 砦",
+        "intent": "四か月後、なぜ帰らなかったのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-king",
+        "keyword": "タタール人の砂漠 英雄",
+        "intent": "空想から王を消すと、何が残るか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-spot",
+        "keyword": "タタール人の砂漠 黒い点",
+        "intent": "見えた、と言わないでほしい",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-horse",
+        "keyword": "タタール人の砂漠 馬",
+        "intent": "岩なら残念で、馬なら怖い",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-leave",
+        "keyword": "タタール人の砂漠 転属",
+        "intent": "帰省すれば、以前の自分に戻れるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-moro",
+        "keyword": "タタール人の砂漠 モーロ",
+        "intent": "山道で、いつの間にか年長の男になっている",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-room",
+        "keyword": "タタール人の砂漠 あらすじ",
+        "intent": "一人の部屋に、今度は三人が入れる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-inn",
+        "keyword": "タタール人の砂漠 結末",
+        "intent": "襟を直す。そこに王はいない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-trust",
+        "keyword": "タタール人の砂漠 英訳",
+        "intent": "薄れるのは希望か、確信か",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-drogo",
+        "keyword": "タタール人の砂漠 ドローゴ",
+        "intent": "誰かに見せたい勇気",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-ortiz",
+        "keyword": "タタール人の砂漠 オルティス",
+        "intent": "未来の自分に出会う",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-moro",
+        "keyword": "タタール人の砂漠 モーロ",
+        "intent": "かつての自分がやって来る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-tronk",
+        "keyword": "タタール人の砂漠 トロンク",
+        "intent": "黒い点の目撃者",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-plain",
+        "keyword": "タタール人の砂漠 砂漠の意味",
+        "intent": "何もないから目を離せない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-simeoni",
+        "keyword": "タタール人の砂漠 シメオーニ",
+        "intent": "報せと退去をつなぐ人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-inn",
+        "keyword": "タタール人の砂漠 結末",
+        "intent": "観客のいない晴れ舞台",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-before",
+        "keyword": "タタール人の砂漠 あらすじ",
+        "intent": "鏡の顔、任期の数え方、初めて帰れる日の雪を並べる。",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-night",
+        "keyword": "タタール人の砂漠 考察",
+        "intent": "王の前で褒められる夕方の夢から、何もいないでほしい夜明けへ。",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-after",
+        "keyword": "タタール人の砂漠 あらすじ",
+        "intent": "帰省、若い将校との出会い、退去を告げられる部屋。",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-last",
+        "keyword": "タタール人の砂漠 結末",
+        "intent": "笑みの意味と、訳語ひとつで変わる迷いの深さ。",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.hanmoto.com/bd/isbn/9784003271919",
+        "note": "岩波文庫の書誌確認。購入意図と小説の解釈を区別。"
+      },
+      {
+        "url": "https://blog7.hazakishiori.com/archives/51567",
+        "note": "検索結果の要旨では最後の戦いを論じる。本稿は冒頭と空想の二つの笑みも対照する。"
+      }
+    ],
+    "angle": "砦の年功と病室の人数、鏡と英雄の空想と宿の笑み。あらすじに埋もれがちな繰り返しを読む。"
+  }
+}

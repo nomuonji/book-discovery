@@ -93,6 +93,39 @@ function enforceChapterReading(b,regression=true){
  console.log("Full-text chapter review:",b.slug,review.records.length+"/"+b.chapterCoverage.length);
 }
 
+// Paratexts are not counted as chapters; their evidence must remain traceable.
+const quixoteFrontMatterTitles=["前篇・価格規定","前篇・正誤証明","前篇・王の出版許可","前篇・ベハル公爵への献辞","前篇・ウルガンダ","前篇・アマディス","前篇・ベリアニス","前篇・オリアナ","前篇・ガンダリン","前篇・ドノソのサンチョ詩","前篇・ドノソのロシナンテ詩","前篇・オルランド","前篇・太陽の騎士","前篇・ソリスダン","前篇・バビエカとロシナンテの対話","後篇・価格規定","後篇・正誤証明","後篇・セティナの承認","後篇・バルディビエルソの承認","後篇・マルケス・トーレスの承認","後篇・出版特権","後篇・レモス伯爵への献辞"];
+function enforceFrontMatter(b,regression=true){
+ if(b.slug!=="cervantes-don-quixote"&&!b.frontMatterReading)return;
+ const f=b.frontMatterReading;
+ assert(f?.method&&Array.isArray(f.records),"Front matter ledger missing");
+ const titles=unique(f.records,"title");
+ if(b.slug==="cervantes-don-quixote")assert.deepEqual([...titles].sort(),[...quixoteFrontMatterTitles].sort(),"Front matter coverage changed");
+ const bySource=new Map();
+ for(const r of f.records){
+   const source=b.sources.find(s=>s.id===r.source),audit=b.claimAudit?.records.find(a=>a.claimId===r.claimId);
+   assert(source&&source.url===r.sourceUrl,"Front matter source changed");
+   assert(Number.isInteger(r.first)&&Number.isInteger(r.last)&&r.first>0&&r.last>=r.first,"Front matter range invalid");
+   assert(/^\d{4}-\d{2}-\d{2}$/.test(r.reviewedAt)&&r.finding,"Front matter review incomplete");
+   assert(audit&&audit.refs.includes(r.source),"Front matter linked audit missing");
+   assert.deepEqual(r.claimSnapshot,audit.snapshot,"Front matter audit changed");
+   assert.deepEqual(audit.snapshot,claimSnapshot(b,r.claimId),"Front matter claim stale");
+   const ranges=bySource.get(r.source)??[];
+   assert(!ranges.some(x=>r.first<=x.last&&r.last>=x.first),"Front matter ranges overlap");
+   ranges.push(r);bySource.set(r.source,ranges);
+   assert(!b.chapterReading?.records.some(c=>c.sourceUrl===r.sourceUrl&&r.first<=c.last&&r.last>=c.first),"Front matter overlaps chapter ledger");
+ }
+ if(regression&&f.records.length){
+   const test=(mutate,pattern)=>{const copy=structuredClone(b);mutate(copy);assert.throws(()=>enforceFrontMatter(copy,false),pattern);};
+   test(x=>x.frontMatterReading.records.pop(),/Front matter coverage changed/);
+   test(x=>x.frontMatterReading.records.push(x.frontMatterReading.records[0]),/Duplicate title/);
+   test(x=>{x.frontMatterReading.records[0].sourceUrl="https://example.invalid/";},/Front matter source changed/);
+   test(x=>{x.frontMatterReading.records[0].last=0;},/Front matter range invalid/);
+   test(x=>{x.frontMatterReading.records[0].claimSnapshot.claim+=" changed";},/Front matter audit changed/);
+ }
+ console.log("Front matter review:",b.slug,f.records.length);
+}
+
 function validate(b){
  assert.match(b.slug,/^[a-z0-9-]+$/);assert.notEqual(b.slug,"unpublished-library","Reserved slug"); assert(!seen.has(b.slug));seen.add(b.slug);
  assert.match(b.isbn,/^\d{13}$/);assert(!isbns.has(b.isbn));isbns.add(b.isbn);
@@ -158,6 +191,7 @@ function validate(b){
  if(b.claimEvidence)unique(b.claimEvidence,"id");
  if(b.claimAudit||b.slug==="cervantes-don-quixote"){const audit=claimAuditReport(b);enforceClaimAudit(b,audit);if(b.claimAudit){checkAuditRegression(b);console.log("Claim audit:",b.slug,JSON.stringify(Object.fromEntries(Object.entries(audit).map(([k,v])=>[k,v.length]))));if(process.argv.includes("--audit-report"))console.log(JSON.stringify(audit,null,2));}}
  enforceChapterReading(b);
+ enforceFrontMatter(b);
  if(b.comparisons)unique(b.comparisons,"id");
  for(const comp of b.comparisons??[]){assert(comp.sides.length>=2&&comp.synthesis);for(const side of comp.sides)assert(side.label&&side.support&&side.limit);}
  if(b.relationGroups)unique(b.relationGroups,"id");

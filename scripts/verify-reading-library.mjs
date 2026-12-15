@@ -10,6 +10,36 @@ function validate(b){
  assert(["draft","accepted"].includes(b.status));assert(b.scope&&b.question&&b.thesis);
  const sources=unique(b.sources,"id"),nodes=unique(b.concepts,"id"),sections=unique(b.sections,"id");
  unique(b.chapterCoverage,"part");unique(b.arguments,"id");
+ // A registered work is one unit even when its edition has multiple volumes.
+ // Fixed chapter identities prevent partial volumes from accidentally passing.
+ const wholeWorkContracts={"cervantes-don-quixote":{parts:[{part:1,chapters:52},{part:2,chapters:74}],volumes:6}};
+ if(wholeWorkContracts[b.slug])assert(b.workScope,"Whole-work contract missing");
+ if(b.workScope){
+   const w=b.workScope;assert.equal(w.id,b.slug);
+   const contract=wholeWorkContracts[b.slug];
+   if(contract){assert.deepEqual(w.parts,contract.parts,"Whole-work part counts changed");assert.equal(w.volumes.length,contract.volumes,"Whole-work volume count changed");}
+   const chapterKeys=new Set(b.chapterCoverage.map(c=>c.part)), expectedKeys=new Set();
+   const volumeNames=unique(w.volumes,"name");assert.equal(volumeNames.size,w.volumes.length);
+   const aliases=unique(w.volumes,"isbn");assert(aliases.has(b.isbn),"Representative ISBN not in volume registry");
+   const covered=new Set();
+   for(const p of w.parts){
+     assert([1,2].includes(p.part)&&Number.isInteger(p.chapters)&&p.chapters>0);
+     const name=p.part===1?"前篇":"後篇";
+     expectedKeys.add(name+" 序文");
+     for(let n=1;n<=p.chapters;n++)expectedKeys.add(name+" 第"+n+"章");
+   }
+   for(const v of w.volumes){
+     const p=w.parts.find(x=>x.part===v.part);assert(p&&Number.isInteger(v.first)&&Number.isInteger(v.last)&&v.first>=1&&v.last>=v.first&&v.last<=p.chapters);
+     assert.match(v.isbn,/^\d{13}$/);assert.equal([...v.isbn].reduce((sum,d,i)=>sum+Number(d)*(i%2?3:1),0)%10,0);
+     if(v.isbn!==b.isbn){assert(!isbns.has(v.isbn),"Volume ISBN already belongs to another dossier");isbns.add(v.isbn);}
+     assert(v.refs.length&&v.refs.every(ref=>sources.has(ref)));
+     for(let n=v.first;n<=v.last;n++){const key=(v.part===1?"前篇":"後篇")+" 第"+n+"章";assert(!covered.has(key),"Overlapping volume coverage");covered.add(key);}
+   }
+   assert.equal(covered.size,[...expectedKeys].filter(k=>!k.endsWith("序文")).length,"Volume coverage incomplete");
+   assert.deepEqual([...chapterKeys].sort(),[...expectedKeys].sort(),"Missing or unexpected whole-work chapter");
+   assert(b.coverage.length===w.volumes.length,"Volume overview incomplete");
+ }
+
  const seo=b.seo;assert(seo&&seo.title&&seo.description&&seo.primaryKeyword&&seo.intro&&seo.checkedAt&&seo.angle,"Missing SEO plan");
  assert(seo.title.includes(b.author.split("・").at(-1))||seo.title.includes(b.author),"SEO title must identify the author");
  const descLength=[...seo.description].length;assert(descLength>=60&&descLength<=135,"Description length must follow site-wide standard");

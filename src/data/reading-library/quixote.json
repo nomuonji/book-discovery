@@ -945,6 +945,13 @@
         "p2-book",
         "p2-fake",
         "p2-end"
+      ],
+      "sectionIds": [
+        "self-making",
+        "windmill",
+        "book",
+        "defeat-cure",
+        "ending"
       ]
     },
     {
@@ -958,6 +965,13 @@
         "p2-final-government",
         "p2-defeat",
         "p2-end"
+      ],
+      "sectionIds": [
+        "sancho-entry",
+        "wages",
+        "government",
+        "squire-affection",
+        "penance-pay"
       ]
     },
     {
@@ -969,6 +983,9 @@
       "refs": [
         "p1-early",
         "p1-audience"
+      ],
+      "sectionIds": [
+        "andres"
       ]
     },
     {
@@ -979,6 +996,11 @@
       "example": "後篇10章で農婦と高貴な女性像が食い違う。",
       "refs": [
         "p2-dulcinea"
+      ],
+      "sectionIds": [
+        "unseen",
+        "dulcinea",
+        "coerced-consent"
       ]
     },
     {
@@ -991,6 +1013,10 @@
         "p2-book",
         "p2-mirrors",
         "p2-defeat"
+      ],
+      "sectionIds": [
+        "carrasco-reversal",
+        "defeat-cure"
       ]
     },
     {
@@ -1001,6 +1027,9 @@
       "example": "後篇72章。",
       "refs": [
         "p2-end"
+      ],
+      "sectionIds": [
+        "fake"
       ]
     },
     {
@@ -1012,6 +1041,12 @@
       "refs": [
         "p2-book",
         "p2-fake"
+      ],
+      "sectionIds": [
+        "manuscript",
+        "book",
+        "narrative-economy",
+        "ducal-judgment"
       ]
     },
     {
@@ -1022,6 +1057,11 @@
       "example": "前篇第14章の自らの反論。",
       "refs": [
         "p1-marcela"
+      ],
+      "sectionIds": [
+        "rumor",
+        "marcela",
+        "pastoral-context"
       ]
     },
     {
@@ -1033,6 +1073,11 @@
       "refs": [
         "p1-prisoners",
         "p2-puppet"
+      ],
+      "sectionIds": [
+        "galley",
+        "monkey-knowledge",
+        "puppet-liability"
       ]
     },
     {
@@ -1043,6 +1088,10 @@
       "example": "前篇第9章。",
       "refs": [
         "p1-narrator"
+      ],
+      "sectionIds": [
+        "manuscript",
+        "prologue"
       ]
     },
     {
@@ -1053,6 +1102,10 @@
       "example": "前篇28〜30章。",
       "refs": [
         "p1-dorotea"
+      ],
+      "sectionIds": [
+        "dorotea",
+        "dorotea-claim"
       ]
     },
     {
@@ -1064,6 +1117,10 @@
       "refs": [
         "p1-canon",
         "p1-prison"
+      ],
+      "sectionIds": [
+        "canon",
+        "fiction-pleasure"
       ]
     },
     {
@@ -1075,6 +1132,9 @@
       "refs": [
         "p1-inn-body",
         "p1-audience"
+      ],
+      "sectionIds": [
+        "hospitality"
       ]
     },
     {
@@ -1085,6 +1145,10 @@
       "example": "前篇40章の手紙、41章の父との対話。",
       "refs": [
         "p1-captive"
+      ],
+      "sectionIds": [
+        "zoraida-freedom",
+        "captive-family"
       ]
     },
     {
@@ -1095,6 +1159,10 @@
       "example": "前篇39〜42章。",
       "refs": [
         "p1-captive"
+      ],
+      "sectionIds": [
+        "captive-family",
+        "zoraida-freedom"
       ]
     },
     {
@@ -1106,6 +1174,11 @@
       "refs": [
         "p1-reunion",
         "p1-vote"
+      ],
+      "sectionIds": [
+        "dorotea",
+        "dorotea-claim",
+        "manufactured-consensus"
       ]
     },
     {
@@ -1118,6 +1191,11 @@
         "p2-revision",
         "p2-teresa-letter",
         "p2-final-government"
+      ],
+      "sectionIds": [
+        "household",
+        "teresa-status",
+        "government"
       ]
     },
     {
@@ -1129,6 +1207,11 @@
       "refs": [
         "p2-ducal-entry",
         "p2-return-critique"
+      ],
+      "sectionIds": [
+        "ducal-stage",
+        "coerced-consent",
+        "ducal-judgment"
       ]
     },
     {
@@ -1140,6 +1223,11 @@
       "refs": [
         "p2-duchess",
         "p2-return-critique"
+      ],
+      "sectionIds": [
+        "duchess-feedback",
+        "coerced-consent",
+        "ducal-judgment"
       ]
     },
     {
@@ -1150,6 +1238,10 @@
       "example": "後篇70章。",
       "refs": [
         "p2-return-critique"
+      ],
+      "sectionIds": [
+        "fidelity-performance",
+        "ducal-judgment"
       ]
     },
     {
@@ -1161,6 +1253,10 @@
       "refs": [
         "p2-actual-power",
         "p2-final-government"
+      ],
+      "sectionIds": [
+        "governor-hunger",
+        "resign-freedom"
       ]
     },
     {
@@ -1171,6 +1267,10 @@
       "example": "後篇48章。",
       "refs": [
         "p2-actual-power"
+      ],
+      "sectionIds": [
+        "rodriguez-patronage",
+        "petition-public"
       ]
     },
     {
@@ -1182,6 +1282,10 @@
       "refs": [
         "p2-ricote-return",
         "p2-barcelona"
+      ],
+      "sectionIds": [
+        "ricote-conflict",
+        "ana-agency"
       ]
     },
     {
@@ -1192,6 +1296,10 @@
       "example": "後篇63章。",
       "refs": [
         "p2-barcelona"
+      ],
+      "sectionIds": [
+        "ana-agency",
+        "morisco-history"
       ]
     },
     {
@@ -1203,6 +1311,10 @@
       "refs": [
         "p2-barcelona",
         "p2-defeat"
+      ],
+      "sectionIds": [
+        "ana-agency",
+        "defeat-cure"
       ]
     },
     {
@@ -1213,6 +1325,10 @@
       "example": "後篇65章。",
       "refs": [
         "p2-defeat"
+      ],
+      "sectionIds": [
+        "city-recognition",
+        "defeat-cure"
       ]
     },
     {
@@ -1224,6 +1340,10 @@
       "refs": [
         "p1-dorotea",
         "p1-reunion"
+      ],
+      "sectionIds": [
+        "dorotea",
+        "dorotea-claim"
       ]
     },
     {
@@ -1235,6 +1355,10 @@
       "refs": [
         "p1-dorotea",
         "p1-reunion"
+      ],
+      "sectionIds": [
+        "dorotea",
+        "dorotea-claim"
       ]
     },
     {
@@ -1248,6 +1372,12 @@
         "p1-dorotea",
         "p1-captive",
         "p1-prison"
+      ],
+      "sectionIds": [
+        "book-burning",
+        "rescue-performance",
+        "captive-family",
+        "cage"
       ]
     },
     {
@@ -1261,6 +1391,11 @@
         "p1-hearing",
         "p1-dorotea",
         "p1-canon"
+      ],
+      "sectionIds": [
+        "book-burning",
+        "rescue-performance",
+        "cage"
       ]
     }
   ],

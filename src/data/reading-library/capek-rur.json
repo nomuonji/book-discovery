@@ -6,10 +6,12 @@
   "edition": "岩波文庫（千野栄一訳・1989年）",
   "kind": "fiction",
   "status": "draft",
-  "scope": "作品単位の読解案内。青空文庫の大久保ゆう訳（英語版からの重訳、CC BY 2.1 JP）と1923年英語上演版の主要場面を照合。岩波文庫の書誌は確認したが、その訳文・チェコ語原文全体の比較は未実施。以下は独自の分析であり本文の転載は行わない。",
+  "scope": "岩波文庫・千野栄一訳の書誌を確認。読解はプラハ市立図書館版のチェコ語原文（Wikizdroje）と、1923年英語上演版に基づく青空文庫・大久保ゆう訳の主要場面の照合に基づく。原文の序幕＋三幕と英語版の三幕＋終幕は区分が異なり、台詞・人物にも異同がある。岩波文庫訳の表現そのものは未確認。",
   "question": "人間が労働から解放されれば、自由になったといえるのか。",
   "thesis": "人工労働者を製造する企業を舞台に、誰かを道具にすることで得られる自由の矛盾を問う戯曲。人物たちの善意や合理性が衝突するところに、単純な技術批判に還元できない面白さがある。",
   "thesisRefs": [
+    "cz-pre",
+    "cz-two",
     "act1",
     "act3"
   ],
@@ -73,6 +75,66 @@
       "checked": "2026-12-15",
       "evidenceClass": "本文（別訳）",
       "accessNote": "登場人物表、第一・第二幕の対応箇所、終幕の構成。青空文庫訳は英語版由来で独立した本文証拠ではない。"
+    },
+    {
+      "id": "cz-pre",
+      "title": "R.U.R. — Předehra",
+      "publisher": "Wikizdroje / プラハ市立図書館版",
+      "url": "https://cs.wikisource.org/wiki/R.U.R./P%C5%99edehra",
+      "type": "チェコ語原文（公開版）",
+      "checked": "2026-12-15",
+      "evidenceClass": "対象著作の原語本文",
+      "accessNote": "序幕：ロッサム父世代と甥の目的の差、労働者の設計。"
+    },
+    {
+      "id": "cz-one",
+      "title": "R.U.R. — Dějství první",
+      "publisher": "Wikizdroje / プラハ市立図書館版",
+      "url": "https://cs.wikisource.org/wiki/R.U.R./D%C4%9Bjstv%C3%AD_prvn%C3%AD",
+      "type": "チェコ語原文（公開版）",
+      "checked": "2026-12-15",
+      "evidenceClass": "対象著作の原語本文",
+      "accessNote": "第一幕：出生停止への懸念、ヘレナの決断。"
+    },
+    {
+      "id": "cz-two",
+      "title": "R.U.R. — Dějství druhé",
+      "publisher": "Wikizdroje / プラハ市立図書館版",
+      "url": "https://cs.wikisource.org/wiki/R.U.R./D%C4%9Bjstv%C3%AD_druh%C3%A9",
+      "type": "チェコ語原文（公開版）",
+      "checked": "2026-12-15",
+      "evidenceClass": "対象著作の原語本文",
+      "accessNote": "第二幕：経営陣の責任論、製法の喪失、アルクイストが残される理由。"
+    },
+    {
+      "id": "cz-three",
+      "title": "R.U.R. — Dějství třetí",
+      "publisher": "Wikizdroje / プラハ市立図書館版",
+      "url": "https://cs.wikisource.org/wiki/R.U.R./D%C4%9Bjstv%C3%AD_t%C5%99et%C3%AD",
+      "type": "チェコ語原文（公開版）",
+      "checked": "2026-12-15",
+      "evidenceClass": "対象著作の原語本文",
+      "accessNote": "第三幕：ロボットの存続危機、ダモン、プリムスとヘレナの対話。"
+    },
+    {
+      "id": "ellrod",
+      "title": "The soul of soulless conditions: utopian aspirations and the dangers of messianism in Rossum's Universal Robots",
+      "publisher": "Bryan M. Ellrod / Literature and Theology (2026)",
+      "url": "https://academic.oup.com/litthe/advance-article-abstract/doi/10.1093/litthe/frag006/8663070",
+      "type": "学術論文の公開冒頭",
+      "checked": "2026-12-15",
+      "evidenceClass": "第三者批評",
+      "accessNote": "2026年4月27日刊行。冒頭の先行研究整理を確認。論文本体の結論・全論証は未確認。"
+    },
+    {
+      "id": "tdr",
+      "title": "Performing the Post-Anthropocene: AI: When a Robot Writes a Play",
+      "publisher": "Imke van Heerden et al. / TDR (2023)",
+      "url": "https://www.cambridge.org/core/journals/the-drama-review/article/performing-the-postanthropocene/B9DE2559209DA4FFED282EED03E73620",
+      "type": "学術論文",
+      "checked": "2026-12-15",
+      "evidenceClass": "第三者批評",
+      "accessNote": "AI and Čapekの節。R.U.R.と2021年のAI戯曲を比較する論考。"
     }
   ],
   "concepts": [
@@ -84,7 +146,9 @@
       "example": "第三幕のアルクイストとの対話では理想と手段の矛盾が現れる。",
       "refs": [
         "act1",
-        "act3"
+        "act3",
+        "cz-pre",
+        "cz-two"
       ]
     },
     {
@@ -95,7 +159,9 @@
       "example": "第二幕のラディウスとの対話。",
       "refs": [
         "act1",
-        "act2"
+        "act2",
+        "cz-one",
+        "cz-two"
       ]
     },
     {
@@ -106,7 +172,9 @@
       "example": "第一幕では痛覚の機能が論じられる。",
       "refs": [
         "act1",
-        "act2"
+        "act2",
+        "cz-pre",
+        "cz-one"
       ]
     },
     {
@@ -117,7 +185,9 @@
       "example": "第二幕の祈りと第三幕のドミンへの批判。",
       "refs": [
         "act2",
-        "act3"
+        "act3",
+        "cz-two",
+        "cz-three"
       ]
     },
     {
@@ -127,7 +197,10 @@
       "explanation": "人間より能力が高いことを根拠に、服従を拒むだけでなく支配する側に回ろうとする。解放と支配の交代の違いを示す。",
       "example": "第二幕のヘレナとの対話。",
       "refs": [
-        "act2"
+        "act2",
+        "cz-one",
+        "cz-two",
+        "cz-three"
       ]
     },
     {
@@ -137,7 +210,40 @@
       "explanation": "相手をかけがえのない個体として扱う二人。人間の価値を生産性だけで測る発想への対照となる。",
       "example": "終幕のアルクイストとの対話。",
       "refs": [
-        "finale"
+        "finale",
+        "cz-three"
+      ]
+    },
+    {
+      "id": "rossums",
+      "name": "老ロッサムと若ロッサム",
+      "label": "発見と生産を異なる目的に使う",
+      "explanation": "老科学者の関心は自然や神の位置を問い直すこと、若い技術者の関心は労働用の製品を効率的に製造すること。二人の目的を分けると、人工生命の発明とその商品化を同じ行為とみなせなくなる。",
+      "example": "原文の序幕でドミンが教科書的な成功談とは異なる開発の経緯を語る。",
+      "refs": [
+        "cz-pre"
+      ]
+    },
+    {
+      "id": "busman",
+      "name": "ブスマン",
+      "label": "会計と取引の論理",
+      "explanation": "社会の危機を前にしても経済的な取引を解決手段と考える人物。ドミンの理想主義とは別の企業の合理性を体現する。",
+      "example": "第三幕の危機下でも取引の可能性を探る。",
+      "refs": [
+        "act3",
+        "cz-two"
+      ]
+    },
+    {
+      "id": "nana",
+      "name": "ナナ",
+      "label": "進歩への信仰と対立する信仰",
+      "explanation": "新技術を人間が自然の秩序へ介入するものと考えて警戒する。ヘレナの決断を助けるが、宗教的な確信が具体的な結果まで見通しているわけではない。",
+      "example": "ヘレナが書類の処分を決める場面。",
+      "refs": [
+        "act2",
+        "cz-one"
       ]
     }
   ],
@@ -182,6 +288,41 @@
       "refs": [
         "finale"
       ]
+    },
+    {
+      "from": "rossums",
+      "to": "domin",
+      "label": "効率を重視する製造事業の継承",
+      "refs": [
+        "cz-pre"
+      ]
+    },
+    {
+      "from": "nana",
+      "to": "helena",
+      "label": "技術への懸念と決断の補助",
+      "refs": [
+        "act2",
+        "cz-one"
+      ]
+    },
+    {
+      "from": "busman",
+      "to": "domin",
+      "label": "取引の合理性と社会改革の理想",
+      "refs": [
+        "cz-two",
+        "act3"
+      ]
+    },
+    {
+      "from": "radius",
+      "to": "alquist",
+      "label": "支配の逆転と製法への依存",
+      "refs": [
+        "cz-two",
+        "cz-three"
+      ]
     }
   ],
   "sections": [
@@ -208,9 +349,10 @@
       "id": "pain",
       "heading": "苦痛は欠陥なのか、主体性の条件なのか",
       "stance": "第一幕の討論に基づく読解",
-      "body": "企業側から見れば、仕事を妨げる感覚は除去すべき不具合になりうる。一方、ヘレナは反応の中に生命の意味を見ようとする。痛みをどの程度与えるべきかという技術問題の背後には、何を主体と認めるかという倫理的な判断が隠れている。",
+      "body": "第一幕でガルは痛覚を機能的な信号として説明する。ヘレナは人工存在を単なる製品として扱うことに異議を唱える。痛覚を工学上の機能として説明できても、それだけで相手をどう扱うべきかという倫理的問題に答えたことにはならない。",
       "refs": [
-        "act1"
+        "act1",
+        "cz-pre"
       ]
     },
     {
@@ -262,6 +404,83 @@
         "act1",
         "act3"
       ]
+    },
+    {
+      "id": "invention",
+      "heading": "発見した者と、工場にした者",
+      "stance": "原文序幕のドミンの説明に基づく読解",
+      "body": "自然に対する科学的な好奇心と、工場での生産効率を高める欲望を作品は区別する。若ロッサムの設計は、仕事に必要ない能力や欲求を取り除く方向へ進む。ここで問題になるのは発見それ自体より、何を不要と判断する社会なのかである。これは現実の科学者一般についての断定ではない。",
+      "refs": [
+        "cz-pre"
+      ]
+    },
+    {
+      "id": "decision",
+      "heading": "善意が悲劇の条件になるとき",
+      "stance": "青空文庫第二・第三幕と原文第一・第二幕の照合",
+      "body": "ヘレナは人工労働者の待遇を改善しようとし、のちに人間の出生停止を恐れる。生産を止めるために製法を失わせるという判断は、直後に起きる危機では交渉の可能性を奪う。善意が悪意へ変わったのではない。異なる時間軸で行動の意味が変わるという悲劇である。反乱の原因を彼女一人に帰する読み方は、経営側の判断や社会の需要を見落とす。",
+      "refs": [
+        "act2",
+        "act3",
+        "cz-one",
+        "cz-two"
+      ]
+    },
+    {
+      "id": "responsibility",
+      "heading": "誰の責任なのかという論争",
+      "stance": "原文第二幕の経営陣の討論",
+      "body": "ドミンの貧困克服の願い、株主の利益、技術者の介入、政府による労働者の軍事利用は別々の動機から生じる。ガルとアルクイストも責任の所在について一致しない。単一の悪人に帰せないことが、この戯曲の政治的な厚みになっている。",
+      "refs": [
+        "cz-two",
+        "act3"
+      ]
+    },
+    {
+      "id": "reversal",
+      "heading": "勝利した側が、同じ生産の論理に捕らわれる",
+      "stance": "原文第二・第三幕の読解",
+      "body": "人間の支配が終わっても、人工労働者の社会は製造と存続の問題から自由にならない。人間を利用する側に立ったラディウスらは、製造能力を回復できずアルクイストを頼る。支配者の交代と、社会の基本原理の変化が別だという読み方が可能になる。",
+      "refs": [
+        "cz-two",
+        "cz-three",
+        "finale"
+      ]
+    },
+    {
+      "id": "alquist-change",
+      "heading": "アルクイストは最後に何を認め直すのか",
+      "stance": "原文第三幕と青空文庫終幕の比較",
+      "body": "手仕事を尊重するアルクイストは、人工存在の社会では製法の回復を期待される。生命を実験の対象として扱う局面と、プリムスとヘレナの互いへの配慮を認める局面が対照をなす。後者では二人の能力の高さより、互いを代替可能な材料としない態度が重要になる。",
+      "refs": [
+        "cz-three",
+        "finale"
+      ]
+    },
+    {
+      "id": "versions",
+      "heading": "読む版によって何が違うか",
+      "stance": "原文と1923年英語上演版・訳者あとがきの比較",
+      "body": "原文の序幕と三幕は、英語上演版では三幕と終幕として区分される。原文の終盤で実験に臨むダモンの役割は英語上演版系統で異なる。したがって個別の人物の行動を説明するときは版を特定する必要がある。このガイドの幕表記は青空文庫版を基準とし、原文の相当箇所を出典で示す。",
+      "refs": [
+        "cz-pre",
+        "cz-one",
+        "cz-two",
+        "cz-three",
+        "english",
+        "finale"
+      ]
+    },
+    {
+      "id": "critical",
+      "heading": "階級闘争の物語だけでは説明しきれない",
+      "stance": "Ellrod（2026）の公開冒頭とTDR論文（2023）の読解を比較",
+      "body": "Ellrodは労働や階級の対立を重視する従来の研究を整理し、終幕の扱いが解釈上の課題になると指摘する。TDRの論考は、人間を中心とする価値の枠組みを越える可能性から本作と現代の演劇を考える。前半の支配関係を読むだけでは見えない、終幕の生の価値への問いを別の軸として扱える。Ellrodの論文全文の結論は未確認である。",
+      "refs": [
+        "ellrod",
+        "tdr",
+        "cz-three"
+      ]
     }
   ],
   "arguments": [
@@ -304,6 +523,48 @@
       "refs": [
         "act3"
       ]
+    },
+    {
+      "id": "tragedy",
+      "title": "異なる目的が一つの悲劇に合流する",
+      "steps": [
+        {
+          "label": "技術",
+          "text": "製品の効率を高めるという目的で人工労働者の設計が進む。",
+          "refs": [
+            "cz-pre"
+          ]
+        },
+        {
+          "label": "制度",
+          "text": "企業・国家・消費者の需要が生産を拡大させる。",
+          "refs": [
+            "act2",
+            "cz-two"
+          ]
+        },
+        {
+          "label": "介入",
+          "text": "待遇や人類の存続への危惧からヘレナが独自の判断をする。",
+          "refs": [
+            "cz-one",
+            "cz-two"
+          ]
+        },
+        {
+          "label": "逆説",
+          "text": "どの人物の単独の意図でもない帰結が、存続に必要な条件を失わせる。",
+          "refs": [
+            "cz-two",
+            "cz-three"
+          ]
+        }
+      ],
+      "limit": "因果を整理した編集上の解釈。ヘレナだけを元凶としない。",
+      "refs": [
+        "cz-two",
+        "cz-three"
+      ]
     }
   ],
   "quiz": [
@@ -335,19 +596,40 @@
       "refs": [
         "finale"
       ]
+    },
+    {
+      "q": "老ロッサムと若ロッサムの違いを説明すると、技術批判の読み方はどう変わるか。",
+      "a": "発見の目的と商品化の目的を分けられる。人工生命を発見することから、効率のために相手を扱う制度が必然的に生まれるわけではない。",
+      "refs": [
+        "cz-pre"
+      ]
+    },
+    {
+      "q": "ヘレナの善意がなぜ悲劇に関与するのか。彼女だけを責められるか。",
+      "a": "危機を止めるための決断が後には交渉手段を失わせる。一方、企業の設計、需要、政治的利用など複数の原因がある。",
+      "refs": [
+        "act2",
+        "act3",
+        "cz-one",
+        "cz-two"
+      ]
     }
   ],
   "coverage": [
     {
       "label": "戯曲の構造",
       "question": "企業の合理性と人間的価値はどこで衝突するか",
-      "state": "三幕と終幕の主要場面を本文で確認",
+      "state": "英語上演版系統の全幕とチェコ語原文の主要場面を照合",
       "refs": [
         "english",
         "act1",
         "act2",
         "act3",
-        "finale"
+        "finale",
+        "cz-pre",
+        "cz-one",
+        "cz-two",
+        "cz-three"
       ]
     }
   ],
@@ -357,12 +639,15 @@
       "title": "工場への訪問",
       "sectionIds": [
         "setup",
-        "pain"
+        "pain",
+        "invention",
+        "versions"
       ],
-      "note": "製造と人道主義の衝突",
+      "note": "製造と人道主義の衝突。原文の相当区分を主要場面で照合。",
       "state": "partial",
       "refs": [
-        "act1"
+        "act1",
+        "cz-pre"
       ]
     },
     {
@@ -370,12 +655,14 @@
       "title": "十年後の朝",
       "sectionIds": [
         "radius",
-        "work"
+        "work",
+        "decision"
       ],
-      "note": "能力・平等・服従の問題",
+      "note": "能力・平等・服従の問題。原文の相当区分を主要場面で照合。",
       "state": "partial",
       "refs": [
-        "act2"
+        "act2",
+        "cz-one"
       ]
     },
     {
@@ -383,29 +670,35 @@
       "title": "同日の午後",
       "sectionIds": [
         "freedom",
-        "work"
+        "work",
+        "responsibility",
+        "reversal"
       ],
-      "note": "理想と支配の矛盾",
+      "note": "理想と支配の矛盾。原文の相当区分を主要場面で照合。",
       "state": "partial",
       "refs": [
-        "act3"
+        "act3",
+        "cz-two"
       ]
     },
     {
       "part": "終幕",
       "title": "一年後",
       "sectionIds": [
-        "ending"
+        "ending",
+        "alquist-change",
+        "critical"
       ],
-      "note": "生命の価値と結末の解釈",
+      "note": "生命の価値と結末の解釈。原文の相当区分を主要場面で照合。",
       "state": "partial",
       "refs": [
-        "finale"
+        "finale",
+        "cz-three"
       ]
     }
   ],
   "gaps": [
-    "チェコ語原文と岩波文庫訳の版固有の表現は未確認。",
-    "全幕の主要場面は照合したが、全行を精読したわけではない。独立した学術批評の追加・全幕の精読・査読・実画面検査が必要。"
+    "岩波文庫訳の固有表現は未確認。原文と上演版の異同を主要場面で確認したが全台詞の校合ではない。",
+    "独立した批評2件を追加。Ellrod論文は公開冒頭のみ。独立した制作レビューと最新版のブラウザ検査は未完了。"
   ]
 }

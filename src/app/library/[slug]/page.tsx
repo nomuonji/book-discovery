@@ -18,10 +18,10 @@ function Sources({book,refs}:{book:ReadingDossier;refs:string[]}) {
 export default async function ReadingPage({params}:Props) {
   const book=findReadingDossier((await params).slug);
   if(!book) notFound();
-  const timeline: {id:string;when:string;event:string;meaning:string;refs:string[]}[] = "timeline" in book ? book.timeline ?? [] : [];
-  const comparisons: {id:string;title:string;context:string;sides:{label:string;support:string;limit:string;refs:string[]}[];synthesis:string;refs:string[]}[] = "comparisons" in book ? book.comparisons ?? [] : [];
-  const claims: {id:string;claim:string;sectionId:string;locator:string;refs:string[]}[] = "claimEvidence" in book ? book.claimEvidence ?? [] : [];
-  const groups: {id:string;title:string;center:string;members:string[];note:string}[] = "relationGroups" in book ? book.relationGroups ?? [] : [];
+  const timeline = book.timeline ?? [];
+  const comparisons = book.comparisons ?? [];
+  const claims = book.claimEvidence ?? [];
+  const groups = book.relationGroups ?? [];
   const nameOf = (id:string) => book.concepts.find(c=>c.id===id)?.name ?? id;
   const readingContent = <>
     <nav aria-label="ページ内目次" className="library-toc">{[["reasoning","論証の流れ"],["concepts","概念・人物辞典"],...(timeline.length ? [["timeline","物語の時系列"]] : []),["map","関係図"],["arguments","論点解説"],...(comparisons.length ? [["comparisons","対立する読解"]] : []),["quiz","理解確認"],...(claims.length ? [["claim-evidence","主張と根拠"]] : []),["coverage","本全体の構成"],["chapters","章別確認範囲"],["sources","出典・未確認範囲"]].map(([id,label])=><a key={id} href={"#"+id}>{label}</a>)}</nav>

@@ -1872,8 +1872,8 @@
         "哲学",
         "歴史"
       ],
-      "descriptionJa": "近代医学は「まなざし」を獲得した。病院という空間と医学の言語が、人間の身体をどう構成してきたかを歴史的に分析する。フーコーの初期三部作をなす、権力と知の考古学。",
-      "whyReadJa": "「医療は科学以前に権力構造である」という視点。身体と制度をめぐるフーコー思想の出発点。",
+      "descriptionJa": "1963年刊の歴史的・哲学的研究。フランス革命前後の臨床医学の成立を、病気の観察、医学の言葉、医療制度の変化を通じて分析する。病気をどのような対象として見ることが可能になったかが中心的な問いである。",
+      "whyReadJa": "医学の知識が成立する条件を問う本として読む。医療を科学ではなく権力だと断定する本として扱わず、歴史上の知識の変化と制度的条件の関係を考える。",
       "tags": [
         "フランス現代思想",
         "医学",
@@ -1881,11 +1881,39 @@
         "歴史"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/4622256-L.jpg",
-      "selectionReasonJa": "医療と権力の関係を問う、フーコー初期の考古学。",
+      "selectionReasonJa": "臨床医学が成立した時代の観察・言語・制度の変化を読む、フーコーの初期研究。",
       "titleEn": "The Birth of the Clinic",
-      "descriptionEn": "Modern medicine acquired the gaze. Foucault historically analyzes how the space of the hospital and the language of clinical medicine constituted the human body as an object of knowledge, and how the clinic organized a new way of seeing illness and death. An archaeology of power and knowledge that forms the early trilogy of Foucault's work together with Madness and Civilization and The Order of Things.",
-      "whyReadEn": "The view that medicine is a structure of power before it is a science. It is the starting point of Foucault's thought on the body and institutions, and the clearest early example of his method. Read it with Discipline and Punish.",
-      "asin": "B0FHJPJWCD"
+      "descriptionEn": "Foucault's 1963 historical study examines the emergence of clinical medicine around the French Revolution, considering changes in observation, medical discourse and institutions. Its central question concerns the conditions under which illness becomes an object of medical knowledge.",
+      "whyReadEn": "For readers interested in how medical knowledge becomes possible historically. Distinguish an analysis of knowledge and institutions from a blanket rejection of medicine as science.",
+      "asin": "B0FHJPJWCD",
+      "sources": [
+        {
+          "label": "Stanford Encyclopedia of Philosophy：フーコーの初期歴史研究と考古学",
+          "url": "https://plato.stanford.edu/entries/foucault/"
+        },
+        {
+          "label": "Internet Encyclopedia of Philosophy：臨床医学の誕生",
+          "url": "https://iep.utm.edu/foucault/"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "医学の知識が成立する条件を問う。何が観察され、どう記述され、それを可能にする制度は何かを分けて読む。",
+        "spoilerScope": "歴史的な問題設定と研究方法。",
+        "sections": [
+          {
+            "heading": "何が医学的に見えるようになったのか",
+            "body": "医学的なまなざしという概念を、単なる医師の視線や患者への態度に還元しない。観察したことがどのような医学的記述になるのか、病気の捉え方がどう変わるのかを追う。"
+          },
+          {
+            "heading": "知識と制度を別々に検討する",
+            "body": "フランス革命前後の制度変化と医学の観察・言語の変化を区別する。ある制度が存在したことと、その制度がすべての医学的知識を決めたという主張は同じではない。歴史的な記述と著者の批判を分けて読む。"
+          },
+          {
+            "heading": "後年の著作を先回りさせない",
+            "body": "『知の考古学』は1969年、『監獄の誕生』は1975年。初期の本を読むときは後年の方法や権力論をそのまま当てはめず、1963年の著作が実際に扱う問いを確認する。現在の診療の妥当性をこの本だけで判断しない。"
+          }
+        ]
+      }
     },
     {
       "slug": "the-madness-and-civilization",

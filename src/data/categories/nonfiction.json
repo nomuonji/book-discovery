@@ -1655,8 +1655,8 @@
         "ノンフィクション",
         "哲学"
       ],
-      "descriptionJa": "壊れないだけでなく、混乱やストレスによって「より強くなる」もの——タレブはそれを「アンチフラジャイル」と名付け、世界の不確実性をどう生きるかを論じる。",
-      "whyReadJa": "「不確実性を味方にする」思想。黒い白鳥の続編として、人生設計に効く。",
+      "descriptionJa": "2012年刊のIncertoシリーズの一冊。タレブは、変動によって損なわれるもの、変動に耐えるもの、変動から利益を得るものを区別し、不確実性のもとでの意思決定を論じる。変動を無条件に歓迎するという主張ではなく、対象とその反応の関係を考えるための概念として読む。",
+      "whyReadJa": "『ブラック・スワン』で扱われた予測の限界に関心がある人へ。何に対して、どの範囲で反脆弱なのかを具体的に考える。単独でも読めるが、実践上の安全性や収益を保証する本ではない。",
       "tags": [
         "哲学",
         "不確実性",
@@ -1664,10 +1664,42 @@
         "思考法"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/9180157-L.jpg",
-      "selectionReasonJa": "混乱でより強くなる「アンチフラジャイル」の思想。",
+      "selectionReasonJa": "脆弱・頑健・反脆弱の区別から、不確実性への反応を考える一冊。",
       "titleEn": "Antifragile",
-      "descriptionEn": "Some things don't just resist harm — they grow stronger under chaos and stress. Taleb calls this 'antifragility' and argues for how to live in a world of uncertainty.",
-      "whyReadEn": "A philosophy of making uncertainty your ally. As a sequel to The Black Swan, it works on life planning."
+      "descriptionEn": "Taleb's 2012 book in the Incerto series distinguishes things harmed by variability, things that withstand it, and things that benefit from it. It explores decision-making under uncertainty rather than providing a guarantee that every kind of stress improves every system.",
+      "whyReadEn": "For readers interested in the limits of prediction and in responses to uncertainty. Ask what is antifragile to which disturbance and within what bounds; the book is not a guarantee of safe or profitable decisions.",
+      "sources": [
+        {
+          "label": "Penguin Random House：書籍紹介・刊行情報",
+          "url": "https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/"
+        },
+        {
+          "label": "Penguin Random House Retail：冒頭の公式抜粋",
+          "url": "https://www.penguinrandomhouseretail.com/book/?isbn=9781400067824"
+        },
+        {
+          "label": "Terje Aven：リスク分析における反脆弱性（論文要旨）",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25263809/"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "何に対して、どの範囲で反脆弱なのか。変動そのものではなく、変動を受ける対象の反応に注目する。",
+        "spoilerScope": "概念の区別と読書用の架空例。",
+        "sections": [
+          {
+            "heading": "三つの反応を同じ条件で比べる",
+            "body": "公式抜粋では荷物の扱いを例に、壊れることと壊れずに保たれること、変動で改善することを区別する。架空例として、試験用プログラムに同じ軽微な入力ミスを与えるとき、停止する、元の動作を保つ、検査規則が改善される、という三つの反応を考える。単に復旧しただけなら改善とは別である。"
+          },
+          {
+            "heading": "損失の範囲を先に問う",
+            "body": "上の例で本番データが消えるような失敗まで許す必要はない。どの対象が改善するのか、失敗から学ぶ仕組みがあるのか、回復できない損失がないかを区別する。これは概念を考えるための編集部の例であり、著者の事例や実証結果ではない。"
+          },
+          {
+            "heading": "リスク分析への応用と限界",
+            "body": "Avenの論文要旨はリスク分析との関係を検討し、時間を通じた改善と変動の役割を論じる。著者の概念、別の研究者の評価、個別の実証を混同しない。健康や資産などの具体的な判断に、抽象的な概念だけを適用しない。"
+          }
+        ]
+      }
     },
     {
       "slug": "the-skin-in-the-game",

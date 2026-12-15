@@ -13,7 +13,7 @@ export function LibraryBookCard({book}:{book:ReadingDossier}) {
       <h3><Link href={href}>{book.title}</Link></h3>
       <p className="library-card-author">{book.author}{catalog&&" / "+catalog.year+"年"}</p>
       <p className="library-card-description">{(book.kind!=="fiction"&&quickOverviews[book.slug]?.[0])||book.seo.description}</p>
-      <div className="library-card-actions"><Link className="library-primary-link" href={href}>解説を読む <span aria-hidden="true">→</span></Link>{catalog&&<Link href={"/books/"+catalog.slug+"/"} data-catalog-link>作品案内 ↗</Link>}</div>
+      <div className="library-card-actions"><Link className="library-primary-link" href={href}>あらすじ・解説を読む <span aria-hidden="true">→</span></Link>{catalog&&<Link href={"/books/"+catalog.slug+"/"} data-catalog-link>作品情報</Link>}</div>
     </div>
   </article>;
 }

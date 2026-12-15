@@ -11,11 +11,12 @@ function validate(b){
  const sources=unique(b.sources,"id"),nodes=unique(b.concepts,"id"),sections=unique(b.sections,"id");
  unique(b.chapterCoverage,"part");unique(b.arguments,"id");
  for(const s of b.sources){assert.equal(new URL(s.url).protocol,"https:");assert(s.publisher&&s.type&&s.checked&&s.evidenceClass&&s.accessNote);}
- const refs=[{refs:b.thesisRefs},...b.concepts,...b.sections,...b.relations,...b.quiz,...b.coverage,...b.chapterCoverage,...b.arguments,...b.arguments.flatMap(a=>a.steps)];
+ const refs=[{refs:b.thesisRefs},...b.concepts,...b.sections,...b.relations,...b.quiz,...b.coverage,...b.chapterCoverage,...b.arguments,...b.arguments.flatMap(a=>a.steps),...(b.timeline??[])];
  for(const item of refs){assert(Array.isArray(item.refs)&&item.refs.length>0,"Missing source reference");assert.equal(new Set(item.refs).size,item.refs.length,"Duplicate source reference");for(const ref of item.refs)assert(sources.has(ref),"Unknown source "+ref);}
  for(const edge of b.relations){assert(nodes.has(edge.from)&&nodes.has(edge.to));assert(edge.label);}
  assert(b.coverage.length>0&&b.chapterCoverage.length>0,"Coverage must be declared");
  for(const ch of b.chapterCoverage){assert(["partial","verified","missing"].includes(ch.state));assert(ch.note&&ch.title);for(const id of ch.sectionIds)assert(sections.has(id),"Unknown chapter explanation "+id);if(ch.state!=="missing")assert(ch.sectionIds.length>0);}
+ if(b.kind==="fiction"){assert(Array.isArray(b.timeline)&&b.timeline.length>=3,"Fiction requires a narrative timeline");unique(b.timeline,"id");for(const event of b.timeline)assert(event.when&&event.event&&event.meaning);}
  for(const arg of b.arguments){assert(arg.steps.length>=3&&arg.limit);assert(arg.steps.every(s=>s.label&&s.text));}
  if(b.status==="accepted"){
    assert(b.chapterCoverage.every(ch=>ch.state==="verified"),"Core coverage remains incomplete");

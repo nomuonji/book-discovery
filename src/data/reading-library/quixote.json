@@ -87,7 +87,7 @@
       }
     ]
   },
-  "scope": "全作品（前篇52章、後篇74章、各序文）を完成対象とする。原語公開版の目次と48章・前篇序文の重点箇所を部分確認した記録。全巻本文の精読・牛島訳固有の表現・独立視点による全重要主張の査読は未完。ISBNは第1巻を代表値として登録、全6巻の対応は巻別構成に記載。",
+  "scope": "全作品（前篇52章、後篇74章、各序文）を完成対象とする。前篇全52章と後篇7章、前篇序文の重点箇所の部分確認記録を保持。今回の取得箇所と以前の記録を区別し、過去の根拠の全件再照合は未完。全巻本文の精読・牛島訳固有の表現・独立視点による全重要主張の査読は未完。ISBNは第1巻を代表値として登録、全6巻の対応は巻別構成に記載。",
   "question": "人は物語によって生き方を作るとき、他者の現実や自分の名声とどう向き合うのか。",
   "thesis": "騎士道物語を現実へ持ち込む読者の冒険は、後篇で自分自身が読まれる物語の主人公の冒険へ変わる。善意と結果、認識と他者の判断、名声と自己像の緊張が全作品を理解する入口になる。現時点の編集上の仮説であり、全章の検収を経て確定する。",
   "thesisRefs": [
@@ -457,6 +457,56 @@
       "checked": "2026-12-15",
       "evidenceClass": "同一原典の章別参照",
       "accessNote": "今回直接取得した抽出本文：30章311–317、31章326–347・382–409、32章425–456行。"
+    },
+    {
+      "id": "p1-reunion",
+      "title": "前篇36・37章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/html/05f86699-4b53-4d9b-8ab8-b40ab63fb0b3_7.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "2026-12-15に取得し閲覧した該当箇所：36章480–487行、37章516–517・528–538行。 抽出行番号は取得時点のもの。章全体の精読を意味しない。"
+    },
+    {
+      "id": "p1-captive",
+      "title": "前篇39〜42章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/html/05f86699-4b53-4d9b-8ab8-b40ab63fb0b3_8.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "2026-12-15に取得し閲覧した該当箇所：39章54–58行、40章178–198行、41章308–331行、42章404–416・420–430行。 抽出行番号は取得時点のもの。章全体の精読を意味しない。"
+    },
+    {
+      "id": "p1-clara",
+      "title": "前篇43・44章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/html/05f86699-4b53-4d9b-8ab8-b40ab63fb0b3_9.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "2026-12-15に取得し閲覧した該当箇所：43章112–125行、44章202–219行。 抽出行番号は取得時点のもの。章全体の精読を意味しない。"
+    },
+    {
+      "id": "p1-vote",
+      "title": "前篇45・46章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/html/05f86699-4b53-4d9b-8ab8-b40ab63fb0b3_9.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "2026-12-15に取得し閲覧した該当箇所：45章280–285行、46章334–341行。 抽出行番号は取得時点のもの。章全体の精読を意味しない。"
+    },
+    {
+      "id": "p1-defense",
+      "title": "前篇50章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/html/05f86699-4b53-4d9b-8ab8-b40ab63fb0b3_10.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "2026-12-15に取得し閲覧した該当箇所：50章117–122行。 抽出行番号は取得時点のもの。章全体の精読を意味しない。"
     }
   ],
   "concepts": [
@@ -598,6 +648,37 @@
         "p1-inn-body",
         "p1-audience"
       ]
+    },
+    {
+      "id": "zoraida",
+      "name": "ゾライダ",
+      "label": "自ら選ぶ自由と父との関係",
+      "explanation": "捕虜の脱出に協力し、自身の移動を求めるが、父の拘束と苦痛にも直面する。",
+      "example": "前篇40章の手紙、41章の父との対話。",
+      "refs": [
+        "p1-captive"
+      ]
+    },
+    {
+      "id": "captive",
+      "name": "捕虜の隊長",
+      "label": "自由を取り戻し家族と再会する人物",
+      "explanation": "過去の経験を宿で語り、弟と再会する。ゾライダとの関係はその回想の中心にある。",
+      "example": "前篇39〜42章。",
+      "refs": [
+        "p1-captive"
+      ]
+    },
+    {
+      "id": "fernando",
+      "name": "ドン・フェルナンド",
+      "label": "約束・仲裁・社会的関係",
+      "explanation": "ドロテーアの訴えを受け、後に主人公を帰郷させる演出を支持する。宿では冗談の投票を行い、代金の支払いにも応じる。",
+      "example": "前篇36・37・45・46章。",
+      "refs": [
+        "p1-reunion",
+        "p1-vote"
+      ]
     }
   ],
   "relations": [
@@ -708,6 +789,31 @@
       "label": "負傷時の手当てと自費の援助",
       "refs": [
         "p1-inn-body"
+      ]
+    },
+    {
+      "from": "zoraida",
+      "to": "captive",
+      "label": "脱出の協力と自由の回復",
+      "refs": [
+        "p1-captive"
+      ]
+    },
+    {
+      "from": "fernando",
+      "to": "dorotea",
+      "label": "過去の約束を問い直される",
+      "refs": [
+        "p1-reunion"
+      ]
+    },
+    {
+      "from": "fernando",
+      "to": "quixote",
+      "label": "帰郷の演出を支持し、投票と補償に関わる",
+      "refs": [
+        "p1-reunion",
+        "p1-vote"
       ]
     }
   ],
@@ -1080,6 +1186,76 @@
         "p1-audience",
         "p1-marcela"
       ]
+    },
+    {
+      "id": "dorotea-claim",
+      "heading": "ドロテーアが問う身分と約束の矛盾",
+      "stance": "前篇36・37章の発言と演出の継続",
+      "body": "ドロテーアはドン・フェルナンドに、以前の約束と現在の振る舞いを照合するよう求める。血統の優位を理由に自分を退けるなら、約束を守らない者のほうが徳の点で劣ると論じる。彼女の問題が解決へ向かうと、架空の姫を演じる当初の目的にも変化が起きる。しかし周囲は主人公を故郷へ連れ帰るため、その演技を続けると決める。現実の人間関係の解決と騎士道の筋書きは、同じ宿の中で異なる時間を進んでいる。",
+      "refs": [
+        "p1-reunion",
+        "p1-dorotea"
+      ]
+    },
+    {
+      "id": "captive-family",
+      "heading": "捕虜の物語はなぜ家族と財産の話から始まるのか",
+      "stance": "前篇39章の回想と42章の再会",
+      "body": "捕虜となった人物は、父が財産を分けて三人の息子を送り出したことを語る。彼は自分の取り分の一部を父に返し、弟たちもそれに倣う。家族との消息が長い間途絶えたと説明するため、後の弟との再会は単なる偶然の驚き以上の意味を持つ。自由を失った人物が再び社会的な関係を結び直す過程として読める。",
+      "refs": [
+        "p1-captive"
+      ]
+    },
+    {
+      "id": "zoraida-freedom",
+      "heading": "一人の自由の実現が他者の自由を脅かすとき",
+      "stance": "前篇40・41章のゾライダと父の対話",
+      "body": "ゾライダの手紙は、キリスト教徒の土地に行きたいという彼女自身の目的を伝える。捕虜たちは翻訳者を介して協力する。一方、父は自分が拘束されたことを知り、娘の行動を苦痛として受け取る。ゾライダは自分の幸福を求めたのであり父を害することを望んだのではないと答え、父たちの解放を求める。ここには自己決定と他者への影響の緊張がある。宗教的な価値判断は登場人物の語りの枠組みとして区別し、特定の宗教・民族についての一般的事実にしない。",
+      "refs": [
+        "p1-captive"
+      ]
+    },
+    {
+      "id": "clara-luis",
+      "heading": "愛情と自由意志は家族の期待とどう衝突するのか",
+      "stance": "前篇43・44章のクララとルイス",
+      "body": "クララは変装した恋人を見抜いているが、親に隠れて結婚することを拒み、身分差や親の意向を恐れる。ルイスの側は、連れ戻そうとする使者に対して自分の意思を主張する。使者は父の事情と自分たちの義務を理由にする。恋愛への希望が双方にあっても、家族との関係や社会的責任の捉え方は一致しない。ドロテーアが相談を受ける立場へ変わったことも、宿に集まった人物が互いの物語へ介入する構造を示す。",
+      "refs": [
+        "p1-clara",
+        "p1-reunion"
+      ]
+    },
+    {
+      "id": "manufactured-consensus",
+      "heading": "洗面器をめぐる冗談は、なぜ多数決の問題になるのか",
+      "stance": "前篇45・46章の集団的な判断",
+      "body": "主人公は荷具について自分では決められないと言い、魔法の影響を受けていないと思う人々に判断を委ねる。フェルナンドは事情を知る仲間の意見を集め、持ち主の説明に反する結論を告げる。多数の同意は真実の証明になるとは限らず、共通の冗談や利害のために作られることもある。翌章では司祭が洗面器の代金を主人公に知られないよう支払う。事実の確認、集団の合意、所有者への補償は別の行為である。",
+      "refs": [
+        "p1-vote",
+        "p1-machines"
+      ]
+    },
+    {
+      "id": "justice-mediation",
+      "heading": "紛争は騎士の力だけでなく、どのように解決されるのか",
+      "stance": "前篇46章と第22章・宿代の対照",
+      "body": "司祭は司法の執行者に主人公の状態を説明し、連行を避けるよう説得する。執行者は当初、判断の権限と命令の執行を区別するが、その後は荷具をめぐる紛争の仲裁にも関わる。別の争いでは司祭の調整とフェルナンドの支払いが事態を収める。主人公が冒険の成果を自分の物語の中で捉える一方、周囲は説得、仲裁、金銭による補償という異なる手段で具体的な結果を作っている。これは当時の法制度の一般的説明ではなく、場面の読解である。",
+      "refs": [
+        "p1-vote",
+        "p1-prisoners",
+        "p1-inn-body"
+      ]
+    },
+    {
+      "id": "fiction-pleasure",
+      "heading": "騎士道物語に魅力があることと、その内容が真実であることは同じか",
+      "stance": "前篇50章の主人公の文学論と第47・48章の比較",
+      "body": "主人公は出版の許可、幅広い読者層、登場人物の詳しい情報を、騎士道物語の信頼性を支える根拠として挙げる。さらに想像上の冒険を語り、読者に驚きや楽しみをもたらすと論じる。しかし、読み手を楽しませる力と現実の事実を保証する力は異なる。参事会員の批判と並べると、この作品は騎士道物語を風刺するだけでなく、虚構を愛する理由も主人公の口から語らせている。",
+      "refs": [
+        "p1-defense",
+        "p1-canon",
+        "p1-prison"
+      ]
     }
   ],
   "arguments": [
@@ -1229,6 +1405,27 @@
       "a": "同じ物語の受容でも、家庭や仕事の事情、恋愛への関心などで意味が異なる。",
       "refs": [
         "p1-audience"
+      ]
+    },
+    {
+      "q": "第45章の投票はなぜ客観的な判断とは言えないのか。",
+      "a": "事情を知る者が共通の冗談のために同意しているから。持ち主の説明と補償の問題は別に残る。",
+      "refs": [
+        "p1-vote"
+      ]
+    },
+    {
+      "q": "ゾライダの自由を求める行為はなぜ一面的な成功として描けないか。",
+      "a": "自身が望む移動を実現する一方で、父は拘束と娘との別れに苦しむ。彼女は父の解放も求めている。",
+      "refs": [
+        "p1-captive"
+      ]
+    },
+    {
+      "q": "主人公が騎士道物語を擁護する根拠のうち、事実性と文学的価値を区別すると何が分かるか。",
+      "a": "読者の支持や魅力的な描写は読書の価値を示し得るが、それだけでは内容の事実性を証明しない。",
+      "refs": [
+        "p1-defense"
       ]
     }
   ],
@@ -1789,22 +1986,30 @@
     },
     {
       "part": "前篇 第36章",
-      "title": "第36章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "ドロテーアが問う身分と約束の矛盾",
+      "sectionIds": [
+        "dorotea-claim"
+      ],
+      "note": "今回取得した原語本文の重点箇所と解説を接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-reunion",
+        "p1-dorotea"
       ]
     },
     {
       "part": "前篇 第37章",
-      "title": "第37章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "ドロテーアが問う身分と約束の矛盾",
+      "sectionIds": [
+        "dorotea-claim"
+      ],
+      "note": "今回取得した原語本文の重点箇所と解説を接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-reunion",
+        "p1-dorotea"
       ]
     },
     {
@@ -1822,82 +2027,113 @@
     },
     {
       "part": "前篇 第39章",
-      "title": "第39章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "捕虜の物語はなぜ家族と財産の話から始まるのか",
+      "sectionIds": [
+        "captive-family"
+      ],
+      "note": "今回取得した原語本文の重点箇所と解説を接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-captive"
       ]
     },
     {
       "part": "前篇 第40章",
-      "title": "第40章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "一人の自由の実現が他者の自由を脅かすとき",
+      "sectionIds": [
+        "zoraida-freedom"
+      ],
+      "note": "今回取得した原語本文の重点箇所と解説を接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-captive"
       ]
     },
     {
       "part": "前篇 第41章",
-      "title": "第41章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "一人の自由の実現が他者の自由を脅かすとき",
+      "sectionIds": [
+        "zoraida-freedom"
+      ],
+      "note": "今回取得した原語本文の重点箇所と解説を接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-captive"
       ]
     },
     {
       "part": "前篇 第42章",
-      "title": "第42章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "捕虜の物語はなぜ家族と財産の話から始まるのか",
+      "sectionIds": [
+        "captive-family"
+      ],
+      "note": "今回取得した原語本文の重点箇所と解説を接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-captive"
       ]
     },
     {
       "part": "前篇 第43章",
-      "title": "第43章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "愛情と自由意志は家族の期待とどう衝突するのか",
+      "sectionIds": [
+        "clara-luis"
+      ],
+      "note": "今回取得した原語本文の重点箇所と解説を接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-clara",
+        "p1-reunion"
       ]
     },
     {
       "part": "前篇 第44章",
-      "title": "第44章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "愛情と自由意志は家族の期待とどう衝突するのか",
+      "sectionIds": [
+        "clara-luis"
+      ],
+      "note": "今回取得した原語本文の重点箇所と解説を接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-clara",
+        "p1-reunion"
       ]
     },
     {
       "part": "前篇 第45章",
-      "title": "第45章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "洗面器をめぐる冗談は、なぜ多数決の問題になるのか",
+      "sectionIds": [
+        "manufactured-consensus"
+      ],
+      "note": "今回取得した原語本文の重点箇所と解説を接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-vote",
+        "p1-machines"
       ]
     },
     {
       "part": "前篇 第46章",
-      "title": "第46章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "洗面器をめぐる冗談は、なぜ多数決の問題になるのか",
+      "sectionIds": [
+        "manufactured-consensus",
+        "justice-mediation"
+      ],
+      "note": "今回取得した原語本文の重点箇所と解説を接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-vote",
+        "p1-machines",
+        "p1-prisoners",
+        "p1-inn-body"
       ]
     },
     {
@@ -1949,12 +2185,17 @@
     },
     {
       "part": "前篇 第50章",
-      "title": "第50章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "騎士道物語に魅力があることと、その内容が真実であることは同じか",
+      "sectionIds": [
+        "fiction-pleasure"
+      ],
+      "note": "今回取得した原語本文の重点箇所と解説を接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-defense",
+        "p1-canon",
+        "p1-prison"
       ]
     },
     {
@@ -2768,9 +3009,9 @@
     }
   ],
   "gaps": [
-    "全126章中、48章の重点箇所の部分確認を記録。前篇序文も部分確認。78章と後篇序文は本文未精査。全体完成・合格ではない。",
-    "牛島訳本文、批評・歴史資料、独立査読、改訂稿の実画面、SEO競合調査は未完。前篇の未確認章と後篇の公爵夫妻・統治・敗北等の中核を今後制作する。",
-    "今回新規出典5カードの該当抽出本文を直接確認した。以前に記録された根拠位置は今回全件を再照合していない。別モデルの確保自体は独立視点レビューの必須条件とせず、制作と分離した反証・照合の工程を実施する。"
+    "全126章中、59章（前篇52、後篇7）の重点箇所の部分確認記録。前篇序文も部分確認記録あり。後篇67章と後篇序文は本文未精査。前篇全章の精読・全重要主張の根拠監査は未完。全体完成・合格ではない。",
+    "牛島訳本文、研究批評・歴史資料、独立視点の全重要主張査読、改訂稿の実画面、SEO競合調査は未完。次は後篇の公爵夫妻・統治・敗北等の中核を優先し、全章の解説を補う。",
+    "今回の追加5資料カードは原語版の取得した実本文の該当箇所を確認した。以前の記録にある出典位置の全件は今回再確認していない。制作と分離した反証・照合の工程を行い、未確認箇所を確認済みと扱わない。"
   ],
   "timeline": [
     {
@@ -2955,6 +3196,36 @@
       "refs": [
         "p1-inn-body",
         "p1-audience"
+      ]
+    },
+    {
+      "id": "fiction-truth",
+      "title": "虚構の質・読者の支持・事実性",
+      "context": "前篇47〜50章の文学論を比較。",
+      "sides": [
+        {
+          "label": "参事会員",
+          "support": "虚構に一貫性を求め、多数読者への迎合を懸念する。",
+          "limit": "個別の文学的立場であり、作品全体の唯一の正解ではない。",
+          "refs": [
+            "p1-canon",
+            "p1-prison"
+          ]
+        },
+        {
+          "label": "騎士",
+          "support": "出版許可や読者の支持、豊かな描写、読書の楽しみを擁護する。",
+          "limit": "人気や楽しさは、描写の歴史的事実性を保証しない。",
+          "refs": [
+            "p1-defense"
+          ]
+        }
+      ],
+      "synthesis": "フィクションが有する価値と、現実についての真偽を区別すると、作品の風刺と文学への愛情を同時に理解できる。",
+      "refs": [
+        "p1-canon",
+        "p1-prison",
+        "p1-defense"
       ]
     }
   ],
@@ -3327,6 +3598,76 @@
         "p1-audience",
         "p1-marcela"
       ]
+    },
+    {
+      "id": "dorotea-claim",
+      "claim": "ドロテーアは徳と約束を血統より重視する論証を行い、フェルナンドはルシンダを放す。37章で彼は主人公を帰郷させる演技の継続を支持する。",
+      "sectionId": "dorotea-claim",
+      "locator": "前篇36章480–487行、37章516–517・530–536行。",
+      "refs": [
+        "p1-reunion",
+        "p1-dorotea"
+      ]
+    },
+    {
+      "id": "captive-family",
+      "claim": "捕虜は父に財産を返し、弟たちも一部を返したと回想し、出発後22年にわたって父と弟の消息を知らなかったと語る。42章では弟が兄を捜し出したいと述べる。",
+      "sectionId": "captive-family",
+      "locator": "前篇39章55–58行、42章420–426行。",
+      "refs": [
+        "p1-captive"
+      ]
+    },
+    {
+      "id": "zoraida-freedom",
+      "claim": "ゾライダは手紙でキリスト教徒の土地への移動を求める。父への危害は意図していなかったと説明し、父たちの拘束解除を求める。",
+      "sectionId": "zoraida-freedom",
+      "locator": "前篇40章187–198行、41章312–331行。",
+      "refs": [
+        "p1-captive"
+      ]
+    },
+    {
+      "id": "clara-luis",
+      "claim": "クララは親に隠れての結婚を拒む。ルイスは自分の意志に反して連れ戻すことを拒み、使者は父の危惧を理由に反論する。",
+      "sectionId": "clara-luis",
+      "locator": "前篇43章112–124行、44章202–218行。",
+      "refs": [
+        "p1-clara",
+        "p1-reunion"
+      ]
+    },
+    {
+      "id": "manufactured-consensus",
+      "claim": "フェルナンドは主人公を知る者から秘密裏に意見を集め、荷具を馬の装具とする判断を告げる。46章では司祭が洗面器について八レアルを支払う。",
+      "sectionId": "manufactured-consensus",
+      "locator": "前篇45章280–285行、46章336–337行。",
+      "refs": [
+        "p1-vote",
+        "p1-machines"
+      ]
+    },
+    {
+      "id": "justice-mediation",
+      "claim": "司祭と執行者は連行の問題を収め、執行者は荷具の仲裁を行う。フェルナンドは宿への支払いを引き受ける。",
+      "sectionId": "justice-mediation",
+      "locator": "前篇46章334–341行。",
+      "refs": [
+        "p1-vote",
+        "p1-prisoners",
+        "p1-inn-body"
+      ]
+    },
+    {
+      "id": "fiction-pleasure",
+      "claim": "主人公は出版の許可、多様な読者による支持、細部の記述を真実性の根拠として挙げ、物語の描写がもたらす楽しさも論じる。",
+      "sectionId": "fiction-pleasure",
+      "locator": "前篇50章117–122行。",
+      "refs": [
+        "p1-defense",
+        "p1-canon",
+        "p1-prison"
+      ]
     }
   ],
   "relationGroups": [
@@ -3342,7 +3683,8 @@
         "cide",
         "tarfe",
         "dorotea",
-        "canon"
+        "canon",
+        "fernando"
       ],
       "note": "介入、従者、理想、名声、物語内の著者、別の物語との境界。"
     },
@@ -3822,6 +4164,66 @@
         "anchor": "concept-maritornes",
         "keyword": "ドンキホーテ マリトルネス",
         "intent": "具体的な援助を行う宿の働き手",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-dorotea-claim",
+        "keyword": "ドンキホーテ ドロテーア 約束 身分",
+        "intent": "ドロテーアが問う身分と約束の矛盾",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-captive-family",
+        "keyword": "ドンキホーテ 捕虜の物語 家族",
+        "intent": "捕虜の物語はなぜ家族と財産の話から始まるのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-zoraida-freedom",
+        "keyword": "ドンキホーテ ゾライダ 自由 信仰",
+        "intent": "一人の自由の実現が他者の自由を脅かすとき",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-clara-luis",
+        "keyword": "ドンキホーテ クララ ルイス 自由",
+        "intent": "愛情と自由意志は家族の期待とどう衝突するのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-manufactured-consensus",
+        "keyword": "ドンキホーテ 多数決 洗面器 合意",
+        "intent": "洗面器をめぐる冗談は、なぜ多数決の問題になるのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-justice-mediation",
+        "keyword": "ドンキホーテ 司法 仲裁 宿代",
+        "intent": "紛争は騎士の力だけでなく、どのように解決されるのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-fiction-pleasure",
+        "keyword": "ドンキホーテ 騎士道物語 虚構 読書",
+        "intent": "騎士道物語に魅力があることと、その内容が真実であることは同じか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-zoraida",
+        "keyword": "ドンキホーテ ゾライダ",
+        "intent": "自ら選ぶ自由と父との関係",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-captive",
+        "keyword": "ドンキホーテ 捕虜の隊長",
+        "intent": "自由を取り戻し家族と再会する人物",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-fernando",
+        "keyword": "ドンキホーテ ドン・フェルナンド",
+        "intent": "約束・仲裁・社会的関係",
         "evidence": "editorial_candidate"
       }
     ],

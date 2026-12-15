@@ -1,0 +1,1727 @@
+{
+  "slug": "capek-rur",
+  "title": "ロボット（R.U.R.）",
+  "author": "カレル・チャペック",
+  "isbn": "9784003277423",
+  "edition": "岩波文庫（千野栄一訳・1989年）",
+  "kind": "fiction",
+  "status": "draft",
+  "scope": "岩波文庫・千野栄一訳の書誌を確認。読解はプラハ市立図書館版のチェコ語原文（Wikizdroje）と、1923年英語上演版に基づく青空文庫・大久保ゆう訳の主要場面の照合に基づく。原文の序幕＋三幕と英語版の三幕＋終幕は区分が異なり、台詞・人物にも異同がある。岩波文庫訳の表現そのものは未確認。",
+  "question": "人間が労働から解放されれば、自由になったといえるのか。",
+  "thesis": "人工労働者を製造する企業を舞台に、誰かを道具にすることで得られる自由の矛盾を問う戯曲。人物たちの善意や合理性が衝突するところに、単純な技術批判に還元できない面白さがある。",
+  "thesisRefs": [
+    "cz-pre",
+    "cz-two",
+    "act1",
+    "act3"
+  ],
+  "sources": [
+    {
+      "id": "catalog",
+      "title": "ロボット : R.U.R. 岩波文庫",
+      "publisher": "国立国会図書館",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001984291",
+      "type": "日本語版書誌",
+      "checked": "2026-12-15",
+      "evidenceClass": "書誌",
+      "accessNote": "1989年4月刊・千野栄一訳。本文は館内限定。"
+    },
+    {
+      "id": "act1",
+      "title": "RUR 第一幕",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/001236/files/46345_23174.html",
+      "type": "公開翻訳・大久保ゆう",
+      "checked": "2026-12-15",
+      "evidenceClass": "本文（別訳）",
+      "accessNote": "製作所の説明、ヘレナと経営陣の対話、舞台指定。"
+    },
+    {
+      "id": "act2",
+      "title": "RUR 第二幕",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/001236/files/46345_23174.html",
+      "type": "公開翻訳・大久保ゆう",
+      "checked": "2026-12-15",
+      "evidenceClass": "本文（別訳）",
+      "accessNote": "出生停止と製造抑制をめぐるガルとの対話、ヘレナの決断、ラディウスとの対話（同一本文内の第二幕）。"
+    },
+    {
+      "id": "act3",
+      "title": "RUR 第三幕",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/001236/files/46345_23174.html",
+      "type": "公開翻訳・大久保ゆう",
+      "checked": "2026-12-15",
+      "evidenceClass": "本文（別訳）",
+      "accessNote": "ドミンの理想とアルクイストの批判、取引の議論。"
+    },
+    {
+      "id": "finale",
+      "title": "RUR 終幕",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/001236/files/46345_23174.html",
+      "type": "公開翻訳・大久保ゆう",
+      "checked": "2026-12-15",
+      "evidenceClass": "本文（別訳）",
+      "accessNote": "アルクイストの研究と二体のロボットの対話、結末。"
+    },
+    {
+      "id": "english",
+      "title": "R.U.R. (1923 English acting version)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/59112/pg59112-images.html",
+      "type": "英語上演版・Selver/Playfair",
+      "checked": "2026-12-15",
+      "evidenceClass": "本文（別訳）",
+      "accessNote": "登場人物表、第一・第二幕の対応箇所、終幕の構成。青空文庫訳は英語版由来で独立した本文証拠ではない。"
+    },
+    {
+      "id": "cz-pre",
+      "title": "R.U.R. — Předehra",
+      "publisher": "Wikizdroje / プラハ市立図書館版",
+      "url": "https://cs.wikisource.org/wiki/R.U.R./P%C5%99edehra",
+      "type": "チェコ語原文（公開版）",
+      "checked": "2026-12-15",
+      "evidenceClass": "対象著作の原語本文",
+      "accessNote": "序幕：ロッサム父世代と甥の目的の差、労働者の設計。"
+    },
+    {
+      "id": "cz-one",
+      "title": "R.U.R. — Dějství první",
+      "publisher": "Wikizdroje / プラハ市立図書館版",
+      "url": "https://cs.wikisource.org/wiki/R.U.R./D%C4%9Bjstv%C3%AD_prvn%C3%AD",
+      "type": "チェコ語原文（公開版）",
+      "checked": "2026-12-15",
+      "evidenceClass": "対象著作の原語本文",
+      "accessNote": "第一幕：出生停止への懸念、ヘレナの決断。"
+    },
+    {
+      "id": "cz-two",
+      "title": "R.U.R. — Dějství druhé",
+      "publisher": "Wikizdroje / プラハ市立図書館版",
+      "url": "https://cs.wikisource.org/wiki/R.U.R./D%C4%9Bjstv%C3%AD_druh%C3%A9",
+      "type": "チェコ語原文（公開版）",
+      "checked": "2026-12-15",
+      "evidenceClass": "対象著作の原語本文",
+      "accessNote": "経営陣の責任をめぐる討論と、ラディウスがアルクイストを労働者として残す場面。"
+    },
+    {
+      "id": "cz-three",
+      "title": "R.U.R. — Dějství třetí",
+      "publisher": "Wikizdroje / プラハ市立図書館版",
+      "url": "https://cs.wikisource.org/wiki/R.U.R./D%C4%9Bjstv%C3%AD_t%C5%99et%C3%AD",
+      "type": "チェコ語原文（公開版）",
+      "checked": "2026-12-15",
+      "evidenceClass": "対象著作の原語本文",
+      "accessNote": "製法を求める会議、ダモンの実験、プリムスとヘレナの対話・結末。"
+    },
+    {
+      "id": "ellrod",
+      "title": "The soul of soulless conditions: utopian aspirations and the dangers of messianism in Rossum's Universal Robots",
+      "publisher": "Bryan M. Ellrod / Literature and Theology (2026)",
+      "url": "https://academic.oup.com/litthe/advance-article-abstract/doi/10.1093/litthe/frag006/8663070",
+      "type": "学術論文の公開冒頭",
+      "checked": "2026-12-15",
+      "evidenceClass": "第三者批評",
+      "accessNote": "2026年4月27日刊行。冒頭の先行研究整理を確認。論文本体の結論・全論証は未確認。"
+    },
+    {
+      "id": "tdr",
+      "title": "Performing the Post-Anthropocene: AI: When a Robot Writes a Play",
+      "publisher": "Imke van Heerden et al. / TDR (2023)",
+      "url": "https://www.cambridge.org/core/journals/the-drama-review/article/performing-the-postanthropocene/B9DE2559209DA4FFED282EED03E73620",
+      "type": "学術論文",
+      "checked": "2026-12-15",
+      "evidenceClass": "第三者批評",
+      "accessNote": "AI and Čapekの節。R.U.R.と2021年のAI戯曲を比較する論考。"
+    },
+    {
+      "id": "premiere",
+      "title": "The Czech word ROBOT celebrates its 100th anniversary this year",
+      "publisher": "在デンマーク・チェコ共和国大使館",
+      "url": "https://mzv.gov.cz/copenhagen/en/culture_education/cultural_events/literature_1/the_czech_word_robot_celebrates_its.html",
+      "type": "上演史・公的文化資料",
+      "checked": "2026-12-15",
+      "evidenceClass": "歴史的文脈",
+      "accessNote": "1920年11月出版、1921年1月2日のアマチュア初演と同月25日の国立劇場上演を区別。"
+    },
+    {
+      "id": "reception",
+      "title": "The Brothers Čapek at the Gate: R.U.R. and The Insect Play",
+      "publisher": "Springer / Cultural Convergence (2021)",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-57562-5_6",
+      "type": "演劇史の研究章",
+      "checked": "2026-12-15",
+      "evidenceClass": "第三者批評・受容史",
+      "accessNote": "第一次大戦・チェコとアイルランドの批評・英語版の政治的要素の削除を扱う節を確認。"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "domin",
+      "name": "ドミン",
+      "label": "人間を労働から解放したい経営者",
+      "explanation": "利潤だけでなく貧困の克服を語る。だが、その理想は他者を従属させることで成立する。",
+      "example": "第三幕のアルクイストとの対話では理想と手段の矛盾が現れる。",
+      "refs": [
+        "act1",
+        "act3",
+        "cz-pre",
+        "cz-two"
+      ]
+    },
+    {
+      "id": "helena",
+      "name": "人間のヘレナ",
+      "label": "ロボットの待遇に異議を唱える人",
+      "explanation": "人工労働者を人間に近い存在として扱おうとする。その善意と技術的介入がどのような結果を生むかが問題になる。",
+      "example": "第二幕のラディウスとの対話。",
+      "refs": [
+        "act1",
+        "act2",
+        "cz-one",
+        "cz-two"
+      ]
+    },
+    {
+      "id": "gall",
+      "name": "ガル博士",
+      "label": "生理研究を担う技術者",
+      "explanation": "人工労働者の感覚・能力を変える研究を行う。技術的に可能な改変とその社会的帰結は別問題になる。",
+      "example": "第一幕では痛覚の機能が論じられる。",
+      "refs": [
+        "act1",
+        "act2",
+        "cz-pre",
+        "cz-one"
+      ]
+    },
+    {
+      "id": "alquist",
+      "name": "アルクイスト",
+      "label": "労働の意味を問い直す建築士",
+      "explanation": "人間にとって仕事が単なる苦役ではない可能性を主張する。経営陣とは異なる価値判断を持つ。",
+      "example": "第二幕の祈りと第三幕のドミンへの批判。",
+      "refs": [
+        "act2",
+        "act3",
+        "cz-two",
+        "cz-three"
+      ]
+    },
+    {
+      "id": "radius",
+      "name": "ラディウス",
+      "label": "命令する側とされる側の逆転",
+      "explanation": "人間より能力が高いことを根拠に、服従を拒むだけでなく支配する側に回ろうとする。解放と支配の交代の違いを示す。",
+      "example": "第二幕のヘレナとの対話。",
+      "refs": [
+        "act2",
+        "cz-one",
+        "cz-two",
+        "cz-three"
+      ]
+    },
+    {
+      "id": "primus",
+      "name": "プリムス",
+      "label": "相手を代替不能な存在とみなす",
+      "explanation": "ロボットのヘレナを守ろうとする行動によって、機能の等価性だけでは説明できない他者との関係を示す。",
+      "example": "原文第三幕のアルクイストとの対話。",
+      "refs": [
+        "finale",
+        "cz-three"
+      ]
+    },
+    {
+      "id": "rossums",
+      "name": "老ロッサムと若ロッサム",
+      "label": "発見と生産を異なる目的に使う",
+      "explanation": "老科学者の関心は自然や神の位置を問い直すこと、若い技術者の関心は労働用の製品を効率的に製造すること。二人の目的を分けると、人工生命の発明とその商品化を同じ行為とみなせなくなる。",
+      "example": "原文の序幕でドミンが教科書的な成功談とは異なる開発の経緯を語る。",
+      "refs": [
+        "cz-pre"
+      ]
+    },
+    {
+      "id": "busman",
+      "name": "ブスマン",
+      "label": "取引と需要の論理",
+      "explanation": "危機を個人の過失に還元せず、世界の需要に応じて拡大した生産そのものを問題にする。解決にはなお取引を用いようとする。 最後の金銭による交渉は失敗するが、仲間たちは彼の献身を評価する。",
+      "example": "原文第二幕のガルへの反論と交渉の提案。",
+      "refs": [
+        "act3",
+        "cz-two"
+      ]
+    },
+    {
+      "id": "nana",
+      "name": "ナナ",
+      "label": "進歩への信仰と対立する信仰",
+      "explanation": "技術による秩序の変更を宗教的な立場から警戒する。ヘレナに古い書類を燃やすよう勧めるが、書類の正体は知らされていない。共謀して製法を失わせたとまではいえない。",
+      "example": "原文第一幕で、ヘレナが燃やしてよいか尋ねる場面。",
+      "refs": [
+        "cz-one",
+        "act2"
+      ]
+    },
+    {
+      "id": "robot-helena",
+      "name": "ロボットのヘレナ",
+      "label": "互いへの配慮を示すもう一人",
+      "explanation": "人間のヘレナとは別の人物。終盤ではプリムスへの配慮を示し、二人の関係が生命の価値を考える鍵となる。",
+      "example": "原文第三幕の二人とアルクイストの対話。",
+      "refs": [
+        "cz-three",
+        "finale"
+      ]
+    },
+    {
+      "id": "fabry",
+      "name": "ファブリ技師",
+      "label": "技術と事業を成立させる立場",
+      "explanation": "製造事業の技術責任者。ドミンらと事業を支え、危機に際して経営陣の判断に関わる。",
+      "example": "原文第二幕の経営陣の討論。",
+      "refs": [
+        "cz-pre",
+        "cz-two"
+      ]
+    },
+    {
+      "id": "halle",
+      "name": "ハレマイヤ博士",
+      "label": "ロボットの心理・教育を担う研究者",
+      "explanation": "企業の研究側に属する人物。原文の責任論ではロボットの変化を個人の罪として扱うことに異議を唱える。",
+      "example": "原文第二幕のアルクイストとの討論。",
+      "refs": [
+        "cz-pre",
+        "cz-two"
+      ]
+    },
+    {
+      "id": "damon",
+      "name": "ダモン（原語版）",
+      "label": "集団の存続と個体の生の矛盾",
+      "explanation": "原文第三幕で製法を回復するため生体実験を要求し、自分が対象となることも受け入れる。しかし実験後は生きたいという願いを語る。集団のための効率的な判断と個体の生命の価値との対立が、終幕の核心を補う。",
+      "example": "原文第三幕の実験要求と実験後の対話。1923年英語上演版にはこの名前の登場人物はない。",
+      "refs": [
+        "cz-three",
+        "english"
+      ]
+    },
+    {
+      "id": "sulla",
+      "name": "スラ",
+      "label": "人間らしい外見と生命の評価のずれ",
+      "explanation": "序幕でヘレナは彼女を人間だと思い込み、危険から守ろうとする。一方スラは死への恐れを示さない。終幕の二人との対照によって、外見と他者への関係が異なる問題であることが分かる。",
+      "example": "序幕の対面と第三幕の相互の配慮。",
+      "refs": [
+        "cz-pre",
+        "cz-three"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "domin",
+      "to": "alquist",
+      "label": "労働からの解放か、労働の意義か",
+      "refs": [
+        "act3"
+      ]
+    },
+    {
+      "from": "helena",
+      "to": "gall",
+      "label": "待遇改善への介入と研究",
+      "refs": [
+        "act2"
+      ]
+    },
+    {
+      "from": "helena",
+      "to": "radius",
+      "label": "平等への期待と拒絶",
+      "refs": [
+        "act2"
+      ]
+    },
+    {
+      "from": "radius",
+      "to": "domin",
+      "label": "命令する側とされる側の逆転",
+      "refs": [
+        "act2",
+        "act3"
+      ]
+    },
+    {
+      "from": "alquist",
+      "to": "primus",
+      "label": "生命を何によって見いだすか",
+      "refs": [
+        "finale"
+      ]
+    },
+    {
+      "from": "rossums",
+      "to": "domin",
+      "label": "効率を重視する製造事業の継承",
+      "refs": [
+        "cz-pre"
+      ]
+    },
+    {
+      "from": "nana",
+      "to": "helena",
+      "label": "書類の正体を知らず処分を勧める",
+      "refs": [
+        "act2",
+        "cz-one"
+      ]
+    },
+    {
+      "from": "busman",
+      "to": "domin",
+      "label": "需要による生産拡大 vs 改革の理想",
+      "refs": [
+        "cz-two",
+        "act3"
+      ]
+    },
+    {
+      "from": "radius",
+      "to": "alquist",
+      "label": "支配の逆転と製法への依存",
+      "refs": [
+        "cz-two",
+        "cz-three"
+      ]
+    },
+    {
+      "from": "primus",
+      "to": "robot-helena",
+      "label": "互いを守る関係",
+      "refs": [
+        "cz-three",
+        "finale"
+      ]
+    },
+    {
+      "from": "robot-helena",
+      "to": "primus",
+      "label": "相手を代替不能とみなす",
+      "refs": [
+        "cz-three",
+        "finale"
+      ]
+    },
+    {
+      "from": "fabry",
+      "to": "domin",
+      "label": "技術と経営の協力",
+      "refs": [
+        "cz-pre",
+        "cz-two"
+      ]
+    },
+    {
+      "from": "halle",
+      "to": "alquist",
+      "label": "責任の所在をめぐる対立",
+      "refs": [
+        "cz-two"
+      ]
+    },
+    {
+      "from": "damon",
+      "to": "alquist",
+      "label": "集団の存続の要求と個体の生命の葛藤",
+      "refs": [
+        "cz-three"
+      ]
+    },
+    {
+      "from": "helena",
+      "to": "sulla",
+      "label": "人間だと見なし、保護しようとする",
+      "refs": [
+        "cz-pre"
+      ]
+    },
+    {
+      "from": "domin",
+      "to": "sulla",
+      "label": "人工労働者として説明する",
+      "refs": [
+        "cz-pre"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "setup",
+      "heading": "チャペックのロボットはどんな存在なのか",
+      "stance": "第一幕の本文に基づく読解",
+      "body": "この戯曲のロボットは、現代の金属製の機械をそのまま想像すると理解しにくい。企業は人工の生命を労働用の商品として取り扱う。冒頭の商取引と人間そっくりの外見の対照が、観客に人と製品の境界を問いかける。",
+      "refs": [
+        "act1",
+        "english",
+        "cz-pre"
+      ]
+    },
+    {
+      "id": "freedom",
+      "heading": "労働からの自由を支える他者の不自由",
+      "stance": "第三幕の対話に基づく解釈",
+      "body": "ドミンは労働の苦痛をなくす夢を掲げる。批判すべきなのはその夢自体より、自由の費用を発言権のない存在に押し付ける構造である。全員を主人にするという理想は、主人以外の存在を作って初めて成り立つ。この矛盾が企業の事業と人道主義を一つの舞台に結びつける。 原文第二幕ではアルクイストが株主の配当という目的を指摘し、ドミンは自分の理想がそれとは異なると反論する。企業全体の目的と一人の経営者の目的を同一視できない。",
+      "refs": [
+        "act3",
+        "cz-two"
+      ]
+    },
+    {
+      "id": "pain",
+      "heading": "苦痛は欠陥なのか、主体性の条件なのか",
+      "stance": "第一幕の討論に基づく読解",
+      "body": "第一幕でガルは痛覚を機能的な信号として説明する。ヘレナは人工存在を単なる製品として扱うことに異議を唱える。痛覚を工学上の機能として説明できても、それだけで相手をどう扱うべきかという倫理的問題に答えたことにはならない。",
+      "refs": [
+        "act1",
+        "cz-pre"
+      ]
+    },
+    {
+      "id": "radius",
+      "heading": "ラディウス：支配からの解放と、支配者になること",
+      "stance": "第二幕の対話の分析",
+      "body": "ヘレナが望む平等とラディウスが望む地位には隔たりがある。能力に応じた支配を正当化するなら、優位な存在が入れ替わっても同じ秩序が残る。人間中心主義の批判は、それだけで平等な社会を保証しない。",
+      "refs": [
+        "act2"
+      ]
+    },
+    {
+      "id": "work",
+      "heading": "仕事のない世界に何が残るか",
+      "stance": "アルクイストとドミンの対立の分析",
+      "body": "仕事を一切なくすことと、人を消耗させる労働をなくすことは違う。アルクイストは身体を使う仕事の価値を擁護し、ドミンは貧困に拘束された仕事の廃止を目指す。両者の主張を対置すると、自動化が増やす時間を何に使うかという問いが生まれる。 出生停止についてアルクイストは労働を不要にした社会を責める。一方、ガルは原因が分からないと答えたうえで、人工労働者の生産に自然が反応したという仮説を語る。作中の登場人物の説明であって、実証された因果ではない。",
+      "refs": [
+        "act2",
+        "act3",
+        "cz-one"
+      ]
+    },
+    {
+      "id": "form",
+      "heading": "なぜ小説ではなく戯曲なのか",
+      "stance": "舞台指定・幕構成に基づく形式の読解",
+      "body": "第一幕の企業訪問から第二幕へ十年が飛び、同日の午後に第三幕が続く。社会全体の経過を逐一描かず、孤島に集められた人物たちの討論を通して、繁栄を約束した制度の帰結を観客に突きつける。日常的な商取引の言葉と終末的な場面の落差も風刺を強める。",
+      "refs": [
+        "act1",
+        "act2",
+        "act3",
+        "english"
+      ]
+    },
+    {
+      "id": "ending",
+      "heading": "結末の意味：生命とは何かを問い直す",
+      "stance": "終幕の本文に基づく解釈（結末を含む）",
+      "body": "終幕は、人工生命を増産する技術を取り戻す試みから、相手を代替できない存在と認める局面へ移る。人間の宗教的な象徴が人工存在に適用されるので、従来の人間的価値の回復とも、その価値が人類の外に広がることとも読める。ただし実際の出生は描かれず、アルクイストの希望と、生物学的に確認された事実は区別しなければならない。",
+      "refs": [
+        "cz-three",
+        "finale",
+        "tdr"
+      ]
+    },
+    {
+      "id": "comparison",
+      "heading": "現在のAIと比較するときの限界",
+      "stance": "現代への応用を考える編集上の比較（現在のAIの意識についての実証ではない）",
+      "body": "目的に合わせて人工的な能力を設計する点は現代のAIにも通じる。しかし現代の生成AIが苦痛や意識を持つことを戯曲から証明することはできない。作品から持ち帰るべき問いは、効率化で利益を得る人と、費用を負担する人が誰かである。",
+      "refs": [
+        "act1",
+        "act3"
+      ]
+    },
+    {
+      "id": "invention",
+      "heading": "老ロッサムと若ロッサム：発見と工場化の違い",
+      "stance": "原文序幕のドミンの説明に基づく読解",
+      "body": "自然に対する科学的な好奇心と、工場での生産効率を高める欲望を作品は区別する。若ロッサムの設計は、仕事に必要ない能力や欲求を取り除く方向へ進む。ここで問題になるのは発見それ自体より、何を不要と判断する社会なのかである。これは現実の科学者一般についての断定ではない。",
+      "refs": [
+        "cz-pre"
+      ]
+    },
+    {
+      "id": "decision",
+      "heading": "ヘレナはなぜ製法を燃やしたのか",
+      "stance": "青空文庫第二・第三幕と原文第一・第二幕の照合",
+      "body": "ヘレナの行動には二つの異なる動機がある。原文第二幕の告白では、人工労働者との疎隔や憎悪への恐れからガルに改変を依頼したと説明する。一方、出生停止を懸念して製法の両方の写しを処分した判断は、生産を終わらせ以前の生活に戻りたいという願いに基づく。後の危機ではこの判断が交渉手段を失わせる。両者を一つの善意だけで説明したり、反乱の原因を彼女一人に帰したりしない。",
+      "refs": [
+        "act2",
+        "act3",
+        "cz-one",
+        "cz-two"
+      ]
+    },
+    {
+      "id": "responsibility",
+      "heading": "ロボットの反乱は誰の責任なのか",
+      "stance": "原文第二幕の経営陣の討論",
+      "body": "責任をめぐる原文第二幕の討論では、ヘレナは改変をガルに頼んだ自分の責任を語り、ガルは自分の実験だと反論する。ブスマンは改変された個体の数が全体に比べ少ないことを指摘し、大量生産を引き起こした世界の需要に原因を求める。技術者の選択と、誰も単独では制御できない市場の圧力を区別する点に、この場面の独自性がある。",
+      "refs": [
+        "cz-two",
+        "act3"
+      ]
+    },
+    {
+      "id": "reversal",
+      "heading": "アルクイストが生き残る理由と支配の逆転",
+      "stance": "原文第二・第三幕の読解",
+      "body": "ラディウスは、人間の中でも身体を使って働くアルクイストを残す。人間が人工労働者を機能で評価した構造が、今度は人間へ向かう。ところが製造法の喪失によって、支配者になった側も自らの存続を他者に頼ることになる。権力の獲得と自律の獲得が同じではない、という逆説を読める。",
+      "refs": [
+        "cz-two",
+        "cz-three",
+        "finale"
+      ]
+    },
+    {
+      "id": "alquist-change",
+      "heading": "アルクイストは最後に何を認め直すのか",
+      "stance": "原文第三幕と青空文庫終幕の比較",
+      "body": "手仕事を尊重するアルクイストは、新しい支配者から製法の回復を求められる。原文第三幕のダモンは、集団の存続のため生体実験を要求し、いざ自らが対象になるとためらいながらも引き受ける。しかし苦痛を経験した彼は、生きることへの願いを口にする。アルクイストは生命を材料として扱うことに苦悩し、製法も得られない。その後のプリムスとヘレナは、相手のために自らを差し出そうとする。ダモンが集団の目的と個体の生を、二人が相手の代替不能性を際立たせる。これらを対照して読むことで、終幕は単なる人間の復活ではなく、生命をどう評価するかという問いになる。",
+      "refs": [
+        "cz-three",
+        "finale"
+      ]
+    },
+    {
+      "id": "versions",
+      "heading": "青空文庫版と原語版の違い、岩波文庫版の確認範囲",
+      "stance": "原文と1923年英語上演版・訳者あとがきの比較",
+      "body": "原文の序幕と三幕は、1923年英語上演版では三幕と終幕として区分される。原文第三幕で生体実験を要求し、自らもその対象となるダモンは、英語上演版の登場人物表・本文には名前がない。したがって原語版の特定人物の行動を上演版の台詞として紹介することはできない。このガイドの幕表記は青空文庫版を基準とし、原文の相当箇所を出典で示す。岩波文庫固有の訳文は未確認である。",
+      "refs": [
+        "cz-pre",
+        "cz-one",
+        "cz-two",
+        "cz-three",
+        "english",
+        "finale"
+      ]
+    },
+    {
+      "id": "critical",
+      "heading": "階級闘争の物語だけでは説明しきれない",
+      "stance": "Ellrod（2026）の公開冒頭とTDR論文（2023）の読解を比較",
+      "body": "Ellrodは労働や階級の対立を重視する従来の研究を整理し、終幕の扱いが解釈上の課題になると指摘する。TDRの論考は、人間を中心とする価値の枠組みを越える可能性から本作と現代の演劇を考える。前半の支配関係を読むだけでは見えない、終幕の生の価値への問いを別の軸として扱える。Ellrodの論文全文の結論は未確認である。",
+      "refs": [
+        "ellrod",
+        "tdr",
+        "cz-three"
+      ]
+    },
+    {
+      "id": "historical-context",
+      "heading": "1920年発表の『ロボット』と同時代の背景",
+      "stance": "チェコ共和国大使館の上演史・演劇史研究に基づく背景",
+      "body": "第一次世界大戦後、独立したチェコスロヴァキアの工業社会では、技術への期待と戦争で目の当たりにした破壊の経験が並存した。1920年に出版され、翌年に地方劇場と国立劇場で上演された本作は、その緊張を未来の企業へ移している。現代AIの予言としてのみ読むと、同時代の労働・戦争・集団化への批判を見落とす。",
+      "refs": [
+        "premiere",
+        "reception"
+      ]
+    },
+    {
+      "id": "political-ambiguity",
+      "heading": "資本主義への批判か、革命への批判か",
+      "stance": "演劇史研究による同時代受容の比較と編集上の読解",
+      "body": "初期の批評には企業の利益追求への批判を重視する立場と、ロボットの集団的な権力獲得を革命運動への批判と読む立場があった。英語上演版では後者に関わる一部の表現が薄められたと研究章は指摘する。作品の政治性を単一の立場に決めつけず、個人を交換可能な集団の一部として扱う点に両者の共通の問題を見いだせる。",
+      "refs": [
+        "reception",
+        "cz-two",
+        "cz-three"
+      ]
+    },
+    {
+      "id": "recognition",
+      "heading": "スラと終幕のヘレナ：外見が同じでも、何が違うのか",
+      "stance": "原文序幕と第三幕の対照に基づく読解",
+      "body": "序幕のヘレナは人間に見えるスラを守ろうとするが、スラ自身は死を恐れないと答える。経営者はそれを製品の性質として扱う。第三幕では、アルクイストの前でプリムスとロボットのヘレナが互いに相手の命を守ろうとする。見かけの人間らしさから出発した問いが、他者との関係に移っている。この対照は、人間とロボットの生物学的な同一性を証明するものではない。",
+      "refs": [
+        "cz-pre",
+        "cz-three"
+      ]
+    },
+    {
+      "id": "division",
+      "heading": "ドミンはなぜロボット同士を分断しようとするのか",
+      "stance": "原文第一幕・第二幕の政治的対照",
+      "body": "ドミンは、工場ごとに言語や外見の異なるロボットを作り、互いに敵意を抱かせることで人間の優位を保とうとする。直後にロボットの組織による宣言が届き、彼ら自身も優越性を理由に支配を正当化する。ヘレナは前者の案に反対する。人間と人工存在の対立だけでなく、集団間の対立を意図的に作る支配の論理も作品の批判対象として読める。",
+      "refs": [
+        "cz-one",
+        "cz-two"
+      ]
+    },
+    {
+      "id": "money",
+      "heading": "ブスマンの最後の取引は何を示しているのか",
+      "stance": "原文第二幕の場面と終幕を対照する読解",
+      "body": "ブスマンは危機に際しても金銭を交渉の手段にしようとするが、その企ては成功しない。仲間たちは彼の行為を献身として受け止める。ここでは、取引という制度の限界と、取引を試みた人物の善意は区別できる。終幕で問われる生命の価値も、価格や生産能力だけでは測れない。この場面を単なる金銭欲への罰と読むと、経営陣が互いをどう評価したかを見落とす。",
+      "refs": [
+        "cz-two",
+        "cz-three"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "freedom-contradiction",
+      "title": "理想と手段の矛盾を読む",
+      "steps": [
+        {
+          "label": "理想",
+          "text": "苦痛を伴う仕事から人間を解放する。",
+          "refs": [
+            "act3"
+          ]
+        },
+        {
+          "label": "手段",
+          "text": "人工の生命を交換可能な労働力として利用する。",
+          "refs": [
+            "act1"
+          ]
+        },
+        {
+          "label": "対立",
+          "text": "人工労働者を独自の意思を持つ存在とみなす立場が、その利用の正当性を問う。",
+          "refs": [
+            "act1",
+            "act2"
+          ]
+        },
+        {
+          "label": "読解",
+          "text": "ある集団の自由を別の集団の従属で支える構造は、単なる技術進歩では解消されない。",
+          "refs": [
+            "act2",
+            "act3"
+          ]
+        }
+      ],
+      "limit": "登場人物の論争からの編集上の再構成。作者の思想をこの一つの命題に還元しない。",
+      "refs": [
+        "act3"
+      ]
+    },
+    {
+      "id": "tragedy",
+      "title": "異なる目的が一つの悲劇に合流する",
+      "steps": [
+        {
+          "label": "技術",
+          "text": "製品の効率を高めるという目的で人工労働者の設計が進む。",
+          "refs": [
+            "cz-pre"
+          ]
+        },
+        {
+          "label": "制度",
+          "text": "企業・国家・消費者の需要が生産を拡大させる。",
+          "refs": [
+            "act2",
+            "cz-two"
+          ]
+        },
+        {
+          "label": "介入",
+          "text": "待遇や人類の存続への危惧からヘレナが独自の判断をする。",
+          "refs": [
+            "cz-one",
+            "cz-two"
+          ]
+        },
+        {
+          "label": "逆説",
+          "text": "どの人物の単独の意図でもない帰結が、存続に必要な条件を失わせる。",
+          "refs": [
+            "cz-two",
+            "cz-three"
+          ]
+        }
+      ],
+      "limit": "因果を整理した編集上の解釈。ヘレナだけを元凶としない。",
+      "refs": [
+        "cz-two",
+        "cz-three"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "ドミンを単なる金儲け主義者と見ると何を見落とすか。",
+      "a": "貧困や苦役をなくすという理想と、その実現に従属労働を必要とする矛盾。",
+      "refs": [
+        "act3"
+      ]
+    },
+    {
+      "q": "ラディウスの望みはヘレナが期待する平等とどう違うか。",
+      "a": "命令されることを拒否するだけでなく、命令する側に回ることを望む。",
+      "refs": [
+        "act2"
+      ]
+    },
+    {
+      "q": "仕事をなくすことと、苦役をなくすことの違いは何か。",
+      "a": "前者は働く行為そのものの消滅、後者は苦痛や従属をもたらす条件の改善。",
+      "refs": [
+        "act2",
+        "act3"
+      ]
+    },
+    {
+      "q": "終幕が技術的な問題への明確な解決を示したといえるか。",
+      "a": "いえない。新しい生命の可能性が象徴的に示されるが、その生物学的な仕組みは実証されない。",
+      "refs": [
+        "finale"
+      ]
+    },
+    {
+      "q": "老ロッサムと若ロッサムの違いを説明すると、技術批判の読み方はどう変わるか。",
+      "a": "発見の目的と商品化の目的を分けられる。人工生命を発見することから、効率のために相手を扱う制度が必然的に生まれるわけではない。",
+      "refs": [
+        "cz-pre"
+      ]
+    },
+    {
+      "q": "ヘレナの善意がなぜ悲劇に関与するのか。彼女だけを責められるか。",
+      "a": "危機を止めるための決断が後には交渉手段を失わせる。一方、企業の設計、需要、政治的利用など複数の原因がある。",
+      "refs": [
+        "act2",
+        "act3",
+        "cz-one",
+        "cz-two"
+      ]
+    },
+    {
+      "q": "1921年の批評で資本主義批判と革命批判が両立しえたのはなぜか。",
+      "a": "企業の利益に人を従属させることも、集団的な権力獲得に個人を従属させることも批判の対象になりうるから。上演版による強調の違いにも注意する。",
+      "refs": [
+        "reception"
+      ]
+    },
+    {
+      "q": "スラと終幕の二人を比較すると、人工存在をどう評価するかという問いはどう変わるか。",
+      "a": "外見だけでなく、相手を代替できない存在として扱う関係が焦点になる。ただし生物学的に人間と同じだと証明する場面ではない。",
+      "refs": [
+        "cz-pre",
+        "cz-three"
+      ]
+    },
+    {
+      "q": "ブスマンの交渉が失敗しても彼の善意まで否定できないのはなぜか。",
+      "a": "金銭による取引の有効性と、仲間を救おうとした動機は別の問題であり、仲間たちは彼の献身を評価する。",
+      "refs": [
+        "cz-two"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "戯曲の構造",
+      "question": "企業の合理性と人間的価値はどこで衝突するか",
+      "state": "英語上演版系統の全幕とチェコ語原文の主要場面を照合",
+      "refs": [
+        "english",
+        "act1",
+        "act2",
+        "act3",
+        "finale",
+        "cz-pre",
+        "cz-one",
+        "cz-two",
+        "cz-three"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第一幕",
+      "title": "工場への訪問",
+      "sectionIds": [
+        "setup",
+        "pain",
+        "invention",
+        "versions",
+        "recognition"
+      ],
+      "note": "問い：何によって人間と人工存在を区別するのか。役割：商品としての扱いと人間らしい外見の衝突を設定し、終幕の判断へ接続する。 原文と上演版の主要場面を照合。",
+      "state": "partial",
+      "refs": [
+        "act1",
+        "cz-pre"
+      ]
+    },
+    {
+      "part": "第二幕",
+      "title": "十年後の朝",
+      "sectionIds": [
+        "radius",
+        "work",
+        "decision",
+        "division"
+      ],
+      "note": "問い：人間の解放を支える従属はどう変化するのか。役割：出生停止、ラディウスの要求、ヘレナの決断、分断策と危機を対照する。 原文と上演版の主要場面を照合。",
+      "state": "partial",
+      "refs": [
+        "act2",
+        "cz-one"
+      ]
+    },
+    {
+      "part": "第三幕",
+      "title": "同日の午後",
+      "sectionIds": [
+        "freedom",
+        "work",
+        "responsibility",
+        "reversal",
+        "money"
+      ],
+      "note": "問い：企業の理想と実際の制度の間で、責任を誰に帰すのか。役割：配当、研究、需要、交渉の失敗を通じて複数の目的の衝突を示す。 原文と上演版の主要場面を照合。",
+      "state": "partial",
+      "refs": [
+        "act3",
+        "cz-two"
+      ]
+    },
+    {
+      "part": "終幕",
+      "title": "一年後",
+      "sectionIds": [
+        "ending",
+        "alquist-change",
+        "critical"
+      ],
+      "note": "問い：製法を失ったとき、生命の何を認められるか。役割：製造能力に代わる判断基準を提示し、序幕の人物との対照を完成させる。 原文と上演版の主要場面を照合。",
+      "state": "partial",
+      "refs": [
+        "finale",
+        "cz-three"
+      ]
+    }
+  ],
+  "gaps": [
+    "岩波文庫の千野訳の逐語的確認・全台詞校合は未実施。作品理解のための原文と公開上演版の主要場面の読解に範囲を限定する。",
+    "批評論文Ellrodは公開冒頭のみ。解釈の網羅や作者の唯一の意図の確定を主張しない。",
+    "登録済み重要主張22件に参照位置を記録。全20論点のうち19論点は具体的な主張位置に接続し、現代AI比較1論点は編集上の応用と明示。全稿の正式採点は未完了。"
+  ],
+  "timeline": [
+    {
+      "id": "origin",
+      "when": "開幕以前",
+      "event": "人工生命の発見が労働用製品の開発に転じる。",
+      "meaning": "科学的可能性が企業の目的によって選別される。",
+      "refs": [
+        "cz-pre"
+      ]
+    },
+    {
+      "id": "visit",
+      "when": "第一幕／原文序幕",
+      "event": "ヘレナが工場を訪れ、人工労働者の待遇を問い直す。",
+      "meaning": "製品としての扱いと人格を認める要求が衝突する。",
+      "refs": [
+        "act1",
+        "cz-pre"
+      ]
+    },
+    {
+      "id": "crisis",
+      "when": "十年後",
+      "event": "労働の代替が進む一方、出生停止や反乱の危機が語られる。",
+      "meaning": "生産の拡大は人間の存続を保証しない。",
+      "refs": [
+        "act2",
+        "cz-one"
+      ]
+    },
+    {
+      "id": "reversal",
+      "when": "第三幕／原文第二幕",
+      "event": "従属させられていた側が支配を獲得し、手仕事をするアルクイストが残される。",
+      "meaning": "支配の逆転は自律の獲得を意味しない。アルクイストも製法を知らない。",
+      "refs": [
+        "act3",
+        "cz-two"
+      ]
+    },
+    {
+      "id": "final",
+      "when": "終幕／原文第三幕",
+      "event": "生命の再生産をめぐる危機のなか、アルクイストが二体の関係を見直す。",
+      "meaning": "製造できることと、生きる価値を認めることは別の問いになる。",
+      "refs": [
+        "finale",
+        "cz-three"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "politics",
+      "title": "資本主義批判か、革命批判か",
+      "context": "両方の読みが初期受容に存在した（Pilnýの演劇史研究）。",
+      "sides": [
+        {
+          "label": "資本主義批判",
+          "support": "人工生命を労働商品として扱う企業の合理性と、ブスマンが指摘する需要による増産が根拠になる。",
+          "limit": "経営者を利潤だけで動く悪役に限定すると、ドミンの貧困克服の理想と、反乱後の新たな従属を説明しにくい。",
+          "refs": [
+            "cz-two",
+            "reception"
+          ]
+        },
+        {
+          "label": "革命による支配の再生産への批判",
+          "support": "ラディウスは勝利後も労働能力で他者の価値を決め、優位な側が支配すべきだと主張する。",
+          "limit": "反乱だけを悪とみなすと、その前提となった企業の従属労働を見落とす。",
+          "refs": [
+            "cz-two",
+            "reception"
+          ]
+        }
+      ],
+      "synthesis": "二つの読みの共通点は、個人が企業や集団の目的のための交換可能な手段になる構造への批判。いずれか一方を作者の唯一の政治的立場とは断定しない。",
+      "refs": [
+        "cz-two",
+        "reception"
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "終幕は人間的価値の回復か、人間中心主義の超克か",
+      "context": "TDR論文の先行研究整理には人間中心主義を問う読解がある。以下は原文に照らした編集上の比較。",
+      "sides": [
+        {
+          "label": "人間的価値の回復",
+          "support": "アルクイストは二人の相互の配慮を、聖書的な創造と愛の言葉によって理解する。",
+          "limit": "回復の担い手は人間という種ではないため、人類の勝利という読みには無理がある。",
+          "refs": [
+            "cz-three"
+          ]
+        },
+        {
+          "label": "価値を人類の外に拡張する",
+          "support": "人間が作った存在が相手を守る行動を示し、その価値を最後の人間が認める。",
+          "limit": "人間的な愛や聖書の枠組みそのものが放棄されるわけではない。",
+          "refs": [
+            "cz-three",
+            "tdr"
+          ]
+        }
+      ],
+      "synthesis": "どちらも、生命の価値を製造効率では測れないという点で交わる。人類の消滅と生命の希望を併置する形式が、結末を一義的な勝利にしない。",
+      "refs": [
+        "cz-three",
+        "tdr"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "market",
+      "claim": "ブスマンは改変実験だけでなく大量生産と需要を原因に挙げる。",
+      "sectionId": "responsibility",
+      "locator": "原文第二幕430–453行（改変数と生産・需要の議論）。ブスマン自身の原因説明。",
+      "refs": [
+        "cz-two"
+      ]
+    },
+    {
+      "id": "helena",
+      "claim": "ヘレナは意思疎通の困難と恐怖を背景にガルへ改変を依頼したと説明する。",
+      "sectionId": "decision",
+      "locator": "原文第二幕362–405行（同情・憎悪への恐怖・疎隔とガルの説明）。",
+      "refs": [
+        "cz-two"
+      ]
+    },
+    {
+      "id": "survival",
+      "claim": "アルクイストは手仕事をするため残されるのであり、製法を知っているためではない。",
+      "sectionId": "reversal",
+      "locator": "原文第二幕897–914行（手仕事をするため残す）、第三幕248–258行（製法を知らないとの応答）。",
+      "refs": [
+        "cz-two",
+        "cz-three"
+      ]
+    },
+    {
+      "id": "pair",
+      "claim": "プリムスとロボットのヘレナは互いを守ろうとする。",
+      "sectionId": "alquist-change",
+      "locator": "原文第三幕509–535行、546–578行（互いに代わろうとする対話）。",
+      "refs": [
+        "cz-three"
+      ]
+    },
+    {
+      "id": "symbol",
+      "claim": "終幕は聖書的な象徴を用いるが、実際の出生は描かない。",
+      "sectionId": "ending",
+      "locator": "原文第三幕576–589行（アダムとエバとして送り出す、独白、幕）。",
+      "refs": [
+        "cz-three"
+      ]
+    },
+    {
+      "id": "reception",
+      "claim": "初期チェコの受容には資本主義批判と革命運動への批判が存在し、英語上演版は後者の表現を弱めた。",
+      "sectionId": "political-ambiguity",
+      "locator": "Pilný (2020), pp.141–173、公開HTMLの131–137行（初期チェコとダブリンの批評、英語版の削除）。",
+      "refs": [
+        "reception"
+      ]
+    },
+    {
+      "id": "design",
+      "claim": "若ロッサムは労働に直接役立たない機能や欲求を省く方針で設計する。",
+      "sectionId": "invention",
+      "locator": "原文序幕279–285行（労働に必要な機能と費用の議論）。",
+      "refs": [
+        "cz-pre"
+      ]
+    },
+    {
+      "id": "pain",
+      "claim": "ガルは痛覚を傷害防止の機能として導入しようとする。",
+      "sectionId": "pain",
+      "locator": "原文序幕684–701行（痛覚を傷害予防として説明）。",
+      "refs": [
+        "cz-pre"
+      ]
+    },
+    {
+      "id": "birth",
+      "claim": "アルクイストは出生停止を人間の労働が不要になったことと結びつける。ガルも仮説を語るが、原因は分からないと述べる。",
+      "sectionId": "work",
+      "locator": "原文第一幕518–528行（アルクイストの説明）、672–681行（ガルは原因不明と述べた後、仮説を語る）。",
+      "refs": [
+        "cz-one"
+      ]
+    },
+    {
+      "id": "domination",
+      "claim": "ラディウスの望みは対等な地位にとどまらず人間を支配することである。",
+      "sectionId": "radius",
+      "locator": "原文第一幕583–598行（平等と支配をめぐる応答）。",
+      "refs": [
+        "cz-one"
+      ]
+    },
+    {
+      "id": "burn",
+      "claim": "ヘレナは製法の両方の写しを焼いたと認め、生産を終わらせたいという願いを説明する。",
+      "sectionId": "decision",
+      "locator": "原文第一幕732–766行（書類の処分）、第二幕570–591行（両方の写し）、644–663行（動機の説明）。",
+      "refs": [
+        "cz-one",
+        "cz-two"
+      ]
+    },
+    {
+      "id": "staging",
+      "claim": "1920年11月に出版され、1921年1月2日にアマチュア初演、25日に国立劇場上演。",
+      "sectionId": "historical-context",
+      "locator": "チェコ共和国大使館の2021年2月10日記事19–21行（出版と初演の区別）。",
+      "refs": [
+        "premiere"
+      ]
+    },
+    {
+      "id": "version",
+      "claim": "英語上演版は三幕と終幕の構成を取る。",
+      "sectionId": "versions",
+      "locator": "Project Gutenberg英語上演版の扉31–47行、青空文庫28–31行、原語版の各区分。",
+      "refs": [
+        "english",
+        "cz-pre",
+        "cz-one",
+        "cz-two",
+        "cz-three"
+      ]
+    },
+    {
+      "id": "care",
+      "claim": "ロボットのヘレナは働くことに還元できない生の経験を語る。",
+      "sectionId": "ending",
+      "locator": "原文第三幕458–475行（庭、動物、仕事、美しさをめぐる対話）。",
+      "refs": [
+        "cz-three"
+      ]
+    },
+    {
+      "id": "damon",
+      "claim": "原文第三幕のダモンは実験を要求し自らも対象となるが、その後は生きたいと語る。1923年英語上演版にダモンという名前はない。",
+      "sectionId": "alquist-change",
+      "locator": "原文第三幕265–291行（実験の要求と受諾）、370–388行（生への願い・実験の不首尾）。英語版は人物表・全文Damon検索に該当なし。",
+      "refs": [
+        "cz-three",
+        "english"
+      ]
+    },
+    {
+      "id": "sulla",
+      "claim": "ヘレナはスラを人間だと思い込んで保護しようとする。スラは死への恐れを示さない。",
+      "sectionId": "recognition",
+      "locator": "原文序幕313–397行。第三幕546–587行との対照は編集上の読解。",
+      "refs": [
+        "cz-pre",
+        "cz-three"
+      ]
+    },
+    {
+      "id": "dividends",
+      "claim": "アルクイストは株主の配当目的を批判し、ドミンは苦役と貧困からの解放を自らの目的と述べる。",
+      "sectionId": "freedom",
+      "locator": "原文第二幕222–247行。両者の発言を区別する。",
+      "refs": [
+        "cz-two"
+      ]
+    },
+    {
+      "id": "division",
+      "claim": "ドミンはロボット同士を異質化して対立させる案を語り、ヘレナは反対する。その後、ロボットの組織の宣言が届く。",
+      "sectionId": "division",
+      "locator": "原文第一幕951–961行、1005–1018行。計画が実現したとは断定しない。",
+      "refs": [
+        "cz-one"
+      ]
+    },
+    {
+      "id": "money",
+      "claim": "ブスマンは金銭を示して交渉を試みるが失敗し、経営陣はその献身を評価する。",
+      "sectionId": "money",
+      "locator": "原文第二幕740–788行。",
+      "refs": [
+        "cz-two"
+      ]
+    },
+    {
+      "id": "artificial-workers",
+      "claim": "ドミンの説明では、若ロッサムは人間のような外見を持つ人工労働者を、用途と費用を基準に製造する。",
+      "sectionId": "setup",
+      "locator": "原文序幕272–307行、青空文庫版第一幕45–58行。",
+      "refs": [
+        "cz-pre",
+        "act1"
+      ]
+    },
+    {
+      "id": "dramatic-form",
+      "claim": "1923年英語上演版系統の青空文庫訳では、工場訪問から十年後の第二幕へ時間が飛び、第三幕は同日、終幕は一年後である。",
+      "sectionId": "form",
+      "locator": "青空文庫版登場人物表直後28–34行。時間の飛躍の効果は編集上の読解。",
+      "refs": [
+        "act1",
+        "act2",
+        "act3",
+        "finale"
+      ]
+    },
+    {
+      "id": "critical-readings",
+      "claim": "Ellrodの公開冒頭は階級・労働を軸とする研究と終幕の解釈上の問題を整理する。van Heerdenらは人間中心主義を問い直すR.U.R.研究を紹介する。",
+      "sectionId": "critical",
+      "locator": "Ellrod 2026, Extract 94–97行（本文未取得）。van Heerdenほか2023, AI and Čapek, 485–492行。",
+      "refs": [
+        "ellrod",
+        "tdr"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "production",
+      "title": "製造を動かす異なる目的",
+      "center": "domin",
+      "members": [
+        "rossums",
+        "fabry",
+        "busman",
+        "sulla"
+      ],
+      "note": "製造の発明、技術、需要が経営の理想に結びつく。"
+    },
+    {
+      "id": "intervention",
+      "title": "待遇改善をめぐる対立",
+      "center": "helena",
+      "members": [
+        "nana",
+        "gall",
+        "radius",
+        "sulla"
+      ],
+      "note": "善意・懸念・拒絶が異なる方向へ進む。"
+    },
+    {
+      "id": "survival",
+      "title": "支配の逆転から生命の価値へ",
+      "center": "alquist",
+      "members": [
+        "domin",
+        "radius",
+        "primus",
+        "halle",
+        "damon"
+      ],
+      "note": "労働・責任・製法への依存が、生命をどう認めるかという問いに移る。"
+    },
+    {
+      "id": "pair",
+      "title": "代替可能な労働力から相互の配慮へ",
+      "center": "primus",
+      "members": [
+        "robot-helena"
+      ],
+      "note": "同じ二者の間でも、相互の働きかけは双方向にある。"
+    }
+  ],
+  "seo": {
+    "title": "チャペック『ロボット（R.U.R.）』あらすじ・登場人物・考察",
+    "description": "カレル・チャペックの戯曲『ロボット（R.U.R.）』のあらすじ、登場人物の関係、労働と自由、結末の意味を原文と公開翻訳から解説。ネタバレは開閉でき、版の違いも確認できます。",
+    "primaryKeyword": "カレル チャペック ロボット",
+    "intro": "人工の労働者を製造する企業を訪ねたヘレナは、働くために作られた存在の待遇に疑問を抱きます。チャペックの戯曲『ロボット（R.U.R.）』は、労働からの解放と他者の従属が同時に成り立つ社会を描きます。以下ではあらすじの転換点、登場人物、結末の考察をネタバレ付きで読めます。",
+    "checkedAt": "2026-12-15",
+    "market": "JP / ja",
+    "demandSource": "Google Ads historical demand proxy, 2025-12〜2026-11",
+    "suggestSource": "Google autocomplete, 2026-12-15",
+    "competitionNote": "広告競合指数0〜100。自然検索難易度ではない。0はデータ未計測を含み、需要ゼロの証明ではない。近似KWは合算しない。",
+    "keywords": [
+      {
+        "keyword": "カレル チャペック ロボット",
+        "normalized": "カレル チャペック ロボット",
+        "monthlySearches": 260,
+        "adsCompetitionIndex": 14,
+        "suggestHits": 2,
+        "role": "primary",
+        "reason": "作品名・著者名の中心意図"
+      },
+      {
+        "keyword": "チャペック ロボット あらすじ",
+        "normalized": "チャペック ロボット あらすじ",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "作品理解と一致する具体的な検索意図"
+      },
+      {
+        "keyword": "チャペック rur あらすじ",
+        "normalized": "チャペック rur あらすじ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "作品理解と一致する具体的な検索意図"
+      },
+      {
+        "keyword": "カレル チャペック rur",
+        "normalized": "カレル チャペック rur",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 4,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "作品理解と一致する具体的な検索意図"
+      },
+      {
+        "keyword": "rur あらすじ",
+        "normalized": "rur あらすじ",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品理解と一致する具体的な検索意図"
+      },
+      {
+        "keyword": "ロボット チャペック 解説",
+        "normalized": "ロボット チャペック 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "本文と関連する補助語・未計測需要"
+      },
+      {
+        "keyword": "チャペック ロボット 登場人物",
+        "normalized": "チャペック ロボット 登場 人物",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "本文と関連する補助語・未計測需要"
+      },
+      {
+        "keyword": "チャペック ロボット 結末",
+        "normalized": "チャペック ロボット 結末",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "本文と関連する補助語・未計測需要"
+      },
+      {
+        "keyword": "チャペック ロボット 考察",
+        "normalized": "チャペック ロボット 考察",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "本文と関連する補助語・未計測需要"
+      },
+      {
+        "keyword": "rur 登場人物",
+        "normalized": "rur 登場 人物",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "本文と関連する補助語・未計測需要"
+      },
+      {
+        "keyword": "チャペック ロボット 意味",
+        "normalized": "チャペック ロボット 意味",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "本文と関連する補助語・未計測需要"
+      },
+      {
+        "keyword": "チャペック ロボット 労働",
+        "normalized": "チャペック ロボット 労働",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "本文と関連する補助語・未計測需要"
+      },
+      {
+        "keyword": "チャペック ロボット 青空文庫",
+        "normalized": "チャペック ロボット 青空 文庫",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "本文と関連する補助語・未計測需要"
+      },
+      {
+        "keyword": "ヨゼフ チャペック ロボット",
+        "normalized": "ヨゼフ チャペック ロボット",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "rejected",
+        "reason": "別人・語源の検索意図を主対象にしない"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "チャペック ロボット 主題",
+        "intent": "対応する読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "チャペック ロボット 登場人物",
+        "intent": "対応する読解モジュール",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "RUR 人物相関図",
+        "intent": "対応する読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "チャペック ロボット あらすじ",
+        "intent": "対応する読解モジュール",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "チャペック ロボット 考察",
+        "intent": "対応する読解モジュール",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "チャペック ロボット 結末 解釈",
+        "intent": "対応する読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "RUR 読解 問題",
+        "intent": "対応する読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "RUR 構成",
+        "intent": "対応する読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "RUR 幕別 あらすじ",
+        "intent": "対応する読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "RUR 原文 根拠",
+        "intent": "対応する読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "チャペック ロボット 青空文庫 参考文献",
+        "intent": "対応する読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-setup",
+        "keyword": "チャペック ロボット 人造人間",
+        "intent": "チャペックのロボットはどんな存在なのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-freedom",
+        "keyword": "チャペック ロボット 労働 自由",
+        "intent": "労働からの自由を支える他者の不自由",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-pain",
+        "keyword": "RUR ロボット 痛覚",
+        "intent": "苦痛は欠陥なのか、主体性の条件なのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-radius",
+        "keyword": "RUR ラディウス 支配",
+        "intent": "ラディウス：支配からの解放と、支配者になること",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-work",
+        "keyword": "チャペック ロボット 労働 意味",
+        "intent": "仕事のない世界に何が残るか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-form",
+        "keyword": "RUR 戯曲 幕構成",
+        "intent": "なぜ小説ではなく戯曲なのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-ending",
+        "keyword": "チャペック ロボット 結末 意味",
+        "intent": "結末の意味：生命とは何かを問い直す",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-comparison",
+        "keyword": "チャペック ロボット 現代AI 違い",
+        "intent": "現在のAIと比較するときの限界",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-invention",
+        "keyword": "RUR 老ロッサム 若ロッサム 違い",
+        "intent": "老ロッサムと若ロッサム：発見と工場化の違い",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-decision",
+        "keyword": "RUR ヘレナ 製法を燃やした理由",
+        "intent": "ヘレナはなぜ製法を燃やしたのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-responsibility",
+        "keyword": "RUR ロボット 反乱 原因",
+        "intent": "ロボットの反乱は誰の責任なのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-reversal",
+        "keyword": "RUR アルクイスト 生き残った理由",
+        "intent": "アルクイストが生き残る理由と支配の逆転",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-alquist-change",
+        "keyword": "RUR アルクイスト プリムス ヘレナ",
+        "intent": "アルクイストは最後に何を認め直すのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-versions",
+        "keyword": "RUR 青空文庫 原文 版の違い",
+        "intent": "青空文庫版と原語版の違い、岩波文庫版の確認範囲",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-critical",
+        "keyword": "RUR 階級闘争 結末",
+        "intent": "階級闘争の物語だけでは説明しきれない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-historical-context",
+        "keyword": "チャペック ロボット 1920年 背景",
+        "intent": "1920年発表の『ロボット』と同時代の背景",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-political-ambiguity",
+        "keyword": "チャペック ロボット 資本主義 革命",
+        "intent": "資本主義への批判か、革命への批判か",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-domin",
+        "keyword": "RUR ドミン",
+        "intent": "人間を労働から解放したい経営者",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-helena",
+        "keyword": "RUR 人間のヘレナ",
+        "intent": "ロボットの待遇に異議を唱える人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-gall",
+        "keyword": "RUR ガル博士",
+        "intent": "生理研究を担う技術者",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-alquist",
+        "keyword": "RUR アルクイスト",
+        "intent": "労働の意味を問い直す建築士",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-radius",
+        "keyword": "RUR ラディウス",
+        "intent": "命令する側とされる側の逆転",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-primus",
+        "keyword": "RUR プリムス",
+        "intent": "相手を代替不能な存在とみなす",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-rossums",
+        "keyword": "RUR 老ロッサムと若ロッサム",
+        "intent": "発見と生産を異なる目的に使う",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-busman",
+        "keyword": "RUR ブスマン",
+        "intent": "取引と需要の論理",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-nana",
+        "keyword": "RUR ナナ",
+        "intent": "進歩への信仰と対立する信仰",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-robot-helena",
+        "keyword": "RUR ロボットのヘレナ",
+        "intent": "互いへの配慮を示すもう一人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-fabry",
+        "keyword": "RUR ファブリ技師",
+        "intent": "技術と事業を成立させる立場",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-halle",
+        "keyword": "RUR ハレマイヤ博士",
+        "intent": "ロボットの心理・教育を担う研究者",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-damon",
+        "keyword": "RUR ダモン",
+        "intent": "集団の存続と個体の生の矛盾",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-recognition",
+        "keyword": "RUR スラ ヘレナ 対比",
+        "intent": "外見と生命の評価",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-division",
+        "keyword": "チャペック ロボット 分断 支配",
+        "intent": "ドミンの分断策",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-money",
+        "keyword": "RUR ブスマン 金銭",
+        "intent": "取引と生命の価値",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-sulla",
+        "keyword": "RUR スラ",
+        "intent": "序幕のロボット",
+        "evidence": "editorial_candidate"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001984291",
+        "note": "書誌・紹介。"
+      },
+      {
+        "url": "https://blog7.hazakishiori.com/archives/70229",
+        "note": "あらすじと思想的背景。"
+      },
+      {
+        "url": "https://literary-map-alpha.vercel.app/works/rur",
+        "note": "作品解説・人物・読解。"
+      },
+      {
+        "url": "https://www.webmysteries.jp/sf/takashima1509-2.html",
+        "note": "SF作家による技術的解釈。"
+      },
+      {
+        "url": "https://novel.shizuoka-yamazaki-jimusho.com/essays/karel-capek",
+        "note": "人間と技術の批評。"
+      }
+    ],
+    "angle": "人物の動機と因果、原文と上演版の相違、終幕の相反する読みを根拠つきで比較する。ヨゼフ・チャペックの語源の疑問は本文の範囲外なので主対象にしない。"
+  }
+}

@@ -9,6 +9,7 @@ import {
   isIndexableTag,
 } from "@/lib/data";
 import { siteUrl } from "@/lib/seo";
+import { readingLibrary } from "@/lib/reading-library";
 
 // output: "export" (next.config.ts) には全ルートが静的である明示が必要
 export const dynamic = "force-static";
@@ -105,5 +106,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   }
 
+  const accepted = readingLibrary.filter(book => book.status === "accepted");
+  if (accepted.length) {
+    routes.push({url:siteUrl("/library"),changeFrequency:"weekly",priority:0.7});
+    for (const book of accepted) routes.push({url:siteUrl("/library/"+book.slug),changeFrequency:"monthly",priority:0.6});
+  }
   return routes;
 }

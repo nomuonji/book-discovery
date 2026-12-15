@@ -7,6 +7,7 @@ import "./editorial-interior.css";
 import { getAllCategories, getStats } from "@/lib/data";
 import { homeDescription } from "@/lib/descriptions";
 import { MobileNav } from "@/components/MobileNav";
+import { hasReadingLibrary } from "@/lib/reading-library";
 import { DEFAULT_OG_IMAGE, siteUrl } from "@/lib/seo";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
@@ -81,12 +82,13 @@ function Header() {
             </div>
           </div>
           <Link href="/paths/" className="hover:text-[var(--accent)] transition-colors">読書パス</Link>
+          {hasReadingLibrary && <Link href="/library/" className="hover:text-[var(--accent)] transition-colors">書籍解説</Link>}
           <Link href="/recommend/" className="hover:text-[var(--accent)] transition-colors">おすすめを探す</Link>
         </nav>
 
         {/* Mobile nav button */}
         <div className="flex md:hidden items-center gap-2">
-          <MobileNav />
+          <MobileNav hasReadingLibrary={hasReadingLibrary} />
         </div>
       </div>
 

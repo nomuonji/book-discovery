@@ -1,0 +1,64 @@
+name: Reading library verification
+on:
+  pull_request:
+    paths:
+      - 'src/app/library/**'
+      - 'src/data/reading-library/**'
+      - 'src/lib/reading-library.ts'
+      - 'src/app/sitemap.ts'
+      - 'src/lib/jsonld.ts'
+      - 'src/components/JsonLd.tsx'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'scripts/verify-reading-library.mjs'
+      - 'scripts/finalize-reading-library.mjs'
+      - 'src/app/layout.tsx'
+      - 'src/components/MobileNav.tsx'
+      - 'scripts/verify-reading-library-browser.mjs'
+      - '.github/workflows/reading-library-check.yml'
+permissions:
+  contents: read
+concurrency:
+  group: reading-library-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    # Pin the runner release: ubuntu-latest can change its apt repositories.
+    # Keep Chromium installation and browser verification mandatory.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Record dependency vulnerability details
+        run: |
+          mkdir -p reading-library-check
+          npm audit --json > reading-library-check/npm-audit-all.json || true
+          npm audit --omit=dev --json > reading-library-check/npm-audit-production.json || true
+          node -e 'for(const f of ["npm-audit-all","npm-audit-production"]){const a=require("./reading-library-check/"+f+".json");if(a.error||!a.metadata)throw Error("Audit unavailable: "+f);console.log(f, JSON.stringify(a.metadata.vulnerabilities));for(const [name,v] of Object.entries(a.vulnerabilities||{})){if(["critical","high"].includes(v.severity))console.log(name,v.severity,JSON.stringify(v.via),JSON.stringify(v.fixAvailable));}}'
+      - name: Verify default production export (drafts excluded)
+        run: npm run build && npm run verify:seo && npm run verify:descriptions
+      - name: Build explicit editorial preview
+        env:
+          READING_LIBRARY_PREVIEW: '1'
+        run: npm run build
+      - run: npm run verify:seo
+      - run: npm run verify:descriptions
+      - run: npm run seo:library > reading-library-check/seo-report.txt
+      # Install browser tooling outside the app dependency graph: npm ci already resolved it.
+      - name: Install isolated pinned Playwright
+        run: |
+          npm install --prefix "$RUNNER_TEMP/reading-library-browser" --no-save --package-lock=false playwright@1.58.2
+          ln -s "$RUNNER_TEMP/reading-library-browser/node_modules/playwright" node_modules/playwright
+          "$RUNNER_TEMP/reading-library-browser/node_modules/.bin/playwright" install --with-deps chromium
+      - run: node scripts/verify-reading-library-browser.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reading-library-browser
+          path: reading-library-check/
+          if-no-files-found: ignore

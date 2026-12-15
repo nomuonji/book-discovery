@@ -4,17 +4,19 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "tsx scripts/verify-purchase-links.ts && next build",
+    "build": "node scripts/verify-reading-library.mjs && tsx scripts/verify-purchase-links.ts && next build && node scripts/finalize-reading-library.mjs",
+    "verify:library": "node scripts/verify-reading-library.mjs",
     "start": "next start",
     "lint": "eslint",
     "verify:seo": "node scripts/verify-seo.mjs",
     "verify:descriptions": "node scripts/verify-descriptions.mjs",
     "bot:dry-run": "tsx bot/post.ts --dry-run",
     "bot:preview": "tsx bot/post.ts --preview=3",
-    "bot:post": "tsx bot/post.ts"
+    "bot:post": "tsx bot/post.ts",
+    "seo:library": "node scripts/verify-reading-library.mjs --seo-report"
   },
   "dependencies": {
-    "next": "16.3.0",
+    "next": "16.5.1",
     "react": "19.2.8",
     "react-dom": "19.2.8"
   },
@@ -24,7 +26,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.3.0",
+    "eslint-config-next": "16.5.1",
     "tailwindcss": "^4",
     "tsx": "^4.23.8",
     "typescript": "^5"

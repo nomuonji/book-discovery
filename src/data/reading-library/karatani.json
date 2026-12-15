@@ -1219,5 +1219,444 @@
         "nihon"
       ]
     }
-  ]
+  ],
+  "seo": {
+    "title": "柄谷行人『世界史の構造』の要旨と交換様式A〜Dの解説",
+    "description": "柄谷行人『世界史の構造』を読むための解説。交換様式A・B・C・D、資本＝ネーション＝国家、世界共和国の関係を公開資料と図解で整理。原著未確認の範囲も明示します。",
+    "primaryKeyword": "世界史の構造",
+    "intro": "『世界史の構造』の中核は、社会の歴史を生産様式だけでなく交換様式から考え直すことです。ここではA・B・C・Dの違いと資本・ネーション・国家の結びつきを、確認できた資料に基づいて解説します。全章の要約ではありません。",
+    "checkedAt": "2026-12-15",
+    "market": "JP / ja",
+    "demandSource": "Google Ads historical demand proxy, 2025-12〜2026-11",
+    "suggestSource": "Google autocomplete, 2026-12-15",
+    "competitionNote": "広告競合指数0〜100。自然検索難易度ではない。0はデータ未計測を含み、需要ゼロの証明ではない。近似KWは合算しない。",
+    "keywords": [
+      {
+        "keyword": "世界史の構造",
+        "normalized": "世界 史 の 構造",
+        "monthlySearches": 390,
+        "adsCompetitionIndex": 16,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "作品名・著者名の中心意図"
+      },
+      {
+        "keyword": "世界史の構造 要約",
+        "normalized": "世界 史 の 構造 要約",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "作品理解と一致する具体的な検索意図"
+      },
+      {
+        "keyword": "世界史の構造 を読む",
+        "normalized": "世界 史 の 構造 を 読む",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 19,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "作品理解と一致する具体的な検索意図"
+      },
+      {
+        "keyword": "世界史の構造 解説",
+        "normalized": "世界 史 の 構造 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "本文と関連する補助語・未計測需要"
+      },
+      {
+        "keyword": "世界史の構造 わかりやすく",
+        "normalized": "世界 史 の 構造 わかり やすく",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "本文と関連する補助語・未計測需要"
+      },
+      {
+        "keyword": "柄谷行人 交換様式とは",
+        "normalized": "柄谷 行人 交換 様式 と は",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "support",
+        "reason": "本文と関連する補助語・未計測需要"
+      },
+      {
+        "keyword": "柄谷行人 交換様式論",
+        "normalized": "柄谷 行人 交換 様式 論",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "support",
+        "reason": "本文と関連する補助語・未計測需要"
+      },
+      {
+        "keyword": "柄谷行人 交換様式d",
+        "normalized": "柄谷 行人 交換 様式 d",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 3,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "作品理解と一致する具体的な検索意図"
+      },
+      {
+        "keyword": "交換様式 a b c d",
+        "normalized": "交換 様式 abcd",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品理解と一致する具体的な検索意図"
+      },
+      {
+        "keyword": "交換様式d わかりやすく",
+        "normalized": "交換 様式 d わかり やすく",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "本文と関連する補助語・未計測需要"
+      },
+      {
+        "keyword": "資本 ネーション 国家 柄谷行人",
+        "normalized": "資本 ネーション 国家 柄谷 行人",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "本文と関連する補助語・未計測需要"
+      },
+      {
+        "keyword": "柄谷行人 世界共和国",
+        "normalized": "柄谷 行人 世界 共和国",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "本文と関連する補助語・未計測需要"
+      },
+      {
+        "keyword": "世界史の構造 pdf",
+        "normalized": "世界 史 の 構造 pdf",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "rejected",
+        "reason": "PDFの入手意図に対応しない"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "世界史の構造 要旨",
+        "intent": "対応する読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "交換様式 a b c d",
+        "intent": "対応する読解モジュール",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "資本 ネーション 国家 関係図",
+        "intent": "対応する読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "世界史の構造 解説",
+        "intent": "対応する読解モジュール",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "世界史の構造 読解 問題",
+        "intent": "対応する読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "世界史の構造 目次",
+        "intent": "対応する読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "世界史の構造 章別 読解",
+        "intent": "対応する読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "世界史の構造 参考文献",
+        "intent": "対応する読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-shift",
+        "keyword": "柄谷行人 生産様式 交換様式 違い",
+        "intent": "生産から交換へ、何が変わるのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-triad",
+        "keyword": "資本 ネーション 国家 柄谷行人",
+        "intent": "資本・ネーション・国家を別々に考えない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-history",
+        "keyword": "交換様式 世界史の変化",
+        "intent": "歴史は交換様式の置き換えではなく、優勢な組み合わせの変化として読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-d",
+        "keyword": "柄谷行人 交換様式D とは",
+        "intent": "Dはなぜ共同体への回帰ではないのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-critique",
+        "keyword": "世界史の構造 批判",
+        "intent": "理論としての魅力と歴史叙述の検証",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-association",
+        "keyword": "柄谷行人 アソシエーション 交換様式D 違い",
+        "intent": "自発的な共同活動とDは同じではない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-religion",
+        "keyword": "柄谷行人 普遍宗教 交換様式D",
+        "intent": "なぜ歴史の本に宗教が登場するのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-comparison",
+        "keyword": "柄谷行人 マルクス 交換様式",
+        "intent": "マルクスを読む視点はどう変わるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-sedentary",
+        "keyword": "交換様式A 定住革命",
+        "intent": "定住はなぜ互酬を考える鍵になるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-world-money",
+        "keyword": "柄谷行人 貨幣 交換力",
+        "intent": "貨幣を持つ側はなぜ有利なのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-world-empire",
+        "keyword": "柄谷行人 世界帝国",
+        "intent": "世界史を西欧への一本道にしない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-industrial-capital",
+        "keyword": "柄谷行人 産業資本 自由労働",
+        "intent": "自由な労働契約と支配は両立する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-systems",
+        "keyword": "世界帝国 世界経済 違い",
+        "intent": "世界＝帝国と世界＝経済を比較する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-gift-magic",
+        "keyword": "柄谷行人 贈与 呪術",
+        "intent": "返礼の義務はどこから来るのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-recurrence",
+        "keyword": "柄谷行人 世界史 反復",
+        "intent": "自由主義と帝国主義はなぜ反復するのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-intellectual-background",
+        "keyword": "柄谷行人 国家論 宇野経済学",
+        "intent": "思想の出発点：国家を経済の影にしない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-nam",
+        "keyword": "柄谷行人 NAM アソシエーション",
+        "intent": "理論が運動と衝突するところ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-metabolism",
+        "keyword": "柄谷行人 人間と自然の交換",
+        "intent": "自然との交換を見落とさない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-nation-aesthetics",
+        "keyword": "柄谷行人 ネーション 美学",
+        "intent": "なぜネーションは美学の問題なのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-regulative-d",
+        "keyword": "交換様式D 統制的理念",
+        "intent": "Dを制度の設計図にしない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-world-republic",
+        "keyword": "柄谷行人 世界共和国 世界帝国 違い",
+        "intent": "世界共和国は世界帝国とどう違うか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-periphery",
+        "keyword": "柄谷行人 世界帝国 亜周辺",
+        "intent": "帝国の中心から離れることで何が変わるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-later-revision",
+        "keyword": "柄谷行人 力と交換様式 A D 変化",
+        "intent": "2026年の補足：なぜAに力点を移したのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-read-the-knot",
+        "keyword": "資本 ネーション 国家 相互補完",
+        "intent": "経済政策を変えるだけでは体制が変わらない理由",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-hegel-question",
+        "keyword": "柄谷行人 世界史の構造 ヘーゲル",
+        "intent": "なぜヘーゲルを読み直すのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-a",
+        "keyword": "柄谷行人 交換様式A",
+        "intent": "互酬",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-b",
+        "keyword": "柄谷行人 交換様式B",
+        "intent": "服従と保護",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-c",
+        "keyword": "柄谷行人 交換様式C",
+        "intent": "商品交換",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-d",
+        "keyword": "柄谷行人 交換様式D",
+        "intent": "自由な互酬・既存秩序への対抗",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-nation",
+        "keyword": "柄谷行人 ネーション",
+        "intent": "近代の共同性",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-state",
+        "keyword": "柄谷行人 国家",
+        "intent": "保護を伴う支配",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-capital",
+        "keyword": "柄谷行人 資本",
+        "intent": "増殖を目指す価値",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-pooling",
+        "keyword": "柄谷行人 共同寄託",
+        "intent": "遊動生活の資源共有",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-money",
+        "keyword": "柄谷行人 貨幣",
+        "intent": "交換できる力",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-empire",
+        "keyword": "柄谷行人 世界＝帝国",
+        "intent": "政治的統合を軸とする世界システム",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-economy",
+        "keyword": "柄谷行人 世界＝経済",
+        "intent": "市場関係を軸とする世界システム",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-metabolism",
+        "keyword": "柄谷行人 自然との交換",
+        "intent": "物質代謝",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-imagination",
+        "keyword": "柄谷行人 想像力",
+        "intent": "直接経験できない共同性",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-regulative",
+        "keyword": "柄谷行人 統制的理念",
+        "intent": "実現済みの制度ではなく行為を方向づける理念",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-triadic-circuit",
+        "keyword": "柄谷行人 資本＝ネーション＝国家",
+        "intent": "互いの欠点を補う三つの力",
+        "evidence": "editorial_candidate"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://book.asahi.com/jinbun/article/15756518",
+        "note": "著者インタビュー。著者の説明に強い。"
+      },
+      {
+        "url": "https://www.law.nihon-u.ac.jp/library/recommend/11726",
+        "note": "大学の推薦解説。中心テーマに強い。"
+      },
+      {
+        "url": "https://alzhacker.com/sekaishi-no-kouzou/",
+        "note": "書籍要約。網羅性の競合。"
+      },
+      {
+        "url": "https://harmonic-society.net/books/sekaishi-no-kozo/",
+        "note": "哲学解説。理論と批判を扱う。"
+      }
+    ],
+    "angle": "交換様式の比較・三者の相互補完・後年の理論修正と本書を区別する。確認できない章は全編要約を約束しない。"
+  }
 }

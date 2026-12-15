@@ -87,7 +87,7 @@
       }
     ]
   },
-  "scope": "全作品（前篇52章、後篇74章、各序文）を完成対象とする。原語公開版の目次と17章・前篇序文の重点箇所を部分確認。全巻本文の精読・牛島訳固有の表現・独立査読は未完。ISBNは第1巻を代表値として登録、全6巻の対応は巻別構成に記載。",
+  "scope": "全作品（前篇52章、後篇74章、各序文）を完成対象とする。原語公開版の目次と30章・前篇序文の重点箇所を部分確認。全巻本文の精読・牛島訳固有の表現・独立査読は未完。ISBNは第1巻を代表値として登録、全6巻の対応は巻別構成に記載。",
   "question": "人は物語によって生き方を作るとき、他者の現実や自分の名声とどう向き合うのか。",
   "thesis": "騎士道物語を現実へ持ち込む読者の冒険は、後篇で自分自身が読まれる物語の主人公の冒険へ変わる。善意と結果、認識と他者の判断、名声と自己像の緊張が全作品を理解する入口になる。現時点の編集上の仮説であり、全章の検収を経て確定する。",
   "thesisRefs": [
@@ -317,6 +317,66 @@
       "checked": "2026-12-15",
       "evidenceClass": "同一原典の章別参照",
       "accessNote": "437–459、549–571行。司法と自由の議論、解放後の要求と拒絶。"
+    },
+    {
+      "id": "p1-sierra",
+      "title": "前篇23・25・26章",
+      "url": "https://www.cervantesvirtual.com/obra-visor/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/html/05f86699-4b53-4d9b-8ab8-b40ab63fb0b3_5.html",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "抽出本文の確認箇所：23章14–39、110–112行、25章233–243行、26章362–366行。"
+    },
+    {
+      "id": "p1-dorotea",
+      "title": "前篇28〜30章",
+      "url": "https://www.cervantesvirtual.com/obra-visor/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/html/05f86699-4b53-4d9b-8ab8-b40ab63fb0b3_6.html",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "抽出本文の確認箇所：28章92–94行、29章99–112・128–136行、30章224–259行。"
+    },
+    {
+      "id": "p1-curiosity",
+      "title": "前篇33〜35章",
+      "url": "https://www.cervantesvirtual.com/obra-visor/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/html/05f86699-4b53-4d9b-8ab8-b40ab63fb0b3_7.html",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "抽出本文の確認箇所：33章33–39・114–121行、34章343–345行、35章350–367・419–425行。"
+    },
+    {
+      "id": "p1-arms",
+      "title": "前篇38章",
+      "url": "https://www.cervantesvirtual.com/obra-visor/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/html/05f86699-4b53-4d9b-8ab8-b40ab63fb0b3_8.html",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "抽出本文の確認箇所：19–24行。"
+    },
+    {
+      "id": "p1-canon",
+      "title": "前篇47章",
+      "url": "https://www.cervantesvirtual.com/obra-visor/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/html/05f86699-4b53-4d9b-8ab8-b40ab63fb0b3_9.html",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "抽出本文の確認箇所：397–410行、458–461行。"
+    },
+    {
+      "id": "p1-prison",
+      "title": "前篇48・49章",
+      "url": "https://www.cervantesvirtual.com/obra-visor/el-ingenioso-hidalgo-don-quijote-de-la-mancha-6/html/05f86699-4b53-4d9b-8ab8-b40ab63fb0b3_10.html",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "抽出本文の確認箇所：9–16行、40–57・62–69行。"
     }
   ],
   "concepts": [
@@ -426,6 +486,27 @@
       "refs": [
         "p1-narrator"
       ]
+    },
+    {
+      "id": "dorotea",
+      "name": "ドロテーア",
+      "label": "自分の苦境を語り、別の物語を演じる",
+      "explanation": "山中で自分の事情を説明した後、周囲に協力して架空の姫を演じる。",
+      "example": "前篇28〜30章。",
+      "refs": [
+        "p1-dorotea"
+      ]
+    },
+    {
+      "id": "canon",
+      "name": "参事会員",
+      "label": "虚構の一貫性と読者の支持を考える批評者",
+      "explanation": "騎士道物語を批評し、芸術上の構成と商業上の要請の緊張を語る。",
+      "example": "前篇47・48章。",
+      "refs": [
+        "p1-canon",
+        "p1-prison"
+      ]
     }
   ],
   "relations": [
@@ -511,6 +592,23 @@
       "refs": [
         "p1-marcela",
         "p1-prisoners"
+      ]
+    },
+    {
+      "from": "dorotea",
+      "to": "quixote",
+      "label": "騎士道の筋書きを演じ、行動を導く",
+      "refs": [
+        "p1-dorotea"
+      ]
+    },
+    {
+      "from": "canon",
+      "to": "quixote",
+      "label": "騎士道物語の価値をめぐる批評の対照",
+      "refs": [
+        "p1-canon",
+        "p1-prison"
       ]
     }
   ],
@@ -668,6 +766,74 @@
         "p1-prisoners",
         "p1-marcela"
       ]
+    },
+    {
+      "id": "retreat",
+      "heading": "騎士がサンチョの推論を認めるとき",
+      "stance": "前篇23章の二つの対話",
+      "body": "囚人解放の後、主人公はサンチョの忠告を受け入れ、司法機関との衝突を避ける。ただし、恐怖のために退いたと人に話さないことを条件にする。さらに山中で荷物を見つけた際、盗賊の仕業という主人公の推測に対してサンチョは金が残っている点を指摘し、主人公はその推論を認める。何が事実かを訂正できることと、自分の名誉に関わる判断を変えられることは別である。また、持ち主を探さずに金を保持したいサンチョに対し、主人公は返還の義務を指摘する。二人を理想主義と現実主義という固定的な善悪に還元しない。",
+      "refs": [
+        "p1-sierra",
+        "p1-prisoners"
+      ]
+    },
+    {
+      "id": "imitation",
+      "heading": "狂気を演じることは、狂っていることと同じか",
+      "stance": "前篇25・26章の読解",
+      "body": "主人公は騎士アマディスの苦行とロランの狂乱を文学的な模範として比較する。サンチョが失恋などの原因はないと指摘すると、主人公は理由のない苦行こそ卓越した愛の証だと考える。次の章では自然を荒らす必要はないと考え、比較的穏やかなアマディスの模倣を選ぶ。この場面では誤認だけでなく、読んだ物語を手本にして意図的に行動を演出する働きが現れる。狂気の原因を医学的に確定する場面ではない。",
+      "refs": [
+        "p1-sierra"
+      ]
+    },
+    {
+      "id": "dorotea",
+      "heading": "自分の物語を語るドロテーアと、他人の物語を演じるドロテーア",
+      "stance": "前篇28・29・30章の対照",
+      "body": "ドロテーアは山中で自分が置かれた危険と苦境を説明する。彼女の語りを聞いたカルデーニオは、互いの苦境がドン・フェルナンドに関係することを明かす。その後ドロテーアは、騎士道物語の形式に通じていることを生かし、架空の姫として主人公に救援を求める。自分自身の問題を語る女性が、他人を動かすためには物語を作る側にもなる。架空の姫の出身地に矛盾が生じると、司祭が補足して話を続ける。後篇で他者が主人公の信じる世界を演出する仕組みの先例として読める。",
+      "refs": [
+        "p1-dorotea",
+        "p2-dulcinea"
+      ]
+    },
+    {
+      "id": "curiosity",
+      "heading": "信頼を確かめようとして信頼そのものを壊す",
+      "stance": "前篇33〜35章の挿話と本筋の関係",
+      "body": "宿で読まれる挿話ではアンセルモが妻カミラの貞節を試すため、友人ロターリオに働きかけを求める。ロターリオは友人の名誉と自分の名誉を損なう要求だと反論するが、試験を装い報告することになる。終盤ではアンセルモが誤った欲望から自分の不名誉を作ったと認める。確実な証拠を得たいという要求自体が、確かめようとする関係を変えてしまうという挿話である。第35章ではその朗読が主人公の夢の騒動で中断される。信頼についての独立した物語が、騎士道の筋書きを現実に持ち込む本筋と交錯する。",
+      "refs": [
+        "p1-curiosity"
+      ]
+    },
+    {
+      "id": "arms-letters",
+      "heading": "武芸と学問：苦労・報酬・価値をどう比較するか",
+      "stance": "前篇38章の登場人物の論証",
+      "body": "主人公は兵士の危険と報酬の不均衡を論じる。他方で、戦争も法律に従うため学問や法の知識なしには成立しないという反論も取り上げる。その上で、より大きな犠牲を求めるものほど高く評価すべきだという考えから、兵士の立場を高く置く。生命の危険という具体的な根拠と、負担の大きさが価値を決めるという規範的な前提は区別できる。これは主人公の演説であり、作者の政治的見解をそのまま示すと断定しない。",
+      "refs": [
+        "p1-arms"
+      ]
+    },
+    {
+      "id": "canon",
+      "heading": "騎士道物語の批判と、売れる物語の問題",
+      "stance": "前篇47・48章の司祭・参事会員の文学論",
+      "body": "参事会員は虚構そのものを否定するのではなく、読者が納得できる構成と、物語としての一貫性を求める。自ら騎士道物語を試作し評価も得たと語るが、少数の理解者より多数の読者を優先する商業上の圧力を気にして完成させない。よい文学と支持される文学をどう両立するかという問いが、物語中の批評として現れる。読者の趣味に対する彼の評価は一登場人物の主張であり、当時の市場の実測データではない。",
+      "refs": [
+        "p1-canon",
+        "p1-prison"
+      ]
+    },
+    {
+      "id": "cage",
+      "heading": "檻の中の騎士：反証があってもなぜ説明を変えないのか",
+      "stance": "前篇47〜49章の語り手とサンチョの対話",
+      "body": "主人公は読んだ騎士道物語にはない方法で運ばれることに戸惑うが、現代の魔法には新しい方法があるのかもしれないと考える。サンチョは人間の体臭や身体の欲求を手掛かりに、魔法ではなく人間の策略だと論じる。主人公はそれでも、自分は魔法にかかっていると信じることが良心を守るのに必要だと述べる。信念が守るものは世界についての説明だけではない。もし魔法でないと認めれば、助けを求める人々を放置しているという自分への評価が変わる。この自己理解が反証を受け入れにくくする。",
+      "refs": [
+        "p1-canon",
+        "p1-prison",
+        "p1-early"
+      ]
     }
   ],
   "arguments": [
@@ -764,6 +930,29 @@
       "refs": [
         "p1-machines",
         "p1-early"
+      ]
+    },
+    {
+      "q": "山中の苦行は風車の誤認とどう異なるか。",
+      "a": "風車では見ている物を誤認するが、苦行では模範とする文学上の人物を選び、行為を意図的に演じる。",
+      "refs": [
+        "p1-sierra",
+        "p1-early"
+      ]
+    },
+    {
+      "q": "参事会員が騎士道物語を書き続けないのはなぜか。",
+      "a": "構成上の理想に従うことと、多くの読者や観客に支持されることの緊張を恐れたため。",
+      "refs": [
+        "p1-prison"
+      ]
+    },
+    {
+      "q": "檻の中で主人公はなぜサンチョの反証を受け入れないのか。",
+      "a": "自分が魔法で拘束されていると信じることで、救済の使命を果たせない自分の良心を守ろうとする。",
+      "refs": [
+        "p1-canon",
+        "p1-prison"
       ]
     }
   ],
@@ -1097,12 +1286,16 @@
     },
     {
       "part": "前篇 第23章",
-      "title": "第23章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "騎士がサンチョの推論を認めるとき",
+      "sectionIds": [
+        "retreat"
+      ],
+      "note": "原語本文の重点箇所を確認し、論点解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-sierra",
+        "p1-prisoners"
       ]
     },
     {
@@ -1117,22 +1310,28 @@
     },
     {
       "part": "前篇 第25章",
-      "title": "第25章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "狂気を演じることは、狂っていることと同じか",
+      "sectionIds": [
+        "imitation"
+      ],
+      "note": "原語本文の重点箇所を確認し、論点解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-sierra"
       ]
     },
     {
       "part": "前篇 第26章",
-      "title": "第26章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "狂気を演じることは、狂っていることと同じか",
+      "sectionIds": [
+        "imitation"
+      ],
+      "note": "原語本文の重点箇所を確認し、論点解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-sierra"
       ]
     },
     {
@@ -1147,32 +1346,44 @@
     },
     {
       "part": "前篇 第28章",
-      "title": "第28章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "自分の物語を語るドロテーアと、他人の物語を演じるドロテーア",
+      "sectionIds": [
+        "dorotea"
+      ],
+      "note": "原語本文の重点箇所を確認し、論点解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-dorotea",
+        "p2-dulcinea"
       ]
     },
     {
       "part": "前篇 第29章",
-      "title": "第29章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "自分の物語を語るドロテーアと、他人の物語を演じるドロテーア",
+      "sectionIds": [
+        "dorotea"
+      ],
+      "note": "原語本文の重点箇所を確認し、論点解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-dorotea",
+        "p2-dulcinea"
       ]
     },
     {
       "part": "前篇 第30章",
-      "title": "第30章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "自分の物語を語るドロテーアと、他人の物語を演じるドロテーア",
+      "sectionIds": [
+        "dorotea"
+      ],
+      "note": "原語本文の重点箇所を確認し、論点解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-dorotea",
+        "p2-dulcinea"
       ]
     },
     {
@@ -1197,32 +1408,41 @@
     },
     {
       "part": "前篇 第33章",
-      "title": "第33章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "信頼を確かめようとして信頼そのものを壊す",
+      "sectionIds": [
+        "curiosity"
+      ],
+      "note": "原語本文の重点箇所を確認し、論点解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-curiosity"
       ]
     },
     {
       "part": "前篇 第34章",
-      "title": "第34章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "信頼を確かめようとして信頼そのものを壊す",
+      "sectionIds": [
+        "curiosity"
+      ],
+      "note": "原語本文の重点箇所を確認し、論点解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-curiosity"
       ]
     },
     {
       "part": "前篇 第35章",
-      "title": "第35章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "信頼を確かめようとして信頼そのものを壊す",
+      "sectionIds": [
+        "curiosity"
+      ],
+      "note": "原語本文の重点箇所を確認し、論点解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-curiosity"
       ]
     },
     {
@@ -1247,12 +1467,15 @@
     },
     {
       "part": "前篇 第38章",
-      "title": "第38章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "武芸と学問",
+      "sectionIds": [
+        "arms-letters"
+      ],
+      "note": "原語本文の重点箇所を確認し、論点解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-arms"
       ]
     },
     {
@@ -1337,32 +1560,49 @@
     },
     {
       "part": "前篇 第47章",
-      "title": "第47章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "騎士道物語の批判と、売れる物語の問題",
+      "sectionIds": [
+        "canon",
+        "cage"
+      ],
+      "note": "原語本文の重点箇所を確認し、論点解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-canon",
+        "p1-prison",
+        "p1-early"
       ]
     },
     {
       "part": "前篇 第48章",
-      "title": "第48章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "騎士道物語の批判と、売れる物語の問題",
+      "sectionIds": [
+        "canon",
+        "cage"
+      ],
+      "note": "原語本文の重点箇所を確認し、論点解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-canon",
+        "p1-prison",
+        "p1-early"
       ]
     },
     {
       "part": "前篇 第49章",
-      "title": "第49章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "檻の中の騎士",
+      "sectionIds": [
+        "cage"
+      ],
+      "note": "原語本文の重点箇所を確認し、論点解説へ接続。章全体の検収は未完。",
+      "state": "partial",
       "refs": [
-        "toc1"
+        "toc1",
+        "p1-canon",
+        "p1-prison",
+        "p1-early"
       ]
     },
     {
@@ -2173,8 +2413,8 @@
     }
   ],
   "gaps": [
-    "全126章中、17章の重点箇所を部分確認。前篇序文も一部確認済み。109章と後篇序文は本文未精査。全体完成・合格ではない。",
-    "牛島訳本文、批評・歴史資料、独立査読、実画面、SEO競合調査は未完。前篇第23–52章、後篇の公爵夫妻・統治・敗北等の中核を今後制作する。"
+    "全126章中、30章の重点箇所を部分確認。前篇序文も一部確認済み。96章と後篇序文は本文未精査。全体完成・合格ではない。",
+    "牛島訳本文、批評・歴史資料、独立査読、改訂稿の実画面、SEO競合調査は未完。前篇の未確認章と後篇の公爵夫妻・統治・敗北等の中核を今後制作する。"
   ],
   "timeline": [
     {
@@ -2279,6 +2519,38 @@
       "refs": [
         "p1-marcela",
         "p1-prisoners"
+      ]
+    },
+    {
+      "id": "mimesis",
+      "title": "物語を自ら演じる者と、他者に演じさせられる者",
+      "context": "山中の苦行、架空の姫、檻の場面を比較。",
+      "sides": [
+        {
+          "label": "自ら選んだ模倣",
+          "support": "主人公は文学上の騎士を比較し、苦行の方法を選ぶ。",
+          "limit": "模倣の理想が現実と一致するとは限らない。",
+          "refs": [
+            "p1-sierra"
+          ]
+        },
+        {
+          "label": "他者が作る筋書き",
+          "support": "ドロテーアと司祭は姫の物語を演出し、後には檻を魔法と信じる主人公が運ばれる。",
+          "limit": "周囲の目的が一様に悪意だとは断定しない。",
+          "refs": [
+            "p1-dorotea",
+            "p1-canon",
+            "p1-prison"
+          ]
+        }
+      ],
+      "synthesis": "前篇の途中でも、物語は主人公だけの認識ではなく、周囲が共有・操作するものへ変わっている。後篇の構造を準備する。",
+      "refs": [
+        "p1-sierra",
+        "p1-dorotea",
+        "p1-canon",
+        "p1-prison"
       ]
     }
   ],
@@ -2436,6 +2708,74 @@
         "p1-prisoners",
         "p1-marcela"
       ]
+    },
+    {
+      "id": "retreat",
+      "claim": "主人公は退避を受け入れるが、恐怖による退避だと語らないよう求める。荷物の所有者についてのサンチョの推論は認める一方、金を返す義務を主張する。",
+      "sectionId": "retreat",
+      "locator": "前篇23章14–21、31–39、110–112行。",
+      "refs": [
+        "p1-sierra",
+        "p1-prisoners"
+      ]
+    },
+    {
+      "id": "imitation",
+      "claim": "主人公はアマディスやロランを模範とし、原因がなくても愛の証として苦行すると語る。26章では自然を傷つけない方法を選ぶ。",
+      "sectionId": "imitation",
+      "locator": "前篇25章233–243行、26章362–366行。",
+      "refs": [
+        "p1-sierra"
+      ]
+    },
+    {
+      "id": "dorotea",
+      "claim": "ドロテーアが苦境を語るとカルデーニオが自らの関係を明かす。その後、彼女は架空の姫を演じ、司祭が話の地理的矛盾を補う。",
+      "sectionId": "dorotea",
+      "locator": "前篇28章92–94行、29章99–112・128–136行、30章224–259行。",
+      "refs": [
+        "p1-dorotea",
+        "p2-dulcinea"
+      ]
+    },
+    {
+      "id": "curiosity",
+      "claim": "ロターリオはアンセルモの要求の危険を指摘し、最初は試したふりをする。34章末ではアンセルモの誤信が示され、35章で挿話の朗読が中断された後、アンセルモ自身の反省が語られる。",
+      "sectionId": "curiosity",
+      "locator": "前篇33章33–39・114–121行、34章343–345行、35章350–367・419–425行。",
+      "refs": [
+        "p1-curiosity"
+      ]
+    },
+    {
+      "id": "arms-letters",
+      "claim": "主人公は戦争にも法が必要という学問側の反論を述べ、兵士の危険や報酬の少なさから武芸を高く評価する。",
+      "sectionId": "arms-letters",
+      "locator": "前篇38章19–24行。",
+      "refs": [
+        "p1-arms"
+      ]
+    },
+    {
+      "id": "canon",
+      "claim": "参事会員は虚構にもっともらしさと全体構成を求める。自作の試みを語り、劇の作者や役者が多数の観客の好みに従うという事情を理由に執筆を続けなかったと説明する。",
+      "sectionId": "canon",
+      "locator": "前篇47章458–461行、48章12–16行。",
+      "refs": [
+        "p1-canon",
+        "p1-prison"
+      ]
+    },
+    {
+      "id": "cage",
+      "claim": "主人公は牛車で運ばれることを新しい種類の魔法だと説明する。サンチョは身体の状態から魔法ではないと推論するが、主人公は信念が良心のために必要だと述べる。",
+      "sectionId": "cage",
+      "locator": "前篇47章401–410行、48章40–57行、49章62–69行。",
+      "refs": [
+        "p1-canon",
+        "p1-prison",
+        "p1-early"
+      ]
     }
   ],
   "relationGroups": [
@@ -2449,7 +2789,9 @@
         "dulcinea",
         "carrasco",
         "cide",
-        "tarfe"
+        "tarfe",
+        "dorotea",
+        "canon"
       ],
       "note": "介入、従者、理想、名声、物語内の著者、別の物語との境界。"
     },
@@ -2779,6 +3121,60 @@
         "anchor": "concept-narrator",
         "keyword": "ドンキホーテ 写本を発見する語り手",
         "intent": "記録と翻訳を媒介する存在",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-retreat",
+        "keyword": "ドンキホーテ サンチョ 現実主義",
+        "intent": "騎士がサンチョの推論を認めるとき",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-imitation",
+        "keyword": "ドンキホーテ アマディス 模倣 苦行",
+        "intent": "狂気を演じることは、狂っていることと同じか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-dorotea",
+        "keyword": "ドンキホーテ ドロテーア ミコミコーナ",
+        "intent": "自分の物語を語るドロテーアと、他人の物語を演じるドロテーア",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-curiosity",
+        "keyword": "ドンキホーテ 愚かな物好き 挿話",
+        "intent": "信頼を確かめようとして信頼そのものを壊す",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-arms-letters",
+        "keyword": "ドンキホーテ 武芸と学問 演説",
+        "intent": "武芸と学問：苦労・報酬・価値をどう比較するか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-canon",
+        "keyword": "ドンキホーテ 騎士道物語 文学批評",
+        "intent": "騎士道物語の批判と、売れる物語の問題",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-cage",
+        "keyword": "ドンキホーテ 檻 魔法 サンチョ",
+        "intent": "檻の中の騎士：反証があってもなぜ説明を変えないのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-dorotea",
+        "keyword": "ドンキホーテ ドロテーア",
+        "intent": "自分の苦境を語り、別の物語を演じる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-canon",
+        "keyword": "ドンキホーテ 参事会員",
+        "intent": "虚構の一貫性と読者の支持を考える批評者",
         "evidence": "editorial_candidate"
       }
     ],

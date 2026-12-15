@@ -21,3 +21,7 @@
 /* Keep edition limits visible without making the reader pass the full audit ledger first. */
 .library-hero .library-hero-subtitle{font-size:clamp(1rem,2vw,1.45rem);font-weight:600;letter-spacing:.04em;margin:0 0 12px}.library-scope>p{margin:0 0 8px}.library-scope-details summary{cursor:pointer;color:var(--accent);text-decoration:underline;text-underline-offset:3px}.library-scope-details summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.library-scope-details p{margin:12px 0 0}.library-reading-summary{max-width:760px;margin:20px 0 28px;padding:16px 20px;border:1px solid var(--border);background:var(--card)}.library-reading-summary>div+div{border-top:1px solid var(--border);margin-top:18px;padding-top:10px}.library-reading-summary p{line-height:1.9}.library-hub-branches{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
 @media(max-width:480px){.library-hero{padding:20px 0;margin-bottom:16px}.library-reading-summary{padding:12px 16px}.library-hub-branches{grid-template-columns:1fr 1fr}.library-hub-branch>a{padding:8px 4px;font-size:.9rem}}
+
+/* The optional deep-reading toggle frames its control, not the chapter/figure layout. */
+.library-fold[data-reading-details]{border:0;padding:0}
+.library-fold[data-reading-details]>summary{padding:12px 16px;border:1px solid var(--border);background:var(--card)}

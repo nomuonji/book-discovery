@@ -4,7 +4,7 @@ const dir=new URL("../src/data/reading-library/",import.meta.url);
 const seen=new Set(),isbns=new Set(),primaryKeywords=new Set();
 function unique(items,field){const ids=items.map(item=>item[field]);assert(ids.every(id=>typeof id==="string"&&id.length>0));assert.equal(new Set(ids).size,ids.length,"Duplicate "+field);return new Set(ids);}
 function validate(b){
- assert.match(b.slug,/^[a-z0-9-]+$/); assert(!seen.has(b.slug));seen.add(b.slug);
+ assert.match(b.slug,/^[a-z0-9-]+$/);assert.notEqual(b.slug,"unpublished-library","Reserved slug"); assert(!seen.has(b.slug));seen.add(b.slug);
  assert.match(b.isbn,/^\d{13}$/);assert(!isbns.has(b.isbn));isbns.add(b.isbn);
  assert.equal([...b.isbn].reduce((sum,d,i)=>sum+Number(d)*(i%2?3:1),0)%10,0,"Invalid ISBN checksum");
  assert(["draft","accepted"].includes(b.status));assert(b.scope&&b.question&&b.thesis);

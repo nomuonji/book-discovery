@@ -174,7 +174,10 @@ try {
         await page.locator("#map").screenshot({path:"reading-library-check/"+slug+"-"+width+"-map.png"});
         if(seo.comparisons?.length)await page.locator("#comparisons").screenshot({path:"reading-library-check/"+slug+"-"+width+"-comparisons.png"});
       }
-      await page.screenshot({path:"reading-library-check/"+slug+"-"+width+"-initial.png",fullPage:true});
+      // Capture the reader viewport; very long dossiers can exhaust CI memory with full-page images.
+      // The browser checks below still inspect every rendered anchor and the full document width.
+      await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+      await page.screenshot({path:"reading-library-check/"+slug+"-"+width+"-initial.png"});
       const result=await page.evaluate(()=>{
         const anchors=[...document.querySelectorAll('main a[href^="#"]')];
         return {width:document.documentElement.scrollWidth,viewport:innerWidth,broken:anchors.filter(a=>!document.getElementById(decodeURIComponent(a.hash.slice(1)))).map(a=>a.hash)};
@@ -197,7 +200,7 @@ try {
       await details.locator("summary").click();
       assert.equal(await details.getAttribute("open"),"");
       assert.deepEqual(errors,[]);
-      await page.screenshot({path:"reading-library-check/"+slug+"-"+width+".png",fullPage:true});
+      await page.screenshot({path:"reading-library-check/"+slug+"-"+width+".png"});
     }
     await page.close();
   }

@@ -1,0 +1,1761 @@
+{
+  "slug": "freud-moses-and-monotheism",
+  "title": "モーセと一神教",
+  "author": "ジークムント・フロイト",
+  "isbn": "9784334754198",
+  "edition": "中山元訳・光文社古典新訳文庫・2020年",
+  "kind": "nonfiction",
+  "scope": "光文社版の書誌・三論文の題名を確認し、各論文のドイツ語原文の該当箇所を読み、フランス語版でも関連箇所を照合した。以下の説明は独自の要約で、中山元訳の引用ではない。邦訳本文と巻末解説は未照合。聖書の記述、フロイトの歴史仮説、その仮説への批判を分けて示す。",
+  "status": "published",
+  "question": "「証拠が足りない」と筆を置いたはずのフロイトは、なぜ三本目の論文でその説を前提にできたのか。",
+  "thesis": "第一論文でフロイトはモーセの出自を疑い、第二論文ではその推測が当たっていたら何が説明できるかを試す。第三論文では、いったん退けられた教えが後世の人を強く拘束するのはなぜか、と問いを変える。ここで必要になるのは、教えの内容を運ぶ経路と、その教えに逆らいがたい力が宿る理由の二つだ。前者を語り継ぎで説明しても、後者まで説明したことにはならない。",
+  "sources": [
+    {
+      "id": "koten",
+      "title": "モーセと一神教｜フロイト著・中山元訳",
+      "publisher": "光文社古典新訳文庫",
+      "url": "https://www.kotensinyaku.jp/books/book318/",
+      "type": "出版社の書誌・目次",
+      "checked": "2026-12-16",
+      "evidenceClass": "対象版",
+      "accessNote": "ISBN、2020年2月5日発売、三論文の標題と訳者解説の有無を確認。紹介文の問いを歴史上の出来事の証明には使わない。"
+    },
+    {
+      "id": "ndl",
+      "title": "モーセと一神教（光文社古典新訳文庫 KBフ1-4）",
+      "publisher": "国立国会図書館サーチ",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I030199298",
+      "type": "書誌記録",
+      "checked": "2026-12-16",
+      "evidenceClass": "対象版の同定",
+      "accessNote": "書誌ID 030199298。原題と刊年・シリーズを確認。本文の根拠には使わない。"
+    },
+    {
+      "id": "imago",
+      "title": "Moses ein Ägypter｜Imago 第23巻第1号（1937年）",
+      "publisher": "Sigmund Freud Edition",
+      "url": "https://www.freudedition.net/werke/moses-ein-agypter/druckschrift-0",
+      "type": "雑誌掲載版の校訂資料",
+      "checked": "2026-12-16",
+      "evidenceClass": "初出資料",
+      "accessNote": "第一論文の雑誌掲載記録と本文を参照。OCRの揺れがあるため語句と論旨は独語作品本文でも確認。"
+    },
+    {
+      "id": "de-one",
+      "title": "Der Mann Moses und die monotheistische Religion｜I",
+      "publisher": "Projekt Gutenberg（ドイツ語版）",
+      "url": "https://projekt-gutenberg.org/authors/sigmund-freud/books/sigmund-freud-der-mann-moses-und-die-monotheistische-religion/",
+      "type": "原著・第一論文",
+      "checked": "2026-12-16",
+      "evidenceClass": "著者の本文",
+      "accessNote": "書名ページで第一論文の名前の語源、二つの家族と結末を参照。以下の独語版の数字は公開本文内の頁表示で、光文社版の頁ではない。"
+    },
+    {
+      "id": "de-two",
+      "title": "Der Mann Moses und die monotheistische Religion｜II",
+      "publisher": "Projekt Gutenberg（ドイツ語版）",
+      "url": "https://projekt-gutenberg.org/authors/sigmund-freud/books/sigmund-freud-der-mann-moses-und-die-monotheistische-religion/chapter/2/",
+      "type": "原著・第二論文",
+      "checked": "2026-12-16",
+      "evidenceClass": "著者の本文",
+      "accessNote": "冒頭の留保、アトン信仰と割礼の比較、カデシュでの妥協、Entstellung の二義を中心に照合。"
+    },
+    {
+      "id": "de-three",
+      "title": "Der Mann Moses und die monotheistische Religion｜III",
+      "publisher": "Projekt Gutenberg（ドイツ語版）",
+      "url": "https://projekt-gutenberg.org/authors/sigmund-freud/books/sigmund-freud-der-mann-moses-und-die-monotheistische-religion/chapter/3/",
+      "type": "原著・第三論文",
+      "checked": "2026-12-16",
+      "evidenceClass": "著者の本文",
+      "accessNote": "第一部の二つの前書き、A・B、第二部のF・G・Hを中心に参照。三つの独語リンクは同一作品の別の論文であり、三者による独立した裏付けではない。"
+    },
+    {
+      "id": "berman",
+      "title": "Moïse et le monothéisme｜Anne Berman 訳（1948年）",
+      "publisher": "Les Classiques des sciences sociales",
+      "url": "https://classiques.uqam.ca/classiques/freud_sigmund/moise_et_le_monotheisme/moise_et_le_monotheisme.pdf",
+      "type": "仏訳・公開PDF",
+      "checked": "2026-12-16",
+      "evidenceClass": "翻訳による照合",
+      "accessNote": "PDF先頭を1頁として、第二論文28頁、第三論文61–66、69–70、79–82頁付近を照合。原著に対する反証や邦訳の訳語の証明ではない。"
+    },
+    {
+      "id": "exodus",
+      "title": "Exodus 2:1–10｜水辺の幼児と二人の母",
+      "publisher": "米国カトリック司教協議会（NABRE）",
+      "url": "https://bible.usccb.org/bible/exodus/2",
+      "type": "聖書の英訳本文",
+      "checked": "2026-12-16",
+      "evidenceClass": "比較する伝承",
+      "accessNote": "冒頭の出生、姉の仲介、乳母への報酬、王女との養子関係を参照。人物の出自を独立に確定する資料ではない。"
+    },
+    {
+      "id": "genesis",
+      "title": "Genesis 17:9–14｜アブラハムとの契約",
+      "publisher": "米国カトリック司教協議会（NABRE）",
+      "url": "https://bible.usccb.org/bible/genesis/17",
+      "type": "聖書の英訳本文",
+      "checked": "2026-12-16",
+      "evidenceClass": "比較する伝承",
+      "accessNote": "割礼を契約のしるしとして置く物語上の位置を確認。習俗が実際に始まった年代は別問題。"
+    },
+    {
+      "id": "deuteronomy",
+      "title": "Deuteronomy 34:4–8｜モーセの死",
+      "publisher": "Bible Gateway（NRSVUE）",
+      "url": "https://www.biblegateway.com/passage/?search=Deuteronomy%2034&version=NRSVUE",
+      "type": "聖書の英訳本文",
+      "checked": "2026-12-16",
+      "evidenceClass": "比較する伝承",
+      "accessNote": "モアブでの死、埋葬、墓の所在、服喪の叙述。フロイトが採った殺害仮説との違いを見る。"
+    },
+    {
+      "id": "gerhards",
+      "title": "Meik Gerhards「Freud, Sigmund」§3.1–3.3",
+      "publisher": "ドイツ聖書協会・WiBiLex",
+      "url": "https://www.die-bibel.de/stichwort/13661/",
+      "type": "聖書学の専門事典",
+      "checked": "2026-12-16",
+      "evidenceClass": "研究者による批判",
+      "accessNote": "とくに§3.3の捨て子説話の別解、アトン信仰との違い、ゼリン説への批判、個人から集団への類推の問題を参照。"
+    },
+    {
+      "id": "london",
+      "title": "Moses and Monotheism｜1938年の原稿",
+      "publisher": "米国議会図書館",
+      "url": "https://www.loc.gov/exhibits/freud/ex/192b.html",
+      "type": "自筆原稿の展示解説",
+      "checked": "2026-12-16",
+      "evidenceClass": "執筆と亡命の記録",
+      "accessNote": "オーストリアへのナチス侵攻後のウィーン出発と、亡命先ロンドンでの完成を確認。"
+    },
+    {
+      "id": "museum",
+      "title": "Moses: The Return of the Repressed",
+      "publisher": "Freud Museum London",
+      "url": "https://stories.freud.org.uk/moses/1/",
+      "type": "博物館の作品解説",
+      "checked": "2026-12-16",
+      "evidenceClass": "成立・解釈の補助",
+      "accessNote": "1939年刊の作品としての位置と、一神教の戒律を回帰として読む説明を確認。"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "hero",
+      "name": "英雄の誕生伝説",
+      "label": "二つの家",
+      "explanation": "子を手放す家と、拾い育てる家。二家族の身分が入れ替わったとき、どちらを実在の家族とみるかで推理が分かれる。",
+      "example": "水辺での救出を、王女が養子を迎えた話と読むか、王家の出身を覆う工夫と読むか。",
+      "refs": [
+        "de-one",
+        "exodus"
+      ],
+      "sectionIds": [
+        "basket",
+        "name",
+        "inversion"
+      ]
+    },
+    {
+      "id": "aten",
+      "name": "アトン信仰",
+      "label": "失われる教え",
+      "explanation": "エジプトの王アクエンアテンが進めた宗教改革。改革の失敗とモーセの旅を結ぶ部分は著者の推測。",
+      "example": "政治的な支えを失った信仰に、別の担い手を求めたのではないか。",
+      "refs": [
+        "de-two",
+        "gerhards"
+      ],
+      "sectionIds": [
+        "if",
+        "aton"
+      ]
+    },
+    {
+      "id": "compact",
+      "name": "カデシュの妥協",
+      "label": "二人を一人に",
+      "explanation": "異なる集団の由来を一つの伝承に重ねたとする仮説。信仰・儀礼・指導者を分けて追うと分かりやすい。",
+      "example": "脱出はヤハウェの働きとなり、後の出来事にはエジプトの指導者が現れる。",
+      "refs": [
+        "de-two",
+        "gerhards"
+      ],
+      "sectionIds": [
+        "two",
+        "circumcision"
+      ]
+    },
+    {
+      "id": "shift",
+      "name": "伝承の変形",
+      "label": "場所の移動",
+      "explanation": "出来事を消さず、起源として語られる時代や人物を変える。ドイツ語の Entstellung にフロイトが重ねた意味。",
+      "example": "割礼は残して、始まりだけをモーセより古い契約に移すという読み。",
+      "refs": [
+        "de-two",
+        "genesis"
+      ],
+      "sectionIds": [
+        "trace",
+        "circumcision",
+        "two"
+      ]
+    },
+    {
+      "id": "hypothesis",
+      "name": "歴史的前提",
+      "label": "仮定して進む",
+      "explanation": "心理学的な議論のために、ひとまず採用する過去の筋書き。採用と立証は別の段階にある。",
+      "example": "第二論文でのゼリン説の留保が、第三論文の要約では目立たなくなる。",
+      "refs": [
+        "de-two",
+        "de-three",
+        "berman"
+      ],
+      "sectionIds": [
+        "if",
+        "death",
+        "premise"
+      ]
+    },
+    {
+      "id": "latency",
+      "name": "潜伏期",
+      "label": "見えない時間",
+      "explanation": "出来事と後から生じる作用のあいだにある、一見何事もなかったような期間。経過の長短だけでは判別できない。",
+      "example": "受容をめぐる論争が続く学説と、事故直後には表れなかった症状を比べる。",
+      "refs": [
+        "de-three"
+      ],
+      "sectionIds": [
+        "delay",
+        "inheritance"
+      ]
+    },
+    {
+      "id": "returning",
+      "name": "抑圧されたものの回帰",
+      "label": "別の姿で戻る",
+      "explanation": "意識から遠ざけられたものが、当初の形のままではなく、行為や症状などに別の姿で現れるという考え。",
+      "example": "忘れていた文章を正しく暗唱することと、拒んだ相手に似た振る舞いをすることは異なる。",
+      "refs": [
+        "de-three",
+        "museum"
+      ],
+      "sectionIds": [
+        "return",
+        "delay"
+      ]
+    },
+    {
+      "id": "legacy",
+      "name": "記憶痕跡の遺伝",
+      "label": "世代の飛躍",
+      "explanation": "教えを人づてに伝える経路とは別に、祖先の経験の痕跡そのものが子孫に届くとする、論争的な仮定。",
+      "example": "子が話を聞いたことがなくても、遠い先祖の経験になぜ動かされるのか。",
+      "refs": [
+        "berman",
+        "gerhards"
+      ],
+      "sectionIds": [
+        "inheritance",
+        "father"
+      ]
+    },
+    {
+      "id": "renunciation",
+      "name": "欲求の断念",
+      "label": "我慢と誇り",
+      "explanation": "満足をあきらめた人が、自分が従う権威に認められたと感じ、誇りを得るという説明。",
+      "example": "欲求を断つ場合の説明が、像を持たずに神を考える場合にも通じるかが争点になる。",
+      "refs": [
+        "berman"
+      ],
+      "sectionIds": [
+        "image",
+        "paul"
+      ]
+    },
+    {
+      "id": "primal",
+      "name": "原父殺害",
+      "label": "先史の想定",
+      "explanation": "群れの父を息子たちが殺したとするフロイトの仮説。後のモーセの死に関する推理とは時代も対象も違う。",
+      "example": "唯一の神を圧倒的な一人の父の記憶として読むことが、この仮説の一つの使い道だ。",
+      "refs": [
+        "de-three",
+        "gerhards"
+      ],
+      "sectionIds": [
+        "father",
+        "death"
+      ]
+    },
+    {
+      "id": "guilt",
+      "name": "罪悪感",
+      "label": "戒律と赦し",
+      "explanation": "敬う相手に対する敵意もあるという心の二重性から、著者が読み解く感情。特定の集団に罪を認定する言葉ではない。",
+      "example": "もっと厳しく自分を律する道と、犠牲による赦しを求める道を並べてみる。",
+      "refs": [
+        "de-three",
+        "berman"
+      ],
+      "sectionIds": [
+        "paul",
+        "persecution",
+        "father"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "hero",
+      "to": "aten",
+      "label": "出自の仮定から信仰を問う",
+      "refs": [
+        "de-one",
+        "de-two"
+      ]
+    },
+    {
+      "from": "aten",
+      "to": "compact",
+      "label": "後の信仰とどう合流したか",
+      "refs": [
+        "de-two"
+      ]
+    },
+    {
+      "from": "compact",
+      "to": "shift",
+      "label": "人物と時代をずらす",
+      "refs": [
+        "de-two"
+      ]
+    },
+    {
+      "from": "shift",
+      "to": "hypothesis",
+      "label": "痕跡から過去を再構成する",
+      "refs": [
+        "de-two",
+        "de-three"
+      ]
+    },
+    {
+      "from": "hypothesis",
+      "to": "latency",
+      "label": "教えが効くまでの空白を問う",
+      "refs": [
+        "de-three"
+      ]
+    },
+    {
+      "from": "latency",
+      "to": "returning",
+      "label": "遅れて別の形で現れる",
+      "refs": [
+        "de-three"
+      ]
+    },
+    {
+      "from": "latency",
+      "to": "legacy",
+      "label": "世代を越えるには何が要るか",
+      "refs": [
+        "berman",
+        "gerhards"
+      ]
+    },
+    {
+      "from": "legacy",
+      "to": "primal",
+      "label": "先史の記憶を運ぶと想定する",
+      "refs": [
+        "berman",
+        "de-three",
+        "gerhards"
+      ]
+    },
+    {
+      "from": "primal",
+      "to": "returning",
+      "label": "父の記憶を唯一神の姿に読む",
+      "refs": [
+        "de-three"
+      ]
+    },
+    {
+      "from": "primal",
+      "to": "guilt",
+      "label": "敬愛と敵意の両立から説明する",
+      "refs": [
+        "de-three"
+      ]
+    },
+    {
+      "from": "guilt",
+      "to": "renunciation",
+      "label": "さらに戒めを課す動機になる",
+      "refs": [
+        "de-three",
+        "berman"
+      ]
+    },
+    {
+      "from": "hypothesis",
+      "to": "primal",
+      "label": "モーセの死を古い出来事の反復とみる",
+      "refs": [
+        "gerhards",
+        "de-three"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "basket",
+      "heading": "王女が乳母に払う賃金は、誰の手に渡ったか",
+      "stance": "伝承とフロイトの選択",
+      "body": "川辺の籠から赤ん坊を拾った王女は、乳母を雇う。給金を受け取ることになるのは、赤ん坊を手放した実の母親だ。姉が二人を引き合わせたのだ。『出エジプト記』では、実母が育ててから王女の息子になる。ところがフロイトは、産みの家と拾い上げた家のどちらが現実の家族なのか、と問う。二つの家が力を合わせて一人の子を生かす話が、どちらか一方を伝説の作り物とする推理に変わる。どこでその二択が必要になったのだろう。",
+      "refs": [
+        "exodus",
+        "de-one",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "name",
+      "heading": "エジプトの名なら、持ち主もエジプト人か",
+      "stance": "第一論文の推論",
+      "body": "王女は水から引き上げたことにちなんで子に名をつける。フロイトはこの説明を退け、エジプト人名に使われる「子」を意味する語に注目する。だが、名を付けた人の言葉が分かることと、名を受けた人の生まれが分かることは違う。王女が名付けたという筋のままでも、エジプト語の名が付く余地はある。だからフロイトには、名前とは別の証拠が要る。",
+      "refs": [
+        "exodus",
+        "imago",
+        "de-one",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "inversion",
+      "heading": "捨て子の筋をひっくり返しても、残る仮定",
+      "stance": "第一論文の推論と異論",
+      "body": "王の家に生まれ、身分の低い家で育ち、やがて高貴な出自を取り戻す。これがランクを踏まえてフロイトが描く英雄譚の典型だ。モーセは逆に王家へ入る。フロイトは身分の上下よりも出来事の順番を優先し、後から子を迎える家のほうが実在したと推定する。だが、王に対抗できる英雄としてモーセを描くために、水辺の捨て子という既存の筋を借りたのならどうか。伝説を作った側の望みは分かっても、出生地までは決まらない。",
+      "refs": [
+        "de-one",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "if",
+      "heading": "一本目で筆を置き、二本目を「もしも」で始める",
+      "stance": "著者自身の留保",
+      "body": "第一論文の末でフロイトは、モーセがいつ生き、いつエジプトを出たかを独立に決められたら、と書く。その手がかりがないので、この先は発表しない。次の論文を開くと、そこにあるのは新発見の年表ではない。いくら見事に組み合わさっても、パズルのようにぴたりとはまる説が真実とは限らない、という念押しだ。それでも先を考えたい。第二論文の表題に残る「もしも」は、このためらいを一語で引き受けている。",
+      "refs": [
+        "de-one",
+        "de-two",
+        "imago",
+        "koten"
+      ]
+    },
+    {
+      "id": "aton",
+      "heading": "民を救う人から、自分の神を救う人へ",
+      "stance": "第二論文の仮説",
+      "body": "エジプトの高官が、なぜ国を出る側の先頭に立つのか。フロイトの答えは、救う対象を入れ替える。王アクエンアテンの宗教改革が挫折した後、もしモーセがアトン信仰を守りたかったなら、信仰を引き継ぐ新しい集団を求めただろう。こう仮定すると、出発の動機と一神教の由来が一挙に説明できる。だが一つの仮定で難問が二つ解けても、裏付けが二件増えたわけではない。聖書学者ゲルハルツは、聖書の一神教に重い倫理的な要求と、アトン信仰との隔たりを指摘する。",
+      "refs": [
+        "de-two",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "circumcision",
+      "heading": "割礼をアブラハムの時代に置くか、モーセの時代に置くか",
+      "stance": "伝承と再構成の食い違い",
+      "body": "『創世記』では、アブラハムとその子孫に求められる契約のしるしが割礼だ。だから、後のモーセが新しく教えたとするのは物語の順序と合わない。フロイトはこの食い違いを承知で、エジプト由来の習慣をモーセが伝え、後の語り手が始まりを遠い祖先の時代に移したと考える。もし習慣が人々の往来を通じて少しずつ広まったのなら、特定の一人が伝えたとまで言えるだろうか。著者が早くに退けるこの可能性を、読者は保留できる。",
+      "refs": [
+        "genesis",
+        "de-two"
+      ]
+    },
+    {
+      "id": "two",
+      "heading": "神は過去へ、モーセは未来へ動く",
+      "stance": "第二論文の構図",
+      "body": "フロイトの仮説をまず二行に分ける。先の行にはエジプトを出る集団、その指導者モーセ、アトン。後の行にはカデシュに集まる諸集団、ミディアンの祭司につながる指導者、神ヤハウェ。両者が合流した記憶を一続きの物語にするには、ヤハウェがすでに脱出を助け、かつてのモーセが後の祭儀にも立ち会ったことにすればよい。二人の指導者を一人に重ね、二つの出来事の間隔を縮める。ここでいう「二人のモーセ」は、同名の二人を記す名簿が見つかったという話ではない。",
+      "refs": [
+        "de-two",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "trace",
+      "heading": "文章を変えることと、場所を移すこと",
+      "stance": "第二論文の読み方",
+      "body": "鍵になるドイツ語が Entstellung だ。フロイトは普通の「姿を変える」という意味に、何かを別の場所へずらすという意味を重ねる。由来を隠したければ、割礼の話を丸ごと消す必要はない。起点をずっと前に移せば、習慣は残るのに、モーセから習ったとは読まれなくなる。こう考えれば記述の不揃いが面白くなる。危ういのは逆向きの推理だ。別の場所に話があるというだけで、元はどこにあったかも、なぜ動いたかも、一意には決められない。",
+      "refs": [
+        "de-two",
+        "genesis"
+      ]
+    },
+    {
+      "id": "death",
+      "heading": "墓の場所が分からないことと、殺されたことは別だ",
+      "stance": "史料と仮説の境界",
+      "body": "『申命記』の末尾は、モーセがモアブで死に、墓の場所は知られず、人々が三十日間喪に服したと語る。そこに殺害の場面はない。フロイトが頼ったのは、聖書学者ゼリンが『ホセア書』などに別の伝承の痕跡を読んだという説だ。フロイト自身、その解釈の当否は自分には決められないと断ってから、説の一部を借りる。ゲルハルツによれば、殺害説はそもそも研究上の少数説だった。墓の謎で殺害を裏付けたり、記録がないことを隠蔽の成功と数えたりしてはいけない。",
+      "refs": [
+        "deuteronomy",
+        "berman",
+        "de-three",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "prefaces",
+      "heading": "発表を断る前書きと、発表する前書き",
+      "stance": "書かれた時代と論証",
+      "body": "第三論文には前書きが二つ残る。1938年3月より前のものでは、教会を敵に回し、オーストリアで精神分析の活動が危うくなることを恐れている。6月の前書きは、ナチスの侵攻を経て英国へ逃れ、再び書けるようになった人の声だ。ところが、外からの妨げが去ったと告げた直後、内側の迷いは去らなかったと続く。宗教を精神分析で考えられるという確信と、この事例でそれを示せたという確信のあいだに、本人が線を引いた。",
+      "refs": [
+        "de-three",
+        "london",
+        "museum"
+      ]
+    },
+    {
+      "id": "premise",
+      "heading": "同じ話が二度出ても、証拠は二つにならない",
+      "stance": "論文の境目を読む",
+      "body": "第二論文でフロイトは、ゼリンの聖書解釈が正しいとすれば、と断った。第三論文の冒頭では、殺害の筋が歴史研究によって取り出された事実として語り直される。間に何があったのか。直前の短い段落に、以下では第二論文の結論を再批判せず、心理学の考察の前提にする、と予告がある。これを見落とすと、繰り返すほど著者の証拠が固まったように感じる。仮定から何が導けるかを読むときだけ、いったんその仮定を受け入れるのがよい。",
+      "refs": [
+        "de-two",
+        "berman",
+        "de-three",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "delay",
+      "heading": "ダーウィンと列車事故。どちらの「遅れ」か",
+      "stance": "第三論文の二つの例",
+      "body": "新説が理解されるまでに何十年もかかる。衝突事故の現場を無事に去った人に、数週間後になって症状が現れる。どちらにも時間差がある。だが前者では反対論が出て、議論が続き、受け入れる人が増える。途中をたどれる。後者では、何も起きなかったように見えた間にも、後で働く何かが残ったと考える。フロイトが一神教の歴史に重ねたいのは後者だ。そこで読者には、では空白のあいだ、何がどこに残っていたのか、という宿題が生じる。",
+      "refs": [
+        "de-three",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "return",
+      "heading": "親と正反対に生きた人が、親と同じことをする",
+      "stance": "回帰を見分ける例",
+      "body": "母親を反面教師にして生きてきた娘が、やがて自分も母になると、嫌っていた相手に似てくる。フロイトが挙げる例だ。昔の母の姿を正確に思い出した、とは書いていない。過去が姿を現す場所は、娘がいま取っている態度のほうにある。同じ節で、欲求が以前と同じ仕方では満たされず、別の出口を見つけて症状になる場合も扱う。前の例をすぐ病気とみなす必要はない。何が戻り、何が形を変えたのかを分けて読む手掛かりになる。",
+      "refs": [
+        "de-three",
+        "museum"
+      ]
+    },
+    {
+      "id": "inheritance",
+      "heading": "口伝なら運べるもの、口伝だけでは足りないもの",
+      "stance": "世代をまたぐ難問",
+      "body": "祭司が次の世代にある出来事を語る。これなら、出来事を知らない人のもとへ情報が届く筋道を描ける。だがフロイトは、はるか以前の経験が、話を聞かなかった子孫まで動かす力を説明したい。そこで、反応のしやすさだけでなく、祖先の経験の痕跡そのものが受け継がれると仮定する。彼自身、獲得した性質の遺伝を当時の生物学が認めないことに言及している。個人にとっての忘却に、世代の交代がそのまま対応するわけではない。",
+      "refs": [
+        "berman",
+        "de-three",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "image",
+      "heading": "神の像を作らないと、なぜ誇りが生まれるのか",
+      "stance": "第三論文の未解決点",
+      "body": "目に見える像を持たず、見えない神を考える。フロイトはここに、感覚よりも抽象的な思考を優先する転換を見る。さらに難しいのは、見る楽しみや欲求を断つ側が、どうして得をしたように感じられるのかだ。内面に取り込んだ権威に認められる喜びなら、我慢が誇りに変わることもある。ところが、感覚から離れて考えることと、欲求を我慢することは同じだろうか。フロイトも途中でこの違いに立ち止まる。ここは著者の説明が完成しないまま残る面白い箇所だ。",
+      "refs": [
+        "berman",
+        "de-three"
+      ]
+    },
+    {
+      "id": "father",
+      "heading": "モーセの殺害と原父の殺害を、一件にまとめない",
+      "stance": "著者の二重の仮説",
+      "body": "なぜ他の神々の頂点に立つ神では足りず、他の神が一切いてはならないのか。フロイトはここで、かつて群れを独占支配した父を息子たちが殺した、という『トーテムとタブー』以来の想定を持ち出す。唯一の神への畏敬には、圧倒的な一人の父の記憶が形を変えて戻る。さらにモーセの殺害がその古い出来事を反復し、罪悪感を呼び覚ますという。前者は人類の先史、後者は特定の指導者をめぐる推測だ。二つは似ているからといって、互いの証拠にはならない。",
+      "refs": [
+        "de-three",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "paul",
+      "heading": "同じ罪悪感から、戒律と赦しが分かれる",
+      "stance": "フロイトによる宗教解釈",
+      "body": "苦難に遭っても神の正しさを疑わないとしたら、どこに理由を探すか。自分たちの行いが悪かったと考えれば、神を責めずにすみ、守るべきことがさらに増える。フロイトはもう一つの答えをパウロの解釈に見る。神の子が皆に代わって犠牲になったと信じれば、罪に対して赦しがありうる。過去に父を害したという彼自身の仮説が、ここでは子が身を捧げる話に姿を変える。これはフロイトが構成した対比で、二つの宗教の教えをそれぞれ一語に縮める辞典的な定義ではない。",
+      "refs": [
+        "de-three",
+        "berman"
+      ]
+    },
+    {
+      "id": "persecution",
+      "heading": "迫害を説明しようとしたのは誰か",
+      "stance": "仮説を読む責任",
+      "body": "フロイトは、キリスト教への改宗を強いられた側の反感が、その宗教の源流とみなしたユダヤ人に向け直された可能性を考える。ここで問われるのは、迫害する側が敵意の矛先をどう選ぶかだ。この説明一つで反ユダヤ主義の歴史は尽くせない。著者の想定した古代の出来事を、後世の誰かの責任に変えることもできない。二つの前書きに戻ろう。本人が迫害から逃れて書いたことは記録で確かめられる。しかし、古代の集団が何をしたかには、まったく別の証拠が要る。",
+      "refs": [
+        "berman",
+        "london",
+        "de-three",
+        "gerhards"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "mother",
+      "level": "foundation",
+      "q": "王女に雇われた乳母は誰か。なぜこの細部が重要か。",
+      "a": "子の実母。姉の仲介で二つの家が協力する筋は、どちらかが架空だという推理なしにも読める。",
+      "sectionIds": [
+        "basket",
+        "inversion"
+      ],
+      "refs": [
+        "exodus",
+        "de-one"
+      ]
+    },
+    {
+      "id": "anchor",
+      "level": "foundation",
+      "q": "第一論文の末で、名前や伝説とは別に何が欲しいと書いたか。",
+      "a": "モーセの生きた時代、ひいてはエジプト脱出の時期を独立に確かめられる手掛かり。第二論文は、その発見報告ではない。",
+      "sectionIds": [
+        "if",
+        "name"
+      ],
+      "refs": [
+        "de-one",
+        "de-two"
+      ]
+    },
+    {
+      "id": "move",
+      "level": "foundation",
+      "q": "起源を動かすと、習慣そのものを残したまま何を変えられるか。",
+      "a": "誰から受け継いだかという記憶を変えられる。割礼の例では、アブラハムとの契約が始まりなら、モーセが新しく伝えたとは読まれにくい。",
+      "sectionIds": [
+        "circumcision",
+        "trace"
+      ],
+      "refs": [
+        "genesis",
+        "de-two"
+      ]
+    },
+    {
+      "id": "chapter",
+      "level": "foundation",
+      "q": "『申命記』34章に墓の所在が不明とある。そこから殺害説まで読めるか。",
+      "a": "読めない。殺害はゼリンが別の箇所などから推測し、フロイトが借りた仮説で、墓の記述からは導けない。",
+      "sectionIds": [
+        "death",
+        "premise"
+      ],
+      "refs": [
+        "deuteronomy",
+        "berman",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "merge",
+      "level": "compare",
+      "q": "カデシュでの合流という仮説では、神と指導者は同じ時間の方向に動くか。",
+      "a": "逆になる。ヤハウェの働きは先の脱出にまで及び、エジプトの指導者の働きは後のカデシュまで引き延ばされる。",
+      "sectionIds": [
+        "two",
+        "trace"
+      ],
+      "refs": [
+        "de-two"
+      ]
+    },
+    {
+      "id": "obstacle",
+      "level": "compare",
+      "q": "亡命後に軽くなった不安と、残った不安は何か。",
+      "a": "公表がオーストリアの精神分析に害を及ぼす心配は後退した。だが、自分の一般理論をこの歴史に当てはめて立証できたかという不安は残る。",
+      "sectionIds": [
+        "prefaces",
+        "premise"
+      ],
+      "refs": [
+        "de-three",
+        "london"
+      ]
+    },
+    {
+      "id": "heard",
+      "level": "compare",
+      "q": "祭司が子孫に教えたという説明と、記憶痕跡が遺伝したという説明は何が違うか。",
+      "a": "前者は教えた人、聞いた人、受け渡した内容を想定する。後者はそうした機会がなくても過去の経験そのものが働く、と仮定する。必要な証拠が違う。",
+      "sectionIds": [
+        "inheritance",
+        "delay"
+      ],
+      "refs": [
+        "berman",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "transfer",
+      "level": "synthesis",
+      "q": "ある学校で廃止した校則が、卒業生の子どもたちの代に復活した。「抑圧されたものの回帰」だと即断できるか。",
+      "a": "できない。まず当時の校則集や同窓会の提案など、伝達経路を調べる。内容が再登場した理由と、なぜ従うべきだと感じるかも分けたい。これは本書を応用した架空の例。",
+      "sectionIds": [
+        "return",
+        "delay",
+        "inheritance"
+      ],
+      "refs": [
+        "de-three",
+        "berman"
+      ]
+    },
+    {
+      "id": "challenge",
+      "level": "synthesis",
+      "q": "モーセ殺害説に納得しない読者でも、どんな問いを残せるか。",
+      "a": "例えば、なぜ古い教えが後の人に命令として響くのかは残る。ただし、原父殺害の反復がその力の源だという特定の説明は、前提から問い直す必要がある。",
+      "sectionIds": [
+        "death",
+        "father",
+        "paul"
+      ],
+      "refs": [
+        "de-three",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "change",
+      "level": "synthesis",
+      "q": "第二論文の「もしも」が第三論文で見えにくくなる理由を一文で説明すると？",
+      "a": "歴史についての結論をその場で再検討せず、心理学的な考察の出発点として仮に採用する、と著者が宣言したから。",
+      "sectionIds": [
+        "if",
+        "premise"
+      ],
+      "refs": [
+        "de-two",
+        "de-three"
+      ]
+    }
+  ],
+  "gaps": [
+    "中山元訳の本文・訳注・巻末解説は未照合。本文の場所は独語版の節や頁、仏訳PDFの頁で示し、光文社版の頁には換算していない。",
+    "三論文の主要箇所を対照した読解。初出誌と単行本の全異同、原文の全段落や各注を通した確認ではない。",
+    "ゼリンの原著と古代史の一次史料は直接検証していない。著者の仮説が一貫することを、出来事や記憶の遺伝が実証されたこととは区別した。"
+  ],
+  "coverage": [
+    {
+      "label": "第一論文　モーセ、一人のエジプト人",
+      "question": "モーセの名と、捨て子の伝説から、どこまで出自をさかのぼれるか。",
+      "state": "主要箇所を部分解説",
+      "refs": [
+        "koten",
+        "imago",
+        "de-one",
+        "exodus",
+        "gerhards"
+      ]
+    },
+    {
+      "label": "第二論文　もしもモーセがエジプト人であったなら",
+      "question": "人々を率いる動機、二つの信仰、指導者の死がどう一つの歴史に組み直されるか。",
+      "state": "主要箇所を部分解説",
+      "refs": [
+        "koten",
+        "de-two",
+        "berman",
+        "genesis",
+        "deuteronomy",
+        "gerhards"
+      ]
+    },
+    {
+      "label": "第三論文　モーセ、その民族、一神教",
+      "question": "かつて退けた教えが、なぜ世代を隔てた人に強く作用するのか。",
+      "state": "主要箇所を部分解説",
+      "refs": [
+        "koten",
+        "de-three",
+        "berman",
+        "london",
+        "gerhards"
+      ]
+    }
+  ],
+  "thesisRefs": [
+    "de-one",
+    "de-two",
+    "de-three",
+    "berman",
+    "gerhards"
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第一論文",
+      "title": "モーセ、一人のエジプト人",
+      "sectionIds": [
+        "basket",
+        "name",
+        "inversion",
+        "if"
+      ],
+      "note": "原文の命名説、英雄譚の逆転、年代を求める結末を照合。ランクが挙げる個別の英雄譚すべての検証ではない。",
+      "state": "partial",
+      "refs": [
+        "koten",
+        "imago",
+        "de-one",
+        "exodus",
+        "gerhards"
+      ]
+    },
+    {
+      "part": "第二論文",
+      "title": "もしもモーセがエジプト人であったなら",
+      "sectionIds": [
+        "if",
+        "aton",
+        "circumcision",
+        "two",
+        "trace",
+        "death"
+      ],
+      "note": "原文の冒頭、宗教改革、割礼、カデシュ、伝承の変形を照合。ゼリン説に対する留保は仏訳でも確認。古代史の年代や聖書の成立過程を確定するものではない。",
+      "state": "partial",
+      "refs": [
+        "koten",
+        "de-two",
+        "berman",
+        "genesis",
+        "deuteronomy",
+        "gerhards"
+      ]
+    },
+    {
+      "part": "第三論文",
+      "title": "モーセ、その民族、一神教",
+      "sectionIds": [
+        "prefaces",
+        "premise",
+        "delay",
+        "return",
+        "inheritance",
+        "image",
+        "father",
+        "paul",
+        "persecution"
+      ],
+      "note": "原文の前書き二つ、歴史的前提、時間差、回帰、歴史的真理とパウロの箇所を照合。記憶の遺伝、像の禁止、反ユダヤ主義については仏訳を併用した。",
+      "state": "partial",
+      "refs": [
+        "koten",
+        "de-three",
+        "berman",
+        "london",
+        "gerhards"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "independent",
+      "title": "エジプト語の名から、アトン信仰の継承まで",
+      "steps": [
+        {
+          "label": "出発点",
+          "text": "名前はエジプトとの関係を示唆する。誰が命名したかによって、その意味は違う。",
+          "refs": [
+            "exodus",
+            "de-one"
+          ]
+        },
+        {
+          "label": "補助線",
+          "text": "子を拾う側の家が史実だと仮定し、エジプト人説を強める。",
+          "refs": [
+            "de-one"
+          ]
+        },
+        {
+          "label": "新しい難問",
+          "text": "ではなぜ、エジプトの有力者が国外に向かう人々を率いるのか。",
+          "refs": [
+            "de-two"
+          ]
+        },
+        {
+          "label": "答えの候補",
+          "text": "政治的に敗れた宗教の新しい担い手を探していた、と仮定する。",
+          "refs": [
+            "de-two"
+          ]
+        }
+      ],
+      "limit": "出生を決める証拠が足りず、アトン信仰との結びつきも独立には立証されない。二つの問いを一つの筋で説明できることと、史実であることを分けよう。",
+      "refs": [
+        "de-one",
+        "de-two",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "editor",
+      "title": "「割礼の起源が違う」をどう読めるか",
+      "steps": [
+        {
+          "label": "記述",
+          "text": "契約のしるしはアブラハムの時代に置かれる。",
+          "refs": [
+            "genesis"
+          ]
+        },
+        {
+          "label": "衝突",
+          "text": "モーセがエジプトから伝えたとすると、起源がずれる。",
+          "refs": [
+            "de-two"
+          ]
+        },
+        {
+          "label": "説明",
+          "text": "由来を移したと考えれば、習慣を失わずエジプトとの結びつきを薄められる。",
+          "refs": [
+            "de-two"
+          ]
+        },
+        {
+          "label": "検算",
+          "text": "モーセが伝えたとする説を一度外す。すると起源を動かしたという推定まで必要か、改めて問える。",
+          "refs": [
+            "genesis",
+            "de-two"
+          ]
+        }
+      ],
+      "limit": "記述と仮説の食い違いは、仮説を見直す理由にもなる。食い違うたびに改変の証拠とすれば、反対の証拠が一つも残らなくなる。",
+      "refs": [
+        "de-two",
+        "genesis",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "gap",
+      "title": "語り継がれた事柄が、なぜ命令として響くのか",
+      "steps": [
+        {
+          "label": "前提",
+          "text": "フロイトは、一度拒まれた教えが後の世代を動かしたと仮定する。",
+          "refs": [
+            "de-three"
+          ]
+        },
+        {
+          "label": "伝達",
+          "text": "一部の人が語り継いだとすれば、情報が途絶えなかった筋は描ける。",
+          "refs": [
+            "berman"
+          ]
+        },
+        {
+          "label": "残る疑問",
+          "text": "古い話を聞いただけで、なぜ自分も従うべきだと感じるのか。",
+          "refs": [
+            "de-three",
+            "gerhards"
+          ]
+        },
+        {
+          "label": "追加の仮定",
+          "text": "先史の父の記憶が残り、新たな出来事で呼び覚まされたのだと著者は考える。",
+          "refs": [
+            "de-three",
+            "berman",
+            "gerhards"
+          ]
+        }
+      ],
+      "limit": "同じ個人に起きる時間差と、当事者がすべて入れ替わる世代交代には違いがある。古い経験がどう受け渡されたかは、類推だけでは示せない。",
+      "refs": [
+        "berman",
+        "gerhards"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "two-mothers",
+      "title": "籠の子を迎えた家は、実家か、物語の仕掛けか",
+      "context": "出エジプト記2章の同じ場面を、何を知るために読むかで分ける。",
+      "sides": [
+        {
+          "label": "失われた出生を探す",
+          "support": "後から子が入る家のほうが現実の家だと仮定すれば、王女による救出は、もともとエジプトに属していた痕跡となる。",
+          "limit": "なぜ拾う家のほうが必ず史実に近いのか。出エジプト記はそれを保証しない。",
+          "refs": [
+            "de-one",
+            "exodus"
+          ]
+        },
+        {
+          "label": "語り手の狙いを探す",
+          "support": "支配者の娘に、支配される側の子を育てる費用まで負担させる。逆転を際立たせる物語としても読める。",
+          "limit": "物語に仕掛けがあることだけでは、実在の人物の出自は肯定も否定もできない。",
+          "refs": [
+            "exodus",
+            "gerhards"
+          ]
+        }
+      ],
+      "synthesis": "本文から直接たどれるのは、誰が誰に報酬を約束したかまで。二つの読みのどちらに進むかは、そこからの選択だ。",
+      "sectionIds": [
+        "basket",
+        "name",
+        "inversion"
+      ],
+      "refs": [
+        "de-one",
+        "exodus",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "two-delays",
+      "title": "学説が広まるまでと、事故の影響が現れるまで",
+      "context": "第三論文で比べられる「遅れ」を、空白期間に何が観察できるかで比べる。",
+      "sides": [
+        {
+          "label": "新説への抵抗",
+          "support": "主張が公になり、反論が出て、説得される人が徐々に増える。発表から受容までに起きたことを調べられる。",
+          "limit": "何も伝わっていないように見えるのに、後から強い作用が現れる場合には合いにくい。",
+          "refs": [
+            "de-three"
+          ]
+        },
+        {
+          "label": "列車事故の後",
+          "support": "その場では無傷に見えた人に、遅れて症状が出る。時間差そのものが説明すべき問題になる。",
+          "limit": "事故に遭った人と症状が出た人は同一人物だ。数世代後の集団なら、その同一性を前提にできない。",
+          "refs": [
+            "de-three",
+            "gerhards"
+          ]
+        }
+      ],
+      "synthesis": "「何年たったか」より、「途中を追えるか」「最初と最後の当事者は同じか」と問うと、類推の強みと弱みを同時に捉えられる。",
+      "sectionIds": [
+        "delay",
+        "return",
+        "inheritance"
+      ],
+      "refs": [
+        "de-three",
+        "berman",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "two-murders",
+      "title": "モーセをめぐる仮説と、原父をめぐる仮説",
+      "context": "一方の仮説を外しても、もう一方に何が残るかを考える。",
+      "sides": [
+        {
+          "label": "特定の指導者の死",
+          "support": "ゼリンの説を借りると、過酷な教えへの反発と、教えがいったん退く事情を一つに結べる。",
+          "limit": "聖書にその出来事が直接書いてあるわけではない。教えを拒むのに指導者の殺害が必須とも限らない。",
+          "refs": [
+            "berman",
+            "deuteronomy",
+            "gerhards"
+          ]
+        },
+        {
+          "label": "先史の父の死",
+          "support": "唯一の父に対する憧れと敵意が、一神教に託されるというフロイトの筋を説明できる。",
+          "limit": "先史の想定を立証する資料や、経験の痕跡がどの世代にも届く仕組みを、この類似だけでは示せない。",
+          "refs": [
+            "de-three",
+            "berman",
+            "gerhards"
+          ]
+        }
+      ],
+      "synthesis": "前者は教えの断絶、後者は教えが力を持つ理由を担う。どちらかを外した場合、説明できなくなるのは別々の箇所だ。",
+      "sectionIds": [
+        "death",
+        "father",
+        "inheritance",
+        "paul"
+      ],
+      "refs": [
+        "de-three",
+        "berman",
+        "gerhards",
+        "deuteronomy"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "basket",
+      "claim": "王女が乳母への報酬を約束し、実母が子を養った後、王女が息子にする。",
+      "sectionId": "basket",
+      "locator": "『出エジプト記』2章5–10節。とくに姉の申し出と王女の返答。",
+      "refs": [
+        "exodus",
+        "de-one",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "name",
+      "claim": "フロイトは名のエジプト語説を先行研究から取り入れ、そこから本人の出自を問う。",
+      "sectionId": "name",
+      "locator": "第一論文冒頭、独語表示459–461頁付近。ブレステッドの人名例から出自の問いに移る段落。",
+      "refs": [
+        "exodus",
+        "imago",
+        "de-one",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "inversion",
+      "claim": "二家族のうち後の家を史実とみなすのはフロイトの解釈で、捨て子譚の文学的な借用という別解がある。",
+      "sectionId": "inversion",
+      "locator": "第一論文末、二つの家族の現実性を選ぶ箇所。WiBiLex §3.3、サルゴン伝承との比較。",
+      "refs": [
+        "de-one",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "if",
+      "claim": "第一論文の結末で独立した年代の根拠を欠くと述べ、第二論文冒頭で留保を繰り返す。",
+      "sectionId": "if",
+      "locator": "独語表示467頁末と468頁冒頭を続けて読む。第一論文の初出は『Imago』23巻1号。",
+      "refs": [
+        "de-one",
+        "de-two",
+        "imago",
+        "koten"
+      ]
+    },
+    {
+      "id": "aton",
+      "claim": "宗教改革の後に新しい民を求めたという筋はフロイトの再構成であり、両宗教の直結には異論がある。",
+      "sectionId": "aton",
+      "locator": "第二論文冒頭の動機の問いから、割礼の検討後に戻る高官の計画まで。WiBiLex §3.2.2、§3.3。",
+      "refs": [
+        "de-two",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "circumcision",
+      "claim": "フロイトはアブラハムとの契約の記述を認識した上で、割礼が別経路で伝わった可能性を退ける。",
+      "sectionId": "circumcision",
+      "locator": "『創世記』17章9–14節。第二論文、独語表示476–478頁付近の割礼論、493頁付近の伝承批判。",
+      "refs": [
+        "genesis",
+        "de-two"
+      ]
+    },
+    {
+      "id": "two",
+      "claim": "フロイトはカデシュでの妥協を説明するため、神の活動を前の時代へ、モーセの活動を後の時代へ延ばしたと考える。",
+      "sectionId": "two",
+      "locator": "第二論文、独語表示489–491頁付近。Qadeš での合流とミディアンの指導者との結合を扱う段落。",
+      "refs": [
+        "de-two",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "trace",
+      "claim": "テクストの変形を論じる際、フロイトは姿を変えることに場所を変えることを重ねる。",
+      "sectionId": "trace",
+      "locator": "第二論文、独語表示493頁。Entstellung の二義を提案する箇所と、その後の割礼の扱い。",
+      "refs": [
+        "de-two",
+        "genesis"
+      ]
+    },
+    {
+      "id": "death",
+      "claim": "モーセ殺害説は『申命記』の明記ではなく、フロイトがゼリン経由で採った仮説である。",
+      "sectionId": "death",
+      "locator": "『申命記』34章4–8節。仏訳PDF28頁、第二論文のゼリン評。第三論文第一部Aの再述とWiBiLex §3.3。",
+      "refs": [
+        "deuteronomy",
+        "berman",
+        "de-three",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "prefaces",
+      "claim": "二つ目の前書きで著者は、発表の障害と、今回の立証が十分かという疑念を分ける。",
+      "sectionId": "prefaces",
+      "locator": "第三論文第一部、前書きI・II、独語表示503–507頁。米国議会図書館の1938年原稿解説。",
+      "refs": [
+        "de-three",
+        "london",
+        "museum"
+      ]
+    },
+    {
+      "id": "premise",
+      "claim": "第三論文は先行論文の結論を再検討せず、心理学の考察の前提にすると明記する。",
+      "sectionId": "premise",
+      "locator": "仏訳PDF28頁、ゼリン説の留保と対照。独語表示508頁、第一部Aの直前、続いて510頁の再述。",
+      "refs": [
+        "de-two",
+        "berman",
+        "de-three",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "delay",
+      "claim": "第三論文は、学説の受容と鉄道事故後の症状という二種類の時間差を対比する。",
+      "sectionId": "delay",
+      "locator": "第三論文第一部B、Latenzzeit und Tradition、独語表示515–516頁付近。ダーウィンから列車の衝突へ移る段落。",
+      "refs": [
+        "de-three",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "return",
+      "claim": "フロイトは親との同一化が反発を経て再び現れる例と、欲求が代わりの満足を得る例を順に扱う。",
+      "sectionId": "return",
+      "locator": "第三論文第二部F、独語表示570–572頁付近。母と娘の例、節末の代替的な満足と症状の説明。",
+      "refs": [
+        "de-three",
+        "museum"
+      ]
+    },
+    {
+      "id": "inheritance",
+      "claim": "フロイトは口伝と区別して経験の記憶痕跡の遺伝を仮定し、当時の生物学との緊張を認める。",
+      "sectionId": "inheritance",
+      "locator": "第三論文第一部、仏訳PDF66頁の口伝、69–70頁の遺伝論。第二部Hの冒頭とWiBiLex §3.3。",
+      "refs": [
+        "berman",
+        "de-three",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "image",
+      "claim": "フロイトは神の像の禁止を論じた後、抽象的な思考の重視と欲求の断念の相違にも触れる。",
+      "sectionId": "image",
+      "locator": "第三論文第二部、仏訳PDF79頁の神の像、81–82頁の誇りと権威に関する自問。",
+      "refs": [
+        "berman",
+        "de-three"
+      ]
+    },
+    {
+      "id": "father",
+      "claim": "唯一神への信仰と先史の父を結ぶ仮説に、別の出来事とされたモーセの死が重ねられる。",
+      "sectionId": "father",
+      "locator": "第三論文第二部G、独語表示573–576頁の唯一神と原父。WiBiLex §3.2.3、§3.3の再構成と批判。",
+      "refs": [
+        "de-three",
+        "gerhards"
+      ]
+    },
+    {
+      "id": "paul",
+      "claim": "著者は罪悪感が新しい要求を生む筋と、パウロの救済理解に結びつく筋を描く。",
+      "sectionId": "paul",
+      "locator": "第三論文第二部H、独語表示579–580頁。仏訳PDF61–62頁のパウロと犠牲の説明。",
+      "refs": [
+        "de-three",
+        "berman"
+      ]
+    },
+    {
+      "id": "persecution",
+      "claim": "第三論文の反ユダヤ主義論には、強制的な改宗への敵意が別の対象に向かうという仮説が含まれる。",
+      "sectionId": "persecution",
+      "locator": "第三論文第一部、仏訳PDF64–65頁の反ユダヤ主義論と第二の前書き。亡命の経緯は米国議会図書館の展示。",
+      "refs": [
+        "berman",
+        "london",
+        "de-three",
+        "gerhards"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "putting-together",
+      "title": "二人と二つの信仰をまとめる",
+      "center": "compact",
+      "members": [
+        "aten",
+        "shift"
+      ],
+      "note": "集団の合流を仮定すると、先の宗教が後の物語にどう組み込まれるかが問題になる。"
+    },
+    {
+      "id": "bridging-time",
+      "title": "空白のあいだに何が残るか",
+      "center": "latency",
+      "members": [
+        "hypothesis",
+        "returning",
+        "legacy"
+      ],
+      "note": "時間差を認めても、世代を超えて何が伝わったかは別に説明しなければならない。"
+    },
+    {
+      "id": "past-father",
+      "title": "先史の父をめぐる二つの感情",
+      "center": "primal",
+      "members": [
+        "legacy",
+        "returning",
+        "guilt"
+      ],
+      "note": "敬う父の記憶が唯一神の像に、同じ父への敵意が罪悪感に結びつくと著者は考える。"
+    }
+  ],
+  "seo": {
+    "title": "フロイト『モーセと一神教』の要約と解説｜「もしも」が前提に変わるまで",
+    "description": "フロイト『モーセと一神教』の三論文を、王女が雇った乳母、割礼の起源、列車事故の例から読み解く。モーセ殺害説と聖書の記述、潜伏期と単なる時間差を比べ、著者が何を仮定したかを確かめる。",
+    "primaryKeyword": "モーセと一神教",
+    "intro": "水辺の赤ん坊を助けた王女は、乳母に賃金を払うと約束する。その乳母が誰だったかを押さえてからフロイトの第一論文に進むと、彼が聖書のどこを読み替えたかが見えてくる。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads historical demand proxy、2025年12月～2026年11月。日本・日本語、17語、2026年12月16日（日本時間）取得。数値0には月次明細なしの応答を含み、検索が存在しないという意味ではない。",
+    "suggestSource": "Google autocomplete（日本・日本語）、2026年12月16日（日本時間）。書名と著者名付き書名を起点に4照会、要約の候補が2回出現。出現回数は検索量ではない。",
+    "competitionNote": "書名の広告競合指数22は検索結果の難度を示すものではない。仮説の立証と伝承の記述を比較し、別訳とは区別する。異表記と関連語の需要を合算しない。",
+    "keywords": [
+      {
+        "keyword": "モーセと一神教",
+        "normalized": "モーセ と 一神教",
+        "monthlySearches": 90,
+        "adsCompetitionIndex": 22,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "対象作品の正規表記。"
+      },
+      {
+        "keyword": "フロイト モーセと一神教",
+        "normalized": "フロイト モーセ と 一神教",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 35,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "著者名で題名を特定する読者に対応。"
+      },
+      {
+        "keyword": "モーセと一神教 要約",
+        "normalized": "モーセ と 一神教 要約",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "三論文の推論の違いを短く入り口に置く。Googleサジェストにも出現。"
+      },
+      {
+        "keyword": "モーセと一神教 解説",
+        "normalized": "モーセ と 一神教 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "仮説と伝承の違いを具体例で説明する。"
+      },
+      {
+        "keyword": "モーセと一神教 あらすじ",
+        "normalized": "モーセ と 一神教 あらすじ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "順に出来事を追う小説の筋として扱うと仮説が史実に見える。"
+      },
+      {
+        "keyword": "モーセと一神教 中山元",
+        "normalized": "モーセ と 一神教 中山 元",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "書誌と本文を確認できた範囲を区別する。"
+      },
+      {
+        "keyword": "モーセ 一神教 フロイト",
+        "normalized": "モーセ 一神教 フロイト",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "著者と書名の意図が既存の副語と重なる。"
+      },
+      {
+        "keyword": "モーセ エジプト人",
+        "normalized": "モーセ エジプト 人",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "出自仮説の検討に直結する。"
+      },
+      {
+        "keyword": "フロイト 一神教",
+        "normalized": "フロイト 一神教",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "フロイトの宗教論全般には広げない。"
+      },
+      {
+        "keyword": "フロイト 潜伏期",
+        "normalized": "フロイト 潜伏期",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "一般的な発達段階の解説ではなく、本書の二つの例に限る。"
+      },
+      {
+        "keyword": "抑圧されたものの回帰",
+        "normalized": "抑圧 され た ものの 回帰",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "心理学の一般解説とせず著者の用例を読む。"
+      },
+      {
+        "keyword": "モーセと一神教 読書感想文",
+        "normalized": "モーセ と 一神教 読書 感想 文",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "感想の代筆ではなく、反証を考えるための問いを扱う。"
+      },
+      {
+        "keyword": "モーセと一神教 考察",
+        "normalized": "モーセ と 一神教 考察",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "三論文間での前提の変化を検討する。"
+      },
+      {
+        "keyword": "モーセと一神教 光文社",
+        "normalized": "モーセ と 一神教 光文社",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "別訳との混同を避けるための版情報。"
+      },
+      {
+        "keyword": "モーセと一神教 目次",
+        "normalized": "モーセ と 一神教 目次",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "公式の論文題と解説の対応。"
+      },
+      {
+        "keyword": "モーセ殺害説",
+        "normalized": "モーセ 殺害 説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "聖書の叙述とゼリン説の区別に限定する。"
+      },
+      {
+        "keyword": "モーゼと一神教",
+        "normalized": "モーゼ と 一神教",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 12,
+        "suggestHits": 0,
+        "role": "rejected",
+        "reason": "異表記を別作品や別ページにしない。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "モーセと一神教 要約",
+        "intent": "三論文のつながりと「もしも」の役割をつかむ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "モーセと一神教 解説",
+        "intent": "独自の歴史仮説と精神分析の語を分けて理解する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "モーセと一神教 関係図",
+        "intent": "アトン・カデシュ・原父の仮説を区別する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "フロイト モーセと一神教",
+        "intent": "著者の論証を具体的な箇所から再構成する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "モーセと一神教 考察",
+        "intent": "二つの家、時間差、殺害の仮説を比較する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "モーセと一神教 理解確認",
+        "intent": "仮説と証拠を区別して自分で説明する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "モーセ殺害説",
+        "intent": "殺害を誰がどこで想定しているか確かめる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "モーセと一神教 光文社",
+        "intent": "対象版のどこまでを扱ったか確かめる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "モーセと一神教 目次",
+        "intent": "光文社の三論文の題から関連する解説へ進む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "モーセと一神教 中山元",
+        "intent": "邦訳の書誌、原文、聖書、研究者の解釈を見分ける",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-basket",
+        "keyword": "モーセ 王女 乳母",
+        "intent": "二つの家が元の物語で果たす役割を知る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-name",
+        "keyword": "モーセ エジプト人",
+        "intent": "名の語源を出生地と取り違えない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-inversion",
+        "keyword": "フロイト モーセ 捨て子 英雄伝説",
+        "intent": "出自を推定するために必要な仮定を探す",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-if",
+        "keyword": "モーセと一神教 要約",
+        "intent": "三論文が異なる確かさで話を進める理由をつかむ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-aton",
+        "keyword": "フロイト アトン信仰 モーセ",
+        "intent": "エジプト人説を採ると新しく生まれる動機の謎を解く",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-circumcision",
+        "keyword": "モーセと一神教 割礼 アブラハム",
+        "intent": "本文の順序と著者の仮説が衝突する箇所を照合する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-two",
+        "keyword": "二人のモーセ カデシュ",
+        "intent": "二人の指導者と二つの信仰がどう重なるかを図にする",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-trace",
+        "keyword": "フロイト Entstellung モーセ",
+        "intent": "消去と位置の変更を具体例で見分ける",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-death",
+        "keyword": "モーセ殺害説",
+        "intent": "聖書の記載と仮説を読み分ける",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-prefaces",
+        "keyword": "モーセと一神教 フロイト 亡命",
+        "intent": "同じ論文に発表をめぐる逆向きの前書きが残る事情を読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-premise",
+        "keyword": "モーセと一神教 考察",
+        "intent": "繰り返された説に新しい根拠が加わったかを判定する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-delay",
+        "keyword": "フロイト 潜伏期",
+        "intent": "単なる時間経過と、作用が表に現れない期間を比べる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-return",
+        "keyword": "抑圧されたものの回帰",
+        "intent": "過去を思い出すことと、行動のうちに現れることを区別する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-inheritance",
+        "keyword": "フロイト モーセ 記憶 遺伝",
+        "intent": "個人から集団への類推に隠れた条件を特定する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-image",
+        "keyword": "モーセと一神教 偶像禁止 欲動断念",
+        "intent": "像の禁止から誇りの説明までの飛躍を点検する",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-father",
+        "keyword": "モーセと一神教 原父殺害",
+        "intent": "異なる時代に設定された二つの仮説を切り分ける",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-paul",
+        "keyword": "モーセと一神教 キリスト教 パウロ",
+        "intent": "原罪や贖いの話が最後に現れる理由を読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-persecution",
+        "keyword": "フロイト モーセ 反ユダヤ主義",
+        "intent": "著者の生きた時代と古代史の仮説を混同しない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-hero",
+        "keyword": "モーセ 誕生伝説 ランク",
+        "intent": "英雄の誕生伝説の意味を「二つの家」という切り口から読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-aten",
+        "keyword": "アクエンアテン アトン モーセ",
+        "intent": "アトン信仰の意味を「失われる教え」という切り口から読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-compact",
+        "keyword": "カデシュ モーセ ヤハウェ",
+        "intent": "カデシュの妥協の意味を「二人を一人に」という切り口から読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-shift",
+        "keyword": "フロイト Entstellung 意味",
+        "intent": "伝承の変形の意味を「場所の移動」という切り口から読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-hypothesis",
+        "keyword": "モーセ 殺害 ゼリン",
+        "intent": "歴史的前提の意味を「仮定して進む」という切り口から読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-latency",
+        "keyword": "フロイト 潜伏期",
+        "intent": "潜伏期の意味を「見えない時間」という切り口から読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-returning",
+        "keyword": "抑圧されたものの回帰",
+        "intent": "抑圧されたものの回帰の意味を「別の姿で戻る」という切り口から読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-legacy",
+        "keyword": "フロイト 記憶痕跡 遺伝",
+        "intent": "記憶痕跡の遺伝の意味を「世代の飛躍」という切り口から読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-renunciation",
+        "keyword": "フロイト 欲動断念 誇り",
+        "intent": "欲求の断念の意味を「我慢と誇り」という切り口から読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-primal",
+        "keyword": "フロイト 原父殺害 モーセ",
+        "intent": "原父殺害の意味を「先史の想定」という切り口から読む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-guilt",
+        "keyword": "フロイト パウロ 原罪",
+        "intent": "罪悪感の意味を「戒律と赦し」という切り口から読む",
+        "evidence": "editorial_candidate"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.kotensinyaku.jp/books/book318/",
+        "note": "対象版の書誌、三論文の題名と論点の紹介。"
+      },
+      {
+        "url": "https://www.chikumashobo.co.jp/product/9784480087935/",
+        "note": "同じ書名でも渡辺哲夫訳。中山元訳の本文確認には用いない。"
+      },
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I030199298",
+        "note": "光文社版の原題・書誌を確認できる。"
+      }
+    ],
+    "angle": "第一論文の結末、第二論文の冒頭、第三論文の前提宣言をつなぎ、説が繰り返されることと検証が進むことの違いを示す。聖書本文にも戻って比較できる。"
+  }
+}

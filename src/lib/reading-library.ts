@@ -5,6 +5,10 @@ import polano from "@/data/reading-library/polano.json";
 import quixote from "@/data/reading-library/quixote.json";
 import new_buzzati_tartar_steppe from "@/data/reading-library/buzzati-tartar-steppe.json";
 import new_sade_justine from "@/data/reading-library/sade-justine.json";
+import new_nakae_chomin_ichinen_yuhan from "@/data/reading-library/nakae-chomin-ichinen-yuhan.json";
+import new_khayyam_rubaiyat from "@/data/reading-library/khayyam-rubaiyat.json";
+import new_carr_what_is_history from "@/data/reading-library/carr-what-is-history.json";
+import new_freud_moses_and_monotheism from "@/data/reading-library/freud-moses-and-monotheism.json";
 
 // The common dossier contract is independent of the imported JSON union.
 // Optional modules are checked against their actual data structure.
@@ -22,7 +26,7 @@ export type ReadingDossier = Omit<typeof karatani, "concepts" | "quiz"> & {
 };
 // Editorial publication is separate from formal acceptance. Unpublished drafts remain preview-only.
 export const isReadingLibraryPreview = process.env.READING_LIBRARY_PREVIEW === "1";
-const allDossiers: ReadingDossier[] = [karatani, rur, gatsby, polano, quixote, new_buzzati_tartar_steppe, new_sade_justine];
+const allDossiers: ReadingDossier[] = [karatani, rur, gatsby, polano, quixote, new_buzzati_tartar_steppe, new_sade_justine, new_nakae_chomin_ichinen_yuhan, new_khayyam_rubaiyat, new_carr_what_is_history, new_freud_moses_and_monotheism];
 export const readingLibrary = allDossiers.filter(book => isReadingLibraryPreview || book.status === "accepted" || book.status === "published");
 export const hasReadingLibrary = readingLibrary.length > 0;
 // Next static export requires a parameter even when the public library is empty.

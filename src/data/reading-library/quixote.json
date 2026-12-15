@@ -87,7 +87,7 @@
       }
     ]
   },
-  "scope": "全作品（前篇52章、後篇74章、各序文）が完成対象。92章と両篇序文に重点箇所の部分確認記録。今回取得した原文位置と以前の記録を区別し、過去の根拠全件の再照合は未完。牛島訳本文と全巻の正式検収は未完。",
+  "scope": "全作品（前篇52章、後篇74章、各序文）が完成対象。105章と両篇序文に重点箇所の部分確認記録。今回取得した原文位置と以前の記録を区別し、過去の根拠全件の再照合は未完。牛島訳本文と全巻の正式検収は未完。",
   "question": "人は物語によって生き方を作るとき、他者の現実や自分の名声とどう向き合うのか。",
   "thesis": "騎士道物語を現実へ持ち込む読者の冒険は、後篇で自分自身が読まれる物語の主人公の冒険へ変わる。善意と結果、認識と他者の判断、名声と自己像の緊張が全作品を理解する入口になる。現時点の編集上の仮説であり、全章の検収を経て確定する。",
   "thesisRefs": [
@@ -637,6 +637,66 @@
       "checked": "2026-12-15",
       "evidenceClass": "同一原典の章別参照",
       "accessNote": "今回閲覧した抽出本文：35章223–246・249行、36章254–256・264–280行。全章精読ではない。"
+    },
+    {
+      "id": "p2-dueñas",
+      "title": "後篇37〜40章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_105.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回直接閲覧した抽出本文：37章9–25行、38章62–67行、39章105–112行、40章130–166行。全章精読ではない。"
+    },
+    {
+      "id": "p2-flight",
+      "title": "後篇41章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_105.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回直接閲覧した抽出本文：261–263・297–314行。全章精読ではない。"
+    },
+    {
+      "id": "p2-counsel",
+      "title": "後篇42・43章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_106.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回直接閲覧した抽出本文：42章19–42行、43章48–51・74–82行。全章精読ではない。"
+    },
+    {
+      "id": "p2-narrative",
+      "title": "後篇44・46章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_106.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回直接閲覧した抽出本文：44章86–99・228–234行、46章326–333・371–386行。全章精読ではない。"
+    },
+    {
+      "id": "p2-judgments",
+      "title": "後篇45章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_106.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回直接閲覧した抽出本文：240–242・275–290・299–320行。全章精読ではない。"
+    },
+    {
+      "id": "p2-actual-power",
+      "title": "後篇47〜49章",
+      "publisher": "Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_107.html",
+      "type": "原語公開本文",
+      "checked": "2026-12-15",
+      "evidenceClass": "同一原典の章別参照",
+      "accessNote": "今回直接閲覧した抽出本文：47章11–41行、48章139–143・170–175行、49章228–269・273–303行。全章精読ではない。"
     }
   ],
   "concepts": [
@@ -1681,6 +1741,126 @@
         "p2-penance",
         "p2-duchess"
       ]
+    },
+    {
+      "id": "dueña-prejudice",
+      "heading": "サンチョの出世願望は他者への評価をどう変えるか",
+      "stance": "後篇37章",
+      "body": "サンチョは侍女一般を非難する伝聞を根拠に、統治の約束が妨げられることを心配する。ドニャ・ロドリゲスは侍女の立場から、その集団的な評判が作られる事情を反論する。サンチョは統治者になるという意識が従者としての態度を変えたとも語る。身分への期待と偏見が結び付く場面であり、後の統治者としての判断力を無条件に理想化できない。",
+      "refs": [
+        "p2-dueñas"
+      ]
+    },
+    {
+      "id": "staged-distress",
+      "heading": "架空の救済依頼にも社会の現実が入り込む",
+      "stance": "後篇38・39・40章",
+      "body": "トリファルディの演技には宮廷の身分、結婚の格差、容姿への評価が組み込まれている。サンチョは結婚の身分差について主人の騎士道の規則を用い、髭の処置に必要な費用にも関心を向ける。公爵夫妻には娯楽でも、二人の反応は実際の社会的価値観を映す。なお伯爵夫人の物語は劇中の作り話であり、史実や本編で実際に起きた災難とは区別する。",
+      "refs": [
+        "p2-dueñas",
+        "p2-ducal-entry"
+      ]
+    },
+    {
+      "id": "flight-bargain",
+      "heading": "クラビレーニョの飛行と証言の交換",
+      "stance": "後篇41章",
+      "body": "二人は庭を離れていないのに、サンチョは天上を見たと語る。主人公はその主張を当時の宇宙観に照らして疑うが、最後には自分の洞窟体験を信じることと引き換えに従者の話を受け入れるよう求める。ここでは証言の真偽が証拠ではなく、互いの物語への承認によって維持される。前篇以来の認識の違いが、後篇では二人の関係の問題にも変化している。",
+      "refs": [
+        "p2-flight",
+        "p2-cave"
+      ]
+    },
+    {
+      "id": "virtue-office",
+      "heading": "統治者の資格は血筋か、身につけた徳か",
+      "stance": "後篇42章",
+      "body": "主人公はサンチョに出自を恥じないこと、地位を当然の功績とみなさないこと、徳は後天的に獲得できることを説く。これは統治職への倫理的な助言であって、近代的な身分制度の廃止や民主主義の宣言ではない。神への敬意や名誉、当時の家族観も含む助言として読む必要がある。騎士道への執着と政治倫理に関する明晰さが同一人物に共存している。",
+      "refs": [
+        "p2-counsel"
+      ]
+    },
+    {
+      "id": "equity-justice",
+      "heading": "公正な裁判に慈悲をどう組み込むか",
+      "stance": "後篇42章",
+      "body": "主人公は富者の贈り物にも貧者の涙にも事実認定を左右されないことを求める。一方で衡平が許されるときには法の厳格さを緩め、処罰する人間への慈悲を失わないよう説く。平等な判断と具体的な事情への配慮は、ここでは対立するだけでなく相互補完する。ただし相手方への不当な害を避ける条件がある。後のサンチョの裁判を検討するための基準となる。",
+      "refs": [
+        "p2-counsel"
+      ]
+    },
+    {
+      "id": "proverb-learning",
+      "heading": "学識と経験知のどちらが統治を支えるか",
+      "stance": "後篇43章",
+      "body": "主人公は身だしなみや言葉遣いを指導し、サンチョの諺の乱用を批判する。サンチョは諺こそ自分の持つ財産であると反論し、その意味を具体的に説明する。主人公も最終的には彼の素質と正しい判断を志す姿勢を評価する。学識か庶民の知恵かという単純な二者択一ではなく、既存の知識を具体的な状況に適用する力が問題になる。",
+      "refs": [
+        "p2-counsel"
+      ]
+    },
+    {
+      "id": "narrative-economy",
+      "heading": "後篇はなぜ独立した挿話を減らしたのか",
+      "stance": "後篇44章",
+      "body": "物語内の著者シデ・ハメーテは、前篇の独立性の高い挿話に対し、読者が主人公の冒険を追うあまり挿話の価値を見落とす可能性を述べる。後篇では本筋から生じる出来事に叙述を絞るとされる。これはセルバンテスの直接の告白と同一視せず、翻訳者を介した作品内の制作論として読む。主従が別行動を取る構成にも、物語の統一性をめぐる問題が現れている。",
+      "refs": [
+        "p2-narrative"
+      ]
+    },
+    {
+      "id": "governor-evidence",
+      "heading": "杖の中の金貨と、証言を額面どおりに受け取らない判断",
+      "stance": "後篇45章",
+      "body": "サンチョは借金の返済を宣誓した老人が、その前後に杖を相手に渡して取り戻したことに注目する。杖を調べると金貨が発見される。判断の価値は宣誓を疑ったことだけではなく、観察から仮説を立て、物証によって確かめたことにある。本人は以前に似た話を聞いたとも説明している。経験知が具体的な推論へ転換される場面である。",
+      "refs": [
+        "p2-judgments"
+      ]
+    },
+    {
+      "id": "judgment-limit",
+      "heading": "サンチョの機転は常に公正な裁判を生むのか",
+      "stance": "後篇45章",
+      "body": "金貨の事件では推論が物証により確認されたが、性的被害を訴えた女性への判断では、金袋を守れたことから身体も守れたはずだと推論する。これは別の条件下での抵抗能力を過去の被害の有無に結びつけるもので、現代の観点では妥当な立証にならない。作中の観衆による称賛と判断の合理性は区別する。サンチョを無条件に賢明な統治者として描く解釈には留保が必要である。",
+      "refs": [
+        "p2-judgments"
+      ]
+    },
+    {
+      "id": "fidelity-performance",
+      "heading": "アルティシドーラの演技に対する忠誠の実践",
+      "stance": "後篇44・46章",
+      "body": "アルティシドーラの恋情は演出として提示される。主人公は彼女の苦悩を本物と受け取りつつ、ドルシネーアへの忠誠を保とうとする。詩で自らの態度を説明する場面にも公爵家の新たな悪戯が加わる。事実誤認があることと、本人が貫く価値に意味がないことは別である。一方で、忠誠を試すという形式が他者を傷つける娯楽になる点も見逃せない。",
+      "refs": [
+        "p2-narrative"
+      ]
+    },
+    {
+      "id": "governor-hunger",
+      "heading": "統治者なのに食事を自由に選べないという逆説",
+      "stance": "後篇47章",
+      "body": "医師は健康を守る職務を根拠に次々と料理を下げる。サンチョは健康のための介入がかえって生存を脅かすと抗議し、役職が食事すら与えないなら価値がないと述べる。名目上の権力と、身体や生活に対する実際の裁量は一致しない。医学一般の否定ではなく、権威の使用と目的の逆転を描いた場面である。サンチョの威嚇的な言動も正当な統治として無条件に肯定しない。",
+      "refs": [
+        "p2-actual-power"
+      ]
+    },
+    {
+      "id": "rodriguez-patronage",
+      "heading": "本物の救済依頼が公爵家に現れる意味",
+      "stance": "後篇48章",
+      "body": "ロドリゲスは娘の婚約をめぐる被害を訴え、公爵が相手の父親から金銭的援助を受けているため取り合わないと説明する。これは彼女自身の証言であり、語られた動機を独立に確認した事実とは区別する。架空の伯爵夫人を救わせる演出が行われた場所で、今度は実際の不利益を訴える人物が騎士に頼る。主人公の救済理念が虚構のためだけに存在するわけではないことを問う場面である。",
+      "refs": [
+        "p2-actual-power",
+        "p2-ducal-entry"
+      ]
+    },
+    {
+      "id": "limits-coercion",
+      "heading": "命令する力と、人間の意思を支配する力は同じか",
+      "stance": "後篇49章",
+      "body": "夜回りで捕らえられた青年は、牢に入れることはできても眠らせることはできないと反論する。サンチョはその区別を理解して青年を帰す。さらに、男装して外出した女性への聞き取りでは、公の場から人を退かせ、家庭内の閉じ込めについて語らせる。いずれも命令や外見だけでは当事者の事情を把握できないことを示す。後者は仕掛け人たちが予定していなかった出来事でもある。",
+      "refs": [
+        "p2-actual-power"
+      ]
     }
   ],
   "arguments": [
@@ -1895,6 +2075,28 @@
       "refs": [
         "p2-penance"
       ]
+    },
+    {
+      "q": "主人公の統治への助言では、公正と慈悲はどのように区別されるか。",
+      "a": "事実認定を富や貧困、私怨に左右されずに行い、適切な場合は相手方に不当な害を与えない範囲で衡平と慈悲を認める。",
+      "refs": [
+        "p2-counsel"
+      ]
+    },
+    {
+      "q": "サンチョの金貨の裁判と金袋の裁判は、根拠の性質がどう異なるか。",
+      "a": "前者は推測を物証で確かめるが、後者は異なる状況での抵抗能力から過去の被害を推測し、直接の立証を欠く。",
+      "refs": [
+        "p2-judgments"
+      ]
+    },
+    {
+      "q": "公爵家の悪戯とロドリゲスの相談を対照すると何が見えるか。",
+      "a": "権力者が作る架空の救済課題と、権力者に取り合ってもらえないと訴える人間の実際の問題が同じ場所に現れる。",
+      "refs": [
+        "p2-actual-power",
+        "p2-ducal-entry"
+      ]
     }
   ],
   "coverage": [
@@ -1937,7 +2139,7 @@
     {
       "label": "後篇二",
       "question": "後篇第25〜49章の問い・論点を全作品の主題に接続する。",
-      "state": "重点箇所の部分確認 12/25章（正式検収前）",
+      "state": "重点箇所の部分確認 25/25章（正式検収前）",
       "refs": [
         "v5",
         "catalog"
@@ -3184,132 +3386,166 @@
     },
     {
       "part": "後篇 第37章",
-      "title": "第37章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "サンチョの出世願望は他者への評価をどう変えるか",
+      "sectionIds": [
+        "dueña-prejudice"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-dueñas"
       ]
     },
     {
       "part": "後篇 第38章",
-      "title": "第38章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "架空の救済依頼にも社会の現実が入り込む",
+      "sectionIds": [
+        "staged-distress"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-dueñas",
+        "p2-ducal-entry"
       ]
     },
     {
       "part": "後篇 第39章",
-      "title": "第39章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "架空の救済依頼にも社会の現実が入り込む",
+      "sectionIds": [
+        "staged-distress"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-dueñas",
+        "p2-ducal-entry"
       ]
     },
     {
       "part": "後篇 第40章",
-      "title": "第40章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "架空の救済依頼にも社会の現実が入り込む",
+      "sectionIds": [
+        "staged-distress"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-dueñas",
+        "p2-ducal-entry"
       ]
     },
     {
       "part": "後篇 第41章",
-      "title": "第41章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "クラビレーニョの飛行と証言の交換",
+      "sectionIds": [
+        "flight-bargain"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-flight",
+        "p2-cave"
       ]
     },
     {
       "part": "後篇 第42章",
-      "title": "第42章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "統治者の資格は血筋か、身につけた徳か",
+      "sectionIds": [
+        "virtue-office",
+        "equity-justice"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-counsel"
       ]
     },
     {
       "part": "後篇 第43章",
-      "title": "第43章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "学識と経験知のどちらが統治を支えるか",
+      "sectionIds": [
+        "proverb-learning"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-counsel"
       ]
     },
     {
       "part": "後篇 第44章",
-      "title": "第44章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "後篇はなぜ独立した挿話を減らしたのか",
+      "sectionIds": [
+        "narrative-economy",
+        "fidelity-performance"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-narrative"
       ]
     },
     {
       "part": "後篇 第45章",
-      "title": "第45章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "杖の中の金貨と、証言を額面どおりに受け取らない判断",
+      "sectionIds": [
+        "governor-evidence",
+        "judgment-limit"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-judgments"
       ]
     },
     {
       "part": "後篇 第46章",
-      "title": "第46章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "アルティシドーラの演技に対する忠誠の実践",
+      "sectionIds": [
+        "fidelity-performance"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-narrative"
       ]
     },
     {
       "part": "後篇 第47章",
-      "title": "第47章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "統治者なのに食事を自由に選べないという逆説",
+      "sectionIds": [
+        "governor-hunger"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-actual-power"
       ]
     },
     {
       "part": "後篇 第48章",
-      "title": "第48章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "本物の救済依頼が公爵家に現れる意味",
+      "sectionIds": [
+        "rodriguez-patronage"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-actual-power",
+        "p2-ducal-entry"
       ]
     },
     {
       "part": "後篇 第49章",
-      "title": "第49章（本文調査待ち）",
-      "sectionIds": [],
-      "note": "原語版目次で章番号を確認。本文の問い・役割・重要主張は未確認。",
-      "state": "missing",
+      "title": "命令する力と、人間の意思を支配する力は同じか",
+      "sectionIds": [
+        "limits-coercion"
+      ],
+      "note": "今回原語本文の重点箇所を直接確認し、論点解説へ接続。章全体の精読・査読ではない。",
+      "state": "partial",
       "refs": [
-        "toc2"
+        "p2-actual-power"
       ]
     },
     {
@@ -3579,9 +3815,9 @@
     }
   ],
   "gaps": [
-    "全126章中92章の部分確認記録と両篇序文。残り34章は未確認。全作品の精読・重要claim監査・合格ではない。",
-    "牛島訳本文、研究批評・歴史資料、独立視点の全重要主張査読、改訂稿の実画面、SEO競合調査は未完。次は後篇37〜49章の統治と公爵夫妻の演出を優先する。",
-    "今回追加した後篇25〜36章の5資料カードの指定位置は原語公開本文の抽出結果を直接閲覧した。以前の出典全件の再検証ではない。制作と分離した反証・照合を行う。"
+    "全126章中105章の部分確認記録と両篇序文。残り21章は未確認。全作品の精読・重要claim監査・合格ではない。",
+    "牛島訳本文、研究批評・歴史資料、独立視点の全重要主張査読、改訂稿の実画面、SEO競合調査は未完。次は後篇第三巻の未確認21章。",
+    "今回追加した後篇37〜49章の6資料カードの指定位置は原語公開本文の抽出結果を直接閲覧した。以前の出典全件の再検証ではない。制作と分離した反証・照合を行う。"
   ],
   "timeline": [
     {
@@ -4543,6 +4779,126 @@
         "p2-penance",
         "p2-duchess"
       ]
+    },
+    {
+      "id": "dueña-prejudice",
+      "claim": "サンチョの侍女への一般化にロドリゲスが反論し、本人は統治者への期待によって態度が変わったと語る。",
+      "sectionId": "dueña-prejudice",
+      "locator": "後篇37章9–25行。",
+      "refs": [
+        "p2-dueñas"
+      ]
+    },
+    {
+      "id": "staged-distress",
+      "claim": "夫妻は演技を楽しみ、サンチョは身分差と髭を処置する経済的負担について発言する。",
+      "sectionId": "staged-distress",
+      "locator": "後篇38章62–67行、39章105–112行、40章132–135行。",
+      "refs": [
+        "p2-dueñas",
+        "p2-ducal-entry"
+      ]
+    },
+    {
+      "id": "flight-bargain",
+      "claim": "主人公はサンチョの天上体験を疑い、最後に洞窟体験への相互承認を持ちかける。",
+      "sectionId": "flight-bargain",
+      "locator": "後篇41章261–263・297–314行。",
+      "refs": [
+        "p2-flight",
+        "p2-cave"
+      ]
+    },
+    {
+      "id": "virtue-office",
+      "claim": "主人公は自己認識と謙虚さを求め、血筋と徳を区別し、親族を恥じないよう助言する。",
+      "sectionId": "virtue-office",
+      "locator": "後篇42章27–35行。",
+      "refs": [
+        "p2-counsel"
+      ]
+    },
+    {
+      "id": "equity-justice",
+      "claim": "主人公は富者・貧者の別なく真実を調べ、衡平と慈悲を認める一方、私怨と贈賄による判断を戒める。",
+      "sectionId": "equity-justice",
+      "locator": "後篇42章38–42行。",
+      "refs": [
+        "p2-counsel"
+      ]
+    },
+    {
+      "id": "proverb-learning",
+      "claim": "サンチョは諺を自分の財産と呼び、主人公は適用の誤りを指摘しながら彼の素質を評価する。",
+      "sectionId": "proverb-learning",
+      "locator": "後篇43章74–82行。",
+      "refs": [
+        "p2-counsel"
+      ]
+    },
+    {
+      "id": "narrative-economy",
+      "claim": "翻訳者が伝えるシデ・ハメーテの説明では、後篇は独立した挿話でなく本筋から生じる出来事を選ぶ。",
+      "sectionId": "narrative-economy",
+      "locator": "後篇44章86–90行。",
+      "refs": [
+        "p2-narrative"
+      ]
+    },
+    {
+      "id": "governor-evidence",
+      "claim": "杖の受け渡しに着目したサンチョは金貨の存在を推測し、杖を開けて確認する。",
+      "sectionId": "governor-evidence",
+      "locator": "後篇45章275–290行。",
+      "refs": [
+        "p2-judgments"
+      ]
+    },
+    {
+      "id": "judgment-limit",
+      "claim": "サンチョは金袋を守れたことを理由に女性の訴えを退け、観衆は判決に感嘆する。",
+      "sectionId": "judgment-limit",
+      "locator": "後篇45章299–320行。",
+      "refs": [
+        "p2-judgments"
+      ]
+    },
+    {
+      "id": "fidelity-performance",
+      "claim": "アルティシドーラは失神を装い、主人公は詩で忠誠を表明し、その場面が悪戯に利用される。",
+      "sectionId": "fidelity-performance",
+      "locator": "後篇44章228–234行、46章326–333・371–386行。",
+      "refs": [
+        "p2-narrative"
+      ]
+    },
+    {
+      "id": "governor-hunger",
+      "claim": "医師の食事制限に対し、サンチョは空腹と役職の価値を問題にする。",
+      "sectionId": "governor-hunger",
+      "locator": "後篇47章11–41行。",
+      "refs": [
+        "p2-actual-power"
+      ]
+    },
+    {
+      "id": "rodriguez-patronage",
+      "claim": "ロドリゲスは娘の結婚の約束が破られ、公爵が金銭上の関係ゆえに対応しないと訴える。",
+      "sectionId": "rodriguez-patronage",
+      "locator": "後篇48章170–175行。",
+      "refs": [
+        "p2-actual-power",
+        "p2-ducal-entry"
+      ]
+    },
+    {
+      "id": "limits-coercion",
+      "claim": "青年は拘禁と睡眠の強制を区別し、サンチョは釈放する。男装した女性は人を退かせた後で閉じ込めの事情を語る。",
+      "sectionId": "limits-coercion",
+      "locator": "後篇49章228–269・273–303行。",
+      "refs": [
+        "p2-actual-power"
+      ]
     }
   ],
   "relationGroups": [
@@ -5279,6 +5635,84 @@
         "anchor": "section-coerced-consent",
         "keyword": "ドンキホーテ サンチョ メルリン 統治",
         "intent": "自発的な犠牲と権力による強制をどう見分けるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-dueña-prejudice",
+        "keyword": "ドンキホーテ サンチョ 侍女 偏見",
+        "intent": "サンチョの出世願望は他者への評価をどう変えるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-staged-distress",
+        "keyword": "ドンキホーテ トリファルディ 伯爵夫人",
+        "intent": "架空の救済依頼にも社会の現実が入り込む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-flight-bargain",
+        "keyword": "ドンキホーテ クラビレーニョ 洞窟 証言",
+        "intent": "クラビレーニョの飛行と証言の交換",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-virtue-office",
+        "keyword": "ドンキホーテ サンチョ 統治 徳 血筋",
+        "intent": "統治者の資格は血筋か、身につけた徳か",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-equity-justice",
+        "keyword": "ドンキホーテ 統治 裁判 衡平 慈悲",
+        "intent": "公正な裁判に慈悲をどう組み込むか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-proverb-learning",
+        "keyword": "ドンキホーテ サンチョ ことわざ 知恵",
+        "intent": "学識と経験知のどちらが統治を支えるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-narrative-economy",
+        "keyword": "ドンキホーテ 前篇 後篇 挿話 構成",
+        "intent": "後篇はなぜ独立した挿話を減らしたのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-governor-evidence",
+        "keyword": "ドンキホーテ サンチョ 裁判 杖 金貨",
+        "intent": "杖の中の金貨と、証言を額面どおりに受け取らない判断",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-judgment-limit",
+        "keyword": "ドンキホーテ サンチョ 裁判 批判",
+        "intent": "サンチョの機転は常に公正な裁判を生むのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-fidelity-performance",
+        "keyword": "ドンキホーテ アルティシドーラ 忠誠",
+        "intent": "アルティシドーラの演技に対する忠誠の実践",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-governor-hunger",
+        "keyword": "ドンキホーテ サンチョ 医師 食事 統治",
+        "intent": "統治者なのに食事を自由に選べないという逆説",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-rodriguez-patronage",
+        "keyword": "ドンキホーテ ドニャロドリゲス 公爵",
+        "intent": "本物の救済依頼が公爵家に現れる意味",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-limits-coercion",
+        "keyword": "ドンキホーテ サンチョ 統治 権力 限界",
+        "intent": "命令する力と、人間の意思を支配する力は同じか",
         "evidence": "editorial_candidate"
       }
     ],

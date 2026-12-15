@@ -73,12 +73,12 @@
     {
       "id": "berman",
       "title": "Moïse et le monothéisme｜Anne Berman 訳（1948年）",
-      "publisher": "Les Classiques des sciences sociales",
-      "url": "https://classiques.uqam.ca/classiques/freud_sigmund/moise_et_le_monotheisme/moise_et_le_monotheisme.pdf",
-      "type": "仏訳・公開PDF",
+      "publisher": "Bibliothèque nationale de France（翻訳書誌）",
+      "url": "https://www.bnf.fr/sites/default/files/2026-01/Bibliographie%20Traduire%20Freud.pdf#page=8",
+      "type": "仏訳の参照情報・リンクは国立図書館の翻訳書誌",
       "checked": "2026-12-16",
       "evidenceClass": "翻訳による照合",
-      "accessNote": "PDF先頭を1頁として、第二論文28頁、第三論文61–66、69–70、79–82頁付近を照合。原著に対する反証や邦訳の訳語の証明ではない。"
+      "accessNote": "PDF先頭を1頁として、第二論文28頁、第三論文61–66、69–70、79–82頁付近を照合。原著に対する反証や邦訳の訳語の証明ではない。 公開リンクは翻訳書誌のみで、訳文ファイルは案内しない。"
     },
     {
       "id": "exodus",

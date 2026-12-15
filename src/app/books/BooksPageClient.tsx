@@ -17,7 +17,9 @@ import {
 
 type SortMode = "selection" | "year-desc" | "year-asc";
 
-export function BooksPageClient() {
+type GuideSearchEntry = {slug:string;title:string;author:string;isbn:string;catalogSlug?:string;aliases:string[]};
+const searchText=(value:string)=>value.normalize("NFKC").toLowerCase().replace(/[\s・･]/g,"");
+export function BooksPageClient({guides=[]}:{guides?:GuideSearchEntry[]}) {
   const searchParams = useSearchParams();
   const query = searchParams.get("q") || undefined;
   const genreFilter = searchParams.get("genre") || undefined;
@@ -65,6 +67,7 @@ export function BooksPageClient() {
   if (sortMode === "year-asc") sortedBooks.sort((a, b) => a.year - b.year);
   books = sortedBooks;
 
+  const guideMatches = query && !genreFilter && !countryFilter && decadeFilter===undefined ? guides.filter(guide=>{const terms=[guide.title,guide.author,guide.isbn,...guide.aliases].map(searchText).join(" ");return query.trim().split(/\s+/).filter(Boolean).every(word=>terms.includes(searchText(word)))}) : [];
   const activeFilter = activeParts.join(" · ");
   const genres = getAllGenres();
   const countries = getAllCountries();
@@ -237,10 +240,11 @@ export function BooksPageClient() {
           </div>
         </div>
 
+        {guideMatches.length>0&&<section className="reading-guide-bridge mb-6" data-guide-search-results><span className="reading-interior-kicker">BOOK GUIDES / 解説の検索結果</span><h2 className="text-lg font-semibold">書籍解説（{guideMatches.length}作品）</h2><ul className="mt-3 divide-y divide-[var(--border)]">{guideMatches.map(guide=><li key={guide.slug} className="py-3 flex flex-wrap justify-between items-baseline gap-2"><Link href={"/library/"+guide.slug+"/"} data-guide-search-link className="font-semibold underline underline-offset-4 text-[var(--accent)]">{guide.title}の解説 →</Link><span className="text-sm text-[var(--muted)]">{guide.author}</span></li>)}</ul></section>}
         <BookGrid
           books={books}
           emptyMessage={
-            query ? `「${query}」に一致する本が見つかりませんでした。` : "該当する本が見つかりませんでした。"
+            query ? (guideMatches.length>0?"書棚の作品案内には一致する本がありません。上の書籍解説をご覧ください。":`「${query}」に一致する本が見つかりませんでした。`) : "該当する本が見つかりませんでした。"
           }
         />
       </div>

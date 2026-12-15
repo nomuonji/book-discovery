@@ -1,4 +1,7 @@
 import { Suspense } from "react";
+import Link from "next/link";
+import { readingLibrary } from "@/lib/reading-library";
+import { catalogBookForDossier } from "@/lib/reading-library-catalog";
 import { BooksPageClient } from "./BooksPageClient";
 import { AllBooksIndex } from "./AllBooksIndex";
 import { JsonLd } from "@/components/JsonLd";
@@ -23,6 +26,7 @@ export const metadata = buildMetadata({
 // 一覧本体がクライアント描画だと静的HTMLに書籍リンクが残らないので、
 // 書名順の索引をサーバー側で併設する（AllBooksIndex 参照）。
 export default function BooksPage() {
+  const guides = readingLibrary.map(book=>({slug:book.slug,title:book.title,author:book.author,isbn:book.isbn,catalogSlug:catalogBookForDossier(book)?.slug,aliases:book.seo.keywords.filter(k=>k.role==="primary"||k.role==="secondary").map(k=>k.keyword)}));
   return (
     <>
       <div className="reading-interior reading-books-catalog max-w-5xl mx-auto px-4 py-8">
@@ -46,8 +50,9 @@ export default function BooksPage() {
         <p className="text-[var(--muted)] mb-6">
           全{TOTAL_BOOKS}冊から、カテゴリ・ジャンル・国・年代で絞り込み。
         </p>
+        {guides.length>0&&<div className="reading-guide-bridge mb-6"><span className="reading-interior-kicker">BOOK GUIDES / 書籍解説</span><p>本の大筋を先に知りたい方へ。{guides.length}作品の読解ガイドも検索できます。</p><Link className="reading-inline-link" href="/library/">書籍解説の本棚へ →</Link></div>}
         <Suspense>
-          <BooksPageClient />
+          <BooksPageClient guides={guides} />
         </Suspense>
       </div>
       <AllBooksIndex />

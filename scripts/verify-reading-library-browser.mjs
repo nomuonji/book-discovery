@@ -28,6 +28,8 @@ try {
     const page=await browser.newPage({viewport:{width,height:900}});
     await page.route("**/*",route=>route.request().url().startsWith(base)?route.continue():route.abort());
     const errors=[];page.on("pageerror",e=>errors.push(e.message));
+    const queryBook=[...dossiers.values()].find(book=>book.slug==="cervantes-don-quixote");
+    if(queryBook){await page.goto(base+"/books/?q="+encodeURIComponent(queryBook.title));await page.locator("[data-guide-search-results]").waitFor();assert.equal(await page.locator(`[data-guide-search-link][href="/library/${queryBook.slug}/"]`).count(),1);}
     const listing=await page.goto(base+"/library/");
     assert.equal(listing.status(),200);
     const shelfNav=page.getByRole("navigation",{name:"本棚から選ぶ"});

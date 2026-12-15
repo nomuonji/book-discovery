@@ -8,7 +8,7 @@ const catalogAliases: Record<string, string> = {
   "achebe-things-fall-apart": "things-fall-apart",
   "weir-the-martian": "the-martian",
 };
-const normalized = (s: string) => s.normalize("NFKC").replace(/[\s\p{P}\p{S}]/gu, "").toLowerCase();
+const normalized = (s: string) => s.normalize("NFKC").replace(/[\s・･、。，．「」『』（）()\[\]［］:：;；!！?？\-—–_]/g, "").toLowerCase();
 export function catalogBookForDossier(dossier: ReadingDossier) {
   const explicit = catalogAliases[dossier.slug];
   if (explicit) return getBookBySlug(explicit);

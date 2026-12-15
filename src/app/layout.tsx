@@ -81,6 +81,7 @@ function Header() {
             </div>
           </div>
           <Link href="/paths/" className="hover:text-[var(--accent)] transition-colors">読書パス</Link>
+          <Link href="/library/" className="hover:text-[var(--accent)] transition-colors">書籍解説</Link>
           <Link href="/recommend/" className="hover:text-[var(--accent)] transition-colors">おすすめを探す</Link>
         </nav>
 

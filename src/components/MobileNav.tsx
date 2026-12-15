@@ -68,6 +68,7 @@ export function MobileNav() {
           >
             🗺️ 読書パス
           </Link>
+          <Link href="/library/" onClick={() => setOpen(false)} className="block px-3 py-2 rounded-lg hover:bg-[var(--card-hover)] transition-colors text-sm font-medium">書籍解説</Link>
           <Link
             href="/recommend/"
             onClick={() => setOpen(false)}

@@ -930,6 +930,26 @@
       "checked": "2026-12-16",
       "evidenceClass": "販売書誌・アクセス経路",
       "accessNote": "184–198、272–472行。全6冊の電子書籍案内と試読導線を確認。販売案内であって本文へのアクセスや購入を確認したものではない。"
+    },
+    {
+      "id": "crit-martin-moran",
+      "title": "José Manuel Martín Morán (1997), Cervantes: el juglar zurdo de la era Gutenberg",
+      "publisher": "Cervantes: Bulletin of the Cervantes Society of America 17(1) / Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/cervantes-bulletin-of-the-cervantes-society-of-america--50/html/0278fb82-82b2-11df-acc7-002185ce6064_29.html",
+      "type": "学術論文（公開本文の該当箇所）",
+      "checked": "2026-12-16",
+      "evidenceClass": "研究者による解釈",
+      "accessNote": "公開本文15–26、53–59、79–102、155–161行（122–133、141–142頁付近）。口承と印刷の緊張、語りの権威の分散、翻訳者による介入。論文全節の精読ではない。"
+    },
+    {
+      "id": "crit-mancing-narrator",
+      "title": "Howard Mancing (2003), Cervantes as Narrator of Don Quijote",
+      "publisher": "Cervantes: Bulletin of the Cervantes Society of America 23(1) / Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://cervantesvirtual.com/obra-visor/cervantes-bulletin-of-the-cervantes-society-of-america--45/html/0279583e-82b2-11df-acc7-002185ce6064_28.html",
+      "type": "学術論文（公開本文の該当箇所）",
+      "checked": "2026-12-16",
+      "evidenceClass": "研究者による解釈",
+      "accessNote": "公開本文20–49、113–135行（117–121、131–135頁付近）。歴史上の作者を語りの枠組みから排除しない立場、写本・翻訳・編集の層、最終章の声の曖昧さ。論文全節および引用先の原著は未確認。"
     }
   ],
   "concepts": [
@@ -6044,6 +6064,45 @@
         "judgment-limit",
         "bridge-paradox"
       ]
+    },
+    {
+      "id": "narrative-authority",
+      "title": "誰が物語を語るのか：複数の声と作者の権限",
+      "context": "前篇9章の写本発見、後篇5章の翻訳者の異議、後篇74章の結語を原語で再照合し、Martín MoránとMancingの研究本文の該当箇所を比較する。",
+      "sides": [
+        {
+          "label": "語りの権威が分散するという読解",
+          "support": "Martín Moránは口承と印刷の緊張から語りの複数性を説明する。前篇9章では写本の発見者が忠実な翻訳を求める一方、記録者への偏見と主人公への愛着を示す。後篇5章では翻訳者がサンチョの知性を低く見積もり、発言の巧みさを理由に章を疑う。書物は一枚岩の権威ではなく、記録者・翻訳者・編集者の判断が介入する。",
+          "limit": "複数の声があることから歴史上の作者の役割が消滅するとまではいえない。前後篇を口承と印刷へ完全に二分することも避ける。",
+          "refs": [
+            "crit-martin-moran",
+            "p1-narrator",
+            "p2-revision"
+          ]
+        },
+        {
+          "label": "作者も語りの構造に参与するという読解",
+          "support": "Mancingは歴史上のセルバンテスを語りから原理的に排除せず、シデ・ハメーテの記録と翻訳を編集する作者という枠組みを提案する。後篇74章ではシデ・ハメーテが筆に語りかける。筆を指す女性形 sola に続いて、末尾では男性形 satisfecho などが現れるため、話者の帰属は単純ではない。",
+          "limit": "この文法上の変化だけで結語の全てを実作者の発言と確定できない。Mancing自身も終幕に複数の声が交錯することを認める。",
+          "refs": [
+            "crit-mancing-narrator",
+            "p2-end"
+          ]
+        }
+      ],
+      "synthesis": "二つの研究は相互排他的ではない。伝達の各段階で判断が加わるという問題と、作品を構成する実作者をどう位置づけるかという問題を分けて考えるとよい。読者は、誰が何を主張しているのか、主張の根拠が作中の証言なのか、現実の出版史なのかを確認できる。翻訳者が章を疑うことも、その章が偽作であるという証明ではない。結語の騎士道批判も、作品全体の意味を一つに固定する宣言として扱わない。以上は本ガイドによる比較整理であり、両研究者の全面的な合意を意味しない。",
+      "refs": [
+        "crit-martin-moran",
+        "crit-mancing-narrator",
+        "p1-narrator",
+        "p2-revision",
+        "p2-end"
+      ],
+      "sectionIds": [
+        "manuscript",
+        "household",
+        "ending"
+      ]
     }
   ],
   "claimEvidence": [
@@ -8200,6 +8259,30 @@
         "anchor": "concept-antonio",
         "keyword": "ドンキホーテ アントニオ モレーノ",
         "intent": "観客の楽しみと当事者の利益",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-cardenio",
+        "keyword": "ドンキホーテ カルデニオ",
+        "intent": "分断された証言と再会",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-luscinda",
+        "keyword": "ドンキホーテ ルシンダ",
+        "intent": "結婚をめぐる意思と拘束",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-priest",
+        "keyword": "ドンキホーテ 村の司祭",
+        "intent": "文学の選別と帰郷の演出",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-barber",
+        "keyword": "ドンキホーテ 村の床屋",
+        "intent": "司祭との協力と帰郷計画",
         "evidence": "editorial_candidate"
       }
     ],

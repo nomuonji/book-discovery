@@ -107,6 +107,26 @@ try {
           await fold.locator(":scope > summary").click();
         }
       }
+      if(seo.frontMatterReading){
+        const section=page.locator("#front-matter");assert.equal(await section.count(),1);
+        await page.locator('.library-toc a[href="#front-matter"]').click();
+        await section.waitFor({state:"visible"});
+        assert((await section.locator("[data-front-matter-count]").textContent()).includes(seo.frontMatterReading.records.length+"区分"));
+        assert.equal(await section.locator("[data-front-matter]").count(),seo.frontMatterReading.records.length);
+        for(const part of ["前篇","後篇"]){
+          const fold=section.locator("details[data-front-part="+JSON.stringify(part)+"]");
+          assert.equal(await fold.getAttribute("open"),null);
+          await fold.locator(":scope > summary").click();
+          const items=seo.frontMatterReading.records.filter(r=>r.title.startsWith(part+"・"));
+          assert.deepEqual(await fold.locator("[data-front-matter]").evaluateAll(els=>els.map(e=>e.getAttribute("data-front-matter"))),items.map(r=>r.title));
+          for(const item of items){const card=fold.locator("[data-front-matter="+JSON.stringify(item.title)+"]");assert(await card.isVisible());assert((await card.textContent()).includes(item.first+"–"+item.last+"行"));assert.equal(await card.locator('a[href="#section-'+item.claimId+'"]').count(),1);}
+          await fold.locator(":scope > summary").click();
+        }
+        await section.locator('details[data-front-part="前篇"] > summary').click();
+        await section.locator('[data-front-matter]').first().locator('a[href="#section-prologue"]').click();
+        assert.equal(new URL(page.url()).hash,"#section-prologue");
+        await page.locator("#section-prologue").waitFor({state:"visible"});
+      }else{assert.equal(await page.locator("#front-matter").count(),0);}
       if(slug==="capek-rur")assert.match(await page.locator("#concept-damon").textContent(),/原語版/);
       if(slug==="fitzgerald-great-gatsby")assert.equal(await page.locator("#chapters details").count(),9);
       if(seo.relationGroups?.length){

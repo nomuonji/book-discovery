@@ -49,16 +49,18 @@ try {
       for(const target of seo.seo.targets)assert.equal(await page.locator("[id="+JSON.stringify(target.anchor)+"]").count(),1,"SEO target missing "+target.anchor);
       const sitemap=await (await page.request.get(base+"/sitemap.xml")).text();assert.equal(sitemap.includes("https://books.antonbase.com"+href),seo.status==="accepted");
       const spoiler=page.locator("details.library-spoiler");
-      if(slug==="capek-rur"){
-        assert.match(await page.locator("main h1").textContent(),/ロボット/);
+      if(seo.kind==="fiction"){
+        assert((await page.locator("main h1").textContent()).includes(seo.title));
         assert.equal(await spoiler.getAttribute("open"),null);
         assert.equal(await page.locator("#sources").isVisible(),false);
         await spoiler.locator(":scope > summary").click();
         assert.equal(await spoiler.getAttribute("open"),"");
       }else{assert.equal(await spoiler.count(),0);}
       await page.locator("#sources").waitFor();
-      if(slug==="capek-rur"){assert.equal(await page.locator("#timeline ol li").count(),5);assert.equal(await page.locator("#timeline").isVisible(),true);assert.equal(await page.locator("#comparisons .library-comparison").count(),2);assert.equal(await page.locator("#claim-evidence .library-prose").count(),seo.claimEvidence.length);assert.match(await page.locator("#concept-damon").textContent(),/原語版/);assert.equal(await page.locator(".library-hub-center").count(),4);}
-      if(slug==="capek-rur"){
+      if(seo.kind==="fiction"){assert.equal(await page.locator("#timeline ol li").count(),seo.timeline.length);assert.equal(await page.locator("#timeline").isVisible(),true);if(seo.comparisons?.length)assert.equal(await page.locator("#comparisons .library-comparison").count(),seo.comparisons.length);if(seo.claimEvidence?.length)assert.equal(await page.locator("#claim-evidence .library-prose").count(),seo.claimEvidence.length);if(seo.relationGroups?.length)assert.equal(await page.locator(".library-hub-center").count(),seo.relationGroups.length);}
+      if(slug==="capek-rur")assert.match(await page.locator("#concept-damon").textContent(),/原語版/);
+      if(slug==="fitzgerald-great-gatsby")assert.equal(await page.locator("#chapters details").count(),9);
+      if(seo.relationGroups?.length){
         const fold=page.locator("#relation-details");
         const edges=fold.locator(".library-edge");
         assert.equal(await fold.getAttribute("open"),null);
@@ -73,7 +75,7 @@ try {
         await fold.locator("summary").click();
         assert.equal(await edges.first().isVisible(),false);
         await page.locator("#map").screenshot({path:"reading-library-check/"+slug+"-"+width+"-map.png"});
-        await page.locator("#comparisons").screenshot({path:"reading-library-check/"+slug+"-"+width+"-comparisons.png"});
+        if(seo.comparisons?.length)await page.locator("#comparisons").screenshot({path:"reading-library-check/"+slug+"-"+width+"-comparisons.png"});
       }
       await page.screenshot({path:"reading-library-check/"+slug+"-"+width+"-initial.png",fullPage:true});
       const result=await page.evaluate(()=>{

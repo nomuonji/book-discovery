@@ -1,0 +1,1074 @@
+{
+  "slug": "natsume-sorekara",
+  "title": "それから",
+  "author": "夏目漱石",
+  "isbn": "9784101010052",
+  "edition": "新潮文庫",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "全17章のうち確認した主要場面を中心に作品全体の展開を説明する。青空文庫の新潮文庫底本と作者予告を参照。全17章の個別要約・全編逐語照合は未実施。結末のネタバレあり。",
+  "question": "生活のための労働を避けてきた代助は、自分の選択の代償を引き受けられるのか。",
+  "thesis": "経済的に恵まれた代助の自由は家族の援助に依存している。三千代への思いを選んだ代助は友情と家族の支えを失い、生活の問題に直面する。",
+  "thesisRefs": [
+    "text",
+    "pub"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "それから",
+      "publisher": "新潮社",
+      "url": "https://www.shinchosha.co.jp/book/101005/",
+      "type": "版元書誌",
+      "evidenceClass": "対象版・概要",
+      "accessNote": "368頁、ISBN9784101010052。前期三部作第二作。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "text",
+      "title": "それから",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/000148/files/56143_50921.html",
+      "type": "公開原文",
+      "evidenceClass": "主要場面",
+      "accessNote": "新潮文庫2010年改版2013年141刷底本。1909年6月27日〜10月4日初出。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "notice",
+      "title": "『それから』予告",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/000148/files/4681_9462.html",
+      "type": "著者の予告",
+      "evidenceClass": "作品の位置づけ",
+      "accessNote": "1909年6月。東京朝日新聞初出本文による。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "life",
+      "heading": "働かずに暮らせる代助",
+      "stance": "序盤",
+      "body": "長井代助は父の援助で暮らし、読書や音楽を楽しむ。冒頭では椿の花や自分の心臓の鼓動に敏感な人物として描かれる。生活の心配をせずに感覚や思索に時間を使えること自体が、彼の経済的な特権である。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "work",
+      "heading": "平岡と代助：仕事をする意味",
+      "stance": "序盤",
+      "body": "久しぶりに再会した平岡は実社会での経験を重んじる。代助は生活のために働く経験よりも、芸術などの豊かな経験に価値を置く。ただし生活に困れば自分も妥協すると認めている。この発言が最後の場面を予告する。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "bank",
+      "heading": "平岡の辞職と生活の負担",
+      "stance": "序盤",
+      "body": "平岡は勤務先で部下の不祥事の責任を負って辞職したと話す。理想を持って働き始めたものの、組織の事情に合わせるようになった経緯が語られる。代助の推測と平岡本人の説明は区別する。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "triangle",
+      "heading": "友人の妻になった三千代",
+      "stance": "全体",
+      "body": "かつて三千代に惹かれていた代助は、友人の平岡との結婚を後押しした。再会した三千代への思いが再び強くなる。代助がかつて友情を重視して選んだ行動と、現在の望みが衝突する。三千代は男性二人の間で譲渡される物ではなく、意思を持つ人物として読む。",
+      "refs": [
+        "pub",
+        "text"
+      ]
+    },
+    {
+      "id": "flowers",
+      "heading": "白百合と過去の記憶",
+      "stance": "中盤",
+      "body": "三千代が白百合を持参する場面と、代助が白百合を用意して昔を思い出す場面が対応する。花の香りは昔の親密さを呼び戻すが、過去の再現だけでは現在の結婚や生活の問題は解消しない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "marriage",
+      "heading": "平岡の仕事と夫婦の距離",
+      "stance": "中盤",
+      "body": "平岡は家庭より活動を重視する態度を見せる。代助は夫婦の関係を案じながらも、自分の三千代への思いと向き合うことになる。家庭を支える仕事と、家庭そのものへの責任は別の問題である。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "choice",
+      "heading": "社会の道徳と自分の誠実さ",
+      "stance": "終盤",
+      "body": "代助は世間の婚姻道徳に従い続けることと、三千代への気持ちに誠実であることを両立できないと考える。しかし本人が誠実だと感じることと、平岡や家族に対する責任が果たされることは同じではない。ここに作品の倫理的な緊張がある。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "break",
+      "heading": "平岡との絶交",
+      "stance": "第十六章",
+      "body": "平岡は代助との交際を断ち、病気の三千代の看護は夫である自分が引き受けると述べる。代助は彼女の病状を心配するが、会うことも難しくなる。恋愛を選ぶことが即座に二人の新生活を実現するわけではない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "family",
+      "heading": "父と兄から見放される",
+      "stance": "第十七章",
+      "body": "平岡の手紙を読んだ兄は事実を確かめ、家族の社会的な名誉を問題にする。父は今後代助を子として扱わないと伝える。家族に支えられていた代助の自由は、家族の期待から離れることで経済的な基盤まで失いかねないものだった。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "ending",
+      "heading": "仕事を探す代助と赤い街",
+      "stance": "第十七章",
+      "body": "代助は職を探すと言って外へ飛び出し、電車に乗る。赤い郵便箱や看板などが次々に視界に入り、世界全体が赤く回転するように感じられる。職が見つかったか、三千代がどうなるかは描かれない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "series",
+      "heading": "『三四郎』の後に何を描くのか",
+      "stance": "作品間の比較",
+      "body": "漱石は予告で、大学生を描いた『三四郎』より後の年齢の男性を描くと説明した。三四郎の迷いに対し、代助は自ら決断するが、その決断後の生活は未解決のまま残る。二作品は同一人物の続編ではない。",
+      "refs": [
+        "notice",
+        "pub"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "daisuke",
+      "name": "長井代助",
+      "label": "主人公",
+      "explanation": "父の援助を受ける思索家。",
+      "example": "労働への考えと結末の求職。",
+      "sectionIds": [
+        "life",
+        "work",
+        "ending"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "michiyo",
+      "name": "三千代",
+      "label": "人物",
+      "explanation": "平岡の妻で、代助と旧知の女性。",
+      "example": "百合の場面と病気。",
+      "sectionIds": [
+        "triangle",
+        "flowers",
+        "break"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "hiraoka",
+      "name": "平岡",
+      "label": "友人",
+      "explanation": "働くことを重視する代助の友人。",
+      "example": "辞職と絶交。",
+      "sectionIds": [
+        "work",
+        "bank",
+        "break"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "father",
+      "name": "父・兄",
+      "label": "家族",
+      "explanation": "代助の生活を支え、家の名誉を重んじる。",
+      "example": "終章の絶縁。",
+      "sectionIds": [
+        "life",
+        "family"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "kadono",
+      "name": "門野",
+      "label": "書生",
+      "explanation": "代助の生活を手伝う。",
+      "example": "冒頭の会話と最後の求職宣言。",
+      "sectionIds": [
+        "life",
+        "ending"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "money",
+      "name": "経済的依存",
+      "label": "中心主題",
+      "explanation": "自分の生活を他者の援助で支える状態。",
+      "example": "労働を避けられる代助と援助の喪失。",
+      "sectionIds": [
+        "life",
+        "work",
+        "family",
+        "ending"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "ethics",
+      "name": "道徳と誠実さ",
+      "label": "倫理的対立",
+      "explanation": "社会的な規範と本人が感じる誠実さの衝突。",
+      "example": "三千代への気持ちと平岡への責任。",
+      "sectionIds": [
+        "choice",
+        "break"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "lily",
+      "name": "白百合",
+      "label": "反復表現",
+      "explanation": "過去の親密さと結びつく花。",
+      "example": "二度の白百合の場面。",
+      "sectionIds": [
+        "flowers",
+        "choice"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "red",
+      "name": "赤い街",
+      "label": "結末の表現",
+      "explanation": "電車から見える赤い色の反復。",
+      "example": "代助の追い詰められた感覚。",
+      "sectionIds": [
+        "ending"
+      ],
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "daisuke",
+      "to": "michiyo",
+      "label": "旧知と恋愛",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "daisuke",
+      "to": "hiraoka",
+      "label": "友情と絶交",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "daisuke",
+      "to": "father",
+      "label": "援助と絶縁",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "daisuke",
+      "to": "kadono",
+      "label": "日常生活",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "daisuke",
+      "to": "money",
+      "label": "生活の条件",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "daisuke",
+      "to": "ethics",
+      "label": "選択と責任",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "daisuke",
+      "to": "red",
+      "label": "結末の感覚",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "michiyo",
+      "to": "hiraoka",
+      "label": "夫婦",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "michiyo",
+      "to": "lily",
+      "label": "過去の記憶",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "money",
+      "to": "ethics",
+      "label": "自由の条件",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "privilege",
+      "title": "仕事と経済的な特権",
+      "summary": "代助と平岡の生活の違い。",
+      "sectionIds": [
+        "life",
+        "work",
+        "bank"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "love",
+      "title": "三千代との関係",
+      "summary": "過去、夫婦の距離、道徳の葛藤。",
+      "sectionIds": [
+        "triangle",
+        "flowers",
+        "marriage",
+        "choice"
+      ],
+      "refs": [
+        "text",
+        "pub"
+      ]
+    },
+    {
+      "id": "end",
+      "title": "選択の代償と結末",
+      "summary": "絶交、家族の援助、求職、作品間の比較。",
+      "sectionIds": [
+        "break",
+        "family",
+        "ending",
+        "series"
+      ],
+      "refs": [
+        "text",
+        "notice"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "past",
+      "when": "過去",
+      "event": "三千代は平岡と結婚する。",
+      "meaning": "代助の以前の選択。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "return",
+      "when": "物語の序盤",
+      "event": "平岡と代助が再会する。",
+      "meaning": "仕事と生き方の違いが明確になる。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "love",
+      "when": "中盤から終盤",
+      "event": "三千代と代助の親密さが戻る。",
+      "meaning": "友情と恋愛が衝突する。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "break",
+      "when": "終盤",
+      "event": "平岡は絶交する。",
+      "meaning": "三千代との生活は実現していない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "end",
+      "when": "結末",
+      "event": "家族に見放され、代助は求職を口にする。",
+      "meaning": "自由を支えた経済的基盤が揺らぐ。",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "people",
+      "title": "代助の関係と生活",
+      "center": "daisuke",
+      "members": [
+        "michiyo",
+        "hiraoka",
+        "father",
+        "kadono",
+        "money",
+        "ethics"
+      ],
+      "note": "恋愛の関係と経済的依存を一緒に見る。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "自由を支えていた条件",
+      "steps": [
+        {
+          "label": "特権",
+          "text": "援助によって生活のための労働を免れる。",
+          "refs": [
+            "text",
+            "pub"
+          ]
+        },
+        {
+          "label": "選択",
+          "text": "三千代への気持ちと既存の関係が衝突する。",
+          "refs": [
+            "text"
+          ]
+        },
+        {
+          "label": "代償",
+          "text": "父と兄から見放され、職を探すと言う。",
+          "refs": [
+            "text"
+          ]
+        }
+      ],
+      "limit": "本人の誠実さと他者への責任は同じではない。結末後の生活は描かれない。",
+      "refs": [
+        "text",
+        "notice"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "work",
+      "title": "代助の自由と平岡の労働",
+      "context": "再会直後の仕事についての会話と結末の対照。",
+      "sides": [
+        {
+          "label": "代助",
+          "support": "生活に縛られない芸術的な経験を重視する。",
+          "limit": "家族の援助が前提。",
+          "refs": [
+            "text"
+          ]
+        },
+        {
+          "label": "平岡",
+          "support": "実社会での活動と経験を重んじる。",
+          "limit": "勤務先の事情や家庭の問題も抱える。",
+          "refs": [
+            "text"
+          ]
+        }
+      ],
+      "synthesis": "仕事を避ける自由と仕事の負担を両方描き、終章では代助自身が求職を口にする。",
+      "sectionIds": [
+        "work",
+        "bank",
+        "marriage",
+        "ending"
+      ],
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "代助の生活費を支えているのは誰か。",
+      "a": "父。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "q": "三千代は誰の妻か。",
+      "a": "友人の平岡。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "q": "結末で代助は何をしようとするか。",
+      "a": "職を探そうとする。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "q": "代助が職を得たか、三千代と暮らせたかは描かれるか。",
+      "a": "描かれない。",
+      "refs": [
+        "notice",
+        "text"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "全17章",
+      "question": "物語全体と選んだ主要場面。",
+      "state": "部分照合。個別章の精読は未完了。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "label": "作者予告",
+      "question": "三四郎との関係と結末。",
+      "state": "全文参照",
+      "refs": [
+        "notice"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "序盤",
+      "title": "生活、再会、仕事の対照",
+      "sectionIds": [
+        "life",
+        "work",
+        "bank"
+      ],
+      "state": "partial",
+      "note": "冒頭と再会場面を確認。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "中盤",
+      "title": "三千代との関係",
+      "sectionIds": [
+        "triangle",
+        "flowers",
+        "marriage",
+        "choice"
+      ],
+      "state": "partial",
+      "note": "選んだ主要場面。全章個別対応未実施。",
+      "refs": [
+        "text",
+        "pub"
+      ]
+    },
+    {
+      "part": "第十六章",
+      "title": "平岡との絶交",
+      "sectionIds": [
+        "break"
+      ],
+      "state": "partial",
+      "note": "1727–1751行を確認。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "第十七章",
+      "title": "家族の絶縁と求職",
+      "sectionIds": [
+        "family",
+        "ending"
+      ],
+      "state": "partial",
+      "note": "1791–1817行を確認。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "作者予告",
+      "title": "三四郎との関係",
+      "sectionIds": [
+        "series"
+      ],
+      "state": "partial",
+      "note": "予告全文を参照。",
+      "refs": [
+        "notice"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "life",
+      "sectionId": "life",
+      "claim": "働かずに暮らせる代助",
+      "locator": "第一章4–29行、版元58行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "work",
+      "sectionId": "work",
+      "claim": "平岡と代助：仕事をする意味",
+      "locator": "142–157行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "bank",
+      "sectionId": "bank",
+      "claim": "平岡の辞職と生活の負担",
+      "locator": "160–178行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "triangle",
+      "sectionId": "triangle",
+      "claim": "友人の妻になった三千代",
+      "locator": "版元紹介58行、原文1404–1421行",
+      "refs": [
+        "pub",
+        "text"
+      ]
+    },
+    {
+      "id": "flowers",
+      "sectionId": "flowers",
+      "claim": "白百合と過去の記憶",
+      "locator": "878–901行、1406–1421行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "marriage",
+      "sectionId": "marriage",
+      "claim": "平岡の仕事と夫婦の距離",
+      "locator": "1244–1264行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "choice",
+      "sectionId": "choice",
+      "claim": "社会の道徳と自分の誠実さ",
+      "locator": "1404–1421行、1727–1751行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "break",
+      "sectionId": "break",
+      "claim": "平岡との絶交",
+      "locator": "1727–1751行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "family",
+      "sectionId": "family",
+      "claim": "父と兄から見放される",
+      "locator": "1791–1810行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "ending",
+      "sectionId": "ending",
+      "claim": "仕事を探す代助と赤い街",
+      "locator": "1811–1817行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "series",
+      "sectionId": "series",
+      "claim": "『三四郎』の後に何を描くのか",
+      "locator": "作者予告3行",
+      "refs": [
+        "notice"
+      ]
+    }
+  ],
+  "gaps": [
+    "全17章の個別要約と全編逐語照合は未実施。",
+    "公開原文と現行新潮文庫の細かな版の異同は未確認。",
+    "前期三部作のサイト上の相互リンクは『門』制作後に整備する段階。"
+  ],
+  "seo": {
+    "title": "夏目漱石『それから』あらすじ・解説｜代助・三千代・結末",
+    "description": "夏目漱石『それから』の主要場面を青空文庫の原文から整理。代助と三千代、平岡の関係、経済的依存と道徳、最後の電車の場面、前期三部作での位置を解説します。",
+    "primaryKeyword": "それから 夏目漱石 あらすじ",
+    "intro": "働かずに暮らしてきた代助が、恋愛を選ぶことで生活の問題に直面する過程を整理します。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語",
+    "suggestSource": "Google候補8/8成功18件",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。",
+    "keywords": [
+      {
+        "keyword": "それから 夏目漱石",
+        "normalized": "それから 夏目 漱石",
+        "monthlySearches": 2900,
+        "adsCompetitionIndex": 4,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品または関連作品の理解"
+      },
+      {
+        "keyword": "それから 夏目漱石 あらすじ",
+        "normalized": "それから 夏目 漱石 あらすじ",
+        "monthlySearches": 210,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "primary",
+        "reason": "作品または関連作品の理解"
+      },
+      {
+        "keyword": "それから 夏目漱石 解説",
+        "normalized": "それから 夏目 漱石 解説",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "作品または関連作品の理解"
+      },
+      {
+        "keyword": "それから 夏目漱石 結末",
+        "normalized": "それから 夏目 漱石 結末",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "作品または関連作品の理解"
+      },
+      {
+        "keyword": "それから 三千代",
+        "normalized": "それから 三千代",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 2,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品または関連作品の理解"
+      },
+      {
+        "keyword": "夏目漱石 前期三部作",
+        "normalized": "夏目 漱石 前期 三 部 作",
+        "monthlySearches": 1900,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品または関連作品の理解"
+      },
+      {
+        "keyword": "それから 夏目漱石 要約",
+        "normalized": "それから 夏目 漱石 要約",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "それから 夏目漱石 登場人物",
+        "normalized": "それから 夏目 漱石 登場 人物",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "人物",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "章構成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "時系列",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-life",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "働かずに暮らせる代助",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-work",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "平岡と代助：仕事をする意味",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-bank",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "平岡の辞職と生活の負担",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-triangle",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "友人の妻になった三千代",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-flowers",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "白百合と過去の記憶",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-marriage",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "平岡の仕事と夫婦の距離",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-choice",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "社会の道徳と自分の誠実さ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-break",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "平岡との絶交",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-family",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "父と兄から見放される",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-ending",
+        "keyword": "それから 夏目漱石 結末",
+        "intent": "仕事を探す代助と赤い街",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-series",
+        "keyword": "夏目漱石 前期三部作",
+        "intent": "『三四郎』の後に何を描くのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-daisuke",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "長井代助",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-michiyo",
+        "keyword": "それから 三千代",
+        "intent": "三千代",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-hiraoka",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "平岡",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-father",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "父・兄",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-kadono",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "門野",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-money",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "経済的依存",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-ethics",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "道徳と誠実さ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-lily",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "白百合",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-red",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "赤い街",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-privilege",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "仕事と経済的な特権",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-love",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "三千代との関係",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-end",
+        "keyword": "それから 夏目漱石 あらすじ",
+        "intent": "選択の代償と結末",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.shinchosha.co.jp/book/101005/",
+        "note": "版元・原文・作者予告。検索順位未確認。"
+      },
+      {
+        "url": "https://www.aozora.gr.jp/cards/000148/files/56143_50921.html",
+        "note": "版元・原文・作者予告。検索順位未確認。"
+      },
+      {
+        "url": "https://www.aozora.gr.jp/cards/000148/files/4681_9462.html",
+        "note": "版元・原文・作者予告。検索順位未確認。"
+      }
+    ],
+    "angle": "冒頭の生活と最後の求職の対照、三四郎との比較。"
+  }
+}

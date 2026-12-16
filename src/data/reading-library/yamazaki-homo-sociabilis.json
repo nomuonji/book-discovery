@@ -1,0 +1,1025 @@
+{
+  "slug": "yamazaki-homo-sociabilis",
+  "title": "社交する人間 ホモ・ソシアビリス",
+  "author": "山崎正和",
+  "isbn": "9784122046894",
+  "edition": "中公文庫（2006年）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "文庫版の書誌・全12章の目次、京都大学入試問題の限定的な原文抜粋、林誓雄の研究論文から主題を整理する。対象版本文全編は未取得。12章の個別論証は未確認のため、ガイドの主題区分を用いる。説明例は独自のものとして区別する。",
+  "question": "人間はなぜ目的の達成だけでなく、他者と関わり合う過程そのものに意味を見いだすのか。",
+  "thesis": "社交における距離、役割、作法、過程を手がかりに、人間の関わり方を考える。好奇心や贈与交換から経済、政治、自我へと問いを広げる構成を確認できる。",
+  "thesisRefs": [
+    "pub",
+    "toc",
+    "excerpt",
+    "hayashi"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "社交する人間 ホモ・ソシアビリス",
+      "publisher": "中央公論新社",
+      "url": "https://www.chuko.co.jp/bunko/2006/05/204689.html",
+      "type": "版元紹介",
+      "evidenceClass": "書誌・概要",
+      "accessNote": "中公文庫版。人間の社交性を幅広く論じる。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "toc",
+      "title": "社交する人間 : ホモ・ソシアビリス",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BA77220557?l=ja",
+      "type": "書誌・目次",
+      "evidenceClass": "書誌・全12章の構成",
+      "accessNote": "459–480行。文庫の書誌・章構成。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "ndl",
+      "title": "社交する人間 ホモ・ソシアビリス",
+      "publisher": "国立国会図書館",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000008235199",
+      "type": "書誌",
+      "evidenceClass": "対象版確認",
+      "accessNote": "2006年文庫版。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "excerpt",
+      "title": "2020年度経済学部外国人留学生特別選抜 国語",
+      "publisher": "京都大学",
+      "url": "https://www.econ.kyoto-u.ac.jp/cgi-bin/wp/wp-content/uploads/2020/04/b24229e4a232f97e190c8a9218fc28cd-1.pdf",
+      "type": "入試問題掲載の原文",
+      "evidenceClass": "限定的な原文抜粋",
+      "accessNote": "第1問。好奇心、贈与交換、共同体、所有の区別。PDF第2頁画像照合。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hayashi",
+      "title": "雑談の意味と意義",
+      "publisher": "林誓雄／南山大学",
+      "url": "https://nanzan-u.repo.nii.ac.jp/record/4389/files/sharin37_06_hayashi_seiyu.pdf",
+      "type": "研究論文",
+      "evidenceClass": "二次資料・文庫版の参照",
+      "accessNote": "2022年、38–39頁。山崎2006年24–31頁への参照。距離、役割、作法、過程、感情抑制。テキスト確認、画像照合未完了。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sociability",
+      "heading": "人間関係には、仕事とも親密さとも違う楽しさがある",
+      "stance": "社交の入口",
+      "body": "友人との雑談や初対面の人との会話では、目的を達成することだけでなく、関わり合う時間そのものが意味を持つ場合がある。林誓雄は山崎を参照し、社交における距離、役割、作法、過程を取り上げる。本書はこのような社交性を人間を理解する手がかりにする。",
+      "refs": [
+        "pub",
+        "hayashi"
+      ]
+    },
+    {
+      "id": "distance",
+      "heading": "親しくなることと、距離をなくすことは同じではない",
+      "stance": "距離と他者",
+      "body": "林が参照する山崎の社交論では、人と人の間の距離が重要になる。たとえば会食で相手に関心を示しながら、答えたくない質問を押しつけないことは、関係を保つ一つの方法である。距離は関心のなさではなく、互いが独立した人物として関われる条件にもなる。この会食の例はガイド独自である。",
+      "refs": [
+        "hayashi"
+      ]
+    },
+    {
+      "id": "role",
+      "heading": "社交の役割は、ただ本音を隠す仮面ではない",
+      "stance": "役割と演技",
+      "body": "社交では相手や場面に応じて、聞き手になったり話し手になったりする。林の論文が山崎を参照する箇所では、役割や作法が関係に結び付けられている。自分の感情をすべて表に出すことだけが誠実さではなく、相手とやり取りする形式にも意味がある。これは社交の場に限った説明であり、不当な役割を引き受けることを求めるものではない。",
+      "refs": [
+        "hayashi"
+      ]
+    },
+    {
+      "id": "process",
+      "heading": "礼儀作法の意味は、用件を早く済ませることだけではない",
+      "stance": "作法と過程",
+      "body": "結果を得ることが目的なら、挨拶や会話の時間を短くする方が効率的な場合もある。しかし社交では、そのやり取り自体に意味がある。林の論文は、山崎を参照して過程を重視することや感情を抑制することを取り上げる。たとえば雑談で話題を交代し、相手の話を聞くという行為には、結論の有無とは別の価値がある。",
+      "refs": [
+        "hayashi"
+      ]
+    },
+    {
+      "id": "curiosity",
+      "heading": "好奇心から、知らない人や共同体に関心を向ける",
+      "stance": "原文抜粋｜好奇心",
+      "body": "京都大学の入試問題に掲載された原文抜粋では、好奇心や贈与交換、共同体の関係が論じられる。自分の集団の中だけで関係が完結するのではなく、別の人々との接触にも意味があるという問いを考えられる。ただし抜粋の前後の論証は未取得であり、山崎の全体的な起源論を断定しない。",
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "id": "exchange",
+      "heading": "贈与と交換は、物の移動だけでは説明できない",
+      "stance": "原文抜粋｜所有と交換",
+      "body": "原文抜粋は共同体や所有の区別と贈与交換に触れている。たとえば旅行のお土産を渡す場合、物の価値だけでなく相手との関係を確かめる意味もある。売買と贈与は同じ物の移動でも、成立する関係が異なる。ここでの例と対比はガイドによる補助説明であり、原文の歴史的事例を再現したものではない。",
+      "refs": [
+        "excerpt",
+        "pub"
+      ]
+    },
+    {
+      "id": "economy",
+      "heading": "社交の視点を経済へ広げる",
+      "stance": "経済と社会",
+      "body": "本書の章構成には社交を経済へと広げる論点がある。人が経済活動をする際、取引の条件に加えて信用や関係が影響する場合がある。例えば商店を繰り返し訪れる理由には価格だけでなく、店主との関係が関わることもある。これは章の主題を考えるための例で、著者の経済史上の論証や具体例は本文未確認である。",
+      "refs": [
+        "toc",
+        "pub",
+        "excerpt"
+      ]
+    },
+    {
+      "id": "politics",
+      "heading": "社交と政治を同一視せず、関わり方を考える",
+      "stance": "政治と社会",
+      "body": "章構成は政治にまで及ぶ。政治では対立する人々も意思決定や手続きを共有する必要がある。社交で互いの距離を保ちながら話すという観点から、異なる立場の人が共通の場にいる条件を考えることができる。ただし社交上の好意と、政治制度の公正さや権利保障とは別の問題である。ここでの比較はガイド独自であり、山崎の政治論の詳細は未確認。",
+      "refs": [
+        "toc",
+        "pub",
+        "hayashi"
+      ]
+    },
+    {
+      "id": "self",
+      "heading": "他者との関係が、自分を表現する場になる",
+      "stance": "社交と自我",
+      "body": "社交の視点から人間を考えると、誰かとの関係の中で自分の言葉や行動が形になることにも注目できる。会話では、一人では思い付かなかった話題や自分の好みが明らかになる場合がある。本書の自我をめぐる論点への入口として読めるが、厳密な自我論の定義と論証は本文未取得である。",
+      "refs": [
+        "toc",
+        "pub",
+        "hayashi"
+      ]
+    },
+    {
+      "id": "synthesis",
+      "heading": "社交は目的のためだけの道具ではない",
+      "stance": "全体｜読解の整理",
+      "body": "距離、役割、作法、過程という特徴をまとめると、社交には何かを獲得するための手段だけでなく、関わり合い自体を経験するという面がある。贈与交換から経済や政治、自我へと問いを広げる構成は、人間を孤立した個人としてだけ考えないための手がかりになる。これは公開資料を横断する読解であり、12章すべての論証を再現するものではない。",
+      "refs": [
+        "pub",
+        "toc",
+        "excerpt",
+        "hayashi"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "social",
+      "name": "社交",
+      "label": "中心概念",
+      "explanation": "他者とのやり取りの過程自体に意味がある関係として考える。",
+      "example": "用件のない雑談。",
+      "sectionIds": [
+        "sociability",
+        "synthesis"
+      ],
+      "refs": [
+        "hayashi",
+        "pub"
+      ]
+    },
+    {
+      "id": "distance",
+      "name": "距離",
+      "label": "関係の条件",
+      "explanation": "相手の独立性を保ちながら関わる。",
+      "example": "答えたくない質問を押しつけない。",
+      "sectionIds": [
+        "distance"
+      ],
+      "refs": [
+        "hayashi"
+      ]
+    },
+    {
+      "id": "role",
+      "name": "役割",
+      "label": "関係の形式",
+      "explanation": "場に応じて相手と関わる仕方。",
+      "example": "聞き手と話し手を交代する。",
+      "sectionIds": [
+        "role"
+      ],
+      "refs": [
+        "hayashi"
+      ]
+    },
+    {
+      "id": "form",
+      "name": "作法",
+      "label": "行為の形式",
+      "explanation": "感情をそのまま出すのではなく関係の過程を整える。",
+      "example": "会話の順番を守る。",
+      "sectionIds": [
+        "process",
+        "role"
+      ],
+      "refs": [
+        "hayashi"
+      ]
+    },
+    {
+      "id": "process",
+      "name": "過程",
+      "label": "価値の所在",
+      "explanation": "結論だけでなくやり取りそのものを重視する。",
+      "example": "雑談の時間。",
+      "sectionIds": [
+        "process"
+      ],
+      "refs": [
+        "hayashi"
+      ]
+    },
+    {
+      "id": "curiosity",
+      "name": "好奇心",
+      "label": "外部への関心",
+      "explanation": "原文抜粋で贈与交換などとともに扱われる。",
+      "example": "別の共同体への関心。",
+      "sectionIds": [
+        "curiosity"
+      ],
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "id": "gift",
+      "name": "贈与交換",
+      "label": "共同体との関係",
+      "explanation": "物の移動と人の関係を考える。",
+      "example": "土産を渡すという説明例。",
+      "sectionIds": [
+        "exchange",
+        "economy"
+      ],
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "経済と政治",
+      "label": "社会への展開",
+      "explanation": "社交という視点を制度や社会の営みに広げる。",
+      "example": "信用や共通の場を考える。",
+      "sectionIds": [
+        "economy",
+        "politics"
+      ],
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "self",
+      "name": "自我",
+      "label": "人間観への展開",
+      "explanation": "他者との関係から個人のあり方を問う。",
+      "example": "会話で自分の好みを知る。",
+      "sectionIds": [
+        "self"
+      ],
+      "refs": [
+        "toc",
+        "hayashi"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "social",
+      "to": "distance",
+      "label": "関係における距離",
+      "refs": [
+        "hayashi"
+      ]
+    },
+    {
+      "from": "social",
+      "to": "role",
+      "label": "役割を伴う",
+      "refs": [
+        "hayashi"
+      ]
+    },
+    {
+      "from": "social",
+      "to": "form",
+      "label": "作法を伴う",
+      "refs": [
+        "hayashi"
+      ]
+    },
+    {
+      "from": "social",
+      "to": "process",
+      "label": "過程の意味",
+      "refs": [
+        "hayashi"
+      ]
+    },
+    {
+      "from": "social",
+      "to": "curiosity",
+      "label": "外部への関心",
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "from": "curiosity",
+      "to": "gift",
+      "label": "共同体間の関係",
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "from": "gift",
+      "to": "economy",
+      "label": "交換から経済への問い",
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "from": "social",
+      "to": "economy",
+      "label": "社会への展開",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "social",
+      "to": "self",
+      "label": "人間観への展開",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "form",
+      "to": "role",
+      "label": "関係の形式",
+      "refs": [
+        "hayashi"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "forms",
+      "title": "社交の形式",
+      "summary": "距離、役割、作法、過程。",
+      "sectionIds": [
+        "sociability",
+        "distance",
+        "role",
+        "process"
+      ],
+      "refs": [
+        "hayashi"
+      ]
+    },
+    {
+      "id": "society",
+      "title": "交換と社会への展開",
+      "summary": "好奇心、贈与交換、経済、政治。",
+      "sectionIds": [
+        "curiosity",
+        "exchange",
+        "economy",
+        "politics"
+      ],
+      "refs": [
+        "excerpt",
+        "toc"
+      ]
+    },
+    {
+      "id": "human",
+      "title": "社交と人間観",
+      "summary": "自我と全体の問い。",
+      "sectionIds": [
+        "self",
+        "synthesis"
+      ],
+      "refs": [
+        "pub",
+        "toc",
+        "hayashi"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "social",
+      "title": "社交を捉える視点",
+      "center": "social",
+      "members": [
+        "distance",
+        "role",
+        "form",
+        "process",
+        "curiosity",
+        "economy",
+        "self"
+      ],
+      "note": "公開資料に基づくガイドの比較図。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "目的だけでは捉えられない関係",
+      "steps": [
+        {
+          "label": "形式",
+          "text": "距離、役割、作法、過程に注目する。",
+          "refs": [
+            "hayashi"
+          ]
+        },
+        {
+          "label": "交換",
+          "text": "好奇心や贈与交換と共同体との関係を考える。",
+          "refs": [
+            "excerpt"
+          ]
+        },
+        {
+          "label": "展開",
+          "text": "経済・政治・自我にまで問いを広げる。",
+          "refs": [
+            "toc",
+            "pub"
+          ]
+        }
+      ],
+      "limit": "公開資料と目次による読解の整理。全12章の論証の再現ではない。",
+      "refs": [
+        "hayashi",
+        "excerpt",
+        "toc"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "process",
+      "title": "用件を済ませる会話と、社交としての雑談",
+      "context": "二つの会話を比較するガイド独自の例。",
+      "sides": [
+        {
+          "label": "用件のための会話",
+          "support": "情報や合意を得ることが目的になる。",
+          "limit": "関係を保つ時間の意味は結果だけでは測れない。",
+          "refs": [
+            "hayashi"
+          ]
+        },
+        {
+          "label": "社交としての雑談",
+          "support": "距離や作法を保ちながら、やり取り自体を楽しめる。",
+          "limit": "いつでも雑談が適切とは限らず、相手の時間や希望への配慮は必要。",
+          "refs": [
+            "hayashi"
+          ]
+        }
+      ],
+      "synthesis": "会話には結果と過程の両方の価値がある。",
+      "sectionIds": [
+        "sociability",
+        "process",
+        "distance"
+      ],
+      "refs": [
+        "hayashi"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "社交の価値は用件の達成だけにあるか。",
+      "a": "林の山崎参照箇所では、やり取りの過程にも意味がある。",
+      "refs": [
+        "hayashi"
+      ]
+    },
+    {
+      "q": "社交における距離は関心のなさと同じか。",
+      "a": "相手の独立性を保ちながら関わる条件として考えられる。",
+      "refs": [
+        "hayashi"
+      ]
+    },
+    {
+      "q": "京都大学の問題に掲載された原文抜粋の主題は何か。",
+      "a": "好奇心、贈与交換、共同体、所有の区別など。",
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "q": "全12章の論証を確認済みか。",
+      "a": "目次は確認済みだが、本文全編は未取得。",
+      "refs": [
+        "toc"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "社交の形式",
+      "question": "距離・役割・作法・過程。",
+      "state": "研究論文の該当箇所",
+      "refs": [
+        "hayashi"
+      ]
+    },
+    {
+      "label": "好奇心と交換",
+      "question": "共同体・所有・贈与交換。",
+      "state": "公開原文抜粋",
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "label": "社会と自我への展開",
+      "question": "経済・政治・自我。",
+      "state": "目次・版元概要に基づく主題整理",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "主題区分 I",
+      "title": "社交の形式",
+      "sectionIds": [
+        "sociability",
+        "distance",
+        "role",
+        "process"
+      ],
+      "state": "partial",
+      "note": "全12章の目次は書誌で確認。ここでは根拠を確認できた主題による区分を採用し、章本文と個別論証は未確認。",
+      "refs": [
+        "hayashi"
+      ]
+    },
+    {
+      "part": "主題区分 II",
+      "title": "好奇心と贈与交換",
+      "sectionIds": [
+        "curiosity",
+        "exchange"
+      ],
+      "state": "partial",
+      "note": "全12章の目次は書誌で確認。ここでは根拠を確認できた主題による区分を採用し、章本文と個別論証は未確認。",
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "part": "主題区分 III",
+      "title": "経済・政治・自我と全体",
+      "sectionIds": [
+        "economy",
+        "politics",
+        "self",
+        "synthesis"
+      ],
+      "state": "partial",
+      "note": "全12章の目次は書誌で確認。ここでは根拠を確認できた主題による区分を採用し、章本文と個別論証は未確認。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "sociability",
+      "sectionId": "sociability",
+      "claim": "林の論文は山崎の社交論を参照する。",
+      "locator": "林38–39頁（山崎文庫版24–31頁参照）。",
+      "refs": [
+        "pub",
+        "hayashi"
+      ]
+    },
+    {
+      "id": "distance",
+      "sectionId": "distance",
+      "claim": "距離は山崎の社交論の参照箇所で扱われる。",
+      "locator": "林38–39頁（山崎文庫版24–31頁参照）。",
+      "refs": [
+        "hayashi"
+      ]
+    },
+    {
+      "id": "role",
+      "sectionId": "role",
+      "claim": "役割と作法が社交の特徴として参照される。",
+      "locator": "林38–39頁（山崎文庫版24–31頁参照）。",
+      "refs": [
+        "hayashi"
+      ]
+    },
+    {
+      "id": "process",
+      "sectionId": "process",
+      "claim": "過程と感情抑制が社交の特徴として参照される。",
+      "locator": "林38–39頁（山崎文庫版24–31頁参照）。",
+      "refs": [
+        "hayashi"
+      ]
+    },
+    {
+      "id": "curiosity",
+      "sectionId": "curiosity",
+      "claim": "入試問題の原文抜粋は好奇心を論じる。",
+      "locator": "京都大学入試第1問の原文抜粋。",
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "id": "exchange",
+      "sectionId": "exchange",
+      "claim": "抜粋には贈与交換・共同体・所有の区別が含まれる。",
+      "locator": "京都大学入試第1問の原文抜粋。",
+      "refs": [
+        "excerpt",
+        "pub"
+      ]
+    },
+    {
+      "id": "economy",
+      "sectionId": "economy",
+      "claim": "章構成には経済への展開がある。",
+      "locator": "CiNii目次・版元概要。説明例と横断比較はガイド独自。",
+      "refs": [
+        "toc",
+        "pub",
+        "excerpt"
+      ]
+    },
+    {
+      "id": "politics",
+      "sectionId": "politics",
+      "claim": "章構成には政治への展開がある。",
+      "locator": "CiNii目次・版元概要。説明例と横断比較はガイド独自。",
+      "refs": [
+        "toc",
+        "pub",
+        "hayashi"
+      ]
+    },
+    {
+      "id": "self",
+      "sectionId": "self",
+      "claim": "章構成には自我をめぐる主題がある。",
+      "locator": "CiNii目次・版元概要。説明例と横断比較はガイド独自。",
+      "refs": [
+        "toc",
+        "pub",
+        "hayashi"
+      ]
+    },
+    {
+      "id": "synthesis",
+      "sectionId": "synthesis",
+      "claim": "公開資料から社交の形式と社会への展開を整理できる。",
+      "locator": "CiNii目次・版元概要。説明例と横断比較はガイド独自。",
+      "refs": [
+        "pub",
+        "toc",
+        "excerpt",
+        "hayashi"
+      ]
+    }
+  ],
+  "gaps": [
+    "全12章の本文と個々の論証は未取得。主題別のガイドであって、全章要約ではない。",
+    "林論文の該当箇所はテキスト確認済みだが画像照合未完了。"
+  ],
+  "seo": {
+    "title": "山崎正和『社交する人間』要約・解説｜社交の距離・作法・過程",
+    "description": "山崎正和『社交する人間 ホモ・ソシアビリス』の要旨を公開原文抜粋と研究論文から整理。社交の距離、役割、作法、過程、好奇心と贈与交換を具体例で解説します。",
+    "primaryKeyword": "社交する人間",
+    "intro": "なぜ人は用件がなくても会話するのか。社交の形式とやり取りの意味を考えます。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語",
+    "suggestSource": "Google候補8/8成功4件、要約・解説各3ヒット",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。",
+    "keywords": [
+      {
+        "keyword": "社交する人間",
+        "normalized": "社交 する 人間",
+        "monthlySearches": 50,
+        "adsCompetitionIndex": 18,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "書名・理解の検索意図"
+      },
+      {
+        "keyword": "社交する人間 要約",
+        "normalized": "社交 する 人間 要約",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "書名・理解の検索意図"
+      },
+      {
+        "keyword": "社交する人間 解説",
+        "normalized": "社交 する 人間 解説",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "書名・理解の検索意図"
+      },
+      {
+        "keyword": "社交する人間 山崎正和",
+        "normalized": "社交 する 人間 山崎 正和",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "社交する人間 書評",
+        "normalized": "社交 する 人間 書評",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "ホモソシアビリス",
+        "normalized": "ホモソシアビリス",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "山崎正和 社交",
+        "normalized": "山崎 正和 社交",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "社交する人間 社交とは",
+        "normalized": "社交 する 人間 社交 と は",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "社交する人間 要約",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "社交する人間",
+        "intent": "概念",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "社交する人間",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "社交する人間",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "社交する人間",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "社交する人間",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "社交する人間",
+        "intent": "主題区分",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "社交する人間",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "社交する人間",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "社交する人間",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-sociability",
+        "keyword": "社交する人間",
+        "intent": "人間関係には、仕事とも親密さとも違う楽しさがある",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-distance",
+        "keyword": "社交する人間",
+        "intent": "親しくなることと、距離をなくすことは同じではない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-role",
+        "keyword": "社交する人間",
+        "intent": "社交の役割は、ただ本音を隠す仮面ではない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-process",
+        "keyword": "社交する人間",
+        "intent": "礼儀作法の意味は、用件を早く済ませることだけではない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-curiosity",
+        "keyword": "社交する人間",
+        "intent": "好奇心から、知らない人や共同体に関心を向ける",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-exchange",
+        "keyword": "社交する人間",
+        "intent": "贈与と交換は、物の移動だけでは説明できない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-economy",
+        "keyword": "社交する人間",
+        "intent": "社交の視点を経済へ広げる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-politics",
+        "keyword": "社交する人間",
+        "intent": "社交と政治を同一視せず、関わり方を考える",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-self",
+        "keyword": "社交する人間",
+        "intent": "他者との関係が、自分を表現する場になる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-synthesis",
+        "keyword": "社交する人間",
+        "intent": "社交は目的のためだけの道具ではない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-social",
+        "keyword": "社交する人間",
+        "intent": "社交",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-distance",
+        "keyword": "社交する人間",
+        "intent": "距離",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-role",
+        "keyword": "社交する人間",
+        "intent": "役割",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-form",
+        "keyword": "社交する人間",
+        "intent": "作法",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-process",
+        "keyword": "社交する人間",
+        "intent": "過程",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-curiosity",
+        "keyword": "社交する人間",
+        "intent": "好奇心",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-gift",
+        "keyword": "社交する人間",
+        "intent": "贈与交換",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-economy",
+        "keyword": "社交する人間",
+        "intent": "経済と政治",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-self",
+        "keyword": "社交する人間",
+        "intent": "自我",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-forms",
+        "keyword": "社交する人間",
+        "intent": "社交の形式",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-society",
+        "keyword": "社交する人間",
+        "intent": "交換と社会への展開",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-human",
+        "keyword": "社交する人間",
+        "intent": "社交と人間観",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.chuko.co.jp/bunko/2006/05/204689.html",
+        "note": "版元・書誌・公開原文抜粋・研究論文。検索順位未確認。"
+      },
+      {
+        "url": "https://ci.nii.ac.jp/ncid/BA77220557?l=ja",
+        "note": "版元・書誌・公開原文抜粋・研究論文。検索順位未確認。"
+      },
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000008235199",
+        "note": "版元・書誌・公開原文抜粋・研究論文。検索順位未確認。"
+      },
+      {
+        "url": "https://www.econ.kyoto-u.ac.jp/cgi-bin/wp/wp-content/uploads/2020/04/b24229e4a232f97e190c8a9218fc28cd-1.pdf",
+        "note": "版元・書誌・公開原文抜粋・研究論文。検索順位未確認。"
+      },
+      {
+        "url": "https://nanzan-u.repo.nii.ac.jp/record/4389/files/sharin37_06_hayashi_seiyu.pdf",
+        "note": "版元・書誌・公開原文抜粋・研究論文。検索順位未確認。"
+      }
+    ],
+    "angle": "社交の距離・作法・過程を身近な会話から理解し、贈与交換と社会への展開を整理する。"
+  }
+}

@@ -1,0 +1,1115 @@
+{
+  "slug": "natsume-kokoro",
+  "title": "こころ",
+  "author": "夏目漱石",
+  "isbn": "9784101010137",
+  "edition": "新潮文庫",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "三部110節を対象とする主要場面の読書案内。青空文庫の別底本による主要箇所と著者自序を参照。全110節の逐語照合・新潮版との異同は未実施。結末のネタバレ、自死への言及あり。",
+  "question": "他人の利己心に傷ついた先生は、なぜ自分自身を信じられなくなったのか。",
+  "thesis": "青年と先生の二つの語りを通じて、信頼、利己心、友情と恋愛、罪悪感を問う。明治の終わりは先生が自分の苦悩を理解する枠組みになる。",
+  "thesisRefs": [
+    "text",
+    "preface"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "こころ",
+      "publisher": "新潮社",
+      "url": "https://www.shinchosha.co.jp/book/101013/",
+      "type": "版元書誌",
+      "evidenceClass": "対象版・概要",
+      "accessNote": "新潮文庫、384頁、ISBN9784101010137。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "text",
+      "title": "こころ",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/000148/files/773_14560.html",
+      "type": "公開原文",
+      "evidenceClass": "三部・主要場面",
+      "accessNote": "集英社文庫底本。主要箇所と部境界を参照。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "preface",
+      "title": "『心』自序",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/000148/files/4688_9466.html",
+      "type": "著者自序",
+      "evidenceClass": "成立と三部構成",
+      "accessNote": "1914年9月。短篇集構想から単行本へ変更。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "structure",
+      "heading": "三部構成と二人の語り手",
+      "stance": "全体",
+      "body": "上と中は青年の視点、下は先生の手紙による回想である。漱石の自序では、当初は短篇集を構想したが、一篇が長くなったため単行本にしたと説明している。前半で生じた疑問に後半が応える構造に注目したい。",
+      "refs": [
+        "preface",
+        "text"
+      ]
+    },
+    {
+      "id": "meeting",
+      "heading": "鎌倉での出会い",
+      "stance": "上・先生と私",
+      "body": "学生の青年は鎌倉で出会った男性を先生と呼び、東京でも交流を続ける。青年の敬意は先生の社会的地位というより、人物への関心から生まれている。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "distrust",
+      "heading": "先生が語る人間不信",
+      "stance": "上・先生と私",
+      "body": "先生は普段善良に見える人でも利害が絡めば変わりうると青年に語る。青年にはその言葉を生んだ経験がまだわからない。先生の一般論をそのまま作品の結論にせず、後に明かされる過去と照らす。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "family",
+      "heading": "卒業と父の病",
+      "stance": "中・両親と私",
+      "body": "卒業した青年は実家に戻る。父は卒業を喜ぶが、青年は父と先生の態度を比較し、先生に強く惹かれている自分を意識する。父の病は、家族への責任と東京への関心を対立させる。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "letter",
+      "heading": "病床から東京へ",
+      "stance": "中・両親と私",
+      "body": "父の容体が悪化するなか、先生から長い手紙が届く。青年は父のそばを離れて東京へ向かい、列車の中で手紙を読む。父の最期に立ち会うことと先生の秘密を知ることが両立しない場面である。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "inheritance",
+      "heading": "叔父への不信と財産",
+      "stance": "下・先生と遺書",
+      "body": "若い先生は父母を失い、財産の管理を委ねた叔父に欺かれたと知る。この経験が人間不信につながる。後に先生自身が他者への誠実さを失ったと感じることが、前半の経験と対照をなす。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "lodging",
+      "heading": "下宿先の母娘と恋",
+      "stance": "下・先生と遺書",
+      "body": "先生は東京の下宿で娘に惹かれるが、母親の親切を利害から疑い、結婚の意思を伝えることをためらう。叔父への不信が、別の人間関係の判断にも影響している。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "k",
+      "heading": "Kの理想と孤立",
+      "stance": "下・先生と遺書",
+      "body": "Kは自分の信じる学問や精神的な道を重んじ、養家の期待と対立する。先生はKを同じ下宿へ迎える。Kを支えようとした友情と、のちの恋愛上の競争を対比できる。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "conflict",
+      "heading": "友情と恋愛の衝突",
+      "stance": "下・先生と遺書",
+      "body": "Kが娘への恋心を伝えると、先生はKの理想と恋愛の矛盾を責める。一方で自分の恋愛感情を隠し、先に娘の母へ結婚を申し込む。相手に求める倫理と自分の行動が一致しないことが問題になる。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "loss",
+      "heading": "Kの死と先生の罪悪感",
+      "stance": "下・先生と遺書",
+      "body": "Kの死後、先生は結婚するが、自分の行為への悔いを抱え続ける。Kの死の理由を先生の一人称だけで完全に確定することはできない。責任を感じることと、死が償いになるという考えを区別する。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "meiji",
+      "heading": "明治の終わりと手紙の結末",
+      "stance": "下・先生と遺書",
+      "body": "先生は明治天皇の死と乃木大将の死を、時代の終わりと自分の苦悩に結び付ける。青年に過去を託し、妻には秘密を知らせないことを望む。手紙が作品の最後となり、青年や妻のその後は描かれない。先生の自死を肯定する読みは必要ない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "mirror",
+      "heading": "叔父と先生の対照",
+      "stance": "横断解説",
+      "body": "先生は他人の利己的な振る舞いに傷ついた一方、Kとの関係では自分も利己的になったと振り返る。他人の悪を見抜くことと、自分が誠実であることは別だという問いが残る。",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "student",
+      "name": "私",
+      "label": "青年の語り手",
+      "explanation": "先生に惹かれる学生。",
+      "example": "父の病床と先生の手紙。",
+      "sectionIds": [
+        "meeting",
+        "family",
+        "letter"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "sensei",
+      "name": "先生",
+      "label": "手紙の語り手",
+      "explanation": "過去の人間関係への不信と悔いを語る。",
+      "example": "叔父とKへの葛藤。",
+      "sectionIds": [
+        "distrust",
+        "inheritance",
+        "loss",
+        "meiji"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "k",
+      "name": "K",
+      "label": "先生の友人",
+      "explanation": "精神的な理想と現実の生活に葛藤する。",
+      "example": "養家との対立と恋愛。",
+      "sectionIds": [
+        "k",
+        "conflict",
+        "loss"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "wife",
+      "name": "お嬢さん・先生の妻",
+      "label": "人物関係",
+      "explanation": "先生とKが思いを寄せる女性。",
+      "example": "結婚後も過去を知らされない。",
+      "sectionIds": [
+        "lodging",
+        "conflict",
+        "meiji"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "uncle",
+      "name": "叔父",
+      "label": "先生の親族",
+      "explanation": "財産をめぐり先生の信頼を損なう。",
+      "example": "先生の人間不信の背景。",
+      "sectionIds": [
+        "inheritance",
+        "mirror"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "father",
+      "name": "青年の父",
+      "label": "家族",
+      "explanation": "青年の卒業を喜ぶが病状が悪化する。",
+      "example": "先生の手紙が届く時の病床。",
+      "sectionIds": [
+        "family",
+        "letter"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "trust",
+      "name": "信頼と不信",
+      "label": "主題",
+      "explanation": "他人への信頼と自分自身への信頼の問題。",
+      "example": "叔父に欺かれた経験。",
+      "sectionIds": [
+        "distrust",
+        "inheritance",
+        "mirror"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "ego",
+      "name": "利己心",
+      "label": "主題",
+      "explanation": "他者の利益と自分の願いが衝突する。",
+      "example": "Kとの恋愛上の競争。",
+      "sectionIds": [
+        "conflict",
+        "mirror"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "guilt",
+      "name": "罪悪感",
+      "label": "主題",
+      "explanation": "先生が過去を悔い続ける。",
+      "example": "遺書による告白。",
+      "sectionIds": [
+        "loss",
+        "meiji"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "era",
+      "name": "明治の終わり",
+      "label": "時代背景",
+      "explanation": "先生が時代の変化を自分の苦しみに重ねる。",
+      "example": "手紙の最終節。",
+      "sectionIds": [
+        "meiji"
+      ],
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "sensei",
+      "to": "student",
+      "label": "交流と手紙",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "sensei",
+      "to": "k",
+      "label": "友情と競争",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "sensei",
+      "to": "wife",
+      "label": "結婚と秘密",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "sensei",
+      "to": "uncle",
+      "label": "財産と不信",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "sensei",
+      "to": "trust",
+      "label": "他人と自己への不信",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "sensei",
+      "to": "ego",
+      "label": "自己の行為への批判",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "sensei",
+      "to": "guilt",
+      "label": "過去への悔い",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "sensei",
+      "to": "era",
+      "label": "時代への自己理解",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "student",
+      "to": "father",
+      "label": "父子",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "k",
+      "to": "wife",
+      "label": "恋心",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "frame",
+      "title": "出会いと青年の選択",
+      "summary": "上・中の語りと三部構成。",
+      "sectionIds": [
+        "structure",
+        "meeting",
+        "distrust",
+        "family",
+        "letter"
+      ],
+      "refs": [
+        "text",
+        "preface"
+      ]
+    },
+    {
+      "id": "past",
+      "title": "先生の過去",
+      "summary": "財産、不信、下宿、Kとの関係。",
+      "sectionIds": [
+        "inheritance",
+        "lodging",
+        "k",
+        "conflict"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "end",
+      "title": "悔いと時代の終わり",
+      "summary": "Kの死、先生の遺書、利己心。",
+      "sectionIds": [
+        "loss",
+        "meiji",
+        "mirror"
+      ],
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "youth",
+      "when": "先生の青年期",
+      "event": "叔父との財産問題。",
+      "meaning": "人間不信の背景。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "lodging",
+      "when": "学生時代",
+      "event": "下宿先でKと暮らす。",
+      "meaning": "友情と恋愛の問題。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "loss",
+      "when": "過去の転機",
+      "event": "Kが亡くなり、先生は結婚する。",
+      "meaning": "長く残る罪悪感。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "meeting",
+      "when": "物語の冒頭",
+      "event": "青年が鎌倉で先生に会う。",
+      "meaning": "過去への関心が生まれる。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "letter",
+      "when": "1912年の夏から秋",
+      "event": "父の病と先生の手紙。",
+      "meaning": "明治の終わりと告白。",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "people",
+      "title": "先生を中心とする関係",
+      "center": "sensei",
+      "members": [
+        "student",
+        "k",
+        "wife",
+        "uncle",
+        "trust",
+        "guilt"
+      ],
+      "note": "現在の交流と過去の関係を区別する。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "不信が自己への不信になるまで",
+      "steps": [
+        {
+          "label": "経験",
+          "text": "叔父との財産問題が先生の人間不信につながる。",
+          "refs": [
+            "text"
+          ]
+        },
+        {
+          "label": "矛盾",
+          "text": "Kとの競争で先生自身の利己心が表れる。",
+          "refs": [
+            "text"
+          ]
+        },
+        {
+          "label": "告白",
+          "text": "先生は自分への不信と悔いを青年に語る。",
+          "refs": [
+            "text"
+          ]
+        }
+      ],
+      "limit": "先生の回想に基づく。Kや妻の内面を完全に知ることはできない。",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "mirror",
+      "title": "叔父の利己心と先生の利己心",
+      "context": "先生が自分の過去を振り返る際の対照。",
+      "sides": [
+        {
+          "label": "叔父",
+          "support": "財産をめぐって先生の信頼を損なう。",
+          "limit": "先生の回想による。",
+          "refs": [
+            "text"
+          ]
+        },
+        {
+          "label": "先生",
+          "support": "Kとの競争で友情より自分の願いを優先する。",
+          "limit": "Kの死の理由を一つに限定できない。",
+          "refs": [
+            "text"
+          ]
+        }
+      ],
+      "synthesis": "先生は他人に感じた不信を、自分自身にも向けることになる。",
+      "sectionIds": [
+        "inheritance",
+        "conflict",
+        "mirror"
+      ],
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "上と中の語り手は誰か。",
+      "a": "先生を慕う青年。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "q": "下は誰の語りか。",
+      "a": "先生の手紙。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "q": "先生が叔父を信頼できなくなった背景は何か。",
+      "a": "財産をめぐる問題。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "q": "作品の結末で青年のその後は描かれるか。",
+      "a": "描かれない。先生の手紙で終わる。",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "上36・中18・下56節",
+      "question": "三部の構成と主要な展開。",
+      "state": "原文主要箇所参照",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "label": "作者自序",
+      "question": "成立と三部への分割。",
+      "state": "自序確認",
+      "refs": [
+        "preface"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "全体",
+      "title": "成立と構成",
+      "sectionIds": [
+        "structure"
+      ],
+      "refs": [
+        "preface",
+        "text"
+      ],
+      "state": "partial",
+      "note": "主要場面を参照。全節の個別要約・版の異同照合は未実施。"
+    },
+    {
+      "part": "上",
+      "title": "先生と私（36節）",
+      "sectionIds": [
+        "meeting",
+        "distrust"
+      ],
+      "refs": [
+        "text"
+      ],
+      "state": "partial",
+      "note": "主要場面を参照。全節の個別要約・版の異同照合は未実施。"
+    },
+    {
+      "part": "中",
+      "title": "両親と私（18節）",
+      "sectionIds": [
+        "family",
+        "letter"
+      ],
+      "refs": [
+        "text"
+      ],
+      "state": "partial",
+      "note": "主要場面を参照。全節の個別要約・版の異同照合は未実施。"
+    },
+    {
+      "part": "下",
+      "title": "先生と遺書（56節）",
+      "sectionIds": [
+        "inheritance",
+        "lodging",
+        "k",
+        "conflict",
+        "loss",
+        "meiji"
+      ],
+      "refs": [
+        "text"
+      ],
+      "state": "partial",
+      "note": "主要場面を参照。全節の個別要約・版の異同照合は未実施。"
+    },
+    {
+      "part": "横断",
+      "title": "利己心の対照",
+      "sectionIds": [
+        "mirror"
+      ],
+      "refs": [
+        "text"
+      ],
+      "state": "partial",
+      "note": "主要場面を参照。全節の個別要約・版の異同照合は未実施。"
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "structure",
+      "sectionId": "structure",
+      "claim": "三部構成と二人の語り手",
+      "locator": "自序2–4行、本編上・中・下の境界",
+      "refs": [
+        "preface",
+        "text"
+      ]
+    },
+    {
+      "id": "meeting",
+      "sectionId": "meeting",
+      "claim": "鎌倉での出会い",
+      "locator": "上 一・二、6–16行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "distrust",
+      "sectionId": "distrust",
+      "claim": "先生が語る人間不信",
+      "locator": "上 483–489行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "family",
+      "sectionId": "family",
+      "claim": "卒業と父の病",
+      "locator": "中 一、674–679行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "letter",
+      "sectionId": "letter",
+      "claim": "病床から東京へ",
+      "locator": "中 十八、964–977行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "inheritance",
+      "sectionId": "inheritance",
+      "claim": "叔父への不信と財産",
+      "locator": "下 七前後、1001–1027行、1306行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "lodging",
+      "sectionId": "lodging",
+      "claim": "下宿先の母娘と恋",
+      "locator": "下 1069–1076行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "k",
+      "sectionId": "k",
+      "claim": "Kの理想と孤立",
+      "locator": "下 十九・二十、1097–1099行以降",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "conflict",
+      "sectionId": "conflict",
+      "claim": "友情と恋愛の衝突",
+      "locator": "下 三十五以降、1182行、1246行以降",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "loss",
+      "sectionId": "loss",
+      "claim": "Kの死と先生の罪悪感",
+      "locator": "下 終盤、1306行・1325–1326行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "meiji",
+      "sectionId": "meiji",
+      "claim": "明治の終わりと手紙の結末",
+      "locator": "下 五十五・五十六、1325–1337行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "mirror",
+      "sectionId": "mirror",
+      "claim": "叔父と先生の対照",
+      "locator": "下 1306行、上 488行",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "gaps": [
+    "全110節の個別精読・逐語照合は未実施。",
+    "新潮文庫版と青空文庫底本の異同は未確認。",
+    "先生の視点からKの内面を断定しない。"
+  ],
+  "seo": {
+    "title": "夏目漱石『こころ』あらすじ・解説｜三部構成・先生とK・結末",
+    "description": "夏目漱石『こころ』の上・中・下のあらすじを原文の主要場面から整理。先生とK、青年、妻の人物関係、財産と恋愛、罪悪感、明治の終わりと結末を解説します。",
+    "primaryKeyword": "こころ あらすじ",
+    "intro": "青年と先生の二つの語りを通して、友情と恋愛、信頼と利己心の問題を整理します。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語",
+    "suggestSource": "Google候補8/8成功30件",
+    "competitionNote": "広告競合は自然検索難易度ではない。",
+    "keywords": [
+      {
+        "keyword": "こころ 夏目漱石",
+        "normalized": "こころ 夏目 漱石",
+        "monthlySearches": 33100,
+        "adsCompetitionIndex": 3,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品理解の検索意図"
+      },
+      {
+        "keyword": "こころ あらすじ",
+        "normalized": "こころ あらすじ",
+        "monthlySearches": 4400,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "作品理解の検索意図"
+      },
+      {
+        "keyword": "こころ 夏目漱石 解説",
+        "normalized": "こころ 夏目 漱石 解説",
+        "monthlySearches": 2400,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "作品理解の検索意図"
+      },
+      {
+        "keyword": "こころ 夏目漱石 要約",
+        "normalized": "こころ 夏目 漱石 要約",
+        "monthlySearches": 1600,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品理解の検索意図"
+      },
+      {
+        "keyword": "こころ 登場人物",
+        "normalized": "こころ 登場 人物",
+        "monthlySearches": 480,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品理解の検索意図"
+      },
+      {
+        "keyword": "こころ 先生 K",
+        "normalized": "こころ 先生 k",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品理解の検索意図"
+      },
+      {
+        "keyword": "こころ 結末",
+        "normalized": "こころ 結末",
+        "monthlySearches": 210,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品理解の検索意図"
+      },
+      {
+        "keyword": "こころ 夏目漱石 主題",
+        "normalized": "こころ 夏目 漱石 主題",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "作品理解の検索意図"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "こころ あらすじ",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "こころ 登場人物",
+        "intent": "人物",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "こころ 登場人物",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "こころ あらすじ",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "こころ あらすじ",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "こころ あらすじ",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "こころ あらすじ",
+        "intent": "章構成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "こころ あらすじ",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "こころ あらすじ",
+        "intent": "時系列",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "こころ あらすじ",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "こころ あらすじ",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-structure",
+        "keyword": "こころ あらすじ",
+        "intent": "三部構成と二人の語り手",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-meeting",
+        "keyword": "こころ あらすじ",
+        "intent": "鎌倉での出会い",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-distrust",
+        "keyword": "こころ あらすじ",
+        "intent": "先生が語る人間不信",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-family",
+        "keyword": "こころ あらすじ",
+        "intent": "卒業と父の病",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-letter",
+        "keyword": "こころ あらすじ",
+        "intent": "病床から東京へ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-inheritance",
+        "keyword": "こころ あらすじ",
+        "intent": "叔父への不信と財産",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-lodging",
+        "keyword": "こころ あらすじ",
+        "intent": "下宿先の母娘と恋",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-k",
+        "keyword": "こころ あらすじ",
+        "intent": "Kの理想と孤立",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-conflict",
+        "keyword": "こころ 先生 K",
+        "intent": "友情と恋愛の衝突",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-loss",
+        "keyword": "こころ あらすじ",
+        "intent": "Kの死と先生の罪悪感",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-meiji",
+        "keyword": "こころ 結末",
+        "intent": "明治の終わりと手紙の結末",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-mirror",
+        "keyword": "こころ あらすじ",
+        "intent": "叔父と先生の対照",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-student",
+        "keyword": "こころ あらすじ",
+        "intent": "私",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-sensei",
+        "keyword": "こころ あらすじ",
+        "intent": "先生",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-k",
+        "keyword": "こころ 先生 K",
+        "intent": "K",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-wife",
+        "keyword": "こころ あらすじ",
+        "intent": "お嬢さん・先生の妻",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-uncle",
+        "keyword": "こころ あらすじ",
+        "intent": "叔父",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-father",
+        "keyword": "こころ あらすじ",
+        "intent": "青年の父",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-trust",
+        "keyword": "こころ あらすじ",
+        "intent": "信頼と不信",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-ego",
+        "keyword": "こころ あらすじ",
+        "intent": "利己心",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-guilt",
+        "keyword": "こころ あらすじ",
+        "intent": "罪悪感",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-era",
+        "keyword": "こころ あらすじ",
+        "intent": "明治の終わり",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-frame",
+        "keyword": "こころ あらすじ",
+        "intent": "出会いと青年の選択",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-past",
+        "keyword": "こころ あらすじ",
+        "intent": "先生の過去",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-end",
+        "keyword": "こころ あらすじ",
+        "intent": "悔いと時代の終わり",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.shinchosha.co.jp/book/101013/",
+        "note": "版元・原文・自序。検索順位未確認。"
+      },
+      {
+        "url": "https://www.aozora.gr.jp/cards/000148/files/773_14560.html",
+        "note": "版元・原文・自序。検索順位未確認。"
+      },
+      {
+        "url": "https://www.aozora.gr.jp/cards/000148/files/4688_9466.html",
+        "note": "版元・原文・自序。検索順位未確認。"
+      }
+    ],
+    "angle": "三部の語りの違いと先生の自己不信を整理する。"
+  }
+}

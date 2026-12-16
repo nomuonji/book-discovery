@@ -1,0 +1,1168 @@
+{
+  "slug": "natsume-botchan",
+  "title": "坊っちゃん",
+  "author": "夏目漱石",
+  "isbn": "9784101010038",
+  "edition": "新潮文庫",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "全11章の主要場面・結末を青空文庫公開原文の別底本で参照。新潮文庫版との異同・全編逐語照合は未実施。結末のネタバレあり。",
+  "question": "率直な主人公が学校の権力や不公正と対立する姿を、どのように読むか。",
+  "thesis": "不公正に反発する主人公の喜劇を通じて、信頼と権威、率直さと短慮を考える。清との関係が物語の始まりと結末を結ぶ。",
+  "thesisRefs": [
+    "text"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "坊っちゃん",
+      "publisher": "新潮社",
+      "url": "https://www.shinchosha.co.jp/book/101003/",
+      "type": "版元書誌",
+      "evidenceClass": "対象版と概要",
+      "accessNote": "新潮文庫、ISBN9784101010038。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "card",
+      "title": "図書カード：坊っちゃん",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/000148/card752.html",
+      "type": "書誌",
+      "evidenceClass": "初出・底本",
+      "accessNote": "1906年4月『ホトトギス』初出。ちくま日本文学全集底本。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "text",
+      "title": "坊っちゃん",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/000148/files/752_14964.html",
+      "type": "公開原文",
+      "evidenceClass": "全11章・主要場面",
+      "accessNote": "章境界と主要箇所参照。新潮文庫版との差異は未照合。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "one",
+      "heading": "無鉄砲な少年と、味方である清",
+      "stance": "第一章",
+      "body": "主人公は子供のころから無鉄砲で、家族の中でも扱いにくい存在だった。奉公人の清は主人公を信頼し、兄との違いにかかわらず愛情を注ぐ。父の死後、主人公は学校を卒業して四国の中学校へ赴任する。清との関係が、他人を信頼するうえでの基準になる。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "two",
+      "heading": "四国の中学校と教師たち",
+      "stance": "第二章",
+      "body": "赴任した主人公は校長や教頭、同僚に出会い、外見や話し方からあだ名をつける。赤シャツ、山嵐、うらなり、野だいこなどの呼び名には、主人公が相手をどう評価するかが反映される。読者が見る学校は、まずこの一人称を通した学校である。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "three",
+      "heading": "教師の権威と生徒のからかい",
+      "stance": "第三章",
+      "body": "そばや団子を食べに出かけたことを生徒にからかわれ、主人公は教師としての立場と個人としての自由の衝突を経験する。生徒の反応に正面から腹を立てる姿には、率直さだけでなく短気さも表れている。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "four",
+      "heading": "宿直での騒動と処分をめぐる対立",
+      "stance": "第四章",
+      "body": "宿直の夜に寝床へバッタを入れられた主人公は、生徒を問い詰める。騒ぎに対する学校側の対応を通じて、本人が求める責任の明確化と、学校組織の対応の仕方とのずれが明らかになる。教師集団の中でも考え方は一致しない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "five",
+      "heading": "釣りの誘いと山嵐への疑い",
+      "stance": "第五章",
+      "body": "赤シャツと野だいこに誘われた主人公は船で釣りに出かける。そこで交わされる会話には、山嵐を疑わせる含みがある。主人公は相手の発言を額面どおりに受け取れず、不信感を強める。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "six",
+      "heading": "氷水の代金と誤解",
+      "stance": "第六章",
+      "body": "主人公は山嵐に対して疑いを抱き、以前おごられた氷水の代金を返そうとする。うらなりとマドンナ、赤シャツをめぐる事情も学校の人間関係を理解する鍵になる。主人公の判断は限られた情報に左右されるため、率直な人物だから常に正しいとは限らない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "seven",
+      "heading": "教師会議と生徒への処分",
+      "stance": "第七章",
+      "body": "宿直騒動の処分をめぐり教師たちの意見が分かれる。主人公は生徒の謝罪や処分を求め、山嵐も意見を述べる。校長や教頭の言葉と実際の対応の違いに対し、主人公の不満が増す。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "eight",
+      "heading": "うらなりの転任",
+      "stance": "第八章",
+      "body": "うらなりが延岡へ転任することになり、送別会が開かれる。主人公は転任の背後に赤シャツの思惑があると考え、当人への同情を深める。表向きの人事上の説明と、人物関係の中での意味を分けて読む必要がある。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "nine",
+      "heading": "祝いの騒ぎと教師への非難",
+      "stance": "第九章",
+      "body": "祝賀行事の後、生徒たちの争いに巻き込まれた主人公と山嵐は、新聞で非難される。学校外の世間による評価も本人たちの認識とは異なる。直接の経験と報道の間にずれが生まれる。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "ten",
+      "heading": "山嵐との和解と赤シャツへの不信",
+      "stance": "第十章",
+      "body": "主人公は山嵐と協力し、学校を離れることも視野に入れながら赤シャツの振る舞いを確かめようとする。山嵐への疑いが解け、二人の対立が協力へ変わる。彼らの判断と行動にも限界があることを忘れない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "eleven",
+      "heading": "学校を去り、清のもとへ帰る",
+      "stance": "第十一章",
+      "body": "主人公と山嵐は赤シャツと野だいこに直接対決し、暴力を用いる。主人公は学校を辞めて東京に戻り、清と暮らす。清は後に病気で亡くなる。学校で相手を懲らしめたことよりも、清と暮らしたことが物語の最後に置かれる。暴力を正義の実践として肯定する必要はない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "voice",
+      "heading": "主人公の正義感は正しいが、判断は常に正しいのか",
+      "stance": "横断解説",
+      "body": "主人公は裏表のある態度を嫌い、清や山嵐への信頼を重視する。一方、あだ名や短気な判断、誤解、暴力も描かれる。一人称の喜劇として読むと、主人公の価値観に共感しながらその限界も考えることができる。",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "botchan",
+      "name": "坊っちゃん",
+      "label": "語り手",
+      "explanation": "率直で無鉄砲な数学教師。",
+      "example": "生徒への対応、同僚への疑い。",
+      "sectionIds": [
+        "one",
+        "three",
+        "six",
+        "voice"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "kiyo",
+      "name": "清",
+      "label": "信頼と愛情",
+      "explanation": "幼いころから主人公を信頼する。",
+      "example": "帰京後の共同生活。",
+      "sectionIds": [
+        "one",
+        "eleven"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "yama",
+      "name": "山嵐",
+      "label": "同僚",
+      "explanation": "数学教師。疑いを経て主人公と協力する。",
+      "example": "氷水の代金と和解。",
+      "sectionIds": [
+        "five",
+        "six",
+        "ten"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "red",
+      "name": "赤シャツ",
+      "label": "教頭",
+      "explanation": "言葉と振る舞いへの不信が対立を生む。",
+      "example": "釣りの誘い、うらなりの転任。",
+      "sectionIds": [
+        "five",
+        "eight",
+        "eleven"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "uranari",
+      "name": "うらなり",
+      "label": "同僚",
+      "explanation": "おとなしい英語教師。転任する。",
+      "example": "延岡への転任。",
+      "sectionIds": [
+        "six",
+        "eight"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "noda",
+      "name": "野だいこ",
+      "label": "同僚",
+      "explanation": "赤シャツに近い画学教師。",
+      "example": "釣り、最後の対決。",
+      "sectionIds": [
+        "five",
+        "eleven"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "madonna",
+      "name": "マドンナ",
+      "label": "人物関係",
+      "explanation": "うらなりと赤シャツをめぐる関係の人物。",
+      "example": "転任の背景。",
+      "sectionIds": [
+        "six",
+        "eight"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "tanuki",
+      "name": "狸",
+      "label": "校長",
+      "explanation": "学校の責任者。",
+      "example": "生徒の処分をめぐる会議。",
+      "sectionIds": [
+        "two",
+        "seven"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "justice",
+      "name": "正義感と短慮",
+      "label": "中心の問い",
+      "explanation": "不公正への反発と判断の限界を区別する。",
+      "example": "山嵐への誤解、暴力。",
+      "sectionIds": [
+        "six",
+        "voice",
+        "eleven"
+      ],
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "botchan",
+      "to": "kiyo",
+      "label": "信頼と愛情",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "botchan",
+      "to": "yama",
+      "label": "疑いから協力へ",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "botchan",
+      "to": "red",
+      "label": "対立",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "botchan",
+      "to": "uranari",
+      "label": "同情",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "botchan",
+      "to": "noda",
+      "label": "対立",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "botchan",
+      "to": "tanuki",
+      "label": "学校内の関係",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "botchan",
+      "to": "justice",
+      "label": "率直さと限界",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "red",
+      "to": "noda",
+      "label": "親しい同僚",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "uranari",
+      "to": "madonna",
+      "label": "婚約をめぐる関係",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "red",
+      "to": "madonna",
+      "label": "恋愛をめぐる関係",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "arrival",
+      "title": "清と赴任",
+      "summary": "少年期、清、学校、生徒との衝突。",
+      "sectionIds": [
+        "one",
+        "two",
+        "three",
+        "four"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "power",
+      "title": "学校の人間関係",
+      "summary": "赤シャツ、山嵐、うらなりをめぐる関係。",
+      "sectionIds": [
+        "five",
+        "six",
+        "seven",
+        "eight"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "対立と帰京",
+      "summary": "報道、協力、辞職、清との暮らし。",
+      "sectionIds": [
+        "nine",
+        "ten",
+        "eleven",
+        "voice"
+      ],
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "childhood",
+      "when": "少年期",
+      "event": "清が主人公を支える。",
+      "meaning": "信頼の基準。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "arrival",
+      "when": "赴任",
+      "event": "四国の中学校へ赴任。",
+      "meaning": "学校の人間関係が始まる。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "night",
+      "when": "宿直",
+      "event": "生徒のいたずらと処分問題。",
+      "meaning": "組織との対立。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "transfer",
+      "when": "中盤",
+      "event": "うらなりが転任。",
+      "meaning": "同僚への同情と不信。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "return",
+      "when": "結末",
+      "event": "学校を辞め、清と暮らす。",
+      "meaning": "信頼する人との生活。",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "people",
+      "title": "坊っちゃんの人間関係",
+      "center": "botchan",
+      "members": [
+        "kiyo",
+        "yama",
+        "red",
+        "uranari",
+        "noda",
+        "tanuki"
+      ],
+      "note": "主人公の視点からみた主要人物。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "主人公の判断をどう読むか",
+      "steps": [
+        {
+          "label": "信頼",
+          "text": "清との関係から主人公の価値観を知る。",
+          "refs": [
+            "text"
+          ]
+        },
+        {
+          "label": "対立",
+          "text": "学校の人間関係と主人公の判断が変化する。",
+          "refs": [
+            "text"
+          ]
+        },
+        {
+          "label": "結末",
+          "text": "正義感と短慮を区別し、清との暮らしに注目する。",
+          "refs": [
+            "text"
+          ]
+        }
+      ],
+      "limit": "一人称の語りを客観的な事実や作者の価値判断と同一視しない。",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "trust",
+      "title": "清への信頼と赤シャツへの不信",
+      "context": "主人公の人物評価を比較。",
+      "sides": [
+        {
+          "label": "清",
+          "support": "主人公への愛情を継続して示す。",
+          "limit": "主人公の語りから描かれる人物像。",
+          "refs": [
+            "text"
+          ]
+        },
+        {
+          "label": "赤シャツ",
+          "support": "言葉や振る舞いが主人公に疑念を抱かせる。",
+          "limit": "主人公の推測も含まれる。",
+          "refs": [
+            "text"
+          ]
+        }
+      ],
+      "synthesis": "信頼と不信の基準を読む一方、語り手の判断の限界を考える。",
+      "sectionIds": [
+        "one",
+        "five",
+        "eleven",
+        "voice"
+      ],
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "主人公を幼いころから信頼した人物は誰か。",
+      "a": "清。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "q": "山嵐とはどのような関係になるか。",
+      "a": "一度疑うが、誤解を解き協力する。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "q": "うらなりの転任先はどこか。",
+      "a": "延岡。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "q": "最後に主人公はどこで誰と暮らすか。",
+      "a": "東京で清と暮らす。",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "全11章",
+      "question": "各章の主要場面と結末。",
+      "state": "公開原文参照",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "label": "対象版と底本",
+      "question": "新潮文庫と青空文庫の底本。",
+      "state": "書誌確認・異同未確認",
+      "refs": [
+        "pub",
+        "card"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1章",
+      "title": "無鉄砲な少年と、味方である清",
+      "sectionIds": [
+        "one"
+      ],
+      "state": "partial",
+      "note": "公開原文主要場面を参照。対象版の異同未確認。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "四国の中学校と教師たち",
+      "sectionIds": [
+        "two"
+      ],
+      "state": "partial",
+      "note": "公開原文主要場面を参照。対象版の異同未確認。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "教師の権威と生徒のからかい",
+      "sectionIds": [
+        "three"
+      ],
+      "state": "partial",
+      "note": "公開原文主要場面を参照。対象版の異同未確認。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "第4章",
+      "title": "宿直での騒動と処分をめぐる対立",
+      "sectionIds": [
+        "four"
+      ],
+      "state": "partial",
+      "note": "公開原文主要場面を参照。対象版の異同未確認。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "第5章",
+      "title": "釣りの誘いと山嵐への疑い",
+      "sectionIds": [
+        "five"
+      ],
+      "state": "partial",
+      "note": "公開原文主要場面を参照。対象版の異同未確認。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "第6章",
+      "title": "氷水の代金と誤解",
+      "sectionIds": [
+        "six"
+      ],
+      "state": "partial",
+      "note": "公開原文主要場面を参照。対象版の異同未確認。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "第7章",
+      "title": "教師会議と生徒への処分",
+      "sectionIds": [
+        "seven"
+      ],
+      "state": "partial",
+      "note": "公開原文主要場面を参照。対象版の異同未確認。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "第8章",
+      "title": "うらなりの転任",
+      "sectionIds": [
+        "eight"
+      ],
+      "state": "partial",
+      "note": "公開原文主要場面を参照。対象版の異同未確認。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "第9章",
+      "title": "祝いの騒ぎと教師への非難",
+      "sectionIds": [
+        "nine"
+      ],
+      "state": "partial",
+      "note": "公開原文主要場面を参照。対象版の異同未確認。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "第10章",
+      "title": "山嵐との和解と赤シャツへの不信",
+      "sectionIds": [
+        "ten"
+      ],
+      "state": "partial",
+      "note": "公開原文主要場面を参照。対象版の異同未確認。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "第11章",
+      "title": "学校を去り、清のもとへ帰る",
+      "sectionIds": [
+        "eleven"
+      ],
+      "state": "partial",
+      "note": "公開原文主要場面を参照。対象版の異同未確認。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "横断",
+      "title": "主人公の判断",
+      "sectionIds": [
+        "voice"
+      ],
+      "state": "partial",
+      "note": "ガイド独自の読み。",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "one",
+      "sectionId": "one",
+      "claim": "無鉄砲な少年と、味方である清",
+      "locator": "一：冒頭、清との会話、赴任前の別れ",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "two",
+      "sectionId": "two",
+      "claim": "四国の中学校と教師たち",
+      "locator": "二：学校での挨拶、教師たちとの初対面",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "three",
+      "sectionId": "three",
+      "claim": "教師の権威と生徒のからかい",
+      "locator": "三：授業、生徒によるそば・団子のからかい",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "four",
+      "sectionId": "four",
+      "claim": "宿直での騒動と処分をめぐる対立",
+      "locator": "四：宿直の夜、バッタ、翌日の対応",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "five",
+      "sectionId": "five",
+      "claim": "釣りの誘いと山嵐への疑い",
+      "locator": "五：釣り船での会話",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "six",
+      "sectionId": "six",
+      "claim": "氷水の代金と誤解",
+      "locator": "六：氷水の代金、マドンナをめぐる話",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "seven",
+      "sectionId": "seven",
+      "claim": "教師会議と生徒への処分",
+      "locator": "七：教師会議、生徒の処分をめぐる発言",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "eight",
+      "sectionId": "eight",
+      "claim": "うらなりの転任",
+      "locator": "八：転任の話、送別会",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "nine",
+      "sectionId": "nine",
+      "claim": "祝いの騒ぎと教師への非難",
+      "locator": "九：祝賀行事、喧嘩、新聞報道",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "ten",
+      "sectionId": "ten",
+      "claim": "山嵐との和解と赤シャツへの不信",
+      "locator": "十：山嵐との会話、辞職をめぐる動き",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "eleven",
+      "sectionId": "eleven",
+      "claim": "学校を去り、清のもとへ帰る",
+      "locator": "十一：赤シャツたちとの対決、帰京、清の死",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "voice",
+      "sectionId": "voice",
+      "claim": "主人公の正義感は正しいが、判断は常に正しいのか",
+      "locator": "二・五・六・十一：人物評価、誤解と結末",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "gaps": [
+    "新潮文庫版と青空文庫の底本の異同は未確認。",
+    "主要箇所に基づく解説で、全編逐語照合ではない。"
+  ],
+  "seo": {
+    "title": "夏目漱石『坊っちゃん』あらすじ・解説｜全11章・登場人物・結末",
+    "description": "夏目漱石『坊っちゃん』の全11章のあらすじを青空文庫の原文から整理。清、山嵐、赤シャツ、うらなりの関係や、学校の権力と主人公の正義感、結末を解説します。",
+    "primaryKeyword": "坊っちゃん あらすじ",
+    "intro": "四国の中学校に赴任した坊っちゃんの騒動と清との関係を、章別のあらすじと人物関係から理解します。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語",
+    "suggestSource": "Google候補8/8成功30件（異表記・作品外候補を含む）",
+    "competitionNote": "広告競合は自然検索難易度ではない。",
+    "keywords": [
+      {
+        "keyword": "坊っちゃん 夏目漱石",
+        "normalized": "坊っちゃん 夏目 漱石",
+        "monthlySearches": 5400,
+        "adsCompetitionIndex": 3,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品理解の検索意図"
+      },
+      {
+        "keyword": "坊っちゃん あらすじ",
+        "normalized": "坊っちゃん あらすじ",
+        "monthlySearches": 3600,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "作品理解の検索意図"
+      },
+      {
+        "keyword": "坊っちゃん 解説",
+        "normalized": "坊っちゃん 解説",
+        "monthlySearches": 110,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "作品理解の検索意図"
+      },
+      {
+        "keyword": "坊っちゃん 要約",
+        "normalized": "坊っちゃん 要約",
+        "monthlySearches": 140,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品理解の検索意図"
+      },
+      {
+        "keyword": "坊っちゃん 登場人物",
+        "normalized": "坊っちゃん 登場 人物",
+        "monthlySearches": 480,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品理解の検索意図"
+      },
+      {
+        "keyword": "坊っちゃん 結末",
+        "normalized": "坊っちゃん 結末",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品理解の検索意図"
+      },
+      {
+        "keyword": "坊っちゃん 清",
+        "normalized": "坊っちゃん 清",
+        "monthlySearches": 480,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品理解の検索意図"
+      },
+      {
+        "keyword": "坊っちゃん 赤シャツ",
+        "normalized": "坊っちゃん 赤 シャツ",
+        "monthlySearches": 390,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品理解の検索意図"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "坊っちゃん 登場人物",
+        "intent": "人物",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "坊っちゃん 登場人物",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "章構成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "時系列",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-one",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "無鉄砲な少年と、味方である清",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-two",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "四国の中学校と教師たち",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-three",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "教師の権威と生徒のからかい",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-four",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "宿直での騒動と処分をめぐる対立",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-five",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "釣りの誘いと山嵐への疑い",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-six",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "氷水の代金と誤解",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-seven",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "教師会議と生徒への処分",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-eight",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "うらなりの転任",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-nine",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "祝いの騒ぎと教師への非難",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-ten",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "山嵐との和解と赤シャツへの不信",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-eleven",
+        "keyword": "坊っちゃん 結末",
+        "intent": "学校を去り、清のもとへ帰る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-voice",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "主人公の正義感は正しいが、判断は常に正しいのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-botchan",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "坊っちゃん",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-kiyo",
+        "keyword": "坊っちゃん 清",
+        "intent": "清",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-yama",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "山嵐",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-red",
+        "keyword": "坊っちゃん 赤シャツ",
+        "intent": "赤シャツ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-uranari",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "うらなり",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-noda",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "野だいこ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-madonna",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "マドンナ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-tanuki",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "狸",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-justice",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "正義感と短慮",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-arrival",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "清と赴任",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-power",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "学校の人間関係",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-ending",
+        "keyword": "坊っちゃん あらすじ",
+        "intent": "対立と帰京",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.shinchosha.co.jp/book/101003/",
+        "note": "版元・公開原文。検索順位未確認。"
+      },
+      {
+        "url": "https://www.aozora.gr.jp/cards/000148/card752.html",
+        "note": "版元・公開原文。検索順位未確認。"
+      },
+      {
+        "url": "https://www.aozora.gr.jp/cards/000148/files/752_14964.html",
+        "note": "版元・公開原文。検索順位未確認。"
+      }
+    ],
+    "angle": "全11章の展開と清・赤シャツ・山嵐の関係、主人公の短慮も整理する。"
+  }
+}

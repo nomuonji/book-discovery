@@ -1,0 +1,1201 @@
+{
+  "slug": "carr-twenty-years-crisis",
+  "title": "危機の二十年",
+  "author": "E・H・カー",
+  "isbn": "9784003402214",
+  "edition": "岩波文庫・原彬久訳（2011年）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "対象版と原著版元の全14章の目次、研究論文・研究書・批判的書評の公開概要に基づく読書案内。対象版・原著本文全編は未取得。現代的な具体例はガイド独自の説明。",
+  "question": "力関係と利害が変わる世界で、戦争なしに秩序を変えるには何が必要か。",
+  "thesis": "カーは戦間期の国際秩序を、理念と現実、権力と道義、法と変革の関係から検討する。現実主義だけでなくその限界と平和的な秩序変更の問題まで扱う。",
+  "thesisRefs": [
+    "pub",
+    "springer",
+    "change"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "危機の二十年",
+      "publisher": "出版書誌データベース／岩波書店",
+      "url": "https://www.books.or.jp/book-details/9784003402214",
+      "type": "対象版書誌・目次",
+      "evidenceClass": "書誌・章構成",
+      "accessNote": "原彬久訳、ISBN、全14章を確認。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "ndl",
+      "title": "危機の二十年 理想と現実",
+      "publisher": "国立国会図書館",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I023246118",
+      "type": "書誌",
+      "evidenceClass": "対象版照合",
+      "accessNote": "原著名・訳者・刊行情報を確認。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "springer",
+      "title": "The Twenty Years' Crisis, 1919-1939",
+      "publisher": "Palgrave Macmillan / Springer",
+      "url": "https://link.springer.com/book/10.1057/978-1-349-95076-8",
+      "type": "原著版元・目次",
+      "evidenceClass": "原著構成",
+      "accessNote": "14章の原題と著作の位置を確認。章本文未取得。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "rood",
+      "title": "E. H. Carr and Alfred Zimmern: utopia, reality, and the twenty years’ crisis",
+      "publisher": "Cambridge University Press / International Theory",
+      "url": "https://www.cambridge.org/core/journals/international-theory/article/e-h-carr-and-alfred-zimmern-utopia-reality-and-the-twenty-years-crisis/41825C69B62AA48D72AA1288531FB6BD",
+      "type": "研究論文",
+      "evidenceClass": "研究上の背景",
+      "accessNote": "2025年9月公開。理想と現実の対立、マンハイム、権力・道義・国際法の研究要旨を確認。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "change",
+      "title": "What would E.H. Carr say? How international institutions address peaceful political change",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/books/abs/accommodating-rising-powers/what-would-eh-carr-say-how-international-institutions-address-peaceful-political-change/2CA2B49250E06EC0791BB7CB1FECAB76",
+      "type": "研究書の公開概要",
+      "evidenceClass": "平和的変革の研究",
+      "accessNote": "2016年。平和的な政治変化の制度化に関する概要を確認。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "wight",
+      "title": "Review of E. H. Carr, The Twenty Years’ Crisis, 1919–1939",
+      "publisher": "Oxford University Press",
+      "url": "https://academic.oup.com/book/39031/chapter-abstract/338316494",
+      "type": "書評再録の要旨",
+      "evidenceClass": "批判的受容",
+      "accessNote": "マーティン・ワイトによる権力と法、宥和政策に関する批判を確認。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "science",
+      "heading": "戦争を防ぎたいという願いと、戦争が起こる条件",
+      "stance": "第1–2章",
+      "body": "国際政治学は、望ましい世界を構想することと、現実の政治を分析することの両方を必要とする。カーの理想と現実という対立は、単なる善悪ではなく、目的と実際に働く条件の緊張として読むと理解しやすい。",
+      "refs": [
+        "pub",
+        "springer",
+        "rood"
+      ]
+    },
+    {
+      "id": "utopia",
+      "heading": "国際連盟を作れば戦争はなくなるのか",
+      "stance": "第3章",
+      "body": "第一次世界大戦後の国際連盟は平和への期待を担った。しかし規則を掲げることと、それを実行できる国際的な条件は同じではない。カーが検討したのは、平和の理念そのものの価値だけでなく、それが実際の政治とどう結びつくかという問題である。",
+      "refs": [
+        "pub",
+        "change"
+      ]
+    },
+    {
+      "id": "harmony",
+      "heading": "誰の利益が世界全体の利益として語られているか",
+      "stance": "第4–5章",
+      "body": "既存の国際秩序によって利益を得る国と、秩序の変更を求める国の希望は一致しない場合がある。全体の利益という説明を聞いたとき、どの国にどんな負担や利益が生じるのかを問う。これは原著の利益調和批判を理解するための整理である。",
+      "refs": [
+        "pub",
+        "rood"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "力の関係を分析するだけでは、望ましい秩序を決められない",
+      "stance": "第6章",
+      "body": "第六章は現実主義の限界を扱う。現に強い国が何を実現できるかを説明できても、何を実現すべきかはそれだけでは決まらない。カーを単純な強者肯定の思想家として理解すると、本書が終盤で平和的な変化を問題にする理由を見失う。",
+      "refs": [
+        "pub",
+        "change",
+        "wight"
+      ]
+    },
+    {
+      "id": "power",
+      "heading": "軍事力・経済力・世論への影響を区別する",
+      "stance": "第7–8章",
+      "body": "国際政治の力は軍事だけではない。経済上の取引や資源の関係、意見への影響も政治の条件になる。例えば同盟上の約束、貿易の依存、国内外の支持は異なる形で交渉に関わる。力の働きを区別することと、その使用を正当化することは別である。",
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "id": "morality",
+      "heading": "道義は権力と無関係なのか",
+      "stance": "第9章",
+      "body": "普遍的な正義という言葉が特定国の利益と重なる場合を検討する必要がある。一方で、道義をすべて権力の言い換えとして処理すると、正当な秩序や不当な行為を区別する問題が残る。研究史にもカーの法と道義の扱いへの批判が存在する。",
+      "refs": [
+        "pub",
+        "rood",
+        "wight"
+      ]
+    },
+    {
+      "id": "law",
+      "heading": "条約を守ることと、条約の内容を変えること",
+      "stance": "第10–11章",
+      "body": "条約の拘束力を認めることと、既存の条件が公平であると評価することは別である。法律上の効力、道義的な正当性、政治上の力関係を区別する。カーの議論は戦間期の秩序についてのもので、現代の条約法上の有効性や変更手続を説明するものではない。",
+      "refs": [
+        "pub",
+        "springer",
+        "rood"
+      ]
+    },
+    {
+      "id": "court",
+      "heading": "裁判で解決できる争いと、規則自体を変える争い",
+      "stance": "第12章",
+      "body": "既存の規則に沿って違反を判断することと、その規則自体の変更を求めることは異なる問題である。裁判が役立つ争いもあれば、政治的な交渉や制度変更が必要な争いもある。これは目次から確認できる問題設定を具体化した説明である。",
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "id": "change",
+      "heading": "戦争なしで国際秩序を変える方法",
+      "stance": "第13章",
+      "body": "国際秩序は固定されない。力関係や要求が変化するなかで、変更を認める制度がなければ争いを招きうる。平和的変革を扱う研究書は、カーが変化そのものを戦争の必然的な原因と考えていなかった点に注目する。要求の受け入れが常に正当になるわけではない。",
+      "refs": [
+        "pub",
+        "change"
+      ]
+    },
+    {
+      "id": "order",
+      "heading": "新しい秩序にも力と道義の両方が必要になる",
+      "stance": "第14章",
+      "body": "結論では国家が権力の単位として残るか、新秩序において力と道義がどう働くかが問われる。平和への希望だけでも、力の分析だけでも十分ではないという問題を残す。本書の歴史的背景と、個々の現代の紛争への評価は区別する。",
+      "refs": [
+        "pub",
+        "change",
+        "wight"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "utopia",
+      "name": "ユートピア",
+      "label": "望ましい秩序",
+      "explanation": "政治の目的や理念を構想する。",
+      "example": "国際的な紛争を平和的に解決する制度を考える。",
+      "sectionIds": [
+        "science"
+      ],
+      "refs": [
+        "pub",
+        "springer",
+        "rood"
+      ]
+    },
+    {
+      "id": "reality",
+      "name": "リアリティ",
+      "label": "実際に働く条件",
+      "explanation": "政治の力関係や利害を分析する。",
+      "example": "合意を実行できる条件を確認する。",
+      "sectionIds": [
+        "science"
+      ],
+      "refs": [
+        "pub",
+        "springer",
+        "rood"
+      ]
+    },
+    {
+      "id": "harmony",
+      "name": "利益の調和",
+      "label": "普遍的利益の主張",
+      "explanation": "どの主体の利益を共通利益として語るかを問う。",
+      "example": "同じ規則が国によって異なる負担を生む。",
+      "sectionIds": [
+        "harmony"
+      ],
+      "refs": [
+        "pub",
+        "rood"
+      ]
+    },
+    {
+      "id": "limits",
+      "name": "リアリズムの限界",
+      "label": "事実と規範の違い",
+      "explanation": "力関係だけでは望ましい秩序の基準は決まらない。",
+      "example": "実現可能なことと正しいことを区別する。",
+      "sectionIds": [
+        "limits"
+      ],
+      "refs": [
+        "pub",
+        "change",
+        "wight"
+      ]
+    },
+    {
+      "id": "power",
+      "name": "権力",
+      "label": "軍事・経済・意見",
+      "explanation": "政治に作用する複数の力。",
+      "example": "貿易上の依存関係も交渉の条件になる。",
+      "sectionIds": [
+        "power"
+      ],
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "id": "morality",
+      "name": "道義",
+      "label": "政治の正当性",
+      "explanation": "政治の目的や行為を評価する問題。",
+      "example": "強制力の存在と正当性を区別する。",
+      "sectionIds": [
+        "morality"
+      ],
+      "refs": [
+        "pub",
+        "rood",
+        "wight"
+      ]
+    },
+    {
+      "id": "law",
+      "name": "国際法",
+      "label": "規則と政治",
+      "explanation": "国際社会の規則と政治的な条件の関係。",
+      "example": "条約の遵守と条約の改定を区別する。",
+      "sectionIds": [
+        "law"
+      ],
+      "refs": [
+        "pub",
+        "springer",
+        "rood"
+      ]
+    },
+    {
+      "id": "court",
+      "name": "司法的解決",
+      "label": "既存規則による判断",
+      "explanation": "紛争に対する法的判断の範囲を問う。",
+      "example": "規則違反の認定と規則変更の交渉を区別する。",
+      "sectionIds": [
+        "court"
+      ],
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "id": "change",
+      "name": "平和的変革",
+      "label": "戦争によらない変化",
+      "explanation": "国際秩序の変更を平和的に処理する問題。",
+      "example": "交渉による制度の改定を考える。",
+      "sectionIds": [
+        "change"
+      ],
+      "refs": [
+        "pub",
+        "change"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "utopia",
+      "to": "reality",
+      "label": "目的と分析",
+      "refs": [
+        "pub",
+        "change"
+      ]
+    },
+    {
+      "from": "reality",
+      "to": "harmony",
+      "label": "利益の検討",
+      "refs": [
+        "pub",
+        "change"
+      ]
+    },
+    {
+      "from": "reality",
+      "to": "limits",
+      "label": "分析だけでは不十分",
+      "refs": [
+        "pub",
+        "change"
+      ]
+    },
+    {
+      "from": "power",
+      "to": "morality",
+      "label": "力と正当性",
+      "refs": [
+        "pub",
+        "change"
+      ]
+    },
+    {
+      "from": "power",
+      "to": "law",
+      "label": "政治と規則",
+      "refs": [
+        "pub",
+        "change"
+      ]
+    },
+    {
+      "from": "law",
+      "to": "court",
+      "label": "既存規則による判断",
+      "refs": [
+        "pub",
+        "change"
+      ]
+    },
+    {
+      "from": "court",
+      "to": "change",
+      "label": "規則の適用と変更",
+      "refs": [
+        "pub",
+        "change"
+      ]
+    },
+    {
+      "from": "change",
+      "to": "morality",
+      "label": "変革の正当性",
+      "refs": [
+        "pub",
+        "change"
+      ]
+    },
+    {
+      "from": "utopia",
+      "to": "change",
+      "label": "平和への目的",
+      "refs": [
+        "pub",
+        "change"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "first",
+      "title": "国際政治学の方法",
+      "summary": "目的と分析。",
+      "sectionIds": [
+        "science"
+      ],
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "id": "second",
+      "title": "国際的危機",
+      "summary": "利益調和への批判と現実主義の限界。",
+      "sectionIds": [
+        "utopia",
+        "harmony",
+        "limits"
+      ],
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "id": "third",
+      "title": "政治・権力・道義",
+      "summary": "力の諸形態と正当性。",
+      "sectionIds": [
+        "power",
+        "morality"
+      ],
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "id": "fourth",
+      "title": "法と変革",
+      "summary": "規則、司法、平和的変化。",
+      "sectionIds": [
+        "law",
+        "court",
+        "change"
+      ],
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "id": "last",
+      "title": "新しい国際秩序",
+      "summary": "秩序の展望。",
+      "sectionIds": [
+        "order"
+      ],
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "methods",
+      "title": "現実分析の役割",
+      "center": "reality",
+      "members": [
+        "utopia",
+        "harmony",
+        "limits"
+      ],
+      "note": "ガイドによる概念の接続。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "理念から平和的変革へ",
+      "steps": [
+        {
+          "label": "分析",
+          "text": "目的と現実の条件を区別する。",
+          "refs": [
+            "pub",
+            "rood"
+          ]
+        },
+        {
+          "label": "限界",
+          "text": "力関係だけでは望ましい秩序は決まらない。",
+          "refs": [
+            "pub",
+            "change"
+          ]
+        },
+        {
+          "label": "制度",
+          "text": "法の適用と規則そのものの変更を区別する。",
+          "refs": [
+            "pub"
+          ]
+        },
+        {
+          "label": "変革",
+          "text": "戦争によらない政治的な変更を考える。",
+          "refs": [
+            "change"
+          ]
+        }
+      ],
+      "limit": "目次と研究概要からの読解上の整理。各章の論証の再現ではない。",
+      "refs": [
+        "pub",
+        "change"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "approaches",
+      "title": "理想だけで考える場合と力だけで考える場合",
+      "context": "国際秩序についての考え方の違い。",
+      "sides": [
+        {
+          "label": "理念のみ",
+          "support": "平和という目的を重視する。",
+          "limit": "実際に実行できる条件が不足する場合がある。",
+          "refs": [
+            "pub",
+            "change"
+          ]
+        },
+        {
+          "label": "力のみ",
+          "support": "政治上の利害と実行可能性を調べる。",
+          "limit": "望ましい行為や制度の基準はそれだけでは決まらない。",
+          "refs": [
+            "pub",
+            "wight"
+          ]
+        }
+      ],
+      "synthesis": "目的と現実の条件を別々に検討し、両者の関係を考える。カーの立場への批判も存在する。",
+      "sectionIds": [
+        "science",
+        "limits"
+      ],
+      "refs": [
+        "pub",
+        "change",
+        "wight"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "カーは国際政治を軍事力だけで考えるか。",
+      "a": "軍事・経済・意見への影響など、複数の力を扱う。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "q": "既存の条約の遵守と、条約を改定する議論は同じか。",
+      "a": "異なる。規則の適用と政治的な変更は区別される。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "q": "本書の終盤で問題になるのは何か。",
+      "a": "戦争によらない政治的変革と新しい国際秩序。",
+      "refs": [
+        "pub",
+        "change"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "国際政治学の方法",
+      "question": "目的と分析。",
+      "state": "目次・研究概要による部分確認",
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "label": "国際的危機",
+      "question": "利益調和への批判と現実主義の限界。",
+      "state": "目次・研究概要による部分確認",
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "label": "政治・権力・道義",
+      "question": "力の諸形態と正当性。",
+      "state": "目次・研究概要による部分確認",
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "label": "法と変革",
+      "question": "規則、司法、平和的変化。",
+      "state": "目次・研究概要による部分確認",
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "label": "新しい国際秩序",
+      "question": "秩序の展望。",
+      "state": "目次・研究概要による部分確認",
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1章",
+      "title": "学問の出発",
+      "note": "対象版と原著版元の目次による主題確認。章の詳しい論証・引用例は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "science"
+      ],
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "ユートピアとリアリティ",
+      "note": "対象版と原著版元の目次による主題確認。章の詳しい論証・引用例は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "science"
+      ],
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "ユートピア的背景",
+      "note": "対象版と原著版元の目次による主題確認。章の詳しい論証・引用例は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "utopia"
+      ],
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "part": "第4章",
+      "title": "利益の調和",
+      "note": "対象版と原著版元の目次による主題確認。章の詳しい論証・引用例は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "harmony"
+      ],
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "part": "第5章",
+      "title": "リアリストからの批判",
+      "note": "対象版と原著版元の目次による主題確認。章の詳しい論証・引用例は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "harmony"
+      ],
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "part": "第6章",
+      "title": "リアリズムの限界",
+      "note": "対象版と原著版元の目次による主題確認。章の詳しい論証・引用例は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "limits"
+      ],
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "part": "第7章",
+      "title": "政治の本質",
+      "note": "対象版と原著版元の目次による主題確認。章の詳しい論証・引用例は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "power"
+      ],
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "part": "第8章",
+      "title": "国際政治における権力",
+      "note": "対象版と原著版元の目次による主題確認。章の詳しい論証・引用例は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "power"
+      ],
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "part": "第9章",
+      "title": "国際政治における道義",
+      "note": "対象版と原著版元の目次による主題確認。章の詳しい論証・引用例は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "morality"
+      ],
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "part": "第10章",
+      "title": "法の基盤",
+      "note": "対象版と原著版元の目次による主題確認。章の詳しい論証・引用例は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "law"
+      ],
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "part": "第11章",
+      "title": "条約の拘束性",
+      "note": "対象版と原著版元の目次による主題確認。章の詳しい論証・引用例は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "law"
+      ],
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "part": "第12章",
+      "title": "国際紛争の司法的解決",
+      "note": "対象版と原著版元の目次による主題確認。章の詳しい論証・引用例は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "court"
+      ],
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "part": "第13章",
+      "title": "平和的変革",
+      "note": "対象版と原著版元の目次による主題確認。章の詳しい論証・引用例は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "change"
+      ],
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "part": "第14章",
+      "title": "新しい国際秩序への展望",
+      "note": "対象版と原著版元の目次による主題確認。章の詳しい論証・引用例は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "order"
+      ],
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "science",
+      "sectionId": "science",
+      "claim": "戦争を防ぎたいという願いと、戦争が起こる条件",
+      "locator": "岩波文庫の目次・原著版元の目次および該当する研究概要。具体例・全体の接続はガイド独自。",
+      "refs": [
+        "pub",
+        "springer",
+        "rood"
+      ]
+    },
+    {
+      "id": "utopia",
+      "sectionId": "utopia",
+      "claim": "国際連盟を作れば戦争はなくなるのか",
+      "locator": "岩波文庫の目次・原著版元の目次および該当する研究概要。具体例・全体の接続はガイド独自。",
+      "refs": [
+        "pub",
+        "change"
+      ]
+    },
+    {
+      "id": "harmony",
+      "sectionId": "harmony",
+      "claim": "誰の利益が世界全体の利益として語られているか",
+      "locator": "岩波文庫の目次・原著版元の目次および該当する研究概要。具体例・全体の接続はガイド独自。",
+      "refs": [
+        "pub",
+        "rood"
+      ]
+    },
+    {
+      "id": "limits",
+      "sectionId": "limits",
+      "claim": "力の関係を分析するだけでは、望ましい秩序を決められない",
+      "locator": "岩波文庫の目次・原著版元の目次および該当する研究概要。具体例・全体の接続はガイド独自。",
+      "refs": [
+        "pub",
+        "change",
+        "wight"
+      ]
+    },
+    {
+      "id": "power",
+      "sectionId": "power",
+      "claim": "軍事力・経済力・世論への影響を区別する",
+      "locator": "岩波文庫の目次・原著版元の目次および該当する研究概要。具体例・全体の接続はガイド独自。",
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "id": "morality",
+      "sectionId": "morality",
+      "claim": "道義は権力と無関係なのか",
+      "locator": "岩波文庫の目次・原著版元の目次および該当する研究概要。具体例・全体の接続はガイド独自。",
+      "refs": [
+        "pub",
+        "rood",
+        "wight"
+      ]
+    },
+    {
+      "id": "law",
+      "sectionId": "law",
+      "claim": "条約を守ることと、条約の内容を変えること",
+      "locator": "岩波文庫の目次・原著版元の目次および該当する研究概要。具体例・全体の接続はガイド独自。",
+      "refs": [
+        "pub",
+        "springer",
+        "rood"
+      ]
+    },
+    {
+      "id": "court",
+      "sectionId": "court",
+      "claim": "裁判で解決できる争いと、規則自体を変える争い",
+      "locator": "岩波文庫の目次・原著版元の目次および該当する研究概要。具体例・全体の接続はガイド独自。",
+      "refs": [
+        "pub",
+        "springer"
+      ]
+    },
+    {
+      "id": "change",
+      "sectionId": "change",
+      "claim": "戦争なしで国際秩序を変える方法",
+      "locator": "岩波文庫の目次・原著版元の目次および該当する研究概要。具体例・全体の接続はガイド独自。",
+      "refs": [
+        "pub",
+        "change"
+      ]
+    },
+    {
+      "id": "order",
+      "sectionId": "order",
+      "claim": "新しい秩序にも力と道義の両方が必要になる",
+      "locator": "岩波文庫の目次・原著版元の目次および該当する研究概要。具体例・全体の接続はガイド独自。",
+      "refs": [
+        "pub",
+        "change",
+        "wight"
+      ]
+    }
+  ],
+  "gaps": [
+    "対象版・原著の本文全編は未取得。各章の具体的な歴史例、論証、訳注は未確認。",
+    "現代の国際法や個別紛争への判断をカーの記述と同一視しない。"
+  ],
+  "seo": {
+    "title": "E・H・カー『危機の二十年』要約・解説｜理想と現実、平和的変革",
+    "description": "E・H・カー『危機の二十年』全14章の構成を整理し、理想と現実、利益の調和、権力と道義、法と平和的変革を短時間で理解する読書案内です。",
+    "primaryKeyword": "危機の二十年",
+    "intro": "平和を望むことと、平和を実現できる条件を理解することは別です。戦間期の国際秩序を考えたカーの著作を整理します。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 2025-12〜2026-11。",
+    "suggestSource": "未計測。",
+    "competitionNote": "広告競合は自然検索難易度ではない。",
+    "keywords": [
+      {
+        "keyword": "危機の二十年",
+        "normalized": "危機 の 二 十 年",
+        "monthlySearches": 320,
+        "adsCompetitionIndex": 24,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "書名の需要"
+      },
+      {
+        "keyword": "危機の二十年 要約",
+        "normalized": "危機 の 二 十 年 要約",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 3,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "要約意図"
+      },
+      {
+        "keyword": "危機の二十年 解説",
+        "normalized": "危機 の 二 十 年 解説",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "解説意図"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "危機の二十年 要約",
+        "intent": "reasoning",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "危機の二十年",
+        "intent": "concepts",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "危機の二十年",
+        "intent": "map",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "危機の二十年",
+        "intent": "arguments",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "危機の二十年",
+        "intent": "quiz",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "危機の二十年",
+        "intent": "coverage",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "危機の二十年",
+        "intent": "chapters",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "危機の二十年",
+        "intent": "sources",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "危機の二十年",
+        "intent": "comparisons",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "危機の二十年",
+        "intent": "claim-evidence",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-science",
+        "keyword": "危機の二十年",
+        "intent": "戦争を防ぎたいという願いと、戦争が起こる条件",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-utopia",
+        "keyword": "危機の二十年",
+        "intent": "国際連盟を作れば戦争はなくなるのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-harmony",
+        "keyword": "危機の二十年",
+        "intent": "誰の利益が世界全体の利益として語られているか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-limits",
+        "keyword": "危機の二十年",
+        "intent": "力の関係を分析するだけでは、望ましい秩序を決められない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-power",
+        "keyword": "危機の二十年",
+        "intent": "軍事力・経済力・世論への影響を区別する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-morality",
+        "keyword": "危機の二十年",
+        "intent": "道義は権力と無関係なのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-law",
+        "keyword": "危機の二十年",
+        "intent": "条約を守ることと、条約の内容を変えること",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-court",
+        "keyword": "危機の二十年",
+        "intent": "裁判で解決できる争いと、規則自体を変える争い",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-change",
+        "keyword": "危機の二十年",
+        "intent": "戦争なしで国際秩序を変える方法",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-order",
+        "keyword": "危機の二十年",
+        "intent": "新しい秩序にも力と道義の両方が必要になる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-utopia",
+        "keyword": "危機の二十年",
+        "intent": "ユートピア",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-reality",
+        "keyword": "危機の二十年",
+        "intent": "リアリティ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-harmony",
+        "keyword": "危機の二十年",
+        "intent": "利益の調和",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-limits",
+        "keyword": "危機の二十年",
+        "intent": "リアリズムの限界",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-power",
+        "keyword": "危機の二十年",
+        "intent": "権力",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-morality",
+        "keyword": "危機の二十年",
+        "intent": "道義",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-law",
+        "keyword": "危機の二十年",
+        "intent": "国際法",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-court",
+        "keyword": "危機の二十年",
+        "intent": "司法的解決",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-change",
+        "keyword": "危機の二十年",
+        "intent": "平和的変革",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-first",
+        "keyword": "危機の二十年",
+        "intent": "国際政治学の方法",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-second",
+        "keyword": "危機の二十年",
+        "intent": "国際的危機",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-third",
+        "keyword": "危機の二十年",
+        "intent": "政治・権力・道義",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-fourth",
+        "keyword": "危機の二十年",
+        "intent": "法と変革",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-last",
+        "keyword": "危機の二十年",
+        "intent": "新しい国際秩序",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.books.or.jp/book-details/9784003402214",
+        "note": "書誌・研究資料。検索順位未確認。"
+      },
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I023246118",
+        "note": "書誌・研究資料。検索順位未確認。"
+      },
+      {
+        "url": "https://link.springer.com/book/10.1057/978-1-349-95076-8",
+        "note": "書誌・研究資料。検索順位未確認。"
+      },
+      {
+        "url": "https://www.cambridge.org/core/journals/international-theory/article/e-h-carr-and-alfred-zimmern-utopia-reality-and-the-twenty-years-crisis/41825C69B62AA48D72AA1288531FB6BD",
+        "note": "書誌・研究資料。検索順位未確認。"
+      },
+      {
+        "url": "https://www.cambridge.org/core/books/abs/accommodating-rising-powers/what-would-eh-carr-say-how-international-institutions-address-peaceful-political-change/2CA2B49250E06EC0791BB7CB1FECAB76",
+        "note": "書誌・研究資料。検索順位未確認。"
+      },
+      {
+        "url": "https://academic.oup.com/book/39031/chapter-abstract/338316494",
+        "note": "書誌・研究資料。検索順位未確認。"
+      }
+    ],
+    "angle": "現実主義の限界と平和的変革を軸に、理想・権力・道義・法の関係を説明する。"
+  }
+}

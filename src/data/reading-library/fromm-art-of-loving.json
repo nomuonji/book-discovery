@@ -1,0 +1,964 @@
+{
+  "slug": "fromm-art-of-loving",
+  "title": "愛するということ",
+  "author": "エーリッヒ・フロム",
+  "isbn": "9784314011778",
+  "edition": "紀伊國屋書店・鈴木晶訳（2020年改訳・新装版）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "全4章の構成と中心論点の入門解説。紀伊國屋書店の書誌・短い訳文比較、英語版の許諾付き第1章抜粋、英語版紹介、2026年の研究論文を参照。対象日本語訳全編と第2〜4章の原文全行は未確認。日常例は本ガイドの説明用の創作。",
+  "question": "愛されるために努力しても、愛する能力が高くなるとは限らないのはなぜか。",
+  "thesis": "フロムは愛を偶然出会う相手や感情の強さだけで説明せず、自分を失わず他者に関わる能力として考える。個人の成熟と、関係を形づくる社会のあり方が問題になる。",
+  "thesisRefs": [
+    "jp",
+    "excerpt",
+    "study"
+  ],
+  "sources": [
+    {
+      "id": "toc",
+      "title": "愛するということ（改訳・新装版）",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BC02309813?l=ja",
+      "type": "書誌・目次",
+      "evidenceClass": "書誌情報",
+      "accessNote": "ISBN、翻訳者、209頁、全4章。本文ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "jp",
+      "title": "愛するということ（2020年版）",
+      "publisher": "紀伊國屋書店",
+      "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784314011778",
+      "type": "版元紹介と短い本文抜粋",
+      "evidenceClass": "版元資料",
+      "accessNote": "新版の用語変更、序文の短い新旧比較、紹介文を確認。推薦者の感想は著者の主張と区別。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "excerpt",
+      "title": "The Art of Loving — Chapter One excerpt",
+      "publisher": "eCampus / HarperCollins",
+      "url": "https://williamwoods.ecampus.com/art-loving-15th-fromm-erich/bk/9780061129735",
+      "type": "許諾付き公開抜粋",
+      "evidenceClass": "英語版第1章",
+      "accessNote": "第1章の公開抜粋。全文や対象日本語訳ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "english",
+      "title": "The Art of Loving",
+      "publisher": "Open Road Media",
+      "url": "https://openroadmedia.com/ebook/The-Art-of-Loving/9781480402003",
+      "type": "版元紹介",
+      "evidenceClass": "英語版紹介",
+      "accessNote": "成熟・練習・集中・勇気と多様な愛の紹介。本文ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "study",
+      "title": "Mayer & Mayer (2026), A Psychobiographical Perspective on Erich Fromm’s Life and Love Concepts",
+      "publisher": "Journal for Person-Oriented Research",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13059089/",
+      "type": "公開研究論文",
+      "evidenceClass": "第三者の研究",
+      "accessNote": "12(1), 43–55、自由と所属、愛の諸形態と4要素、批判を確認。単一人物の質的研究であり効果の実証ではない。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "sections": [
+    {
+      "id": "problem",
+      "heading": "好きな人に選ばれることと、愛することは別",
+      "stance": "第1章｜問いの向きを変える",
+      "body": "相手から好かれるために外見や収入を磨いても、それだけでは相手と長く向き合えるとは限らない。フロムが問題にするのは、愛が始まる相手を見つける能力と、始まった関係の中で何かを育てる能力が混同されることだ。たとえば楽器を買っても演奏は上達しない。愛にも知識と実践の両方が要るというのが本書の入口である。恋愛の成功を保証する指南ではない。",
+      "refs": [
+        "excerpt",
+        "jp"
+      ]
+    },
+    {
+      "id": "isolation",
+      "heading": "一緒にいても孤独なとき、何が足りないのか",
+      "stance": "第2章｜自由と結びつき",
+      "body": "ひとりでいるのが怖くて相手の意見に全部従うと、一時的に安心できても自分の考えを失いやすい。逆に相手を自分の思い通りにしても、相手が独立した人間であることが見えなくなる。フロムが重視するのは、自分と相手の違いを残したまま関係を作ること。孤独の解消と個人の自由を両立させるという問いは『自由からの逃走』にもつながる。",
+      "refs": [
+        "study",
+        "jp"
+      ]
+    },
+    {
+      "id": "four",
+      "heading": "心配するだけでは、相手を尊重したことにならない",
+      "stance": "第2章｜成熟した愛の4要素",
+      "body": "友人が仕事を辞めようとしている。生活を心配するのは配慮、相談に応じるのは責任の一例だ。しかし勝手に転職先を決めるなら、相手の選択を尊重していない。理由を尋ねず自分の不安だけで動けば、理解も欠ける。四要素は互いの不足を補うものとして読むとわかりやすい。この例は本ガイド独自のもので、四要素を採点すれば愛が測れるという意味ではない。",
+      "refs": [
+        "study"
+      ]
+    },
+    {
+      "id": "parents",
+      "heading": "子どものためにすることが、子どもを縛る場合",
+      "stance": "第2章｜親子の愛",
+      "body": "親が子どもの安全を願うことと、子どもが自分で判断できるようにすることは、場面によって緊張する。フロムの母性的愛の議論では、存在を肯定することと独立を助けることが共存する。ここで母・父という役割の割り振りを現代の家族にそのまま当てはめる必要はない。研究論文も当時の性別役割の分類に疑問があると紹介している。",
+      "refs": [
+        "study"
+      ]
+    },
+    {
+      "id": "forms",
+      "heading": "恋人だけを大切にすれば、愛する力が十分なのか",
+      "stance": "第2章｜愛の対象",
+      "body": "本書は恋愛に閉じず、友愛、親子、自己への愛、宗教的な愛も扱う。恋愛で特定の相手を選ぶことと、ほかの人を人間として大切にすることは両立する。自己愛についても、欲しいものを無制限に取ることとは区別される。自分の判断や生活を尊重できなければ、他者と対等に関係することも難しくなる、というのがフロムの考え方だ。",
+      "refs": [
+        "study",
+        "english",
+        "jp"
+      ]
+    },
+    {
+      "id": "market",
+      "heading": "恋愛まで履歴書の比較になったら",
+      "stance": "第3章｜社会の条件",
+      "body": "相手を年収や容姿の条件だけで選び、自分も条件のよい商品になるよう努める。こうした現代の例から、フロムの市場社会批判を考えられる。彼の問題は個々のカップルだけでなく、成功や評価を求める生活が関係に持ち込まれることにある。条件を考慮すること自体を悪いとする必要はない。相手が条件を失ったとき、関係をどう扱うかという違いに注意したい。",
+      "refs": [
+        "jp",
+        "study",
+        "toc"
+      ]
+    },
+    {
+      "id": "practice",
+      "heading": "返事を急ぐより、相手の話を聞く練習",
+      "stance": "第4章｜習練",
+      "body": "何かを身につけるには、気分のよい日だけではなく続けて取り組む必要がある。本書の習練について、研究論文は規律、集中、忍耐、勇気などを挙げる。日常の例なら、会話中に次の反論を考えるのをやめ、聞いた内容が合っているか確かめる。これは理解を助ける一つの練習で、相手が不誠実でも我慢すべきだという命令ではない。",
+      "refs": [
+        "study",
+        "english"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "愛する技術は、愛される保証ではない",
+      "stance": "批判的な読み方",
+      "body": "愛する能力に注目すると、自分の行動を点検できる。ただし生活の困窮、暴力、相手の意思など、自分の練習では変えられない条件もある。Mayerらは現代の複雑な社会で能力を育てる具体的手段が乏しいという批判を紹介する。フロムの理論は関係を考える枠組みであり、対人関係の効果を測定した実験結果でも、あらゆる愛を定義し尽くした証明でもない。",
+      "refs": [
+        "study",
+        "jp"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "capacity",
+      "name": "愛する能力",
+      "label": "相手探しとは別",
+      "explanation": "他者と向き合う行動や態度を育てる力。",
+      "example": "好きな人が見つかってからも、違いについて話し合う。",
+      "refs": [
+        "excerpt"
+      ],
+      "sectionIds": [
+        "problem"
+      ]
+    },
+    {
+      "id": "autonomy",
+      "name": "自立と結びつき",
+      "label": "自分を失わず関わる",
+      "explanation": "孤立を越えながらも、相手と自分を別の人間として扱う。",
+      "example": "反対意見を持っても関係を続けられる。",
+      "refs": [
+        "study"
+      ],
+      "sectionIds": [
+        "isolation"
+      ]
+    },
+    {
+      "id": "care",
+      "name": "配慮",
+      "label": "相手の生活を気にかける",
+      "explanation": "相手の生き方や成長へ関心を持つ。",
+      "example": "友人の困り事を知ろうとする。",
+      "refs": [
+        "study"
+      ],
+      "sectionIds": [
+        "four"
+      ]
+    },
+    {
+      "id": "responsibility",
+      "name": "責任",
+      "label": "必要に応じる",
+      "explanation": "相手からの働きかけに応じる用意。相手の人生を引き受けることとは違う。",
+      "example": "相談に乗れる時間を伝える。",
+      "refs": [
+        "study"
+      ],
+      "sectionIds": [
+        "four"
+      ]
+    },
+    {
+      "id": "respect",
+      "name": "尊重",
+      "label": "相手の選択を残す",
+      "explanation": "相手を自分の都合のよい姿に変える対象としない。",
+      "example": "退職するかは友人自身が決める。",
+      "refs": [
+        "study"
+      ],
+      "sectionIds": [
+        "four",
+        "parents"
+      ]
+    },
+    {
+      "id": "knowledge",
+      "name": "理解",
+      "label": "思い込みを確かめる",
+      "explanation": "相手がどういう人かを知り、自分の期待と区別する。",
+      "example": "なぜ辞めたいのか聞く。",
+      "refs": [
+        "study"
+      ],
+      "sectionIds": [
+        "four",
+        "practice"
+      ]
+    },
+    {
+      "id": "self",
+      "name": "自己への愛",
+      "label": "自分も一人の人間として扱う",
+      "explanation": "自分の生活や価値を尊重することを、利己心と区別する。",
+      "example": "無理な頼みを断っても相手を大切にできる。",
+      "refs": [
+        "study"
+      ],
+      "sectionIds": [
+        "forms"
+      ]
+    },
+    {
+      "id": "exchange",
+      "name": "取引的な関係",
+      "label": "条件の比較に偏る",
+      "explanation": "人を交換可能な価値の束として見る傾向。本書の社会批判と関係する。",
+      "example": "相手の肩書が変わると、関心もなくなる。",
+      "refs": [
+        "study",
+        "jp"
+      ],
+      "sectionIds": [
+        "market"
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "習練",
+      "label": "日常で続ける",
+      "explanation": "集中や忍耐など、関係を築くための能力を練習する。",
+      "example": "返答を急がず話を聞く。",
+      "refs": [
+        "english",
+        "study"
+      ],
+      "sectionIds": [
+        "practice",
+        "limits"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "capacity",
+      "to": "autonomy",
+      "label": "目指す関係",
+      "refs": [
+        "study"
+      ]
+    },
+    {
+      "from": "autonomy",
+      "to": "respect",
+      "label": "独立を保つ",
+      "refs": [
+        "study"
+      ]
+    },
+    {
+      "from": "care",
+      "to": "responsibility",
+      "label": "関心を行動につなぐ",
+      "refs": [
+        "study"
+      ]
+    },
+    {
+      "from": "responsibility",
+      "to": "respect",
+      "label": "支配への偏りを抑える",
+      "refs": [
+        "study"
+      ]
+    },
+    {
+      "from": "knowledge",
+      "to": "care",
+      "label": "思い込みを修正",
+      "refs": [
+        "study"
+      ]
+    },
+    {
+      "from": "self",
+      "to": "autonomy",
+      "label": "自己を手放さない",
+      "refs": [
+        "study"
+      ]
+    },
+    {
+      "from": "exchange",
+      "to": "capacity",
+      "label": "条件選びと区別",
+      "refs": [
+        "study"
+      ]
+    },
+    {
+      "from": "practice",
+      "to": "capacity",
+      "label": "継続して育てる",
+      "refs": [
+        "study"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "relate",
+      "title": "孤独から関係へ",
+      "summary": "愛されることと愛する力を分け、自由と結びつきの両立を理解する。",
+      "sectionIds": [
+        "problem",
+        "isolation"
+      ],
+      "refs": [
+        "excerpt",
+        "study"
+      ]
+    },
+    {
+      "id": "mature",
+      "title": "愛の要素と形",
+      "summary": "相手のための行動と、相手の独立を守ることを区別する。",
+      "sectionIds": [
+        "four",
+        "parents",
+        "forms"
+      ],
+      "refs": [
+        "study",
+        "english"
+      ]
+    },
+    {
+      "id": "society",
+      "title": "社会と日常の実践",
+      "summary": "市場社会の条件と習練の意味、個人の努力の限界を考える。",
+      "sectionIds": [
+        "market",
+        "practice",
+        "limits"
+      ],
+      "refs": [
+        "jp",
+        "study"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "four-elements",
+      "title": "四要素は互いを補う",
+      "center": "respect",
+      "members": [
+        "care",
+        "responsibility",
+        "knowledge"
+      ],
+      "note": "相手を助けようとする行為も、選択と事情を尊重しなければ支配になりうる。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "sequence",
+      "title": "孤独の解消と自立を両立させるには",
+      "steps": [
+        {
+          "label": "問題",
+          "text": "他者とつながりたいが、自分を失いたくない。",
+          "refs": [
+            "study"
+          ]
+        },
+        {
+          "label": "区別",
+          "text": "好かれる条件を増やすことと関係を育てる力は違う。",
+          "refs": [
+            "excerpt"
+          ]
+        },
+        {
+          "label": "能力",
+          "text": "配慮・責任・尊重・理解を具体的な行動で結びつける。",
+          "refs": [
+            "study"
+          ]
+        },
+        {
+          "label": "実践",
+          "text": "日常の態度を見直しながら関係を育てる。",
+          "refs": [
+            "english",
+            "study"
+          ]
+        }
+      ],
+      "limit": "本書の論理を説明用に再構成したもの。相手が応答することや関係の継続は保証されない。",
+      "refs": [
+        "excerpt",
+        "study"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "help",
+      "title": "同じ助けでも、何が違うか",
+      "context": "友人が転職について相談する架空の場面。",
+      "sides": [
+        {
+          "label": "決めてあげる",
+          "support": "求人を探し、本人に断らず応募の準備をする。",
+          "limit": "心配していても選択を奪う可能性がある。",
+          "refs": [
+            "study"
+          ]
+        },
+        {
+          "label": "選ぶ力を残す",
+          "support": "希望と制約を聞き、頼まれた情報を渡す。",
+          "limit": "放任とも違う。何が必要かは本人と確かめる。",
+          "refs": [
+            "study"
+          ]
+        }
+      ],
+      "synthesis": "援助の量より、相手が自分の判断を持てるかが比較の焦点になる。",
+      "sectionIds": [
+        "four",
+        "isolation"
+      ],
+      "refs": [
+        "study"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "愛される能力と愛する能力はどう違うか。",
+      "a": "相手から選ばれる条件と、相手を理解して関係を築く力は別。前者だけでは後者は保証されない。",
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "q": "配慮と尊重はなぜ両方必要か。",
+      "a": "相手を心配しても、意思を無視した援助は支配になることがある。",
+      "refs": [
+        "study"
+      ]
+    },
+    {
+      "q": "自己への愛は他者への愛と矛盾するか。",
+      "a": "フロムは自己の尊重と他者の尊重を共に重視する。利己的な獲得とは区別する。",
+      "refs": [
+        "study"
+      ]
+    },
+    {
+      "q": "この本から恋愛の成就を保証できるか。",
+      "a": "できない。相手の意思、環境、社会条件は自分の習練だけでは決められない。",
+      "refs": [
+        "jp",
+        "study"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "第1章",
+      "question": "愛はなぜ学ぶものなのか。",
+      "state": "英語版公開抜粋・版元紹介",
+      "refs": [
+        "excerpt",
+        "jp"
+      ]
+    },
+    {
+      "label": "第2章",
+      "question": "孤独と愛の対象、成熟した関係とは。",
+      "state": "第三者研究による中心論点",
+      "refs": [
+        "study"
+      ]
+    },
+    {
+      "label": "第3章",
+      "question": "社会は愛をどう変えるか。",
+      "state": "目次・版元・研究による概略",
+      "refs": [
+        "toc",
+        "jp",
+        "study"
+      ]
+    },
+    {
+      "label": "第4章",
+      "question": "何を日々練習するか。",
+      "state": "研究・版元の概要",
+      "refs": [
+        "study",
+        "english"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1章",
+      "title": "愛は技術か",
+      "sectionIds": [
+        "problem"
+      ],
+      "note": "確認した公開資料に基づく中心論点。対象訳の全編精読ではない。",
+      "state": "partial",
+      "refs": [
+        "excerpt",
+        "jp"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "愛の理論",
+      "sectionIds": [
+        "isolation",
+        "four",
+        "parents",
+        "forms"
+      ],
+      "note": "確認した公開資料に基づく中心論点。対象訳の全編精読ではない。",
+      "state": "partial",
+      "refs": [
+        "study",
+        "toc"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "愛と現代西洋社会におけるその崩壊",
+      "sectionIds": [
+        "market"
+      ],
+      "note": "確認した公開資料に基づく中心論点。対象訳の全編精読ではない。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "jp",
+        "study"
+      ]
+    },
+    {
+      "part": "第4章",
+      "title": "愛の習練",
+      "sectionIds": [
+        "practice",
+        "limits"
+      ],
+      "note": "確認した公開資料に基づく中心論点。対象訳の全編精読ではない。",
+      "state": "partial",
+      "refs": [
+        "study",
+        "english"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "problem",
+      "sectionId": "problem",
+      "claim": "愛を学ぶ能力として問う。",
+      "locator": "許諾付き第1章抜粋の問題設定と版元紹介。",
+      "refs": [
+        "excerpt",
+        "jp"
+      ]
+    },
+    {
+      "id": "isolation",
+      "sectionId": "isolation",
+      "claim": "自由と所属を両立する関係が問題になる。",
+      "locator": "Mayerらの理論史の自由・所属に関する段落。",
+      "refs": [
+        "study",
+        "jp"
+      ]
+    },
+    {
+      "id": "four",
+      "sectionId": "four",
+      "claim": "成熟した愛の四要素が配慮・責任・尊重・理解である。",
+      "locator": "Mayerらの四要素を説明する段落。",
+      "refs": [
+        "study"
+      ]
+    },
+    {
+      "id": "parents",
+      "sectionId": "parents",
+      "claim": "子の独立を妨げないことも母性的愛の条件として論じられる。",
+      "locator": "同論文の母性的愛・性別役割への留保。",
+      "refs": [
+        "study"
+      ]
+    },
+    {
+      "id": "forms",
+      "sectionId": "forms",
+      "claim": "恋愛、友愛、親子、自己、神への愛を扱う。",
+      "locator": "同論文の愛の諸形態と新版の訳語変更。",
+      "refs": [
+        "study",
+        "english",
+        "jp"
+      ]
+    },
+    {
+      "id": "market",
+      "sectionId": "market",
+      "claim": "愛の議論は社会の条件と結びつく。",
+      "locator": "版元紹介の成功・金・権力と、研究の社会的性格に関する記述。",
+      "refs": [
+        "jp",
+        "study",
+        "toc"
+      ]
+    },
+    {
+      "id": "practice",
+      "sectionId": "practice",
+      "claim": "習練に規律・集中・忍耐が関わる。",
+      "locator": "同論文の要旨と英語版紹介。",
+      "refs": [
+        "study",
+        "english"
+      ]
+    },
+    {
+      "id": "limits",
+      "sectionId": "limits",
+      "claim": "実践方法の具体性には批判がある。",
+      "locator": "同論文第5節の批判紹介。",
+      "refs": [
+        "study",
+        "jp"
+      ]
+    }
+  ],
+  "gaps": [
+    "対象日本語版全編の本文と第2〜4章の逐語的論証は未取得。思想の入門として読み、全編精読や正式合格とは区別する。",
+    "性別役割・社会診断は歴史的な理論であり、普遍的な実証結果としない。"
+  ],
+  "seo": {
+    "title": "フロム『愛するということ』要約・解説｜愛の技術と4つの要素",
+    "description": "フロム『愛するということ』を全4章の構成から短時間で理解。愛されることと愛する能力の違い、配慮・責任・尊重・理解、孤独と市場社会の関係を具体例と出典で解説します。",
+    "primaryKeyword": "愛するということ 要約",
+    "intro": "好かれるために努力しても、相手のことを理解できるとは限らない。フロムが愛を学ぶ技術と考えた理由を、身近な場面と全4章の構成から読み解きます。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads 2025年12月〜2026年11月、8語照合。",
+    "suggestSource": "Google 検索候補 8リクエスト全成功、27候補。",
+    "competitionNote": "広告競合指数は自然検索難易度ではない。月別系列なしの0は未計測。近似語は合算しない。",
+    "keywords": [
+      {
+        "keyword": "愛するということ 要約",
+        "normalized": "愛する という こと 要約",
+        "monthlySearches": 720,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "primary",
+        "reason": "本の要旨を短時間で理解"
+      },
+      {
+        "keyword": "愛するということ",
+        "normalized": "愛する という こと",
+        "monthlySearches": 9900,
+        "adsCompetitionIndex": 27,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "書名以外の意図も混在するため単一の解説ページで対応"
+      },
+      {
+        "keyword": "愛するということ フロム",
+        "normalized": "愛する という こと フロム",
+        "monthlySearches": 1600,
+        "adsCompetitionIndex": 13,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "著者と作品を特定"
+      },
+      {
+        "keyword": "フロム 愛するということ",
+        "normalized": "フロム 愛する という こと",
+        "monthlySearches": 1600,
+        "adsCompetitionIndex": 13,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "近似語。合算しない"
+      },
+      {
+        "keyword": "愛するということ 解説",
+        "normalized": "愛する という こと 解説",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "理論を説明"
+      },
+      {
+        "keyword": "フロム 愛の技術",
+        "normalized": "フロム 愛 の 技術",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 16,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "能力と感情の違い"
+      },
+      {
+        "keyword": "フロム 愛 4要素",
+        "normalized": "フロム 愛 4 要素",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "四要素。月別系列なし"
+      },
+      {
+        "keyword": "愛するということ 感想",
+        "normalized": "愛する という こと 感想",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "批判と読み方を提示"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "愛するということ 要約",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "フロム 愛 4要素",
+        "intent": "四要素",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "map",
+        "keyword": "愛するということ 解説",
+        "intent": "概念の関係",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "愛するということ 解説",
+        "intent": "論証",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "愛するということ 解説",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "愛するということ 解説",
+        "intent": "確認範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "愛するということ 解説",
+        "intent": "章構成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "愛するということ 解説",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "愛するということ 解説",
+        "intent": "事例比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "愛するということ 解説",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-problem",
+        "keyword": "愛するということ 解説",
+        "intent": "好きな人に選ばれることと、愛することは別",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-isolation",
+        "keyword": "愛するということ 解説",
+        "intent": "一緒にいても孤独なとき、何が足りないのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-four",
+        "keyword": "フロム 愛 4要素",
+        "intent": "心配するだけでは、相手を尊重したことにならない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-parents",
+        "keyword": "愛するということ 解説",
+        "intent": "子どものためにすることが、子どもを縛る場合",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-forms",
+        "keyword": "愛するということ 解説",
+        "intent": "恋人だけを大切にすれば、愛する力が十分なのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-market",
+        "keyword": "愛するということ 解説",
+        "intent": "恋愛まで履歴書の比較になったら",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-practice",
+        "keyword": "愛するということ 解説",
+        "intent": "返事を急ぐより、相手の話を聞く練習",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-limits",
+        "keyword": "愛するということ 解説",
+        "intent": "愛する技術は、愛される保証ではない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-capacity",
+        "keyword": "愛するということ 解説",
+        "intent": "愛する能力",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-autonomy",
+        "keyword": "愛するということ 解説",
+        "intent": "自立と結びつき",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-care",
+        "keyword": "愛するということ 解説",
+        "intent": "配慮",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-responsibility",
+        "keyword": "愛するということ 解説",
+        "intent": "責任",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-respect",
+        "keyword": "愛するということ 解説",
+        "intent": "尊重",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-knowledge",
+        "keyword": "愛するということ 解説",
+        "intent": "理解",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-self",
+        "keyword": "愛するということ 解説",
+        "intent": "自己への愛",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-exchange",
+        "keyword": "愛するということ 解説",
+        "intent": "取引的な関係",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-practice",
+        "keyword": "愛するということ 解説",
+        "intent": "習練",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-relate",
+        "keyword": "愛するということ 解説",
+        "intent": "孤独から関係へ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-mature",
+        "keyword": "愛するということ 解説",
+        "intent": "愛の要素と形",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-society",
+        "keyword": "愛するということ 解説",
+        "intent": "社会と日常の実践",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784314011778",
+        "note": "版元の紹介・目次。独自の理解例や限界の比較は本ガイドの役割。検索順位は未確認。"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13059089/",
+        "note": "学術論文は伝記的な検討が中心。本ガイドでは初読者向けに概念と事例を整理。検索順位は未確認。"
+      }
+    ],
+    "angle": "愛される条件と愛する能力を比較し、四要素を一つの相談場面で具体化する。自由からの逃走との関連と理論の限界も示す。"
+  }
+}

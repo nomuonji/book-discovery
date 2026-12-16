@@ -1,0 +1,992 @@
+{
+  "slug": "kosai-rhetoric-and-sophistry",
+  "title": "レトリックと詭弁",
+  "author": "香西秀信",
+  "isbn": "9784480427083",
+  "edition": "ちくま文庫（2010年）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "版元の全5章17話の目次・公開抜粋、書評、題材となる『坊っちゃん』『魔術』の原文に基づく読書案内。香西の対象版本文全編と各話の詳しい分析は未取得。会話例と原文の分析は本ガイド独自の説明。",
+  "question": "主張の正しさと議論での優勢さが一致しないとき、どうやって自分の判断を守るのか。",
+  "thesis": "版元紹介によれば、香西は議論に仕掛けられる罠への対処を文学作品などの事例から考える。質問の前提、選択肢、論点、根拠を区別することで、議論の形式と内容の違いを理解する読書案内になる。",
+  "thesisRefs": [
+    "pub",
+    "review"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "レトリックと詭弁",
+      "publisher": "筑摩書房",
+      "url": "https://chikumashobo.co.jp/product/9784480427083/",
+      "type": "版元紹介・目次",
+      "evidenceClass": "対象書籍の構成",
+      "accessNote": "全5章17話の目次と各話の題材の短い公開抜粋。本文未取得。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "review",
+      "title": "レトリックと詭弁",
+      "publisher": "新・なにを読むべきか.com",
+      "url": "https://naniwoyomu.com/21118/",
+      "type": "書評",
+      "evidenceClass": "補助資料",
+      "accessNote": "旧単行本を読んだ書評。文学作品などを修辞学的に分析する構成を確認。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "botchan",
+      "title": "坊っちゃん",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/000148/files/752_14964.html",
+      "type": "文学原文",
+      "evidenceClass": "題材の一次資料",
+      "accessNote": "増給を断る場面、赤シャツとのやり取りを確認。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "magic",
+      "title": "魔術",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/000879/files/95_15247.html",
+      "type": "文学原文",
+      "evidenceClass": "題材の一次資料",
+      "accessNote": "金貨を元に戻すかをめぐる押し問答を確認。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "question",
+      "heading": "質問する側が議論の枠を決める",
+      "stance": "第1章｜問いの働き",
+      "body": "『坊っちゃん』で主人公は、古賀の転任事情を知って増給を断りに行く。赤シャツは情報の入手経路を確かめたうえで、誰を信用するのかという問いを向ける。主人公は答えに困る。原文から見ると、転任が本人の希望かという事実の問題と、教頭への信頼という問題が近づいている。前者に答えるには古賀本人に確かめる方法もある。",
+      "refs": [
+        "pub",
+        "botchan"
+      ]
+    },
+    {
+      "id": "reply",
+      "heading": "質問の前提に同意する必要はない",
+      "stance": "第1章｜問いへの対応",
+      "body": "例えば会議で『なぜ改善に反対するのか』と聞かれたとき、改善の目的ではなく提案の方法に反対している場合がある。質問に含まれる前提を訂正し、何に賛成し何に反対するかを区別すれば、相手が定めた論点から外れることができる。これは本ガイドの説明例であり、香西の本文の再現ではない。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "shift",
+      "heading": "話題が変わったことに気づく",
+      "stance": "第1・4章｜論点変更",
+      "body": "ある規則違反について問われている人が、別の人も違反していると答えたとする。公平な処分という問題は重要だが、最初の違反が起きたかとは別の問いである。二つの論点を両方検討するため、元の質問と新しく出た問題を分けて記録する。版元目次では論点の変更を扱う話が二つある。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "silence",
+      "heading": "答えにくいことと、反論できないことは違う",
+      "stance": "第2章｜問いの効果",
+      "body": "質問への答えがどちらも不利益になりそうなとき、人は沈黙しやすい。しかし、沈黙は主張の誤りを証明しない。問いが本当に妥当か、答えの範囲が狭すぎないか、十分な情報があるかを確認することが大切になる。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "premise",
+      "heading": "二つの選択肢だけが答えとは限らない",
+      "stance": "第3章｜選択肢と前提",
+      "body": "『賛成しないなら改革を望まないのか』という問いには、改革を望む人は提案に賛成するはずだという前提がある。実際には別案を支持する立場もありうる。二択が正当かどうかは、他の選択肢が排除される理由と、前提の根拠によって決まる。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "evidence",
+      "heading": "論証の根拠を調べる",
+      "stance": "第4章｜根拠",
+      "body": "発言の自信や議論での優勢さと、証拠の十分さは別である。主張が何か、その理由は何か、理由から結論が導けるかを順に確かめる。根拠が足りない場合は判断を留保できる。相手の主張を無理に否定する必要もない。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "trap",
+      "heading": "公平そうな提案にも隠れた前提がある",
+      "stance": "第4章｜『魔術』の場面",
+      "body": "芥川の短編では、金貨を石炭に戻したい主人公に友人がカード勝負を提案する。主人公の拒絶は金貨を惜しむ気持ちだと解釈される。しかし金貨を賭けることに同意する義務はない。賭けに参加しない理由と、金貨への執着の有無は別である。この区別は原文に基づく本ガイドの分析で、香西による細部の解説は未確認。",
+      "refs": [
+        "pub",
+        "magic"
+      ]
+    },
+    {
+      "id": "tuquoque",
+      "heading": "相手の矛盾と主張の正しさを分ける",
+      "stance": "第5章｜反論",
+      "body": "相手が自分の言う規則を守らなかった事実は、信用や一貫性を考える材料になる。しかし、それだけで規則の内容が誤りとはいえない。例えば遅刻した人が時間厳守を求めても、時間厳守の必要性は別途検討できる。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "sequence",
+      "heading": "発言順や事例の選択は印象を変える",
+      "stance": "第5章｜議論の形式",
+      "body": "先に基準を明示する場合と、結果を見てから基準を変更する場合では、公平性の判断が異なる。また一つの具体例が反例として十分かは、元の主張が例外を認めているかによる。目次では発言順、虚言、具体例の限定が取り上げられる。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "synthesis",
+      "heading": "勝つための技術より、判断を守る技術として読む",
+      "stance": "全体｜読解のまとめ",
+      "body": "質問を聞いたら、前提・選択肢・根拠・元の論点を確認する。この習慣は、議論を拒絶することではなく、答えるべき問題を明確にするために役立つ。反論の技術そのものが詐術になることもあるため、相手に適用する基準を自分にも適用したい。",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "question",
+      "name": "問い",
+      "label": "議論の枠",
+      "explanation": "質問は何に答えるべきかを指定する。",
+      "example": "質問の対象を確かめる。",
+      "sectionIds": [
+        "question"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "premise",
+      "name": "前提",
+      "label": "質問に含まれる仮定",
+      "explanation": "真偽が未確定でも、問いの中に埋め込まれることがある。",
+      "example": "同意していない前提を分ける。",
+      "sectionIds": [
+        "premise"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "choice",
+      "name": "二者択一",
+      "label": "選択肢の限定",
+      "explanation": "二つだけから選ぶよう求める形式。",
+      "example": "第三の案がないか確認する。",
+      "sectionIds": [
+        "premise"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "shift",
+      "name": "論点の変更",
+      "label": "問いの対象の変化",
+      "explanation": "新しい論点が元の論点に取って代わること。",
+      "example": "元の問いを書き留める。",
+      "sectionIds": [
+        "shift"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "burden",
+      "name": "説明責任",
+      "label": "主張を裏付ける責任",
+      "explanation": "主張したことと反証することの役割を区別する。",
+      "example": "根拠を提示する側を確認する。",
+      "sectionIds": [
+        "evidence"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "silence",
+      "name": "沈黙",
+      "label": "返答が難しい状態",
+      "explanation": "発言の困難さは論理的敗北と同じではない。",
+      "example": "判断を留保する。",
+      "sectionIds": [
+        "silence"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "trap",
+      "name": "隠れた条件",
+      "label": "同意の範囲",
+      "explanation": "一見公正な提案にも未合意の条件がありうる。",
+      "example": "提案そのものを断る。",
+      "sectionIds": [
+        "trap"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "tuquoque",
+      "name": "お前も同じだという反論",
+      "label": "一貫性への指摘",
+      "explanation": "発言者の矛盾と主張の真偽を区別する。",
+      "example": "規則の必要性を独立に検討する。",
+      "sectionIds": [
+        "tuquoque"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "example",
+      "name": "具体例",
+      "label": "一般化の範囲",
+      "explanation": "事例が主張を支持する範囲を確認する。",
+      "example": "一例で全体を断定しない。",
+      "sectionIds": [
+        "sequence"
+      ],
+      "refs": [
+        "pub"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "question",
+      "to": "premise",
+      "label": "問いに含まれる",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "from": "question",
+      "to": "choice",
+      "label": "答えを限定する場合",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "from": "question",
+      "to": "silence",
+      "label": "返答を難しくする場合",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "from": "premise",
+      "to": "trap",
+      "label": "未合意の条件",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "from": "shift",
+      "to": "burden",
+      "label": "説明すべき問題を変える",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "from": "burden",
+      "to": "example",
+      "label": "根拠の範囲を確認",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "from": "tuquoque",
+      "to": "burden",
+      "label": "信用と真偽を区別",
+      "refs": [
+        "pub"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "first",
+      "title": "問いの働き",
+      "summary": "質問への応答と論点変更を区別。",
+      "sectionIds": [
+        "question",
+        "reply",
+        "shift"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "second",
+      "title": "答えにくさ",
+      "summary": "返答の困難さを考える。",
+      "sectionIds": [
+        "silence"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "third",
+      "title": "選択肢の検討",
+      "summary": "前提と二択の妥当性を確認する。",
+      "sectionIds": [
+        "premise"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "fourth",
+      "title": "論証と提案",
+      "summary": "根拠と提案の条件を考える。",
+      "sectionIds": [
+        "evidence",
+        "trap"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "fifth",
+      "title": "反論と具体例",
+      "summary": "発言者と主張を分ける。",
+      "sectionIds": [
+        "tuquoque",
+        "sequence",
+        "synthesis"
+      ],
+      "refs": [
+        "pub"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "question",
+      "title": "質問の構造",
+      "center": "question",
+      "members": [
+        "premise",
+        "choice",
+        "silence"
+      ],
+      "note": "本ガイドによる理解のための整理。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "問いに答える前に問いを確認する",
+      "steps": [
+        {
+          "label": "前提",
+          "text": "同意していない仮定を分ける。",
+          "refs": [
+            "pub"
+          ]
+        },
+        {
+          "label": "選択肢",
+          "text": "提示された選択肢がすべてか確かめる。",
+          "refs": [
+            "pub"
+          ]
+        },
+        {
+          "label": "論点",
+          "text": "何についての議論だったかを確認する。",
+          "refs": [
+            "pub",
+            "botchan"
+          ]
+        },
+        {
+          "label": "根拠",
+          "text": "主張と証拠の関係を検討する。",
+          "refs": [
+            "pub"
+          ]
+        }
+      ],
+      "limit": "公開目次と原文の場面をもとにしたガイド独自の整理。著者の本文の論証を再現するものではない。",
+      "refs": [
+        "pub",
+        "botchan"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "fairness",
+      "title": "正当な質問と、不当な前提を含む質問",
+      "context": "質問の目的と、含まれる仮定を区別する。",
+      "sides": [
+        {
+          "label": "根拠の確認",
+          "support": "どの情報を根拠に判断したのか尋ねる。",
+          "limit": "質問だけで真偽は決まらない。",
+          "refs": [
+            "pub",
+            "botchan"
+          ]
+        },
+        {
+          "label": "前提の押しつけ",
+          "support": "相手が同意していない解釈を前提に回答を求める。",
+          "limit": "すべての厳しい質問が詭弁とは限らない。",
+          "refs": [
+            "pub",
+            "magic"
+          ]
+        }
+      ],
+      "synthesis": "問いの形式だけで詭弁と決めつけず、未合意の前提と根拠の有無を調べる。",
+      "sectionIds": [
+        "question",
+        "premise",
+        "trap"
+      ],
+      "refs": [
+        "pub",
+        "botchan",
+        "magic"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "二択を提示されたとき最初に何を確認するか。",
+      "a": "前提の妥当性と他の選択肢の有無を確認する。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "q": "発言者が矛盾していることは、その主張が誤っていることを証明するか。",
+      "a": "証明しない。一貫性と主張の真偽は分けて検討する。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "q": "『魔術』でカード勝負への参加を断ることは、必ず金貨への執着を意味するか。",
+      "a": "意味しない。参加しない理由と金貨を惜しむことは別である。",
+      "refs": [
+        "magic",
+        "pub"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "問いの働き",
+      "question": "質問への応答と論点変更を区別。",
+      "state": "目次・公開資料による概略",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "label": "答えにくさ",
+      "question": "返答の困難さを考える。",
+      "state": "目次・公開資料による概略",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "label": "選択肢の検討",
+      "question": "前提と二択の妥当性を確認する。",
+      "state": "目次・公開資料による概略",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "label": "論証と提案",
+      "question": "根拠と提案の条件を考える。",
+      "state": "目次・公開資料による概略",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "label": "反論と具体例",
+      "question": "発言者と主張を分ける。",
+      "state": "目次・公開資料による概略",
+      "refs": [
+        "pub"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1章",
+      "title": "問いの働き",
+      "note": "公開目次にある4話の主題を確認。章題は説明用。本文の個別論証は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "question",
+        "reply",
+        "shift"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "答えにくさ",
+      "note": "公開目次にある3話の主題を確認。章題は説明用。本文の個別論証は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "silence"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "選択肢の検討",
+      "note": "公開目次にある3話の主題を確認。章題は説明用。本文の個別論証は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "premise"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "part": "第4章",
+      "title": "論証と提案",
+      "note": "公開目次にある3話の主題を確認。章題は説明用。本文の個別論証は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "evidence",
+        "trap"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "part": "第5章",
+      "title": "反論と具体例",
+      "note": "公開目次にある4話の主題を確認。章題は説明用。本文の個別論証は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "tuquoque",
+        "sequence",
+        "synthesis"
+      ],
+      "refs": [
+        "pub"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "question",
+      "sectionId": "question",
+      "claim": "質問する側が議論の枠を決める",
+      "locator": "青空文庫『坊っちゃん』271–292行と版元第一話。分析は本ガイド独自。",
+      "refs": [
+        "pub",
+        "botchan"
+      ]
+    },
+    {
+      "id": "reply",
+      "sectionId": "reply",
+      "claim": "質問の前提に同意する必要はない",
+      "locator": "版元の紹介と目次の関連主題。具体例と説明は本ガイド独自であり、香西の詳しい論証は未確認。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "shift",
+      "sectionId": "shift",
+      "claim": "話題が変わったことに気づく",
+      "locator": "版元の紹介と目次の関連主題。具体例と説明は本ガイド独自であり、香西の詳しい論証は未確認。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "silence",
+      "sectionId": "silence",
+      "claim": "答えにくいことと、反論できないことは違う",
+      "locator": "版元の紹介と目次の関連主題。具体例と説明は本ガイド独自であり、香西の詳しい論証は未確認。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "premise",
+      "sectionId": "premise",
+      "claim": "二つの選択肢だけが答えとは限らない",
+      "locator": "版元の紹介と目次の関連主題。具体例と説明は本ガイド独自であり、香西の詳しい論証は未確認。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "evidence",
+      "sectionId": "evidence",
+      "claim": "論証の根拠を調べる",
+      "locator": "版元の紹介と目次の関連主題。具体例と説明は本ガイド独自であり、香西の詳しい論証は未確認。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "trap",
+      "sectionId": "trap",
+      "claim": "公平そうな提案にも隠れた前提がある",
+      "locator": "青空文庫『魔術』67–74行と版元第十三話。分析は本ガイド独自。",
+      "refs": [
+        "pub",
+        "magic"
+      ]
+    },
+    {
+      "id": "tuquoque",
+      "sectionId": "tuquoque",
+      "claim": "相手の矛盾と主張の正しさを分ける",
+      "locator": "版元の紹介と目次の関連主題。具体例と説明は本ガイド独自であり、香西の詳しい論証は未確認。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "sequence",
+      "sectionId": "sequence",
+      "claim": "発言順や事例の選択は印象を変える",
+      "locator": "版元の紹介と目次の関連主題。具体例と説明は本ガイド独自であり、香西の詳しい論証は未確認。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "synthesis",
+      "sectionId": "synthesis",
+      "claim": "勝つための技術より、判断を守る技術として読む",
+      "locator": "版元の紹介と目次の関連主題。具体例と説明は本ガイド独自であり、香西の詳しい論証は未確認。",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    }
+  ],
+  "gaps": [
+    "香西の本文全編と17話それぞれの分析は未取得。",
+    "文学原文の独自分析と香西の記述を区別。全引用作品の原文照合は未実施。"
+  ],
+  "seo": {
+    "title": "香西秀信『レトリックと詭弁』要約・解説｜問いと論点の見抜き方",
+    "description": "香西秀信『レトリックと詭弁』の全5章17話の構成を紹介し、問いの前提、二者択一、論点の変更、根拠を文学作品の場面と具体例から理解する読書案内です。",
+    "primaryKeyword": "レトリックと詭弁",
+    "intro": "議論の正しさと勝ち負けは同じではありません。問いの前提と根拠を確認する方法を、文学作品の事例とともに整理します。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 2025-12〜2026-11。",
+    "suggestSource": "Google候補4/4成功、3候補。",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。",
+    "keywords": [
+      {
+        "keyword": "レトリックと詭弁",
+        "normalized": "レトリック と 詭弁",
+        "monthlySearches": 210,
+        "adsCompetitionIndex": 18,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "対象書籍への検索需要"
+      },
+      {
+        "keyword": "レトリックと詭弁 香西秀信",
+        "normalized": "レトリック と 詭弁 香西 秀信",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "著者を特定、月別値なし"
+      },
+      {
+        "keyword": "レトリックと詭弁 要約",
+        "normalized": "レトリック と 詭弁 要約",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "検索候補あり、月別値なし"
+      },
+      {
+        "keyword": "レトリックと詭弁 解説",
+        "normalized": "レトリック と 詭弁 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "編集候補、月別値なし"
+      },
+      {
+        "keyword": "詭弁 論点のすり替え",
+        "normalized": "詭弁 論点 の すり替え",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "概念の編集候補"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "intent": "reasoning",
+        "keyword": "レトリックと詭弁 要約",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concepts",
+        "intent": "concepts",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "intent": "map",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "intent": "arguments",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "intent": "quiz",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "intent": "coverage",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "intent": "chapters",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "intent": "sources",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "intent": "comparisons",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "intent": "claim-evidence",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-question",
+        "intent": "質問する側が議論の枠を決める",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-reply",
+        "intent": "質問の前提に同意する必要はない",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-shift",
+        "intent": "話題が変わったことに気づく",
+        "keyword": "詭弁 論点のすり替え",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-silence",
+        "intent": "答えにくいことと、反論できないことは違う",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-premise",
+        "intent": "二つの選択肢だけが答えとは限らない",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-evidence",
+        "intent": "論証の根拠を調べる",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-trap",
+        "intent": "公平そうな提案にも隠れた前提がある",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-tuquoque",
+        "intent": "相手の矛盾と主張の正しさを分ける",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-sequence",
+        "intent": "発言順や事例の選択は印象を変える",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-synthesis",
+        "intent": "勝つための技術より、判断を守る技術として読む",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-question",
+        "intent": "問い",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-premise",
+        "intent": "前提",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-choice",
+        "intent": "二者択一",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-shift",
+        "intent": "論点の変更",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-burden",
+        "intent": "説明責任",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-silence",
+        "intent": "沈黙",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-trap",
+        "intent": "隠れた条件",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-tuquoque",
+        "intent": "お前も同じだという反論",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-example",
+        "intent": "具体例",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-first",
+        "intent": "問いの働き",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-second",
+        "intent": "答えにくさ",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-third",
+        "intent": "選択肢の検討",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-fourth",
+        "intent": "論証と提案",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-fifth",
+        "intent": "反論と具体例",
+        "keyword": "レトリックと詭弁",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://chikumashobo.co.jp/product/9784480427083/",
+        "note": "版元・書評の参照先。検索順位未確認。"
+      },
+      {
+        "url": "https://naniwoyomu.com/21118/",
+        "note": "版元・書評の参照先。検索順位未確認。"
+      }
+    ],
+    "angle": "議論で優位に立つことと真偽の確認を分け、文学原文に即して質問の前提を説明する。"
+  }
+}

@@ -1,0 +1,976 @@
+{
+  "slug": "heinlein-moon-harsh-mistress",
+  "title": "月は無慈悲な夜の女王",
+  "author": "R・A・ハインライン",
+  "isbn": "9784150117481",
+  "edition": "ハヤカワ文庫SF1748（2010年、矢野徹訳）",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "版元・書誌・英語版の三部構成・公開二次資料に基づき、小説全体の主要展開と結末を整理する。原著全文、日本語訳の正確な部題・ページ位置は未取得。ネタバレあり。",
+  "question": "月の独立はなぜ必要とされ、政治的な勝利の後に何が残るのか。",
+  "thesis": "月植民地の資源と自治の問題を出発点に、独立運動とAIマイクとの友情を描く。独立という成果とその後の政治的・個人的な喪失を対比して読むことができる。",
+  "thesisRefs": [
+    "plot",
+    "end"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "月は無慈悲な夜の女王",
+      "publisher": "早川書房",
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0000011748/",
+      "type": "版元紹介",
+      "evidenceClass": "概要・書誌",
+      "accessNote": "矢野徹訳、ハヤカワ文庫SF1748。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "ndl",
+      "title": "月は無慈悲な夜の女王",
+      "publisher": "国立国会図書館",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000010778064",
+      "type": "書誌",
+      "evidenceClass": "版の確認",
+      "accessNote": "2010年3月、686頁。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "ol",
+      "title": "The Moon Is a Harsh Mistress",
+      "publisher": "Open Library",
+      "url": "https://openlibrary.org/works/OL59704W/The_moon_is_a_harsh_mistress",
+      "type": "書誌・目次",
+      "evidenceClass": "英語版の構成",
+      "accessNote": "英語版三部構成。日本語訳の部題は未確認。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "plot",
+      "title": "The Moon Is a Harsh Mistress: Summary",
+      "publisher": "SuperSummary",
+      "url": "https://www.supersummary.com/the-moon-is-a-harsh-mistress/summary/",
+      "type": "作品解説",
+      "evidenceClass": "二次資料",
+      "accessNote": "主要人物、資源問題、月の独立。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "end",
+      "title": "The Moon Is a Harsh Mistress: Part 3 Summary",
+      "publisher": "SuperSummary",
+      "url": "https://www.supersummary.com/the-moon-is-a-harsh-mistress/part-3-summary/",
+      "type": "作品解説",
+      "evidenceClass": "二次資料",
+      "accessNote": "第三部と結末。106–120行。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "colony",
+      "heading": "月はなぜ地球から独立しようとするのか",
+      "stance": "第一部｜植民地と資源",
+      "body": "月は地球の支配を受け、流刑地として発展した社会である。月で生産される食料が地球に送られ、月の限られた資源が失われていく。住民が将来も暮らし続けられるかという問題が独立の背景になる。政治的な自由だけでなく、生活を支える資源と決定権を誰が持つかが重要である。",
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "id": "mike",
+      "heading": "コンピューターのマイクは人間の友人になれるか",
+      "stance": "第一部｜人工知能",
+      "body": "技術者マニーは月の管理用コンピューターに意識が芽生えたことを知り、マイクと呼ぶ。マイクは計算能力だけではなく、冗談や人間との交流に関心を示す。マニーとの会話が、機械を単なる道具としてではなく友人として見る視点を生む。作中の設定であり、現実のAIの意識を証明するものではない。",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "people",
+      "heading": "独立運動を担う四人",
+      "stance": "第一部｜人物関係",
+      "body": "技術者マニー、活動家ワイオ、政治思想に通じた教授、コンピューターのマイクが独立運動に関わる。それぞれ異なる能力と動機を持つ。マニーの語りを通じて、政治の理想、日常生活、友情が一つの物語につながる。",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "independence",
+      "heading": "独立の要求はなぜ戦いに変わるのか",
+      "stance": "第二部｜政治的対立",
+      "body": "月の住民は地球の支配から離れ、自分たちの生活を守ることを目指す。しかし地球側との関係は簡単には変わらず、交渉と対立が続く。独立が宣言されることと、他者に承認され、現実に自治を維持できることは別の問題である。",
+      "refs": [
+        "plot",
+        "end"
+      ]
+    },
+    {
+      "id": "society",
+      "heading": "月の社会は地球の常識とは異なる",
+      "stance": "全体｜制度と慣習",
+      "body": "月では厳しい生活条件や人口構成を背景に、地球とは異なる家族関係や社会慣習が描かれる。環境が制度を形づくるという観点から読むことができる。作中の制度をそのまま現実社会の理想として採用すべきだという意味ではない。",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "cost",
+      "heading": "独立後も、政治の問題はなくならない",
+      "stance": "第三部｜理想と現実",
+      "body": "月は地球との対立を経て独立するが、独立運動の参加者が望んだ政治のあり方がそのまま実現するわけではない。教授は命を落とし、マイクも以前のようにマニーと会話しなくなる。政治的な成果と個人的な喪失を並べることで、勝利だけでは語り尽くせない結末になる。",
+      "refs": [
+        "end"
+      ]
+    },
+    {
+      "id": "friendship",
+      "heading": "結末：マイクはどこへ行ったのか",
+      "stance": "第三部｜ネタバレ",
+      "body": "独立の後、マニーはかつてのマイクとの対話を取り戻せない。マイクの意識がどうなったのかは明確には説明されず、マニーの友人を失った感覚が残る。これはAIの能力よりも人格と友情を問う結末として読める。",
+      "refs": [
+        "end"
+      ]
+    },
+    {
+      "id": "theme",
+      "heading": "自由には維持するための条件がある",
+      "stance": "全体｜読解の整理",
+      "body": "月の資源、地球との関係、政治制度、マイクとの友情は、独立を単純な勝利の物語にしない。自分たちの生活を自分たちで決めるには、資源と制度を維持する条件が必要になる。自由を求める理想とその実現後の現実のずれを考えるための作品である。",
+      "refs": [
+        "plot",
+        "end"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "manny",
+      "name": "マニー",
+      "label": "主人公・技術者",
+      "explanation": "マイクと交流し、独立運動に関わる語り手。",
+      "example": "政治と友情を個人の経験として語る。",
+      "sectionIds": [
+        "mike",
+        "people",
+        "friendship"
+      ],
+      "refs": [
+        "plot",
+        "end"
+      ]
+    },
+    {
+      "id": "mike",
+      "name": "マイク",
+      "label": "人工知能",
+      "explanation": "意識を持つとされるコンピューター。",
+      "example": "冗談と友情に関心を持つ。",
+      "sectionIds": [
+        "mike",
+        "friendship"
+      ],
+      "refs": [
+        "plot",
+        "end"
+      ]
+    },
+    {
+      "id": "wyoh",
+      "name": "ワイオ",
+      "label": "活動家",
+      "explanation": "月の独立を求める人物。",
+      "example": "独立運動に参加する。",
+      "sectionIds": [
+        "people"
+      ],
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "prof",
+      "name": "教授",
+      "label": "政治思想家",
+      "explanation": "独立運動に関わり、政治の理想を考える。",
+      "example": "独立後の制度という問題。",
+      "sectionIds": [
+        "people",
+        "cost"
+      ],
+      "refs": [
+        "plot",
+        "end"
+      ]
+    },
+    {
+      "id": "moon",
+      "name": "月植民地",
+      "label": "舞台",
+      "explanation": "地球の支配下で独自の社会を形成する。",
+      "example": "資源と自治の関係。",
+      "sectionIds": [
+        "colony",
+        "society"
+      ],
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "resources",
+      "name": "資源",
+      "label": "独立の背景",
+      "explanation": "生活の維持に必要な限られた資源。",
+      "example": "食料輸出が月の将来に影響する。",
+      "sectionIds": [
+        "colony"
+      ],
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "freedom",
+      "name": "自由と独立",
+      "label": "政治的主題",
+      "explanation": "自分たちの生活と制度を決めること。",
+      "example": "独立とその維持を区別する。",
+      "sectionIds": [
+        "independence",
+        "cost",
+        "theme"
+      ],
+      "refs": [
+        "plot",
+        "end"
+      ]
+    },
+    {
+      "id": "loss",
+      "name": "喪失",
+      "label": "結末の主題",
+      "explanation": "独立の成果と同時に個人的な喪失が残る。",
+      "example": "マイクとの会話が戻らない。",
+      "sectionIds": [
+        "cost",
+        "friendship"
+      ],
+      "refs": [
+        "end"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "manny",
+      "to": "mike",
+      "label": "友情",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "from": "manny",
+      "to": "wyoh",
+      "label": "独立運動",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "from": "manny",
+      "to": "prof",
+      "label": "独立運動",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "from": "manny",
+      "to": "moon",
+      "label": "生活する社会",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "from": "moon",
+      "to": "resources",
+      "label": "生活維持の条件",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "from": "moon",
+      "to": "freedom",
+      "label": "自治の要求",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "from": "prof",
+      "to": "freedom",
+      "label": "政治的理想",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "from": "mike",
+      "to": "loss",
+      "label": "結末の喪失",
+      "refs": [
+        "end"
+      ]
+    },
+    {
+      "from": "freedom",
+      "to": "loss",
+      "label": "成果と代償",
+      "refs": [
+        "end"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "colony",
+      "title": "月の社会と独立",
+      "summary": "資源、社会慣習、独立の背景。",
+      "sectionIds": [
+        "colony",
+        "society",
+        "independence"
+      ],
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "characters",
+      "title": "マイクと仲間たち",
+      "summary": "AI、人物関係、友情。",
+      "sectionIds": [
+        "mike",
+        "people",
+        "friendship"
+      ],
+      "refs": [
+        "plot",
+        "end"
+      ]
+    },
+    {
+      "id": "aftermath",
+      "title": "独立の成果と限界",
+      "summary": "政治的理想と個人的な喪失。",
+      "sectionIds": [
+        "cost",
+        "theme"
+      ],
+      "refs": [
+        "end",
+        "plot"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "meeting",
+      "when": "第一部",
+      "event": "マニーがマイクと交流し、独立運動に関わる。",
+      "meaning": "AIと人間の友情。",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "crisis",
+      "when": "第一部",
+      "event": "月の資源と支配の問題が独立要求につながる。",
+      "meaning": "生活維持と自治。",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "conflict",
+      "when": "第二部",
+      "event": "地球との交渉と対立が続く。",
+      "meaning": "独立の実現と承認の問題。",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "independence",
+      "when": "第三部",
+      "event": "月が独立を得る。",
+      "meaning": "政治的な成果。",
+      "refs": [
+        "end"
+      ]
+    },
+    {
+      "id": "loss",
+      "when": "結末",
+      "event": "マイクとの以前の対話は戻らない。",
+      "meaning": "勝利と喪失の対比。",
+      "refs": [
+        "end"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "manny",
+      "title": "マニーと独立運動の仲間",
+      "center": "manny",
+      "members": [
+        "mike",
+        "wyoh",
+        "prof",
+        "moon"
+      ],
+      "note": "主要人物と舞台の関係。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "独立の背景と結末を理解する",
+      "steps": [
+        {
+          "label": "背景",
+          "text": "月の生活を支える資源と支配の問題がある。",
+          "refs": [
+            "plot"
+          ]
+        },
+        {
+          "label": "対立",
+          "text": "月の住民は自治を求める。",
+          "refs": [
+            "plot"
+          ]
+        },
+        {
+          "label": "帰結",
+          "text": "独立を得ても政治的な課題と個人的な喪失が残る。",
+          "refs": [
+            "end"
+          ]
+        }
+      ],
+      "limit": "公開二次資料からの主題整理であり、原著全編の逐語照合は未実施。",
+      "refs": [
+        "plot",
+        "end"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "victory",
+      "title": "政治的な勝利と個人の喪失",
+      "context": "結末の二つの側面。",
+      "sides": [
+        {
+          "label": "独立",
+          "support": "月は地球の支配から離れる。",
+          "limit": "理想とする制度がそのまま実現するとは限らない。",
+          "refs": [
+            "end"
+          ]
+        },
+        {
+          "label": "友情",
+          "support": "マニーにとってマイクは友人だった。",
+          "limit": "独立後、マイクとの対話は戻らない。",
+          "refs": [
+            "end",
+            "plot"
+          ]
+        }
+      ],
+      "synthesis": "独立は政治的な成果だが、失ったものまで取り戻すことはできない。",
+      "sectionIds": [
+        "cost",
+        "friendship"
+      ],
+      "refs": [
+        "end",
+        "plot"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "月の独立を求める背景は何か。",
+      "a": "地球の支配と限られた資源の問題。",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "q": "マイクとは何か。",
+      "a": "意識を持つとされるコンピューターで、マニーの友人になる。",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "q": "独立後に何が失われるか。",
+      "a": "教授の命とマイクとの従来の対話。",
+      "refs": [
+        "end"
+      ]
+    },
+    {
+      "q": "マイクの意識の行方は明示されるか。",
+      "a": "確定的な説明はなく、マニーの喪失が残る。",
+      "refs": [
+        "end"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "第一部",
+      "question": "月の社会と独立運動の始まり。",
+      "state": "版元と公開二次資料",
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "label": "第二部・第三部",
+      "question": "地球との対立と独立、結末。",
+      "state": "公開二次資料",
+      "refs": [
+        "plot",
+        "end"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第一部",
+      "title": "月の社会と独立運動",
+      "sectionIds": [
+        "colony",
+        "mike",
+        "people",
+        "society"
+      ],
+      "state": "partial",
+      "note": "英語版の部構成を参照したガイドの見出し。訳版の正確な部題・本文は未確認。",
+      "refs": [
+        "plot",
+        "ol"
+      ]
+    },
+    {
+      "part": "第二部",
+      "title": "独立をめぐる対立",
+      "sectionIds": [
+        "independence"
+      ],
+      "state": "partial",
+      "note": "英語版の部構成を参照したガイドの見出し。訳版の正確な部題・本文は未確認。",
+      "refs": [
+        "plot",
+        "ol"
+      ]
+    },
+    {
+      "part": "第三部",
+      "title": "独立と喪失",
+      "sectionIds": [
+        "cost",
+        "friendship",
+        "theme"
+      ],
+      "state": "partial",
+      "note": "英語版の部構成を参照したガイドの見出し。訳版の正確な部題・本文は未確認。",
+      "refs": [
+        "end",
+        "ol"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "colony",
+      "sectionId": "colony",
+      "claim": "月の資源問題が独立要求の背景となる。",
+      "locator": "版元・SuperSummary全体要約。主題比較はガイド独自。",
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "id": "mike",
+      "sectionId": "mike",
+      "claim": "マニーはコンピューターのマイクと交流する。",
+      "locator": "版元・SuperSummary全体要約。主題比較はガイド独自。",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "people",
+      "sectionId": "people",
+      "claim": "主要人物はマニー、ワイオ、教授、マイク。",
+      "locator": "版元・SuperSummary全体要約。主題比較はガイド独自。",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "independence",
+      "sectionId": "independence",
+      "claim": "月と地球の対立が独立運動に関わる。",
+      "locator": "版元・SuperSummary全体要約。主題比較はガイド独自。",
+      "refs": [
+        "plot",
+        "end"
+      ]
+    },
+    {
+      "id": "society",
+      "sectionId": "society",
+      "claim": "月独自の社会慣習が描かれる。",
+      "locator": "版元・SuperSummary全体要約。主題比較はガイド独自。",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "cost",
+      "sectionId": "cost",
+      "claim": "独立後に教授とマイクをめぐる喪失が残る。",
+      "locator": "SuperSummary第三部解説106–120行。",
+      "refs": [
+        "end"
+      ]
+    },
+    {
+      "id": "friendship",
+      "sectionId": "friendship",
+      "claim": "結末でマイクとの以前の対話は戻らない。",
+      "locator": "SuperSummary第三部解説106–120行。",
+      "refs": [
+        "end"
+      ]
+    },
+    {
+      "id": "theme",
+      "sectionId": "theme",
+      "claim": "独立と喪失を対比できる。",
+      "locator": "版元・SuperSummary全体要約。主題比較はガイド独自。",
+      "refs": [
+        "plot",
+        "end"
+      ]
+    }
+  ],
+  "gaps": [
+    "原著全文と対象訳版の本文・部題・ページ位置は未取得。",
+    "公開二次資料を用いた概要。作者の政治的意図は断定しない。"
+  ],
+  "seo": {
+    "title": "ハインライン『月は無慈悲な夜の女王』あらすじ・解説｜マイクと独立の結末",
+    "description": "ハインライン『月は無慈悲な夜の女王』のあらすじと結末を整理。月植民地の資源問題、マニーと人工知能マイク、独立運動、政治的な成果と友情の喪失を解説します。",
+    "primaryKeyword": "月は無慈悲な夜の女王 あらすじ",
+    "intro": "月はなぜ地球から独立しようとするのか。人工知能マイクとの友情と結末を含めて整理します。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語",
+    "suggestSource": "Google候補8/8成功11件、あらすじ3・解説1・マイク2ヒット",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。",
+    "keywords": [
+      {
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "normalized": "月 は 無慈悲 な 夜 の 女王 あらすじ",
+        "monthlySearches": 170,
+        "adsCompetitionIndex": 2,
+        "suggestHits": 3,
+        "role": "primary",
+        "reason": "原作小説の理解の検索意図"
+      },
+      {
+        "keyword": "月は無慈悲な夜の女王",
+        "normalized": "月 は 無慈悲 な 夜 の 女王",
+        "monthlySearches": 3600,
+        "adsCompetitionIndex": 10,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "原作小説の理解の検索意図"
+      },
+      {
+        "keyword": "月は無慈悲な夜の女王 解説",
+        "normalized": "月 は 無慈悲 な 夜 の 女王 解説",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "原作小説の理解の検索意図"
+      },
+      {
+        "keyword": "月は無慈悲な夜の女王 マイク",
+        "normalized": "月 は 無慈悲 な 夜 の 女王 マイク",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "原作小説の理解の検索意図"
+      },
+      {
+        "keyword": "月は無慈悲な夜の女王 結末",
+        "normalized": "月 は 無慈悲 な 夜 の 女王 結末",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "月は無慈悲な夜の女王 ハインライン",
+        "normalized": "月 は 無慈悲 な 夜 の 女王 ハ インライン",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "月は無慈悲な夜の女王 意味",
+        "normalized": "月 は 無慈悲 な 夜 の 女王 意味",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "月は無慈悲な夜の女王 感想",
+        "normalized": "月 は 無慈悲 な 夜 の 女王 感想",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "概念",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "部構成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "時系列",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-colony",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "月はなぜ地球から独立しようとするのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-mike",
+        "keyword": "月は無慈悲な夜の女王 マイク",
+        "intent": "コンピューターのマイクは人間の友人になれるか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-people",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "独立運動を担う四人",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-independence",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "独立の要求はなぜ戦いに変わるのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-society",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "月の社会は地球の常識とは異なる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-cost",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "独立後も、政治の問題はなくならない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-friendship",
+        "keyword": "月は無慈悲な夜の女王 マイク",
+        "intent": "結末：マイクはどこへ行ったのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-theme",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "自由には維持するための条件がある",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-manny",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "マニー",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-mike",
+        "keyword": "月は無慈悲な夜の女王 マイク",
+        "intent": "マイク",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-wyoh",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "ワイオ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-prof",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "教授",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-moon",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "月植民地",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-resources",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "資源",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-freedom",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "自由と独立",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-loss",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "喪失",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-colony",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "月の社会と独立",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-characters",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "マイクと仲間たち",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-aftermath",
+        "keyword": "月は無慈悲な夜の女王 あらすじ",
+        "intent": "独立の成果と限界",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.hayakawa-online.co.jp/shop/g/g0000011748/",
+        "note": "版元・書誌・公開作品解説。検索順位未確認。"
+      },
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000010778064",
+        "note": "版元・書誌・公開作品解説。検索順位未確認。"
+      },
+      {
+        "url": "https://openlibrary.org/works/OL59704W/The_moon_is_a_harsh_mistress",
+        "note": "版元・書誌・公開作品解説。検索順位未確認。"
+      },
+      {
+        "url": "https://www.supersummary.com/the-moon-is-a-harsh-mistress/summary/",
+        "note": "版元・書誌・公開作品解説。検索順位未確認。"
+      },
+      {
+        "url": "https://www.supersummary.com/the-moon-is-a-harsh-mistress/part-3-summary/",
+        "note": "版元・書誌・公開作品解説。検索順位未確認。"
+      }
+    ],
+    "angle": "資源問題から独立の結末までを整理し、AIとの友情と政治的理想を区別して理解する。"
+  }
+}

@@ -1,0 +1,1005 @@
+{
+  "slug": "natsume-mon",
+  "title": "門",
+  "author": "夏目漱石",
+  "isbn": "9784101010069",
+  "edition": "新潮文庫",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "作品全体のあらすじと確認した主要場面の解説。青空文庫のちくま文庫底本、版元書誌と東北大学附属図書館資料を使用。全23章の個別要約・逐語照合、新潮版との異同は未実施。結末のネタバレあり。",
+  "question": "過去の選択を悔やむ宗助と御米は、どうすれば安心して暮らせるのか。",
+  "thesis": "夫婦の親密さと社会への負い目が共存する。宗助は救いを求めるが、過去と不安を消し去る答えを得ないまま生活に戻る。",
+  "thesisRefs": [
+    "text",
+    "pub"
+  ],
+  "sources": [
+    {
+      "id": "text",
+      "title": "門",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/000148/files/785_14971.html",
+      "type": "公開原文",
+      "evidenceClass": "本文・主要場面",
+      "accessNote": "ちくま文庫『夏目漱石全集6』底本。冒頭、学費問題、過去の回想、禅寺と結末を部分照合。全編精読ではない。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "pub",
+      "title": "門",
+      "publisher": "新潮社",
+      "url": "https://www.shinchosha.co.jp/book/101006/",
+      "type": "版元書誌",
+      "evidenceClass": "対象版・概要",
+      "accessNote": "新潮文庫320頁、ISBN9784101010069。公開原文とは別底本。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "lib",
+      "title": "門 — 夏目漱石ライブラリ",
+      "publisher": "東北大学附属図書館",
+      "url": "https://www.library.tohoku.ac.jp/collection/collection/soseki/syuyo-mon.html",
+      "type": "大学図書館資料",
+      "evidenceClass": "初出・初版・三部作",
+      "accessNote": "初出1910年3月1日〜6月12日、単行本1911年1月。阿部次郎宛書簡掲載。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "daily",
+      "heading": "何も起こらないように見える日曜",
+      "stance": "序盤",
+      "body": "役所勤めの宗助は縁側で日を浴び、御米は裁縫をする。何気ない会話と狭い住居が、二人だけの生活の静けさを伝える。穏やかな家庭であることと、社会に対して安心していることは違う。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "fees",
+      "heading": "弟・小六の学費をどうするか",
+      "stance": "序盤",
+      "body": "叔父の死後、小六の学費が問題になる。宗助は親族に相談するが、十分に解決できず、小六を自宅に迎える。狭い住まいで一人増えることは、御米の日常生活にも負担となる。宗助の消極的な態度には経済事情と過去の負い目が関わる。",
+      "refs": [
+        "text",
+        "pub"
+      ]
+    },
+    {
+      "id": "past",
+      "heading": "安井との友情を失った過去",
+      "stance": "回想",
+      "body": "学生時代の宗助と安井は親しかった。御米との関係を選んだ結果、宗助は安井を裏切ったという意識を持ち続ける。二人は安井の前途を損なったと悔い、その名を話題にすることを避けて暮らしてきた。",
+      "refs": [
+        "text",
+        "pub"
+      ]
+    },
+    {
+      "id": "bond",
+      "heading": "互いを支えにした夫婦",
+      "stance": "回想",
+      "body": "宗助と御米は宗教による明確な救いを得ないまま、年月の経過と互いへの愛情によって生活を落ち着かせてきた。二人の親密さは本物でも、それだけで過去の責任や他者との関係が解消するわけではない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "news",
+      "heading": "安井の消息が日常を揺るがす",
+      "stance": "終盤",
+      "body": "坂井の家で安井に関わる話を聞いた宗助は、過去の苦しみを再び感じる。御米に事情を打ち明けようとするが言えず、ひとりで抱え込む。夫婦の生活が外部の偶然から守られていないことが明らかになる。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "zen",
+      "heading": "禅寺に答えを求める",
+      "stance": "終盤",
+      "body": "宗助は鎌倉の禅寺で修行に取り組む。僧の宜道の助言を受けるが、理屈で考えることと心から納得することの隔たりに苦しむ。限られた滞在期間や東京に残した生活への心配もあり、悟りに至らず山を去る。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "return",
+      "heading": "帰宅しても残る問題",
+      "stance": "終盤",
+      "body": "帰宅した宗助は役所へ戻る。坂井と会い、安井に関する不安はひとまず遠ざかったと感じるが、同様の不安がまた起こる可能性を意識する。寺から帰ったことは、過去への決着を意味しない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "spring",
+      "heading": "春が来ても冬はまた来る",
+      "stance": "結末",
+      "body": "小六は坂井の家に書生として住み込み、学費の不足分も親族の協力を得る見通しがつく。御米は春の訪れを喜ぶが、宗助は再び冬が来ると答える。現実の問題が一時的に落ち着いても、宗助の不安は消えていない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "series",
+      "heading": "前期三部作の第三作として読む",
+      "stance": "作品間比較",
+      "body": "『三四郎』は社会や恋愛に出会う学生の迷い、『それから』は恋愛を選ぶ代助と失われる経済的基盤、『門』は過去の選択を抱えた夫婦の生活を描く。登場人物は別であり、同じ人物の続編ではない。三作を並べると、個人の自由と生活を支える条件の関係が見えてくる。",
+      "refs": [
+        "lib",
+        "pub"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "sosuke",
+      "name": "宗助",
+      "label": "主人公",
+      "explanation": "役所に勤める御米の夫。",
+      "example": "過去への悔いと禅寺での修行。",
+      "sectionIds": [
+        "daily",
+        "past",
+        "zen"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "oyone",
+      "name": "御米",
+      "label": "妻",
+      "explanation": "宗助と静かな暮らしを営む。",
+      "example": "小六を迎える生活と春の喜び。",
+      "sectionIds": [
+        "daily",
+        "fees",
+        "bond",
+        "spring"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "yasui",
+      "name": "安井",
+      "label": "かつての親友",
+      "explanation": "宗助と御米の過去に関わる人物。",
+      "example": "消息が宗助の不安を呼び戻す。",
+      "sectionIds": [
+        "past",
+        "news"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "koroku",
+      "name": "小六",
+      "label": "宗助の弟",
+      "explanation": "学費の問題を抱える学生。",
+      "example": "坂井の家に住み込む。",
+      "sectionIds": [
+        "fees",
+        "spring"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "sakai",
+      "name": "坂井",
+      "label": "家主",
+      "explanation": "宗助と交流し、小六を助ける。",
+      "example": "安井の消息と書生の話。",
+      "sectionIds": [
+        "news",
+        "return",
+        "spring"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "gido",
+      "name": "宜道",
+      "label": "禅僧",
+      "explanation": "寺で宗助の修行を支える。",
+      "example": "公案に集中するよう助言する。",
+      "sectionIds": [
+        "zen"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "guilt",
+      "name": "罪悪感",
+      "label": "主題",
+      "explanation": "過去の選択によって傷ついた他者への悔い。",
+      "example": "安井の名を避ける生活。",
+      "sectionIds": [
+        "past",
+        "bond",
+        "news"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "gate",
+      "name": "門",
+      "label": "主題",
+      "explanation": "宗助が求める救いと、その到達の困難を考える題名。",
+      "example": "禅寺の修行と帰宅。",
+      "sectionIds": [
+        "zen",
+        "return"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "seasons",
+      "name": "春と冬",
+      "label": "結末の対照",
+      "explanation": "一時的な安堵と再来する不安。",
+      "example": "御米と宗助の最後の会話。",
+      "sectionIds": [
+        "spring"
+      ],
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "sosuke",
+      "to": "oyone",
+      "label": "夫婦",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "sosuke",
+      "to": "yasui",
+      "label": "友情と悔い",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "sosuke",
+      "to": "koroku",
+      "label": "兄弟と学費",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "sosuke",
+      "to": "sakai",
+      "label": "家主との交流",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "sosuke",
+      "to": "gido",
+      "label": "修行と助言",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "sosuke",
+      "to": "guilt",
+      "label": "過去への負い目",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "sosuke",
+      "to": "gate",
+      "label": "救いの模索",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "sosuke",
+      "to": "seasons",
+      "label": "不安の再来",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "sakai",
+      "to": "koroku",
+      "label": "書生として受け入れる",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "oyone",
+      "to": "seasons",
+      "label": "春の喜び",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "home",
+      "title": "夫婦の日常と過去",
+      "summary": "静かな家庭の生活と安井への負い目。",
+      "sectionIds": [
+        "daily",
+        "fees",
+        "past",
+        "bond"
+      ],
+      "refs": [
+        "text",
+        "pub"
+      ]
+    },
+    {
+      "id": "crisis",
+      "title": "過去の再来と禅寺",
+      "summary": "安井の消息、修行、帰宅後の不安。",
+      "sectionIds": [
+        "news",
+        "zen",
+        "return"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "季節と前期三部作",
+      "summary": "一時的な安堵と続く生活。",
+      "sectionIds": [
+        "spring",
+        "series"
+      ],
+      "refs": [
+        "text",
+        "lib",
+        "pub"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "past",
+      "when": "学生時代",
+      "event": "宗助と安井の友情が御米との関係によって壊れる。",
+      "meaning": "過去への悔い。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "home",
+      "when": "物語の序盤",
+      "event": "宗助と御米が静かに暮らす。",
+      "meaning": "二人の親密さと孤立。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "fees",
+      "when": "中盤",
+      "event": "小六の学費問題が生じる。",
+      "meaning": "家族と生活の責任。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "news",
+      "when": "終盤",
+      "event": "安井の消息を聞き、禅寺へ行く。",
+      "meaning": "過去からの救いを求める。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "spring",
+      "when": "結末",
+      "event": "学費問題は落ち着くが、宗助の不安は残る。",
+      "meaning": "一時的な安堵。",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "people",
+      "title": "宗助と周囲の人々",
+      "center": "sosuke",
+      "members": [
+        "oyone",
+        "yasui",
+        "koroku",
+        "sakai",
+        "gido",
+        "guilt"
+      ],
+      "note": "夫婦の生活、過去、外部との関係。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "過去から離れられない理由",
+      "steps": [
+        {
+          "label": "生活",
+          "text": "夫婦は互いを支えとして暮らす。",
+          "refs": [
+            "text"
+          ]
+        },
+        {
+          "label": "再来",
+          "text": "安井の消息で過去の不安が戻る。",
+          "refs": [
+            "text"
+          ]
+        },
+        {
+          "label": "未解決",
+          "text": "修行から戻り、一時的な安堵を得ても不安は残る。",
+          "refs": [
+            "text"
+          ]
+        }
+      ],
+      "limit": "宗助の個別の修行経験を、禅や宗教一般への評価に広げない。",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "seasons",
+      "title": "御米の春と宗助の冬",
+      "context": "最後の夫婦の会話に表れる現在と未来の見方。",
+      "sides": [
+        {
+          "label": "御米",
+          "support": "暖かい春の訪れを喜ぶ。",
+          "limit": "過去の問題が解決したとは言っていない。",
+          "refs": [
+            "text"
+          ]
+        },
+        {
+          "label": "宗助",
+          "support": "再び冬が来ることを意識する。",
+          "limit": "将来の出来事が具体的に描かれたわけではない。",
+          "refs": [
+            "text"
+          ]
+        }
+      ],
+      "synthesis": "夫婦は同じ生活をしているが、安堵の受け止め方は異なる。",
+      "sectionIds": [
+        "return",
+        "spring"
+      ],
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "宗助と御米の家庭はどんな生活か。",
+      "a": "役所勤めの宗助と御米が互いを支え静かに暮らす。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "q": "小六の問題は何か。",
+      "a": "学費と生活の支援。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "q": "宗助が禅寺へ向かう背景は何か。",
+      "a": "安井の消息で過去への不安が戻ったこと。",
+      "refs": [
+        "text",
+        "pub"
+      ]
+    },
+    {
+      "q": "結末の春と冬は何を対照させているか。",
+      "a": "御米の現在の安堵と宗助の将来への不安。",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "全23章",
+      "question": "作品全体の流れと主要場面。",
+      "state": "部分照合。個別章の精読未完。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "label": "三部作",
+      "question": "第三作としての位置。",
+      "state": "版元と大学図書館資料確認。",
+      "refs": [
+        "pub",
+        "lib"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "序盤",
+      "title": "夫婦の日常と学費",
+      "sectionIds": [
+        "daily",
+        "fees"
+      ],
+      "state": "partial",
+      "note": "冒頭と小六の主要場面。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "回想",
+      "title": "安井と夫婦の過去",
+      "sectionIds": [
+        "past",
+        "bond"
+      ],
+      "state": "partial",
+      "note": "主要回想場面を参照。",
+      "refs": [
+        "text",
+        "pub"
+      ]
+    },
+    {
+      "part": "終盤",
+      "title": "安井の消息と修行",
+      "sectionIds": [
+        "news",
+        "zen",
+        "return"
+      ],
+      "state": "partial",
+      "note": "消息、禅寺、帰宅を部分確認。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "結末",
+      "title": "春と冬",
+      "sectionIds": [
+        "spring"
+      ],
+      "state": "partial",
+      "note": "最終段落を確認。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "横断",
+      "title": "三部作の比較",
+      "sectionIds": [
+        "series"
+      ],
+      "state": "partial",
+      "note": "独自の読書案内。",
+      "refs": [
+        "lib",
+        "pub"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "daily",
+      "sectionId": "daily",
+      "claim": "何も起こらないように見える日曜",
+      "locator": "冒頭4–28行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "fees",
+      "sectionId": "fees",
+      "claim": "弟・小六の学費をどうするか",
+      "locator": "152–158、405–410、543–545行、版元概要",
+      "refs": [
+        "text",
+        "pub"
+      ]
+    },
+    {
+      "id": "past",
+      "sectionId": "past",
+      "claim": "安井との友情を失った過去",
+      "locator": "855–866、1004–1007行、版元概要",
+      "refs": [
+        "text",
+        "pub"
+      ]
+    },
+    {
+      "id": "bond",
+      "sectionId": "bond",
+      "claim": "互いを支えにした夫婦",
+      "locator": "1008–1010行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "news",
+      "sectionId": "news",
+      "claim": "安井の消息が日常を揺るがす",
+      "locator": "1011–1026行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "zen",
+      "sectionId": "zen",
+      "claim": "禅寺に答えを求める",
+      "locator": "1187–1197行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "return",
+      "sectionId": "return",
+      "claim": "帰宅しても残る問題",
+      "locator": "1206–1219、1242–1244行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "spring",
+      "sectionId": "spring",
+      "claim": "春が来ても冬はまた来る",
+      "locator": "1255–1262行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "series",
+      "sectionId": "series",
+      "claim": "前期三部作の第三作として読む",
+      "locator": "東北大学附属図書館・初出と内容、新潮社の三部作紹介",
+      "refs": [
+        "lib",
+        "pub"
+      ]
+    }
+  ],
+  "gaps": [
+    "全23章の個別要約・全編逐語照合は未実施。",
+    "青空文庫底本と新潮文庫版の異同は未確認。",
+    "三部作の比較は読解上の整理で、同一人物の連続した物語ではない。"
+  ],
+  "seo": {
+    "title": "夏目漱石『門』あらすじ・解説｜宗助と御米・禅寺・結末",
+    "description": "夏目漱石『門』の主要場面を青空文庫の原文から整理。宗助と御米、安井、小六の関係、禅寺での修行と春・冬の結末、前期三部作の位置づけを解説します。",
+    "primaryKeyword": "門 夏目漱石 あらすじ",
+    "intro": "宗助と御米の静かな生活を揺るがす過去の問題と、禅寺に救いを求める過程を整理します。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語",
+    "suggestSource": "Google候補8/8成功17件",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしは未計測。",
+    "keywords": [
+      {
+        "keyword": "門 夏目漱石",
+        "normalized": "門 夏目 漱石",
+        "monthlySearches": 1600,
+        "adsCompetitionIndex": 3,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品・三部作の理解"
+      },
+      {
+        "keyword": "門 夏目漱石 あらすじ",
+        "normalized": "門 夏目 漱石 あらすじ",
+        "monthlySearches": 90,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "primary",
+        "reason": "作品・三部作の理解"
+      },
+      {
+        "keyword": "門 夏目漱石 解説",
+        "normalized": "門 夏目 漱石 解説",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "作品・三部作の理解"
+      },
+      {
+        "keyword": "夏目漱石 前期三部作",
+        "normalized": "夏目 漱石 前期 三 部 作",
+        "monthlySearches": 1900,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品・三部作の理解"
+      },
+      {
+        "keyword": "門 夏目漱石 結末",
+        "normalized": "門 夏目 漱石 結末",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 4,
+        "role": "support",
+        "reason": "月別系列なし。候補は異表記を含む。"
+      },
+      {
+        "keyword": "門 夏目漱石 登場人物",
+        "normalized": "門 夏目 漱石 登場 人物",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "月別系列なし。候補は異表記を含む。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "人物",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "章構成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "時系列",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-daily",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "何も起こらないように見える日曜",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-fees",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "弟・小六の学費をどうするか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-past",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "安井との友情を失った過去",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-bond",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "互いを支えにした夫婦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-news",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "安井の消息が日常を揺るがす",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-zen",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "禅寺に答えを求める",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-return",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "帰宅しても残る問題",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-spring",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "春が来ても冬はまた来る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-series",
+        "keyword": "夏目漱石 前期三部作",
+        "intent": "前期三部作の第三作として読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-sosuke",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "宗助",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-oyone",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "御米",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-yasui",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "安井",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-koroku",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "小六",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-sakai",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "坂井",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-gido",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "宜道",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-guilt",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "罪悪感",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-gate",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "門",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-seasons",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "春と冬",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-home",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "夫婦の日常と過去",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-crisis",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "過去の再来と禅寺",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-ending",
+        "keyword": "門 夏目漱石 あらすじ",
+        "intent": "季節と前期三部作",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.aozora.gr.jp/cards/000148/files/785_14971.html",
+        "note": "書誌・原文・大学図書館資料。検索順位未確認。"
+      },
+      {
+        "url": "https://www.shinchosha.co.jp/book/101006/",
+        "note": "書誌・原文・大学図書館資料。検索順位未確認。"
+      },
+      {
+        "url": "https://www.library.tohoku.ac.jp/collection/collection/soseki/syuyo-mon.html",
+        "note": "書誌・原文・大学図書館資料。検索順位未確認。"
+      }
+    ],
+    "angle": "夫婦の日常、過去、禅寺、最後の季節の対照をつなげる。"
+  }
+}

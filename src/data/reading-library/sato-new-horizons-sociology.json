@@ -1,0 +1,946 @@
+{
+  "slug": "sato-new-horizons-sociology",
+  "title": "社会学の新地平 ウェーバーからルーマンへ",
+  "author": "佐藤俊樹",
+  "isbn": "9784004319948",
+  "edition": "岩波新書 新赤版1994（2023年）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "全五区分の目次、著者の公開メッセージ・インタビュー、書誌・書評紹介に基づく入門。対象版本文は未取得。各章の歴史的・実証的論証は未確認。具体例は本ガイドの説明用で、著者の事例と区別する。",
+  "question": "個人が行動するだけでなく、社会や組織の仕組みそのものが続くのはなぜか。",
+  "thesis": "ウェーバーの資本主義と比較分析からルーマンの組織・意味のシステムへ進み、社会の仕組みを経験的な研究と理論から理解する問いを更新する。",
+  "thesisRefs": [
+    "toc",
+    "author",
+    "interview"
+  ],
+  "sources": [
+    {
+      "id": "toc",
+      "title": "社会学の新地平 ウェーバーからルーマンへ",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BD04683250?l=ja",
+      "type": "書誌・目次",
+      "evidenceClass": "書誌と章構成",
+      "accessNote": "全五区分、各章の小見出し。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "ndl",
+      "title": "社会学の新地平",
+      "publisher": "国立国会図書館",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033126551",
+      "type": "書誌",
+      "evidenceClass": "書誌情報",
+      "accessNote": "岩波新書1994、2023年。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "pub",
+      "title": "社会学の新地平",
+      "publisher": "岩波書店／版元ドットコム",
+      "url": "https://www.hanmoto.com/bd/isbn/9784004319948",
+      "type": "版元紹介",
+      "evidenceClass": "検索表示・目次",
+      "accessNote": "書誌・紹介の検索表示。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "author",
+      "title": "百年の試行錯誤",
+      "publisher": "岩波書店／佐藤俊樹",
+      "url": "https://tanemaki.iwanami.co.jp/posts/7747",
+      "type": "著者メッセージ",
+      "evidenceClass": "著者による公開資料",
+      "accessNote": "30–34行、複数の近代とコミュニケーション的転回。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "interview",
+      "title": "社会学の現在地、新たな潮流は",
+      "publisher": "好書好日／佐藤俊樹・北田暁大",
+      "url": "https://book.asahi.com/article/15212419",
+      "type": "著者インタビュー",
+      "evidenceClass": "著者による公開資料",
+      "accessNote": "40–48行、経験的データに基づく理論と社会の仕組み。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "review",
+      "title": "社会学の新地平",
+      "publisher": "ALL REVIEWS／松原隆一郎",
+      "url": "https://www.allreviews.jp/review/6533",
+      "type": "書評",
+      "evidenceClass": "専門家による紹介",
+      "accessNote": "書評の概要。対象版本文とは区別。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "question",
+      "heading": "社会を説明するには、個人の考えを聞くだけで十分か",
+      "stance": "序章｜現代社会学の生成と展開",
+      "body": "著者は社会についての身近な言葉と、研究の蓄積をつなげようとする。たとえば職場で同じ不満を抱く人が増えても、聞き取りだけではなぜ同じ問題が繰り返されるのか分からない。個人の経験と、それが生じる仕組みの両方を考える必要がある。ウェーバーとルーマンを通じ、そのための社会学の枠組みを検討する本である。",
+      "refs": [
+        "author",
+        "interview",
+        "toc"
+      ]
+    },
+    {
+      "id": "capital",
+      "heading": "資本主義の精神を、単なる勤勉さと同一視しない",
+      "stance": "第1章｜資本主義の精神の再訪",
+      "body": "ウェーバーの議論は働く人の性格についてだけのものではない。本書の第1章は禁欲倫理、会社、産業社会を結び付けて考える構成になっている。たとえば個人が自由に雇用契約を結ぶ仕組みと、契約後に仕事が規則的に組織される仕組みは別の問いである。これは章構成を理解するための例であり、著者の個別の歴史的論証を再現したものではない。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "comparison",
+      "heading": "似た会社でも、成り立ちが同じとは限らない",
+      "stance": "第2章｜社会の比較分析",
+      "body": "第2章は会社制度の社会経済学と因果分析を扱う。例えば二つの社会で同じ名称の会社制度があっても、資金の調達、労働の組織、意思決定の方法が違う場合がある。制度の名前だけで同じ原因や効果を想定せず、実際の違いから説明を組み立てることが重要になる。著者が挙げる事例とその詳しい因果分析は本文未確認である。",
+      "refs": [
+        "toc",
+        "interview"
+      ]
+    },
+    {
+      "id": "decisions",
+      "heading": "組織の決定は、次の決定の条件になる",
+      "stance": "第3章｜組織と意味のシステム",
+      "body": "第3章には組織システムへの転回と、決定の自己産出という論点がある。架空の会社で新規採用の承認が下りると、求人の条件、面接担当、採否という別の決定が必要になる。採用された人も次の決定に関わる。組織を個人の集合だけとして見るより、決定が次の決定を可能にするつながりを見ると、担当者が交代しても続く仕組みを理解しやすい。これは用語の説明例である。",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "id": "meaning",
+      "heading": "同じ通知でも、何の決定として受け取るかで変わる",
+      "stance": "第3章｜因果と意味",
+      "body": "組織では発言や通知がどんな意味を持つのかが重要になる。たとえば上司のメールを単なる相談と受け取るか、正式な承認と受け取るかで次の行動は変わる。原因を問うことと、当事者にとっての意味を問うことを区別しながら関連づける。第3章の末尾はウェーバーとルーマンをこの問題から結び直す構成である。",
+      "refs": [
+        "toc",
+        "interview"
+      ]
+    },
+    {
+      "id": "history",
+      "heading": "一つの歴史法則ですべてを説明できない",
+      "stance": "終章｜百年の環",
+      "body": "著者の公開メッセージは、社会学が一世紀にわたり単一の歴史法則を前提とする見方から変化し、複数の近代やコミュニケーションに着目する方向を探ってきたと説明する。古典を読む目的は、古い理論をそのまま現代に当てはめることだけではない。問いを残しつつ、経験的な研究を通して理解を更新することにある。",
+      "refs": [
+        "author",
+        "interview"
+      ]
+    },
+    {
+      "id": "practice",
+      "heading": "組織が回らない理由を、誰か一人の能力に還元しない",
+      "stance": "全体｜応用のための読み方",
+      "body": "架空の職場で担当者が優秀でも、承認に必要な情報が届かず、誰が決めるのか曖昧なら仕事は止まる。反対に仕組みがあっても、担当者がそれをどう理解し行動するかを無視できない。組織の成り立ち、決定の連鎖、当事者の意味づけを分けて確かめると問題を具体化できる。これは本ガイド独自の応用例であり、本書の処方箋ではない。",
+      "refs": [
+        "toc",
+        "interview",
+        "author"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "weber",
+      "name": "ウェーバー",
+      "label": "資本主義と比較分析",
+      "explanation": "近代産業社会の成り立ちを問う。",
+      "example": "会社制度の異なる条件を比較する。",
+      "sectionIds": [
+        "capital",
+        "comparison"
+      ],
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "luhmann",
+      "name": "ルーマン",
+      "label": "組織と意味のシステム",
+      "explanation": "組織の決定やコミュニケーションに着目する。",
+      "example": "決定が次の決定の条件になる。",
+      "sectionIds": [
+        "decisions",
+        "meaning"
+      ],
+      "refs": [
+        "toc",
+        "author"
+      ]
+    },
+    {
+      "id": "capital",
+      "name": "資本主義の精神",
+      "label": "近代の組織を問う論点",
+      "explanation": "禁欲倫理と産業社会・会社との関係が第1章の主題。",
+      "example": "個人の勤勉さだけでは説明しない。",
+      "sectionIds": [
+        "capital"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "company",
+      "name": "会社制度",
+      "label": "比較の対象",
+      "explanation": "会社の成り立ちや条件を社会経済学的に考える。",
+      "example": "同じ名称の制度でも構造は違いうる。",
+      "sectionIds": [
+        "comparison"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "decision",
+      "name": "決定",
+      "label": "組織をつなぐ単位",
+      "explanation": "ある決定が別の決定を可能にする関係。",
+      "example": "採用承認から募集と選考へ。",
+      "sectionIds": [
+        "decisions"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "meaning",
+      "name": "意味",
+      "label": "行為や伝達の理解",
+      "explanation": "当事者が行為や伝達をどう理解するか。",
+      "example": "相談と正式な承認の区別。",
+      "sectionIds": [
+        "meaning"
+      ],
+      "refs": [
+        "toc",
+        "interview"
+      ]
+    },
+    {
+      "id": "cause",
+      "name": "因果",
+      "label": "条件と結果の関係",
+      "explanation": "比較や経験的なデータから社会の仕組みを説明する問い。",
+      "example": "制度の違いがどのような結果と結びつくか。",
+      "sectionIds": [
+        "comparison",
+        "meaning"
+      ],
+      "refs": [
+        "toc",
+        "interview"
+      ]
+    },
+    {
+      "id": "organization",
+      "name": "組織",
+      "label": "個人と決定の関係",
+      "explanation": "本書でウェーバーとルーマンを結ぶ主題。",
+      "example": "人が交代しても決定の関係が続く場合。",
+      "sectionIds": [
+        "decisions",
+        "practice"
+      ],
+      "refs": [
+        "toc",
+        "author"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "organization",
+      "to": "weber",
+      "label": "合理的組織の問い",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "organization",
+      "to": "luhmann",
+      "label": "組織システムへの転回",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "organization",
+      "to": "company",
+      "label": "組織の比較",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "organization",
+      "to": "decision",
+      "label": "決定の連鎖",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "organization",
+      "to": "meaning",
+      "label": "伝達と意味",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "weber",
+      "to": "capital",
+      "label": "資本主義の精神",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "weber",
+      "to": "cause",
+      "label": "比較と因果",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "luhmann",
+      "to": "meaning",
+      "label": "意味のシステム",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "cause",
+      "to": "meaning",
+      "label": "二人の理論の交差",
+      "refs": [
+        "toc"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "origins",
+      "title": "産業社会の成り立ち",
+      "summary": "ウェーバーと会社制度の比較を理解する。",
+      "sectionIds": [
+        "question",
+        "capital",
+        "comparison"
+      ],
+      "refs": [
+        "toc",
+        "interview"
+      ]
+    },
+    {
+      "id": "system",
+      "title": "決定と意味",
+      "summary": "組織を決定のつながりから考える。",
+      "sectionIds": [
+        "decisions",
+        "meaning"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "future",
+      "title": "社会学の更新",
+      "summary": "歴史の変化と現代の組織を考える。",
+      "sectionIds": [
+        "history",
+        "practice"
+      ],
+      "refs": [
+        "author",
+        "interview"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "organization",
+      "title": "組織をめぐる二人の問い",
+      "center": "organization",
+      "members": [
+        "weber",
+        "luhmann",
+        "company",
+        "decision",
+        "meaning"
+      ],
+      "note": "章構成から整理した比較の枠組み。理論の全体系を再現するものではない。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "個人の経験から組織の仕組みへ",
+      "steps": [
+        {
+          "label": "観察",
+          "text": "当事者の経験を知り、社会の仕組みを問う。",
+          "refs": [
+            "interview"
+          ]
+        },
+        {
+          "label": "比較",
+          "text": "会社制度やその成り立ちの違いを検討する。",
+          "refs": [
+            "toc"
+          ]
+        },
+        {
+          "label": "転回",
+          "text": "組織を決定と意味の関係から考える。",
+          "refs": [
+            "toc",
+            "author"
+          ]
+        }
+      ],
+      "limit": "公開資料に基づく読解の順序。各章の論証の完全な要約ではない。",
+      "refs": [
+        "toc",
+        "author",
+        "interview"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "organization",
+      "title": "個人だけを見る場合と、決定の連鎖も見る場合",
+      "context": "架空の会社で採用の承認後も仕事が進まない。",
+      "sides": [
+        {
+          "label": "個人の能力を見る",
+          "support": "担当者の経験や理解を確認できる。",
+          "limit": "誰が次の決定をするのか曖昧な場合は説明しきれない。",
+          "refs": [
+            "interview"
+          ]
+        },
+        {
+          "label": "決定のつながりを見る",
+          "support": "承認から募集、選考までの条件を確認できる。",
+          "limit": "当事者の経験や判断を無視してよいわけではない。",
+          "refs": [
+            "toc",
+            "interview"
+          ]
+        }
+      ],
+      "synthesis": "個人の判断と組織における決定の条件を区別して調べる。",
+      "sectionIds": [
+        "decisions",
+        "practice"
+      ],
+      "refs": [
+        "toc",
+        "interview"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "本書が中心に扱う二人の社会学者は誰か。",
+      "a": "マックス・ウェーバーとニクラス・ルーマン。",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    },
+    {
+      "q": "第2章の中心は何か。",
+      "a": "社会の比較分析と会社制度。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "q": "決定の連鎖を理解するための例は何か。",
+      "a": "採用承認が募集条件や選考という次の決定を必要にする。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "q": "著者がインタビューで重視する研究は何か。",
+      "a": "当事者に近い言葉で社会の仕組みを捉え、経験的データに基づく理論を用いる研究。",
+      "refs": [
+        "interview"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "序章・第1章",
+      "question": "産業社会の成り立ちをどう問うか。",
+      "state": "目次・著者公開資料による概略",
+      "refs": [
+        "toc",
+        "author"
+      ]
+    },
+    {
+      "label": "第2〜3章",
+      "question": "比較と組織の仕組みをどう理解するか。",
+      "state": "目次と著者インタビューによる論点整理",
+      "refs": [
+        "toc",
+        "interview"
+      ]
+    },
+    {
+      "label": "終章",
+      "question": "百年の社会学の変化をどう捉えるか。",
+      "state": "著者メッセージによる概略",
+      "refs": [
+        "author",
+        "toc"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "序章",
+      "title": "現代社会学の生成と展開",
+      "sectionIds": [
+        "question"
+      ],
+      "state": "partial",
+      "note": "章構成を確認。対象版本文は未取得。具体例は編集上の補助。",
+      "refs": [
+        "toc",
+        "author"
+      ]
+    },
+    {
+      "part": "第1章",
+      "title": "資本主義の精神の再訪",
+      "sectionIds": [
+        "capital"
+      ],
+      "state": "partial",
+      "note": "章構成を確認。対象版本文は未取得。具体例は編集上の補助。",
+      "refs": [
+        "toc",
+        "author"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "社会の比較分析",
+      "sectionIds": [
+        "comparison"
+      ],
+      "state": "partial",
+      "note": "章構成を確認。対象版本文は未取得。具体例は編集上の補助。",
+      "refs": [
+        "toc",
+        "author"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "組織と意味のシステム",
+      "sectionIds": [
+        "decisions",
+        "meaning"
+      ],
+      "state": "partial",
+      "note": "章構成を確認。対象版本文は未取得。具体例は編集上の補助。",
+      "refs": [
+        "toc",
+        "author"
+      ]
+    },
+    {
+      "part": "終章",
+      "title": "百年の環",
+      "sectionIds": [
+        "history",
+        "practice"
+      ],
+      "state": "partial",
+      "note": "章構成を確認。対象版本文は未取得。具体例は編集上の補助。",
+      "refs": [
+        "toc",
+        "author"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "question",
+      "sectionId": "question",
+      "claim": "著者は経験的データに基づく理論を重視する。",
+      "locator": "著者インタビュー40–48行",
+      "refs": [
+        "author",
+        "interview",
+        "toc"
+      ]
+    },
+    {
+      "id": "capital",
+      "sectionId": "capital",
+      "claim": "第1章は禁欲倫理と会社・社会を扱う。",
+      "locator": "CiNii目次の該当章。具体例と応用は本ガイドによる。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "comparison",
+      "sectionId": "comparison",
+      "claim": "第2章は会社制度の社会経済学を扱う。",
+      "locator": "CiNii目次の該当章。具体例と応用は本ガイドによる。",
+      "refs": [
+        "toc",
+        "interview"
+      ]
+    },
+    {
+      "id": "decisions",
+      "sectionId": "decisions",
+      "claim": "第3章は決定の自己産出を扱う。",
+      "locator": "CiNii目次の該当章。具体例と応用は本ガイドによる。",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "id": "meaning",
+      "sectionId": "meaning",
+      "claim": "第3章は因果と意味の交差を扱う。",
+      "locator": "CiNii目次の該当章。具体例と応用は本ガイドによる。",
+      "refs": [
+        "toc",
+        "interview"
+      ]
+    },
+    {
+      "id": "history",
+      "sectionId": "history",
+      "claim": "著者は百年の社会学の変化を論じる。",
+      "locator": "著者メッセージ30–34行",
+      "refs": [
+        "author",
+        "interview"
+      ]
+    },
+    {
+      "id": "practice",
+      "sectionId": "practice",
+      "claim": "個人と仕組みを区別する比較ができる。",
+      "locator": "CiNii目次の該当章。具体例と応用は本ガイドによる。",
+      "refs": [
+        "toc",
+        "interview",
+        "author"
+      ]
+    }
+  ],
+  "gaps": [
+    "対象版本文全編と各章の詳細な論証は未確認。",
+    "著者の具体的な歴史的事例や理論の定義を、目次や架空例から断定しない。"
+  ],
+  "seo": {
+    "title": "佐藤俊樹『社会学の新地平』要約・解説｜ウェーバーからルーマンへ",
+    "description": "佐藤俊樹『社会学の新地平』の要旨と全章構成を整理。ウェーバーの資本主義と会社制度、ルーマンの組織と意思決定、因果と意味の関係を具体例から考えます。",
+    "primaryKeyword": "社会学の新地平",
+    "intro": "組織はなぜ個人の意思だけでは説明できないのか。二人の社会学者をつなぐ本書の問いを整理します。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語",
+    "suggestSource": "Google候補8/8成功、副題付き1候補2ヒット",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。",
+    "keywords": [
+      {
+        "keyword": "社会学の新地平",
+        "normalized": "社会 学 の 新 地平",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 28,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "書名を特定"
+      },
+      {
+        "keyword": "社会学の新地平 佐藤俊樹",
+        "normalized": "社会 学 の 新 地平 佐藤 俊樹",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "社会学の新地平 要約",
+        "normalized": "社会 学 の 新 地平 要約",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "社会学の新地平 解説",
+        "normalized": "社会 学 の 新 地平 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "社会学の新地平 書評",
+        "normalized": "社会 学 の 新 地平 書評",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "ウェーバーからルーマンへ",
+        "normalized": "ウェーバー から ルーマン へ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "社会学の新地平 組織",
+        "normalized": "社会 学 の 新 地平 組織",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "社会学の新地平 感想",
+        "normalized": "社会 学 の 新 地平 感想",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "社会学の新地平",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "社会学の新地平",
+        "intent": "概念",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "社会学の新地平",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "社会学の新地平",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "社会学の新地平",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "社会学の新地平",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "社会学の新地平",
+        "intent": "章構成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "社会学の新地平",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "社会学の新地平",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "社会学の新地平",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-question",
+        "keyword": "社会学の新地平",
+        "intent": "社会を説明するには、個人の考えを聞くだけで十分か",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-capital",
+        "keyword": "社会学の新地平",
+        "intent": "資本主義の精神を、単なる勤勉さと同一視しない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-comparison",
+        "keyword": "社会学の新地平",
+        "intent": "似た会社でも、成り立ちが同じとは限らない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-decisions",
+        "keyword": "社会学の新地平",
+        "intent": "組織の決定は、次の決定の条件になる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-meaning",
+        "keyword": "社会学の新地平",
+        "intent": "同じ通知でも、何の決定として受け取るかで変わる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-history",
+        "keyword": "社会学の新地平",
+        "intent": "一つの歴史法則ですべてを説明できない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-practice",
+        "keyword": "社会学の新地平",
+        "intent": "組織が回らない理由を、誰か一人の能力に還元しない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-weber",
+        "keyword": "社会学の新地平",
+        "intent": "ウェーバー",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-luhmann",
+        "keyword": "社会学の新地平",
+        "intent": "ルーマン",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-capital",
+        "keyword": "社会学の新地平",
+        "intent": "資本主義の精神",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-company",
+        "keyword": "社会学の新地平",
+        "intent": "会社制度",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-decision",
+        "keyword": "社会学の新地平",
+        "intent": "決定",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-meaning",
+        "keyword": "社会学の新地平",
+        "intent": "意味",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-cause",
+        "keyword": "社会学の新地平",
+        "intent": "因果",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-organization",
+        "keyword": "社会学の新地平",
+        "intent": "組織",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-origins",
+        "keyword": "社会学の新地平",
+        "intent": "産業社会の成り立ち",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-system",
+        "keyword": "社会学の新地平",
+        "intent": "決定と意味",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-future",
+        "keyword": "社会学の新地平",
+        "intent": "社会学の更新",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://ci.nii.ac.jp/ncid/BD04683250?l=ja",
+        "note": "書誌・版元紹介。検索順位未確認。"
+      },
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033126551",
+        "note": "書誌・版元紹介。検索順位未確認。"
+      },
+      {
+        "url": "https://www.hanmoto.com/bd/isbn/9784004319948",
+        "note": "書誌・版元紹介。検索順位未確認。"
+      }
+    ],
+    "angle": "会社の決定の連鎖を身近な例で理解し、著者公開資料と目次由来の説明を区別する。"
+  }
+}

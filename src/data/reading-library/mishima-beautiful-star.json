@@ -1,0 +1,1010 @@
+{
+  "slug": "mishima-beautiful-star",
+  "title": "美しい星",
+  "author": "三島由紀夫",
+  "isbn": "9784101050133",
+  "edition": "新潮文庫（384頁）",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "1962年刊行の小説の主要場面と結末を対象とする入門。版元・文学館の概要、第三者紹介、研究抄録に基づく。対象版本文全編、研究本文、原書の章別構成は未確認。三つの区分は編集上の整理。映画版は対象外。ネタバレあり。",
+  "question": "自分を人類の外にいると考える人は、なぜ人類を救おうとするのか。",
+  "thesis": "宇宙人という自己認識を持つ一家の物語を通じ、自己を支える信念と、人類の存続をめぐる価値判断を問う。最後の円盤は、信念と現実の関係を再考させる。",
+  "thesisRefs": [
+    "museum",
+    "pub",
+    "study"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "美しい星",
+      "publisher": "新潮社",
+      "url": "https://www.shinchosha.co.jp/book/105013/",
+      "type": "版元紹介",
+      "evidenceClass": "書誌・概要",
+      "accessNote": "58、68–72行。大杉家、平和への働きかけ、羽黒一派、書誌。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "museum",
+      "title": "代表作品紹介 美しい星",
+      "publisher": "三島由紀夫文学館",
+      "url": "https://www.mishimayukio.jp/sakuhin36_2.html",
+      "type": "文学館資料",
+      "evidenceClass": "機関による作品概要",
+      "accessNote": "59–62行。初版、人物の対立、暁子の信念、結末。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "study",
+      "title": "홍윤표「三島由紀夫『美しい星』における〈想像された起源〉―純潔イデオロギーと純血主義―」",
+      "publisher": "日本近代学研究23 (2009), 47–68",
+      "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001322073",
+      "type": "研究抄録",
+      "evidenceClass": "抄録のみ",
+      "accessNote": "48行。想像された起源と戦後のアイデンティティの関係。本文未取得。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "plot",
+      "title": "『美しい星』あらすじ・考察",
+      "publisher": "不眠の子守唄",
+      "url": "https://moriishi.com/entry/a-beautiful-star/",
+      "type": "第三者の作品紹介",
+      "evidenceClass": "概要・限定的な引用表示",
+      "accessNote": "155–166行、168–172行。論争と結末の場面。書評者の独自解釈は事実として採用しない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "plot2",
+      "title": "美しい星のあらすじと結末",
+      "publisher": "小説あらすじ＆ネタバレ情報局",
+      "url": "https://ara-suji.com/novel/4445/",
+      "type": "第三者概要",
+      "evidenceClass": "検索表示による限定確認",
+      "accessNote": "人物名、息子の政治への関心、結末の概要。全文未確認。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "sections": [
+    {
+      "id": "family",
+      "heading": "自分を宇宙人だと思うと、世界の見え方が変わる",
+      "stance": "序盤｜自己認識",
+      "body": "大杉家は自分たちを地球外から来た存在と考えるようになる。大切なのは、出身についての信念が家族の行動の出発点になることだ。ふつうは家族の暮らしの内側から世の中を見るが、地球全体を外から眺めるという視点を得れば、所属する社会の常識も問い直せる。一方、その視点が正しいと信じる根拠も問われる。",
+      "refs": [
+        "museum",
+        "study"
+      ]
+    },
+    {
+      "id": "peace",
+      "heading": "地球の外から人間を見て、救う理由を探す",
+      "stance": "重一郎の活動",
+      "body": "父・重一郎は核兵器がもたらす危機を憂え、平和を求める活動をする。宇宙人という自己認識は、他人を見下すだけのものではなく、地球の将来を考える理由にもなる。ただし社会を外から見ることと、社会の人々が何を必要としているかを理解することは同じではない。",
+      "refs": [
+        "pub",
+        "museum"
+      ]
+    },
+    {
+      "id": "akiko",
+      "heading": "自分が信じていた物語に反する事実が現れたら",
+      "stance": "暁子の経験",
+      "body": "娘・暁子は同じ金星人を名乗る青年と関係を持つ。青年がその主張どおりの人物ではないと判明しても、暁子は自分の妊娠についての特別な説明を手放さない。この筋は、証拠に応じて信念を変えることと、信念に合う説明を作り直すことの差を考えさせる。本人の主張を客観的な生物学的事実と扱わない。",
+      "refs": [
+        "museum",
+        "study"
+      ]
+    },
+    {
+      "id": "familychoice",
+      "heading": "同じ信念を持っても、家族全員が同じことをするわけではない",
+      "stance": "中盤｜家族の役割",
+      "body": "大杉家の四人には共通の自己認識があるが、父は平和運動に向かい、息子・一雄は政治への関心を強める。暁子の問題は自分の出自と妊娠の説明に関わる。共通の世界観があっても、そこから何を優先するかは一人ずつ異なる。母・伊余子も含めて一家を単一の思想の代弁者とみなさない。",
+      "refs": [
+        "pub",
+        "plot2",
+        "study"
+      ]
+    },
+    {
+      "id": "haguro",
+      "heading": "同じ危機を見ても、救うべきだという結論にはならない",
+      "stance": "羽黒一派との対立",
+      "body": "羽黒らは人類を存続させるべきではないという立場を取る。大杉と羽黒は地球の危機を問題にする点では近いが、そこから導く結論は反対だ。相手の問題提起を理解することと、その結論に賛同することは分けられる。人類の消滅を正当化する主張ではなく、小説内の対立する立場として整理する。",
+      "refs": [
+        "museum",
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "id": "debate",
+      "heading": "事実についての議論だけでは、価値の争いは解けない",
+      "stance": "終盤｜論争",
+      "body": "大杉と羽黒の議論は、人類が生き続ける価値があるのかを問う。人間が矛盾した存在であることを認めても、矛盾があるから存在すべきでないという結論が自動的に出るわけではない。版元はこの論争を『カラマーゾフの兄弟』の大審問官に比肩する場面と紹介する。両作品の直接的な影響関係についてはここで確定しない。",
+      "refs": [
+        "pub",
+        "museum"
+      ]
+    },
+    {
+      "id": "ending",
+      "heading": "最後に円盤が現れても、すべてが説明されたわけではない",
+      "stance": "結末",
+      "body": "一家の信念が揺らいだところで、物語は円盤が目に入る場面へ至る。読者は、それまでの信念をどう考え直すべきかを問われる。しかし円盤の登場だけで、家族の出自や主張のすべてが確定するわけではない。その後の運命を断定せず、描かれている場面と、その意味についての読みを区別する。",
+      "refs": [
+        "museum",
+        "plot"
+      ]
+    },
+    {
+      "id": "identity",
+      "heading": "想像した起源によって自分を支えるという読み",
+      "stance": "研究の視点",
+      "body": "2009年の研究抄録は、実証できない起源の物語を自分の存在のよりどころとし、疑いが生じても物語を再構成していく点に注目する。戦後日本のアイデンティティとの関係を論じる研究だ。この見方はSFの設定を自己認識の問題へつなぐが、論文本文の論証は今回未確認であり、作者の唯一の意図ともみなさない。",
+      "refs": [
+        "study"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "juichiro",
+      "name": "大杉重一郎",
+      "label": "人類の存続を望む父",
+      "explanation": "地球の危機を憂えて平和運動をする。",
+      "example": "危機の認識から救済を選ぶ。",
+      "sectionIds": [
+        "peace",
+        "debate"
+      ],
+      "refs": [
+        "pub",
+        "museum"
+      ]
+    },
+    {
+      "id": "akiko",
+      "name": "暁子",
+      "label": "自己認識と妊娠をめぐる娘",
+      "explanation": "青年の素性についての認識が変わっても自分の説明を保つ。",
+      "example": "信念と反証の関係。",
+      "sectionIds": [
+        "akiko"
+      ],
+      "refs": [
+        "museum",
+        "study"
+      ]
+    },
+    {
+      "id": "iyoko",
+      "name": "伊余子",
+      "label": "大杉家の母",
+      "explanation": "家族の自己認識を共有する一人。",
+      "example": "一家の共通点と個々の違いを分ける。",
+      "sectionIds": [
+        "family",
+        "familychoice"
+      ],
+      "refs": [
+        "study",
+        "plot2"
+      ]
+    },
+    {
+      "id": "kazuo",
+      "name": "一雄",
+      "label": "政治に関心を持つ息子",
+      "explanation": "父とは異なる形で社会に関わろうとする。",
+      "example": "共通の信念から異なる活動が生じる。",
+      "sectionIds": [
+        "familychoice"
+      ],
+      "refs": [
+        "plot2"
+      ]
+    },
+    {
+      "id": "haguro",
+      "name": "羽黒一派",
+      "label": "人類救済に反対する側",
+      "explanation": "地球と人類の運命をめぐり重一郎と対立する。",
+      "example": "危機の認識と価値判断を区別する。",
+      "sectionIds": [
+        "haguro",
+        "debate"
+      ],
+      "refs": [
+        "museum",
+        "pub"
+      ]
+    },
+    {
+      "id": "origin",
+      "name": "想像された起源",
+      "label": "研究上の自己認識の概念",
+      "explanation": "証拠のない起源を自身の存在のよりどころにするという読み。",
+      "example": "疑いを受けて物語を再構成する。",
+      "sectionIds": [
+        "family",
+        "identity"
+      ],
+      "refs": [
+        "study"
+      ]
+    },
+    {
+      "id": "survival",
+      "name": "人類の存続",
+      "label": "価値判断の対立点",
+      "explanation": "人類の危機をどう評価し、将来をどう考えるかという問い。",
+      "example": "同じ危機認識でも判断は分かれる。",
+      "sectionIds": [
+        "peace",
+        "haguro",
+        "debate"
+      ],
+      "refs": [
+        "museum",
+        "pub"
+      ]
+    },
+    {
+      "id": "ufo",
+      "name": "円盤",
+      "label": "結末に現れる存在",
+      "explanation": "家族が見たものとその解釈を区別する必要がある。",
+      "example": "出現だけで全主張が証明されたとは限らない。",
+      "sectionIds": [
+        "ending"
+      ],
+      "refs": [
+        "museum",
+        "plot"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "juichiro",
+      "to": "akiko",
+      "label": "親子",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "from": "juichiro",
+      "to": "iyoko",
+      "label": "夫婦",
+      "refs": [
+        "plot2"
+      ]
+    },
+    {
+      "from": "juichiro",
+      "to": "kazuo",
+      "label": "親子・活動の違い",
+      "refs": [
+        "plot2"
+      ]
+    },
+    {
+      "from": "juichiro",
+      "to": "haguro",
+      "label": "人類の運命をめぐる論争",
+      "refs": [
+        "museum"
+      ]
+    },
+    {
+      "from": "juichiro",
+      "to": "survival",
+      "label": "存続を望む",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "from": "haguro",
+      "to": "survival",
+      "label": "存続に反対する",
+      "refs": [
+        "museum"
+      ]
+    },
+    {
+      "from": "akiko",
+      "to": "origin",
+      "label": "信念の維持をめぐる読み",
+      "refs": [
+        "study"
+      ]
+    },
+    {
+      "from": "origin",
+      "to": "ufo",
+      "label": "起源の物語と結末",
+      "refs": [
+        "study"
+      ]
+    },
+    {
+      "from": "juichiro",
+      "to": "ufo",
+      "label": "一家が出現を目にする",
+      "refs": [
+        "museum"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "self",
+      "title": "一家の自己認識",
+      "summary": "起源についての信念と個々の行動。",
+      "sectionIds": [
+        "family",
+        "akiko",
+        "familychoice"
+      ],
+      "refs": [
+        "museum",
+        "study",
+        "plot2"
+      ]
+    },
+    {
+      "id": "humanity",
+      "title": "人類を救うべきか",
+      "summary": "危機の認識と価値判断を区別する。",
+      "sectionIds": [
+        "peace",
+        "haguro",
+        "debate"
+      ],
+      "refs": [
+        "pub",
+        "museum"
+      ]
+    },
+    {
+      "id": "meaning",
+      "title": "結末と研究の視点",
+      "summary": "円盤の出現と信念の物語。",
+      "sectionIds": [
+        "ending",
+        "identity"
+      ],
+      "refs": [
+        "museum",
+        "study",
+        "plot"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "awareness",
+      "when": "序盤",
+      "event": "一家は宇宙人であると考えるようになる。",
+      "meaning": "自己認識の転換。",
+      "refs": [
+        "museum"
+      ]
+    },
+    {
+      "id": "peace",
+      "when": "中盤",
+      "event": "重一郎が平和運動を進める。",
+      "meaning": "信念が社会的な活動につながる。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "akiko",
+      "when": "中盤",
+      "event": "暁子は金星人を名乗る青年に出会う。",
+      "meaning": "信念と事実の関係が問われる。",
+      "refs": [
+        "museum"
+      ]
+    },
+    {
+      "id": "debate",
+      "when": "終盤",
+      "event": "重一郎と羽黒一派が論争する。",
+      "meaning": "地球の危機に対する価値判断が対立する。",
+      "refs": [
+        "museum"
+      ]
+    },
+    {
+      "id": "ending",
+      "when": "結末",
+      "event": "一家の前に円盤が現れる。",
+      "meaning": "それまでの出来事の意味を問い直す。",
+      "refs": [
+        "museum"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "family",
+      "title": "重一郎を中心とした関係",
+      "center": "juichiro",
+      "members": [
+        "akiko",
+        "iyoko",
+        "kazuo",
+        "haguro",
+        "survival",
+        "ufo"
+      ],
+      "note": "家族の共通する自己認識と、羽黒一派との価値判断の対立を区別する。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "信念と人類の運命",
+      "steps": [
+        {
+          "label": "自己認識",
+          "text": "一家が宇宙人として自分を理解する。",
+          "refs": [
+            "museum"
+          ]
+        },
+        {
+          "label": "行動",
+          "text": "重一郎が人類の存続を願って活動する。",
+          "refs": [
+            "pub"
+          ]
+        },
+        {
+          "label": "対立",
+          "text": "羽黒一派が異なる結論を提示する。",
+          "refs": [
+            "museum"
+          ]
+        },
+        {
+          "label": "結末",
+          "text": "円盤の出現により、それまでの信念の意味が問い直される。",
+          "refs": [
+            "museum",
+            "plot"
+          ]
+        }
+      ],
+      "limit": "概略から再構成した読み方であり、論争の全文や作者の意図を確定しない。",
+      "refs": [
+        "museum",
+        "pub",
+        "plot"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "debate",
+      "title": "危機の認識と価値判断の違い",
+      "context": "重一郎と羽黒一派の論争を読むための整理。",
+      "sides": [
+        {
+          "label": "重一郎の立場",
+          "support": "人類の危機を憂い、その存続を願う。",
+          "limit": "救済の願いが具体的な成功を保証するわけではない。",
+          "refs": [
+            "pub",
+            "museum"
+          ]
+        },
+        {
+          "label": "羽黒一派の立場",
+          "support": "人類の存続に否定的な判断を示す。",
+          "limit": "危機の認識だけで人類の消滅が正当化されるわけではない。",
+          "refs": [
+            "museum"
+          ]
+        }
+      ],
+      "synthesis": "同じ危機認識から反対の価値判断が生じうる。議論を理解することと結論に賛同することは別。",
+      "sectionIds": [
+        "peace",
+        "haguro",
+        "debate"
+      ],
+      "refs": [
+        "pub",
+        "museum"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "重一郎と羽黒一派の違いは何か。",
+      "a": "地球の運命を問題にするが、人類を存続させるべきかについて対立する。",
+      "refs": [
+        "museum"
+      ]
+    },
+    {
+      "q": "暁子の主張は客観的事実として確定しているか。",
+      "a": "本人の信念と物語上確認できる事実を分ける必要がある。",
+      "refs": [
+        "museum",
+        "study"
+      ]
+    },
+    {
+      "q": "円盤が現れれば、家族の起源に関するすべての信念が証明されるか。",
+      "a": "出現は描かれるが、その後の運命や全主張まで確定するとは限らない。",
+      "refs": [
+        "museum",
+        "plot"
+      ]
+    },
+    {
+      "q": "研究抄録の注目点は何か。",
+      "a": "想像された起源によって自己認識を支えることと戦後日本の関係。",
+      "refs": [
+        "study"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "序盤",
+      "question": "一家はどのように自己を捉え直すか。",
+      "state": "機関概要・研究抄録",
+      "refs": [
+        "museum",
+        "study"
+      ]
+    },
+    {
+      "label": "中盤",
+      "question": "信念はどのような行動につながるか。",
+      "state": "版元・第三者概要",
+      "refs": [
+        "pub",
+        "museum",
+        "plot2"
+      ]
+    },
+    {
+      "label": "終盤",
+      "question": "人類の運命と円盤は何を問うか。",
+      "state": "機関概要・第三者紹介",
+      "refs": [
+        "museum",
+        "plot"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "編集区分1",
+      "title": "一家の自己認識",
+      "sectionIds": [
+        "family",
+        "familychoice"
+      ],
+      "state": "partial",
+      "note": "原書の章題ではなく、確認した資料に基づく編集区分。本文全編未確認。",
+      "refs": [
+        "museum",
+        "study",
+        "plot2"
+      ]
+    },
+    {
+      "part": "編集区分2",
+      "title": "平和運動・暁子の経験",
+      "sectionIds": [
+        "peace",
+        "akiko"
+      ],
+      "state": "partial",
+      "note": "原書の章題ではなく、確認した資料に基づく編集区分。本文全編未確認。",
+      "refs": [
+        "pub",
+        "museum"
+      ]
+    },
+    {
+      "part": "編集区分3",
+      "title": "論争・結末・研究の視点",
+      "sectionIds": [
+        "haguro",
+        "debate",
+        "ending",
+        "identity"
+      ],
+      "state": "partial",
+      "note": "原書の章題ではなく、確認した資料に基づく編集区分。本文全編未確認。",
+      "refs": [
+        "museum",
+        "plot",
+        "study"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "family",
+      "sectionId": "family",
+      "claim": "一家は宇宙人という自己認識を持つ。",
+      "locator": "文学館62行・研究抄録48行",
+      "refs": [
+        "museum",
+        "study"
+      ]
+    },
+    {
+      "id": "peace",
+      "sectionId": "peace",
+      "claim": "重一郎は平和運動をする。",
+      "locator": "新潮社58行・文学館62行",
+      "refs": [
+        "pub",
+        "museum"
+      ]
+    },
+    {
+      "id": "akiko",
+      "sectionId": "akiko",
+      "claim": "暁子の信念は青年の素性が判明した後も維持される。",
+      "locator": "文学館62行・研究抄録48行",
+      "refs": [
+        "museum",
+        "study"
+      ]
+    },
+    {
+      "id": "familychoice",
+      "sectionId": "familychoice",
+      "claim": "家族は異なる活動をする。",
+      "locator": "第三者概要の検索表示、版元58行",
+      "refs": [
+        "pub",
+        "plot2",
+        "study"
+      ]
+    },
+    {
+      "id": "haguro",
+      "sectionId": "haguro",
+      "claim": "羽黒らは人類の存続について大杉と対立する。",
+      "locator": "文学館62行・版元58行",
+      "refs": [
+        "museum",
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "id": "debate",
+      "sectionId": "debate",
+      "claim": "人類救済の是非をめぐる論争がある。",
+      "locator": "版元58行・第三者紹介155行",
+      "refs": [
+        "pub",
+        "museum"
+      ]
+    },
+    {
+      "id": "ending",
+      "sectionId": "ending",
+      "claim": "円盤が現れるところで結末を迎える。",
+      "locator": "文学館62行・第三者紹介166行",
+      "refs": [
+        "museum",
+        "plot"
+      ]
+    },
+    {
+      "id": "identity",
+      "sectionId": "identity",
+      "claim": "研究抄録は想像された起源と戦後の自己認識を論じる。",
+      "locator": "KCI掲載研究抄録48行",
+      "refs": [
+        "study"
+      ]
+    }
+  ],
+  "gaps": [
+    "対象版本文全編・原書の章立て、論争の詳細と個々の人物の発言は未確認。三つの区分は編集上の整理。",
+    "研究は抄録のみ。第三者による作者の意図・結末以後の推測は事実として採用しない。映画版は対象外。"
+  ],
+  "seo": {
+    "title": "三島由紀夫『美しい星』あらすじ・解説｜人類救済の論争と結末",
+    "description": "三島由紀夫『美しい星』の小説のあらすじと結末を整理。大杉一家の自己認識、羽黒一派との論争、暁子の信念、最後の円盤から人類の存続と自分の起源を考えます。",
+    "primaryKeyword": "美しい星 三島由紀夫",
+    "intro": "宇宙人だと信じる一家はなぜ人類の存続を願うのか。人物と価値判断を分け、結末の意味を考えます。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語照合",
+    "suggestSource": "Google候補8/8成功、4候補。著者付きあらすじ・解説各3ヒット（別語順）。",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。近似語は合算しない。",
+    "keywords": [
+      {
+        "keyword": "美しい星 三島由紀夫",
+        "normalized": "美しい 星 三島 由紀夫",
+        "monthlySearches": 720,
+        "adsCompetitionIndex": 28,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "著者を特定し映画・一般語を区別"
+      },
+      {
+        "keyword": "三島由紀夫 美しい星",
+        "normalized": "三島 由紀夫 美しい 星",
+        "monthlySearches": 720,
+        "adsCompetitionIndex": 28,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "逆順の近似語、合算しない"
+      },
+      {
+        "keyword": "美しい星",
+        "normalized": "美しい 星",
+        "monthlySearches": 1000,
+        "adsCompetitionIndex": 3,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "映画なども混在"
+      },
+      {
+        "keyword": "美しい星 あらすじ",
+        "normalized": "美しい 星 あらすじ",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "小説の概要"
+      },
+      {
+        "keyword": "美しい星 小説",
+        "normalized": "美しい 星 小説",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 2,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "映画と区別"
+      },
+      {
+        "keyword": "美しい星 三島由紀夫 解説",
+        "normalized": "美しい 星 三島 由紀夫 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "美しい星 結末",
+        "normalized": "美しい 星 結末",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "美しい星 考察",
+        "normalized": "美しい 星 考察",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "人物・概念",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "構成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "美しい星 あらすじ",
+        "intent": "あらすじ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "論争の比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-family",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "自分を宇宙人だと思うと、世界の見え方が変わる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-peace",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "地球の外から人間を見て、救う理由を探す",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-akiko",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "自分が信じていた物語に反する事実が現れたら",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-familychoice",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "同じ信念を持っても、家族全員が同じことをするわけではない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-haguro",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "同じ危機を見ても、救うべきだという結論にはならない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-debate",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "事実についての議論だけでは、価値の争いは解けない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-ending",
+        "keyword": "美しい星 結末",
+        "intent": "最後に円盤が現れても、すべてが説明されたわけではない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-identity",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "想像した起源によって自分を支えるという読み",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-juichiro",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "大杉重一郎",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-akiko",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "暁子",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-iyoko",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "伊余子",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-kazuo",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "一雄",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-haguro",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "羽黒一派",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-origin",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "想像された起源",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-survival",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "人類の存続",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-ufo",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "円盤",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-self",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "一家の自己認識",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-humanity",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "人類を救うべきか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-meaning",
+        "keyword": "美しい星 三島由紀夫",
+        "intent": "結末と研究の視点",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.shinchosha.co.jp/book/105013/",
+        "note": "版元・文学館・研究抄録。検索順位未確認。"
+      },
+      {
+        "url": "https://www.mishimayukio.jp/sakuhin36_2.html",
+        "note": "版元・文学館・研究抄録。検索順位未確認。"
+      },
+      {
+        "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001322073",
+        "note": "版元・文学館・研究抄録。検索順位未確認。"
+      }
+    ],
+    "angle": "同じ宇宙人という自己認識から対立する価値判断が生まれる点と、暁子の信念、結末の円盤を区別して理解する。"
+  }
+}

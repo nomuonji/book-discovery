@@ -1,0 +1,1178 @@
+{
+  "slug": "tanemura-uniforms",
+  "title": "ぺてん師列伝 あるいは制服の研究",
+  "author": "種村季弘",
+  "isbn": "9784006020682",
+  "edition": "岩波現代文庫 文芸68（2003年）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "全12章の目次・書誌、ベルリン市のケペニック事件資料を使う読書案内。対象版本文全編、各章の詳細な論証、個別人物の同定は未取得。章題と史実、ガイド独自の読解の問いを区別する。犯罪の手順は扱わない。",
+  "question": "制服や肩書きが人に権威を与えるのはなぜか。",
+  "thesis": "制服や社会的役割、身分、貨幣などの主題から、社会が権威と信用を認める条件を考える。人物の奇抜さにとどまらず、制度の側に目を向ける読解の入口を示す。",
+  "thesisRefs": [
+    "toc",
+    "museum"
+  ],
+  "sources": [
+    {
+      "id": "toc",
+      "title": "ぺてん師列伝 : あるいは制服の研究",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BA61769414",
+      "type": "書誌・目次",
+      "evidenceClass": "全12章・内容説明",
+      "accessNote": "岩波現代文庫文芸68、2003年、iv+328頁。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "old",
+      "title": "ぺてん師列伝",
+      "publisher": "河出書房新社",
+      "url": "https://www.kawade.co.jp/np/isbn/9784309401591/",
+      "type": "旧版書誌",
+      "evidenceClass": "版の確認",
+      "accessNote": "河出文庫旧版。対象版と区別。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "museum",
+      "title": "Der Hauptmann von Köpenick",
+      "publisher": "ベルリン市博物館",
+      "url": "https://www.berlin.de/museum-treptow-koepenick/museen/hauptmannausstellung/",
+      "type": "博物館資料",
+      "evidenceClass": "歴史的背景",
+      "accessNote": "1906年の事件と後年の人物像。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "archive",
+      "title": "Historischer Bericht zum Hauptmann von Köpenick",
+      "publisher": "ベルリン市トレプトウ・ケペニック区",
+      "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2019/pressemitteilung.834275.php",
+      "type": "公的資料紹介",
+      "evidenceClass": "史料の所在",
+      "accessNote": "2019年の市長報告書に関する発表。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "heading": "制服はなぜ人の見方を変えるのか",
+      "stance": "全体｜問題設定",
+      "body": "副題は制服の研究であり、全12章には大尉、王子、法学博士、使者、貨幣など、社会的な役割や信用を表す主題が並ぶ。制服を着る個人の奇抜さだけでなく、その制服を権威として受け入れる社会の側を見ることが重要になる。本ガイドは書誌・目次と歴史資料に基づく読書案内で、本文の全章要約ではない。",
+      "refs": [
+        "toc",
+        "museum"
+      ]
+    },
+    {
+      "id": "captain",
+      "heading": "ケペニックの大尉： 制服と権威",
+      "stance": "第1章｜読解の入口",
+      "body": "1906年のケペニック事件を扱う。ベルリン市の博物館はヴィルヘルム・フォークトを歴史上の人物として紹介する。軍服が表す権威と、その権威を当然視する社会を考える入口になる。後年の喜劇的な人物像と実際の事件は区別する。",
+      "refs": [
+        "toc",
+        "museum",
+        "archive"
+      ]
+    },
+    {
+      "id": "headless",
+      "heading": "制服の無頭人： 役割と個人",
+      "stance": "第2章｜読解の入口",
+      "body": "制服が示す役割と、それを着る人の個性との関係を考える章題である。肩書きに接する際、人物そのものを見ているのか、それとも制度上の役割を見ているのかという問いが立つ。本文の具体的論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "wilhelm",
+      "heading": "二人のヴィルヘルム： 名前と社会的役割",
+      "stance": "第3章｜読解の入口",
+      "body": "同じ名前を持つ人物を対比する章題から、個人の名前と社会における地位の違いに目を向ける。章中の人物同定と具体的な対比は本文未取得のため断定しない。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "proletarian",
+      "heading": "贋のプロレタリア： 階級と表象",
+      "stance": "第4章｜読解の入口",
+      "body": "労働者階級という社会的な分類と人物像を扱う章。人がある集団に属すると認識されることと、実際の生活や立場が一致するかという問いが生まれる。本文の事例・結論は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "princepoor",
+      "heading": "王子と乞食： 身分と外見",
+      "stance": "第5章｜読解の入口",
+      "body": "身分の対照を示す章題である。外見だけで人の価値を判断することの問題を考える入口になる。特定の文学作品や歴史上の事件に関する種村の論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "prince",
+      "heading": "贋の王子： 血統と社会的承認",
+      "stance": "第6章｜読解の入口",
+      "body": "王子という身分を社会がどのようなものとして認めるか、という問いを考える。歴史上の具体的な人物や事件の経緯は確認できていない。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "sabine",
+      "heading": "女ぺてん師ザビーネの冒険： 人物評と社会",
+      "stance": "第7章｜読解の入口",
+      "body": "ザビーネという人物を題材とする章。人物の自己表現と、社会がその人物に与える評価を区別して読む入口になる。具体的な経歴と著者の評価は未取得。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "law",
+      "heading": "少女服の法学博士： 服装と職業",
+      "stance": "第8章｜読解の入口",
+      "body": "服装と専門職の肩書きが並置される章題である。外見、社会的役割、個人の能力が一致するとは限らないという問いを立てる。服装や性別表現そのものを欺瞞とみなさない。章の個別論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "budapest",
+      "heading": "ブダペストの赤と黒： 政治と人物像",
+      "stance": "第9章｜読解の入口",
+      "body": "ブダペストを舞台にする章題から、人物と政治的・歴史的背景の関係に注目する。赤と黒が具体的に何を指すのかは、本文が未取得のため断定しない。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "messenger",
+      "heading": "女闇公房の使者： 肩書きと代表性",
+      "stance": "第10章｜読解の入口",
+      "body": "使者という役割を扱う章。ある組織を代表するとされる立場と、その立場を認める社会の関係を問う入口である。人物の同定と事件の詳細は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "money1",
+      "heading": "贋金の作り方： 貨幣と信用",
+      "stance": "第11章｜読解の入口",
+      "body": "貨幣を題材にした章。貨幣が社会の信用によって価値を持つことと、信用を損なう行為の問題を考える入口とする。犯罪の実行手順は扱わない。著者の詳細な論証は未取得。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "money2",
+      "heading": "贋金の使い方： 制度と被害",
+      "stance": "第12章｜読解の入口",
+      "body": "前章とともに貨幣の問題を取り上げる。信用が失われると個人だけでなく取引や制度にも影響するという観点から読む。具体的な犯罪手順や回避方法は扱わない。本文の論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "synthesis",
+      "heading": "制服、肩書き、貨幣に共通する信用の問題",
+      "stance": "全体｜横断比較",
+      "body": "制服は役割を表し、肩書きは社会的な地位を表し、貨幣は取引を支える。いずれも他者が一定の意味を認めることによって機能する。これらを比較すると、社会的な信用と検証の関係を考えられる。これは章題から立てたガイド独自の比較であり、種村の本文の結論として断定しない。",
+      "refs": [
+        "toc",
+        "museum"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "uniform",
+      "name": "制服",
+      "label": "中心の主題",
+      "explanation": "社会的な役割を見える形で表すもの。",
+      "example": "軍服と制度上の役割。",
+      "sectionIds": [
+        "intro",
+        "captain",
+        "headless"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "authority",
+      "name": "権威",
+      "label": "社会制度",
+      "explanation": "役割や制度に認められる力。",
+      "example": "軍隊の権威を考える。",
+      "sectionIds": [
+        "captain",
+        "headless"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "status",
+      "name": "身分",
+      "label": "社会的分類",
+      "explanation": "個人を社会的な立場から捉えること。",
+      "example": "王子と乞食。",
+      "sectionIds": [
+        "proletarian",
+        "princepoor",
+        "prince"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "appearance",
+      "name": "外見と人物",
+      "label": "表象",
+      "explanation": "服装と個人の能力やあり方を区別する。",
+      "example": "法学博士と服装。",
+      "sectionIds": [
+        "law",
+        "sabine"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "identity",
+      "name": "個人と役割",
+      "label": "人物論",
+      "explanation": "名前や肩書きと実際の人物を分ける。",
+      "example": "二人のヴィルヘルム。",
+      "sectionIds": [
+        "wilhelm",
+        "messenger"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治と社会",
+      "label": "歴史的背景",
+      "explanation": "人物を取り巻く制度や歴史を考える。",
+      "example": "ブダペストを題材とする章。",
+      "sectionIds": [
+        "budapest"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "money",
+      "name": "貨幣",
+      "label": "制度と取引",
+      "explanation": "社会的な信用によって価値が支えられるもの。",
+      "example": "末尾の二章。",
+      "sectionIds": [
+        "money1",
+        "money2"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "trust",
+      "name": "信用",
+      "label": "横断的な問い",
+      "explanation": "社会が制度や役割に与える信頼。",
+      "example": "制服・肩書き・貨幣の比較。",
+      "sectionIds": [
+        "synthesis",
+        "money2"
+      ],
+      "refs": [
+        "toc"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "uniform",
+      "to": "authority",
+      "label": "役割を表す権威",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "uniform",
+      "to": "status",
+      "label": "社会的地位の表示",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "uniform",
+      "to": "appearance",
+      "label": "服装と人物の区別",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "uniform",
+      "to": "identity",
+      "label": "個人と役割の関係",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "authority",
+      "to": "politics",
+      "label": "制度の背景",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "authority",
+      "to": "trust",
+      "label": "承認と信用",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "trust",
+      "to": "money",
+      "label": "取引の信用",
+      "refs": [
+        "toc"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "uniform",
+      "title": "制服と役割",
+      "summary": "ケペニック事件から個人と制度の関係へ。",
+      "sectionIds": [
+        "intro",
+        "captain",
+        "headless",
+        "wilhelm"
+      ],
+      "refs": [
+        "toc",
+        "museum"
+      ]
+    },
+    {
+      "id": "identity",
+      "title": "身分と人物像",
+      "summary": "階級、王子、服装と人物。",
+      "sectionIds": [
+        "proletarian",
+        "princepoor",
+        "prince",
+        "sabine",
+        "law"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "trust",
+      "title": "政治・信用・貨幣",
+      "summary": "政治的背景と社会の信用。",
+      "sectionIds": [
+        "budapest",
+        "messenger",
+        "money1",
+        "money2",
+        "synthesis"
+      ],
+      "refs": [
+        "toc"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "uniform",
+      "title": "制服と社会的役割",
+      "center": "uniform",
+      "members": [
+        "authority",
+        "status",
+        "appearance",
+        "identity"
+      ],
+      "note": "目次から作成したガイド独自の関係図。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "外見から制度の問いへ",
+      "steps": [
+        {
+          "label": "制服",
+          "text": "ケペニック事件を歴史資料と区別しながら確認する。",
+          "refs": [
+            "toc",
+            "museum"
+          ]
+        },
+        {
+          "label": "役割",
+          "text": "身分や服装を扱う章題から人物と社会的役割を考える。",
+          "refs": [
+            "toc"
+          ]
+        },
+        {
+          "label": "信用",
+          "text": "貨幣を扱う章と比較し、社会的な承認を問う。",
+          "refs": [
+            "toc"
+          ]
+        }
+      ],
+      "limit": "本文の論証ではなく目次から立てた問い。",
+      "refs": [
+        "toc",
+        "museum"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "symbols",
+      "title": "制服と貨幣は何を表すか",
+      "context": "第1章と末尾二章を横断するガイド独自の比較。",
+      "sides": [
+        {
+          "label": "制服",
+          "support": "役割や制度上の地位を表す。",
+          "limit": "外見だけで権限の正しさを確定できるわけではない。",
+          "refs": [
+            "toc",
+            "museum"
+          ]
+        },
+        {
+          "label": "貨幣",
+          "support": "取引の価値を社会的信用によって支える。",
+          "limit": "犯罪の実行方法ではなく信用の問題として扱う。",
+          "refs": [
+            "toc"
+          ]
+        }
+      ],
+      "synthesis": "どちらも他者が意味や価値を認める社会的な仕組みを考える入口となる。",
+      "sectionIds": [
+        "captain",
+        "money1",
+        "money2",
+        "synthesis"
+      ],
+      "refs": [
+        "toc",
+        "museum"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "副題は何か。",
+      "a": "あるいは制服の研究。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "q": "ケペニック事件が起きた年はいつか。",
+      "a": "1906年。",
+      "refs": [
+        "museum"
+      ]
+    },
+    {
+      "q": "制服と肩書きからどのような問いを立てられるか。",
+      "a": "個人と制度上の役割はどう異なるか。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "q": "本文全12章の論証を確認したか。",
+      "a": "目次と一部の歴史資料は確認したが、本文全編は未取得。",
+      "refs": [
+        "toc",
+        "museum"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "全12章",
+      "question": "制服、身分、人物、貨幣をめぐる主題。",
+      "state": "目次・書誌",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "label": "ケペニック事件",
+      "question": "史実と人物像。",
+      "state": "ベルリン市資料",
+      "refs": [
+        "museum",
+        "archive"
+      ]
+    },
+    {
+      "label": "横断比較",
+      "question": "権威と社会的信用。",
+      "state": "ガイド独自の読解の問い",
+      "refs": [
+        "toc",
+        "museum"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1章",
+      "title": "ケペニックの大尉",
+      "sectionIds": [
+        "captain"
+      ],
+      "state": "partial",
+      "note": "章題と歴史資料を確認。本文未取得。",
+      "refs": [
+        "toc",
+        "museum",
+        "archive"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "制服の無頭人",
+      "sectionIds": [
+        "headless"
+      ],
+      "state": "partial",
+      "note": "章題確認。本文・個別論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "二人のヴィルヘルム",
+      "sectionIds": [
+        "wilhelm"
+      ],
+      "state": "partial",
+      "note": "章題確認。本文・個別論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "第4章",
+      "title": "贋のプロレタリア",
+      "sectionIds": [
+        "proletarian"
+      ],
+      "state": "partial",
+      "note": "章題確認。本文・個別論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "第5章",
+      "title": "王子と乞食",
+      "sectionIds": [
+        "princepoor"
+      ],
+      "state": "partial",
+      "note": "章題確認。本文・個別論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "第6章",
+      "title": "贋の王子",
+      "sectionIds": [
+        "prince"
+      ],
+      "state": "partial",
+      "note": "章題確認。本文・個別論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "第7章",
+      "title": "女ぺてん師ザビーネの冒険",
+      "sectionIds": [
+        "sabine"
+      ],
+      "state": "partial",
+      "note": "章題確認。本文・個別論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "第8章",
+      "title": "少女服の法学博士",
+      "sectionIds": [
+        "law"
+      ],
+      "state": "partial",
+      "note": "章題確認。本文・個別論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "第9章",
+      "title": "ブダペストの赤と黒",
+      "sectionIds": [
+        "budapest"
+      ],
+      "state": "partial",
+      "note": "章題確認。本文・個別論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "第10章",
+      "title": "女闇公房の使者",
+      "sectionIds": [
+        "messenger"
+      ],
+      "state": "partial",
+      "note": "章題確認。本文・個別論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "第11章",
+      "title": "贋金の作り方",
+      "sectionIds": [
+        "money1"
+      ],
+      "state": "partial",
+      "note": "章題確認。本文・個別論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "第12章",
+      "title": "贋金の使い方",
+      "sectionIds": [
+        "money2"
+      ],
+      "state": "partial",
+      "note": "章題確認。本文・個別論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "全体",
+      "title": "導入と横断比較",
+      "sectionIds": [
+        "intro",
+        "synthesis"
+      ],
+      "state": "partial",
+      "note": "ガイド独自の比較。",
+      "refs": [
+        "toc",
+        "museum"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "intro",
+      "sectionId": "intro",
+      "claim": "副題は制服の研究、全12章。",
+      "locator": "CiNii目次。読解の問いはガイド独自。",
+      "refs": [
+        "toc",
+        "museum"
+      ]
+    },
+    {
+      "id": "captain",
+      "sectionId": "captain",
+      "claim": "ケペニック事件は1906年。",
+      "locator": "ベルリン市博物館の事件紹介。",
+      "refs": [
+        "toc",
+        "museum",
+        "archive"
+      ]
+    },
+    {
+      "id": "headless",
+      "sectionId": "headless",
+      "claim": "制服の無頭人という章が収録される。",
+      "locator": "CiNii目次。読解の問いはガイド独自。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "wilhelm",
+      "sectionId": "wilhelm",
+      "claim": "二人のヴィルヘルムという章が収録される。",
+      "locator": "CiNii目次。読解の問いはガイド独自。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "proletarian",
+      "sectionId": "proletarian",
+      "claim": "贋のプロレタリアという章が収録される。",
+      "locator": "CiNii目次。読解の問いはガイド独自。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "princepoor",
+      "sectionId": "princepoor",
+      "claim": "王子と乞食という章が収録される。",
+      "locator": "CiNii目次。読解の問いはガイド独自。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "prince",
+      "sectionId": "prince",
+      "claim": "贋の王子という章が収録される。",
+      "locator": "CiNii目次。読解の問いはガイド独自。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "sabine",
+      "sectionId": "sabine",
+      "claim": "女ぺてん師ザビーネの冒険という章が収録される。",
+      "locator": "CiNii目次。読解の問いはガイド独自。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "law",
+      "sectionId": "law",
+      "claim": "少女服の法学博士という章が収録される。",
+      "locator": "CiNii目次。読解の問いはガイド独自。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "budapest",
+      "sectionId": "budapest",
+      "claim": "ブダペストの赤と黒という章が収録される。",
+      "locator": "CiNii目次。読解の問いはガイド独自。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "messenger",
+      "sectionId": "messenger",
+      "claim": "女闇公房の使者という章が収録される。",
+      "locator": "CiNii目次。読解の問いはガイド独自。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "money1",
+      "sectionId": "money1",
+      "claim": "贋金の作り方という章が収録される。",
+      "locator": "CiNii目次。読解の問いはガイド独自。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "money2",
+      "sectionId": "money2",
+      "claim": "贋金の使い方という章が収録される。",
+      "locator": "CiNii目次。読解の問いはガイド独自。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "synthesis",
+      "sectionId": "synthesis",
+      "claim": "目次に制服・身分・貨幣の主題がある。",
+      "locator": "CiNii目次。読解の問いはガイド独自。",
+      "refs": [
+        "toc",
+        "museum"
+      ]
+    }
+  ],
+  "gaps": [
+    "対象版本文全編、各章の具体的論証、個別人物の同定は未取得。",
+    "章題をもとにした読解の入口であり、全章の要約とは異なる。"
+  ],
+  "seo": {
+    "title": "種村季弘『ぺてん師列伝 あるいは制服の研究』解説｜制服と権威",
+    "description": "種村季弘『ぺてん師列伝 あるいは制服の研究』の全12章の主題を整理。ケペニックの大尉、身分、肩書き、貨幣を通じて、制服と権威、社会的信用の関係を考えます。",
+    "primaryKeyword": "ペテン師列伝",
+    "intro": "制服や肩書きが人に与える権威を、目次とケペニック事件の歴史資料から考える読書案内です。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語",
+    "suggestSource": "Google候補8/8成功1件、副題付き2ヒット",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。",
+    "keywords": [
+      {
+        "keyword": "ぺてん師列伝",
+        "normalized": "ぺてん師 列伝",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "ぺてん師列伝 種村季弘",
+        "normalized": "ぺてん師 列伝 種村 季 弘",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "ぺてん師列伝 要約",
+        "normalized": "ぺてん師 列伝 要約",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "ぺてん師列伝 解説",
+        "normalized": "ぺてん師 列伝 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "ぺてん師列伝 書評",
+        "normalized": "ぺてん師 列伝 書評",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "ぺてん師列伝 感想",
+        "normalized": "ぺてん師 列伝 感想",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "ペテン師列伝",
+        "normalized": "ペテン師 列伝",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "表記違いの書名検索"
+      },
+      {
+        "keyword": "ぺてん師列伝 内容",
+        "normalized": "ぺてん師 列伝 内容",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "ぺてん師列伝 あるいは制服の研究",
+        "normalized": "ぺてん師 列伝 あるいは制服の研究",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "候補に出た副題付き書名"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "ペテン師列伝",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "ペテン師列伝",
+        "intent": "概念",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "ペテン師列伝",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "ペテン師列伝",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "ペテン師列伝",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "ペテン師列伝",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "ペテン師列伝",
+        "intent": "章構成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "ペテン師列伝",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "ペテン師列伝",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "ペテン師列伝",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-intro",
+        "keyword": "ペテン師列伝",
+        "intent": "制服はなぜ人の見方を変えるのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-captain",
+        "keyword": "ペテン師列伝",
+        "intent": "ケペニックの大尉： 制服と権威",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-headless",
+        "keyword": "ペテン師列伝",
+        "intent": "制服の無頭人： 役割と個人",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-wilhelm",
+        "keyword": "ペテン師列伝",
+        "intent": "二人のヴィルヘルム： 名前と社会的役割",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-proletarian",
+        "keyword": "ペテン師列伝",
+        "intent": "贋のプロレタリア： 階級と表象",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-princepoor",
+        "keyword": "ペテン師列伝",
+        "intent": "王子と乞食： 身分と外見",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-prince",
+        "keyword": "ペテン師列伝",
+        "intent": "贋の王子： 血統と社会的承認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-sabine",
+        "keyword": "ペテン師列伝",
+        "intent": "女ぺてん師ザビーネの冒険： 人物評と社会",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-law",
+        "keyword": "ペテン師列伝",
+        "intent": "少女服の法学博士： 服装と職業",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-budapest",
+        "keyword": "ペテン師列伝",
+        "intent": "ブダペストの赤と黒： 政治と人物像",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-messenger",
+        "keyword": "ペテン師列伝",
+        "intent": "女闇公房の使者： 肩書きと代表性",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-money1",
+        "keyword": "ペテン師列伝",
+        "intent": "贋金の作り方： 貨幣と信用",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-money2",
+        "keyword": "ペテン師列伝",
+        "intent": "贋金の使い方： 制度と被害",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-synthesis",
+        "keyword": "ペテン師列伝",
+        "intent": "制服、肩書き、貨幣に共通する信用の問題",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-uniform",
+        "keyword": "ペテン師列伝",
+        "intent": "制服",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-authority",
+        "keyword": "ペテン師列伝",
+        "intent": "権威",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-status",
+        "keyword": "ペテン師列伝",
+        "intent": "身分",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-appearance",
+        "keyword": "ペテン師列伝",
+        "intent": "外見と人物",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-identity",
+        "keyword": "ペテン師列伝",
+        "intent": "個人と役割",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-politics",
+        "keyword": "ペテン師列伝",
+        "intent": "政治と社会",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-money",
+        "keyword": "ペテン師列伝",
+        "intent": "貨幣",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-trust",
+        "keyword": "ペテン師列伝",
+        "intent": "信用",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-uniform",
+        "keyword": "ペテン師列伝",
+        "intent": "制服と役割",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-identity",
+        "keyword": "ペテン師列伝",
+        "intent": "身分と人物像",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-trust",
+        "keyword": "ペテン師列伝",
+        "intent": "政治・信用・貨幣",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://ci.nii.ac.jp/ncid/BA61769414",
+        "note": "書誌・公的歴史資料。検索順位未確認。"
+      },
+      {
+        "url": "https://www.kawade.co.jp/np/isbn/9784309401591/",
+        "note": "書誌・公的歴史資料。検索順位未確認。"
+      },
+      {
+        "url": "https://www.berlin.de/museum-treptow-koepenick/museen/hauptmannausstellung/",
+        "note": "書誌・公的歴史資料。検索順位未確認。"
+      },
+      {
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2019/pressemitteilung.834275.php",
+        "note": "書誌・公的歴史資料。検索順位未確認。"
+      }
+    ],
+    "angle": "関連作品との差別化として制服と社会的役割に焦点を当てる。"
+  }
+}

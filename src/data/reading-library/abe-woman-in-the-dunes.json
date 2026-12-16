@@ -1,0 +1,988 @@
+{
+  "slug": "abe-woman-in-the-dunes",
+  "title": "砂の女",
+  "author": "安部公房",
+  "isbn": "9784101121154",
+  "edition": "新潮文庫（288頁）",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "小説全体の主要場面と結末を対象とする入門。新潮社の紹介、第三者あらすじ、田中裕之の研究抄録を照合。本文全編・研究論文本文は未取得。以下の三つの区分は編集上の整理であり、原書の章立てではない。映画版は対象外。ネタバレあり。",
+  "question": "なぜ帰りたい男は、帰れる可能性が生まれてもすぐ帰らないのか。",
+  "thesis": "砂穴に強制的に留められた男が、脱出を求める生活から自分の関心を持つ生活へ変わる。外へ出る自由と現在の活動を選ぶ自由の違いを問うが、強制への適応と解放は同一視しない。",
+  "thesisRefs": [
+    "pub",
+    "plot",
+    "study"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "砂の女",
+      "publisher": "新潮社",
+      "url": "https://www.shinchosha.co.jp/book/112115/",
+      "type": "版元紹介",
+      "evidenceClass": "書誌・概要",
+      "accessNote": "58、68–74行。主人公の拘束、村人と女の関係、書誌を確認。本文未取得。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "plot",
+      "title": "砂の女",
+      "publisher": "名作をよむ",
+      "url": "https://meisaku.page/suna-no-onna/",
+      "type": "作品概要",
+      "evidenceClass": "第三者のあらすじ",
+      "accessNote": "58–75、114–116行。結末と主要場面。対象版本文ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "study",
+      "title": "田中裕之『砂の女』論 : その意味と位置",
+      "publisher": "日本文学35(12), 29–42 (1986)",
+      "url": "https://www.jstage.jst.go.jp/article/nihonbungaku/35/12/35_KJ00009905723/_article/-char/ja",
+      "type": "研究抄録",
+      "evidenceClass": "抄録のみ",
+      "accessNote": "56行。定着を当然とする固定観念からの解放という解釈。論文本文未確認。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "sections": [
+    {
+      "id": "trap",
+      "heading": "旅先の一泊が、帰れない生活に変わる",
+      "stance": "序盤｜拘束",
+      "body": "昆虫を探しに来た男は砂穴にある家に泊まる。翌日には帰る手段を奪われている。村が必要としているのは砂を取り除く人手だが、男はその生活を選んでいない。村にとっての必要性と、男に対する強制をまず区別する。",
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "id": "sand",
+      "heading": "何度働いても終わらない仕事",
+      "stance": "序盤〜中盤｜砂掻き",
+      "body": "砂を取り除かなければ家が埋まってしまうため、仕事を止めることが難しい。成果を積み上げて終える仕事とは違い、生活を続けるために同じ作業を繰り返す。たとえば毎日の掃除にも終点はないが、そこに自由な選択があるかどうかで意味は異なる。砂掻きを単なる勤労の美談として読まない。",
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "id": "village",
+      "heading": "共同体を守ることは、個人を閉じ込める理由になるか",
+      "stance": "中盤｜村の仕組み",
+      "body": "家を維持するという目的は村人には切実でも、男の移動や生活を制限することの正当化にはならない。水の供給を村が握るため、男の交渉力は小さい。この設定は、共同の利益を語る人と、そのために負担を負わされる人の違いを考えるきっかけになる。",
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "id": "woman",
+      "heading": "男が帰りたい場所と、女が守りたい生活",
+      "stance": "中盤｜二人の関係",
+      "body": "男には帰るべき外の生活があり、女には今いる家を維持する必要がある。同じ穴の中にいる二人でも、自由や安全の条件は同じではない。女が住み続けることを男の拘束への全面的な同意とみなしたり、逆に二人が生活を共にすることで拘束が正当になったと考えたりする必要はない。",
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "id": "escape",
+      "heading": "脱出することと、安全に生活できることは別",
+      "stance": "中盤｜抵抗",
+      "body": "男は脱出を試みるが失敗し、再び穴へ戻される。ここで自由は単に外へ移動できるかという問題ではなく、移動した先で安全に暮らせるかという問題にもなる。これは閉じ込められることを受け入れた方がよいという教訓ではない。自由を実行できる条件の問題だ。",
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "id": "water",
+      "heading": "自分で試せることが増えると、時間の意味も変わる",
+      "stance": "終盤｜水の装置",
+      "body": "男は砂から水を得る工夫に関心を持つ。砂掻きは外から課された反復作業だが、装置の研究には自分で問いを立て、工夫する余地がある。作業の目的を自分で持てることが、同じ場所にいる時間の感じ方を変える。技術的な工夫だけで社会の強制がなくなったわけではない。",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "ending",
+      "heading": "出られるのに、なぜすぐ出ないのか",
+      "stance": "終盤｜結末",
+      "body": "女が治療のため搬送された後、外へ出るための梯子が残る。男はそれでもすぐには逃げず、発見したことを村人に伝える方へ関心を向ける。外の社会からは後に失踪者として扱われる。この結末は、男が以前と違う目的を持ったことを示すが、自由を完全に回復したのか、強制に適応したのかは一つに決めなくてよい。",
+      "refs": [
+        "plot",
+        "study"
+      ]
+    },
+    {
+      "id": "interpretation",
+      "heading": "自由になったという読みと、適応したという読み",
+      "stance": "全体｜解釈",
+      "body": "田中裕之の研究抄録は、本作を定着を当然視する観念からの解放という方向で捉える。これは単に男が村を改革する物語と読むこととは異なる。本ガイドでは、外へ出る自由と、現在の場所で自分の関心を持つ自由を比べる。ただし選択できない環境への適応を無条件に肯定しない。作品の結末が解決したことと、解決しなかったことを区別する。",
+      "refs": [
+        "study",
+        "plot"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "man",
+      "name": "男",
+      "label": "外から来た主人公",
+      "explanation": "村で拘束され、帰還を望むが、終盤で関心の向かう先が変わる。",
+      "example": "移動の自由と、日常の活動を選ぶ自由。",
+      "sectionIds": [
+        "trap",
+        "ending"
+      ],
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "id": "woman",
+      "name": "女",
+      "label": "家を維持する住人",
+      "explanation": "砂穴の生活を続ける必要があり、男とは置かれた条件が異なる。",
+      "example": "同じ場所にいても守りたいものは違う。",
+      "sectionIds": [
+        "woman"
+      ],
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "id": "village",
+      "name": "村人",
+      "label": "共同生活と強制",
+      "explanation": "砂を除く人手を求め、男の脱出を妨げる。",
+      "example": "共同の利益と個人の権利の衝突。",
+      "sectionIds": [
+        "village",
+        "trap"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "sand",
+      "name": "砂",
+      "label": "生活の物理的条件",
+      "explanation": "家を脅かすため、繰り返し取り除く必要がある。",
+      "example": "一度終えれば済む仕事ではない。",
+      "sectionIds": [
+        "sand"
+      ],
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "id": "labor",
+      "name": "砂掻き",
+      "label": "終わらない維持労働",
+      "explanation": "家を維持するための反復作業。",
+      "example": "暮らすために必要な仕事と本人の選択。",
+      "sectionIds": [
+        "sand",
+        "village"
+      ],
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "id": "escape",
+      "name": "脱出",
+      "label": "移動できる条件",
+      "explanation": "男が帰ろうとする試み。",
+      "example": "穴の外へ出ることと帰還することは異なる。",
+      "sectionIds": [
+        "escape",
+        "ending"
+      ],
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "water",
+      "name": "水の装置",
+      "label": "自分で持つ研究の目的",
+      "explanation": "男が砂から水を得ることに関心を持つ。",
+      "example": "課された作業とは異なる試行錯誤。",
+      "sectionIds": [
+        "water",
+        "ending"
+      ],
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "freedom",
+      "name": "自由",
+      "label": "移動と活動の選択",
+      "explanation": "本ガイドで比較する二つの側面。",
+      "example": "外へ出られることと、何をしたいかを決められること。",
+      "sectionIds": [
+        "interpretation",
+        "ending"
+      ],
+      "refs": [
+        "study",
+        "plot"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "man",
+      "to": "woman",
+      "label": "生活を共にする",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "from": "man",
+      "to": "village",
+      "label": "拘束される",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "from": "sand",
+      "to": "labor",
+      "label": "維持作業を必要とする",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "from": "woman",
+      "to": "labor",
+      "label": "家を守る",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "from": "man",
+      "to": "escape",
+      "label": "帰還を試みる",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "from": "man",
+      "to": "water",
+      "label": "新たな関心を持つ",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "from": "man",
+      "to": "freedom",
+      "label": "選択の変化",
+      "refs": [
+        "study"
+      ]
+    },
+    {
+      "from": "village",
+      "to": "labor",
+      "label": "人手を求める",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "from": "water",
+      "to": "freedom",
+      "label": "活動を選ぶ余地という読み",
+      "refs": [
+        "plot"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "constraint",
+      "title": "拘束と生活条件",
+      "summary": "砂、維持労働、共同体の利害を理解する。",
+      "sectionIds": [
+        "trap",
+        "sand",
+        "village",
+        "woman"
+      ],
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "id": "change",
+      "title": "抵抗から関心の変化へ",
+      "summary": "脱出の失敗と水の装置が持つ意味を考える。",
+      "sectionIds": [
+        "escape",
+        "water"
+      ],
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "meaning",
+      "title": "結末と自由",
+      "summary": "解放と適応の両方の読みを区別する。",
+      "sectionIds": [
+        "ending",
+        "interpretation"
+      ],
+      "refs": [
+        "plot",
+        "study"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "arrival",
+      "when": "序盤",
+      "event": "昆虫採集に出かけた男が村の家に泊まる。",
+      "meaning": "日常の旅行から異常な状況へ。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "trap",
+      "when": "翌日",
+      "event": "帰る手段を奪われる。",
+      "meaning": "共同体の必要と個人の自由の衝突。",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "labor",
+      "when": "中盤",
+      "event": "砂掻きの生活を強いられる。",
+      "meaning": "維持労働と生活の条件。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "escape",
+      "when": "中盤",
+      "event": "脱出は失敗し、男は戻される。",
+      "meaning": "移動の自由の制約。",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "water",
+      "when": "終盤",
+      "event": "水を得る工夫に関心を持つ。",
+      "meaning": "自分で目的を設定する余地。",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "end",
+      "when": "結末",
+      "event": "梯子が残るが帰還を急がない。後に失踪と扱われる。",
+      "meaning": "本人の選択と外部の社会的な扱いのずれ。",
+      "refs": [
+        "plot"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "man",
+      "title": "男と生活条件",
+      "center": "man",
+      "members": [
+        "woman",
+        "village",
+        "escape",
+        "water",
+        "freedom"
+      ],
+      "note": "男の関心の変化を、拘束が正当化されたという結論とは区別する。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "結末までの変化",
+      "steps": [
+        {
+          "label": "拘束",
+          "text": "男は村に留められ、砂掻きを強いられる。",
+          "refs": [
+            "pub"
+          ]
+        },
+        {
+          "label": "抵抗",
+          "text": "帰還を求めるが、脱出に失敗する。",
+          "refs": [
+            "plot"
+          ]
+        },
+        {
+          "label": "関心",
+          "text": "水を得る工夫に自ら関心を持つ。",
+          "refs": [
+            "plot"
+          ]
+        },
+        {
+          "label": "結末",
+          "text": "帰還を延期する選択を自由と適応の両面から考える。",
+          "refs": [
+            "plot",
+            "study"
+          ]
+        }
+      ],
+      "limit": "物語の概略と研究抄録に基づく読み方。作者の意図や男の心理を一つに断定しない。",
+      "refs": [
+        "pub",
+        "plot",
+        "study"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "freedom",
+      "title": "結末を二通りに読む",
+      "context": "梯子が残った時点で男がすぐ帰らないという選択。",
+      "sides": [
+        {
+          "label": "自分の目的を持つ自由",
+          "support": "水の装置という関心を得て、以前の帰還だけを目的とする状態から変化した。",
+          "limit": "拘束が終わったことや完全な自由を得たことまでは示さない。",
+          "refs": [
+            "plot",
+            "study"
+          ]
+        },
+        {
+          "label": "強制への適応",
+          "support": "長く制限された生活の中で、選択や関心の範囲が変わったとも読める。",
+          "limit": "男の変化をすべて諦めとみなすと、水の研究に対する自発性が見えにくい。",
+          "refs": [
+            "plot"
+          ]
+        }
+      ],
+      "synthesis": "本人に新しい目的ができたことと、強制された環境が正当かどうかは別の問題。",
+      "sectionIds": [
+        "water",
+        "ending",
+        "interpretation"
+      ],
+      "refs": [
+        "plot",
+        "study"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "村が砂掻きを必要とすることは、男を拘束することを正当化するか。",
+      "a": "必要性と個人への強制は別に考える。",
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "q": "砂掻きと水の研究の違いは何か。",
+      "a": "前者は生活維持のため強いられた仕事で、後者には男自身が関心を持って工夫する余地がある。",
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "q": "男は結末で直ちに帰還するか。",
+      "a": "帰還を急がず、水の装置への関心を優先する。",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "q": "結末を自由の回復とだけ読めるか。",
+      "a": "自分の目的を持つことと、強制への適応の両面を区別できる。",
+      "refs": [
+        "plot",
+        "study"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "序盤",
+      "question": "どのように拘束されるか。",
+      "state": "版元紹介・第三者概要",
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "label": "中盤",
+      "question": "村の生活と脱出をどう理解するか。",
+      "state": "第三者概要",
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "label": "終盤",
+      "question": "水と結末は自由の意味をどう変えるか。",
+      "state": "第三者概要・研究抄録",
+      "refs": [
+        "plot",
+        "study"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "編集区分1",
+      "title": "旅行・拘束・砂掻き",
+      "sectionIds": [
+        "trap",
+        "sand",
+        "village"
+      ],
+      "state": "partial",
+      "note": "原書の章題ではなく、第三者資料で確認できた主要場面の編集上の区分。本文全編未確認。",
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "part": "編集区分2",
+      "title": "二人の生活・脱出",
+      "sectionIds": [
+        "woman",
+        "escape"
+      ],
+      "state": "partial",
+      "note": "原書の章題ではなく、第三者資料で確認できた主要場面の編集上の区分。本文全編未確認。",
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "part": "編集区分3",
+      "title": "水の装置・結末",
+      "sectionIds": [
+        "water",
+        "ending",
+        "interpretation"
+      ],
+      "state": "partial",
+      "note": "原書の章題ではなく、第三者資料で確認できた主要場面の編集上の区分。本文全編未確認。",
+      "refs": [
+        "plot",
+        "study"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "trap",
+      "sectionId": "trap",
+      "claim": "男は砂穴の家に閉じ込められる。",
+      "locator": "新潮社紹介58行、第三者概要58–75行。",
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "id": "sand",
+      "sectionId": "sand",
+      "claim": "砂を取り除く生活を続ける。",
+      "locator": "新潮社紹介58行、第三者概要58–75行。",
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "id": "village",
+      "sectionId": "village",
+      "claim": "村人は男の脱出を妨げる。",
+      "locator": "新潮社紹介58行、第三者概要58–75行。",
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "id": "woman",
+      "sectionId": "woman",
+      "claim": "男と女の生活条件が異なる。",
+      "locator": "新潮社紹介58行、第三者概要58–75行。",
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "id": "escape",
+      "sectionId": "escape",
+      "claim": "男の脱出は失敗する。",
+      "locator": "第三者概要114–116行。解釈は本ガイドの説明。",
+      "refs": [
+        "pub",
+        "plot"
+      ]
+    },
+    {
+      "id": "water",
+      "sectionId": "water",
+      "claim": "男は砂から水を得る装置に関心を持つ。",
+      "locator": "第三者概要114–116行。解釈は本ガイドの説明。",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "ending",
+      "sectionId": "ending",
+      "claim": "帰還可能性が生じても男は帰還を急がない。",
+      "locator": "第三者概要114–116行。解釈は本ガイドの説明。",
+      "refs": [
+        "plot",
+        "study"
+      ]
+    },
+    {
+      "id": "interpretation",
+      "sectionId": "interpretation",
+      "claim": "田中の研究抄録は定着を当然視する観念からの解放として読む。",
+      "locator": "田中裕之1986年論文抄録56行。論証本文未確認。",
+      "refs": [
+        "study",
+        "plot"
+      ]
+    }
+  ],
+  "gaps": [
+    "対象版本文全編と原書の章立ては未確認。三区分は編集上の整理。",
+    "田中裕之論文は抄録のみ確認。映画版と小説版を混同しない。"
+  ],
+  "seo": {
+    "title": "安部公房『砂の女』あらすじ・解説｜結末と二つの自由",
+    "description": "安部公房『砂の女』のあらすじを結末まで整理。砂掻きの労働、水の装置、男が脱出を急がなくなる理由から、自由と強制への適応の違いを考えます。",
+    "primaryKeyword": "砂の女 あらすじ",
+    "intro": "帰りたい男が、帰れる可能性を得てもすぐには帰らない。物語の転換点を時系列から理解し、結末の二つの読み方を比べます。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語照合",
+    "suggestSource": "Google候補8/8成功、28候補。映画・舞台意図は区別。",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。映画と小説の意図を区別する。",
+    "keywords": [
+      {
+        "keyword": "砂の女 あらすじ",
+        "normalized": "砂 の 女 あらすじ",
+        "monthlySearches": 1300,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "primary",
+        "reason": "小説の筋と結末を理解"
+      },
+      {
+        "keyword": "砂の女",
+        "normalized": "砂 の 女",
+        "monthlySearches": 12100,
+        "adsCompetitionIndex": 3,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "映画・舞台の意図も混在"
+      },
+      {
+        "keyword": "砂の女 安部公房",
+        "normalized": "砂 の 女 安部 公房",
+        "monthlySearches": 1600,
+        "adsCompetitionIndex": 7,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "著者を特定"
+      },
+      {
+        "keyword": "砂の女 解説",
+        "normalized": "砂 の 女 解説",
+        "monthlySearches": 90,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "作品の解釈"
+      },
+      {
+        "keyword": "砂の女 結末",
+        "normalized": "砂 の 女 結末",
+        "monthlySearches": 50,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "終盤の意味"
+      },
+      {
+        "keyword": "砂の女 考察",
+        "normalized": "砂 の 女 考察",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "自由と適応の比較"
+      },
+      {
+        "keyword": "砂の女 水",
+        "normalized": "砂 の 女 水",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "砂の女 意味",
+        "normalized": "砂 の 女 意味",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "砂の女 あらすじ",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "砂の女 解説",
+        "intent": "人物・概念",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "砂の女 解説",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "砂の女 解説",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "砂の女 解説",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "砂の女 解説",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "砂の女 解説",
+        "intent": "構成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "砂の女 解説",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "砂の女 あらすじ",
+        "intent": "あらすじ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "砂の女 考察",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "砂の女 解説",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-trap",
+        "keyword": "砂の女 解説",
+        "intent": "旅先の一泊が、帰れない生活に変わる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-sand",
+        "keyword": "砂の女 解説",
+        "intent": "何度働いても終わらない仕事",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-village",
+        "keyword": "砂の女 解説",
+        "intent": "共同体を守ることは、個人を閉じ込める理由になるか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-woman",
+        "keyword": "砂の女 解説",
+        "intent": "男が帰りたい場所と、女が守りたい生活",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-escape",
+        "keyword": "砂の女 解説",
+        "intent": "脱出することと、安全に生活できることは別",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-water",
+        "keyword": "砂の女 水",
+        "intent": "自分で試せることが増えると、時間の意味も変わる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-ending",
+        "keyword": "砂の女 結末",
+        "intent": "出られるのに、なぜすぐ出ないのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-interpretation",
+        "keyword": "砂の女 考察",
+        "intent": "自由になったという読みと、適応したという読み",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-man",
+        "keyword": "砂の女 解説",
+        "intent": "男",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-woman",
+        "keyword": "砂の女 解説",
+        "intent": "女",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-village",
+        "keyword": "砂の女 解説",
+        "intent": "村人",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-sand",
+        "keyword": "砂の女 解説",
+        "intent": "砂",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-labor",
+        "keyword": "砂の女 解説",
+        "intent": "砂掻き",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-escape",
+        "keyword": "砂の女 解説",
+        "intent": "脱出",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-water",
+        "keyword": "砂の女 水",
+        "intent": "水の装置",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-freedom",
+        "keyword": "砂の女 解説",
+        "intent": "自由",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-constraint",
+        "keyword": "砂の女 解説",
+        "intent": "拘束と生活条件",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-change",
+        "keyword": "砂の女 解説",
+        "intent": "抵抗から関心の変化へ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-meaning",
+        "keyword": "砂の女 解説",
+        "intent": "結末と自由",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.shinchosha.co.jp/book/112115/",
+        "note": "版元・作品概要・研究抄録。検索順位未確認。"
+      },
+      {
+        "url": "https://meisaku.page/suna-no-onna/",
+        "note": "版元・作品概要・研究抄録。検索順位未確認。"
+      },
+      {
+        "url": "https://www.jstage.jst.go.jp/article/nihonbungaku/35/12/35_KJ00009905723/_article/-char/ja",
+        "note": "版元・作品概要・研究抄録。検索順位未確認。"
+      }
+    ],
+    "angle": "拘束と労働、水の装置による関心の変化を時系列で読み、自由と適応を同一視しない。"
+  }
+}

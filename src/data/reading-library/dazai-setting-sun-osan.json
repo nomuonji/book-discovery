@@ -1,0 +1,1149 @@
+{
+  "slug": "dazai-setting-sun-osan",
+  "title": "斜陽 他一篇",
+  "author": "太宰治",
+  "isbn": "9784003109038",
+  "edition": "岩波文庫（1988年）",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "岩波文庫の収録作『斜陽』全8章と『おさん』を対象にする。青空文庫の別底本による公開原文の章境界・主要場面・結末を照合。岩波版の異同と全編逐語照合は未実施。結末のネタバレ、自死・戦争・依存への言及あり。",
+  "question": "戦後の社会と家族の変化の中で、二人の女性はどんな生き方を考えるのか。",
+  "thesis": "旧家の没落と家族の喪失を描く『斜陽』、戦後の夫婦と家庭を描く『おさん』は、女性の語りを通して既成の道徳と生活の関係を問う。二人の革命という言葉の意味は異なる。",
+  "thesisRefs": [
+    "sun",
+    "osan"
+  ],
+  "sources": [
+    {
+      "id": "toc",
+      "title": "斜陽 他一篇",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BN02188920?l=ja",
+      "type": "書誌・目次",
+      "evidenceClass": "収録作品・版",
+      "accessNote": "岩波文庫1988年版。斜陽・おさんを収録。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "sun",
+      "title": "斜陽",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/000035/files/1565_8559.html",
+      "type": "公開原文",
+      "evidenceClass": "原文・全8章",
+      "accessNote": "新潮文庫底本。主要箇所と章境界を照合。岩波版との異同未確認。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "osan",
+      "title": "おさん",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/000035/files/305_20174.html",
+      "type": "公開原文",
+      "evidenceClass": "原文・短篇",
+      "accessNote": "ちくま文庫『太宰治全集9』底本。冒頭、会話、結末を照合。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "one",
+      "heading": "母の食卓と没落した家",
+      "stance": "斜陽 第一章",
+      "body": "かず子は母の自然な食事の所作に気品を見る。終戦後に東京の家を売り、母娘は伊豆の山荘に移る。爵位や形式的な礼儀と、かず子が母に感じる気品は別のものとして描かれる。蛇の卵をめぐる場面には母を傷つけることへの不安も現れる。",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "two",
+      "heading": "慣れない生活と火事騒ぎ",
+      "stance": "斜陽 第二章",
+      "body": "かず子は不注意から火事を起こしかけ、近所の人々に助けを求める。かつての生活を支えていた環境が失われ、生活上の責任を自分で引き受ける必要が生まれる。母娘の短い安穏は直治の帰還を前に終わりへ向かう。",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "three",
+      "heading": "直治の苦しみと夕顔日誌",
+      "stance": "斜陽 第三章",
+      "body": "弟の直治は戦地から帰還するが、東京で作家の上原と過ごす。かず子は弟のノートを読み、薬物依存に苦しんだ時期の文章や、理念と現実の人間との隔たりへの反発に触れる。直治の文章はかず子の語りとは区別された声である。",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "four",
+      "heading": "上原に送る三通の手紙",
+      "stance": "斜陽 第四章",
+      "body": "かず子は以前から心を寄せていた上原に手紙を書き、自分の願いを伝えようとする。母の病状のために上京できないなか、恋と子供を持つという希望が、生活を変える目標になっていく。相手の同意や責任とは別に、かず子自身の願望として読む。",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "five",
+      "heading": "返事のない手紙と母の死",
+      "stance": "斜陽 第五章",
+      "body": "三通の手紙に返事が来ず、かず子は孤立を感じる。母の病状は悪化し、かず子と直治に見守られて亡くなる。母が象徴していた旧来の家庭のあり方は、生活の基盤として維持できなくなる。",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "six",
+      "heading": "上原との再会と対照的な朝",
+      "stance": "斜陽 第六章",
+      "body": "母を失ったかず子は上原を訪ね、自分の恋を実現しようとする。二人の関係が進展した朝、直治の死が伝えられる。恋の成就と家族の喪失が隣り合うため、物語は単純な幸福な結末にならない。",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "seven",
+      "heading": "直治の遺書と階級への葛藤",
+      "stance": "斜陽 第七章",
+      "body": "直治は遺書で孤立や生きづらさを語り、自らを貴族と位置づける。旧階級を否定しようとした直治が最後にもその帰属を意識していることが、葛藤の深さを示す。これは苦境にある人物の言葉であって、死を肯定する一般的な結論ではない。",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "eight",
+      "heading": "かず子は子供と生きることを選ぶ",
+      "stance": "斜陽 第八章",
+      "body": "かず子は上原への最後の手紙で妊娠したことを伝え、結婚外で子を育てることを自らの道徳革命として位置づける。上原との安定した家庭が約束されたわけではない。かず子が自分の生き方を決めようとする一方、上原の妻への願いも残り、他者への影響という問題が消えない。",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "osan1",
+      "heading": "戦後の家庭と夫の変化",
+      "stance": "おさん 第一節",
+      "body": "三人の子供を育てる妻が語り手である。空襲と疎開、夫の失業と出版事業の失敗を経て、夫は帰宅しない夜が増える。妻の語りは戦後の貧しさだけでなく、家族関係の変化を伝える。",
+      "refs": [
+        "osan"
+      ]
+    },
+    {
+      "id": "osan2",
+      "heading": "夫婦の気まずさと妻の考え",
+      "stance": "おさん 中盤",
+      "body": "妻は夫に別の女性がいることを疑いながら、互いの苦しさを減らせないか考える。食事や会話の細部に子供たちも両親の緊張を感じている様子が描かれる。妻の思いやりと、夫が抱える問題の解決は同じではない。",
+      "refs": [
+        "osan"
+      ]
+    },
+    {
+      "id": "osan3",
+      "heading": "夫の死と妻の革命への批判",
+      "stance": "おさん 結末",
+      "body": "夫と以前の勤務先の女性記者が亡くなり、妻は三人の子を連れて遺体を引き取りに向かう。妻は悲壮な革命の言葉よりも、人が暮らしやすくなるような気持ちの変化を重視する。残された家族への責任を忘れた行為への批判が結末にある。",
+      "refs": [
+        "osan"
+      ]
+    },
+    {
+      "id": "compare",
+      "heading": "二人の女性が考える革命の違い",
+      "stance": "二作品の比較",
+      "body": "かず子は既成の道徳に抗して新しい生き方を求める。おさんの妻は悲壮な革命を批判し、関係の中の苦しさを減らすことを求める。両作品とも女性の一人称を通じて戦後の家族と道徳を問い直すが、同じ主張をしているとは限らない。",
+      "refs": [
+        "sun",
+        "osan"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "kazuko",
+      "name": "かず子",
+      "label": "斜陽の語り手",
+      "explanation": "母を支えながら自分の生き方を模索する。",
+      "example": "上原への手紙と子を育てる決意。",
+      "sectionIds": [
+        "one",
+        "four",
+        "eight"
+      ],
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "mother",
+      "name": "母",
+      "label": "旧来の生活の象徴",
+      "explanation": "かず子が気品を感じる母。",
+      "example": "食卓の所作。",
+      "sectionIds": [
+        "one",
+        "five"
+      ],
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "naoji",
+      "name": "直治",
+      "label": "かず子の弟",
+      "explanation": "階級と自己の帰属に葛藤する。",
+      "example": "夕顔日誌と遺書。",
+      "sectionIds": [
+        "three",
+        "seven"
+      ],
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "uehara",
+      "name": "上原",
+      "label": "作家",
+      "explanation": "直治の知人で、かず子が思いを寄せる人物。",
+      "example": "三通の手紙。",
+      "sectionIds": [
+        "four",
+        "six",
+        "eight"
+      ],
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "class",
+      "name": "階級",
+      "label": "戦後の変化",
+      "explanation": "家の経済と身分意識の変化。",
+      "example": "伊豆への移住。",
+      "sectionIds": [
+        "one",
+        "two",
+        "seven"
+      ],
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "wife",
+      "name": "おさんの妻",
+      "label": "短篇の語り手",
+      "explanation": "三人の子を育て、夫の変化を見つめる。",
+      "example": "夫への配慮と結末の批判。",
+      "sectionIds": [
+        "osan1",
+        "osan2",
+        "osan3"
+      ],
+      "refs": [
+        "osan"
+      ]
+    },
+    {
+      "id": "husband",
+      "name": "おさんの夫",
+      "label": "家族の一員",
+      "explanation": "失業と事業の失敗を経験し、家庭から離れていく。",
+      "example": "妻との気まずい会話。",
+      "sectionIds": [
+        "osan1",
+        "osan2"
+      ],
+      "refs": [
+        "osan"
+      ]
+    },
+    {
+      "id": "revolution",
+      "name": "革命",
+      "label": "共通の言葉",
+      "explanation": "二人の女性が異なる意味で用いる。",
+      "example": "生き方の選択と日常の苦しさの軽減。",
+      "sectionIds": [
+        "eight",
+        "osan3",
+        "compare"
+      ],
+      "refs": [
+        "sun",
+        "osan"
+      ]
+    },
+    {
+      "id": "family",
+      "name": "家族と責任",
+      "label": "横断主題",
+      "explanation": "自分の希望と他者の生活の関係。",
+      "example": "母娘、夫婦、子供。",
+      "sectionIds": [
+        "five",
+        "eight",
+        "osan1",
+        "osan3"
+      ],
+      "refs": [
+        "sun",
+        "osan"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "kazuko",
+      "to": "mother",
+      "label": "母娘",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "from": "kazuko",
+      "to": "naoji",
+      "label": "姉弟",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "from": "kazuko",
+      "to": "uehara",
+      "label": "恋と手紙",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "from": "kazuko",
+      "to": "class",
+      "label": "戦後の家の変化",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "from": "kazuko",
+      "to": "revolution",
+      "label": "道徳革命",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "from": "wife",
+      "to": "husband",
+      "label": "夫婦",
+      "refs": [
+        "osan"
+      ]
+    },
+    {
+      "from": "wife",
+      "to": "revolution",
+      "label": "悲壮な革命への批判",
+      "refs": [
+        "osan"
+      ]
+    },
+    {
+      "from": "wife",
+      "to": "family",
+      "label": "子供と生活",
+      "refs": [
+        "osan"
+      ]
+    },
+    {
+      "from": "revolution",
+      "to": "family",
+      "label": "生き方と責任",
+      "refs": [
+        "sun"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "decline",
+      "title": "旧家の没落",
+      "summary": "母娘の暮らしと直治の帰還。",
+      "sectionIds": [
+        "one",
+        "two",
+        "three"
+      ],
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "choice",
+      "title": "恋・喪失・選択",
+      "summary": "手紙、母と弟の死、結末。",
+      "sectionIds": [
+        "four",
+        "five",
+        "six",
+        "seven",
+        "eight"
+      ],
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "other",
+      "title": "おさんと二作品の比較",
+      "summary": "戦後の家族、夫婦の関係、革命の違い。",
+      "sectionIds": [
+        "osan1",
+        "osan2",
+        "osan3",
+        "compare"
+      ],
+      "refs": [
+        "osan",
+        "sun"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "move",
+      "when": "終戦後",
+      "event": "母娘が伊豆へ移住する。",
+      "meaning": "旧来の生活の変化。",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "return",
+      "when": "中盤",
+      "event": "直治が帰還し、かず子が上原へ手紙を送る。",
+      "meaning": "家族と恋の問題。",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "mother",
+      "when": "秋",
+      "event": "母が亡くなる。",
+      "meaning": "旧家の生活の終わり。",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "loss",
+      "when": "終盤",
+      "event": "かず子が上原と会い、直治の死を知る。",
+      "meaning": "希望と喪失の対比。",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "letter",
+      "when": "結末",
+      "event": "かず子は子供を育てる決意を伝える。",
+      "meaning": "道徳革命という自己理解。",
+      "refs": [
+        "sun"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "sun",
+      "title": "かず子の人間関係",
+      "center": "kazuko",
+      "members": [
+        "mother",
+        "naoji",
+        "uehara",
+        "class",
+        "revolution"
+      ],
+      "note": "斜陽の主要人物と主題。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "家族の変化から生き方の問いへ",
+      "steps": [
+        {
+          "label": "背景",
+          "text": "戦争後の経済と家庭の変化を描く。",
+          "refs": [
+            "sun",
+            "osan"
+          ]
+        },
+        {
+          "label": "葛藤",
+          "text": "かず子とおさんの妻はそれぞれ関係の中で苦しむ。",
+          "refs": [
+            "sun",
+            "osan"
+          ]
+        },
+        {
+          "label": "比較",
+          "text": "革命という言葉の異なる意味を考える。",
+          "refs": [
+            "sun",
+            "osan"
+          ]
+        }
+      ],
+      "limit": "語り手の考えを著者の直接的な主張と同一視しない。",
+      "refs": [
+        "sun",
+        "osan"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "revolution",
+      "title": "かず子とおさんの妻の革命",
+      "context": "両作品の結末の比較。",
+      "sides": [
+        {
+          "label": "かず子",
+          "support": "結婚外の出産と子育てを道徳革命と考える。",
+          "limit": "上原やその妻への影響という問題が残る。",
+          "refs": [
+            "sun"
+          ]
+        },
+        {
+          "label": "おさんの妻",
+          "support": "悲壮な言葉より生活を楽にする変化を重視する。",
+          "limit": "夫の死によって家族の苦しみは残る。",
+          "refs": [
+            "osan"
+          ]
+        }
+      ],
+      "synthesis": "二作品の語り手はともに道徳と現実の生活を問い直すが、同じ立場ではない。",
+      "sectionIds": [
+        "eight",
+        "osan3",
+        "compare"
+      ],
+      "refs": [
+        "sun",
+        "osan"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "かず子と母はどこへ移住するか。",
+      "a": "伊豆の山荘。",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "q": "直治のノートの題は何か。",
+      "a": "夕顔日誌。",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "q": "かず子の結末での選択は何か。",
+      "a": "生まれる子と生きていくこと。",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "q": "おさんの妻は革命をどう考えるか。",
+      "a": "人が暮らしやすくなるような変化を重視する。",
+      "refs": [
+        "osan"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "斜陽全8章",
+      "question": "家族の変化と結末。",
+      "state": "公開原文の主要箇所を照合",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "label": "おさん",
+      "question": "戦後の夫婦と妻の語り。",
+      "state": "公開原文の冒頭・中盤・結末を照合",
+      "refs": [
+        "osan"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "斜陽 1",
+      "title": "母の食卓と没落した家",
+      "sectionIds": [
+        "one"
+      ],
+      "state": "partial",
+      "note": "青空文庫の章境界・主要箇所を照合。岩波版との異同未確認。",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "part": "斜陽 2",
+      "title": "慣れない生活と火事騒ぎ",
+      "sectionIds": [
+        "two"
+      ],
+      "state": "partial",
+      "note": "青空文庫の章境界・主要箇所を照合。岩波版との異同未確認。",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "part": "斜陽 3",
+      "title": "直治の苦しみと夕顔日誌",
+      "sectionIds": [
+        "three"
+      ],
+      "state": "partial",
+      "note": "青空文庫の章境界・主要箇所を照合。岩波版との異同未確認。",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "part": "斜陽 4",
+      "title": "上原に送る三通の手紙",
+      "sectionIds": [
+        "four"
+      ],
+      "state": "partial",
+      "note": "青空文庫の章境界・主要箇所を照合。岩波版との異同未確認。",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "part": "斜陽 5",
+      "title": "返事のない手紙と母の死",
+      "sectionIds": [
+        "five"
+      ],
+      "state": "partial",
+      "note": "青空文庫の章境界・主要箇所を照合。岩波版との異同未確認。",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "part": "斜陽 6",
+      "title": "上原との再会と対照的な朝",
+      "sectionIds": [
+        "six"
+      ],
+      "state": "partial",
+      "note": "青空文庫の章境界・主要箇所を照合。岩波版との異同未確認。",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "part": "斜陽 7",
+      "title": "直治の遺書と階級への葛藤",
+      "sectionIds": [
+        "seven"
+      ],
+      "state": "partial",
+      "note": "青空文庫の章境界・主要箇所を照合。岩波版との異同未確認。",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "part": "斜陽 8",
+      "title": "かず子は子供と生きることを選ぶ",
+      "sectionIds": [
+        "eight"
+      ],
+      "state": "partial",
+      "note": "青空文庫の章境界・主要箇所を照合。岩波版との異同未確認。",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "part": "おさん",
+      "title": "短篇全体の主要展開",
+      "sectionIds": [
+        "osan1",
+        "osan2",
+        "osan3"
+      ],
+      "state": "partial",
+      "note": "公開原文の主要箇所を照合。",
+      "refs": [
+        "osan"
+      ]
+    },
+    {
+      "part": "比較",
+      "title": "二作品の革命",
+      "sectionIds": [
+        "compare"
+      ],
+      "state": "partial",
+      "note": "両作品の結末に基づくガイド独自の比較。",
+      "refs": [
+        "sun",
+        "osan"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "one",
+      "sectionId": "one",
+      "claim": "母の食卓と没落した家",
+      "locator": "第一章、4–26・109–131・210行",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "two",
+      "sectionId": "two",
+      "claim": "慣れない生活と火事騒ぎ",
+      "locator": "第二章、213–222・441–446行",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "three",
+      "sectionId": "three",
+      "claim": "直治の苦しみと夕顔日誌",
+      "locator": "第三章、516–531・641–642行",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "four",
+      "sectionId": "four",
+      "claim": "上原に送る三通の手紙",
+      "locator": "第四章、644–646・753–755行、第五章冒頭",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "five",
+      "sectionId": "five",
+      "claim": "返事のない手紙と母の死",
+      "locator": "第五章、757・1032–1033行",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "six",
+      "sectionId": "six",
+      "claim": "上原との再会と対照的な朝",
+      "locator": "第六章、1035–1036・1293–1301行",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "seven",
+      "sectionId": "seven",
+      "claim": "直治の遺書と階級への葛藤",
+      "locator": "第七章、1303–1311・1391–1397行",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "eight",
+      "sectionId": "eight",
+      "claim": "かず子は子供と生きることを選ぶ",
+      "locator": "第八章、1401–1409・1413–1427行",
+      "refs": [
+        "sun"
+      ]
+    },
+    {
+      "id": "osan1",
+      "sectionId": "osan1",
+      "claim": "戦後の家庭と夫の変化",
+      "locator": "第一節、3–26行",
+      "refs": [
+        "osan"
+      ]
+    },
+    {
+      "id": "osan2",
+      "sectionId": "osan2",
+      "claim": "夫婦の気まずさと妻の考え",
+      "locator": "第二節28–38行、中盤79–101行",
+      "refs": [
+        "osan"
+      ]
+    },
+    {
+      "id": "osan3",
+      "sectionId": "osan3",
+      "claim": "夫の死と妻の革命への批判",
+      "locator": "終盤144–146行",
+      "refs": [
+        "osan"
+      ]
+    },
+    {
+      "id": "compare",
+      "sectionId": "compare",
+      "claim": "二人の女性が考える革命の違い",
+      "locator": "第八章1413–1427行、おさん144–146行",
+      "refs": [
+        "sun",
+        "osan"
+      ]
+    }
+  ],
+  "gaps": [
+    "岩波版と青空文庫の底本は異なる。異同と全編の逐語照合は未実施。",
+    "公開原文の主要場面からの要約であり、語り手の意見を著者自身の立場とは断定しない。"
+  ],
+  "seo": {
+    "title": "太宰治『斜陽 他一篇』あらすじ・解説｜全8章とおさんの結末",
+    "description": "太宰治『斜陽』全8章と併録『おさん』の主要展開を青空文庫の原文から整理。かず子、母、直治、上原の関係と戦後の家族、二作品の革命という言葉の違いを解説します。",
+    "primaryKeyword": "斜陽 あらすじ",
+    "intro": "没落する旧家の娘かず子と戦後の家庭を守る妻。二作品の主要展開と結末を整理します。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語",
+    "suggestSource": "Google候補8/8成功14件",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。",
+    "keywords": [
+      {
+        "keyword": "斜陽 太宰治",
+        "normalized": "斜陽 太宰 治",
+        "monthlySearches": 6600,
+        "adsCompetitionIndex": 4,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "収録作品の理解の検索意図"
+      },
+      {
+        "keyword": "斜陽 あらすじ",
+        "normalized": "斜陽 あらすじ",
+        "monthlySearches": 1900,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "primary",
+        "reason": "収録作品の理解の検索意図"
+      },
+      {
+        "keyword": "斜陽 解説",
+        "normalized": "斜陽 解説",
+        "monthlySearches": 210,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "収録作品の理解の検索意図"
+      },
+      {
+        "keyword": "斜陽 要約",
+        "normalized": "斜陽 要約",
+        "monthlySearches": 50,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "収録作品の理解の検索意図"
+      },
+      {
+        "keyword": "斜陽 登場人物",
+        "normalized": "斜陽 登場 人物",
+        "monthlySearches": 110,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "収録作品の理解の検索意図"
+      },
+      {
+        "keyword": "おさん 太宰治",
+        "normalized": "お さん 太宰 治",
+        "monthlySearches": 110,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "収録作品の理解の検索意図"
+      },
+      {
+        "keyword": "斜陽 結末",
+        "normalized": "斜陽 結末",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "収録作品の理解の検索意図"
+      },
+      {
+        "keyword": "おさん 太宰治 あらすじ",
+        "normalized": "お さん 太宰 治 あらすじ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "斜陽 あらすじ",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "斜陽 あらすじ",
+        "intent": "人物と概念",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "斜陽 あらすじ",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "斜陽 あらすじ",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "斜陽 あらすじ",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "斜陽 あらすじ",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "斜陽 あらすじ",
+        "intent": "章構成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "斜陽 あらすじ",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "斜陽 あらすじ",
+        "intent": "時系列",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "斜陽 あらすじ",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "斜陽 あらすじ",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-one",
+        "keyword": "斜陽 あらすじ",
+        "intent": "母の食卓と没落した家",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-two",
+        "keyword": "斜陽 あらすじ",
+        "intent": "慣れない生活と火事騒ぎ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-three",
+        "keyword": "斜陽 あらすじ",
+        "intent": "直治の苦しみと夕顔日誌",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-four",
+        "keyword": "斜陽 あらすじ",
+        "intent": "上原に送る三通の手紙",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-five",
+        "keyword": "斜陽 あらすじ",
+        "intent": "返事のない手紙と母の死",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-six",
+        "keyword": "斜陽 あらすじ",
+        "intent": "上原との再会と対照的な朝",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-seven",
+        "keyword": "斜陽 あらすじ",
+        "intent": "直治の遺書と階級への葛藤",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-eight",
+        "keyword": "斜陽 あらすじ",
+        "intent": "かず子は子供と生きることを選ぶ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-osan1",
+        "keyword": "おさん 太宰治",
+        "intent": "戦後の家庭と夫の変化",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-osan2",
+        "keyword": "おさん 太宰治",
+        "intent": "夫婦の気まずさと妻の考え",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-osan3",
+        "keyword": "おさん 太宰治",
+        "intent": "夫の死と妻の革命への批判",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-compare",
+        "keyword": "斜陽 あらすじ",
+        "intent": "二人の女性が考える革命の違い",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-kazuko",
+        "keyword": "斜陽 あらすじ",
+        "intent": "かず子",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-mother",
+        "keyword": "斜陽 あらすじ",
+        "intent": "母",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-naoji",
+        "keyword": "斜陽 あらすじ",
+        "intent": "直治",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-uehara",
+        "keyword": "斜陽 あらすじ",
+        "intent": "上原",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-class",
+        "keyword": "斜陽 あらすじ",
+        "intent": "階級",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-wife",
+        "keyword": "おさん 太宰治",
+        "intent": "おさんの妻",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-husband",
+        "keyword": "おさん 太宰治",
+        "intent": "おさんの夫",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-revolution",
+        "keyword": "斜陽 あらすじ",
+        "intent": "革命",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-family",
+        "keyword": "斜陽 あらすじ",
+        "intent": "家族と責任",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-decline",
+        "keyword": "斜陽 あらすじ",
+        "intent": "旧家の没落",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-choice",
+        "keyword": "斜陽 あらすじ",
+        "intent": "恋・喪失・選択",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-other",
+        "keyword": "おさん 太宰治",
+        "intent": "おさんと二作品の比較",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://ci.nii.ac.jp/ncid/BN02188920?l=ja",
+        "note": "書誌・公開原文。検索順位未確認。"
+      },
+      {
+        "url": "https://www.aozora.gr.jp/cards/000035/files/1565_8559.html",
+        "note": "書誌・公開原文。検索順位未確認。"
+      },
+      {
+        "url": "https://www.aozora.gr.jp/cards/000035/files/305_20174.html",
+        "note": "書誌・公開原文。検索順位未確認。"
+      }
+    ],
+    "angle": "岩波文庫の併録作まで含め、二人の女性の語りと革命の違いを原文の主要箇所から比較する。"
+  }
+}

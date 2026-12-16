@@ -1,0 +1,1059 @@
+{
+  "slug": "endo-silence",
+  "title": "沈黙",
+  "author": "遠藤周作",
+  "isbn": "9784101123158",
+  "edition": "新潮文庫（1981年）",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "版元紹介、遠藤周作文学館の作品解説、研究論文2本を参照する読書案内。対象版本文全編は未取得。小説と映画の差異、本文の逐語的な確認、史実の独立検証は対象外。結末の情報を含む。",
+  "question": "自分の信仰を守ることと、他人の苦痛を止めることが衝突したとき、何が信仰を意味するのか。",
+  "thesis": "信仰の確かさと人の弱さを対立させるだけでは捉えられない物語。ロドリゴの決断と語りの変化に注目し、他者の苦痛、内面の信仰、裁きの関係を考える。",
+  "thesisRefs": [
+    "pub",
+    "museum",
+    "koshida",
+    "lee"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "沈黙",
+      "publisher": "新潮社",
+      "url": "https://www.shinchosha.co.jp/book/112315/",
+      "type": "対象版の書誌・紹介",
+      "evidenceClass": "書誌・作品概要",
+      "accessNote": "新潮文庫、1981年10月19日、ISBN9784101123158。原著本文は未取得。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "museum",
+      "title": "遠藤周作作品紹介",
+      "publisher": "長崎市遠藤周作文学館",
+      "url": "https://www.city.nagasaki.lg.jp/site/endou/6693.html",
+      "type": "作品解説",
+      "evidenceClass": "公的文学館の解説",
+      "accessNote": "成立の契機、主要人物と結末の概略。文学館の解釈と小説の原文を区別する。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "koshida",
+      "title": "遠藤周作『沈黙』論 — 語りにおける「裁き」の否定",
+      "publisher": "越田早央里／神戸大学",
+      "url": "https://da.lib.kobe-u.ac.jp/da/kernel/81011679/81011679.pdf",
+      "type": "研究論文",
+      "evidenceClass": "文学研究",
+      "accessNote": "国文学研究ノート58、2019年、1–14頁。語りの形式と裁きの関係を論じる。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "lee",
+      "title": "踏絵を踏むロドリゴ、あるいは〈知〉の超克",
+      "publisher": "李英和／城西国際大学",
+      "url": "https://www.jiu.ac.jp/files/user/education/books/pdf/832-16.pdf",
+      "type": "研究論文",
+      "evidenceClass": "文学研究",
+      "accessNote": "113頁以降。棄教の決断と西欧キリスト教の普遍性をめぐる解釈。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "setting",
+      "heading": "何を信じるかだけでなく、信仰が他者に何をもたらすか",
+      "stance": "導入",
+      "body": "禁教下の日本に入るポルトガル人司祭ロドリゴの目的は、恩師フェレイラの消息を確かめ、信仰を守ることにある。作品の問いはその決意が試されるところから始まる。歴史小説であるが、登場人物の言葉を当時の日本全体の意見と同一視しない。",
+      "refs": [
+        "pub",
+        "museum"
+      ]
+    },
+    {
+      "id": "silence",
+      "heading": "神が沈黙するとはどういうことか",
+      "stance": "中心主題",
+      "body": "苦しむ人がいるにもかかわらず、神がそれを止めてくれないという問いである。神の不在を証明する話に限定すると、主人公の行動を通して信仰と愛の関係を問う面を見落とす。読者自身の宗教的立場によっても受け止め方が異なる。",
+      "refs": [
+        "pub",
+        "lee"
+      ]
+    },
+    {
+      "id": "kichi",
+      "heading": "キチジローをどう見るか",
+      "stance": "人物",
+      "body": "キチジローは裏切りと赦しをめぐる問いを繰り返しロドリゴに突きつける。重要なのは、弱い人間を称賛すべきかという二択ではない。信仰を守れなかった人の行為を批判することと、その人のすべてを否定することは別ではないか、という問題である。",
+      "refs": [
+        "museum",
+        "koshida"
+      ]
+    },
+    {
+      "id": "ferreira",
+      "heading": "恩師フェレイラとの再会が持つ意味",
+      "stance": "人物",
+      "body": "すでに棄教したフェレイラは、司祭の信念と信徒が被る苦痛を対置する。ロドリゴにとって、自分が耐えればよいという問題ではなくなる。信仰を守ることと、他人を苦しみから救うことが衝突するように追い込まれる。これは迫害者によって作られた状況である。",
+      "refs": [
+        "museum",
+        "lee"
+      ]
+    },
+    {
+      "id": "ending",
+      "heading": "結末：踏絵を踏むという決断",
+      "stance": "結末を含む",
+      "body": "ロドリゴは踏絵を踏む。文学館の解説は、この行為を他者の痛みを引き受ける愛として読む。一方、教会の立場からは棄教という問題が残る。外から見える行為と本人の内面的な信仰を、同じ尺度で判断できるのかが作品の焦点になる。",
+      "refs": [
+        "museum",
+        "lee"
+      ]
+    },
+    {
+      "id": "voice",
+      "heading": "声を聞くことと、信仰の答えが確定すること",
+      "stance": "結末を含む",
+      "body": "踏絵の場面に現れる声は、沈黙という主題の重要な転換点である。これを神が客観的に語ったと確定してしまう読み方だけでは、主人公の内面と語りの複雑さを取り逃がす。越田の研究は語り手と主人公との距離に注意を向ける。",
+      "refs": [
+        "koshida",
+        "lee"
+      ]
+    },
+    {
+      "id": "narrative",
+      "heading": "書簡と記録が異なる視点を作る",
+      "stance": "語りの形式",
+      "body": "作品には司祭の書簡だけでなく、第三者による語りや日記形式の記述が置かれる。自己理解、周囲から見える行為、後世の記録は同じものではない。越田はこの形式の変化から、登場人物への最終的な評価が語り手に独占されない構造を考察している。",
+      "refs": [
+        "koshida"
+      ]
+    },
+    {
+      "id": "record",
+      "heading": "最後の役人日記をどう読むか",
+      "stance": "結末を含む・記録",
+      "body": "末尾の記録を読むと、外から記録できる行為と、本人にしか分からない信仰の距離が問題になる。作品の意味を主人公の心の中だけで完結させず、彼が社会の中でどう扱われたかも考える読書案内としたい。映画独自の演出を小説に持ち込まない。",
+      "refs": [
+        "koshida"
+      ]
+    },
+    {
+      "id": "culture",
+      "heading": "信仰と文化の関係を問う",
+      "stance": "思想",
+      "body": "日本でのキリスト教の受容は、本作品の重要な論点である。ただし、作中人物が述べる日本観を作者の最終結論と決めつけることはできない。李の研究は、西欧の教義が普遍的だと考えることと、実際の日本人の経験に向き合うことの関係を検討している。",
+      "refs": [
+        "pub",
+        "lee"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "rodrigo",
+      "name": "ロドリゴ",
+      "label": "主人公・司祭",
+      "explanation": "信念を守ることと他者の苦痛をめぐって葛藤する。",
+      "example": "踏絵をめぐる決断。",
+      "sectionIds": [
+        "ending"
+      ],
+      "refs": [
+        "museum",
+        "lee"
+      ]
+    },
+    {
+      "id": "kichi",
+      "name": "キチジロー",
+      "label": "弱さと赦し",
+      "explanation": "信仰を守れない人をどう受け止めるかという問い。",
+      "example": "裏切りを繰り返す人物への眼差し。",
+      "sectionIds": [
+        "kichi"
+      ],
+      "refs": [
+        "museum",
+        "koshida"
+      ]
+    },
+    {
+      "id": "ferreira",
+      "name": "フェレイラ",
+      "label": "先に棄教した恩師",
+      "explanation": "弟子に信仰と他者の苦痛の問題を突きつける。",
+      "example": "ロドリゴとの再会。",
+      "sectionIds": [
+        "ferreira"
+      ],
+      "refs": [
+        "museum",
+        "lee"
+      ]
+    },
+    {
+      "id": "inoue",
+      "name": "井上筑後守",
+      "label": "禁教を担う権力者",
+      "explanation": "迫害の制度を担う人物。",
+      "example": "司祭と信徒を棄教させる役人。",
+      "sectionIds": [
+        "setting"
+      ],
+      "refs": [
+        "pub",
+        "museum"
+      ]
+    },
+    {
+      "id": "silence",
+      "name": "神の沈黙",
+      "label": "苦痛と信仰",
+      "explanation": "苦しみに対して神が応答しないという問い。",
+      "example": "迫害を目の当たりにする司祭。",
+      "sectionIds": [
+        "silence"
+      ],
+      "refs": [
+        "pub",
+        "lee"
+      ]
+    },
+    {
+      "id": "apostasy",
+      "name": "棄教",
+      "label": "外的な行為と内面",
+      "explanation": "信仰を放棄したと見なされる行為と内的な信仰を区別する問題。",
+      "example": "踏絵を踏むという行為。",
+      "sectionIds": [
+        "ending"
+      ],
+      "refs": [
+        "museum",
+        "lee"
+      ]
+    },
+    {
+      "id": "voice",
+      "name": "声",
+      "label": "沈黙と語り",
+      "explanation": "主人公が受け止める声の意味。",
+      "example": "踏絵の場面。",
+      "sectionIds": [
+        "voice"
+      ],
+      "refs": [
+        "koshida",
+        "lee"
+      ]
+    },
+    {
+      "id": "record",
+      "name": "役人日記",
+      "label": "外部からの記録",
+      "explanation": "記録と内面の距離を考える形式。",
+      "example": "作品末尾の記述。",
+      "sectionIds": [
+        "record"
+      ],
+      "refs": [
+        "koshida"
+      ]
+    },
+    {
+      "id": "culture",
+      "name": "文化と信仰",
+      "label": "普遍性と受容",
+      "explanation": "教えと異なる文化に生きる人の経験の関係。",
+      "example": "日本への布教。",
+      "sectionIds": [
+        "culture"
+      ],
+      "refs": [
+        "pub",
+        "lee"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "rodrigo",
+      "to": "kichi",
+      "label": "弱さへの眼差し",
+      "refs": [
+        "museum",
+        "koshida"
+      ]
+    },
+    {
+      "from": "rodrigo",
+      "to": "ferreira",
+      "label": "恩師と弟子",
+      "refs": [
+        "museum",
+        "koshida"
+      ]
+    },
+    {
+      "from": "rodrigo",
+      "to": "inoue",
+      "label": "禁教と迫害",
+      "refs": [
+        "museum",
+        "koshida"
+      ]
+    },
+    {
+      "from": "rodrigo",
+      "to": "silence",
+      "label": "信仰への問い",
+      "refs": [
+        "museum",
+        "koshida"
+      ]
+    },
+    {
+      "from": "rodrigo",
+      "to": "apostasy",
+      "label": "決断",
+      "refs": [
+        "museum",
+        "koshida"
+      ]
+    },
+    {
+      "from": "apostasy",
+      "to": "voice",
+      "label": "声と行為",
+      "refs": [
+        "museum",
+        "koshida"
+      ]
+    },
+    {
+      "from": "apostasy",
+      "to": "record",
+      "label": "行為と記録",
+      "refs": [
+        "museum",
+        "koshida"
+      ]
+    },
+    {
+      "from": "ferreira",
+      "to": "culture",
+      "label": "布教と受容",
+      "refs": [
+        "museum",
+        "koshida"
+      ]
+    },
+    {
+      "from": "kichi",
+      "to": "apostasy",
+      "label": "弱さと背教",
+      "refs": [
+        "museum",
+        "koshida"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "faith",
+      "title": "信仰と迫害",
+      "summary": "作品の問い。",
+      "sectionIds": [
+        "setting",
+        "silence"
+      ],
+      "refs": [
+        "pub",
+        "koshida"
+      ]
+    },
+    {
+      "id": "people",
+      "title": "人物と葛藤",
+      "summary": "弱さ、他者の苦痛。",
+      "sectionIds": [
+        "kichi",
+        "ferreira"
+      ],
+      "refs": [
+        "pub",
+        "koshida"
+      ]
+    },
+    {
+      "id": "decision",
+      "title": "決断と声",
+      "summary": "結末の意味。",
+      "sectionIds": [
+        "ending",
+        "voice"
+      ],
+      "refs": [
+        "pub",
+        "koshida"
+      ]
+    },
+    {
+      "id": "reading",
+      "title": "語りと文化",
+      "summary": "記録、語り、信仰の受容。",
+      "sectionIds": [
+        "narrative",
+        "record",
+        "culture"
+      ],
+      "refs": [
+        "pub",
+        "koshida"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "arrival",
+      "when": "導入",
+      "event": "恩師の消息を求めて日本に入る。",
+      "meaning": "信仰の理想と禁教の現実が出会う。",
+      "refs": [
+        "pub",
+        "museum"
+      ]
+    },
+    {
+      "id": "faith",
+      "when": "物語前半",
+      "event": "信徒の苦難に接する。",
+      "meaning": "神の沈黙が切実な問いになる。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "capture",
+      "when": "物語中盤",
+      "event": "裏切りによって捕らえられる。",
+      "meaning": "弱さと信念への眼差しが問われる。",
+      "refs": [
+        "koshida"
+      ]
+    },
+    {
+      "id": "decision",
+      "when": "終盤・ネタバレ",
+      "event": "恩師の言葉を受け、踏絵を踏む。",
+      "meaning": "外的行為と内面の信仰の関係が問われる。",
+      "refs": [
+        "museum",
+        "lee"
+      ]
+    },
+    {
+      "id": "record",
+      "when": "末尾・ネタバレ",
+      "event": "日記形式の記録が置かれる。",
+      "meaning": "本人の内面と社会的な記録の距離を考える。",
+      "refs": [
+        "koshida"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "rodrigo",
+      "title": "主人公をめぐる関係",
+      "center": "rodrigo",
+      "members": [
+        "kichi",
+        "ferreira",
+        "inoue",
+        "silence",
+        "apostasy"
+      ],
+      "note": "人物と主題を区別した読解用の整理。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "信念と行為を区別して読む",
+      "steps": [
+        {
+          "label": "導入",
+          "text": "信仰と使命を持つ司祭が日本へ入る。",
+          "refs": [
+            "pub"
+          ]
+        },
+        {
+          "label": "葛藤",
+          "text": "信徒の苦痛と迫害によって、決断の意味が変わる。",
+          "refs": [
+            "museum",
+            "lee"
+          ]
+        },
+        {
+          "label": "行為",
+          "text": "踏絵を踏むという外的な行為が生じる。",
+          "refs": [
+            "museum"
+          ]
+        },
+        {
+          "label": "記録",
+          "text": "内面と外部の記録の違いが残る。",
+          "refs": [
+            "koshida"
+          ]
+        }
+      ],
+      "limit": "作品紹介と研究論文を用いた読解の枠組み。本文の全場面を再現するものではない。",
+      "refs": [
+        "pub",
+        "museum",
+        "koshida",
+        "lee"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "interpretation",
+      "title": "棄教という行為と、その行為をどう解釈するか",
+      "context": "結末を含む二つの研究上の視点。",
+      "sides": [
+        {
+          "label": "愛と信仰の読み",
+          "support": "他者の苦痛に対する決断として考える。",
+          "limit": "棄教という行為を消し去るわけではない。",
+          "refs": [
+            "museum",
+            "lee"
+          ]
+        },
+        {
+          "label": "語りと裁きの読み",
+          "support": "内面と外部の記録の差に注目する。",
+          "limit": "信仰の問題への唯一の答えとする必要はない。",
+          "refs": [
+            "koshida"
+          ]
+        }
+      ],
+      "synthesis": "信仰、外的行為、他者による評価を区別すると、結末を単純な勝敗として読まずに済む。",
+      "sectionIds": [
+        "ending",
+        "record"
+      ],
+      "refs": [
+        "museum",
+        "lee",
+        "koshida"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "キチジローはどんな問いを読者に向ける人物か。",
+      "a": "弱さを持つ人への評価と赦しの問題。",
+      "refs": [
+        "museum",
+        "koshida"
+      ]
+    },
+    {
+      "q": "ロドリゴが踏絵をめぐって葛藤する理由は何か。",
+      "a": "自分の信仰を守ることと他者の苦痛を止めることが衝突する状況に置かれるため。",
+      "refs": [
+        "museum",
+        "lee"
+      ]
+    },
+    {
+      "q": "末尾の記録形式に注目する理由は何か。",
+      "a": "外から記録された事実と、本人の内面の距離を考えられるため。",
+      "refs": [
+        "koshida"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "信仰と迫害",
+      "question": "作品の問い。",
+      "state": "作品紹介・研究資料による部分確認",
+      "refs": [
+        "pub",
+        "koshida"
+      ]
+    },
+    {
+      "label": "人物と葛藤",
+      "question": "弱さ、他者の苦痛。",
+      "state": "作品紹介・研究資料による部分確認",
+      "refs": [
+        "pub",
+        "koshida"
+      ]
+    },
+    {
+      "label": "決断と声",
+      "question": "結末の意味。",
+      "state": "作品紹介・研究資料による部分確認",
+      "refs": [
+        "pub",
+        "koshida"
+      ]
+    },
+    {
+      "label": "語りと文化",
+      "question": "記録、語り、信仰の受容。",
+      "state": "作品紹介・研究資料による部分確認",
+      "refs": [
+        "pub",
+        "koshida"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "まえがき",
+      "title": "フェレイラの棄教と渡航の背景",
+      "sectionIds": [
+        "setting"
+      ],
+      "note": "研究論文の構成分析と作品紹介に基づく範囲。個々の章本文と対象版の頁は未照合。",
+      "state": "partial",
+      "refs": [
+        "koshida",
+        "pub"
+      ]
+    },
+    {
+      "part": "Ⅰ〜Ⅳ",
+      "title": "書簡・信徒との出会いと迫害",
+      "sectionIds": [
+        "setting",
+        "kichi",
+        "silence",
+        "narrative"
+      ],
+      "note": "研究論文の構成分析と作品紹介に基づく範囲。個々の章本文と対象版の頁は未照合。",
+      "state": "partial",
+      "refs": [
+        "koshida",
+        "pub"
+      ]
+    },
+    {
+      "part": "Ⅴ〜Ⅷ",
+      "title": "語りの変化と葛藤・決断",
+      "sectionIds": [
+        "ferreira",
+        "ending",
+        "voice",
+        "narrative"
+      ],
+      "note": "研究論文の構成分析と作品紹介に基づく範囲。個々の章本文と対象版の頁は未照合。",
+      "state": "partial",
+      "refs": [
+        "koshida",
+        "pub"
+      ]
+    },
+    {
+      "part": "Ⅸ",
+      "title": "背教後の問いと記録",
+      "sectionIds": [
+        "ending",
+        "narrative",
+        "record"
+      ],
+      "note": "研究論文の構成分析と作品紹介に基づく範囲。個々の章本文と対象版の頁は未照合。",
+      "state": "partial",
+      "refs": [
+        "koshida",
+        "pub"
+      ]
+    },
+    {
+      "part": "末尾",
+      "title": "切支丹屋敷役人日記",
+      "sectionIds": [
+        "record"
+      ],
+      "note": "研究論文の構成分析と作品紹介に基づく範囲。個々の章本文と対象版の頁は未照合。",
+      "state": "partial",
+      "refs": [
+        "koshida",
+        "pub"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "setting",
+      "sectionId": "setting",
+      "claim": "何を信じるかだけでなく、信仰が他者に何をもたらすか",
+      "locator": "新潮社作品紹介と文学館解説、該当研究論文。本文は未取得。",
+      "refs": [
+        "pub",
+        "museum"
+      ]
+    },
+    {
+      "id": "silence",
+      "sectionId": "silence",
+      "claim": "神が沈黙するとはどういうことか",
+      "locator": "新潮社作品紹介と文学館解説、該当研究論文。本文は未取得。",
+      "refs": [
+        "pub",
+        "lee"
+      ]
+    },
+    {
+      "id": "kichi",
+      "sectionId": "kichi",
+      "claim": "キチジローをどう見るか",
+      "locator": "新潮社作品紹介と文学館解説、該当研究論文。本文は未取得。",
+      "refs": [
+        "museum",
+        "koshida"
+      ]
+    },
+    {
+      "id": "ferreira",
+      "sectionId": "ferreira",
+      "claim": "恩師フェレイラとの再会が持つ意味",
+      "locator": "文学館作品紹介82–86行、李論文113–114頁。",
+      "refs": [
+        "museum",
+        "lee"
+      ]
+    },
+    {
+      "id": "ending",
+      "sectionId": "ending",
+      "claim": "結末：踏絵を踏むという決断",
+      "locator": "文学館作品紹介82–86行、李論文113–114頁。",
+      "refs": [
+        "museum",
+        "lee"
+      ]
+    },
+    {
+      "id": "voice",
+      "sectionId": "voice",
+      "claim": "声を聞くことと、信仰の答えが確定すること",
+      "locator": "新潮社作品紹介と文学館解説、該当研究論文。本文は未取得。",
+      "refs": [
+        "koshida",
+        "lee"
+      ]
+    },
+    {
+      "id": "narrative",
+      "sectionId": "narrative",
+      "claim": "書簡と記録が異なる視点を作る",
+      "locator": "越田論文1–3・7–13頁の語りと記録に関する分析。",
+      "refs": [
+        "koshida"
+      ]
+    },
+    {
+      "id": "record",
+      "sectionId": "record",
+      "claim": "最後の役人日記をどう読むか",
+      "locator": "越田論文1–3・7–13頁の語りと記録に関する分析。",
+      "refs": [
+        "koshida"
+      ]
+    },
+    {
+      "id": "culture",
+      "sectionId": "culture",
+      "claim": "信仰と文化の関係を問う",
+      "locator": "李論文113頁冒頭の研究目的。",
+      "refs": [
+        "pub",
+        "lee"
+      ]
+    }
+  ],
+  "gaps": [
+    "対象版本文全編・各章の頁・原文の語りは未取得。詳しいあらすじを再現せず読解の入口とする。",
+    "研究者の解釈、作品の事実、ガイド独自の問いを区別する。映画独自の内容は扱わない。"
+  ],
+  "seo": {
+    "title": "遠藤周作『沈黙』あらすじ・解説｜キチジローと信仰、結末の意味",
+    "description": "遠藤周作『沈黙』の作品紹介と文学研究をもとに、ロドリゴ、キチジロー、フェレイラの関係、神の沈黙、踏絵の決断と末尾の役人日記を考える読書案内です。",
+    "primaryKeyword": "沈黙 遠藤周作",
+    "intro": "信仰を守ることと他者の苦痛を止めることが衝突する物語を、人物と語りの視点から整理します。結末を含みます。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 2025-12〜2026-11。",
+    "suggestSource": "未計測。",
+    "competitionNote": "広告競合は自然検索難易度ではない。",
+    "keywords": [
+      {
+        "keyword": "沈黙 遠藤周作",
+        "normalized": "沈黙 遠藤 周作",
+        "monthlySearches": 5400,
+        "adsCompetitionIndex": 5,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "作品・人物の検索意図。"
+      },
+      {
+        "keyword": "沈黙 遠藤周作 あらすじ",
+        "normalized": "沈黙 遠藤 周作 あらすじ",
+        "monthlySearches": 480,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品・人物の検索意図。"
+      },
+      {
+        "keyword": "沈黙 遠藤周作 解説",
+        "normalized": "沈黙 遠藤 周作 解説",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "作品・人物の検索意図。"
+      },
+      {
+        "keyword": "沈黙 キチジロー",
+        "normalized": "沈黙 キチジロー",
+        "monthlySearches": 110,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "作品・人物の検索意図。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "沈黙 遠藤周作 あらすじ",
+        "intent": "reasoning",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "concepts",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "map",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "arguments",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "quiz",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "coverage",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "chapters",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "sources",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "沈黙 遠藤周作 あらすじ",
+        "intent": "timeline",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "comparisons",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "claim-evidence",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-setting",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "何を信じるかだけでなく、信仰が他者に何をもたらすか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-silence",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "神が沈黙するとはどういうことか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-kichi",
+        "keyword": "沈黙 キチジロー",
+        "intent": "キチジローをどう見るか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-ferreira",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "恩師フェレイラとの再会が持つ意味",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-ending",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "結末：踏絵を踏むという決断",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-voice",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "声を聞くことと、信仰の答えが確定すること",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-narrative",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "書簡と記録が異なる視点を作る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-record",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "最後の役人日記をどう読むか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-culture",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "信仰と文化の関係を問う",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-rodrigo",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "ロドリゴ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-kichi",
+        "keyword": "沈黙 キチジロー",
+        "intent": "キチジロー",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-ferreira",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "フェレイラ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-inoue",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "井上筑後守",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-silence",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "神の沈黙",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-apostasy",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "棄教",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-voice",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "声",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-record",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "役人日記",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-culture",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "文化と信仰",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-faith",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "信仰と迫害",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-people",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "人物と葛藤",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-decision",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "決断と声",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-reading",
+        "keyword": "沈黙 遠藤周作",
+        "intent": "語りと文化",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.shinchosha.co.jp/book/112315/",
+        "note": "作品紹介・研究資料。検索順位未確認。"
+      },
+      {
+        "url": "https://www.city.nagasaki.lg.jp/site/endou/6693.html",
+        "note": "作品紹介・研究資料。検索順位未確認。"
+      },
+      {
+        "url": "https://da.lib.kobe-u.ac.jp/da/kernel/81011679/81011679.pdf",
+        "note": "作品紹介・研究資料。検索順位未確認。"
+      },
+      {
+        "url": "https://www.jiu.ac.jp/files/user/education/books/pdf/832-16.pdf",
+        "note": "作品紹介・研究資料。検索順位未確認。"
+      }
+    ],
+    "angle": "弱さ、裁き、記録と内面の違いに注目する。"
+  }
+}

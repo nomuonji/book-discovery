@@ -1,0 +1,1230 @@
+{
+  "slug": "kumano-western-philosophy-ancient-medieval",
+  "title": "西洋哲学史 古代から中世へ",
+  "author": "熊野純彦",
+  "isbn": "9784004310075",
+  "edition": "岩波新書（2006年）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "全15章の版元目次、対象書の書評、関連する公開古典英訳4点と研究概説を用いた読書案内。熊野の本文全編・独自の訳文・解釈は未取得。古典の解説と対象書の構成を区別する。",
+  "question": "自然の根本原理を問う思考から、知と生き方、神と存在をめぐる思考へ、どのように問題が移っていくのか。",
+  "thesis": "版元紹介では哲学者自身の経験と言葉を重視する哲学史入門。本ガイドでは自然・存在、知、実践、神という問いを手がかりに各章をつなぐ。",
+  "thesisRefs": [
+    "pub",
+    "review"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "西洋哲学史 古代から中世へ",
+      "publisher": "出版書誌データベース／岩波書店",
+      "url": "https://www.books.or.jp/book-details/9784004310075",
+      "type": "版元書誌・目次",
+      "evidenceClass": "対象書籍の構成",
+      "accessNote": "69–141行、全15章・ISBN・刊行情報。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "review",
+      "title": "『西洋哲学史』上下の書評",
+      "publisher": "紀伊國屋書店 書評空間",
+      "url": "https://kinokuniya-booklog.hatenablog.jp/kato/archives/2009/12/post_175.html",
+      "type": "書評",
+      "evidenceClass": "対象書籍の特徴",
+      "accessNote": "古代・中世の思想を後代の哲学とつなぐ特徴。本文ではない。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "pre",
+      "title": "Presocratic Philosophy",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/archives/win2016/entries/presocratics/",
+      "type": "研究概説",
+      "evidenceClass": "古代哲学の背景",
+      "accessNote": "初期ギリシア哲学の思想と断片資料の限界。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "plato",
+      "title": "The Republic, Book VII",
+      "publisher": "Internet Classics Archive",
+      "url": "https://classics.mit.edu/Plato/republic.8.vii.html",
+      "type": "古典の公開英訳",
+      "evidenceClass": "哲学者の著作",
+      "accessNote": "29–71行、洞窟の比喩と善のイデア。熊野の訳文ではない。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "aristotle",
+      "title": "Metaphysics, Book I",
+      "publisher": "Internet Classics Archive",
+      "url": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+      "type": "古典の公開英訳",
+      "evidenceClass": "哲学者の著作",
+      "accessNote": "冒頭と44–47行、知ることへの欲求、原因・原理。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "stoic",
+      "title": "Enchiridion",
+      "publisher": "Internet Classics Archive",
+      "url": "https://classics.mit.edu/Epictetus/epicench.html",
+      "type": "古典の公開英訳",
+      "evidenceClass": "哲学者の著作",
+      "accessNote": "1–10節を中心に、自分に依存するものと判断。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "skeptic",
+      "title": "Ancient Skepticism",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/skepticism-ancient/",
+      "type": "研究概説",
+      "evidenceClass": "古代哲学の背景",
+      "accessNote": "古代の懐疑論の多様な立場と判断。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "medieval",
+      "title": "Medieval Philosophy",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/medieval-philosophy/",
+      "type": "研究概説",
+      "evidenceClass": "中世哲学の背景",
+      "accessNote": "新プラトン主義、古典の伝承、多言語間の翻訳と中世の諸学派。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "aquinas",
+      "title": "Summa Theologiae, I, Q.2",
+      "publisher": "New Advent",
+      "url": "https://www.newadvent.org/summa/1002.htm",
+      "type": "古典の公開英訳",
+      "evidenceClass": "哲学者の著作",
+      "accessNote": "第2問第2・3項、存在の証明と五つの道。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "origin",
+      "heading": "世界を何から説明するか",
+      "stance": "第1章",
+      "body": "タレスの水やアナクシマンドロスの無限定なものは、世界の始まりと秩序を説明しようとする異なる発想である。初期の哲学者については後代の伝聞・断片に依存するため、現代の科学のような体系をそのまま想定しない。",
+      "refs": [
+        "pub",
+        "pre"
+      ]
+    },
+    {
+      "id": "harmony",
+      "heading": "変化する世界に秩序はあるか",
+      "stance": "第2章",
+      "body": "音の高さの関係や対立の共存は、ばらばらに見える現象の背後に秩序を探る入口になる。ピタゴラス派とヘラクレイトスは同じ理論ではないが、世界の構造を問い直す点で並べて読むことができる。",
+      "refs": [
+        "pub",
+        "pre"
+      ]
+    },
+    {
+      "id": "being",
+      "heading": "変わるものと、変わらない存在",
+      "stance": "第3–4章",
+      "body": "パルメニデスは存在を思考する際の厳しい条件を示し、変化をどう説明するかが問題になる。エンペドクレスや原子論者は、変わらない基本要素とその組み合わせから変化を説明する道を探る。古代原子論を現代の原子物理学と同一視しない。",
+      "refs": [
+        "pub",
+        "pre"
+      ]
+    },
+    {
+      "id": "socrates",
+      "heading": "知っていると思うことを問い直す",
+      "stance": "第5章",
+      "body": "ソフィスト、ソクラテス、ディオゲネスが登場する。知識の主張を吟味し、どんな生き方がよいかを問うことが主題となる。哲学者の生き方も問いの対象になる。熊野が各人物をどう評価するかは本文未取得のため断定しない。",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "id": "forms",
+      "heading": "プラトン：洞窟の外へ出る意味",
+      "stance": "第6章",
+      "body": "『国家』第七巻の囚人は壁の影だけを見て、それを現実だと思う。外に出た者は初めは光に目がくらむが、次第に物そのものを見られるようになる。プラトンはこれを認識の教育と結び付け、善のイデアを考える。単に感覚を捨てるという説明では足りない。",
+      "refs": [
+        "pub",
+        "plato"
+      ]
+    },
+    {
+      "id": "causes",
+      "heading": "アリストテレス：なぜそうなるかを知る",
+      "stance": "第7章",
+      "body": "『形而上学』第一巻では経験から技術・知識へ進む区別が語られる。経験によって何が起きたかを知っても、原因が分かるとは限らない。知をそれ自体のために求め、原理や原因を知る営みを重視する。",
+      "refs": [
+        "pub",
+        "aristotle"
+      ]
+    },
+    {
+      "id": "practice",
+      "heading": "ストア派：生き方としての哲学",
+      "stance": "第8章",
+      "body": "エピクテトスは自分の判断や選択と、自分だけでは左右できないものを分ける。例えば入浴で不快な出来事が起きる場合も想定し、行動と判断のあり方を考える。これは古典本文の説明で、現代の苦痛を本人の責任とする主張ではない。",
+      "refs": [
+        "pub",
+        "stoic"
+      ]
+    },
+    {
+      "id": "doubt",
+      "heading": "懐疑論：何をどこまで判断できるか",
+      "stance": "第9章",
+      "body": "古代の懐疑論には複数の流派がある。相反する見方を調べ、根拠が決め手にならない場合に判断を保留する立場がある。何も信じないという一言で片づけず、探究と生活の関係を考える。",
+      "refs": [
+        "pub",
+        "skeptic"
+      ]
+    },
+    {
+      "id": "one",
+      "heading": "一者と多様な存在、古代から中世へ",
+      "stance": "第10–12章",
+      "body": "プロティノスの一者の思想は後代の哲学にも大きな影響を与えた。アウグスティヌスの真理の探究とボエティウスの存在・善・永遠の問いは、古代思想がキリスト教的な問題設定と交わる過程で読む。中世哲学にはギリシア語、ラテン語、アラビア語、ヘブライ語の諸伝統がある。",
+      "refs": [
+        "pub",
+        "medieval"
+      ]
+    },
+    {
+      "id": "god",
+      "heading": "神を言葉と推論で理解できるか",
+      "stance": "第13–14章",
+      "body": "第13章は神性をめぐる複数の思想家を扱う。トマスの『神学大全』第1部第2問は、神の存在を私たちに知られる結果から論証できるかを検討し、運動、原因、可能と必然、程度、秩序に関する五つの道を示す。各論証の妥当性は別の検討を要する。",
+      "refs": [
+        "pub",
+        "aquinas",
+        "medieval"
+      ]
+    },
+    {
+      "id": "modern",
+      "heading": "中世末から近代への境界",
+      "stance": "第15章",
+      "body": "スコトゥス、オッカム、デカルトがこの巻の終盤に置かれる。存在について神と被造物をどう語れるか、神の力と知の関係をどう考えるかが問題になる。書評は近現代の議論への接続も本書の特色とする。三人の思想を単一の説にまとめない。",
+      "refs": [
+        "pub",
+        "medieval",
+        "review"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "origin",
+      "name": "始原",
+      "label": "世界の説明",
+      "explanation": "自然の根本原理を問う。",
+      "example": "世界を何から説明できるか考える。",
+      "sectionIds": [
+        "origin"
+      ],
+      "refs": [
+        "pub",
+        "pre"
+      ]
+    },
+    {
+      "id": "harmony",
+      "name": "調和",
+      "label": "秩序と対立",
+      "explanation": "異なるものの関係から秩序を考える。",
+      "example": "音の高さの関係を考える。",
+      "sectionIds": [
+        "harmony"
+      ],
+      "refs": [
+        "pub",
+        "pre"
+      ]
+    },
+    {
+      "id": "being",
+      "name": "存在",
+      "label": "変化と不変",
+      "explanation": "存在と生成・消滅の関係。",
+      "example": "材料が同じでも組み合わせが変わる場合を考える。",
+      "sectionIds": [
+        "being"
+      ],
+      "refs": [
+        "pub",
+        "pre"
+      ]
+    },
+    {
+      "id": "forms",
+      "name": "イデア",
+      "label": "認識と真理",
+      "explanation": "感覚に現れるものと知の対象の区別。",
+      "example": "洞窟の影とその原因を区別する。",
+      "sectionIds": [
+        "forms"
+      ],
+      "refs": [
+        "pub",
+        "plato"
+      ]
+    },
+    {
+      "id": "causes",
+      "name": "原因と原理",
+      "label": "知の説明力",
+      "explanation": "何が起きるかと、なぜ起きるかの区別。",
+      "example": "経験で知った事実の理由を調べる。",
+      "sectionIds": [
+        "causes"
+      ],
+      "refs": [
+        "pub",
+        "aristotle"
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "ストア派",
+      "label": "判断と行為",
+      "explanation": "自分に依存するものを見極める。",
+      "example": "他人の反応と自分の判断を区別する。",
+      "sectionIds": [
+        "practice"
+      ],
+      "refs": [
+        "pub",
+        "stoic"
+      ]
+    },
+    {
+      "id": "doubt",
+      "name": "懐疑論",
+      "label": "判断の保留",
+      "explanation": "対立する説明の根拠を吟味する。",
+      "example": "証拠が決め手にならないとき判断を留保する。",
+      "sectionIds": [
+        "doubt"
+      ],
+      "refs": [
+        "pub",
+        "skeptic"
+      ]
+    },
+    {
+      "id": "one",
+      "name": "一者",
+      "label": "一と多",
+      "explanation": "多様なものと究極の原理の関係。",
+      "example": "多様な存在の統一を何から説明するか考える。",
+      "sectionIds": [
+        "one"
+      ],
+      "refs": [
+        "pub",
+        "medieval"
+      ]
+    },
+    {
+      "id": "god",
+      "name": "五つの道",
+      "label": "神の存在の論証",
+      "explanation": "トマスの五つの論証。",
+      "example": "変化が生じる原因から考察する。",
+      "sectionIds": [
+        "god"
+      ],
+      "refs": [
+        "pub",
+        "aquinas",
+        "medieval"
+      ]
+    },
+    {
+      "id": "modern",
+      "name": "存在の一義性",
+      "label": "神と被造物",
+      "explanation": "存在という語の意味の問題。",
+      "example": "神と人に存在を述語づけるときの意味を考える。",
+      "sectionIds": [
+        "modern"
+      ],
+      "refs": [
+        "pub",
+        "medieval",
+        "review"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "origin",
+      "to": "harmony",
+      "label": "世界の秩序",
+      "refs": [
+        "pub",
+        "medieval"
+      ]
+    },
+    {
+      "from": "harmony",
+      "to": "being",
+      "label": "変化と秩序",
+      "refs": [
+        "pub",
+        "medieval"
+      ]
+    },
+    {
+      "from": "being",
+      "to": "forms",
+      "label": "存在と認識",
+      "refs": [
+        "pub",
+        "medieval"
+      ]
+    },
+    {
+      "from": "forms",
+      "to": "causes",
+      "label": "知の対象と原因",
+      "refs": [
+        "pub",
+        "medieval"
+      ]
+    },
+    {
+      "from": "practice",
+      "to": "doubt",
+      "label": "判断と生き方",
+      "refs": [
+        "pub",
+        "medieval"
+      ]
+    },
+    {
+      "from": "forms",
+      "to": "one",
+      "label": "プラトン主義の展開",
+      "refs": [
+        "pub",
+        "medieval"
+      ]
+    },
+    {
+      "from": "one",
+      "to": "god",
+      "label": "古代から中世の問い",
+      "refs": [
+        "pub",
+        "medieval"
+      ]
+    },
+    {
+      "from": "causes",
+      "to": "god",
+      "label": "原因と論証",
+      "refs": [
+        "pub",
+        "medieval"
+      ]
+    },
+    {
+      "from": "god",
+      "to": "modern",
+      "label": "神と存在",
+      "refs": [
+        "pub",
+        "medieval"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "ancient",
+      "title": "初期ギリシア",
+      "summary": "自然・秩序・存在",
+      "sectionIds": [
+        "origin",
+        "harmony",
+        "being"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "classic",
+      "title": "古典期",
+      "summary": "知と認識",
+      "sectionIds": [
+        "socrates",
+        "forms",
+        "causes"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "hellenistic",
+      "title": "ヘレニズムとローマ",
+      "summary": "生き方・判断",
+      "sectionIds": [
+        "practice",
+        "doubt"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "middle",
+      "title": "古代末期から中世",
+      "summary": "一者と神",
+      "sectionIds": [
+        "one",
+        "god",
+        "modern"
+      ],
+      "refs": [
+        "pub"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "knowledge",
+      "title": "存在と知",
+      "center": "forms",
+      "members": [
+        "being",
+        "causes"
+      ],
+      "note": "ガイド独自の接続。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "sequence",
+      "title": "問いが変化する流れ",
+      "steps": [
+        {
+          "label": "自然",
+          "text": "世界の根本原理を問う。",
+          "refs": [
+            "pre"
+          ]
+        },
+        {
+          "label": "認識",
+          "text": "感覚と知識の関係を問う。",
+          "refs": [
+            "plato",
+            "aristotle"
+          ]
+        },
+        {
+          "label": "生き方",
+          "text": "判断と行為を吟味する。",
+          "refs": [
+            "stoic",
+            "skeptic"
+          ]
+        },
+        {
+          "label": "神",
+          "text": "存在と神性の関係を考える。",
+          "refs": [
+            "medieval",
+            "aquinas"
+          ]
+        }
+      ],
+      "limit": "各章の論証の再現ではなく読書順の案内。",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "knowledge",
+      "title": "プラトンとアリストテレスの知への道",
+      "context": "『国家』第七巻と『形而上学』第一巻の比較。",
+      "sides": [
+        {
+          "label": "プラトン",
+          "support": "洞窟の比喩で教育と認識を考える。",
+          "limit": "比喩だけで全思想は説明できない。",
+          "refs": [
+            "plato"
+          ]
+        },
+        {
+          "label": "アリストテレス",
+          "support": "経験から原因と原理を知ることを考える。",
+          "limit": "形而上学全巻を対象にした比較ではない。",
+          "refs": [
+            "aristotle"
+          ]
+        }
+      ],
+      "synthesis": "それぞれの古典の問いから、知識と経験の違いを考える。",
+      "sectionIds": [
+        "forms",
+        "causes"
+      ],
+      "refs": [
+        "plato",
+        "aristotle"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "洞窟の比喩で囚人は何を現実と思うか。",
+      "a": "壁に映る影。",
+      "refs": [
+        "plato"
+      ]
+    },
+    {
+      "q": "エピクテトスは何を区別するか。",
+      "a": "自分に依存する判断・選択と、自分だけでは左右できないもの。",
+      "refs": [
+        "stoic"
+      ]
+    },
+    {
+      "q": "トマスの五つの道は何についての論証か。",
+      "a": "神の存在。",
+      "refs": [
+        "aquinas"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "初期ギリシア",
+      "question": "自然・秩序・存在",
+      "state": "目次・関連古典による部分確認",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "label": "古典期",
+      "question": "知と認識",
+      "state": "目次・関連古典による部分確認",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "label": "ヘレニズムとローマ",
+      "question": "生き方・判断",
+      "state": "目次・関連古典による部分確認",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "label": "古代末期から中世",
+      "question": "一者と神",
+      "state": "目次・関連古典による部分確認",
+      "refs": [
+        "pub"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1章",
+      "title": "哲学の始原へ",
+      "note": "版元目次と関連古典・研究資料から主題を確認。熊野の章本文・訳文は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "origin"
+      ],
+      "refs": [
+        "pub",
+        "pre"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "ハルモニアへ",
+      "note": "版元目次と関連古典・研究資料から主題を確認。熊野の章本文・訳文は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "harmony"
+      ],
+      "refs": [
+        "pub",
+        "pre"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "存在の思考へ",
+      "note": "版元目次と関連古典・研究資料から主題を確認。熊野の章本文・訳文は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "being"
+      ],
+      "refs": [
+        "pub",
+        "pre"
+      ]
+    },
+    {
+      "part": "第4章",
+      "title": "四大と原子論",
+      "note": "版元目次と関連古典・研究資料から主題を確認。熊野の章本文・訳文は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "being"
+      ],
+      "refs": [
+        "pub",
+        "pre"
+      ]
+    },
+    {
+      "part": "第5章",
+      "title": "知者と愛知者",
+      "note": "版元目次と関連古典・研究資料から主題を確認。熊野の章本文・訳文は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "socrates"
+      ],
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "part": "第6章",
+      "title": "イデアと世界",
+      "note": "版元目次と関連古典・研究資料から主題を確認。熊野の章本文・訳文は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "forms"
+      ],
+      "refs": [
+        "pub",
+        "plato"
+      ]
+    },
+    {
+      "part": "第7章",
+      "title": "自然のロゴス",
+      "note": "版元目次と関連古典・研究資料から主題を確認。熊野の章本文・訳文は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "causes"
+      ],
+      "refs": [
+        "pub",
+        "aristotle"
+      ]
+    },
+    {
+      "part": "第8章",
+      "title": "生と死の技法",
+      "note": "版元目次と関連古典・研究資料から主題を確認。熊野の章本文・訳文は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "practice"
+      ],
+      "refs": [
+        "pub",
+        "stoic"
+      ]
+    },
+    {
+      "part": "第9章",
+      "title": "古代の懐疑論",
+      "note": "版元目次と関連古典・研究資料から主題を確認。熊野の章本文・訳文は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "doubt"
+      ],
+      "refs": [
+        "pub",
+        "skeptic"
+      ]
+    },
+    {
+      "part": "第10章",
+      "title": "一者の思考へ",
+      "note": "版元目次と関連古典・研究資料から主題を確認。熊野の章本文・訳文は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "one"
+      ],
+      "refs": [
+        "pub",
+        "medieval"
+      ]
+    },
+    {
+      "part": "第11章",
+      "title": "神という真理",
+      "note": "版元目次と関連古典・研究資料から主題を確認。熊野の章本文・訳文は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "one"
+      ],
+      "refs": [
+        "pub",
+        "medieval"
+      ]
+    },
+    {
+      "part": "第12章",
+      "title": "一、善、永遠",
+      "note": "版元目次と関連古典・研究資料から主題を確認。熊野の章本文・訳文は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "one"
+      ],
+      "refs": [
+        "pub",
+        "medieval"
+      ]
+    },
+    {
+      "part": "第13章",
+      "title": "神性への道程",
+      "note": "版元目次と関連古典・研究資料から主題を確認。熊野の章本文・訳文は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "god"
+      ],
+      "refs": [
+        "pub",
+        "aquinas",
+        "medieval"
+      ]
+    },
+    {
+      "part": "第14章",
+      "title": "哲学と神学と",
+      "note": "版元目次と関連古典・研究資料から主題を確認。熊野の章本文・訳文は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "god"
+      ],
+      "refs": [
+        "pub",
+        "aquinas",
+        "medieval"
+      ]
+    },
+    {
+      "part": "第15章",
+      "title": "神の絶対性へ",
+      "note": "版元目次と関連古典・研究資料から主題を確認。熊野の章本文・訳文は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "modern"
+      ],
+      "refs": [
+        "pub",
+        "medieval",
+        "review"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "origin",
+      "sectionId": "origin",
+      "claim": "世界を何から説明するか",
+      "locator": "版元目次69–126行と関連研究概説。熊野の詳しい解釈は未確認。",
+      "refs": [
+        "pub",
+        "pre"
+      ]
+    },
+    {
+      "id": "harmony",
+      "sectionId": "harmony",
+      "claim": "変化する世界に秩序はあるか",
+      "locator": "版元目次69–126行と関連研究概説。熊野の詳しい解釈は未確認。",
+      "refs": [
+        "pub",
+        "pre"
+      ]
+    },
+    {
+      "id": "being",
+      "sectionId": "being",
+      "claim": "変わるものと、変わらない存在",
+      "locator": "版元目次69–126行と関連研究概説。熊野の詳しい解釈は未確認。",
+      "refs": [
+        "pub",
+        "pre"
+      ]
+    },
+    {
+      "id": "socrates",
+      "sectionId": "socrates",
+      "claim": "知っていると思うことを問い直す",
+      "locator": "版元目次69–126行と関連研究概説。熊野の詳しい解釈は未確認。",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "id": "forms",
+      "sectionId": "forms",
+      "claim": "プラトン：洞窟の外へ出る意味",
+      "locator": "『国家』第七巻29–71行。",
+      "refs": [
+        "pub",
+        "plato"
+      ]
+    },
+    {
+      "id": "causes",
+      "sectionId": "causes",
+      "claim": "アリストテレス：なぜそうなるかを知る",
+      "locator": "『形而上学』第一巻冒頭と44–47行。",
+      "refs": [
+        "pub",
+        "aristotle"
+      ]
+    },
+    {
+      "id": "practice",
+      "sectionId": "practice",
+      "claim": "ストア派：生き方としての哲学",
+      "locator": "『提要』1–10節。",
+      "refs": [
+        "pub",
+        "stoic"
+      ]
+    },
+    {
+      "id": "doubt",
+      "sectionId": "doubt",
+      "claim": "懐疑論：何をどこまで判断できるか",
+      "locator": "版元目次69–126行と関連研究概説。熊野の詳しい解釈は未確認。",
+      "refs": [
+        "pub",
+        "skeptic"
+      ]
+    },
+    {
+      "id": "one",
+      "sectionId": "one",
+      "claim": "一者と多様な存在、古代から中世へ",
+      "locator": "版元目次69–126行と関連研究概説。熊野の詳しい解釈は未確認。",
+      "refs": [
+        "pub",
+        "medieval"
+      ]
+    },
+    {
+      "id": "god",
+      "sectionId": "god",
+      "claim": "神を言葉と推論で理解できるか",
+      "locator": "『神学大全』I, Q.2, a.2–3。",
+      "refs": [
+        "pub",
+        "aquinas",
+        "medieval"
+      ]
+    },
+    {
+      "id": "modern",
+      "sectionId": "modern",
+      "claim": "中世末から近代への境界",
+      "locator": "版元目次69–126行と関連研究概説。熊野の詳しい解釈は未確認。",
+      "refs": [
+        "pub",
+        "medieval",
+        "review"
+      ]
+    }
+  ],
+  "gaps": [
+    "熊野本文全編・各章の論証・訳文は未取得。古典英訳による独自の説明は対象書の訳文ではない。",
+    "各思想家の思想の全体を網羅せず、版元目次に対応する読解の入口に限定する。"
+  ],
+  "seo": {
+    "title": "熊野純彦『西洋哲学史 古代から中世へ』要約・解説｜15章の流れ",
+    "description": "熊野純彦『西洋哲学史 古代から中世へ』全15章の構成と、自然・存在・認識・生き方・神をめぐる問いを公開古典の具体的な箇所から理解する読書案内です。",
+    "primaryKeyword": "西洋哲学史 熊野純彦",
+    "intro": "哲学者の名前を覚えるだけでなく、時代ごとに何を問題にしたのかを整理します。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 2025-12〜2026-11。",
+    "suggestSource": "未計測。",
+    "competitionNote": "広告競合は自然検索難易度ではない。",
+    "keywords": [
+      {
+        "keyword": "西洋哲学史 熊野純彦",
+        "normalized": "西洋 哲学 史 熊野 純彦",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 33,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "書名・入門意図。"
+      },
+      {
+        "keyword": "西洋哲学史 古代から中世へ",
+        "normalized": "西洋 哲学 史 古代 から 中世 へ",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 21,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "書名・入門意図。"
+      },
+      {
+        "keyword": "西洋哲学史 入門",
+        "normalized": "西洋 哲学 史 入門",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 25,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "書名・入門意図。"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "intent": "reasoning",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "intent": "concepts",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "intent": "map",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "intent": "arguments",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "intent": "quiz",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "intent": "coverage",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "intent": "chapters",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "intent": "sources",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "intent": "comparisons",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "intent": "claim-evidence",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-origin",
+        "intent": "世界を何から説明するか",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-harmony",
+        "intent": "変化する世界に秩序はあるか",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-being",
+        "intent": "変わるものと、変わらない存在",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-socrates",
+        "intent": "知っていると思うことを問い直す",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-forms",
+        "intent": "プラトン：洞窟の外へ出る意味",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-causes",
+        "intent": "アリストテレス：なぜそうなるかを知る",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-practice",
+        "intent": "ストア派：生き方としての哲学",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-doubt",
+        "intent": "懐疑論：何をどこまで判断できるか",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-one",
+        "intent": "一者と多様な存在、古代から中世へ",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-god",
+        "intent": "神を言葉と推論で理解できるか",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-modern",
+        "intent": "中世末から近代への境界",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-origin",
+        "intent": "始原",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-harmony",
+        "intent": "調和",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-being",
+        "intent": "存在",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-forms",
+        "intent": "イデア",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-causes",
+        "intent": "原因と原理",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-practice",
+        "intent": "ストア派",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-doubt",
+        "intent": "懐疑論",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-one",
+        "intent": "一者",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-god",
+        "intent": "五つの道",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-modern",
+        "intent": "存在の一義性",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-ancient",
+        "intent": "初期ギリシア",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-classic",
+        "intent": "古典期",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-hellenistic",
+        "intent": "ヘレニズムとローマ",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-middle",
+        "intent": "古代末期から中世",
+        "keyword": "西洋哲学史 熊野純彦",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.books.or.jp/book-details/9784004310075",
+        "note": "書誌・書評。検索順位未確認。"
+      },
+      {
+        "url": "https://kinokuniya-booklog.hatenablog.jp/kato/archives/2009/12/post_175.html",
+        "note": "書誌・書評。検索順位未確認。"
+      }
+    ],
+    "angle": "15章の問いをつなぎ、公開古典4点で具体的に読む。"
+  }
+}

@@ -1,0 +1,1023 @@
+{
+  "slug": "sartre-intimacy-the-wall",
+  "title": "水いらず",
+  "author": "ジャン＝ポール・サルトル",
+  "isbn": "9784102120019",
+  "edition": "新潮文庫・伊吹武彦ほか訳（2005年改版）",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "新潮文庫の全五編を対象に、各作品の主要な筋と比較を解説。版元・書誌・研究書紹介・作品解説を照合。原著・日本語訳の全文、研究書本文は未取得。時系列欄は独立した各短編の主要展開を並べたもので、五編に共通する時間軸ではない。結末の記述を含む。",
+  "question": "自分の選択や他者との関係から逃れようとするとき、何が見えなくなるのか。",
+  "thesis": "五編は死、親密さ、他者、社会的役割という異なる場面で、人間が自分のあり方をどう理解し、選択するかを問う。自己欺瞞という研究上の視点と、意図・結果の違いから比較できる。",
+  "thesisRefs": [
+    "pub",
+    "research",
+    "wall"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "水いらず",
+      "publisher": "新潮社",
+      "url": "https://www.shinchosha.co.jp/book/212001/",
+      "type": "版元紹介",
+      "evidenceClass": "収録・作品概要",
+      "accessNote": "五編の収録と各作品の主題。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "catalog",
+      "title": "水いらず",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BA72218321?l=ja",
+      "type": "書誌",
+      "evidenceClass": "書誌情報",
+      "accessNote": "2005年改版の書誌。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "nd",
+      "title": "The Wall",
+      "publisher": "New Directions",
+      "url": "https://www.ndbooks.com/book/the-wall/",
+      "type": "英語版版元",
+      "evidenceClass": "収録・作品概要",
+      "accessNote": "原短編集の五編を照合。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "research",
+      "title": "The Philosophical Contexts of Sartre’s The Wall and Other Stories",
+      "publisher": "Bloomsbury / Kevin W. Sweeney",
+      "url": "https://www.bloomsbury.com/us/philosophical-contexts-of-sartres-the-wall-and-other-stories-9781498509374/",
+      "type": "研究書紹介",
+      "evidenceClass": "研究概要・目次",
+      "accessNote": "自己欺瞞、感情、他者認識と自己同一性の研究主題。本文未取得。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "wall",
+      "title": "The Wall by Jean-Paul Sartre",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://www.ebsco.com/research-starters/literature-and-writing/wall-jean-paul-sartre/",
+      "type": "作品解説",
+      "evidenceClass": "二次資料",
+      "accessNote": "パブロの死刑宣告、仲間をめぐる選択と結末。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "intimacy",
+      "title": "Intimacy – Edward Morris",
+      "publisher": "eNotes",
+      "url": "https://www.enotes.com/topics/jean-paul-sartre/criticism/sartre-jean-paul/edward-morris-essay-date-1948",
+      "type": "批評抜粋",
+      "evidenceClass": "二次資料",
+      "accessNote": "リュリュが夫と愛人の間を行き来する展開と未解決の結末。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "overview",
+      "title": "The Wall (Sartre short story collection)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Wall_(Sartre_short_story_collection)",
+      "type": "作品概要",
+      "evidenceClass": "補助的な二次資料",
+      "accessNote": "人物名と各編の概略。版元と研究書紹介を優先する。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "intimacy",
+      "heading": "水いらず：相手を変えても、自分の望みははっきりしない",
+      "stance": "表題作｜親密さと欲望",
+      "body": "リュリュは夫アンリとの生活に不満を抱き、友人に促されて愛人ピエールとの関係に向かう。しかし夫から離れることと、自分が求める親密さを得ることは同じではない。彼女は二人の間で揺れ、問題は明快に解決しない。相手の選択だけで自分の感情や欲望を理解したことにはならない、という読みができる。",
+      "refs": [
+        "pub",
+        "intimacy",
+        "overview",
+        "research"
+      ]
+    },
+    {
+      "id": "wall",
+      "heading": "壁：自分の選択が、意図しない結果を生む",
+      "stance": "スペイン内戦｜限界状況",
+      "body": "死刑を宣告されたパブロは、仲間の居場所を明かすよう迫られる。仲間を売るつもりはなく、捕らえた側を欺くために答えるが、偶然その答えが事実と一致する。仲間は殺され、自分は生き延びる。意図と結果の食い違いが、選択の責任という問いを残す。結果のすべてを予測できるという意味ではない。",
+      "refs": [
+        "wall",
+        "pub"
+      ]
+    },
+    {
+      "id": "room",
+      "heading": "部屋：相手を愛することと、相手の現実に入ること",
+      "stance": "夫婦｜他者の経験",
+      "body": "エーヴは精神的な不調を抱える夫ピエールと暮らす。父は娘に夫から離れるよう求めるが、彼女は夫との関係を守ろうとする。夫の経験を共有したいという願いがあっても、他者とまったく同じ現実を生きられるわけではない。愛情を否定するのでなく、他者を理解することの難しさを読む。精神疾患を道徳的な欠陥とはみなさない。",
+      "refs": [
+        "pub",
+        "overview",
+        "research"
+      ]
+    },
+    {
+      "id": "erostratus",
+      "heading": "エロストラート：他人を拒絶しても、他人との関係から逃れられない",
+      "stance": "犯罪と他者認識",
+      "body": "主人公は人間社会との関係を拒み、犯罪によって自分の立場を確立しようとする。だが他者を排除することで自己を定義するなら、その自己像はなお他者に依存する。本編はその矛盾を考える入口になる。犯罪を自己実現の手段として称賛するのではなく、他者の人間性を認めない姿勢とその責任を問う。",
+      "refs": [
+        "pub",
+        "research"
+      ]
+    },
+    {
+      "id": "childhood",
+      "heading": "一指導者の幼年時代：自分の正体を、社会が用意した役割に求める",
+      "stance": "リュシアンの成長",
+      "body": "実業家の家に生まれたリュシアンは、自分が何者かを探しながら、社会的な地位や排外的な政治思想に自己の根拠を求める。反ユダヤ主義へ向かう過程は、差別が自分の所属や優越性を保証するという誤った自己認識と関係する。生まれや集団への所属が、その人の価値や他者への態度を決めるわけではない。",
+      "refs": [
+        "nd",
+        "overview",
+        "research"
+      ]
+    },
+    {
+      "id": "faith",
+      "heading": "自己欺瞞：選んでいるのに、選ばされただけだと思う",
+      "stance": "五編を貫く研究上の視点",
+      "body": "Sweeneyの研究書紹介は五編を自己欺瞞という観点から分析している。例えば、自分の社会的役割が生まれながらに決まっていると思えば、今の判断を問い直さずに済むことがある。自己欺瞞は単なる意図的な嘘と同一ではない。他者との関係や自分の選択をどう理解するかという哲学的な問題として読む。",
+      "refs": [
+        "research"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "自由は、好きな結果を自由に得られることではない",
+      "stance": "全体｜選択と条件",
+      "body": "『壁』の主人公は自分の答えを選んでも、偶然を支配できない。『水いらず』では人間関係の選択が感情の問題を解決しない。五編を比較すると、自由と結果の支配、責任と全知を区別する必要が見えてくる。これは本ガイドによる比較であって、サルトルの哲学全体をこの短編集だけで確定するものではない。",
+      "refs": [
+        "wall",
+        "intimacy",
+        "research"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "lulu",
+      "name": "リュリュ",
+      "label": "水いらず",
+      "explanation": "夫と愛人の間で揺れる人物。",
+      "example": "相手を変えても欲望の理解は残る。",
+      "sectionIds": [
+        "intimacy"
+      ],
+      "refs": [
+        "intimacy",
+        "overview"
+      ]
+    },
+    {
+      "id": "pablo",
+      "name": "パブロ",
+      "label": "壁",
+      "explanation": "死刑宣告を受け、仲間をめぐる選択をする。",
+      "example": "意図と結果が一致しない。",
+      "sectionIds": [
+        "wall"
+      ],
+      "refs": [
+        "wall"
+      ]
+    },
+    {
+      "id": "eve",
+      "name": "エーヴ",
+      "label": "部屋",
+      "explanation": "夫との生活を守ろうとする人物。",
+      "example": "他者の経験を完全に共有することは難しい。",
+      "sectionIds": [
+        "room"
+      ],
+      "refs": [
+        "overview",
+        "research"
+      ]
+    },
+    {
+      "id": "eros",
+      "name": "エロストラートの主人公",
+      "label": "エロストラート",
+      "explanation": "他者との関係を拒絶しようとする。",
+      "example": "他者の否定で自己を定義する矛盾。",
+      "sectionIds": [
+        "erostratus"
+      ],
+      "refs": [
+        "pub",
+        "research"
+      ]
+    },
+    {
+      "id": "lucien",
+      "name": "リュシアン",
+      "label": "一指導者の幼年時代",
+      "explanation": "自己の根拠を社会的地位や政治思想に求める。",
+      "example": "役割や所属を本質だと考える。",
+      "sectionIds": [
+        "childhood"
+      ],
+      "refs": [
+        "overview",
+        "research"
+      ]
+    },
+    {
+      "id": "faith",
+      "name": "自己欺瞞",
+      "label": "比較の概念",
+      "explanation": "自分の選択やあり方についての理解を問い直す。",
+      "example": "社会的な役割だけで自分を説明する。",
+      "sectionIds": [
+        "faith"
+      ],
+      "refs": [
+        "research"
+      ]
+    },
+    {
+      "id": "choice",
+      "name": "選択と責任",
+      "label": "比較の概念",
+      "explanation": "選んだ行為と予測できなかった結果を区別する。",
+      "example": "仲間をめぐる答えとその結果。",
+      "sectionIds": [
+        "wall",
+        "limits"
+      ],
+      "refs": [
+        "wall",
+        "research"
+      ]
+    },
+    {
+      "id": "other",
+      "name": "他者",
+      "label": "比較の概念",
+      "explanation": "他人との関係が自己認識を形づくる。",
+      "example": "親密さと完全な理解の違い。",
+      "sectionIds": [
+        "room",
+        "erostratus",
+        "intimacy"
+      ],
+      "refs": [
+        "research",
+        "pub"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "faith",
+      "to": "lulu",
+      "label": "感情と自己理解",
+      "refs": [
+        "research"
+      ]
+    },
+    {
+      "from": "faith",
+      "to": "eve",
+      "label": "他者との関係",
+      "refs": [
+        "research"
+      ]
+    },
+    {
+      "from": "faith",
+      "to": "lucien",
+      "label": "社会的役割と自己像",
+      "refs": [
+        "research"
+      ]
+    },
+    {
+      "from": "faith",
+      "to": "eros",
+      "label": "他者認識",
+      "refs": [
+        "research"
+      ]
+    },
+    {
+      "from": "faith",
+      "to": "choice",
+      "label": "選択についての理解",
+      "refs": [
+        "research"
+      ]
+    },
+    {
+      "from": "choice",
+      "to": "pablo",
+      "label": "意図と結果",
+      "refs": [
+        "wall"
+      ]
+    },
+    {
+      "from": "other",
+      "to": "eve",
+      "label": "経験の共有の限界",
+      "refs": [
+        "overview"
+      ]
+    },
+    {
+      "from": "other",
+      "to": "eros",
+      "label": "他者の拒絶",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "from": "other",
+      "to": "lulu",
+      "label": "親密さ",
+      "refs": [
+        "intimacy"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "relations",
+      "title": "親密さと他者",
+      "summary": "水いらず・部屋・エロストラートを比較。",
+      "sectionIds": [
+        "intimacy",
+        "room",
+        "erostratus"
+      ],
+      "refs": [
+        "pub",
+        "research"
+      ]
+    },
+    {
+      "id": "choice",
+      "title": "選択と自己形成",
+      "summary": "壁と一指導者の幼年時代を比較。",
+      "sectionIds": [
+        "wall",
+        "childhood"
+      ],
+      "refs": [
+        "wall",
+        "research"
+      ]
+    },
+    {
+      "id": "synthesis",
+      "title": "自己欺瞞と自由",
+      "summary": "五編の問いをまとめる。",
+      "sectionIds": [
+        "faith",
+        "limits"
+      ],
+      "refs": [
+        "research",
+        "wall",
+        "intimacy"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "intimacy",
+      "when": "水いらず｜独立した短編",
+      "event": "夫との生活に不満を抱き、愛人との関係にも揺れる。",
+      "meaning": "親密さと欲望の問い。",
+      "refs": [
+        "intimacy"
+      ]
+    },
+    {
+      "id": "wall",
+      "when": "壁｜独立した短編",
+      "event": "死刑宣告と仲間をめぐる選択、その予想外の結果。",
+      "meaning": "意図と責任の問い。",
+      "refs": [
+        "wall"
+      ]
+    },
+    {
+      "id": "room",
+      "when": "部屋｜独立した短編",
+      "event": "エーヴが夫との生活を続けようとする。",
+      "meaning": "他者の現実と自己の関係。",
+      "refs": [
+        "overview"
+      ]
+    },
+    {
+      "id": "eros",
+      "when": "エロストラート｜独立した短編",
+      "event": "主人公が犯罪による人間社会の拒絶を目指す。",
+      "meaning": "他者認識の矛盾。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "childhood",
+      "when": "一指導者の幼年時代｜独立した短編",
+      "event": "リュシアンが社会的な役割と排外的思想に自己像を求める。",
+      "meaning": "自己形成と差別。",
+      "refs": [
+        "research"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "faith",
+      "title": "自己欺瞞から見る五編の問い",
+      "center": "faith",
+      "members": [
+        "lulu",
+        "eve",
+        "lucien",
+        "eros",
+        "choice"
+      ],
+      "note": "研究書紹介に基づく比較の枠組み。各人物を同じ心理状態と断定しない。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "choice",
+      "title": "自由と選択の条件",
+      "steps": [
+        {
+          "label": "条件",
+          "text": "登場人物には死の危険や人間関係、社会的役割などの条件がある。",
+          "refs": [
+            "pub"
+          ]
+        },
+        {
+          "label": "選択",
+          "text": "その条件の中で行動し、自分が何者かを理解しようとする。",
+          "refs": [
+            "research"
+          ]
+        },
+        {
+          "label": "帰結",
+          "text": "『壁』では選んだ答えが意図しない結果を生む。",
+          "refs": [
+            "wall"
+          ]
+        }
+      ],
+      "limit": "五編の比較であり、実存主義の全体系の説明ではない。",
+      "refs": [
+        "pub",
+        "research",
+        "wall"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "choice",
+      "title": "選択の対象が違う二作品",
+      "context": "『壁』と『水いらず』を比較する。",
+      "sides": [
+        {
+          "label": "壁",
+          "support": "生死の極限で仲間について答える。",
+          "limit": "自分の意図で偶然の結果は支配できない。",
+          "refs": [
+            "wall"
+          ]
+        },
+        {
+          "label": "水いらず",
+          "support": "親密な関係の中で相手との生活を選び直そうとする。",
+          "limit": "関係を変えるだけで感情の問題が解決するとは限らない。",
+          "refs": [
+            "intimacy"
+          ]
+        }
+      ],
+      "synthesis": "選択できることと、その結果や自分の感情を完全に理解できることは別である。",
+      "sectionIds": [
+        "wall",
+        "intimacy",
+        "limits"
+      ],
+      "refs": [
+        "wall",
+        "intimacy",
+        "research"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "『水いらず』は表題作だけを収録するか。",
+      "a": "いいえ。『壁』『部屋』『エロストラート』『一指導者の幼年時代』を含む全五編。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "q": "『壁』では意図と結果は一致するか。",
+      "a": "仲間を売るつもりのない答えが偶然事実となり、意図しない結果を招く。",
+      "refs": [
+        "wall"
+      ]
+    },
+    {
+      "q": "『部屋』で問題になる他者との関係は何か。",
+      "a": "夫を愛することと、夫の経験を完全に共有することの違い。",
+      "refs": [
+        "overview",
+        "research"
+      ]
+    },
+    {
+      "q": "リュシアンはどのような自己像を求めるか。",
+      "a": "社会的地位や排外的な思想に自己の根拠を求める。",
+      "refs": [
+        "research",
+        "overview"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "水いらず・壁",
+      "question": "親密さと選択の結果をどう理解するか。",
+      "state": "二次資料の主要展開",
+      "refs": [
+        "intimacy",
+        "wall"
+      ]
+    },
+    {
+      "label": "部屋・エロストラート",
+      "question": "他者を理解することと拒むこと。",
+      "state": "版元・研究書紹介・概要",
+      "refs": [
+        "pub",
+        "research",
+        "overview"
+      ]
+    },
+    {
+      "label": "一指導者の幼年時代",
+      "question": "自己形成と社会的役割。",
+      "state": "研究書紹介と概要",
+      "refs": [
+        "research",
+        "overview"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "水いらず",
+      "title": "相手を変えても、自分の望みははっきりしない",
+      "sectionIds": [
+        "intimacy"
+      ],
+      "note": "独立した収録短編。公開概要・研究書紹介による概略、全文未取得。",
+      "state": "partial",
+      "refs": [
+        "pub",
+        "intimacy",
+        "overview",
+        "research"
+      ]
+    },
+    {
+      "part": "壁",
+      "title": "自分の選択が、意図しない結果を生む",
+      "sectionIds": [
+        "wall"
+      ],
+      "note": "独立した収録短編。公開概要・研究書紹介による概略、全文未取得。",
+      "state": "partial",
+      "refs": [
+        "wall",
+        "pub"
+      ]
+    },
+    {
+      "part": "部屋",
+      "title": "相手を愛することと、相手の現実に入ること",
+      "sectionIds": [
+        "room"
+      ],
+      "note": "独立した収録短編。公開概要・研究書紹介による概略、全文未取得。",
+      "state": "partial",
+      "refs": [
+        "pub",
+        "overview",
+        "research"
+      ]
+    },
+    {
+      "part": "エロストラート",
+      "title": "他人を拒絶しても、他人との関係から逃れられない",
+      "sectionIds": [
+        "erostratus"
+      ],
+      "note": "独立した収録短編。公開概要・研究書紹介による概略、全文未取得。",
+      "state": "partial",
+      "refs": [
+        "pub",
+        "research"
+      ]
+    },
+    {
+      "part": "一指導者の幼年時代",
+      "title": "自分の正体を、社会が用意した役割に求める",
+      "sectionIds": [
+        "childhood"
+      ],
+      "note": "独立した収録短編。公開概要・研究書紹介による概略、全文未取得。",
+      "state": "partial",
+      "refs": [
+        "nd",
+        "overview",
+        "research"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "intimacy",
+      "sectionId": "intimacy",
+      "claim": "夫と愛人の間で揺れる。",
+      "locator": "各出典の公開紹介・概要の該当箇所。逐語的本文・研究書本文は未取得。比較は本ガイドによる。",
+      "refs": [
+        "pub",
+        "intimacy",
+        "overview",
+        "research"
+      ]
+    },
+    {
+      "id": "wall",
+      "sectionId": "wall",
+      "claim": "仲間の居場所についての答えが意図しない結果を生む。",
+      "locator": "各出典の公開紹介・概要の該当箇所。逐語的本文・研究書本文は未取得。比較は本ガイドによる。",
+      "refs": [
+        "wall",
+        "pub"
+      ]
+    },
+    {
+      "id": "room",
+      "sectionId": "room",
+      "claim": "エーヴは夫との生活を続けようとする。",
+      "locator": "各出典の公開紹介・概要の該当箇所。逐語的本文・研究書本文は未取得。比較は本ガイドによる。",
+      "refs": [
+        "pub",
+        "overview",
+        "research"
+      ]
+    },
+    {
+      "id": "erostratus",
+      "sectionId": "erostratus",
+      "claim": "犯罪を通じた人間社会の拒絶を扱う。",
+      "locator": "各出典の公開紹介・概要の該当箇所。逐語的本文・研究書本文は未取得。比較は本ガイドによる。",
+      "refs": [
+        "pub",
+        "research"
+      ]
+    },
+    {
+      "id": "childhood",
+      "sectionId": "childhood",
+      "claim": "リュシアンが社会的役割と排外的思想に自己像を求める。",
+      "locator": "各出典の公開紹介・概要の該当箇所。逐語的本文・研究書本文は未取得。比較は本ガイドによる。",
+      "refs": [
+        "nd",
+        "overview",
+        "research"
+      ]
+    },
+    {
+      "id": "faith",
+      "sectionId": "faith",
+      "claim": "研究書は五編を自己欺瞞の観点から論じる。",
+      "locator": "各出典の公開紹介・概要の該当箇所。逐語的本文・研究書本文は未取得。比較は本ガイドによる。",
+      "refs": [
+        "research"
+      ]
+    },
+    {
+      "id": "limits",
+      "sectionId": "limits",
+      "claim": "意図と結果、選択と感情の違いを比較できる。",
+      "locator": "各出典の公開紹介・概要の該当箇所。逐語的本文・研究書本文は未取得。比較は本ガイドによる。",
+      "refs": [
+        "wall",
+        "intimacy",
+        "research"
+      ]
+    }
+  ],
+  "gaps": [
+    "五編の原著と対象日本語訳全文は未取得。訳語の逐語確認、細かな場面と発言は未確認。",
+    "研究書の紹介・目次のみ確認。研究の詳細な論証は再現しない。"
+  ],
+  "seo": {
+    "title": "サルトル『水いらず』あらすじ・解説｜壁・部屋を含む全五編",
+    "description": "サルトル『水いらず』の全五編を解説。表題作、壁、部屋、エロストラート、一指導者の幼年時代の主要な筋を整理し、選択と責任、自己欺瞞、他者との関係を比較します。",
+    "primaryKeyword": "サルトル 水いらず",
+    "intro": "夫と愛人の間で揺れる人、死刑を宣告された人、自分の正体を探す人。五編の異なる状況から選択の意味を考えます。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語照合",
+    "suggestSource": "Google候補8/8成功、5候補。逆順のあらすじ・解説各3ヒット。",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。逆順は合算しない。",
+    "keywords": [
+      {
+        "keyword": "サルトル 水いらず",
+        "normalized": "サルトル 水 いら ず",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 10,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "著者で書名を特定"
+      },
+      {
+        "keyword": "水いらず サルトル",
+        "normalized": "水 いら ず サルトル",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 18,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "逆順、合算しない"
+      },
+      {
+        "keyword": "水いらず サルトル あらすじ",
+        "normalized": "水 いら ず サルトル あらすじ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "水いらず サルトル 解説",
+        "normalized": "水 いら ず サルトル 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "サルトル 壁 あらすじ",
+        "normalized": "サルトル 壁 あらすじ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "support",
+        "reason": "候補取得、月別系列なし"
+      },
+      {
+        "keyword": "サルトル 部屋",
+        "normalized": "サルトル 部屋",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "収録作"
+      },
+      {
+        "keyword": "サルトル エロストラート",
+        "normalized": "サルトル エロス トラート",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "一指導者の幼年時代",
+        "normalized": "一 指導 者 の 幼年 時代",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "収録作"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "サルトル 水いらず",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "サルトル 水いらず",
+        "intent": "人物と概念",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "サルトル 水いらず",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "サルトル 水いらず",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "サルトル 水いらず",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "サルトル 水いらず",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "サルトル 水いらず",
+        "intent": "五編",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "サルトル 水いらず",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "サルトル 水いらず",
+        "intent": "各編の主要展開",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "サルトル 水いらず",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "サルトル 水いらず",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-intimacy",
+        "keyword": "サルトル 水いらず",
+        "intent": "水いらず：相手を変えても、自分の望みははっきりしない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-wall",
+        "keyword": "サルトル 壁 あらすじ",
+        "intent": "壁：自分の選択が、意図しない結果を生む",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-room",
+        "keyword": "サルトル 部屋",
+        "intent": "部屋：相手を愛することと、相手の現実に入ること",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-erostratus",
+        "keyword": "サルトル エロストラート",
+        "intent": "エロストラート：他人を拒絶しても、他人との関係から逃れられない",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-childhood",
+        "keyword": "一指導者の幼年時代",
+        "intent": "一指導者の幼年時代：自分の正体を、社会が用意した役割に求める",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-faith",
+        "keyword": "サルトル 水いらず",
+        "intent": "自己欺瞞：選んでいるのに、選ばされただけだと思う",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-limits",
+        "keyword": "サルトル 水いらず",
+        "intent": "自由は、好きな結果を自由に得られることではない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-lulu",
+        "keyword": "サルトル 水いらず",
+        "intent": "リュリュ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-pablo",
+        "keyword": "サルトル 水いらず",
+        "intent": "パブロ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-eve",
+        "keyword": "サルトル 水いらず",
+        "intent": "エーヴ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-eros",
+        "keyword": "サルトル 水いらず",
+        "intent": "エロストラートの主人公",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-lucien",
+        "keyword": "サルトル 水いらず",
+        "intent": "リュシアン",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-faith",
+        "keyword": "サルトル 水いらず",
+        "intent": "自己欺瞞",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-choice",
+        "keyword": "サルトル 水いらず",
+        "intent": "選択と責任",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-other",
+        "keyword": "サルトル 水いらず",
+        "intent": "他者",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-relations",
+        "keyword": "サルトル 水いらず",
+        "intent": "親密さと他者",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-choice",
+        "keyword": "サルトル 水いらず",
+        "intent": "選択と自己形成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-synthesis",
+        "keyword": "サルトル 水いらず",
+        "intent": "自己欺瞞と自由",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.shinchosha.co.jp/book/212001/",
+        "note": "版元・書誌・研究書紹介。検索順位未確認。"
+      },
+      {
+        "url": "https://ci.nii.ac.jp/ncid/BA72218321?l=ja",
+        "note": "版元・書誌・研究書紹介。検索順位未確認。"
+      },
+      {
+        "url": "https://www.ndbooks.com/book/the-wall/",
+        "note": "版元・書誌・研究書紹介。検索順位未確認。"
+      },
+      {
+        "url": "https://www.bloomsbury.com/us/philosophical-contexts-of-sartres-the-wall-and-other-stories-9781498509374/",
+        "note": "版元・書誌・研究書紹介。検索順位未確認。"
+      }
+    ],
+    "angle": "全五編を一冊として扱い、選択と責任を比較。研究書の自己欺瞞という視点と独自の比較を区別する。"
+  }
+}

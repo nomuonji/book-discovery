@@ -1,0 +1,1276 @@
+{
+  "slug": "balzac-pere-goriot",
+  "title": "ゴリオ爺さん",
+  "author": "オノレ・ド・バルザック",
+  "isbn": "9784334753375",
+  "edition": "光文社古典新訳文庫・中村佳子訳（2016年）",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "小説『ゴリオ爺さん』全体の筋と主要人物を扱う解説。eBalzacのフランス語校訂本文（Furne corrigé）の主要場面と光文社古典新訳文庫の書誌・訳者解説を参照。中村佳子訳の本文、原文の全行精読、異版の全文比較は未確認。四つの読解区分は原著の章ではない。",
+  "question": "娘の幸せを願って財産を手放した父は、なぜ最期に娘たちに会うことさえ難しくなったのか。",
+  "thesis": "父を愛する気持ちがあっても、財産・婚姻・社交界の地位が人の行動を変える。ゴリオの悲劇を見た若いラスティニャックが、なおパリの上流社会に挑む結末に、この小説の厳しさがある。",
+  "thesisRefs": [
+    "ambition",
+    "death",
+    "end",
+    "past"
+  ],
+  "sources": [
+    {
+      "id": "edition",
+      "title": "ゴリオ爺さん",
+      "publisher": "光文社古典新訳文庫",
+      "url": "https://www.kotensinyaku.jp/books/book236/",
+      "type": "対象版書誌",
+      "evidenceClass": "出版社",
+      "accessNote": "2016年刊、中村佳子訳、ISBN9784334753375。訳文未確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "edition-history",
+      "title": "Notice pour Le Père Goriot",
+      "publisher": "Maison de Balzac",
+      "url": "https://www.maisondebalzac.paris.fr/vocabulaire/furne/notices/pere_goriot.htm",
+      "type": "版の研究",
+      "evidenceClass": "研究・機関解説",
+      "accessNote": "12–22行：1835年の7章から4部、1839年に区分廃止。24–29行：再登場人物と作品間の連関。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "critical-edition",
+      "title": "Le Père Goriot : notice et crédits",
+      "publisher": "eBalzac",
+      "url": "https://ebalzac.proj.lip6.fr/edition/22-pere-goriot",
+      "type": "校訂情報",
+      "evidenceClass": "学術版書誌",
+      "accessNote": "21–50行、53–82行：版の比較、参考文献、校訂・TEI担当。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "boarding",
+      "title": "Le Père Goriot (Furne corrigé) — 冒頭の下宿屋の記述",
+      "publisher": "eBalzac",
+      "url": "https://ebalzac.com/edition/22-pere-goriot/furne-corrige",
+      "type": "原語本文",
+      "evidenceClass": "同一原典の場面別参照",
+      "accessNote": "72–83行、110–113行：家具・女主人、ヴィクトリーヌの父との関係。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "ambition",
+      "title": "Le Père Goriot (Furne corrigé) — ヴォートランの進路論",
+      "publisher": "eBalzac",
+      "url": "https://ebalzac.com/edition/22-pere-goriot/furne-corrige",
+      "type": "原語本文",
+      "evidenceClass": "同一原典の場面別参照",
+      "accessNote": "1043–1058行：家計、法曹職、後援、結婚、競争についての台詞。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "daughters",
+      "title": "Le Père Goriot (Furne corrigé) — 父と娘たちの対立",
+      "publisher": "eBalzac",
+      "url": "https://ebalzac.com/edition/22-pere-goriot/furne-corrige",
+      "type": "原語本文",
+      "evidenceClass": "同一原典の場面別参照",
+      "accessNote": "2551–2606行、2633–2652行：娘たちの争い・父の苦痛・謝罪。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "death",
+      "title": "Le Père Goriot (Furne corrigé) — ゴリオの臨終",
+      "publisher": "eBalzac",
+      "url": "https://ebalzac.com/edition/22-pere-goriot/furne-corrige",
+      "type": "原語本文",
+      "evidenceClass": "同一原典の場面別参照",
+      "accessNote": "2922–2934行、3066–3099行：父の要求、自己非難、アナスタジーの到着と死。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "end",
+      "title": "Le Père Goriot (Furne corrigé) — 埋葬と最後の行動",
+      "publisher": "eBalzac",
+      "url": "https://ebalzac.com/edition/22-pere-goriot/furne-corrige",
+      "type": "原語本文",
+      "evidenceClass": "同一原典の場面別参照",
+      "accessNote": "3134–3142行：葬列の空の馬車、心付け、ラスティニャックの挑戦と夕食。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "translator",
+      "title": "『ゴリオ爺さん』の訳者・中村佳子さんに聞く",
+      "publisher": "光文社古典新訳文庫",
+      "url": "https://www.kotensinyaku.jp/column/2016/11/006633/",
+      "type": "訳者インタビュー",
+      "evidenceClass": "解釈・受容",
+      "accessNote": "75–79行：父親教育、他作品への入口という訳者の見方。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "houssiaux",
+      "title": "Le Père Goriot (1855)",
+      "publisher": "Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Le_P%C3%A8re_Goriot_(1855)",
+      "type": "別版の公開翻刻",
+      "evidenceClass": "原語資料",
+      "accessNote": "1855年Houssiaux版。取得した3212–3222行の葬儀費用と親族宅の場面を確認。本文全体の照合は未実施。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "salon",
+      "title": "Le Père Goriot (Furne corrigé) — 社交界での失敗とボーセアン夫人",
+      "publisher": "eBalzac",
+      "url": "https://ebalzac.com/edition/22-pere-goriot/furne-corrige",
+      "type": "原語本文",
+      "evidenceClass": "同一原典の場面別参照",
+      "accessNote": "754–814行：レストー夫人への訪問、ボーセアン夫人とランジェ公爵夫人の会話、父娘関係の発見。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "proposal",
+      "title": "Le Père Goriot (Furne corrigé) — ヴォートランの提案と拒絶",
+      "publisher": "eBalzac",
+      "url": "https://ebalzac.com/edition/22-pere-goriot/furne-corrige",
+      "type": "原語本文",
+      "evidenceClass": "同一原典の場面別参照",
+      "accessNote": "1092–1113行：相続をめぐる提案、拒絶、若者の自己反省。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "dilemma",
+      "title": "Le Père Goriot (Furne corrigé) — 選択の揺れと阻止の失敗",
+      "publisher": "eBalzac",
+      "url": "https://ebalzac.com/edition/22-pere-goriot/furne-corrige",
+      "type": "原語本文",
+      "evidenceClass": "同一原典の場面別参照",
+      "accessNote": "1577–1602、1748–1765、1870–1879行：迷い、警告の決意、妨害。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "arrest",
+      "title": "Le Père Goriot (Furne corrigé) — 身元の発覚と逮捕",
+      "publisher": "eBalzac",
+      "url": "https://ebalzac.com/edition/22-pere-goriot/furne-corrige",
+      "type": "原語本文",
+      "evidenceClass": "同一原典の場面別参照",
+      "accessNote": "1701–1732、1960、2043–2046、2103–2126、2196–2221行：報酬、身元確認、逮捕、下宿人の反応、タイユフェル家の変化。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "past",
+      "title": "Le Père Goriot (Furne corrigé) — ゴリオの財産と娘たちの結婚",
+      "publisher": "eBalzac",
+      "url": "https://ebalzac.com/edition/22-pere-goriot/furne-corrige",
+      "type": "原語本文",
+      "evidenceClass": "同一原典の場面別参照",
+      "accessNote": "928–932行：教育費、持参金、二人の婚姻、引退と下宿への移転。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "goriot",
+      "name": "ゴリオ",
+      "label": "与えることで愛を求める父",
+      "explanation": "娘たちへの献身が生活の中心になる。臨終で自責と娘への要求の間を揺れる。",
+      "example": "金銭によって再会の可能性を作ろうとする。",
+      "refs": [
+        "death"
+      ]
+    },
+    {
+      "id": "rastignac",
+      "name": "ラスティニャック",
+      "label": "社会を学ぶ若者",
+      "explanation": "法学を学びながら社交界に向かう。父の死に際して悲しみ、なお社会に挑む。",
+      "example": "墓地からパリを見た後、デルフィーヌの家へ向かう。",
+      "refs": [
+        "ambition",
+        "end"
+      ]
+    },
+    {
+      "id": "vautrin",
+      "name": "ヴォートラン",
+      "label": "競争の論理を説く人物",
+      "explanation": "正直な努力の道の困難を示し、腐敗や富への近道を論じる。",
+      "example": "法曹職の時間と金銭の負担を列挙する。",
+      "refs": [
+        "ambition"
+      ]
+    },
+    {
+      "id": "delphine",
+      "name": "デルフィーヌ",
+      "label": "ゴリオの娘・ラスティニャックとの関係",
+      "explanation": "父の苦痛を気遣う描写と、社交・金銭を優先する行動の問題が併存する。",
+      "example": "父への面会をめぐる使用人の報告と葬儀の描写を比較する。",
+      "refs": [
+        "daughters",
+        "death",
+        "end"
+      ]
+    },
+    {
+      "id": "anastasie",
+      "name": "アナスタジー",
+      "label": "ゴリオの娘",
+      "explanation": "家族と金銭をめぐる対立の中で父を苦しめ、臨終に謝罪する。",
+      "example": "父の意識がなくなった後に到着する。",
+      "refs": [
+        "daughters",
+        "death"
+      ]
+    },
+    {
+      "id": "victorine",
+      "name": "ヴィクトリーヌ",
+      "label": "父から遠ざけられた娘",
+      "explanation": "財産の配分と父からの承認をめぐる問題が描かれる。",
+      "example": "父に受け入れられることを願う。",
+      "refs": [
+        "boarding"
+      ]
+    },
+    {
+      "id": "vauquer",
+      "name": "ヴォケー夫人",
+      "label": "下宿屋の経営者",
+      "explanation": "語り手の描写では下宿屋の環境と彼女の性格が互いに説明される。",
+      "example": "節約と商売の痕跡が生活空間に現れる。",
+      "refs": [
+        "boarding"
+      ]
+    },
+    {
+      "id": "bianchon",
+      "name": "ビアンション",
+      "label": "医学生・友人",
+      "explanation": "ゴリオの看護と葬儀に関わる。",
+      "example": "1855年版では葬儀の費用を抑えるための相談を行う。",
+      "refs": [
+        "houssiaux",
+        "death"
+      ]
+    },
+    {
+      "id": "beauseant",
+      "name": "ボーセアン夫人",
+      "label": "社交界の規則を教える親族",
+      "explanation": "ラスティニャックに社交上の失敗を理解させる。自らも恋愛関係をめぐる社交界の圧力を受ける。",
+      "example": "親しげな貴婦人同士の言葉の応酬を若者が目撃する。",
+      "refs": [
+        "salon",
+        "proposal"
+      ]
+    },
+    {
+      "id": "michonneau",
+      "name": "ミショノー嬢",
+      "label": "警察への協力と報酬",
+      "explanation": "身元確認への協力を交渉し、逮捕後は下宿人から排斥される。",
+      "example": "良心を持ち出しながら報酬を交渉する。",
+      "refs": [
+        "arrest"
+      ]
+    },
+    {
+      "id": "taillefer",
+      "name": "タイユフェル",
+      "label": "財産配分を決める父",
+      "explanation": "娘ヴィクトリーヌを遠ざけていたが息子の死後に娘を迎える。",
+      "example": "父の愛情と相続の位置づけが同時に変化する。",
+      "refs": [
+        "boarding",
+        "proposal",
+        "arrest"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "goriot",
+      "to": "delphine",
+      "label": "父娘・愛情と財産",
+      "refs": [
+        "death"
+      ]
+    },
+    {
+      "from": "goriot",
+      "to": "anastasie",
+      "label": "父娘・苦痛と謝罪",
+      "refs": [
+        "death"
+      ]
+    },
+    {
+      "from": "vautrin",
+      "to": "rastignac",
+      "label": "社会の競争の論理を教える",
+      "refs": [
+        "ambition"
+      ]
+    },
+    {
+      "from": "rastignac",
+      "to": "goriot",
+      "label": "看護と葬儀",
+      "refs": [
+        "death",
+        "end"
+      ]
+    },
+    {
+      "from": "rastignac",
+      "to": "delphine",
+      "label": "社交界への接続",
+      "refs": [
+        "end"
+      ]
+    },
+    {
+      "from": "bianchon",
+      "to": "goriot",
+      "label": "看護と葬儀の支援",
+      "refs": [
+        "death",
+        "houssiaux"
+      ]
+    },
+    {
+      "from": "beauseant",
+      "to": "rastignac",
+      "label": "社交上の教育",
+      "refs": [
+        "salon",
+        "proposal"
+      ]
+    },
+    {
+      "from": "michonneau",
+      "to": "vautrin",
+      "label": "身元発覚に協力",
+      "refs": [
+        "arrest"
+      ]
+    },
+    {
+      "from": "taillefer",
+      "to": "victorine",
+      "label": "父娘・相続と承認",
+      "refs": [
+        "proposal",
+        "arrest"
+      ]
+    },
+    {
+      "from": "vautrin",
+      "to": "victorine",
+      "label": "相続を利用しようとする",
+      "refs": [
+        "proposal"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "house",
+      "heading": "なぜ物語は下宿屋の臭いから始まるのか",
+      "stance": "原文の冒頭・編集上の読解",
+      "body": "古びた家具、染み、臭気、節約の痕跡が最初に重ねられる。語り手は単に貧しい人を列挙するのではなく、場所とヴォケー夫人の身体や振る舞いを相互に説明する。人間の性格が住居を形づくると同時に、そこで営む商売や生活が人間を形づくるという読みが可能になる。これは語り手の比喩的な人物描写であって、貧困がある種の容貌を必然的に生むという事実の主張ではない。 かつて裕福な製麺業者だったゴリオは、アナスタジーが伯爵と、デルフィーヌが銀行家と結婚するときに、財産を持参金として分けた。娘の夫たちから公に迎えられなくなり、引退して下宿に移った経緯が後から明かされる。冒頭のみすぼらしさは生まれつきの貧困ではなく、財産と家族の関係が変わった結果なのだ。",
+      "refs": [
+        "boarding",
+        "past"
+      ]
+    },
+    {
+      "id": "competition",
+      "heading": "法学を学ぶだけではなぜ出世できないと説くのか",
+      "stance": "ヴォートランの台詞・読解",
+      "body": "ヴォートランは、法曹職の道に時間、費用、後援者、限られた地位という制約があると説明し、結婚持参金という別の道も持ち出す。彼にとって正直さは競争上の不利であり、腐敗さえ成功の手段になる。しかし数字と断定は登場人物の口から出た説得の言葉である。実際の当時の職業統計でも、作者自身の処世訓でもない。ラスティニャックが家族から受け取る資金に言及する点は、彼がまだ成功していない段階でも野心に費用負担者がいることを示す。",
+      "refs": [
+        "ambition"
+      ]
+    },
+    {
+      "id": "inheritance",
+      "heading": "娘を愛する二人の父親はどう対照されるか",
+      "stance": "原文冒頭と臨終の対照",
+      "body": "ヴィクトリーヌの父は娘を遠ざけ、財産を息子に集中させようとする。ゴリオは逆に娘たちに与え続け、臨終には権利を放棄した自分にも責任があると述べる。一方を冷酷、他方を無条件に理想的と評価するだけでは、財産の配分が家族の力関係を変える仕組みが見えなくなる。二人の父親の動機や法的条件を同一とはみなさず、異なる父娘関係を比較する。",
+      "refs": [
+        "boarding",
+        "death"
+      ]
+    },
+    {
+      "id": "father",
+      "heading": "父性愛は献身か、それとも支配への願いか",
+      "stance": "原文の臨終・解釈",
+      "body": "ゴリオは娘たちに会えない苦しみの中で、法と父親の権利を持ち出して面会を要求するが、続いて自分の寛容さが娘たちを甘やかしたと自責する。さらに財産を得られると告げて娘たちを呼ぼうとし、欲得から来るのであっても会いたいと述べる。愛情と承認への依存、父の権威への期待は両立している。この言動は彼の臨終の揺れであり、娘たちの気持ちを全面的に証明するものではない。",
+      "refs": [
+        "death"
+      ]
+    },
+    {
+      "id": "daughters",
+      "heading": "娘たちは父を愛していないと断定できるか",
+      "stance": "場面の比較・解釈",
+      "body": "娘たちは金銭をめぐって争い、父を苦しめる。一方、互いに謝罪し、デルフィーヌは父を気遣う。終盤でアナスタジーは父のもとに駆けつけて謝罪するが、父はすでに意識を失っている。デルフィーヌの病状と夫との金銭の争いは使用人の報告として描かれる。葬儀の欠席を批判的に読むことはできるが、すべての行動を愛情の欠如一つで説明するのは難しい。",
+      "refs": [
+        "daughters",
+        "death",
+        "end"
+      ]
+    },
+    {
+      "id": "ending",
+      "heading": "埋葬の後、なぜラスティニャックは社交界へ向かうのか",
+      "stance": "結末の原語本文・読解",
+      "body": "ゴリオの埋葬では娘たちの婚家の空の馬車と短い祈りが描かれる。ラスティニャックは墓掘りへの心付けすら自分では払えず、悲しみを覚える。その直後にパリの社交界に挑戦する決意を表し、デルフィーヌのもとへ夕食に行く。社会の冷酷さを見た若者が社会から身を引くのではなく、その内部へ進む矛盾が結末に残る。悲しみが偽りだったとも、今後の成功をこの場面が保証するともいえない。",
+      "refs": [
+        "end"
+      ]
+    },
+    {
+      "id": "form",
+      "heading": "なぜ一つの小説の人物が別の作品でも生き続けるのか",
+      "stance": "版の研究・訳者の見解",
+      "body": "Maison de Balzacの書誌解説は、版の変遷とともに再登場人物が増えたことを説明する。訳者の中村佳子はゴリオとヴォートランをラスティニャックの教育に関わる存在として読む。この二つの見方を合わせると、本作の結末はゴリオの人生の終わりである一方、若者の社会的な人生の入口としても機能する。ただし他作品での行動はそれぞれの原典を確認しなければ本作の証拠にはできない。",
+      "refs": [
+        "edition-history",
+        "translator",
+        "end"
+      ]
+    },
+    {
+      "id": "social-education",
+      "heading": "社交界で学ぶ「法律」と大学で学ぶ法律は何が違うのか",
+      "stance": "原語本文の場面比較・解釈",
+      "body": "ラスティニャックはレストー夫人の家で父親の名を口にしたことが失敗だったと知る。ボーセアン夫人の家では、親密そうな二人の貴婦人が互いの恋愛の弱点を突く会話を目撃する。社会での立場は家柄や財産だけでなく、誰が何を知り、何を言ってよいかという暗黙の規則で維持される。語り手が法学になぞらえて描くのは、法典と異なる社交上の知識の習得である。若者がこれを理解することと、その規則を倫理的に肯定することは別の段階として読む必要がある。",
+      "refs": [
+        "salon",
+        "proposal"
+      ]
+    },
+    {
+      "id": "crime-and-choice",
+      "heading": "ヴォートランの誘いはなぜ単なる悪人の誘惑ではないのか",
+      "stance": "原語本文・人物の自己正当化と行動の比較",
+      "body": "ヴォートランはヴィクトリーヌの兄が死ねば彼女が父の財産を受け継ぐと考え、若者に結婚を持ちかける。彼は不公平な財産配分を正す者を自称し、表向き尊敬される人々の加害と犯罪との境界を問い直す。しかし他者の死を利益の条件に組み込むこと自体は正当化されない。ラスティニャックはいったん拒絶するものの、資金難のなかでヴィクトリーヌに近づき、計画が進んだと知らされて警告を決意する。その決意は妨げられる。単なる無垢な被害者でも確定した共犯者でもなく、利得への期待と良心の間で行動が変化する人物として読む。",
+      "refs": [
+        "proposal",
+        "dilemma",
+        "arrest"
+      ]
+    },
+    {
+      "id": "arrest-and-respectability",
+      "heading": "ヴォートランの逮捕は下宿屋の道徳をどう映し出すか",
+      "stance": "原語本文・異なる人物の利害を比較",
+      "body": "警察への協力を求められたミショノー嬢は報酬と良心を同時に口にし、別の利益の可能性も考える。ヴォートランがジャック・コランだと判明して逮捕された後、下宿人たちは密告した女性の退去を求める。法への協力、共同生活の信頼、金銭的利害は一致しない。ヴォートランの社会批判を事実として全面的に肯定するのでも、逮捕がすべての登場人物の正義を証明するとみなすのでもなく、それぞれの行動と自己説明を分けて検討すると、下宿屋が社会全体を縮小したような場になる。",
+      "refs": [
+        "arrest",
+        "proposal"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "id": "wealth-love",
+      "title": "財産・愛情・社会参加のつながり",
+      "steps": [
+        {
+          "label": "生活条件",
+          "text": "下宿屋の物質的な環境が人物を読む視点を作る。",
+          "refs": [
+            "boarding"
+          ]
+        },
+        {
+          "label": "競争",
+          "text": "若者の出世には資金や後援が必要だとヴォートランが説く。",
+          "refs": [
+            "ambition"
+          ]
+        },
+        {
+          "label": "家族",
+          "text": "ゴリオの臨終では愛情と財産と権利が絡む。",
+          "refs": [
+            "death"
+          ]
+        },
+        {
+          "label": "結末",
+          "text": "ラスティニャックは悲しみを感じながら社会への挑戦を選ぶ。",
+          "refs": [
+            "end"
+          ]
+        }
+      ],
+      "limit": "人物の発言を作者の断定や歴史統計と混同しない。中間部の精読によって仮説を更新する。",
+      "refs": [
+        "boarding",
+        "ambition",
+        "death",
+        "end"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "ヴォートランの進路論を作者自身の主張とみなすと何を見落とすか。",
+      "a": "説得を行う人物自身の立場を見落とす。本文は他の選択と行動も描くため、台詞だけで作者の倫理を確定できない。",
+      "refs": [
+        "ambition"
+      ]
+    },
+    {
+      "q": "ゴリオの臨終の言葉はなぜ無条件の献身だけでは説明できないか。",
+      "a": "娘への面会要求、父親の権利、自分の過度な寛容への自責、財産への期待を用いてでも会いたい願いが共存するため。",
+      "refs": [
+        "death"
+      ]
+    },
+    {
+      "q": "墓地での決意と直後の夕食は何を対照させているか。",
+      "a": "社会の冷酷さを目の当たりにした悲しみと、その社会に参加する決意が連続して描かれる。",
+      "refs": [
+        "end"
+      ]
+    },
+    {
+      "q": "ボーセアン夫人の家で若者はどのような社交上の規則を知るか。",
+      "a": "親密な言葉と実際の利害を区別し、相手の家族関係や何を口にしてよいかを理解する必要がある。",
+      "refs": [
+        "salon"
+      ]
+    },
+    {
+      "q": "ヴォートランの逮捕で下宿人全員の道徳的優位が証明されたといえるか。",
+      "a": "いえない。報酬への期待、法への協力、密告への反発が異なる行動を引き起こす。",
+      "refs": [
+        "arrest"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "下宿屋と人物の配置",
+      "question": "現行校訂版の章見出しではない。編集上の暫定区分。主要場面のみ照合、区分内の全文検収は未実施。",
+      "state": "主要場面の限定確認",
+      "refs": [
+        "boarding",
+        "past"
+      ]
+    },
+    {
+      "label": "社交界への進出と進路選択",
+      "question": "現行校訂版の章見出しではない。編集上の暫定区分。主要場面のみ照合、区分内の全文検収は未実施。",
+      "state": "主要場面の限定確認",
+      "refs": [
+        "ambition",
+        "salon",
+        "proposal",
+        "dilemma"
+      ]
+    },
+    {
+      "label": "家族関係と社会的な選択",
+      "question": "現行校訂版の章見出しではない。編集上の暫定区分。主要場面のみ照合、区分内の全文検収は未実施。",
+      "state": "主要場面の限定確認",
+      "refs": [
+        "daughters",
+        "arrest",
+        "dilemma"
+      ]
+    },
+    {
+      "label": "病床・死・埋葬と結末",
+      "question": "現行校訂版の章見出しではない。編集上の暫定区分。主要場面のみ照合、区分内の全文検収は未実施。",
+      "state": "主要場面の限定確認",
+      "refs": [
+        "death",
+        "end"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "区分1",
+      "title": "下宿屋と人物の配置",
+      "sectionIds": [
+        "house",
+        "inheritance"
+      ],
+      "note": "現行校訂版の章見出しではない。編集上の暫定区分。主要場面のみ照合、区分内の全文検収は未実施。",
+      "state": "partial",
+      "refs": [
+        "boarding",
+        "past"
+      ]
+    },
+    {
+      "part": "区分2",
+      "title": "社交界への進出と進路選択",
+      "sectionIds": [
+        "competition",
+        "social-education",
+        "crime-and-choice"
+      ],
+      "note": "現行校訂版の章見出しではない。編集上の暫定区分。主要場面のみ照合、区分内の全文検収は未実施。",
+      "state": "partial",
+      "refs": [
+        "ambition",
+        "salon",
+        "proposal",
+        "dilemma"
+      ]
+    },
+    {
+      "part": "区分3",
+      "title": "家族関係と社会的な選択",
+      "sectionIds": [
+        "daughters",
+        "inheritance",
+        "arrest-and-respectability",
+        "crime-and-choice"
+      ],
+      "note": "現行校訂版の章見出しではない。編集上の暫定区分。主要場面のみ照合、区分内の全文検収は未実施。",
+      "state": "partial",
+      "refs": [
+        "daughters",
+        "arrest",
+        "dilemma"
+      ]
+    },
+    {
+      "part": "区分4",
+      "title": "病床・死・埋葬と結末",
+      "sectionIds": [
+        "father",
+        "ending"
+      ],
+      "note": "現行校訂版の章見出しではない。編集上の暫定区分。主要場面のみ照合、区分内の全文検収は未実施。",
+      "state": "partial",
+      "refs": [
+        "death",
+        "end"
+      ]
+    }
+  ],
+  "gaps": [
+    "原文は主要場面を照合した範囲であり、全行を精読した完全な校注ではない。対象訳の表現・訳注は未確認。",
+    "四つの区分は編集上の整理で、原著の章番号ではない。正式採点は未実施。"
+  ],
+  "timeline": [
+    {
+      "id": "opening",
+      "when": "冒頭",
+      "event": "下宿屋の環境と住人が描かれる。",
+      "meaning": "物質的な生活条件から人物を読む入口。",
+      "refs": [
+        "boarding"
+      ]
+    },
+    {
+      "id": "salon",
+      "when": "社交界への入口",
+      "event": "レストー家での失敗をボーセアン夫人の家で理解する。",
+      "meaning": "家族関係の知識と社交上の暗黙の規則。",
+      "refs": [
+        "salon"
+      ]
+    },
+    {
+      "id": "career",
+      "when": "中盤の進路論",
+      "event": "ヴォートランはラスティニャックに職業と財産をめぐる選択を説く。",
+      "meaning": "成功の費用と倫理的な制約。",
+      "refs": [
+        "ambition"
+      ]
+    },
+    {
+      "id": "proposal",
+      "when": "進路をめぐる選択",
+      "event": "ヴォートランの提案を拒んだ後、若者の決心は揺れ動き、警告しようとする。",
+      "meaning": "利益への期待と良心の衝突。",
+      "refs": [
+        "proposal",
+        "dilemma"
+      ]
+    },
+    {
+      "id": "arrest",
+      "when": "下宿屋の変化",
+      "event": "ヴォートランが逮捕され、ヴィクトリーヌは兄の死後に父のもとへ移る。",
+      "meaning": "犯罪と家族の財産配分が交差する。",
+      "refs": [
+        "arrest"
+      ]
+    },
+    {
+      "id": "conflict",
+      "when": "終盤の家族の争い",
+      "event": "ゴリオは娘たちの対立と金銭的要求に苦しむ。",
+      "meaning": "財産と家族の相互依存。",
+      "refs": [
+        "daughters"
+      ]
+    },
+    {
+      "id": "death",
+      "when": "臨終",
+      "event": "父は娘たちを求め、アナスタジーは遅れて到着する。",
+      "meaning": "愛情と責任を一つの判断で説明できない。",
+      "refs": [
+        "death"
+      ]
+    },
+    {
+      "id": "funeral",
+      "when": "結末",
+      "event": "ラスティニャックは墓地でパリに挑戦を告げ、デルフィーヌのもとへ行く。",
+      "meaning": "社会への幻滅と参加の決断が並存する。",
+      "refs": [
+        "end"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "father-love",
+      "title": "献身と権利要求は両立するか",
+      "context": "同じ臨終の場面に現れる二つの方向を比較する。",
+      "sides": [
+        {
+          "label": "献身",
+          "support": "自分の寛容さを責め、娘たちの幸福を願う。",
+          "limit": "娘に対する要求や財産による関係の維持を説明しきれない。",
+          "refs": [
+            "death"
+          ]
+        },
+        {
+          "label": "権利への執着",
+          "support": "面会を求めて法や父親の権威を持ち出す。",
+          "limit": "自責と、会うこと自体を願う愛情を単純な権力欲に還元できない。",
+          "refs": [
+            "death"
+          ]
+        }
+      ],
+      "synthesis": "愛情の強さと相手の意思を尊重することは同義ではない。臨終の発言の揺れを読む。",
+      "refs": [
+        "death"
+      ],
+      "sectionIds": [
+        "father",
+        "inheritance"
+      ]
+    },
+    {
+      "id": "two-educations",
+      "title": "ボーセアン夫人とヴォートランの二つの社会教育",
+      "context": "ラスティニャック自身が二人の教えを関連づけて考える。",
+      "sides": [
+        {
+          "label": "社交上の規則",
+          "support": "言葉や家族関係の扱いから社会の暗黙の規則を知る。",
+          "limit": "その知識は必ずしも犯罪を要求しない。",
+          "refs": [
+            "salon"
+          ]
+        },
+        {
+          "label": "露骨な利益の論理",
+          "support": "成功の裏にある損害や利益の構造を指摘する。",
+          "limit": "社会批判から他者の死を利用する正当性は導けない。",
+          "refs": [
+            "proposal",
+            "dilemma"
+          ]
+        }
+      ],
+      "synthesis": "二つの教えの共通性を認めつつ、社交上の適応と具体的加害の選択を区別する。",
+      "refs": [
+        "salon",
+        "proposal",
+        "dilemma"
+      ],
+      "sectionIds": [
+        "social-education",
+        "crime-and-choice"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "house",
+      "claim": "下宿屋の物質的特徴と女主人の描写は相互に結びつけられる。",
+      "sectionId": "house",
+      "locator": "72–83行",
+      "refs": [
+        "boarding"
+      ]
+    },
+    {
+      "id": "competition",
+      "claim": "法曹職の時間・費用・後援と腐敗についての説明はヴォートランの台詞である。",
+      "sectionId": "competition",
+      "locator": "1048–1058行",
+      "refs": [
+        "ambition"
+      ]
+    },
+    {
+      "id": "inheritance",
+      "claim": "ヴィクトリーヌの父は財産を息子に集中させ、ゴリオは自分の権利の放棄を非難する。",
+      "sectionId": "inheritance",
+      "locator": "110–113行、2926–2928行",
+      "refs": [
+        "boarding",
+        "death"
+      ]
+    },
+    {
+      "id": "father",
+      "claim": "ゴリオは父の権利を主張し、次いで自責し、財産への期待で娘を呼ぼうとする。",
+      "sectionId": "father",
+      "locator": "2922–2930行",
+      "refs": [
+        "death"
+      ]
+    },
+    {
+      "id": "daughters",
+      "claim": "アナスタジーの悔恨と遅い到着が描かれる。",
+      "sectionId": "daughters",
+      "locator": "3073–3099行",
+      "refs": [
+        "death"
+      ]
+    },
+    {
+      "id": "ending",
+      "claim": "葬儀の後の挑戦の言葉に続いてデルフィーヌ宅へ食事に向かう。",
+      "sectionId": "ending",
+      "locator": "3136–3142行",
+      "refs": [
+        "end"
+      ]
+    },
+    {
+      "id": "form",
+      "claim": "再登場人物の増加と父親教育という読解は機関解説・訳者の見解である。",
+      "sectionId": "form",
+      "locator": "版の研究24–29行、訳者インタビュー75–79行",
+      "refs": [
+        "edition-history",
+        "translator"
+      ]
+    },
+    {
+      "id": "social-education",
+      "claim": "若者はゴリオの名を口にした失敗と貴婦人同士の会話から社交上の知識を得る。",
+      "sectionId": "social-education",
+      "locator": "754–814行",
+      "refs": [
+        "salon"
+      ]
+    },
+    {
+      "id": "crime-and-choice",
+      "claim": "相続を利用する提案を拒絶した若者は後に迷い、警告を決意するが妨げられる。",
+      "sectionId": "crime-and-choice",
+      "locator": "1092–1113、1577–1602、1748–1765、1870–1879行",
+      "refs": [
+        "proposal",
+        "dilemma"
+      ]
+    },
+    {
+      "id": "arrest-and-respectability",
+      "claim": "ミショノー嬢は報酬を交渉し、逮捕後に退去を迫られる。",
+      "sectionId": "arrest-and-respectability",
+      "locator": "1701–1732、2196–2221行",
+      "refs": [
+        "arrest"
+      ]
+    },
+    {
+      "id": "goriot-past",
+      "claim": "かつて裕福なゴリオは娘たちの婚姻に財産を使い、引退後に下宿へ移った。",
+      "sectionId": "house",
+      "locator": "原文928–932行",
+      "refs": [
+        "past"
+      ]
+    }
+  ],
+  "seo": {
+    "title": "バルザック『ゴリオ爺さん』あらすじ・登場人物・相関図と解説",
+    "description": "バルザック『ゴリオ爺さん』のあらすじを結末まで解説。父と二人の娘、出世を望むラスティニャック、ヴォートランの関係から、財産と愛情が衝突する理由を原文の主要場面に基づいて読み解きます。",
+    "primaryKeyword": "ゴリオ爺さん あらすじ",
+    "intro": "娘の結婚のために財産を手放した元商人と、パリで成功するために財産を求める法学生。二人が出会う下宿屋から、父の最期と若者の決断までをたどります。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads、日本・日本語、2025年12月〜2026年11月の月間平均、8語照合（2026-12-16）。",
+    "suggestSource": "Google検索候補、日本・日本語、8リクエスト全成功・11候補観測（2026-12-16）。",
+    "competitionNote": "広告競合指数は自然検索難易度ではない。月別系列のない語の0は未計測、実測ゼロを意味しない。表記の異なる語を合算しない。",
+    "keywords": [
+      {
+        "keyword": "ゴリオ爺さん あらすじ",
+        "normalized": "ゴリオ 爺さん あらすじ",
+        "monthlySearches": 110,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "primary",
+        "reason": "物語の流れを短時間で理解"
+      },
+      {
+        "keyword": "ゴリオ爺さん",
+        "normalized": "ゴリオ 爺さん",
+        "monthlySearches": 880,
+        "adsCompetitionIndex": 13,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "書名検索を同一ページに集約"
+      },
+      {
+        "keyword": "ゴリオ爺さん 登場人物",
+        "normalized": "ゴリオ 爺さん 登場 人物",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "父・娘・若者を区別"
+      },
+      {
+        "keyword": "ゴリオ爺さん 相関図",
+        "normalized": "ゴリオ 爺さん 相関 図",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "家族と社交界の関係を図示"
+      },
+      {
+        "keyword": "ゴリオ爺さん 解説",
+        "normalized": "ゴリオ 爺さん 解説",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "財産と愛情の関係を解説"
+      },
+      {
+        "keyword": "バルザック ゴリオ爺さん",
+        "normalized": "バルザック ゴリオ 爺さん",
+        "monthlySearches": 90,
+        "adsCompetitionIndex": 19,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "著者・作品の同定"
+      },
+      {
+        "keyword": "ゴリオ爺さん 考察",
+        "normalized": "ゴリオ 爺さん 考察",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "結末の対立解釈。月別系列なし"
+      },
+      {
+        "keyword": "ラスティニャック",
+        "normalized": "ラスティ ニャッ ク",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "主人公の動機。月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "ゴリオ爺さん 解説",
+        "intent": "読解モジュール",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "ゴリオ爺さん 登場人物",
+        "intent": "読解モジュール",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "ゴリオ爺さん 相関図",
+        "intent": "読解モジュール",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "ゴリオ爺さん 考察",
+        "intent": "読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "ゴリオ爺さん 理解問題",
+        "intent": "読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "ゴリオ爺さん 構成",
+        "intent": "読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "ゴリオ爺さん 読み方",
+        "intent": "読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "ゴリオ爺さん 原文",
+        "intent": "読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "ゴリオ爺さん あらすじ",
+        "intent": "読解モジュール",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "ゴリオ爺さん 父性愛",
+        "intent": "読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "ゴリオ爺さん 根拠",
+        "intent": "読解モジュール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-house",
+        "keyword": "ゴリオ爺さん なぜ物語は下宿屋の臭いから始まるのか",
+        "intent": "なぜ物語は下宿屋の臭いから始まるのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-competition",
+        "keyword": "ゴリオ爺さん 法学を学ぶだけではなぜ出世できないと説くのか",
+        "intent": "法学を学ぶだけではなぜ出世できないと説くのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-inheritance",
+        "keyword": "ゴリオ爺さん 娘を愛する二人の父親はどう対照されるか",
+        "intent": "娘を愛する二人の父親はどう対照されるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-father",
+        "keyword": "ゴリオ爺さん 父性愛は献身か、それとも支配への願いか",
+        "intent": "父性愛は献身か、それとも支配への願いか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-daughters",
+        "keyword": "ゴリオ爺さん 娘たちは父を愛していないと断定できるか",
+        "intent": "娘たちは父を愛していないと断定できるか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-ending",
+        "keyword": "ゴリオ爺さん 埋葬の後、なぜラスティニャックは社交界へ向かうのか",
+        "intent": "埋葬の後、なぜラスティニャックは社交界へ向かうのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-form",
+        "keyword": "ゴリオ爺さん なぜ一つの小説の人物が別の作品でも生き続けるのか",
+        "intent": "なぜ一つの小説の人物が別の作品でも生き続けるのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-goriot",
+        "keyword": "ゴリオ爺さん ゴリオ",
+        "intent": "与えることで愛を求める父",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-rastignac",
+        "keyword": "ゴリオ爺さん ラスティニャック",
+        "intent": "社会を学ぶ若者",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-vautrin",
+        "keyword": "ゴリオ爺さん ヴォートラン",
+        "intent": "競争の論理を説く人物",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-delphine",
+        "keyword": "ゴリオ爺さん デルフィーヌ",
+        "intent": "ゴリオの娘・ラスティニャックとの関係",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-anastasie",
+        "keyword": "ゴリオ爺さん アナスタジー",
+        "intent": "ゴリオの娘",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-victorine",
+        "keyword": "ゴリオ爺さん ヴィクトリーヌ",
+        "intent": "父から遠ざけられた娘",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-vauquer",
+        "keyword": "ゴリオ爺さん ヴォケー夫人",
+        "intent": "下宿屋の経営者",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-bianchon",
+        "keyword": "ゴリオ爺さん ビアンション",
+        "intent": "医学生・友人",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-social-education",
+        "keyword": "ゴリオ爺さん 社交界で学ぶ「法律」と大学で学ぶ法律は何が違うのか",
+        "intent": "社交界で学ぶ「法律」と大学で学ぶ法律は何が違うのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-crime-and-choice",
+        "keyword": "ゴリオ爺さん ヴォートランの誘いはなぜ単なる悪人の誘惑ではないのか",
+        "intent": "ヴォートランの誘いはなぜ単なる悪人の誘惑ではないのか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-arrest-and-respectability",
+        "keyword": "ゴリオ爺さん ヴォートランの逮捕は下宿屋の道徳をどう映し出すか",
+        "intent": "ヴォートランの逮捕は下宿屋の道徳をどう映し出すか",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-beauseant",
+        "keyword": "ゴリオ爺さん ボーセアン夫人",
+        "intent": "社交界の規則を教える親族",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-michonneau",
+        "keyword": "ゴリオ爺さん ミショノー嬢",
+        "intent": "警察への協力と報酬",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-taillefer",
+        "keyword": "ゴリオ爺さん タイユフェル",
+        "intent": "財産配分を決める父",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-world",
+        "keyword": "ゴリオ爺さん 解説",
+        "intent": "下宿屋と上流社会",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-choice",
+        "keyword": "ゴリオ爺さん 解説",
+        "intent": "出世と良心の衝突",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-family",
+        "keyword": "ゴリオ爺さん 解説",
+        "intent": "父の愛と結末",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.kotensinyaku.jp/books/book236/",
+        "note": "版元紹介と登場人物しおり。結末の論理を解説する本ガイドとは目的が異なる。"
+      },
+      {
+        "url": "https://ci.nii.ac.jp/ncid/BB22001176",
+        "note": "書誌情報と紹介文。人物の行動・結末の分析は別の需要。"
+      },
+      {
+        "url": "https://www.polyglot-publishing.com/ja/catalogue/pere-goriot-ja-ja",
+        "note": "対訳版紹介。原文参照と短時間理解を分ける。"
+      }
+    ],
+    "angle": "父の財産が減る流れと若者が財産を求める流れを対比し、結末の逆説を先に説明。原文の主要場面へ戻れる。"
+  },
+  "themeGroups": [
+    {
+      "id": "world",
+      "title": "下宿屋と上流社会",
+      "summary": "住む場所と身分の関係、若者が社交界で身につける規則。",
+      "sectionIds": [
+        "house",
+        "social-education",
+        "competition"
+      ],
+      "refs": [
+        "boarding",
+        "past",
+        "salon",
+        "ambition"
+      ]
+    },
+    {
+      "id": "choice",
+      "title": "出世と良心の衝突",
+      "summary": "相続と犯罪の提案、下宿人の反応。",
+      "sectionIds": [
+        "crime-and-choice",
+        "arrest-and-respectability",
+        "inheritance"
+      ],
+      "refs": [
+        "proposal",
+        "dilemma",
+        "arrest",
+        "death"
+      ]
+    },
+    {
+      "id": "family",
+      "title": "父の愛と結末",
+      "summary": "愛情・財産・権利をめぐる矛盾と、若者の決断。",
+      "sectionIds": [
+        "father",
+        "daughters",
+        "ending",
+        "form"
+      ],
+      "refs": [
+        "death",
+        "daughters",
+        "end",
+        "translator"
+      ]
+    }
+  ]
+}

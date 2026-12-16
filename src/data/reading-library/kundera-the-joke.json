@@ -1,0 +1,1071 @@
+{
+  "slug": "kundera-the-joke",
+  "title": "冗談",
+  "author": "ミラン・クンデラ",
+  "isbn": "9784003770016",
+  "edition": "岩波文庫・西永良成訳（2014年）",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "全7部の構成、主要人物、結末を含む入門解説。国立国会図書館の書誌・目次と英語の第三者作品解説2点を確認。対象訳全編・チェコ語原文は未取得。語りの形式と解釈の関係は本ガイドの読み方。ネタバレあり。",
+  "question": "たった一枚の葉書と、何年も後の復讐はなぜどちらも本人の意図とは違う結果になるのか。",
+  "thesis": "言葉も行動も、自分だけで意味を決められない。過去の判定を受けた主人公が、今度は他人の意味を決めようとする。そのずれを四人の語りと時間の変化から読む小説である。",
+  "thesisRefs": [
+    "ebsco",
+    "modern",
+    "ndl"
+  ],
+  "sources": [
+    {
+      "id": "ndl",
+      "title": "冗談 岩波文庫",
+      "publisher": "国立国会図書館",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I025936154",
+      "type": "書誌・目次",
+      "evidenceClass": "書誌",
+      "accessNote": "2014年、529頁、目次・版情報。本文未取得。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "ebsco",
+      "title": "Harold Branam, The Joke by Milan Kundera (2022)",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://www.ebsco.com/research-starters/literature-and-writing/joke-milan-kundera/",
+      "type": "作品解説",
+      "evidenceClass": "第三者解説",
+      "accessNote": "The Novel、Principal Characters、Critical Contextの記述。原文ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "modern",
+      "title": "Milan Kundera: Zert (The Joke)",
+      "publisher": "The Modern Novel",
+      "url": "https://www.themodernnovel.org/europe/europe/czech-republic/kundera/joke/",
+      "type": "作品紹介",
+      "evidenceClass": "第三者解説",
+      "accessNote": "4人の語り手、復讐の反転、刊行情報。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "study",
+      "title": "須藤輝彦『歴史の終わり、運命の終わり』",
+      "publisher": "スラヴ学論集26 (2023)",
+      "url": "https://www.jstage.jst.go.jp/article/jsssll/26/0/26_105/_article/-char/ja/",
+      "type": "研究書誌",
+      "evidenceClass": "書誌のみ",
+      "accessNote": "論文名・著者・掲載頁を確認。本文の論証は未確認。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "sections": [
+    {
+      "id": "postcard",
+      "heading": "冗談を言った人ではなく、冗談と認める権限を持つ人が意味を決める",
+      "stance": "過去｜第三部",
+      "body": "恋人への皮肉を書いた葉書が政治的な忠誠を疑う材料にされ、ルドヴィークは大学と党から排除される。ここで注目したいのは、言葉に一つの意味しか認めない仕組みだ。発言者の意図と判定する側の解釈のずれは、ちょっとした誤解にとどまらない。解釈する側に処分する権限があると、そのずれが人生の条件を変えてしまう。",
+      "refs": [
+        "ebsco",
+        "modern"
+      ]
+    },
+    {
+      "id": "past",
+      "heading": "過去の被害が、現在の行動を決めてしまう",
+      "stance": "第一〜三部｜二つの時間",
+      "body": "物語は処分の直後から始まらない。長い時間が過ぎ、故郷へ戻る主人公から始まる。何をしようとしているのかを先に見せ、その理由を過去へ戻って説明する構成だ。彼にとって昔の事件は終わっていない。自分を処分した人物を罰したいという願いが、今の行動にまで入り込んでいる。",
+      "refs": [
+        "ndl",
+        "ebsco"
+      ]
+    },
+    {
+      "id": "lucie",
+      "heading": "自分の痛みを知ることと、他人の痛みを知ることは違う",
+      "stance": "第三・六部｜ルツィエ",
+      "body": "ルドヴィークは苦しい時期にルツィエと出会うが、相手の拒絶を理解できず、関係を壊してしまう。後にコストカの語りが別の角度から彼女の過去を照らす。主人公が受けた不当な扱いを認めることと、彼が他人に対して正しかったと認めることは別だ。被害の経験が、他人の事情を理解する能力まで保証するわけではない。",
+      "refs": [
+        "ebsco"
+      ]
+    },
+    {
+      "id": "helena",
+      "heading": "復讐のための相手にも、本人の人生がある",
+      "stance": "第二・五部｜ヘレナ",
+      "body": "ヘレナは夫への復讐の道具として見られているが、彼女自身の語りがあるため、読者は主人公の計画とは別の期待を持った人物として見ることができる。ある人の行動が自分にとってどんな意味を持つかを知っても、その人が何を望んでいるかまでは分からない。この距離が後の破綻に重要になる。",
+      "refs": [
+        "ebsco",
+        "modern"
+      ]
+    },
+    {
+      "id": "revenge",
+      "heading": "昔の敵はもう、昔の敵のままではない",
+      "stance": "第五・七部｜復讐の反転",
+      "body": "ゼマーネクと妻の関係はすでに冷え切っている。ルドヴィークが相手に苦痛を与えるつもりで進めた計画は、その前提を失う。復讐が失敗するのは計画が雑だったからだけではない。過去の敵を過去の関係のまま想定していたため、時間が変えた現実に対処できない。仕返しによって昔の意味を取り戻せるとは限らない。",
+      "refs": [
+        "ebsco",
+        "modern"
+      ]
+    },
+    {
+      "id": "tradition",
+      "heading": "守りたい文化も、自分の期待どおりには残らない",
+      "stance": "第四・七部｜ヤロスラフ",
+      "body": "民俗音楽を大切にするヤロスラフは、祭礼をめぐって家族との隔たりを経験する。復讐とは別の筋だが、過去と現在のずれを扱っている。彼にとって継承は大切でも、次の世代には異なる関心がある。伝統を愛することと、ほかの人にも同じ愛情を要求できることは違う。",
+      "refs": [
+        "ebsco",
+        "modern"
+      ]
+    },
+    {
+      "id": "voices",
+      "heading": "語り手が変わると、同じ出来事の見え方が変わる",
+      "stance": "全体｜語りの構造",
+      "body": "四人が語るという形式は、単に場面を増やすためではない。主人公の説明だけなら理解できたつもりになる事件が、別の人物の話で不完全な説明だと分かる。読者は誰の話を信じるかというより、それぞれが何を知らないまま話しているかを考えられる。複数の声を置く形式そのものが、一つの意味だけを押しつける世界との対照になる、というのが本ガイドの読み方だ。",
+      "refs": [
+        "ndl",
+        "modern",
+        "ebsco"
+      ]
+    },
+    {
+      "id": "ending",
+      "heading": "最後に残るのは、過去を取り戻せなかった人たち",
+      "stance": "第七部｜結末",
+      "body": "最後にルドヴィークとヤロスラフが音楽を共にする。かつての関係を一瞬取り戻したように見えても、その場はヤロスラフの発作で中断される。昔の時間をやり直すことはできないが、今この瞬間に何を共有できるかは別の問いとして残る。結末は復讐の成功・失敗という尺度だけでは捉えられない。",
+      "refs": [
+        "ebsco"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "ludvik",
+      "name": "ルドヴィーク",
+      "label": "処分された主人公",
+      "explanation": "過去の不当な処分を忘れられず、復讐に向かう。",
+      "example": "過去の意味を現在の行動で変えようとする。",
+      "sectionIds": [
+        "postcard",
+        "revenge"
+      ],
+      "refs": [
+        "ebsco",
+        "modern"
+      ]
+    },
+    {
+      "id": "marketa",
+      "name": "マルケータ",
+      "label": "葉書の受取人",
+      "explanation": "学生時代の恋人。事件の出発点となる葉書を受け取る。",
+      "example": "私的なやりとりが政治的判断に変わる。",
+      "sectionIds": [
+        "postcard"
+      ],
+      "refs": [
+        "ebsco"
+      ]
+    },
+    {
+      "id": "zemanek",
+      "name": "ゼマーネク",
+      "label": "かつての敵",
+      "explanation": "主人公の処分に関わる。年月を経て、立場と家庭の状況が変化している。",
+      "example": "復讐の前提が崩れる。",
+      "sectionIds": [
+        "revenge"
+      ],
+      "refs": [
+        "ebsco",
+        "modern"
+      ]
+    },
+    {
+      "id": "helena",
+      "name": "ヘレナ",
+      "label": "独自の期待を持つ妻",
+      "explanation": "ゼマーネクの妻で、主人公の計画の対象になるが、自分の語りを持つ。",
+      "example": "他人にとっての役割と本人の人生は違う。",
+      "sectionIds": [
+        "helena",
+        "revenge"
+      ],
+      "refs": [
+        "ebsco",
+        "modern"
+      ]
+    },
+    {
+      "id": "lucie",
+      "name": "ルツィエ",
+      "label": "理解されなかった恋人",
+      "explanation": "主人公の過去の恋人。後から別の人物の語りで背景が示される。",
+      "example": "相手を理解したつもりになる危険。",
+      "sectionIds": [
+        "lucie"
+      ],
+      "refs": [
+        "ebsco"
+      ]
+    },
+    {
+      "id": "kostka",
+      "name": "コストカ",
+      "label": "宗教的信念を持つ友人",
+      "explanation": "ルツィエについて主人公とは違う経験を語る。",
+      "example": "別の語りで読者の知識が変わる。",
+      "sectionIds": [
+        "lucie",
+        "voices"
+      ],
+      "refs": [
+        "ebsco",
+        "modern"
+      ]
+    },
+    {
+      "id": "jaroslav",
+      "name": "ヤロスラフ",
+      "label": "伝統を愛する友人",
+      "explanation": "民俗音楽と祭礼に思いを寄せる。",
+      "example": "世代間の価値のずれ。",
+      "sectionIds": [
+        "tradition",
+        "ending"
+      ],
+      "refs": [
+        "ebsco",
+        "modern"
+      ]
+    },
+    {
+      "id": "meaning",
+      "name": "意味の独占",
+      "label": "解釈と権力の結合",
+      "explanation": "言葉の意図とは別に権限を持つ側が意味を固定する。",
+      "example": "軽い皮肉が政治的な罪と扱われる。",
+      "sectionIds": [
+        "postcard",
+        "voices"
+      ],
+      "refs": [
+        "ebsco",
+        "modern"
+      ]
+    },
+    {
+      "id": "time",
+      "name": "時間によるずれ",
+      "label": "前提が変わってしまう",
+      "explanation": "過去に意味のあった対立や期待が現在も同じとは限らない。",
+      "example": "復讐の条件が変わる。",
+      "sectionIds": [
+        "past",
+        "revenge",
+        "ending"
+      ],
+      "refs": [
+        "ebsco",
+        "modern"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "ludvik",
+      "to": "marketa",
+      "label": "葉書を送る",
+      "refs": [
+        "ebsco"
+      ]
+    },
+    {
+      "from": "ludvik",
+      "to": "zemanek",
+      "label": "過去の処分と復讐",
+      "refs": [
+        "ebsco"
+      ]
+    },
+    {
+      "from": "ludvik",
+      "to": "helena",
+      "label": "復讐の対象とする",
+      "refs": [
+        "ebsco"
+      ]
+    },
+    {
+      "from": "helena",
+      "to": "zemanek",
+      "label": "夫婦関係",
+      "refs": [
+        "ebsco"
+      ]
+    },
+    {
+      "from": "ludvik",
+      "to": "lucie",
+      "label": "過去の恋人",
+      "refs": [
+        "ebsco"
+      ]
+    },
+    {
+      "from": "kostka",
+      "to": "lucie",
+      "label": "別の過去を語る",
+      "refs": [
+        "ebsco"
+      ]
+    },
+    {
+      "from": "ludvik",
+      "to": "jaroslav",
+      "label": "旧友・音楽",
+      "refs": [
+        "ebsco"
+      ]
+    },
+    {
+      "from": "ludvik",
+      "to": "meaning",
+      "label": "葉書の解釈",
+      "refs": [
+        "ebsco"
+      ]
+    },
+    {
+      "from": "ludvik",
+      "to": "time",
+      "label": "復讐の前提のずれ",
+      "refs": [
+        "ebsco"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "power",
+      "title": "言葉と権力",
+      "summary": "葉書が政治的な処分へ変わる過程と過去の影響。",
+      "sectionIds": [
+        "postcard",
+        "past"
+      ],
+      "refs": [
+        "ebsco",
+        "modern"
+      ]
+    },
+    {
+      "id": "others",
+      "title": "他人を理解できるか",
+      "summary": "恋愛と復讐の失敗から、他人の事情と自分の解釈の違いを読む。",
+      "sectionIds": [
+        "lucie",
+        "helena",
+        "revenge"
+      ],
+      "refs": [
+        "ebsco",
+        "modern"
+      ]
+    },
+    {
+      "id": "time",
+      "title": "時間・伝統・語り",
+      "summary": "祭礼と複数の語り、音楽の結末が過去との関係を照らす。",
+      "sectionIds": [
+        "tradition",
+        "voices",
+        "ending"
+      ],
+      "refs": [
+        "ebsco",
+        "modern"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "letter",
+      "when": "1949年",
+      "event": "葉書の皮肉が問題視される。",
+      "meaning": "意図と政治的判断が食い違う。",
+      "refs": [
+        "ebsco"
+      ]
+    },
+    {
+      "id": "punishment",
+      "when": "学生時代の後",
+      "event": "処分され、過酷な兵役を経験する。",
+      "meaning": "過去の事件が人生を変える。",
+      "refs": [
+        "ebsco"
+      ]
+    },
+    {
+      "id": "lucie",
+      "when": "兵役中",
+      "event": "ルツィエとの関係が破綻する。",
+      "meaning": "被害者であっても他人を理解できるとは限らない。",
+      "refs": [
+        "ebsco"
+      ]
+    },
+    {
+      "id": "return",
+      "when": "1965年",
+      "event": "故郷に戻り、復讐を実行する。",
+      "meaning": "過去の対立を現在へ持ち込む。",
+      "refs": [
+        "ebsco"
+      ]
+    },
+    {
+      "id": "reversal",
+      "when": "1965年",
+      "event": "夫婦の関係が以前とは違うと知る。",
+      "meaning": "復讐の意味が反転する。",
+      "refs": [
+        "ebsco"
+      ]
+    },
+    {
+      "id": "festival",
+      "when": "1965年・祭礼の日",
+      "event": "ヤロスラフとの演奏が中断される。",
+      "meaning": "過去の回復ではなく、現在の共有が問題として残る。",
+      "refs": [
+        "ebsco"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "revenge",
+      "title": "復讐をめぐる三人",
+      "center": "ludvik",
+      "members": [
+        "zemanek",
+        "helena"
+      ],
+      "note": "主人公の計画は、夫婦の現在の関係を知らないことに依存する。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "二つの冗談の反転",
+      "steps": [
+        {
+          "label": "過去",
+          "text": "私的な皮肉が政治的に解釈される。",
+          "refs": [
+            "ebsco",
+            "modern"
+          ]
+        },
+        {
+          "label": "現在",
+          "text": "主人公が昔の敵に仕返ししようとする。",
+          "refs": [
+            "ebsco",
+            "modern"
+          ]
+        },
+        {
+          "label": "反転",
+          "text": "相手の生活が変わり、復讐の意味がなくなる。",
+          "refs": [
+            "ebsco",
+            "modern"
+          ]
+        },
+        {
+          "label": "読み方",
+          "text": "意味を自分の意図だけで決められないという共通点を考える。",
+          "refs": [
+            "ebsco",
+            "modern"
+          ]
+        }
+      ],
+      "limit": "この図式は作品の構成を読むための解釈。政治的処分と私的な復讐の責任を同一視しない。",
+      "refs": [
+        "ebsco",
+        "modern"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "intent",
+      "title": "二つの行動で何がずれるか",
+      "context": "学生時代の葉書と、成人後の復讐を比較する。",
+      "sides": [
+        {
+          "label": "葉書",
+          "support": "恋人への皮肉という意図。",
+          "limit": "政治的な意味を付与され処分される。",
+          "refs": [
+            "ebsco",
+            "modern"
+          ]
+        },
+        {
+          "label": "復讐",
+          "support": "昔の敵を苦しめる意図。",
+          "limit": "現在の夫婦関係を知らず計画が反転する。",
+          "refs": [
+            "ebsco",
+            "modern"
+          ]
+        }
+      ],
+      "synthesis": "意図と結果がずれる点は共通するが、制度による処分と個人への加害は区別する。",
+      "sectionIds": [
+        "postcard",
+        "revenge"
+      ],
+      "refs": [
+        "ebsco",
+        "modern"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "葉書の問題は冗談の内容だけか。",
+      "a": "政治的な判定をする側が解釈を固定し、処分する権限を持つことが重要。",
+      "refs": [
+        "ebsco"
+      ]
+    },
+    {
+      "q": "なぜ復讐が成り立たないのか。",
+      "a": "ゼマーネクと妻の関係が変わっており、昔の敵に痛手を与えるという前提が崩れる。",
+      "refs": [
+        "ebsco",
+        "modern"
+      ]
+    },
+    {
+      "q": "コストカの語りは何を変えるか。",
+      "a": "ルツィエについて主人公の知らなかった事情を読者に知らせる。",
+      "refs": [
+        "ebsco"
+      ]
+    },
+    {
+      "q": "ヤロスラフの筋を読む意味は何か。",
+      "a": "昔の価値や関係を現在に引き継ぐ難しさを、復讐と別の角度から示す。",
+      "refs": [
+        "ebsco",
+        "modern"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "第一〜三部",
+      "question": "過去と復讐の計画はどうつながるか。",
+      "state": "第三者解説・目次の概略",
+      "refs": [
+        "ndl",
+        "ebsco"
+      ]
+    },
+    {
+      "label": "第四〜六部",
+      "question": "別の人物の経験は主人公の見方をどう変えるか。",
+      "state": "第三者解説の概略",
+      "refs": [
+        "ebsco",
+        "modern"
+      ]
+    },
+    {
+      "label": "第七部",
+      "question": "復讐と伝統の筋がどう収束するか。",
+      "state": "第三者解説の結末記述",
+      "refs": [
+        "ebsco"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第一部",
+      "title": "ルドヴィーク",
+      "sectionIds": [
+        "past"
+      ],
+      "note": "第三者解説の部ごとの説明に基づく。対象訳の逐語的確認は未実施。",
+      "state": "partial",
+      "refs": [
+        "ndl",
+        "ebsco"
+      ]
+    },
+    {
+      "part": "第二部",
+      "title": "ヘレナ",
+      "sectionIds": [
+        "helena"
+      ],
+      "note": "第三者解説の部ごとの説明に基づく。対象訳の逐語的確認は未実施。",
+      "state": "partial",
+      "refs": [
+        "ndl",
+        "ebsco"
+      ]
+    },
+    {
+      "part": "第三部",
+      "title": "ルドヴィーク",
+      "sectionIds": [
+        "postcard",
+        "lucie"
+      ],
+      "note": "第三者解説の部ごとの説明に基づく。対象訳の逐語的確認は未実施。",
+      "state": "partial",
+      "refs": [
+        "ndl",
+        "ebsco"
+      ]
+    },
+    {
+      "part": "第四部",
+      "title": "ヤロスラフ",
+      "sectionIds": [
+        "tradition"
+      ],
+      "note": "第三者解説の部ごとの説明に基づく。対象訳の逐語的確認は未実施。",
+      "state": "partial",
+      "refs": [
+        "ndl",
+        "ebsco"
+      ]
+    },
+    {
+      "part": "第五部",
+      "title": "ルドヴィーク",
+      "sectionIds": [
+        "revenge",
+        "helena"
+      ],
+      "note": "第三者解説の部ごとの説明に基づく。対象訳の逐語的確認は未実施。",
+      "state": "partial",
+      "refs": [
+        "ndl",
+        "ebsco"
+      ]
+    },
+    {
+      "part": "第六部",
+      "title": "コストカ",
+      "sectionIds": [
+        "lucie",
+        "voices"
+      ],
+      "note": "第三者解説の部ごとの説明に基づく。対象訳の逐語的確認は未実施。",
+      "state": "partial",
+      "refs": [
+        "ndl",
+        "ebsco"
+      ]
+    },
+    {
+      "part": "第七部",
+      "title": "複数の語り手",
+      "sectionIds": [
+        "revenge",
+        "tradition",
+        "ending"
+      ],
+      "note": "第三者解説の部ごとの説明に基づく。対象訳の逐語的確認は未実施。",
+      "state": "partial",
+      "refs": [
+        "ndl",
+        "ebsco"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "postcard",
+      "sectionId": "postcard",
+      "claim": "葉書が政治的な処分につながる。",
+      "locator": "EBSCO The Novel の該当部の説明。作品解説の範囲に限定し、本ガイドの解釈を区別。",
+      "refs": [
+        "ebsco",
+        "modern"
+      ]
+    },
+    {
+      "id": "past",
+      "sectionId": "past",
+      "claim": "1965年の現在から学生時代にさかのぼる。",
+      "locator": "EBSCO The Novel の該当部の説明。作品解説の範囲に限定し、本ガイドの解釈を区別。",
+      "refs": [
+        "ndl",
+        "ebsco"
+      ]
+    },
+    {
+      "id": "lucie",
+      "sectionId": "lucie",
+      "claim": "ルツィエの過去をコストカも語る。",
+      "locator": "EBSCO The Novel の該当部の説明。作品解説の範囲に限定し、本ガイドの解釈を区別。",
+      "refs": [
+        "ebsco"
+      ]
+    },
+    {
+      "id": "helena",
+      "sectionId": "helena",
+      "claim": "ヘレナは独立した語り手である。",
+      "locator": "EBSCO The Novel の該当部の説明。作品解説の範囲に限定し、本ガイドの解釈を区別。",
+      "refs": [
+        "ebsco",
+        "modern"
+      ]
+    },
+    {
+      "id": "revenge",
+      "sectionId": "revenge",
+      "claim": "夫婦の関係が変化し、計画が反転する。",
+      "locator": "EBSCO The Novel の該当部の説明。作品解説の範囲に限定し、本ガイドの解釈を区別。",
+      "refs": [
+        "ebsco",
+        "modern"
+      ]
+    },
+    {
+      "id": "tradition",
+      "sectionId": "tradition",
+      "claim": "ヤロスラフの筋は民俗文化と家族を扱う。",
+      "locator": "EBSCO The Novel の該当部の説明。作品解説の範囲に限定し、本ガイドの解釈を区別。",
+      "refs": [
+        "ebsco",
+        "modern"
+      ]
+    },
+    {
+      "id": "voices",
+      "sectionId": "voices",
+      "claim": "全7部に四人の語り手が登場する。",
+      "locator": "EBSCO The Novel の該当部の説明。作品解説の範囲に限定し、本ガイドの解釈を区別。",
+      "refs": [
+        "ndl",
+        "modern",
+        "ebsco"
+      ]
+    },
+    {
+      "id": "ending",
+      "sectionId": "ending",
+      "claim": "最終部の演奏は発作で中断される。",
+      "locator": "EBSCO The Novel の該当部の説明。作品解説の範囲に限定し、本ガイドの解釈を区別。",
+      "refs": [
+        "ebsco"
+      ]
+    }
+  ],
+  "gaps": [
+    "対象訳と原著本文全編の精読は未実施。章ごとの説明は第三者の概略に基づく。",
+    "須藤論文は書誌のみ確認。論文本文の主張は根拠として使用していない。",
+    "版による訳語・人物名表記の差と細部は未照合。"
+  ],
+  "seo": {
+    "title": "ミラン・クンデラ『冗談』あらすじ・解説｜復讐と4人の語り手",
+    "description": "クンデラ『冗談』の結末までのあらすじ、全7部の構成、人物相関を整理。葉書が招いた処分と復讐の反転を、時間のずれと他人の理解という視点から解説します。",
+    "primaryKeyword": "ミラン クンデラ 冗談",
+    "intro": "冗談で送った葉書が人生を変え、仕返しの計画も意図とは異なる結果になる。二つの反転を人物相関と時系列から理解します。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語照合。",
+    "suggestSource": "Google検索候補8/8成功、3候補。",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。近似語は合算しない。",
+    "keywords": [
+      {
+        "keyword": "ミラン クンデラ 冗談",
+        "normalized": "ミラン クンデラ 冗談",
+        "monthlySearches": 90,
+        "adsCompetitionIndex": 8,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "著者と書名を特定"
+      },
+      {
+        "keyword": "クンデラ 冗談",
+        "normalized": "クンデラ 冗談",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 4,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "短い書名検索"
+      },
+      {
+        "keyword": "冗談 クンデラ",
+        "normalized": "冗談 クンデラ",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 4,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "近似語、合算しない"
+      },
+      {
+        "keyword": "クンデラ 冗談 あらすじ",
+        "normalized": "クンデラ 冗談 あらすじ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "support",
+        "reason": "検索候補確認、月別系列なし"
+      },
+      {
+        "keyword": "クンデラ 冗談 解説",
+        "normalized": "クンデラ 冗談 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "クンデラ 冗談 登場人物",
+        "normalized": "クンデラ 冗談 登場 人物",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "クンデラ 冗談 考察",
+        "normalized": "クンデラ 冗談 考察",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "クンデラ 冗談 感想",
+        "normalized": "クンデラ 冗談 感想",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "ミラン クンデラ 冗談",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "クンデラ 冗談 登場人物",
+        "intent": "人物",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "map",
+        "keyword": "クンデラ 冗談 登場人物",
+        "intent": "人物相関",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "ミラン クンデラ 冗談",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "ミラン クンデラ 冗談",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "ミラン クンデラ 冗談",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "ミラン クンデラ 冗談",
+        "intent": "全7部",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "ミラン クンデラ 冗談",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "クンデラ 冗談 あらすじ",
+        "intent": "あらすじ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "ミラン クンデラ 冗談",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "ミラン クンデラ 冗談",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-postcard",
+        "keyword": "ミラン クンデラ 冗談",
+        "intent": "冗談を言った人ではなく、冗談と認める権限を持つ人が意味を決める",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-past",
+        "keyword": "ミラン クンデラ 冗談",
+        "intent": "過去の被害が、現在の行動を決めてしまう",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-lucie",
+        "keyword": "ミラン クンデラ 冗談",
+        "intent": "自分の痛みを知ることと、他人の痛みを知ることは違う",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-helena",
+        "keyword": "ミラン クンデラ 冗談",
+        "intent": "復讐のための相手にも、本人の人生がある",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-revenge",
+        "keyword": "ミラン クンデラ 冗談",
+        "intent": "昔の敵はもう、昔の敵のままではない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-tradition",
+        "keyword": "ミラン クンデラ 冗談",
+        "intent": "守りたい文化も、自分の期待どおりには残らない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-voices",
+        "keyword": "ミラン クンデラ 冗談",
+        "intent": "語り手が変わると、同じ出来事の見え方が変わる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-ending",
+        "keyword": "ミラン クンデラ 冗談",
+        "intent": "最後に残るのは、過去を取り戻せなかった人たち",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-ludvik",
+        "keyword": "クンデラ 冗談 登場人物",
+        "intent": "ルドヴィーク",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-marketa",
+        "keyword": "クンデラ 冗談 登場人物",
+        "intent": "マルケータ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-zemanek",
+        "keyword": "クンデラ 冗談 登場人物",
+        "intent": "ゼマーネク",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-helena",
+        "keyword": "クンデラ 冗談 登場人物",
+        "intent": "ヘレナ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-lucie",
+        "keyword": "クンデラ 冗談 登場人物",
+        "intent": "ルツィエ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-kostka",
+        "keyword": "クンデラ 冗談 登場人物",
+        "intent": "コストカ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-jaroslav",
+        "keyword": "クンデラ 冗談 登場人物",
+        "intent": "ヤロスラフ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-meaning",
+        "keyword": "クンデラ 冗談 登場人物",
+        "intent": "意味の独占",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-time",
+        "keyword": "クンデラ 冗談 登場人物",
+        "intent": "時間によるずれ",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-power",
+        "keyword": "ミラン クンデラ 冗談",
+        "intent": "言葉と権力",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-others",
+        "keyword": "ミラン クンデラ 冗談",
+        "intent": "他人を理解できるか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-time",
+        "keyword": "ミラン クンデラ 冗談",
+        "intent": "時間・伝統・語り",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I025936154",
+        "note": "書誌または作品解説。検索順位未確認。"
+      },
+      {
+        "url": "https://www.ebsco.com/research-starters/literature-and-writing/joke-milan-kundera/",
+        "note": "書誌または作品解説。検索順位未確認。"
+      },
+      {
+        "url": "https://www.themodernnovel.org/europe/europe/czech-republic/kundera/joke/",
+        "note": "書誌または作品解説。検索順位未確認。"
+      }
+    ],
+    "angle": "物語の時間と語られる順序を分け、葉書と復讐の反転を比較する。主人公だけでなく他の語り手を重視する。"
+  }
+}

@@ -1,0 +1,1286 @@
+{
+  "slug": "vonnegut-armageddon-in-retrospect",
+  "title": "追憶のハルマゲドン",
+  "author": "カート・ヴォネガット",
+  "isbn": "9784152089472",
+  "edition": "早川書房（2008年、単行本）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "手紙・講演・エッセイ・短篇が混在する遺稿集。日本語版の全13項目と序文を確認し、版元と公開書評の範囲で概要を整理。本文全編未取得、個々の筋・結末が確認できない箇所は明記。後年の文庫版の追加資料は対象外。",
+  "question": "戦争の経験を、記録と笑いと虚構で語ることは、どのような人間観につながるのか。",
+  "thesis": "戦争が人間の日常と倫理に与える影響を、実体験の記録と短篇の虚構の両方から描く。敵味方の区別だけでは人間の善悪を判断できないという問いと、ユーモアの意味が浮かび上がる。",
+  "thesisRefs": [
+    "pub",
+    "pw",
+    "desk",
+    "bag"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "追憶のハルマゲドン",
+      "publisher": "早川書房",
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0000114308/",
+      "type": "版元紹介",
+      "evidenceClass": "概要・書誌",
+      "accessNote": "序文、手紙、講演、エッセイ、短篇10篇。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "toc",
+      "title": "追憶のハルマゲドン",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BA87405912?l=en",
+      "type": "書誌・目次",
+      "evidenceClass": "全13収録項目",
+      "accessNote": "317–329行、ISBN・302頁。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "en",
+      "title": "Armageddon in Retrospect",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/291378/armageddon-in-retrospect-by-kurt-vonnegut/",
+      "type": "英語版元",
+      "evidenceClass": "書籍概要",
+      "accessNote": "戦争と平和を主題とする遺稿集。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "pw",
+      "title": "Armageddon in Retrospect",
+      "publisher": "Publishers Weekly",
+      "url": "https://www.publishersweekly.com/978-0-399-15508-6",
+      "type": "書評",
+      "evidenceClass": "二次資料",
+      "accessNote": "2008年2月25日。手紙、講演、審判の日、表題作。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "kirkus",
+      "title": "Armageddon in Retrospect",
+      "publisher": "Kirkus Reviews",
+      "url": "https://www.kirkusreviews.com/book-reviews/kurt-vonnegut/armageddon-in-retrospect/?page=5",
+      "type": "書評",
+      "evidenceClass": "二次資料",
+      "accessNote": "ハッピー・バースデイ、一九五一年。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "bag",
+      "title": "Armageddon in Retrospect",
+      "publisher": "The Bookbag",
+      "url": "https://www.thebookbag.co.uk/w/index.php?mobileaction=toggle_view_desktop&title=Armageddon_in_Retrospect_by_Kurt_Vonnegut",
+      "type": "書評",
+      "evidenceClass": "二次資料",
+      "accessNote": "食事を想像する捕虜と戦後の少年。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "desk",
+      "title": "Book Review: Armageddon in Retrospect",
+      "publisher": "David Sheward",
+      "url": "https://thedaviddesk2.blogspot.com/2023/10/book-review-armageddon-in-retrospect.html",
+      "type": "個人書評",
+      "evidenceClass": "補助二次資料",
+      "accessNote": "2023年10月1日。8–12行。複数短篇の概略。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "robot",
+      "title": "Review: Kurt Vonnegut's Armageddon In Retrospect",
+      "publisher": "Big Shiny Robot",
+      "url": "https://bigshinyrobot.com/books/review-kurt-vonneguts-armageddon-in-retrospect/",
+      "type": "書評",
+      "evidenceClass": "補助二次資料",
+      "accessNote": "一角獣の罠、無名戦士。本文の代わりにはしない。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "heading": "長篇ではなく、戦争と平和をめぐる遺稿集",
+      "stance": "序文・全体",
+      "body": "息子マークの序文に続き、手紙、講演原稿、エッセイ、短篇十篇が収録されている。単一の物語のあらすじではない。実際の体験を記した文章と、架空の設定で戦争を描く文章を分けて読むと全体像をつかみやすい。",
+      "refs": [
+        "pub",
+        "toc",
+        "en"
+      ]
+    },
+    {
+      "id": "letter",
+      "heading": "カート・ヴォネガット上等兵が家族に宛てた手紙",
+      "stance": "手紙",
+      "body": "1945年、捕虜となった著者が家族へ自分の体験を知らせる。後年の小説と異なり、実際の戦争を経験した人物の記録として読む。",
+      "refs": [
+        "pub",
+        "pw"
+      ]
+    },
+    {
+      "id": "speech",
+      "heading": "二〇〇七年四月二十七日、インディアナポリス、バトラー大学のクラウズ・ホールにおけるカート・ヴォネガット",
+      "stance": "講演原稿",
+      "body": "死の直前に準備された講演。深刻な現実に対して、他者への親切さと冗談を重視する姿勢が示される。笑いは苦しみを否定するためではなく、どう生きるかを考えるためのものと読める。",
+      "refs": [
+        "pub",
+        "pw"
+      ]
+    },
+    {
+      "id": "wailing",
+      "heading": "悲しみの叫びはすべての街路に",
+      "stance": "エッセイ",
+      "body": "ドレスデン空襲を体験した著者による記録。短篇の虚構とは区別し、戦争が人々の生活に与える破壊を考える入口になる。",
+      "refs": [
+        "pub",
+        "desk"
+      ]
+    },
+    {
+      "id": "great",
+      "heading": "審判の日",
+      "stance": "短篇",
+      "body": "時間旅行を使ったSF。戦争を終わらせることと、戦争を繰り返す人間のあり方との矛盾が読解の中心になる。",
+      "refs": [
+        "pw",
+        "desk"
+      ]
+    },
+    {
+      "id": "guns",
+      "heading": "バターより銃",
+      "stance": "短篇",
+      "body": "捕虜となった兵士たちが帰還後に食べたい料理を想像する。敵側の監視役も人間として描かれ、食事という日常的な欲求から敵味方を超える共通性が見えてくる。",
+      "refs": [
+        "bag",
+        "desk"
+      ]
+    },
+    {
+      "id": "birthday",
+      "heading": "ハッピー・バースデイ、一九五一年",
+      "stance": "短篇",
+      "body": "戦後のドイツを舞台に、平和を望む老人と戦争に魅了される少年を描く。戦争が終わっても、暴力が子供の想像力を引きつけるという問題が残る。",
+      "refs": [
+        "kirkus",
+        "bag"
+      ]
+    },
+    {
+      "id": "bright",
+      "heading": "明るくいこう",
+      "stance": "短篇",
+      "body": "戦争下における米国兵の貪欲さや略奪を扱うと書評は紹介する。自国の兵士を無条件に善とみなさない読解の材料になる。個別の結末は未確認。",
+      "refs": [
+        "desk",
+        "toc"
+      ]
+    },
+    {
+      "id": "unicorn",
+      "heading": "一角獣の罠",
+      "stance": "短篇",
+      "body": "中世の村と暴君をめぐる物語として公開書評に紹介される。権力の横暴を歴史的な距離を置いて考える入口になる。細かな筋と結末は未確認。",
+      "refs": [
+        "robot",
+        "toc"
+      ]
+    },
+    {
+      "id": "unknown",
+      "heading": "無名戦士",
+      "stance": "短篇",
+      "body": "新しい千年紀の最初の赤ん坊をめぐる短篇と公開書評は紹介する。象徴的な意味を人に与える社会のあり方を考える入口になる。本文と結末は未確認。",
+      "refs": [
+        "robot",
+        "toc"
+      ]
+    },
+    {
+      "id": "spoils",
+      "heading": "略奪品",
+      "stance": "短篇",
+      "body": "解放された側の兵士も略奪に関わるという書評の紹介を手がかりに読む。被害を受けた経験と、その後の他者への行為の責任は別の問題である。細部は未確認。",
+      "refs": [
+        "desk",
+        "toc"
+      ]
+    },
+    {
+      "id": "sammy",
+      "heading": "サミー、おまえとおれだけだ",
+      "stance": "短篇",
+      "body": "米国兵の貪欲さや倫理的な逸脱を描く作品として書評は紹介する。戦争の中で仲間と敵の区別だけでは善悪を判断できないことが読解の問いになる。筋の詳細は未確認。",
+      "refs": [
+        "desk",
+        "toc"
+      ]
+    },
+    {
+      "id": "command",
+      "heading": "司令官のデスク",
+      "stance": "短篇",
+      "body": "冷戦が実際の戦争になった仮想世界で、米国側が占領者となる。立場が変わっても権力の乱用が起こりうるという反転から読むことができる。",
+      "refs": [
+        "desk",
+        "toc"
+      ]
+    },
+    {
+      "id": "armageddon",
+      "heading": "追憶のハルマゲドン",
+      "stance": "短篇・表題作",
+      "body": "悪魔と終末をめぐる幻想的な短篇。善が悪を完全に克服するという単純な結末への疑問を、皮肉な設定によって考える作品として紹介される。具体的な結末は未確認。",
+      "refs": [
+        "pw",
+        "desk"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "experience",
+      "name": "戦争体験",
+      "label": "現実の記録",
+      "explanation": "捕虜経験と空襲の記憶。",
+      "example": "手紙とエッセイ。",
+      "sectionIds": [
+        "letter",
+        "wailing"
+      ],
+      "refs": [
+        "pub",
+        "pw"
+      ]
+    },
+    {
+      "id": "humor",
+      "name": "ユーモア",
+      "label": "表現の方法",
+      "explanation": "深刻な現実に冗談を交える。",
+      "example": "最後の講演原稿。",
+      "sectionIds": [
+        "speech",
+        "armageddon"
+      ],
+      "refs": [
+        "pw"
+      ]
+    },
+    {
+      "id": "daily",
+      "name": "日常の欲求",
+      "label": "人間の共通性",
+      "explanation": "兵士も食事や帰宅を望む。",
+      "example": "バターより銃。",
+      "sectionIds": [
+        "guns"
+      ],
+      "refs": [
+        "bag"
+      ]
+    },
+    {
+      "id": "child",
+      "name": "子供と戦争",
+      "label": "戦後の問題",
+      "explanation": "戦争への魅了が残る。",
+      "example": "ハッピー・バースデイ、一九五一年。",
+      "sectionIds": [
+        "birthday"
+      ],
+      "refs": [
+        "kirkus"
+      ]
+    },
+    {
+      "id": "ethics",
+      "name": "善悪と責任",
+      "label": "敵味方の区別",
+      "explanation": "所属だけでは行為の善悪は決まらない。",
+      "example": "略奪品、司令官のデスク。",
+      "sectionIds": [
+        "bright",
+        "spoils",
+        "sammy",
+        "command"
+      ],
+      "refs": [
+        "desk"
+      ]
+    },
+    {
+      "id": "power",
+      "name": "権力",
+      "label": "政治的な主題",
+      "explanation": "支配者の立場と横暴。",
+      "example": "一角獣の罠。",
+      "sectionIds": [
+        "unicorn",
+        "command"
+      ],
+      "refs": [
+        "robot",
+        "desk"
+      ]
+    },
+    {
+      "id": "fantasy",
+      "name": "SF・幻想",
+      "label": "虚構の形式",
+      "explanation": "非現実的な設定を通じ現実を考える。",
+      "example": "審判の日と表題作。",
+      "sectionIds": [
+        "great",
+        "armageddon"
+      ],
+      "refs": [
+        "pw"
+      ]
+    },
+    {
+      "id": "symbol",
+      "name": "象徴",
+      "label": "社会の意味付け",
+      "explanation": "人が社会的な象徴として扱われることを考える。",
+      "example": "無名戦士。",
+      "sectionIds": [
+        "unknown"
+      ],
+      "refs": [
+        "robot"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "experience",
+      "to": "humor",
+      "label": "体験と表現の対比",
+      "refs": [
+        "pw"
+      ]
+    },
+    {
+      "from": "experience",
+      "to": "daily",
+      "label": "捕虜生活と日常",
+      "refs": [
+        "bag"
+      ]
+    },
+    {
+      "from": "experience",
+      "to": "child",
+      "label": "戦中と戦後の比較",
+      "refs": [
+        "kirkus"
+      ]
+    },
+    {
+      "from": "experience",
+      "to": "ethics",
+      "label": "体験から行為の責任へ",
+      "refs": [
+        "desk"
+      ]
+    },
+    {
+      "from": "ethics",
+      "to": "power",
+      "label": "占領者の立場",
+      "refs": [
+        "desk"
+      ]
+    },
+    {
+      "from": "humor",
+      "to": "fantasy",
+      "label": "皮肉な虚構",
+      "refs": [
+        "pw"
+      ]
+    },
+    {
+      "from": "child",
+      "to": "symbol",
+      "label": "子供と社会の意味付け",
+      "refs": [
+        "robot"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "records",
+      "title": "体験と記録",
+      "summary": "遺稿集の構成、手紙、エッセイ、講演。",
+      "sectionIds": [
+        "intro",
+        "letter",
+        "speech",
+        "wailing"
+      ],
+      "refs": [
+        "pub",
+        "pw"
+      ]
+    },
+    {
+      "id": "everyday",
+      "title": "日常と戦後",
+      "summary": "食事、少年、新しい時代の象徴。",
+      "sectionIds": [
+        "guns",
+        "birthday",
+        "unknown"
+      ],
+      "refs": [
+        "bag",
+        "kirkus",
+        "robot"
+      ]
+    },
+    {
+      "id": "power",
+      "title": "支配と倫理",
+      "summary": "所属と行為の責任。",
+      "sectionIds": [
+        "bright",
+        "unicorn",
+        "spoils",
+        "sammy",
+        "command"
+      ],
+      "refs": [
+        "desk",
+        "robot"
+      ]
+    },
+    {
+      "id": "fantasy",
+      "title": "SFと幻想",
+      "summary": "時間旅行と終末。",
+      "sectionIds": [
+        "great",
+        "armageddon"
+      ],
+      "refs": [
+        "pw"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "experience",
+      "title": "戦争体験と人間の生活",
+      "center": "experience",
+      "members": [
+        "humor",
+        "daily",
+        "child",
+        "ethics"
+      ],
+      "note": "複数の収録作品を横断する読解の整理。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "記録から虚構へ",
+      "steps": [
+        {
+          "label": "記録",
+          "text": "手紙とエッセイで戦争体験を知る。",
+          "refs": [
+            "pub",
+            "pw"
+          ]
+        },
+        {
+          "label": "虚構",
+          "text": "短篇で食事、子供、占領者など異なる視点を考える。",
+          "refs": [
+            "bag",
+            "desk",
+            "kirkus"
+          ]
+        },
+        {
+          "label": "比較",
+          "text": "立場と行為を区別し、笑いと倫理の関係を考える。",
+          "refs": [
+            "pw",
+            "desk"
+          ]
+        }
+      ],
+      "limit": "公開資料からの読解。全篇の論証と細部は未確認。",
+      "refs": [
+        "pub",
+        "pw",
+        "desk"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "forms",
+      "title": "実体験の記録と短篇の虚構",
+      "context": "手紙・エッセイとSF短篇の違い。",
+      "sides": [
+        {
+          "label": "手紙・エッセイ",
+          "support": "著者の戦争体験を知る手がかり。",
+          "limit": "歴史的事件全体を網羅する史料ではない。",
+          "refs": [
+            "pub",
+            "pw"
+          ]
+        },
+        {
+          "label": "短篇",
+          "support": "日常や非現実的な設定から戦争と倫理を考える。",
+          "limit": "作中の出来事を作者の実体験と同一視しない。",
+          "refs": [
+            "pw",
+            "bag"
+          ]
+        }
+      ],
+      "synthesis": "記録と虚構の違いを保つことで作品集の主題を比較できる。",
+      "sectionIds": [
+        "letter",
+        "wailing",
+        "great",
+        "guns"
+      ],
+      "refs": [
+        "pub",
+        "pw",
+        "bag"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "一つの長篇小説なのか。",
+      "a": "違う。序文、手紙、講演、エッセイ、短篇十篇を含む遺稿集。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "q": "捕虜が料理を想像する短篇は何か。",
+      "a": "バターより銃。",
+      "refs": [
+        "bag"
+      ]
+    },
+    {
+      "q": "子供の戦争への魅了を描く短篇は何か。",
+      "a": "ハッピー・バースデイ、一九五一年。",
+      "refs": [
+        "kirkus"
+      ]
+    },
+    {
+      "q": "実体験と短篇の虚構は同一視できるか。",
+      "a": "できない。記録と虚構の形式を区別する。",
+      "refs": [
+        "pub",
+        "pw"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "序文・記録",
+      "question": "手紙、講演、空襲体験。",
+      "state": "版元・書評",
+      "refs": [
+        "pub",
+        "pw"
+      ]
+    },
+    {
+      "label": "短篇十篇",
+      "question": "戦争・平和・日常と倫理。",
+      "state": "目次全項目・書評による部分的な内容確認",
+      "refs": [
+        "toc",
+        "pw",
+        "bag",
+        "desk",
+        "kirkus",
+        "robot"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "序文",
+      "title": "マーク・ヴォネガットによる序文",
+      "sectionIds": [
+        "intro"
+      ],
+      "state": "partial",
+      "note": "収録確認、本文未取得。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "part": "収録1",
+      "title": "カート・ヴォネガット上等兵が家族に宛てた手紙",
+      "sectionIds": [
+        "letter"
+      ],
+      "state": "partial",
+      "note": "目次と公開書評を参照。原文全編・ページ位置は未確認。",
+      "refs": [
+        "toc",
+        "pub",
+        "pw"
+      ]
+    },
+    {
+      "part": "収録2",
+      "title": "二〇〇七年四月二十七日、インディアナポリス、バトラー大学のクラウズ・ホールにおけるカート・ヴォネガット",
+      "sectionIds": [
+        "speech"
+      ],
+      "state": "partial",
+      "note": "目次と公開書評を参照。原文全編・ページ位置は未確認。",
+      "refs": [
+        "toc",
+        "pub",
+        "pw"
+      ]
+    },
+    {
+      "part": "収録3",
+      "title": "悲しみの叫びはすべての街路に",
+      "sectionIds": [
+        "wailing"
+      ],
+      "state": "partial",
+      "note": "目次と公開書評を参照。原文全編・ページ位置は未確認。",
+      "refs": [
+        "toc",
+        "pub",
+        "desk"
+      ]
+    },
+    {
+      "part": "収録4",
+      "title": "審判の日",
+      "sectionIds": [
+        "great"
+      ],
+      "state": "partial",
+      "note": "目次と公開書評を参照。原文全編・ページ位置は未確認。",
+      "refs": [
+        "toc",
+        "pw",
+        "desk"
+      ]
+    },
+    {
+      "part": "収録5",
+      "title": "バターより銃",
+      "sectionIds": [
+        "guns"
+      ],
+      "state": "partial",
+      "note": "目次と公開書評を参照。原文全編・ページ位置は未確認。",
+      "refs": [
+        "toc",
+        "bag",
+        "desk"
+      ]
+    },
+    {
+      "part": "収録6",
+      "title": "ハッピー・バースデイ、一九五一年",
+      "sectionIds": [
+        "birthday"
+      ],
+      "state": "partial",
+      "note": "目次と公開書評を参照。原文全編・ページ位置は未確認。",
+      "refs": [
+        "toc",
+        "kirkus",
+        "bag"
+      ]
+    },
+    {
+      "part": "収録7",
+      "title": "明るくいこう",
+      "sectionIds": [
+        "bright"
+      ],
+      "state": "partial",
+      "note": "目次と公開書評を参照。原文全編・ページ位置は未確認。",
+      "refs": [
+        "toc",
+        "desk"
+      ]
+    },
+    {
+      "part": "収録8",
+      "title": "一角獣の罠",
+      "sectionIds": [
+        "unicorn"
+      ],
+      "state": "partial",
+      "note": "目次と公開書評を参照。原文全編・ページ位置は未確認。",
+      "refs": [
+        "toc",
+        "robot"
+      ]
+    },
+    {
+      "part": "収録9",
+      "title": "無名戦士",
+      "sectionIds": [
+        "unknown"
+      ],
+      "state": "partial",
+      "note": "目次と公開書評を参照。原文全編・ページ位置は未確認。",
+      "refs": [
+        "toc",
+        "robot"
+      ]
+    },
+    {
+      "part": "収録10",
+      "title": "略奪品",
+      "sectionIds": [
+        "spoils"
+      ],
+      "state": "partial",
+      "note": "目次と公開書評を参照。原文全編・ページ位置は未確認。",
+      "refs": [
+        "toc",
+        "desk"
+      ]
+    },
+    {
+      "part": "収録11",
+      "title": "サミー、おまえとおれだけだ",
+      "sectionIds": [
+        "sammy"
+      ],
+      "state": "partial",
+      "note": "目次と公開書評を参照。原文全編・ページ位置は未確認。",
+      "refs": [
+        "toc",
+        "desk"
+      ]
+    },
+    {
+      "part": "収録12",
+      "title": "司令官のデスク",
+      "sectionIds": [
+        "command"
+      ],
+      "state": "partial",
+      "note": "目次と公開書評を参照。原文全編・ページ位置は未確認。",
+      "refs": [
+        "toc",
+        "desk"
+      ]
+    },
+    {
+      "part": "収録13",
+      "title": "追憶のハルマゲドン",
+      "sectionIds": [
+        "armageddon"
+      ],
+      "state": "partial",
+      "note": "目次と公開書評を参照。原文全編・ページ位置は未確認。",
+      "refs": [
+        "toc",
+        "pw",
+        "desk"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "intro",
+      "sectionId": "intro",
+      "claim": "序文・手紙・講演・エッセイ・短篇十篇の構成。",
+      "locator": "版元紹介、CiNii 317–329行。",
+      "refs": [
+        "pub",
+        "toc",
+        "en"
+      ]
+    },
+    {
+      "id": "letter",
+      "sectionId": "letter",
+      "claim": "カート・ヴォネガット上等兵が家族に宛てた手紙の収録と公開資料で確認できる内容。",
+      "locator": "CiNii 317–329行と各書評の該当作品紹介。読解の問いはガイド独自。",
+      "refs": [
+        "pub",
+        "pw"
+      ]
+    },
+    {
+      "id": "speech",
+      "sectionId": "speech",
+      "claim": "二〇〇七年四月二十七日、インディアナポリス、バトラー大学のクラウズ・ホールにおけるカート・ヴォネガットの収録と公開資料で確認できる内容。",
+      "locator": "CiNii 317–329行と各書評の該当作品紹介。読解の問いはガイド独自。",
+      "refs": [
+        "pub",
+        "pw"
+      ]
+    },
+    {
+      "id": "wailing",
+      "sectionId": "wailing",
+      "claim": "悲しみの叫びはすべての街路にの収録と公開資料で確認できる内容。",
+      "locator": "CiNii 317–329行と各書評の該当作品紹介。読解の問いはガイド独自。",
+      "refs": [
+        "pub",
+        "desk"
+      ]
+    },
+    {
+      "id": "great",
+      "sectionId": "great",
+      "claim": "審判の日の収録と公開資料で確認できる内容。",
+      "locator": "CiNii 317–329行と各書評の該当作品紹介。読解の問いはガイド独自。",
+      "refs": [
+        "pw",
+        "desk"
+      ]
+    },
+    {
+      "id": "guns",
+      "sectionId": "guns",
+      "claim": "バターより銃の収録と公開資料で確認できる内容。",
+      "locator": "CiNii 317–329行と各書評の該当作品紹介。読解の問いはガイド独自。",
+      "refs": [
+        "bag",
+        "desk"
+      ]
+    },
+    {
+      "id": "birthday",
+      "sectionId": "birthday",
+      "claim": "ハッピー・バースデイ、一九五一年の収録と公開資料で確認できる内容。",
+      "locator": "CiNii 317–329行と各書評の該当作品紹介。読解の問いはガイド独自。",
+      "refs": [
+        "kirkus",
+        "bag"
+      ]
+    },
+    {
+      "id": "bright",
+      "sectionId": "bright",
+      "claim": "明るくいこうの収録と公開資料で確認できる内容。",
+      "locator": "CiNii 317–329行と各書評の該当作品紹介。読解の問いはガイド独自。",
+      "refs": [
+        "desk",
+        "toc"
+      ]
+    },
+    {
+      "id": "unicorn",
+      "sectionId": "unicorn",
+      "claim": "一角獣の罠の収録と公開資料で確認できる内容。",
+      "locator": "CiNii 317–329行と各書評の該当作品紹介。読解の問いはガイド独自。",
+      "refs": [
+        "robot",
+        "toc"
+      ]
+    },
+    {
+      "id": "unknown",
+      "sectionId": "unknown",
+      "claim": "無名戦士の収録と公開資料で確認できる内容。",
+      "locator": "CiNii 317–329行と各書評の該当作品紹介。読解の問いはガイド独自。",
+      "refs": [
+        "robot",
+        "toc"
+      ]
+    },
+    {
+      "id": "spoils",
+      "sectionId": "spoils",
+      "claim": "略奪品の収録と公開資料で確認できる内容。",
+      "locator": "CiNii 317–329行と各書評の該当作品紹介。読解の問いはガイド独自。",
+      "refs": [
+        "desk",
+        "toc"
+      ]
+    },
+    {
+      "id": "sammy",
+      "sectionId": "sammy",
+      "claim": "サミー、おまえとおれだけだの収録と公開資料で確認できる内容。",
+      "locator": "CiNii 317–329行と各書評の該当作品紹介。読解の問いはガイド独自。",
+      "refs": [
+        "desk",
+        "toc"
+      ]
+    },
+    {
+      "id": "command",
+      "sectionId": "command",
+      "claim": "司令官のデスクの収録と公開資料で確認できる内容。",
+      "locator": "CiNii 317–329行と各書評の該当作品紹介。読解の問いはガイド独自。",
+      "refs": [
+        "desk",
+        "toc"
+      ]
+    },
+    {
+      "id": "armageddon",
+      "sectionId": "armageddon",
+      "claim": "追憶のハルマゲドンの収録と公開資料で確認できる内容。",
+      "locator": "CiNii 317–329行と各書評の該当作品紹介。読解の問いはガイド独自。",
+      "refs": [
+        "pw",
+        "desk"
+      ]
+    }
+  ],
+  "gaps": [
+    "対象版本文全編と各収録項目の正確なページ位置は未取得。",
+    "公開書評が内容の根拠であり、個人書評の記述は補助資料。確認できない結末は補わない。"
+  ],
+  "seo": {
+    "title": "ヴォネガット『追憶のハルマゲドン』要約・解説｜全収録作品と戦争・平和",
+    "description": "ヴォネガット『追憶のハルマゲドン』の全13収録項目と序文を整理。ドレスデンの戦争体験、バターより銃、子供と戦争、ユーモア、敵味方と倫理の関係を解説します。",
+    "primaryKeyword": "追憶のハルマゲドン",
+    "intro": "戦争体験の手紙から短篇十篇まで、収録作品ごとの概要と戦争・平和という共通主題を整理します。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語",
+    "suggestSource": "Google候補8/8成功、候補0件",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。",
+    "keywords": [
+      {
+        "keyword": "追憶のハルマゲドン",
+        "normalized": "追憶 の ハルマゲドン",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 2,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "書名の検索意図"
+      },
+      {
+        "keyword": "追憶のハルマゲドン あらすじ",
+        "normalized": "追憶 の ハルマゲドン あらすじ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "追憶のハルマゲドン 解説",
+        "normalized": "追憶 の ハルマゲドン 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "追憶のハルマゲドン 要約",
+        "normalized": "追憶 の ハルマゲドン 要約",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "追憶のハルマゲドン ヴォネガット",
+        "normalized": "追憶 の ハルマゲドン ヴォネガット",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "追憶のハルマゲドン 感想",
+        "normalized": "追憶 の ハルマゲドン 感想",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "追憶のハルマゲドン 書評",
+        "normalized": "追憶 の ハルマゲドン 書評",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "追憶のハルマゲドン 短編",
+        "normalized": "追憶 の ハルマゲドン 短編",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "概念",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "収録項目",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-intro",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "長篇ではなく、戦争と平和をめぐる遺稿集",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-letter",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "カート・ヴォネガット上等兵が家族に宛てた手紙",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-speech",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "二〇〇七年四月二十七日、インディアナポリス、バトラー大学のクラウズ・ホールにおけるカート・ヴォネガット",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-wailing",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "悲しみの叫びはすべての街路に",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-great",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "審判の日",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-guns",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "バターより銃",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-birthday",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "ハッピー・バースデイ、一九五一年",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-bright",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "明るくいこう",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-unicorn",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "一角獣の罠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-unknown",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "無名戦士",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-spoils",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "略奪品",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-sammy",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "サミー、おまえとおれだけだ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-command",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "司令官のデスク",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-armageddon",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "追憶のハルマゲドン",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-experience",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "戦争体験",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-humor",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "ユーモア",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-daily",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "日常の欲求",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-child",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "子供と戦争",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-ethics",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "善悪と責任",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-power",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "権力",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-fantasy",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "SF・幻想",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-symbol",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "象徴",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-records",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "体験と記録",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-everyday",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "日常と戦後",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-power",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "支配と倫理",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-fantasy",
+        "keyword": "追憶のハルマゲドン",
+        "intent": "SFと幻想",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.hayakawa-online.co.jp/shop/g/g0000114308/",
+        "note": "版元・書誌・書評。検索順位未確認。"
+      },
+      {
+        "url": "https://ci.nii.ac.jp/ncid/BA87405912?l=en",
+        "note": "版元・書誌・書評。検索順位未確認。"
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/books/291378/armageddon-in-retrospect-by-kurt-vonnegut/",
+        "note": "版元・書誌・書評。検索順位未確認。"
+      },
+      {
+        "url": "https://www.publishersweekly.com/978-0-399-15508-6",
+        "note": "版元・書誌・書評。検索順位未確認。"
+      },
+      {
+        "url": "https://www.kirkusreviews.com/book-reviews/kurt-vonnegut/armageddon-in-retrospect/?page=5",
+        "note": "版元・書誌・書評。検索順位未確認。"
+      }
+    ],
+    "angle": "記録と虚構を分け、全13項目の主題を横断して理解する。"
+  }
+}

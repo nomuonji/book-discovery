@@ -1,0 +1,1114 @@
+{
+  "slug": "capek-the-white-disease",
+  "title": "白い病",
+  "author": "カレル・チャペック",
+  "isbn": "9784003277430",
+  "edition": "岩波文庫・阿部賢一訳（2020年）",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "全三幕のあらすじと主要場面の解説。訳者による公開紹介、放送局の解説、チェコ語公開原文の前書きと六場の該当箇所を照合。全十四場の通読、対象日本語訳全文、作者解題・訳者解説の本文は未確認。ネタバレあり。",
+  "question": "治療法が見つかっても、人々を救えないのはなぜか。",
+  "thesis": "感染症と軍国主義が重なる架空の社会で、医師の平和の条件と患者への責任が衝突する。指導者の判断が変わっても群衆の熱狂が救いを妨げる悲劇である。",
+  "thesisRefs": [
+    "abe",
+    "pre",
+    "end"
+  ],
+  "sources": [
+    {
+      "id": "abe",
+      "title": "白い病",
+      "publisher": "東京大学 BiblioPlaza／阿部賢一",
+      "url": "https://www.u-tokyo.ac.jp/biblioplaza/ja/G_00063.html",
+      "type": "訳者解説・書誌",
+      "evidenceClass": "訳者による紹介",
+      "accessNote": "75–94行、2020年版の書誌・三幕・付録の目次と解釈。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "radio",
+      "title": "The White Disease: a pandemic of fascism",
+      "publisher": "Radio Prague International",
+      "url": "https://english.radio.cz/czech-books-you-must-read-8506310/20",
+      "type": "作品解説",
+      "evidenceClass": "二次資料",
+      "accessNote": "79–83、99–119行、医療倫理・歴史背景・映画との違い。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "index",
+      "title": "Bílá nemoc",
+      "publisher": "Wikizdroje",
+      "url": "https://cs.wikisource.org/wiki/B%C3%ADl%C3%A1%20nemoc",
+      "type": "原文目次",
+      "evidenceClass": "チェコ語原文",
+      "accessNote": "1994年戯曲集に基づく公開版、三幕十四場。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "pre",
+      "title": "Předmluva",
+      "publisher": "Wikizdroje",
+      "url": "https://cs.wikisource.org/wiki/B%C3%ADl%C3%A1%20nemoc/P%C5%99edmluva",
+      "type": "公開原文",
+      "evidenceClass": "チェコ語原文",
+      "accessNote": "117–121行、悲劇的結末と対立する価値。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "family",
+      "title": "Akt první – Obraz třetí",
+      "publisher": "Wikizdroje",
+      "url": "https://cs.wikisource.org/wiki/B%C3%ADl%C3%A1%20nemoc/Akt%20prvn%C3%AD%20-%20Obraz%20t%C5%99et%C3%AD",
+      "type": "公開原文",
+      "evidenceClass": "チェコ語原文",
+      "accessNote": "108–181行、家族の対話。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "clinic",
+      "title": "Akt první – Obraz pátý",
+      "publisher": "Wikizdroje",
+      "url": "https://cs.wikisource.org/wiki/B%C3%ADl%C3%A1%20nemoc/Akt%20prvn%C3%AD%20-%20Obraz%20p%C3%A1t%C3%BD",
+      "type": "公開原文",
+      "evidenceClass": "チェコ語原文",
+      "accessNote": "175–206、357–368行、病院と元帥の訪問。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "father",
+      "title": "Akt druhý – Obraz druhý",
+      "publisher": "Wikizdroje",
+      "url": "https://cs.wikisource.org/wiki/B%C3%ADl%C3%A1%20nemoc/Akt%20druh%C3%BD%20-%20Obraz%20druh%C3%BD",
+      "type": "公開原文",
+      "evidenceClass": "チェコ語原文",
+      "accessNote": "133–173行、父と医師の対話。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "baron",
+      "title": "Akt druhý – Obraz šestý",
+      "publisher": "Wikizdroje",
+      "url": "https://cs.wikisource.org/wiki/B%C3%ADl%C3%A1%20nemoc/Akt%20druh%C3%BD%20-%20Obraz%20%C5%A1est%C3%BD",
+      "type": "公開原文",
+      "evidenceClass": "チェコ語原文",
+      "accessNote": "209–263行、元帥と医師、男爵の死。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "peace",
+      "title": "Akt třetí – Obraz druhý",
+      "publisher": "Wikizdroje",
+      "url": "https://cs.wikisource.org/wiki/B%C3%ADl%C3%A1%20nemoc/Akt%20t%C5%99et%C3%AD%20-%20Obraz%20druh%C3%BD",
+      "type": "公開原文",
+      "evidenceClass": "チェコ語原文",
+      "accessNote": "310–369行、和平の決断。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "end",
+      "title": "Akt třetí – Obraz třetí",
+      "publisher": "Wikizdroje",
+      "url": "https://cs.wikisource.org/wiki/B%C3%ADl%C3%A1%20nemoc/Akt%20t%C5%99et%C3%AD%20-%20Obraz%20t%C5%99et%C3%AD",
+      "type": "公開原文",
+      "evidenceClass": "チェコ語原文",
+      "accessNote": "106–152行、結末。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "sections": [
+    {
+      "id": "disease",
+      "heading": "病気だけでなく、社会の反応を描く",
+      "stance": "第一幕",
+      "body": "戦争の気配が強まる架空の国で、主に中高年を襲う致死的な感染症が流行する。町医者ガレーンが治療法を見つけるが、病院の権威や政治的な宣伝も絡み、発見を患者のためだけに使えるとは限らない。病気は実在の感染症の解説ではなく、社会の判断を揺さぶる戯曲上の設定である。",
+      "refs": [
+        "abe",
+        "clinic"
+      ]
+    },
+    {
+      "id": "family",
+      "heading": "同じ病気でも、立場によって見え方が変わる",
+      "stance": "第一幕第三場",
+      "body": "父は新聞を読みながら病気を軽く扱い、危険が自分にも及ぶと分かると憤る。若い子どもたちは就職先が空く可能性を考える。家族の対話だけで、恐怖と利害が同じ情報の受け止め方を変えることが伝わる。単純な世代批判ではなく、生活条件の問題でもある。",
+      "refs": [
+        "family"
+      ]
+    },
+    {
+      "id": "authority",
+      "heading": "治療法をめぐる功績と権力",
+      "stance": "第一幕第五場",
+      "body": "元帥が病院を訪問する場面では、発見者ガレーンよりも病院の権威が前に出る。ガレーンは薬の製法を無条件には渡さず、枢密顧問官ジーゲリウスと衝突する。患者を治すという目的は共通に見えても、国家への奉仕と医師の判断は一致しない。",
+      "refs": [
+        "clinic",
+        "abe"
+      ]
+    },
+    {
+      "id": "condition",
+      "heading": "平和の条件と目の前の患者",
+      "stance": "第二幕第二場",
+      "body": "ガレーンは貧しい患者を治療し、影響力のある人には戦争をやめさせるために力を使うよう求める。軍需企業に勤める父は病気の妻のために助けを求めるが、自分の職を手放せない。医師の条件は戦争を防ぐ可能性と、治療を受けられない人の苦痛を同時に生む。",
+      "refs": [
+        "father",
+        "radio"
+      ]
+    },
+    {
+      "id": "baron",
+      "heading": "権力があっても病気を免れない",
+      "stance": "第二幕第六場",
+      "body": "軍需産業のクリューク男爵も病気になる。元帥はガレーンに治療を要求するが、医師は条件を撤回しない。男爵の死が伝えられる。戦争を続ける側の都合と医師の平和への要求が衝突し、どちらの言葉だけでも患者の苦しみは解消できない。",
+      "refs": [
+        "baron"
+      ]
+    },
+    {
+      "id": "peace",
+      "heading": "元帥が和平を選ぶまで",
+      "stance": "第三幕第二場",
+      "body": "元帥自身が病気になり、娘と若いクリュークの説得を受ける。自分だけでなく患者たちのことを考え、ガレーンの条件を受け入れる。だが和平の決断は、その場で社会全体の判断を変えるわけではない。",
+      "refs": [
+        "peace"
+      ]
+    },
+    {
+      "id": "ending",
+      "heading": "和平を望んだ瞬間に救いが失われる",
+      "stance": "第三幕第三場",
+      "body": "ガレーンは元帥を治療しようとするが、戦争を歓迎する群衆に殺され、薬も破壊される。第一幕の家族の息子が群衆の側にいる点が重要だ。権力者の決断が変わっても、社会に広まった熱狂はすぐには消えない。戯曲は救いが実現しないまま終わる。",
+      "refs": [
+        "end",
+        "pre"
+      ]
+    },
+    {
+      "id": "ethics",
+      "heading": "作者自身も、対立を単純な善悪にはしていない",
+      "stance": "原文前書きと全体",
+      "body": "作者の前書きは、人道を掲げる者も援助を拒む厳しさを引き受けるという対立を示す。ガレーンの行為を無条件に正しいとするのではなく、目の前の患者への責任と、多くの命を守ろうとする目的の緊張を読む。『ロボット（R.U.R.）』と同様、技術の存在だけでは社会の問題が解決しない。",
+      "refs": [
+        "pre",
+        "radio",
+        "abe"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "galen",
+      "name": "ガレーン",
+      "label": "町医者",
+      "explanation": "治療法を見つけ、平和を条件とする。",
+      "example": "患者への責任と戦争を止める願いの衝突。",
+      "sectionIds": [
+        "condition",
+        "ethics"
+      ],
+      "refs": [
+        "father",
+        "pre"
+      ]
+    },
+    {
+      "id": "sigelius",
+      "name": "ジーゲリウス",
+      "label": "病院の権威",
+      "explanation": "病院と国家の立場から医師と対立する。",
+      "example": "治療法をめぐる功績と権限。",
+      "sectionIds": [
+        "authority"
+      ],
+      "refs": [
+        "clinic"
+      ]
+    },
+    {
+      "id": "marshal",
+      "name": "元帥",
+      "label": "国家の指導者",
+      "explanation": "戦争を進めるが、自分も病気になり和平を決断する。",
+      "example": "自ら患者の立場になる。",
+      "sectionIds": [
+        "baron",
+        "peace"
+      ],
+      "refs": [
+        "baron",
+        "peace"
+      ]
+    },
+    {
+      "id": "krug",
+      "name": "クリューク男爵",
+      "label": "軍需産業の中心",
+      "explanation": "病気になり、治療の条件をめぐる対立の中で死ぬ。",
+      "example": "経済と戦争の関係。",
+      "sectionIds": [
+        "baron"
+      ],
+      "refs": [
+        "baron",
+        "father"
+      ]
+    },
+    {
+      "id": "father",
+      "name": "父",
+      "label": "軍需企業に勤める人",
+      "explanation": "妻の治療を求めるが、仕事を失うことを恐れる。",
+      "example": "生活と人道の葛藤。",
+      "sectionIds": [
+        "family",
+        "condition"
+      ],
+      "refs": [
+        "family",
+        "father"
+      ]
+    },
+    {
+      "id": "son",
+      "name": "息子",
+      "label": "家族と群衆をつなぐ人物",
+      "explanation": "初めは病気による若者の機会を語り、最後に群衆の中に現れる。",
+      "example": "個人の利害と戦争への熱狂。",
+      "sectionIds": [
+        "family",
+        "ending"
+      ],
+      "refs": [
+        "family",
+        "end"
+      ]
+    },
+    {
+      "id": "young",
+      "name": "元帥の娘と若いクリューク",
+      "label": "和平への働きかけ",
+      "explanation": "元帥に和平を受け入れるよう促す。",
+      "example": "父たちの価値観を引き継ぐだけではない。",
+      "sectionIds": [
+        "peace"
+      ],
+      "refs": [
+        "peace"
+      ]
+    },
+    {
+      "id": "ethics",
+      "name": "医療倫理",
+      "label": "患者と社会への責任",
+      "explanation": "目の前の命と社会全体の命を守る目的が衝突する。",
+      "example": "治療に政治的な条件を付けることの問題。",
+      "sectionIds": [
+        "condition",
+        "ethics"
+      ],
+      "refs": [
+        "father",
+        "pre",
+        "radio"
+      ]
+    },
+    {
+      "id": "crowd",
+      "name": "群衆の熱狂",
+      "label": "判断を変えにくくする力",
+      "explanation": "戦争を支持する集団の行動が救いを妨げる。",
+      "example": "元帥の態度の変化を群衆は共有していない。",
+      "sectionIds": [
+        "ending"
+      ],
+      "refs": [
+        "end"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "galen",
+      "to": "sigelius",
+      "label": "治療方針と国家への奉仕",
+      "refs": [
+        "clinic"
+      ]
+    },
+    {
+      "from": "galen",
+      "to": "marshal",
+      "label": "和平の条件",
+      "refs": [
+        "peace"
+      ]
+    },
+    {
+      "from": "galen",
+      "to": "father",
+      "label": "妻の治療をめぐる対立",
+      "refs": [
+        "father"
+      ]
+    },
+    {
+      "from": "galen",
+      "to": "ethics",
+      "label": "医師の葛藤",
+      "refs": [
+        "pre"
+      ]
+    },
+    {
+      "from": "marshal",
+      "to": "krug",
+      "label": "戦争と産業",
+      "refs": [
+        "baron"
+      ]
+    },
+    {
+      "from": "marshal",
+      "to": "young",
+      "label": "和平への説得",
+      "refs": [
+        "peace"
+      ]
+    },
+    {
+      "from": "father",
+      "to": "son",
+      "label": "家族と世代の対立",
+      "refs": [
+        "family"
+      ]
+    },
+    {
+      "from": "son",
+      "to": "crowd",
+      "label": "戦争への熱狂",
+      "refs": [
+        "end"
+      ]
+    },
+    {
+      "from": "crowd",
+      "to": "galen",
+      "label": "救いを阻む",
+      "refs": [
+        "end"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "society",
+      "title": "感染症と社会の反応",
+      "summary": "病院・家庭・国家の判断を読む。",
+      "sectionIds": [
+        "disease",
+        "family",
+        "authority"
+      ],
+      "refs": [
+        "abe",
+        "family",
+        "clinic"
+      ]
+    },
+    {
+      "id": "conflict",
+      "title": "治療と平和の葛藤",
+      "summary": "医師の条件と、経済・政治・患者の関係。",
+      "sectionIds": [
+        "condition",
+        "baron",
+        "peace"
+      ],
+      "refs": [
+        "father",
+        "baron",
+        "peace"
+      ]
+    },
+    {
+      "id": "ending",
+      "title": "結末と作者の問い",
+      "summary": "群衆の行動と医療倫理の対立。",
+      "sectionIds": [
+        "ending",
+        "ethics"
+      ],
+      "refs": [
+        "end",
+        "pre"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "discovery",
+      "when": "第一幕",
+      "event": "ガレーンが治療法を見つける。",
+      "meaning": "技術の発見だけでは解決しない。",
+      "refs": [
+        "abe"
+      ]
+    },
+    {
+      "id": "clinic",
+      "when": "第一幕第五場",
+      "event": "病院の権威とガレーンが対立する。",
+      "meaning": "治療法と国家への奉仕。",
+      "refs": [
+        "clinic"
+      ]
+    },
+    {
+      "id": "condition",
+      "when": "第二幕第二場",
+      "event": "父は妻の治療と職の維持の間で揺れる。",
+      "meaning": "条件が個人に及ぼす負担。",
+      "refs": [
+        "father"
+      ]
+    },
+    {
+      "id": "baron",
+      "when": "第二幕第六場",
+      "event": "男爵の死が伝えられる。",
+      "meaning": "権力と病気の衝突。",
+      "refs": [
+        "baron"
+      ]
+    },
+    {
+      "id": "peace",
+      "when": "第三幕第二場",
+      "event": "元帥が和平の条件を受け入れる。",
+      "meaning": "指導者の判断が変わる。",
+      "refs": [
+        "peace"
+      ]
+    },
+    {
+      "id": "end",
+      "when": "第三幕第三場",
+      "event": "群衆によりガレーンと薬が失われる。",
+      "meaning": "社会の熱狂が救いを妨げる。",
+      "refs": [
+        "end"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "galen",
+      "title": "医師を取り巻く対立",
+      "center": "galen",
+      "members": [
+        "sigelius",
+        "marshal",
+        "father",
+        "ethics",
+        "crowd"
+      ],
+      "note": "それぞれ立場が異なり、治療法の目的について一致しない。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "発見から悲劇まで",
+      "steps": [
+        {
+          "label": "発見",
+          "text": "治療法が見つかる。",
+          "refs": [
+            "abe"
+          ]
+        },
+        {
+          "label": "条件",
+          "text": "影響力を持つ人に和平への協力を求める。",
+          "refs": [
+            "father"
+          ]
+        },
+        {
+          "label": "変化",
+          "text": "元帥が和平の条件を受け入れる。",
+          "refs": [
+            "peace"
+          ]
+        },
+        {
+          "label": "破綻",
+          "text": "群衆が医師と薬を失わせる。",
+          "refs": [
+            "end"
+          ]
+        }
+      ],
+      "limit": "原文の主要場面をつなげた説明。医師の条件を一般の医療に推奨するものではない。",
+      "refs": [
+        "abe",
+        "pre",
+        "end"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "ethics",
+      "title": "二つの責任が衝突するとき",
+      "context": "治療法の提供条件をめぐる劇中の葛藤。",
+      "sides": [
+        {
+          "label": "患者をすぐ治す",
+          "support": "目の前の苦痛を減らす。",
+          "limit": "戦争を止めるための医師の要求は実現しない可能性がある。",
+          "refs": [
+            "father",
+            "pre"
+          ]
+        },
+        {
+          "label": "和平を条件とする",
+          "support": "政治に影響を与えようとする。",
+          "limit": "条件を満たせない患者が治療から排除される。",
+          "refs": [
+            "father",
+            "pre"
+          ]
+        }
+      ],
+      "synthesis": "作品の問いはどちらかを単純に正義と決めることではない。実際の医療では患者への公平な対応を別途考える必要がある。",
+      "sectionIds": [
+        "condition",
+        "ethics"
+      ],
+      "refs": [
+        "father",
+        "pre",
+        "radio"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "白い病は実在の感染症の解説か。",
+      "a": "架空の病を設定した戯曲であり、社会の反応と戦争を扱う。",
+      "refs": [
+        "abe"
+      ]
+    },
+    {
+      "q": "医師は何を条件にしたか。",
+      "a": "影響力のある人々が戦争を止めるために行動すること。",
+      "refs": [
+        "father",
+        "radio"
+      ]
+    },
+    {
+      "q": "元帥の決断が救いにつながらないのはなぜか。",
+      "a": "群衆の戦争への熱狂が変わらず、医師と薬が失われるため。",
+      "refs": [
+        "peace",
+        "end"
+      ]
+    },
+    {
+      "q": "作者の前書きから何を読み取れるか。",
+      "a": "対立する価値の間で人間が苦しむ悲劇であり、単純な善悪の対立ではない。",
+      "refs": [
+        "pre"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "第一幕",
+      "question": "治療法の発見と社会の反応。",
+      "state": "原文二場の該当箇所と訳者紹介",
+      "refs": [
+        "abe",
+        "family",
+        "clinic"
+      ]
+    },
+    {
+      "label": "第二幕",
+      "question": "平和の条件は誰に負担を与えるか。",
+      "state": "原文二場の該当箇所",
+      "refs": [
+        "father",
+        "baron"
+      ]
+    },
+    {
+      "label": "第三幕",
+      "question": "なぜ和平と治療が実現しないか。",
+      "state": "原文二場の該当箇所",
+      "refs": [
+        "peace",
+        "end"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第一幕",
+      "title": "枢密顧問官",
+      "sectionIds": [
+        "disease",
+        "family",
+        "authority"
+      ],
+      "state": "partial",
+      "note": "該当する公開原文・紹介を照合。対象訳と全文は未確認。",
+      "refs": [
+        "index",
+        "family",
+        "clinic"
+      ]
+    },
+    {
+      "part": "第二幕",
+      "title": "クリューク男爵",
+      "sectionIds": [
+        "condition",
+        "baron"
+      ],
+      "state": "partial",
+      "note": "該当する公開原文・紹介を照合。対象訳と全文は未確認。",
+      "refs": [
+        "index",
+        "father",
+        "baron"
+      ]
+    },
+    {
+      "part": "第三幕",
+      "title": "元帥",
+      "sectionIds": [
+        "peace",
+        "ending"
+      ],
+      "state": "partial",
+      "note": "該当する公開原文・紹介を照合。対象訳と全文は未確認。",
+      "refs": [
+        "index",
+        "peace",
+        "end"
+      ]
+    },
+    {
+      "part": "付録・前書き",
+      "title": "作者の前書き",
+      "sectionIds": [
+        "ethics"
+      ],
+      "state": "partial",
+      "note": "該当する公開原文・紹介を照合。対象訳と全文は未確認。",
+      "refs": [
+        "abe",
+        "pre"
+      ]
+    },
+    {
+      "part": "付録・作者による解題",
+      "title": "収録のみ確認",
+      "sectionIds": [],
+      "state": "missing",
+      "note": "対象版本文未取得。",
+      "refs": [
+        "abe"
+      ]
+    },
+    {
+      "part": "解説",
+      "title": "収録のみ確認",
+      "sectionIds": [],
+      "state": "missing",
+      "note": "対象版本文未取得。",
+      "refs": [
+        "abe"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "disease",
+      "sectionId": "disease",
+      "claim": "架空の致死的感染症と軍国主義の重なり。",
+      "locator": "訳者紹介79–80行",
+      "refs": [
+        "abe",
+        "clinic"
+      ]
+    },
+    {
+      "id": "family",
+      "sectionId": "family",
+      "claim": "家族の会話に世代と生活上の利害が表れる。",
+      "locator": "第一幕第三場108–181行",
+      "refs": [
+        "family"
+      ]
+    },
+    {
+      "id": "authority",
+      "sectionId": "authority",
+      "claim": "病院の権威と医師が衝突する。",
+      "locator": "第一幕第五場175–206、357–368行",
+      "refs": [
+        "clinic",
+        "abe"
+      ]
+    },
+    {
+      "id": "condition",
+      "sectionId": "condition",
+      "claim": "医師は貧しい人を治し、影響力のある人に条件を課す。",
+      "locator": "第二幕第二場133–173行",
+      "refs": [
+        "father",
+        "radio"
+      ]
+    },
+    {
+      "id": "baron",
+      "sectionId": "baron",
+      "claim": "元帥と医師の対立の中で男爵の死が伝えられる。",
+      "locator": "第二幕第六場209–263行",
+      "refs": [
+        "baron"
+      ]
+    },
+    {
+      "id": "peace",
+      "sectionId": "peace",
+      "claim": "元帥が和平を受け入れる。",
+      "locator": "第三幕第二場310–369行",
+      "refs": [
+        "peace"
+      ]
+    },
+    {
+      "id": "ending",
+      "sectionId": "ending",
+      "claim": "群衆によって医師と薬が失われる。",
+      "locator": "第三幕第三場106–152行",
+      "refs": [
+        "end",
+        "pre"
+      ]
+    },
+    {
+      "id": "ethics",
+      "sectionId": "ethics",
+      "claim": "前書きは対立する価値と人間の苦痛を論じる。",
+      "locator": "前書き117–121行",
+      "refs": [
+        "pre",
+        "radio",
+        "abe"
+      ]
+    }
+  ],
+  "gaps": [
+    "対象訳全文、チェコ語版の全十四場、作者解題・訳者解説本文は未確認。",
+    "架空の疫病の描写を実在疾患の医学情報として使用しない。"
+  ],
+  "seo": {
+    "title": "チャペック『白い病』あらすじ・解説｜医師と平和の条件",
+    "description": "チャペック『白い病』の全三幕のあらすじと結末、人物相関を整理。医師ガレーンの和平の条件、軍国主義、群衆と医療倫理の葛藤を公開原文の主要場面から解説します。",
+    "primaryKeyword": "白い病 チャペック",
+    "intro": "治療法が見つかったのに、なぜ救いは失われるのか。三幕の筋と人物の立場を分けて理解します。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語照合",
+    "suggestSource": "Google候補8/8成功、16候補。無関係な病院名などは除外。",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。",
+    "keywords": [
+      {
+        "keyword": "白い病 チャペック",
+        "normalized": "白い 病 チャペック",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 9,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "著者付きで作品を特定"
+      },
+      {
+        "keyword": "白い病",
+        "normalized": "白い 病",
+        "monthlySearches": 260,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "一般的な病気の検索を含む"
+      },
+      {
+        "keyword": "白い病 あらすじ",
+        "normalized": "白い 病 あらすじ",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "物語の理解"
+      },
+      {
+        "keyword": "チャペック 白い病",
+        "normalized": "チャペック 白い 病",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 11,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "著者と書名"
+      },
+      {
+        "keyword": "白い病 解説",
+        "normalized": "白い 病 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "白い病 登場人物",
+        "normalized": "白い 病 登場 人物",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "白い病 結末",
+        "normalized": "白い 病 結末",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "白い病 感想",
+        "normalized": "白い 病 感想",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "白い病 チャペック",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "白い病 登場人物",
+        "intent": "人物",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "map",
+        "keyword": "白い病 登場人物",
+        "intent": "人物相関",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "白い病 チャペック",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "白い病 チャペック",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "白い病 チャペック",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "白い病 チャペック",
+        "intent": "三幕",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "白い病 チャペック",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "白い病 あらすじ",
+        "intent": "あらすじ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "白い病 チャペック",
+        "intent": "倫理比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "白い病 チャペック",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-disease",
+        "keyword": "白い病 チャペック",
+        "intent": "病気だけでなく、社会の反応を描く",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-family",
+        "keyword": "白い病 チャペック",
+        "intent": "同じ病気でも、立場によって見え方が変わる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-authority",
+        "keyword": "白い病 チャペック",
+        "intent": "治療法をめぐる功績と権力",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-condition",
+        "keyword": "白い病 チャペック",
+        "intent": "平和の条件と目の前の患者",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-baron",
+        "keyword": "白い病 チャペック",
+        "intent": "権力があっても病気を免れない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-peace",
+        "keyword": "白い病 チャペック",
+        "intent": "元帥が和平を選ぶまで",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-ending",
+        "keyword": "白い病 チャペック",
+        "intent": "和平を望んだ瞬間に救いが失われる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-ethics",
+        "keyword": "白い病 チャペック",
+        "intent": "作者自身も、対立を単純な善悪にはしていない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-galen",
+        "keyword": "白い病 登場人物",
+        "intent": "ガレーン",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-sigelius",
+        "keyword": "白い病 登場人物",
+        "intent": "ジーゲリウス",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-marshal",
+        "keyword": "白い病 登場人物",
+        "intent": "元帥",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-krug",
+        "keyword": "白い病 登場人物",
+        "intent": "クリューク男爵",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-father",
+        "keyword": "白い病 登場人物",
+        "intent": "父",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-son",
+        "keyword": "白い病 登場人物",
+        "intent": "息子",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-young",
+        "keyword": "白い病 登場人物",
+        "intent": "元帥の娘と若いクリューク",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-ethics",
+        "keyword": "白い病 登場人物",
+        "intent": "医療倫理",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-crowd",
+        "keyword": "白い病 登場人物",
+        "intent": "群衆の熱狂",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "theme-society",
+        "keyword": "白い病 チャペック",
+        "intent": "感染症と社会の反応",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-conflict",
+        "keyword": "白い病 チャペック",
+        "intent": "治療と平和の葛藤",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-ending",
+        "keyword": "白い病 チャペック",
+        "intent": "結末と作者の問い",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.u-tokyo.ac.jp/biblioplaza/ja/G_00063.html",
+        "note": "訳者紹介・放送局解説・原文目次。検索順位未確認。"
+      },
+      {
+        "url": "https://english.radio.cz/czech-books-you-must-read-8506310/20",
+        "note": "訳者紹介・放送局解説・原文目次。検索順位未確認。"
+      },
+      {
+        "url": "https://cs.wikisource.org/wiki/B%C3%ADl%C3%A1%20nemoc",
+        "note": "訳者紹介・放送局解説・原文目次。検索順位未確認。"
+      }
+    ],
+    "angle": "三幕の筋と医療倫理を分け、家庭の息子が結末に再登場する構造を原文で示す。"
+  }
+}

@@ -1,0 +1,929 @@
+{
+  "slug": "takeda-nietzsche-introduction",
+  "title": "ニーチェ入門",
+  "author": "竹田青嗣",
+  "isbn": "9784480056085",
+  "edition": "ちくま新書（1994年）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "対象書籍の版元紹介と全4章の目次、哲学研究事典による読書案内。竹田の本文全編・各章の詳細な論証は未取得。思想史の補足と具体例は本ガイド独自の説明である。",
+  "question": "絶対的な価値が揺らいだとき、人はどのように生きる意味を考え直せるのか。",
+  "thesis": "版元紹介によれば、竹田はニーチェを、超越的な価値への依存と生の肯定の対照を軸に読み解く。道徳批判から価値の転換、力への意志へと進む構成である。",
+  "thesisRefs": [
+    "pub"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "ニーチェ入門",
+      "publisher": "筑摩書房",
+      "url": "https://www.chikumashobo.co.jp/product/9784480056085/",
+      "type": "版元紹介・目次",
+      "evidenceClass": "対象書籍の構成と紹介",
+      "accessNote": "書誌・全4章と小見出し・紹介を確認。本文未取得。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "sep",
+      "title": "Friedrich Nietzsche",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/nietzsche/",
+      "type": "哲学研究事典",
+      "evidenceClass": "背景となる研究",
+      "accessNote": "道徳批判、価値創造、遠近法、永遠回帰、力への意志の解釈の多様性を確認。本書そのものの要約ではない。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "toc",
+      "title": "ニーチェ入門",
+      "publisher": "紀伊國屋書店",
+      "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784480056085",
+      "type": "書誌・目次",
+      "evidenceClass": "目次照合",
+      "accessNote": "対象版・目次の照合。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "origins",
+      "heading": "悲劇と生の肯定：なぜ初期ニーチェから始めるのか",
+      "stance": "第1章｜目次と思想史",
+      "body": "初期のニーチェはショーペンハウアーとワーグナーから影響を受け、ギリシア悲劇を芸術と生の問題として考えた。苦しみがあるから人生には価値がない、という結論以外の可能性を探るための入口になる。竹田の章では生涯、悲劇論、時代批判を扱う。各著作の細かな評価は本文未確認。",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "resentment",
+      "heading": "ルサンチマン：恨みが価値判断を作るとき",
+      "stance": "第2章｜道徳批判",
+      "body": "他者をうらやみながら、その人の持つもの自体を悪と呼ぶことで自分を正当化する場合がある。ニーチェの道徳批判は、道徳的判断がどんな感情や歴史から生じるのかに注目する。これはすべての怒りや不公正への抗議を恨みに還元する説明ではない。",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "truth",
+      "heading": "真理の批判：どこから見ているのかを問う",
+      "stance": "第2章｜認識の背景",
+      "body": "ニーチェの遠近法主義は、認識の条件や視点を無視した絶対的な見方を疑う。例えば同じ制度を利用者と運営者が異なる角度から見る。だからといって、事実の検証が不要になるわけではない。竹田が本書でどのように認識論を展開するかは未取得の本文に依存する。",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "nihilism",
+      "heading": "ニヒリズム：旧来の価値が力を失った後",
+      "stance": "第2章｜価値の危機",
+      "body": "信じていた価値が崩れたとき、何を基準に生きるのかが問題になる。従来の価値への批判だけでは新しい価値は決まらない。版元紹介からは、超越的な保証に頼ることと、生を肯定することの対照が本書の重要な問題と読み取れる。",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "overman",
+      "heading": "超人：従来の尺度を乗り越える問い",
+      "stance": "第3章｜価値転換",
+      "body": "超人という語を、人より偉い人物や社会的な成功者の称号として読むと、価値そのものを作り直す問いを見落とす。既成の尺度で勝つことと、その尺度の意味を問い直すことは違う。これは思想を理解するための説明であり、竹田の逐語的定義ではない。",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "recurrence",
+      "heading": "永遠回帰：同じ人生をもう一度引き受けられるか",
+      "stance": "第3章｜生の肯定",
+      "body": "自分の人生が苦しみも含めて繰り返されると想像する。過去をなかったことにしなければ肯定できないのか、それとも生全体を肯定できるのかという問いが立つ。永遠回帰には宇宙論的・実存的な解釈があり、版元は本書の関心を生の肯定に置いている。",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "power",
+      "heading": "力への意志：単なる支配欲ではない",
+      "stance": "第4章｜四つの側面",
+      "body": "本書の最終章は、認識、生理、価値、実存という四つの側面から力への意志を扱う。研究上も、抵抗を乗り越える傾向、成長や統制、世界についての仮説、価値の表現など複数の解釈がある。政治権力の獲得だけに狭めないことが重要だが、竹田による各側面の論証は未確認。",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "affirmation",
+      "heading": "生の肯定は、現状への無条件の服従ではない",
+      "stance": "全体｜読解の整理",
+      "body": "自分の生を肯定することと、他者の加害や不公正な制度を正当化することは別である。苦しみの存在を認めながら価値を問い直すという読み方ができる。これは版元の紹介と研究資料をつないだ本ガイドの整理であり、著者の結論の逐語的再現ではない。",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "tragedy",
+      "name": "悲劇",
+      "label": "苦しみと芸術",
+      "explanation": "苦しみのある生と芸術の関係を考える。",
+      "example": "困難を描く作品を鑑賞する。",
+      "sectionIds": [
+        "origins"
+      ],
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "resentment",
+      "name": "ルサンチマン",
+      "label": "反動的な価値判断",
+      "explanation": "恨みが評価の基準を変える問題。",
+      "example": "得られないものを悪と呼ぶ。",
+      "sectionIds": [
+        "resentment"
+      ],
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "perspective",
+      "name": "遠近法主義",
+      "label": "認識の視点",
+      "explanation": "どの条件や視点から判断するかを問う。",
+      "example": "同じ制度を立場ごとに見比べる。",
+      "sectionIds": [
+        "truth"
+      ],
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "nihilism",
+      "name": "ニヒリズム",
+      "label": "価値の危機",
+      "explanation": "従来の価値を信じられなくなる問題。",
+      "example": "成功の尺度が意味を失う。",
+      "sectionIds": [
+        "nihilism"
+      ],
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "overman",
+      "name": "超人",
+      "label": "価値の乗り越え",
+      "explanation": "既存の価値を越える可能性を示す語。",
+      "example": "順位だけでなく評価基準を問う。",
+      "sectionIds": [
+        "overman"
+      ],
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "recurrence",
+      "name": "永遠回帰",
+      "label": "生を引き受ける問い",
+      "explanation": "同じ出来事が繰り返されるという思想。",
+      "example": "人生全体の反復を想像する。",
+      "sectionIds": [
+        "recurrence"
+      ],
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "power",
+      "name": "力への意志",
+      "label": "力と価値の関係",
+      "explanation": "意味について研究上複数の解釈がある概念。",
+      "example": "難しい課題への挑戦を考える。",
+      "sectionIds": [
+        "power"
+      ],
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "affirmation",
+      "name": "生の肯定",
+      "label": "生の価値",
+      "explanation": "苦しみの存在と生の肯定を両立させる問い。",
+      "example": "失敗を含む過去との向き合い方。",
+      "sectionIds": [
+        "affirmation"
+      ],
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "tragedy",
+      "to": "affirmation",
+      "label": "芸術と生の問い",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "from": "resentment",
+      "to": "nihilism",
+      "label": "価値批判の論点",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "from": "perspective",
+      "to": "power",
+      "label": "認識の問題",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "from": "nihilism",
+      "to": "overman",
+      "label": "価値危機と転換",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "from": "overman",
+      "to": "recurrence",
+      "label": "価値転換と生",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "from": "recurrence",
+      "to": "affirmation",
+      "label": "生を肯定する問い",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "from": "power",
+      "to": "affirmation",
+      "label": "生の価値との関係",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "early",
+      "title": "思想の形成",
+      "summary": "初期の悲劇論から出発する。",
+      "sectionIds": [
+        "origins"
+      ],
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "critique",
+      "title": "道徳と真理の批判",
+      "summary": "価値がどこから来るかを問う。",
+      "sectionIds": [
+        "resentment",
+        "truth",
+        "nihilism"
+      ],
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "turn",
+      "title": "価値の転換",
+      "summary": "超人と永遠回帰から生を考える。",
+      "sectionIds": [
+        "overman",
+        "recurrence"
+      ],
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "strength",
+      "title": "力と生の肯定",
+      "summary": "力への意志の複数の側面と読み方を整理する。",
+      "sectionIds": [
+        "power",
+        "affirmation"
+      ],
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "affirmation",
+      "title": "生の肯定をめぐる関係",
+      "center": "affirmation",
+      "members": [
+        "tragedy",
+        "recurrence",
+        "power"
+      ],
+      "note": "本ガイドによる読解上の接続。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "価値批判から生の肯定へ",
+      "steps": [
+        {
+          "label": "出発",
+          "text": "悲劇と苦しみを通じて生の価値を問う。",
+          "refs": [
+            "pub",
+            "sep"
+          ]
+        },
+        {
+          "label": "批判",
+          "text": "道徳や真理の背後の条件に注目する。",
+          "refs": [
+            "pub",
+            "sep"
+          ]
+        },
+        {
+          "label": "転換",
+          "text": "既成の価値に代わる可能性を考える。",
+          "refs": [
+            "pub",
+            "sep"
+          ]
+        },
+        {
+          "label": "力",
+          "text": "力への意志を認識・価値・生の問題につなぐ。",
+          "refs": [
+            "pub"
+          ]
+        }
+      ],
+      "limit": "版元紹介と目次から再構成した読書順序であり、各章の論証を確認したものではない。",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "power-readings",
+      "title": "力への意志をどう読むか",
+      "context": "現代研究では解釈が一つに定まっていない。",
+      "sides": [
+        {
+          "label": "抵抗の克服",
+          "support": "困難を乗り越える傾向に注目する解釈。",
+          "limit": "すべての行動が同一の動機から生じるとは限らない。",
+          "refs": [
+            "sep"
+          ]
+        },
+        {
+          "label": "価値の表現",
+          "support": "力の思想を世界の科学的説明ではなく価値の表現と読む解釈もある。",
+          "limit": "竹田がこの立場を採るかは本文未確認。",
+          "refs": [
+            "sep"
+          ]
+        }
+      ],
+      "synthesis": "力への意志を単一の政治的支配欲に還元せず、どの問いに対する概念なのかを区別する。",
+      "sectionIds": [
+        "power",
+        "affirmation"
+      ],
+      "refs": [
+        "sep",
+        "pub"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "ルサンチマンはなぜ価値判断と関係するのか。",
+      "a": "恨みなどの感情が価値の評価を反転させうるという問題だから。すべての批判を恨みとみなすわけではない。",
+      "refs": [
+        "sep",
+        "pub"
+      ]
+    },
+    {
+      "q": "永遠回帰はどんな問いを投げかけるか。",
+      "a": "同じ生が繰り返されると想像し、生をどう肯定するかを問う。解釈は一つではない。",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "q": "力への意志を支配欲と同一視できるか。",
+      "a": "できない。認識、価値、抵抗の克服など複数の側面と解釈がある。",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "思想の形成",
+      "question": "初期の悲劇論から出発する。",
+      "state": "目次・公開資料による概略",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "label": "道徳と真理の批判",
+      "question": "価値がどこから来るかを問う。",
+      "state": "目次・公開資料による概略",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "label": "価値の転換",
+      "question": "超人と永遠回帰から生を考える。",
+      "state": "目次・公開資料による概略",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "label": "力と生の肯定",
+      "question": "力への意志の複数の側面と読み方を整理する。",
+      "state": "目次・公開資料による概略",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1章",
+      "title": "初期のニーチェ",
+      "sectionIds": [
+        "origins"
+      ],
+      "note": "目次と版元紹介に基づく主題の整理。思想史の補足は研究事典を参照。章本文未取得。",
+      "state": "partial",
+      "refs": [
+        "pub",
+        "toc",
+        "sep"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "道徳・真理の批判",
+      "sectionIds": [
+        "resentment",
+        "truth",
+        "nihilism"
+      ],
+      "note": "目次と版元紹介に基づく主題の整理。思想史の補足は研究事典を参照。章本文未取得。",
+      "state": "partial",
+      "refs": [
+        "pub",
+        "toc",
+        "sep"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "価値の転換",
+      "sectionIds": [
+        "overman",
+        "recurrence"
+      ],
+      "note": "目次と版元紹介に基づく主題の整理。思想史の補足は研究事典を参照。章本文未取得。",
+      "state": "partial",
+      "refs": [
+        "pub",
+        "toc",
+        "sep"
+      ]
+    },
+    {
+      "part": "第4章",
+      "title": "力の思想",
+      "sectionIds": [
+        "power",
+        "affirmation"
+      ],
+      "note": "目次と版元紹介に基づく主題の整理。思想史の補足は研究事典を参照。章本文未取得。",
+      "state": "partial",
+      "refs": [
+        "pub",
+        "toc",
+        "sep"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "origins",
+      "sectionId": "origins",
+      "claim": "悲劇と生の肯定：なぜ初期ニーチェから始めるのか",
+      "locator": "版元の紹介と目次、およびStanford Encyclopedia of Philosophyの関連節。具体例と統合は本ガイドの説明。対象版本文未確認。",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "resentment",
+      "sectionId": "resentment",
+      "claim": "ルサンチマン：恨みが価値判断を作るとき",
+      "locator": "版元の紹介と目次、およびStanford Encyclopedia of Philosophyの関連節。具体例と統合は本ガイドの説明。対象版本文未確認。",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "truth",
+      "sectionId": "truth",
+      "claim": "真理の批判：どこから見ているのかを問う",
+      "locator": "版元の紹介と目次、およびStanford Encyclopedia of Philosophyの関連節。具体例と統合は本ガイドの説明。対象版本文未確認。",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "nihilism",
+      "sectionId": "nihilism",
+      "claim": "ニヒリズム：旧来の価値が力を失った後",
+      "locator": "版元の紹介と目次、およびStanford Encyclopedia of Philosophyの関連節。具体例と統合は本ガイドの説明。対象版本文未確認。",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "overman",
+      "sectionId": "overman",
+      "claim": "超人：従来の尺度を乗り越える問い",
+      "locator": "版元の紹介と目次、およびStanford Encyclopedia of Philosophyの関連節。具体例と統合は本ガイドの説明。対象版本文未確認。",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "recurrence",
+      "sectionId": "recurrence",
+      "claim": "永遠回帰：同じ人生をもう一度引き受けられるか",
+      "locator": "版元の紹介と目次、およびStanford Encyclopedia of Philosophyの関連節。具体例と統合は本ガイドの説明。対象版本文未確認。",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "power",
+      "sectionId": "power",
+      "claim": "力への意志：単なる支配欲ではない",
+      "locator": "版元の紹介と目次、およびStanford Encyclopedia of Philosophyの関連節。具体例と統合は本ガイドの説明。対象版本文未確認。",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    },
+    {
+      "id": "affirmation",
+      "sectionId": "affirmation",
+      "claim": "生の肯定は、現状への無条件の服従ではない",
+      "locator": "版元の紹介と目次、およびStanford Encyclopedia of Philosophyの関連節。具体例と統合は本ガイドの説明。対象版本文未確認。",
+      "refs": [
+        "pub",
+        "sep"
+      ]
+    }
+  ],
+  "gaps": [
+    "竹田青嗣の対象版本文全編・個別の論証は未取得。",
+    "哲学研究事典はニーチェ一般の研究であり、竹田の独自解釈を代替しない。"
+  ],
+  "seo": {
+    "title": "竹田青嗣『ニーチェ入門』要約・解説｜ルサンチマンと生の肯定",
+    "description": "竹田青嗣『ニーチェ入門』の全4章の目次と公開資料から、道徳批判、ルサンチマン、超人、永遠回帰、力への意志を短時間で理解する読書案内です。",
+    "primaryKeyword": "ニーチェ入門 竹田青嗣",
+    "intro": "絶対的な価値が揺らぐとき、どう生を肯定するか。竹田青嗣の入門書の構成とニーチェ研究の背景を区別して整理します。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 2025-12〜2026-11、7語。",
+    "suggestSource": "Google候補4/4成功、7候補。",
+    "competitionNote": "広告競合は自然検索順位の難易度ではない。月別系列なしの0は未計測。",
+    "keywords": [
+      {
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "normalized": "ニーチェ 入門 竹田 青 嗣",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 33,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "対象書籍を特定"
+      },
+      {
+        "keyword": "ニーチェ入門",
+        "normalized": "ニーチェ 入門",
+        "monthlySearches": 320,
+        "adsCompetitionIndex": 50,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "他の入門書も含む広い需要"
+      },
+      {
+        "keyword": "ニーチェ ルサンチマン",
+        "normalized": "ニーチェ ルサンチマン",
+        "monthlySearches": 480,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "概念解説"
+      },
+      {
+        "keyword": "ニーチェ 永遠回帰",
+        "normalized": "ニーチェ 永遠 回帰",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "概念解説"
+      },
+      {
+        "keyword": "ニーチェ 力への意志",
+        "normalized": "ニーチェ 力 へ の 意志",
+        "monthlySearches": 210,
+        "adsCompetitionIndex": 3,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "概念解説"
+      },
+      {
+        "keyword": "竹田青嗣 ニーチェ入門 要約",
+        "normalized": "竹田 青 嗣 ニーチェ 入門 要約",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別値なし・編集候補"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "竹田青嗣 ニーチェ入門 要約",
+        "intent": "reasoning",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "intent": "concepts",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "intent": "map",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "intent": "arguments",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "intent": "quiz",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "intent": "coverage",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "intent": "chapters",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "intent": "sources",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "intent": "comparisons",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "intent": "claim-evidence",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-origins",
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "intent": "悲劇と生の肯定：なぜ初期ニーチェから始めるのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-resentment",
+        "keyword": "ニーチェ ルサンチマン",
+        "intent": "ルサンチマン：恨みが価値判断を作るとき",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-truth",
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "intent": "真理の批判：どこから見ているのかを問う",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-nihilism",
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "intent": "ニヒリズム：旧来の価値が力を失った後",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-overman",
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "intent": "超人：従来の尺度を乗り越える問い",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-recurrence",
+        "keyword": "ニーチェ 永遠回帰",
+        "intent": "永遠回帰：同じ人生をもう一度引き受けられるか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-power",
+        "keyword": "ニーチェ 力への意志",
+        "intent": "力への意志：単なる支配欲ではない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-affirmation",
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "intent": "生の肯定は、現状への無条件の服従ではない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-tragedy",
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "intent": "悲劇",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-resentment",
+        "keyword": "ニーチェ ルサンチマン",
+        "intent": "ルサンチマン",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-perspective",
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "intent": "遠近法主義",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-nihilism",
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "intent": "ニヒリズム",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-overman",
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "intent": "超人",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-recurrence",
+        "keyword": "ニーチェ 永遠回帰",
+        "intent": "永遠回帰",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-power",
+        "keyword": "ニーチェ 力への意志",
+        "intent": "力への意志",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-affirmation",
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "intent": "生の肯定",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-early",
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "intent": "思想の形成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-critique",
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "intent": "道徳と真理の批判",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-turn",
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "intent": "価値の転換",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-strength",
+        "keyword": "ニーチェ入門 竹田青嗣",
+        "intent": "力と生の肯定",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.chikumashobo.co.jp/product/9784480056085/",
+        "note": "書誌または研究資料。検索順位未確認。"
+      },
+      {
+        "url": "https://plato.stanford.edu/entries/nietzsche/",
+        "note": "書誌または研究資料。検索順位未確認。"
+      },
+      {
+        "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784480056085",
+        "note": "書誌または研究資料。検索順位未確認。"
+      }
+    ],
+    "angle": "竹田の本の構成とニーチェ一般の思想史を分離し、道徳批判と生の肯定を具体例でつなぐ。"
+  }
+}

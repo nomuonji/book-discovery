@@ -240,7 +240,7 @@ function validate(b){
  if(b.comparisons)unique(b.comparisons,"id");
  for(const comp of b.comparisons??[]){assert(/^[a-z0-9-]+$/.test(comp.id)&&comp.sides.length>=2&&comp.synthesis);for(const side of comp.sides)assert(side.label&&side.support&&side.limit);if(b.slug==="cervantes-don-quixote"||comp.sectionIds){assert(Array.isArray(comp.sectionIds)&&comp.sectionIds.length>=2,"Comparison must link at least two explanations");assert.equal(new Set(comp.sectionIds).size,comp.sectionIds.length,"Duplicate comparison explanation");for(const id of comp.sectionIds)assert(sections.has(id),"Unknown comparison explanation "+id);}}
  if(b.relationGroups)unique(b.relationGroups,"id");
- for(const g of b.relationGroups??[]){assert(nodes.has(g.center)&&g.members.length>0);for(const m of g.members)assert(nodes.has(m)&&b.relations.some(r=>(r.from===g.center&&r.to===m)||(r.to===g.center&&r.from===m)),"Group edge missing");}
+ for(const g of b.relationGroups??[]){assert(nodes.has(g.center)&&g.members.length>0);for(const m of g.members)assert(nodes.has(m)&&b.relations.some(r=>(r.from===g.center&&r.to===m)||(r.to===g.center&&r.from===m)),"Group edge missing: "+b.slug+" / "+g.id+" / "+g.center+" -> "+m);}
  for(const arg of b.arguments){assert(arg.steps.length>=3&&arg.limit);assert(arg.steps.every(s=>s.label&&s.text));}
  enforceAcceptance(b);
  if(b.status!=="accepted")assert(b.gaps.length>0,"Unverified dossier must disclose unresolved work");

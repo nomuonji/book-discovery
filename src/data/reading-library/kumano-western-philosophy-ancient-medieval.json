@@ -503,9 +503,9 @@
     {
       "id": "knowledge",
       "title": "存在と知",
-      "center": "being",
+      "center": "forms",
       "members": [
-        "forms",
+        "being",
         "causes"
       ],
       "note": "ガイド独自の接続。"

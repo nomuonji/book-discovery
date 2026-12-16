@@ -1,0 +1,977 @@
+{
+  "slug": "maruyama-japanese-thought",
+  "title": "日本の思想",
+  "author": "丸山眞男",
+  "isbn": "9784004120391",
+  "edition": "岩波新書（1961年）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "版元の全4編の目次、大学展示・研究センターの紹介、二次解説に基づく入門。対象書籍の本文全編と個別の論証は未取得。具体例と全体の接続は本ガイド独自の説明。",
+  "question": "異なる思想・集団・制度をどんな基準で理解し、実際の働きをどう判断できるか。",
+  "thesis": "版元紹介では、日本における思想の受容と相互関係を構造的に考えることが本書の問いである。思想史・文学・組織・価値を扱う四編を、判断基準と実践の問題から読む。",
+  "thesisRefs": [
+    "pub"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "日本の思想",
+      "publisher": "出版書誌データベース／岩波書店",
+      "url": "https://www.books.or.jp/book-details/9784004120391",
+      "type": "版元書誌・目次",
+      "evidenceClass": "対象書籍の構成",
+      "accessNote": "全4編と節見出し、版元紹介、ISBNを確認。本文未取得。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "toc",
+      "title": "日本の思想",
+      "publisher": "桐蔭横浜大学図書館",
+      "url": "https://opaclib.toin.ac.jp/iwjs0024opc/catdbl.do?hidden_return_link=true&pkey=BB00009372",
+      "type": "書誌・目次",
+      "evidenceClass": "目次照合",
+      "accessNote": "4編の構成と節の主題を照合。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "rits",
+      "title": "知識人の自己形成 第5部 大学時代",
+      "publisher": "立命館大学図書館",
+      "url": "https://www.ritsumei.ac.jp/lib/f09/040/060/",
+      "type": "大学展示解説",
+      "evidenceClass": "思想史的背景",
+      "accessNote": "末広厳太郎の民法講義と権利行使の議論の関係を確認（126行）。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "review",
+      "title": "日本の思想",
+      "publisher": "哲学アーカイブ",
+      "url": "https://harmonic-society.net/books/nihon-no-shiso/",
+      "type": "二次解説",
+      "evidenceClass": "補助資料",
+      "accessNote": "座標軸、国体、タコツボ、である・するの論点の解説を参照（73–104行）。原著本文ではない。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "center",
+      "title": "Q&A 丸山眞男文庫",
+      "publisher": "東京女子大学",
+      "url": "https://www.twcu.ac.jp/main/research/maruyama-center/bunko/qa.html",
+      "type": "研究センター解説",
+      "evidenceClass": "書誌・背景",
+      "accessNote": "本書の位置づけと教科書への採録を確認。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "axes",
+      "heading": "思想を輸入することと、互いに関係づけること",
+      "stance": "第Ⅰ編｜思想的座標軸",
+      "body": "新しい思想を次々に学んでも、それまでの信念とどう両立するかを考えなければ、場面ごとに異なる原則を持ち出すだけになる。丸山は思想の内容だけでなく、その受容と相互関係を問題にする。これは日本人全員の性質と断定する議論として扱わず、歴史的な診断として読む。",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "id": "responsibility",
+      "heading": "決める権限と、責任が分かれてしまうとき",
+      "stance": "第Ⅰ編｜国体と無責任",
+      "body": "目次では明治国家の精神的機軸と、決定の責任が不明瞭になる仕組みが続けて扱われる。例えば組織の決定について全員が前任者の方針に従っただけだと答える場合、決定を検証することは難しい。この例は理解のための現代的な例であり、丸山の歴史分析そのものではない。",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "id": "literature",
+      "heading": "政治・科学・文学は同じ尺度で測れるか",
+      "stance": "第Ⅱ編｜文化領域の自律性",
+      "body": "近代文学と政治の関係を検討する編では、マルクス主義と文学、政治的決断、転向、文化領域の自律性が並ぶ。政治的な目的に沿うこと、科学的に説明できること、作品として優れていることは別の判断である。この区別を手がかりに読む。個々の作家についての丸山の評価や論証は未取得。",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    },
+    {
+      "id": "images",
+      "heading": "相手を理解する前に、相手のイメージを持ってしまう",
+      "stance": "第Ⅲ編｜イメージ",
+      "body": "同じ集団の情報ばかりで他の集団を判断すると、実際に会ったことがなくても固定した人物像ができる。第三編はイメージが判断に関わる問題から始まり、集団の内部で通じる言葉や偏見へ話を進める。例は本ガイド独自の説明である。",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    },
+    {
+      "id": "silos",
+      "heading": "専門分化と孤立を区別する",
+      "stance": "第Ⅲ編｜ササラ型・タコツボ型",
+      "body": "ササラは根元がつながった竹の束を、タコツボは離れて置かれた壺を思い浮かべると理解しやすい。専門性を持つこと自体は問題ではない。例えば開発と営業が別々の用語で成果を語り、顧客の問題を共有できないなら、専門を越えた対話が難しくなる。これは比喩を理解する現代の例である。",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "id": "rights",
+      "heading": "権利を持つことと、権利を行使すること",
+      "stance": "第Ⅳ編｜民法の例",
+      "body": "立命館大学の展示によれば、丸山は学生時代に末広厳太郎の民法講義で、権利を行使しない者についての言葉に接した。第四編の入口もこの問題である。権利が制度上存在するだけでは、その制度が実際に機能しているとは限らない。ここでは思想的な例として扱い、現行民法の時効の要件を説明するものではない。",
+      "refs": [
+        "rits",
+        "pub"
+      ]
+    },
+    {
+      "id": "value",
+      "heading": "肩書きより働きを見る場面と、成果に還元しない場面",
+      "stance": "第Ⅳ編｜二つの価値",
+      "body": "例えば委員会があるだけで審議が公正だとはいえず、議事の内容を確認する必要がある。一方で絵画を販売額だけで評価すれば、美的な価値を見落とすこともある。二つの価値の倒錯という目次の論点は、分野によって評価基準が異なることを考える入口となる。",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "id": "synthesis",
+      "heading": "四つの論考をつなぐ問い",
+      "stance": "全体｜読解の整理",
+      "body": "思想の受容、文化の関係、集団の孤立、制度の働きは別々の話題に見える。どの立場から判断し、異なる領域の間で何を共有できるかという問いでつなげられる。これは本ガイド独自の整理であり、著者が四編を一つの論証として提示したという意味ではない。",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "axes",
+      "name": "思想的座標軸",
+      "label": "思想を関係づける基準",
+      "explanation": "複数の思想の違いと関係を考える枠組み。",
+      "sectionIds": [
+        "axes"
+      ],
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "id": "responsibility",
+      "name": "無責任の体系",
+      "label": "決定主体と責任",
+      "explanation": "決定と責任の関係を問う歴史的な論点。",
+      "sectionIds": [
+        "responsibility"
+      ],
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "id": "autonomy",
+      "name": "文化領域の自律性",
+      "label": "異なる判断基準",
+      "explanation": "政治、科学、文学の関係を考える。",
+      "sectionIds": [
+        "literature"
+      ],
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "id": "image",
+      "name": "イメージ",
+      "label": "判断を媒介する像",
+      "explanation": "対象をどんな像で理解しているかを考える。",
+      "sectionIds": [
+        "images"
+      ],
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "id": "sasara",
+      "name": "ササラ型",
+      "label": "共通の基盤",
+      "explanation": "専門分化しても基盤を共有する型。",
+      "sectionIds": [
+        "silos"
+      ],
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "id": "tako",
+      "name": "タコツボ型",
+      "label": "閉じた集団",
+      "explanation": "異なる領域が相互に通じにくい型。",
+      "sectionIds": [
+        "silos"
+      ],
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "id": "rights",
+      "name": "権利の行使",
+      "label": "制度と実践",
+      "explanation": "権利があることと使うことを区別する。",
+      "sectionIds": [
+        "rights"
+      ],
+      "refs": [
+        "rits",
+        "pub"
+      ]
+    },
+    {
+      "id": "being",
+      "name": "である価値",
+      "label": "存在・地位と価値",
+      "explanation": "何であるかに注目する評価の考え方。",
+      "sectionIds": [
+        "value"
+      ],
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "id": "doing",
+      "name": "する価値",
+      "label": "働きと実践",
+      "explanation": "実際に何を行い、どう機能するかに注目する。",
+      "sectionIds": [
+        "value"
+      ],
+      "refs": [
+        "pub",
+        "review"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "axes",
+      "to": "sasara",
+      "label": "共有する基盤",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "from": "axes",
+      "to": "tako",
+      "label": "共通基盤の欠如",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "from": "tako",
+      "to": "image",
+      "label": "集団間の認識",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "from": "sasara",
+      "to": "tako",
+      "label": "二つの型",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "from": "autonomy",
+      "to": "being",
+      "label": "領域に応じた価値",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "from": "autonomy",
+      "to": "doing",
+      "label": "領域に応じた価値",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "from": "rights",
+      "to": "doing",
+      "label": "権利の実践",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "from": "being",
+      "to": "doing",
+      "label": "二つの評価基準",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "from": "responsibility",
+      "to": "doing",
+      "label": "決定と働き",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "first",
+      "title": "思想の関係と責任",
+      "summary": "日本思想史の受容・判断・制度。",
+      "sectionIds": [
+        "axes",
+        "responsibility"
+      ],
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    },
+    {
+      "id": "second",
+      "title": "文化領域の関係",
+      "summary": "政治・科学・文学の自律性。",
+      "sectionIds": [
+        "literature"
+      ],
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    },
+    {
+      "id": "third",
+      "title": "集団とイメージ",
+      "summary": "専門領域の分断と共通基盤。",
+      "sectionIds": [
+        "images",
+        "silos"
+      ],
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    },
+    {
+      "id": "fourth",
+      "title": "制度と実践",
+      "summary": "権利と価値の基準。",
+      "sectionIds": [
+        "rights",
+        "value",
+        "synthesis"
+      ],
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "types",
+      "title": "専門分化と共通基盤",
+      "center": "axes",
+      "members": [
+        "sasara",
+        "tako"
+      ],
+      "note": "ガイドの概念関係の整理。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "共通の判断基準と実践",
+      "steps": [
+        {
+          "label": "思想",
+          "text": "異なる思想の関係を確認する。",
+          "refs": [
+            "pub"
+          ]
+        },
+        {
+          "label": "領域",
+          "text": "政治・科学・文学の判断を区別する。",
+          "refs": [
+            "pub"
+          ]
+        },
+        {
+          "label": "集団",
+          "text": "共通基盤と分断を考える。",
+          "refs": [
+            "pub",
+            "review"
+          ]
+        },
+        {
+          "label": "制度",
+          "text": "制度がどのように働くかを問う。",
+          "refs": [
+            "pub",
+            "rits"
+          ]
+        }
+      ],
+      "limit": "ガイド独自の接続であり、四編の論証の再現ではない。",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "types",
+      "title": "専門分化した組織と孤立した組織",
+      "context": "架空の開発チームと営業チーム。",
+      "sides": [
+        {
+          "label": "基盤を共有する",
+          "support": "役割が違っても顧客の問題と解決の判断基準を共有する。",
+          "limit": "意見の一致が必要という意味ではない。",
+          "refs": [
+            "pub",
+            "review"
+          ]
+        },
+        {
+          "label": "独自の尺度だけで判断する",
+          "support": "片方は機能数、もう片方は受注数だけを重視し、顧客の課題を話し合えない。",
+          "limit": "専門用語があるだけでは孤立とはいえない。",
+          "refs": [
+            "pub",
+            "review"
+          ]
+        }
+      ],
+      "synthesis": "専門性をなくすのではなく、違う専門同士で判断を共有できるかを考える。",
+      "sectionIds": [
+        "images",
+        "silos"
+      ],
+      "refs": [
+        "pub",
+        "review"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "タコツボ型で問題になるのは専門性そのものか。",
+      "a": "そうではない。領域間の共通基盤や意思疎通の弱さを考える比喩である。",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "q": "権利の存在と制度の機能は同じか。",
+      "a": "同じではない。権利の行使と制度の働きを考える必要がある。",
+      "refs": [
+        "pub",
+        "rits"
+      ]
+    },
+    {
+      "q": "芸術を経済的な成果だけで判断してよいか。",
+      "a": "価値を見落としうる。領域に応じた判断基準を考える。",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "思想の関係と責任",
+      "question": "日本思想史の受容・判断・制度。",
+      "state": "公開目次・補助資料による概略",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    },
+    {
+      "label": "文化領域の関係",
+      "question": "政治・科学・文学の自律性。",
+      "state": "公開目次・補助資料による概略",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    },
+    {
+      "label": "集団とイメージ",
+      "question": "専門領域の分断と共通基盤。",
+      "state": "公開目次・補助資料による概略",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    },
+    {
+      "label": "制度と実践",
+      "question": "権利と価値の基準。",
+      "state": "公開目次・補助資料による概略",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "Ⅰ",
+      "title": "日本の思想",
+      "note": "版元目次と補助資料による主題の確認。対象本文の詳細な論証は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "axes",
+        "responsibility"
+      ],
+      "refs": [
+        "pub",
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "part": "Ⅱ",
+      "title": "近代日本の思想と文学",
+      "note": "版元目次と補助資料による主題の確認。対象本文の詳細な論証は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "literature"
+      ],
+      "refs": [
+        "pub",
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "part": "Ⅲ",
+      "title": "思想のあり方について",
+      "note": "版元目次と補助資料による主題の確認。対象本文の詳細な論証は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "images",
+        "silos"
+      ],
+      "refs": [
+        "pub",
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "part": "Ⅳ",
+      "title": "「である」ことと「する」こと",
+      "note": "版元目次と補助資料による主題の確認。対象本文の詳細な論証は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "rights",
+        "value",
+        "synthesis"
+      ],
+      "refs": [
+        "pub",
+        "toc",
+        "rits"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "axes",
+      "sectionId": "axes",
+      "claim": "思想を輸入することと、互いに関係づけること",
+      "locator": "版元目次70–164行の関連見出しと補助解説。具体例は本ガイド独自。",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "id": "responsibility",
+      "sectionId": "responsibility",
+      "claim": "決める権限と、責任が分かれてしまうとき",
+      "locator": "版元目次70–164行の関連見出しと補助解説。具体例は本ガイド独自。",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "id": "literature",
+      "sectionId": "literature",
+      "claim": "政治・科学・文学は同じ尺度で測れるか",
+      "locator": "版元目次102–133行。",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    },
+    {
+      "id": "images",
+      "sectionId": "images",
+      "claim": "相手を理解する前に、相手のイメージを持ってしまう",
+      "locator": "版元目次70–164行の関連見出しと補助解説。具体例は本ガイド独自。",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    },
+    {
+      "id": "silos",
+      "sectionId": "silos",
+      "claim": "専門分化と孤立を区別する",
+      "locator": "版元目次70–164行の関連見出しと補助解説。具体例は本ガイド独自。",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "id": "rights",
+      "sectionId": "rights",
+      "claim": "権利を持つことと、権利を行使すること",
+      "locator": "立命館大学展示126行、版元目次149–164行。",
+      "refs": [
+        "rits",
+        "pub"
+      ]
+    },
+    {
+      "id": "value",
+      "sectionId": "value",
+      "claim": "肩書きより働きを見る場面と、成果に還元しない場面",
+      "locator": "版元目次70–164行の関連見出しと補助解説。具体例は本ガイド独自。",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "id": "synthesis",
+      "sectionId": "synthesis",
+      "claim": "四つの論考をつなぐ問い",
+      "locator": "版元目次70–164行の関連見出しと補助解説。具体例は本ガイド独自。",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    }
+  ],
+  "gaps": [
+    "対象書籍本文全編は未取得。各論文の厳密な論証・留保・引用元を確認していない。",
+    "丸山の歴史的な診断と現代の説明例を区別する。"
+  ],
+  "seo": {
+    "title": "丸山眞男『日本の思想』要約・解説｜タコツボ型と「である」「する」",
+    "description": "丸山眞男『日本の思想』全4編の構成を整理し、思想的座標軸、タコツボ型とササラ型、権利の行使、「である」ことと「する」ことを具体例で理解する読書案内です。",
+    "primaryKeyword": "日本の思想 丸山眞男",
+    "intro": "思想を持つことと、異なる思想を関係づけることは別です。四編の主題と判断・実践の関係を整理します。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 2025-12〜2026-11、5語。",
+    "suggestSource": "検索候補未計測。",
+    "competitionNote": "広告競合は自然検索難易度ではない。著者異表記の近似語は合算しない。",
+    "keywords": [
+      {
+        "keyword": "日本の思想 丸山眞男",
+        "normalized": "日本 の 思想 丸山 眞男",
+        "monthlySearches": 140,
+        "adsCompetitionIndex": 12,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "対象書籍を特定"
+      },
+      {
+        "keyword": "日本の思想 丸山真男",
+        "normalized": "日本 の 思想 丸山 真 男",
+        "monthlySearches": 140,
+        "adsCompetitionIndex": 7,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "著者の異表記・合算しない"
+      },
+      {
+        "keyword": "日本の思想 要約",
+        "normalized": "日本 の 思想 要約",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "要約意図"
+      },
+      {
+        "keyword": "タコツボ型 ササラ型",
+        "normalized": "タコツボ 型 ササラ 型",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "概念の比較"
+      },
+      {
+        "keyword": "であることとすること",
+        "normalized": "で ある こと と する こと",
+        "monthlySearches": 6600,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "教科書等も含む検索需要"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "日本の思想 要約",
+        "intent": "reasoning",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "日本の思想 丸山眞男",
+        "intent": "concepts",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "日本の思想 丸山眞男",
+        "intent": "map",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "日本の思想 丸山眞男",
+        "intent": "arguments",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "日本の思想 丸山眞男",
+        "intent": "quiz",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "日本の思想 丸山眞男",
+        "intent": "coverage",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "日本の思想 丸山眞男",
+        "intent": "chapters",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "日本の思想 丸山眞男",
+        "intent": "sources",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "日本の思想 丸山眞男",
+        "intent": "comparisons",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "日本の思想 丸山眞男",
+        "intent": "claim-evidence",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-axes",
+        "keyword": "日本の思想 丸山眞男",
+        "intent": "思想を輸入することと、互いに関係づけること",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-responsibility",
+        "keyword": "日本の思想 丸山眞男",
+        "intent": "決める権限と、責任が分かれてしまうとき",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-literature",
+        "keyword": "日本の思想 丸山眞男",
+        "intent": "政治・科学・文学は同じ尺度で測れるか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-images",
+        "keyword": "日本の思想 丸山眞男",
+        "intent": "相手を理解する前に、相手のイメージを持ってしまう",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-silos",
+        "keyword": "タコツボ型 ササラ型",
+        "intent": "専門分化と孤立を区別する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-rights",
+        "keyword": "であることとすること",
+        "intent": "権利を持つことと、権利を行使すること",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-value",
+        "keyword": "であることとすること",
+        "intent": "肩書きより働きを見る場面と、成果に還元しない場面",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-synthesis",
+        "keyword": "日本の思想 丸山眞男",
+        "intent": "四つの論考をつなぐ問い",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-axes",
+        "keyword": "日本の思想 丸山眞男",
+        "intent": "思想的座標軸",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-responsibility",
+        "keyword": "日本の思想 丸山眞男",
+        "intent": "無責任の体系",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-autonomy",
+        "keyword": "日本の思想 丸山眞男",
+        "intent": "文化領域の自律性",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-image",
+        "keyword": "日本の思想 丸山眞男",
+        "intent": "イメージ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-sasara",
+        "keyword": "タコツボ型 ササラ型",
+        "intent": "ササラ型",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-tako",
+        "keyword": "タコツボ型 ササラ型",
+        "intent": "タコツボ型",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-rights",
+        "keyword": "であることとすること",
+        "intent": "権利の行使",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-being",
+        "keyword": "であることとすること",
+        "intent": "である価値",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-doing",
+        "keyword": "であることとすること",
+        "intent": "する価値",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-first",
+        "keyword": "日本の思想 丸山眞男",
+        "intent": "思想の関係と責任",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-second",
+        "keyword": "日本の思想 丸山眞男",
+        "intent": "文化領域の関係",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-third",
+        "keyword": "日本の思想 丸山眞男",
+        "intent": "集団とイメージ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-fourth",
+        "keyword": "日本の思想 丸山眞男",
+        "intent": "制度と実践",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.books.or.jp/book-details/9784004120391",
+        "note": "書誌または補助資料。検索順位未確認。"
+      },
+      {
+        "url": "https://opaclib.toin.ac.jp/iwjs0024opc/catdbl.do?hidden_return_link=true&pkey=BB00009372",
+        "note": "書誌または補助資料。検索順位未確認。"
+      },
+      {
+        "url": "https://www.ritsumei.ac.jp/lib/f09/040/060/",
+        "note": "書誌または補助資料。検索順位未確認。"
+      },
+      {
+        "url": "https://harmonic-society.net/books/nihon-no-shiso/",
+        "note": "書誌または補助資料。検索順位未確認。"
+      },
+      {
+        "url": "https://www.twcu.ac.jp/main/research/maruyama-center/bunko/qa.html",
+        "note": "書誌または補助資料。検索順位未確認。"
+      }
+    ],
+    "angle": "全四編の関係を、組織の意思疎通・権利行使・評価基準の具体例で説明する。"
+  }
+}

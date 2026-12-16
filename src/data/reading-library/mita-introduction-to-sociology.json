@@ -1,0 +1,984 @@
+{
+  "slug": "mita-introduction-to-sociology",
+  "title": "社会学入門 人間と社会の未来",
+  "author": "見田宗介",
+  "isbn": "9784004310099",
+  "edition": "岩波新書 新赤版1009（2006年）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "序・六章・補論の全八区分を目次で確認し、公開書評に掲載された比較の方法の原文抜粋と交響体の二次解説を用いた入門。対象版の全文、各章の詳細な論証は未取得。具体例は本ガイド独自の説明として区別する。",
+  "question": "現在の社会を当然だと思わずに、別の関係や未来を考えるにはどうすればよいか。",
+  "thesis": "人間を関係から捉え、異なる社会の比較によって自明に見える慣習を相対化する。その視点から近代社会の感覚と人間関係の変化を問い、自由な社会の構想へ進む。",
+  "thesisRefs": [
+    "toc",
+    "excerpt",
+    "review"
+  ],
+  "sources": [
+    {
+      "id": "toc",
+      "title": "社会学入門――人間と社会の未来",
+      "publisher": "立命館大学生存学研究所・生存学資料",
+      "url": "https://www.arsvi.com/b2000/0604mm.htm",
+      "type": "書誌・目次",
+      "evidenceClass": "書誌・全章構成",
+      "accessNote": "14–64行。2006年刊、215頁、全8区分と小見出し。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "excerpt",
+      "title": "「新入生に贈る一冊」を選ぶとしたら。",
+      "publisher": "中島純",
+      "url": "https://www.nakajimajun.com/blog/2018/4/12/-",
+      "type": "書評中の原文抜粋",
+      "evidenceClass": "限定的な原文・書評",
+      "accessNote": "83–99、112–126行。関係の学、比較を通じた自明性の相対化。原文は抜粋のみ。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "review",
+      "title": "書評―知のドラマ（2）社会・政治",
+      "publisher": "松田久一／MNEXT",
+      "url": "https://www.jmrlsi.co.jp/menu/mnext/d07/bookreview2007-02.html",
+      "type": "書評",
+      "evidenceClass": "二次資料",
+      "accessNote": "139–161行。交響体、社会関係の二軸による四類型、未来社会。書評者の評価は著者の本文と区別。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "relation",
+      "heading": "社会とは人が集まっただけのものではない",
+      "stance": "序｜越境する知",
+      "body": "たとえば同じ人数の集団でも、互いに知らない乗客と、練習を重ねる合唱団では関係が違う。社会学は人の性格だけでなく、互いをどう位置づけ、どのようにつながるかを考える。本書の序は人間と関係を学ぶこと、社会学の問いの出発点を扱う。",
+      "refs": [
+        "toc",
+        "excerpt"
+      ]
+    },
+    {
+      "id": "comparison",
+      "heading": "別の社会を見ると、自分の常識が見えてくる",
+      "stance": "第一章｜鏡の中の現代社会",
+      "body": "見田は比較を通じて、自分の社会の特徴を明らかにする方法を示す。例えばある職場では上司の承認が当然でも、別の職場では担当者の判断が尊重される。その違いを知れば、前者の慣習を人間一般の性質だと思わずに済む。比較は優劣を決めるためだけでなく、見えていなかった条件を発見するために使える。",
+      "refs": [
+        "excerpt",
+        "toc"
+      ]
+    },
+    {
+      "id": "modern",
+      "heading": "近代化は、世界の感じ方まで変えるのか",
+      "stance": "第二章｜魔のない世界",
+      "body": "花、色彩、異世界という章内の題材は、近代社会を技術や制度だけからではなく、人が世界を感じる方法から考える入口になる。たとえば同じ花でも、宗教的な意味を読み取る場合と、装飾として選ぶ場合では関係が異なる。これは章題に基づく説明用の例であり、見田の歴史的事例や論証の再現ではない。",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "id": "eras",
+      "heading": "理想・夢・虚構という三つの時代の捉え方",
+      "stance": "第三章｜現代日本の感覚の歴史",
+      "body": "本書は高度経済成長前を理想、高度成長期を夢、成長後を虚構の時代とする区分を置く。経済の変化だけではなく、人が何を将来に期待し、何に現実味を感じるかを問う構成だ。ただしすべての人が同じ感覚を共有していたという意味ではない。区分の詳しい根拠や例外は本文未確認である。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "love",
+      "heading": "愛し方と自分のあり方は、社会によって変わるのか",
+      "stance": "第四章｜愛と自我の変容",
+      "body": "この章の目次には共同体からの解放、リアリティ、アイデンティティ、関係の実質が並ぶ。家族や地域の期待によって関係が決まる場合と、自分で相手を選ぶ場合では、個人が抱える問いも異なりうる。選択の自由が増えることと、安定した関係を得ることは同じではない。章題から理解するための例であり、著者がそのまま主張したと断定しない。",
+      "refs": [
+        "toc",
+        "excerpt"
+      ]
+    },
+    {
+      "id": "difficulty",
+      "heading": "異なる価値を持つ人が同じ社会にいるとき",
+      "stance": "第五章｜二千年の黙示録",
+      "body": "第五章には関係の絶対性の交錯、社会の魅力性などが置かれる。異なる人々が自分の関係や価値を唯一のものとして扱えば、共存には難しさが生じる。目次からはこの問題が未来社会の構想へつながることが読み取れるが、著者が扱う歴史的事例や解決の論証は未確認である。",
+      "refs": [
+        "toc",
+        "excerpt"
+      ]
+    },
+    {
+      "id": "future",
+      "heading": "現在の社会を歴史の終点と決めつけない",
+      "stance": "第六章｜人間と社会の未来",
+      "body": "第六章はS字曲線、歴史の五局面、現代人間の五層構造、名づけられない革命を扱う。現在の制度や成長の形を永遠に続くものと想定せず、歴史の長い変化の中で考える章として位置づけられる。五局面・五層の具体的定義は本文未取得のため補わない。将来についての確定的な予測とも扱わない。",
+      "refs": [
+        "toc",
+        "excerpt"
+      ]
+    },
+    {
+      "id": "symphony",
+      "heading": "自由な関係と、関係を支えるルール",
+      "stance": "補｜交響圏とルール圏",
+      "body": "書評は交響体を、本人が自ら参加する人格的な関係として説明する。たとえば仲間と自由に音楽を演奏する活動には互いの個性を生かす関係があるが、他の参加者を排除しない約束や場所の利用規則も必要になる。親密な関係を強制せず、必要な共通ルールを別に考えるという区別は、補論を読む入口になる。例は本ガイド独自の説明であり、著者による制度設計の詳細は未確認。",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "relation",
+      "name": "関係",
+      "label": "社会学の対象",
+      "explanation": "個人だけでなく人と人のつながりを問う。",
+      "example": "乗客と合唱団の関係の違い。",
+      "sectionIds": [
+        "relation"
+      ],
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "id": "comparison",
+      "name": "比較",
+      "label": "方法",
+      "explanation": "異なる社会を照らし合わせ特徴を認識する。",
+      "example": "承認慣行の違う職場を比較する。",
+      "sectionIds": [
+        "comparison"
+      ],
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "id": "obvious",
+      "name": "自明性の罠",
+      "label": "常識の相対化",
+      "explanation": "自分の社会の慣習を普遍的と見なすことの問題。",
+      "example": "別の職場を見て慣習の違いに気づく。",
+      "sectionIds": [
+        "comparison"
+      ],
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "id": "modern",
+      "name": "近代社会",
+      "label": "比較の対象",
+      "explanation": "制度だけでなく世界の感じ方の違いを問う。",
+      "example": "花や色彩を手がかりにする章。",
+      "sectionIds": [
+        "modern"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "era",
+      "name": "理想・夢・虚構",
+      "label": "感覚の時代区分",
+      "explanation": "高度成長前・成長期・成長後の区分。",
+      "example": "各時代の将来への期待を比較する。",
+      "sectionIds": [
+        "eras"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "self",
+      "name": "自我と愛",
+      "label": "社会的な関係の変容",
+      "explanation": "共同体と個人のあり方を関連づけて考える。",
+      "example": "関係を自分で選ぶという問題。",
+      "sectionIds": [
+        "love"
+      ],
+      "refs": [
+        "toc",
+        "excerpt"
+      ]
+    },
+    {
+      "id": "symphony",
+      "name": "交響体・交響圏",
+      "label": "自由な関係の構想",
+      "explanation": "書評によれば主体的に結ぶ人格的関係が重要。",
+      "example": "自発的に合奏する仲間。",
+      "sectionIds": [
+        "symphony"
+      ],
+      "refs": [
+        "review",
+        "toc"
+      ]
+    },
+    {
+      "id": "rule",
+      "name": "ルール圏",
+      "label": "自由な社会の骨格",
+      "explanation": "補論のもう一つの主題。具体的制度の定義は未確認。",
+      "example": "異なる活動が共存するための共通ルールという説明例。",
+      "sectionIds": [
+        "symphony"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "future",
+      "name": "未来社会",
+      "label": "歴史的な問い",
+      "explanation": "近代の位置を長期的な歴史の中で考える。",
+      "example": "現在の制度を唯一可能なものとみなさない。",
+      "sectionIds": [
+        "future",
+        "difficulty"
+      ],
+      "refs": [
+        "toc",
+        "excerpt"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "relation",
+      "to": "comparison",
+      "label": "異なる関係を調べる",
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "from": "comparison",
+      "to": "obvious",
+      "label": "自明性を相対化する",
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "from": "comparison",
+      "to": "modern",
+      "label": "近代社会の特徴を問う",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "modern",
+      "to": "era",
+      "label": "感覚の歴史",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "relation",
+      "to": "self",
+      "label": "自我と関係を結びつける",
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "from": "relation",
+      "to": "symphony",
+      "label": "関係のあり方の構想",
+      "refs": [
+        "review"
+      ]
+    },
+    {
+      "from": "symphony",
+      "to": "rule",
+      "label": "自由な社会の二つの圏域",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "future",
+      "to": "symphony",
+      "label": "未来社会の構想",
+      "refs": [
+        "review"
+      ]
+    },
+    {
+      "from": "future",
+      "to": "rule",
+      "label": "補論の主題",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "future",
+      "to": "modern",
+      "label": "近代の歴史的な位置",
+      "refs": [
+        "toc"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "method",
+      "title": "常識を相対化する方法",
+      "summary": "関係の学と比較から現代社会を見る。",
+      "sectionIds": [
+        "relation",
+        "comparison",
+        "modern"
+      ],
+      "refs": [
+        "toc",
+        "excerpt"
+      ]
+    },
+    {
+      "id": "history",
+      "title": "感覚と人間関係の歴史",
+      "summary": "理想・夢・虚構、愛と自我を捉える。",
+      "sectionIds": [
+        "eras",
+        "love"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "future",
+      "title": "自由な社会の構想",
+      "summary": "現代世界の課題から未来と二つの圏域へ。",
+      "sectionIds": [
+        "difficulty",
+        "future",
+        "symphony"
+      ],
+      "refs": [
+        "toc",
+        "review"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "relation",
+      "title": "関係を調べるための視点",
+      "center": "relation",
+      "members": [
+        "comparison",
+        "self",
+        "symphony"
+      ],
+      "note": "比較、個人の感覚、自由な関係をつなぐ入口。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "常識から別の可能性へ",
+      "steps": [
+        {
+          "label": "比較",
+          "text": "異なる社会や関係を比べ、自分の社会の特徴を認識する。",
+          "refs": [
+            "excerpt"
+          ]
+        },
+        {
+          "label": "歴史",
+          "text": "時代による感覚と人間関係の変容を問う。",
+          "refs": [
+            "toc"
+          ]
+        },
+        {
+          "label": "構想",
+          "text": "交響圏とルール圏という未来社会の主題へ進む。",
+          "refs": [
+            "toc",
+            "review"
+          ]
+        }
+      ],
+      "limit": "公開資料による章構成と論点の整理。著者の全論証を再現したものではない。",
+      "refs": [
+        "excerpt",
+        "toc",
+        "review"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "comparison",
+      "title": "競争のための比較と理解のための比較",
+      "context": "承認方法の異なる二つの職場を比べる架空例。",
+      "sides": [
+        {
+          "label": "順位を決める比較",
+          "support": "指標が明確なら優劣を評価できる。",
+          "limit": "なぜ制度が違うのかは順位だけで分からない。",
+          "refs": [
+            "excerpt"
+          ]
+        },
+        {
+          "label": "特徴を知る比較",
+          "support": "自分の職場の慣習を相対化できる。",
+          "limit": "違いを知るだけで制度の原因や効果が確定するわけではない。",
+          "refs": [
+            "excerpt"
+          ]
+        }
+      ],
+      "synthesis": "違いを認識してから原因や価値を問う。比較を単なる勝ち負けに限定しない。",
+      "sectionIds": [
+        "comparison",
+        "relation"
+      ],
+      "refs": [
+        "excerpt"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "比較をする理由は何か。",
+      "a": "別の社会との違いを通じて、自分の社会の特徴や当然と思っている条件を認識するため。",
+      "refs": [
+        "excerpt"
+      ]
+    },
+    {
+      "q": "第三章は日本社会をどの三つの時代で区分するか。",
+      "a": "理想、夢、虚構。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "q": "交響体とはどのような関係か。",
+      "a": "書評によれば、主体的に選んだ人格的な関係。",
+      "refs": [
+        "review"
+      ]
+    },
+    {
+      "q": "本文未確認の五局面や五層構造はどこで扱われるか。",
+      "a": "第六章。細かな定義は本ガイドでは確定していない。",
+      "refs": [
+        "toc"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "序・第一〜二章",
+      "question": "関係と比較をどう理解するか。",
+      "state": "目次・原文抜粋",
+      "refs": [
+        "toc",
+        "excerpt"
+      ]
+    },
+    {
+      "label": "第三〜四章",
+      "question": "日本社会の感覚、愛、自我の変化。",
+      "state": "目次による論点整理",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "label": "第五〜六章・補",
+      "question": "未来社会と自由な関係をどう構想するか。",
+      "state": "目次・書評による概要",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "序",
+      "title": "越境する知――社会学の門",
+      "sectionIds": [
+        "relation"
+      ],
+      "state": "partial",
+      "note": "目次に基づく主題の確認。本文の論証は未取得。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "一",
+      "title": "鏡の中の現代社会",
+      "sectionIds": [
+        "comparison"
+      ],
+      "state": "partial",
+      "note": "公開された原文抜粋を確認。全章本文は未取得。",
+      "refs": [
+        "toc",
+        "excerpt"
+      ]
+    },
+    {
+      "part": "二",
+      "title": "〈魔のない世界〉",
+      "sectionIds": [
+        "modern"
+      ],
+      "state": "partial",
+      "note": "目次に基づく主題の確認。本文の論証は未取得。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "三",
+      "title": "夢の時代と虚構の時代",
+      "sectionIds": [
+        "eras"
+      ],
+      "state": "partial",
+      "note": "目次に基づく主題の確認。本文の論証は未取得。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "四",
+      "title": "愛の変容／自我の変容",
+      "sectionIds": [
+        "love"
+      ],
+      "state": "partial",
+      "note": "目次に基づく主題の確認。本文の論証は未取得。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "五",
+      "title": "二千年の黙示録",
+      "sectionIds": [
+        "difficulty"
+      ],
+      "state": "partial",
+      "note": "目次に基づく主題の確認。本文の論証は未取得。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "六",
+      "title": "人間と社会の未来",
+      "sectionIds": [
+        "future"
+      ],
+      "state": "partial",
+      "note": "目次に基づく主題の確認。本文の論証は未取得。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "補",
+      "title": "交響圏とルール圏",
+      "sectionIds": [
+        "symphony"
+      ],
+      "state": "partial",
+      "note": "目次・二次解説。原文の定義は未確認。",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "relation",
+      "sectionId": "relation",
+      "claim": "序は人間と関係を学ぶことを主題とする。",
+      "locator": "目次23–26行、書評83–91行",
+      "refs": [
+        "toc",
+        "excerpt"
+      ]
+    },
+    {
+      "id": "comparison",
+      "sectionId": "comparison",
+      "claim": "比較によって社会の特徴を認識し、自明性を相対化する。",
+      "locator": "書評中の原文抜粋112–126行",
+      "refs": [
+        "excerpt",
+        "toc"
+      ]
+    },
+    {
+      "id": "modern",
+      "sectionId": "modern",
+      "claim": "第二章は花・色彩・異世界を題材にする。",
+      "locator": "目次32–36行",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "id": "eras",
+      "sectionId": "eras",
+      "claim": "第三章は理想・夢・虚構の三時期を区別する。",
+      "locator": "目次37–40行",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "love",
+      "sectionId": "love",
+      "claim": "第四章は愛と自我、共同体との関係を扱う。",
+      "locator": "目次41–45行",
+      "refs": [
+        "toc",
+        "excerpt"
+      ]
+    },
+    {
+      "id": "difficulty",
+      "sectionId": "difficulty",
+      "claim": "第五章は関係の絶対性の交錯を扱う。",
+      "locator": "目次46–49行",
+      "refs": [
+        "toc",
+        "excerpt"
+      ]
+    },
+    {
+      "id": "future",
+      "sectionId": "future",
+      "claim": "第六章は歴史の五局面と現代人間の五層構造を扱う。",
+      "locator": "目次50–54行",
+      "refs": [
+        "toc",
+        "excerpt"
+      ]
+    },
+    {
+      "id": "symphony",
+      "sectionId": "symphony",
+      "claim": "補論は交響圏とルール圏を扱う。書評は交響体を主体的な人格的関係と説明する。",
+      "locator": "目次55–64行、松田書評149–161行",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    }
+  ],
+  "gaps": [
+    "対象版全文、歴史の五局面と現代人間の五層構造の定義、補論の制度的詳細は未確認。",
+    "具体例は編集上の説明であり、著者の事例や主張としては扱わない。"
+  ],
+  "seo": {
+    "title": "見田宗介『社会学入門 人間と社会の未来』要約・解説｜比較と交響圏",
+    "description": "見田宗介『社会学入門 人間と社会の未来』の要旨と全八区分を整理。比較による常識の相対化、理想・夢・虚構の時代、愛と自我、交響圏とルール圏を解説します。",
+    "primaryKeyword": "見田宗介 社会学入門",
+    "intro": "自分の社会で当たり前のことは、別の社会でも当たり前なのか。比較を通じて関係と未来を考えます。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語照合",
+    "suggestSource": "Google候補8/8成功、4候補。要約と逆順解説各3ヒット。",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。逆順は合算しない。",
+    "keywords": [
+      {
+        "keyword": "見田宗介 社会学入門",
+        "normalized": "見田 宗 介 社会 学 入門",
+        "monthlySearches": 90,
+        "adsCompetitionIndex": 24,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "著者と書名で特定"
+      },
+      {
+        "keyword": "社会学入門 見田宗介",
+        "normalized": "社会 学 入門 見田 宗 介",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 28,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "逆順は合算しない"
+      },
+      {
+        "keyword": "社会学入門 人間と社会の未来",
+        "normalized": "社会 学 入門 人間 と 社会 の 未来",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 38,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "副題で特定"
+      },
+      {
+        "keyword": "見田宗介 社会学入門 要約",
+        "normalized": "見田 宗 介 社会 学 入門 要約",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "見田宗介 社会学入門 解説",
+        "normalized": "見田 宗 介 社会 学 入門 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし、逆順候補は3ヒット"
+      },
+      {
+        "keyword": "見田宗介 交響圏",
+        "normalized": "見田 宗 介 交響 圏",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "交響圏 ルール圏",
+        "normalized": "交響 圏 ルール 圏",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "見田宗介 理想 夢 虚構",
+        "normalized": "見田 宗 介 理想 夢 虚構",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "概念",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "章構成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-relation",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "社会とは人が集まっただけのものではない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-comparison",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "別の社会を見ると、自分の常識が見えてくる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-modern",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "近代化は、世界の感じ方まで変えるのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-eras",
+        "keyword": "見田宗介 理想 夢 虚構",
+        "intent": "理想・夢・虚構という三つの時代の捉え方",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-love",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "愛し方と自分のあり方は、社会によって変わるのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-difficulty",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "異なる価値を持つ人が同じ社会にいるとき",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-future",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "現在の社会を歴史の終点と決めつけない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-symphony",
+        "keyword": "交響圏 ルール圏",
+        "intent": "自由な関係と、関係を支えるルール",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-relation",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "関係",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-comparison",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-obvious",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "自明性の罠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-modern",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "近代社会",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-era",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "理想・夢・虚構",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-self",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "自我と愛",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-symphony",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "交響体・交響圏",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-rule",
+        "keyword": "交響圏 ルール圏",
+        "intent": "ルール圏",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-future",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "未来社会",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-method",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "常識を相対化する方法",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-history",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "感覚と人間関係の歴史",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-future",
+        "keyword": "見田宗介 社会学入門",
+        "intent": "自由な社会の構想",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.arsvi.com/b2000/0604mm.htm",
+        "note": "目次・公開原文抜粋・書評。検索順位未確認。"
+      },
+      {
+        "url": "https://www.nakajimajun.com/blog/2018/4/12/-",
+        "note": "目次・公開原文抜粋・書評。検索順位未確認。"
+      },
+      {
+        "url": "https://www.jmrlsi.co.jp/menu/mnext/d07/bookreview2007-02.html",
+        "note": "目次・公開原文抜粋・書評。検索順位未確認。"
+      }
+    ],
+    "angle": "比較で常識を相対化する方法を具体例で理解し、社会の感覚の歴史と自由な関係の構想へつなげる。"
+  }
+}

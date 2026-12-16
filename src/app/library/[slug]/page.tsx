@@ -113,7 +113,9 @@ export default async function ReadingPage({params}:Props) {
       <LibraryContents items={contents}/>
       <div className="library-reading-body">
         {isFiction&&<p className="library-spoiler-notice" role="note">以下、物語の結末を含みます。</p>}
-        {quickRead}{readingContent}
+        {quickRead}
+        {["natsume-sanshiro","natsume-sorekara","natsume-mon"].includes(book.slug)&&<section className="library-card" aria-label="前期三部作の読書案内"><h2>夏目漱石の前期三部作</h2><p>同じ登場人物の続編ではなく、迷い・選択・その後の生活という観点から比較できる三作品です。</p><ol>{[{slug:"natsume-sanshiro",title:"三四郎",summary:"学問・恋愛・社会の間で迷う青年"},{slug:"natsume-sorekara",title:"それから",summary:"恋愛を選び、生活の基盤を失う代助"},{slug:"natsume-mon",title:"門",summary:"過去の選択を抱え、静かに暮らす夫婦"}].filter(item=>readingLibrary.some(d=>d.slug===item.slug)).map(item=><li key={item.slug}>{item.slug===book.slug?<strong aria-current="page">{item.title}（この本）</strong>:<Link className="library-link" href={"/library/"+item.slug+"/"}>{item.title}</Link>} — {item.summary}</li>)}</ol></section>}
+        {readingContent}
       </div>
     </div>
     <nav className="library-end-nav" aria-label="次の読書へ"><Link href="/library/">← ほかの書籍解説</Link>{catalog&&<Link href={"/books/"+catalog.slug+"/"}>この作品から次の本を探す →</Link>}<Link href="/paths/">読書パスを見る →</Link></nav>

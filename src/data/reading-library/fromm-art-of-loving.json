@@ -336,6 +336,22 @@
       "refs": [
         "study"
       ]
+    },
+    {
+      "from": "respect",
+      "to": "care",
+      "label": "相手の意思に沿って気遣う",
+      "refs": [
+        "study"
+      ]
+    },
+    {
+      "from": "respect",
+      "to": "knowledge",
+      "label": "相手を知り選択を尊重する",
+      "refs": [
+        "study"
+      ]
     }
   ],
   "themeGroups": [

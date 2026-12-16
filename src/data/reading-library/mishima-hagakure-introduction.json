@@ -1,0 +1,927 @@
+{
+  "slug": "mishima-hagakure-introduction",
+  "title": "葉隠入門",
+  "author": "三島由紀夫",
+  "isbn": "9784101050331",
+  "edition": "新潮文庫（1983年刊・224頁）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "プロローグ・三章・名言抄・解説の構成を確認。文化財資料による原典の背景、版元紹介・書評中の限られた本文抜粋を用いる。対象版全文、四十八項目の全内容、田中美代子の解説本文は未取得。原典と三島の解釈を区別し、死や自己犠牲を現代の行動規範として推奨しない。",
+  "question": "江戸期の武士の倫理を、三島はなぜ戦後社会の生き方の問題として読んだのか。",
+  "thesis": "原典は佐賀藩の歴史的な聞書であり、三島はそこから行動・恋愛・生の哲学を読み取った。原典、選集、20世紀の作家の価値判断を分けて理解することが重要である。",
+  "thesisRefs": [
+    "original",
+    "pub",
+    "review"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "葉隠入門",
+      "publisher": "新潮社",
+      "url": "https://www.shinchosha.co.jp/book/105033/",
+      "type": "版元紹介",
+      "evidenceClass": "書誌・目次・原文抜粋",
+      "accessNote": "58–77行の目次と書誌、90行の30頁抜粋。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "original",
+      "title": "葉隠",
+      "publisher": "文化遺産オンライン／鍋島報效会",
+      "url": "https://online.bunka.go.jp/heritages/detail/216413",
+      "type": "文化財解説",
+      "evidenceClass": "原典の歴史的背景",
+      "accessNote": "82–101行。1716年成立、全11巻、伝本。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "first",
+      "title": "葉隠入門 武士道は生きている",
+      "publisher": "国立国会図書館",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000039-I2991208",
+      "type": "初版書誌",
+      "evidenceClass": "書誌・部分目次",
+      "accessNote": "25–49行、72–86行。1967年光文社版、本文館内限定。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "review",
+      "title": "三島由紀夫『葉隠入門』要約・感想",
+      "publisher": "おすすめ本.com",
+      "url": "https://osusumehon.com/introduction-to-hagakure/",
+      "type": "書評・原文抜粋",
+      "evidenceClass": "限定的な原文・二次解説",
+      "accessNote": "72–98行に三島の本文抜粋、113–134行に名言抄の抜粋。評者の解釈と区別。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "original",
+      "heading": "原典『葉隠』と三島の本は別の時代の著作",
+      "stance": "歴史的背景",
+      "body": "『葉隠』は佐賀藩士の山本常朝の談話を田代陣基が記録し、1716年に成立した。訓戒や藩主・藩士の言行などからなる全11巻の聞書である。対して三島の入門書は1967年に刊行された。江戸期の奉公倫理と戦後の作家による読解を同一視しないことが、理解の出発点になる。",
+      "refs": [
+        "original",
+        "first"
+      ]
+    },
+    {
+      "id": "prologue",
+      "heading": "なぜ戦後の作家が江戸期の書物を読むのか",
+      "stance": "プロローグ",
+      "body": "プロローグは三島自身と『葉隠』の関係を扱う。読者は江戸時代の常朝の言葉だけでなく、それを選び直した20世紀の作家の視点に触れることになる。個々の読書体験や時期は本文未取得のため断定しない。",
+      "refs": [
+        "pub",
+        "first"
+      ]
+    },
+    {
+      "id": "life",
+      "heading": "死をめぐる言葉を、三島は生の問題として読む",
+      "stance": "第一章",
+      "body": "三島は死を意識することと日々の生の捉え方を結びつける。これは戦後社会に対する彼の思想的な読解である。生命を危険にさらすことや自己犠牲を現代の行動規範として勧めるものではない。有限な時間をどう使うかという問いと、死を理想化する思想の危険性を分けて検討する。",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "id": "essence",
+      "heading": "四十八の精髄：三つの哲学的視点",
+      "stance": "第二章",
+      "body": "公開抜粋と書評では、三島が行動、恋愛、生きた哲学という三つの特色を挙げることが確認できる。行動の主体、他者との関係、日々の生き方をどう結びつけるかが読解の手がかりとなる。ただし四十八項目すべての本文や分類は未取得であり、この三点を各項目の完全な要約とはしない。",
+      "refs": [
+        "review",
+        "pub"
+      ]
+    },
+    {
+      "id": "reading",
+      "heading": "著名な一節だけで原典を判断しない",
+      "stance": "第三章",
+      "body": "第三章は原典の読み方を扱う。歴史資料によれば原典には教訓だけでなく藩の人物の言行や逸話が収録されている。原典の文脈、三島が選んだ箇所、三島による評価を分けることで、選集に出てくる思想を原典全体にそのまま広げる誤りを避けられる。第三章の具体的な読解手順は未確認。",
+      "refs": [
+        "pub",
+        "original"
+      ]
+    },
+    {
+      "id": "sayings",
+      "heading": "名言抄：対人関係と日常の実践",
+      "stance": "付録｜笠原伸夫訳",
+      "body": "公開書評には、相手に意見を伝える際に受け止め方を考慮する箇所や、一時の心構えが積み重なって生涯になるという趣旨の箇所が掲載されている。歴史的な主従関係をそのまま肯定しなくても、言葉の伝え方や時間の使い方を考える材料にはなる。現代語訳は三島の文章とは区別する。",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "id": "commentary",
+      "heading": "三島の解釈を歴史的・批判的に読む",
+      "stance": "解説・全体",
+      "body": "文庫には田中美代子の解説が付くが、その本文は未取得である。現代から読む際は、忠義や献身の歴史的な意味を理解することと、それを現代人に求めることを区別したい。人間の生命、自由、他者への責任を軽視せずに、作家の価値判断とその限界を考える。これは本ガイドの読解方針であり田中の解説の要約ではない。",
+      "refs": [
+        "pub",
+        "original",
+        "first"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "hagakure",
+      "name": "葉隠聞書",
+      "label": "江戸期の原典",
+      "explanation": "佐賀藩の教訓・言行等を収める聞書。",
+      "example": "全11巻と後代の選集を区別する。",
+      "sectionIds": [
+        "original",
+        "reading"
+      ],
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "id": "yamamoto",
+      "name": "山本常朝",
+      "label": "談話の話者",
+      "explanation": "佐賀藩士としての経験を語った人物。",
+      "example": "主従関係の歴史的背景。",
+      "sectionIds": [
+        "original"
+      ],
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "id": "tashiro",
+      "name": "田代陣基",
+      "label": "記録・編集",
+      "explanation": "常朝の談話を聞き書きした。",
+      "example": "話者と編集者を区別する。",
+      "sectionIds": [
+        "original"
+      ],
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "id": "mishima",
+      "name": "三島由紀夫",
+      "label": "20世紀の解釈者",
+      "explanation": "原典から選び、戦後社会に向けて読み直した作家。",
+      "example": "原典と作家の評価を区別する。",
+      "sectionIds": [
+        "prologue",
+        "life"
+      ],
+      "refs": [
+        "first",
+        "pub"
+      ]
+    },
+    {
+      "id": "action",
+      "name": "行動哲学",
+      "label": "三島の読解の一面",
+      "explanation": "行動する主体に着目する視点。",
+      "example": "選択と責任について考える。",
+      "sectionIds": [
+        "essence"
+      ],
+      "refs": [
+        "review"
+      ]
+    },
+    {
+      "id": "love",
+      "name": "恋愛哲学",
+      "label": "三島の読解の一面",
+      "explanation": "人間関係を考える特色として挙げられる。",
+      "example": "具体的な論証は本文未確認。",
+      "sectionIds": [
+        "essence"
+      ],
+      "refs": [
+        "review"
+      ]
+    },
+    {
+      "id": "life",
+      "name": "生の哲学",
+      "label": "三島の読解の一面",
+      "explanation": "死をめぐる言葉を生の捉え方へ結びつける解釈。",
+      "example": "歴史的理解と現代の実践を区別する。",
+      "sectionIds": [
+        "life",
+        "commentary"
+      ],
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "id": "translation",
+      "name": "名言抄",
+      "label": "笠原伸夫による現代語訳",
+      "explanation": "原典の選ばれた箇所を読む付録。",
+      "example": "三島の解説文と訳文を区別する。",
+      "sectionIds": [
+        "sayings"
+      ],
+      "refs": [
+        "pub",
+        "first"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "hagakure",
+      "to": "yamamoto",
+      "label": "談話の話者",
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "from": "hagakure",
+      "to": "tashiro",
+      "label": "聞き書き・編集",
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "from": "hagakure",
+      "to": "mishima",
+      "label": "後代の読解",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "from": "hagakure",
+      "to": "translation",
+      "label": "選集の現代語訳",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "from": "mishima",
+      "to": "action",
+      "label": "読解の視点",
+      "refs": [
+        "review"
+      ]
+    },
+    {
+      "from": "mishima",
+      "to": "love",
+      "label": "読解の視点",
+      "refs": [
+        "review"
+      ]
+    },
+    {
+      "from": "mishima",
+      "to": "life",
+      "label": "読解の視点",
+      "refs": [
+        "pub"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "history",
+      "title": "原典と作家の距離",
+      "summary": "成立背景と三島の読書を区別する。",
+      "sectionIds": [
+        "original",
+        "prologue"
+      ],
+      "refs": [
+        "original",
+        "first",
+        "pub"
+      ]
+    },
+    {
+      "id": "interpretation",
+      "title": "三島の読み方",
+      "summary": "生と行動、四十八の精髄、読解の文脈。",
+      "sectionIds": [
+        "life",
+        "essence",
+        "reading"
+      ],
+      "refs": [
+        "pub",
+        "review",
+        "original"
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "名言抄と批判的理解",
+      "summary": "訳文と作家の解釈、現代への適用の限界。",
+      "sectionIds": [
+        "sayings",
+        "commentary"
+      ],
+      "refs": [
+        "pub",
+        "review"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "original",
+      "title": "原典と後代の解釈",
+      "center": "hagakure",
+      "members": [
+        "yamamoto",
+        "tashiro",
+        "mishima",
+        "translation"
+      ],
+      "note": "話者・記録者・解釈者・翻訳を区別する。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "時代と解釈を分けて読む",
+      "steps": [
+        {
+          "label": "原典",
+          "text": "1716年に成立した聞書の歴史的文脈を確認する。",
+          "refs": [
+            "original"
+          ]
+        },
+        {
+          "label": "解釈",
+          "text": "1967年の三島が行動・恋愛・生について読み直す。",
+          "refs": [
+            "first",
+            "review"
+          ]
+        },
+        {
+          "label": "評価",
+          "text": "歴史的理解と現在の価値判断を区別する。",
+          "refs": [
+            "original",
+            "pub"
+          ]
+        }
+      ],
+      "limit": "公開資料の範囲での読解。各項目と解説の詳細は未確認。",
+      "refs": [
+        "original",
+        "pub",
+        "review"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "reading",
+      "title": "原典と三島の入門書",
+      "context": "題名の近い二つの著作を区別する。",
+      "sides": [
+        {
+          "label": "葉隠聞書",
+          "support": "江戸期の佐賀藩の教訓や言行を記録した。",
+          "limit": "成立当時の主従倫理を現代社会にそのまま適用できるとは限らない。",
+          "refs": [
+            "original"
+          ]
+        },
+        {
+          "label": "葉隠入門",
+          "support": "三島が原典から選び、独自の読解を示す。",
+          "limit": "選択された箇所と解釈は原典の全内容ではない。",
+          "refs": [
+            "pub",
+            "review"
+          ]
+        }
+      ],
+      "synthesis": "原典の歴史、三島の読解、現代の評価の三段階を区別する。",
+      "sectionIds": [
+        "original",
+        "essence",
+        "commentary"
+      ],
+      "refs": [
+        "original",
+        "pub",
+        "review"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "原典の話者と記録者は誰か。",
+      "a": "山本常朝と田代陣基。",
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "q": "原典と三島の入門書の成立年はいつか。",
+      "a": "原典は1716年、三島の入門書は1967年。",
+      "refs": [
+        "original",
+        "first"
+      ]
+    },
+    {
+      "q": "第二章を読む三つの視点は何か。",
+      "a": "行動、恋愛、生きた哲学。",
+      "refs": [
+        "review"
+      ]
+    },
+    {
+      "q": "名言抄の現代語訳は誰によるか。",
+      "a": "笠原伸夫。",
+      "refs": [
+        "pub"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "背景・プロローグ",
+      "question": "原典と三島の位置をどう区別するか。",
+      "state": "文化財資料・版元目次",
+      "refs": [
+        "original",
+        "pub",
+        "first"
+      ]
+    },
+    {
+      "label": "第一〜三章",
+      "question": "三島の読解と原典の範囲。",
+      "state": "目次と限定的な本文抜粋",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "label": "名言抄・解説",
+      "question": "訳文と解説の確認範囲。",
+      "state": "名言抄抜粋、田中解説本文未取得",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "プロローグ",
+      "title": "「葉隠」とわたし",
+      "sectionIds": [
+        "prologue",
+        "original"
+      ],
+      "state": "partial",
+      "note": "目次または限定的な抜粋で確認。全編本文は未取得。",
+      "refs": [
+        "pub",
+        "first",
+        "original"
+      ]
+    },
+    {
+      "part": "一",
+      "title": "現代に生きる「葉隠」",
+      "sectionIds": [
+        "life"
+      ],
+      "state": "partial",
+      "note": "目次または限定的な抜粋で確認。全編本文は未取得。",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "part": "二",
+      "title": "「葉隠」四十八の精髄",
+      "sectionIds": [
+        "essence"
+      ],
+      "state": "partial",
+      "note": "三つの特色を抜粋で確認。四十八項目の全内容は未取得。",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "part": "三",
+      "title": "「葉隠」の読み方",
+      "sectionIds": [
+        "reading"
+      ],
+      "state": "partial",
+      "note": "目次または限定的な抜粋で確認。全編本文は未取得。",
+      "refs": [
+        "pub",
+        "original"
+      ]
+    },
+    {
+      "part": "付",
+      "title": "「葉隠」名言抄",
+      "sectionIds": [
+        "sayings"
+      ],
+      "state": "partial",
+      "note": "目次または限定的な抜粋で確認。全編本文は未取得。",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "part": "解説",
+      "title": "田中美代子",
+      "sectionIds": [
+        "commentary"
+      ],
+      "state": "partial",
+      "note": "収録を確認。解説本文は未取得。対応する節は本ガイドの読解方針。",
+      "refs": [
+        "pub"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "original",
+      "sectionId": "original",
+      "claim": "原典は1716年成立の全11巻の聞書。",
+      "locator": "文化遺産オンライン101行、NDL32行",
+      "refs": [
+        "original",
+        "first"
+      ]
+    },
+    {
+      "id": "prologue",
+      "sectionId": "prologue",
+      "claim": "プロローグは三島と葉隠の関係を扱う。",
+      "locator": "新潮社62行",
+      "refs": [
+        "pub",
+        "first"
+      ]
+    },
+    {
+      "id": "life",
+      "sectionId": "life",
+      "claim": "三島は死への意識と生の問題を関連づける。",
+      "locator": "新潮社58行、書評72–75行",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "id": "essence",
+      "sectionId": "essence",
+      "claim": "行動・恋愛・生きた哲学という三つの特色が紹介される。",
+      "locator": "書評81–89行",
+      "refs": [
+        "review",
+        "pub"
+      ]
+    },
+    {
+      "id": "reading",
+      "sectionId": "reading",
+      "claim": "第三章は原典の読み方を扱う。",
+      "locator": "新潮社65行、文化遺産オンライン101行",
+      "refs": [
+        "pub",
+        "original"
+      ]
+    },
+    {
+      "id": "sayings",
+      "sectionId": "sayings",
+      "claim": "付録は笠原伸夫訳で、対人関係に関する箇所が公開されている。",
+      "locator": "新潮社66行、書評113–124行",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "id": "commentary",
+      "sectionId": "commentary",
+      "claim": "田中美代子の解説が収録される。",
+      "locator": "新潮社68行",
+      "refs": [
+        "pub",
+        "original",
+        "first"
+      ]
+    }
+  ],
+  "gaps": [
+    "原典全巻、対象版全編、四十八項目の詳細、田中美代子の解説本文は未取得。",
+    "原典と三島の解釈、現代の価値判断を区別する。"
+  ],
+  "seo": {
+    "title": "三島由紀夫『葉隠入門』要約・解説｜原典との違いと三つの哲学",
+    "description": "三島由紀夫『葉隠入門』の要旨と章構成を整理。山本常朝の原典と三島の解釈を区別し、行動・恋愛・生の哲学、四十八の精髄、名言抄を確認できた資料から解説します。",
+    "primaryKeyword": "葉隠入門",
+    "intro": "江戸期の聞書と戦後の作家による解釈はどう違うのか。成立背景から読み解きます。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語",
+    "suggestSource": "Google候補8/8成功、11候補、要約3・解説1ヒット",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。",
+    "keywords": [
+      {
+        "keyword": "葉隠入門",
+        "normalized": "葉 隠 入門",
+        "monthlySearches": 1000,
+        "adsCompetitionIndex": 39,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "書名"
+      },
+      {
+        "keyword": "葉隠入門 三島由紀夫",
+        "normalized": "葉 隠 入門 三島 由紀夫",
+        "monthlySearches": 590,
+        "adsCompetitionIndex": 40,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "著者を特定"
+      },
+      {
+        "keyword": "葉隠 三島由紀夫",
+        "normalized": "葉 隠 三島 由紀夫",
+        "monthlySearches": 480,
+        "adsCompetitionIndex": 23,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "原典と入門書の区別"
+      },
+      {
+        "keyword": "葉隠入門 解説",
+        "normalized": "葉 隠 入門 解説",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "理解の補助"
+      },
+      {
+        "keyword": "葉隠入門 要約",
+        "normalized": "葉 隠 入門 要約",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "葉隠入門 感想",
+        "normalized": "葉 隠 入門 感想",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "葉隠入門 四十八の精髄",
+        "normalized": "葉 隠 入門 四十八 の 精髄",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "葉隠入門 葉隠 違い",
+        "normalized": "葉 隠 入門 葉 隠 違い",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "葉隠入門",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "葉隠入門",
+        "intent": "概念",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "葉隠入門",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "葉隠入門",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "葉隠入門",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "葉隠入門",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "葉隠入門",
+        "intent": "章構成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "葉隠入門",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "葉隠 三島由紀夫",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "葉隠入門",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-original",
+        "keyword": "葉隠入門",
+        "intent": "原典『葉隠』と三島の本は別の時代の著作",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-prologue",
+        "keyword": "葉隠入門",
+        "intent": "なぜ戦後の作家が江戸期の書物を読むのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-life",
+        "keyword": "葉隠入門",
+        "intent": "死をめぐる言葉を、三島は生の問題として読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-essence",
+        "keyword": "葉隠入門 四十八の精髄",
+        "intent": "四十八の精髄：三つの哲学的視点",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-reading",
+        "keyword": "葉隠入門",
+        "intent": "著名な一節だけで原典を判断しない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-sayings",
+        "keyword": "葉隠入門",
+        "intent": "名言抄：対人関係と日常の実践",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-commentary",
+        "keyword": "葉隠入門",
+        "intent": "三島の解釈を歴史的・批判的に読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-hagakure",
+        "keyword": "葉隠入門",
+        "intent": "葉隠聞書",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-yamamoto",
+        "keyword": "葉隠入門",
+        "intent": "山本常朝",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-tashiro",
+        "keyword": "葉隠入門",
+        "intent": "田代陣基",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-mishima",
+        "keyword": "葉隠入門",
+        "intent": "三島由紀夫",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-action",
+        "keyword": "葉隠入門",
+        "intent": "行動哲学",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-love",
+        "keyword": "葉隠入門",
+        "intent": "恋愛哲学",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-life",
+        "keyword": "葉隠入門",
+        "intent": "生の哲学",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-translation",
+        "keyword": "葉隠入門",
+        "intent": "名言抄",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-history",
+        "keyword": "葉隠入門",
+        "intent": "原典と作家の距離",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-interpretation",
+        "keyword": "葉隠入門",
+        "intent": "三島の読み方",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-practice",
+        "keyword": "葉隠入門",
+        "intent": "名言抄と批判的理解",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.shinchosha.co.jp/book/105033/",
+        "note": "版元・文化財資料・書誌・公開抜粋。検索順位未確認。"
+      },
+      {
+        "url": "https://online.bunka.go.jp/heritages/detail/216413",
+        "note": "版元・文化財資料・書誌・公開抜粋。検索順位未確認。"
+      },
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000039-I2991208",
+        "note": "版元・文化財資料・書誌・公開抜粋。検索順位未確認。"
+      },
+      {
+        "url": "https://osusumehon.com/introduction-to-hagakure/",
+        "note": "版元・文化財資料・書誌・公開抜粋。検索順位未確認。"
+      }
+    ],
+    "angle": "原典と後代の読解を区別し、三つの哲学的視点を限定的な抜粋に基づいて説明する。"
+  }
+}

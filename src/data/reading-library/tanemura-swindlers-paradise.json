@@ -1,0 +1,1210 @@
+{
+  "slug": "tanemura-swindlers-paradise",
+  "title": "詐欺師の楽園",
+  "author": "種村季弘",
+  "isbn": "9784006020668",
+  "edition": "岩波現代文庫 文芸66（2003年）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "岩波現代文庫版の全12章の目次・公開概要、人物史補助資料による読書案内。本文全編、個別の逸話・論証、解説等の正確な頁位置は未取得。種村の記述と歴史資料、ガイド独自の問いを区別する。",
+  "question": "詐欺師や奇人を描くことによって、彼らを受け入れる社会の制度について何が見えてくるのか。",
+  "thesis": "近代ヨーロッパのさまざまな人物像を通じて、制度の硬直性や権威、信用を考える社会批評。権威を笑う行為、表現、犯罪の違いも検討する。",
+  "thesisRefs": [
+    "toc",
+    "retail"
+  ],
+  "sources": [
+    {
+      "id": "toc",
+      "title": "詐欺師の楽園",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BA60457981",
+      "type": "書誌・目次",
+      "evidenceClass": "全12章・内容説明",
+      "accessNote": "744–786行。岩波現代文庫、2003年、vii・306頁。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "retail",
+      "title": "詐欺師の楽園",
+      "publisher": "楽天ブックス",
+      "url": "https://books.rakuten.co.jp/rb/1520829/",
+      "type": "書籍紹介",
+      "evidenceClass": "目次・概要",
+      "accessNote": "検索表示で目次とISBN照合。直接取得不可。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "old",
+      "title": "詐欺師の楽園",
+      "publisher": "河出書房新社",
+      "url": "https://www.kawade.co.jp/np/isbn/9784309402796/",
+      "type": "版元書誌",
+      "evidenceClass": "旧版確認",
+      "accessNote": "1990年河出文庫版。対象版とは区別。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "cole",
+      "title": "The Dreadnought Hoax",
+      "publisher": "National Portrait Gallery",
+      "url": "https://www.npg.org.uk/collections/search/portrait/mw136268/The-Dreadnought-Hoax",
+      "type": "写真資料",
+      "evidenceClass": "歴史的背景",
+      "accessNote": "1910年2月7日の写真と人物情報。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "eon",
+      "title": "Chevalier d'Eon",
+      "publisher": "National Portrait Gallery",
+      "url": "https://www.npg.org.uk/collections/search/portrait/mw217942/Chevalier-dEon",
+      "type": "肖像資料",
+      "evidenceClass": "歴史的背景",
+      "accessNote": "1792年の肖像。外交官、軍人、剣士としての経歴。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "art",
+      "title": "Pablo Picasso, art thief: the affaire des statuettes and its role in the foundation of modernist painting",
+      "publisher": "Arte, Individuo y Sociedad",
+      "url": "https://revistas.ucm.es/index.php/ARIS/en/article/view/39942",
+      "type": "研究論文",
+      "evidenceClass": "歴史的背景",
+      "accessNote": "公開要旨。アポリネールへの容疑とモナ・リザ窃盗の実行犯を区別。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "magic",
+      "title": "Jean-Eugène Robert-Houdin",
+      "publisher": "Magic Museum",
+      "url": "https://magic.museum/magicians/jean-eugene-robert-houdin",
+      "type": "人物紹介",
+      "evidenceClass": "歴史的背景",
+      "accessNote": "時計職人から奇術師へ。検索表示で概要確認。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "heading": "詐欺師を通じて、社会の側を読む",
+      "stance": "全体｜問題設定",
+      "body": "本書は近代ヨーロッパの軍隊、貴族社会、政治、芸術、オカルト、貨幣などを題材とする人物論である。書誌の内容説明は、制度が硬直した社会と詐欺師の関係を重視している。珍しい犯罪の逸話を並べるだけでなく、何が権威として受け入れられ、どのように社会が信用を作るのかを問う批評として読むことができる。これは目次と公開概要をもとにした案内で、本文全編の要約ではない。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "cole",
+      "heading": "ヴェア・コール： 軍隊と権威",
+      "stance": "第1章｜対象人物と読解の入口",
+      "body": "1910年のドレッドノート号事件を題材に、軍の格式や権威を笑いの対象にする章。英国の国立肖像画美術館に当時の写真が残る。身分の演出が社会に受け入れられること自体を考える入口となる。",
+      "refs": [
+        "toc",
+        "cole"
+      ]
+    },
+    {
+      "id": "petersen",
+      "heading": "アドルフ・ペーターセン： 犯罪と英雄像",
+      "stance": "第2章｜対象人物と読解の入口",
+      "body": "バルムベックの盗賊団長が題材となる。犯罪者が地域の英雄のように語られる場合、実際の被害や法的責任と、語り継がれる人物像は別に検討する必要がある。具体的な経歴・種村の論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "manolescu",
+      "heading": "ゲオルク・マノレスコ： 貴族社会と信用",
+      "stance": "第3章｜対象人物と読解の入口",
+      "body": "ルーマニアの泥棒として紹介される人物を通じて、華やかな社交の場と社会的信用の関係を問う章。地位や評判が人物をどう見せるかという読解の入口になる。具体的な事件は本文未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "apollinaire",
+      "heading": "アポリネール： 芸術家と犯罪報道",
+      "stance": "第4章｜対象人物と読解の入口",
+      "body": "章題はモナ・リザ盗難事件を取り上げる。ただし実際に同作品を盗んだのはヴィンチェンツォ・ペルッジャであり、アポリネールは別の美術品事件との関係で疑いを受けた。疑惑、犯罪の事実、芸術家の人物像を区別して読む。",
+      "refs": [
+        "toc",
+        "art"
+      ]
+    },
+    {
+      "id": "casanova",
+      "heading": "カザノヴァ： 秘密結社と自己像",
+      "stance": "第5章｜対象人物と読解の入口",
+      "body": "薔薇十字団に関わるカザノヴァを取り上げる章。冒険家の自己像や知識、社会的な役割がどのように語られるかが読解の問いになる。種村が扱う個別の逸話は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "eon",
+      "heading": "デオン・ド・ボーモン： 社会的役割と人物像",
+      "stance": "第6章｜対象人物と読解の入口",
+      "body": "外交官・軍人・剣士として知られるデオンを取り上げる。1792年の肖像画が英国の国立肖像画美術館に所蔵される。歴史的な性別表現と社会制度の関係を考えることはできるが、性自認や服装自体は詐欺ではない。",
+      "refs": [
+        "toc",
+        "eon"
+      ]
+    },
+    {
+      "id": "beaumarchais",
+      "heading": "ボーマルシェ： 政治と職業",
+      "stance": "第7章｜対象人物と読解の入口",
+      "body": "時計師と国家の政治機構という章題が、職業上の技術と政治上の役割の関係を考える入口になる。人物の多面的な活動をどう評価するかという問いを示す。個別の政治的事件と著者の説明は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "houdin",
+      "heading": "ロベール＝ウーダン： 奇術と技術",
+      "stance": "第8章｜対象人物と読解の入口",
+      "body": "時計職人から奇術師となった人物であり、技術と舞台表現が結びつく事例として読める。観客が演出を承知して楽しむ奇術は、不当に利益を得るための欺瞞と区別する必要がある。",
+      "refs": [
+        "toc",
+        "magic"
+      ]
+    },
+    {
+      "id": "schrenck",
+      "heading": "シュレンク＝ノッチング： オカルトと科学的権威",
+      "stance": "第9章｜対象人物と読解の入口",
+      "body": "心霊研究に関係する人物を取り上げる章。何を証拠とみなし、どのように主張を検証するかという問題を考える入口になる。現象の真偽や著者の個別の評価は本文未取得のため断定しない。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "groening",
+      "heading": "ブルーノ・グレーニング： 奇跡と信用",
+      "stance": "第10章｜対象人物と読解の入口",
+      "body": "治癒の奇跡をめぐる人物を題材とする章。人々の期待と、主張の検証可能性を区別するという問いが生まれる。医療上の効果を本書の章題から認定することはできない。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "faceless",
+      "heading": "顔のない男： 扇動と人物像",
+      "stance": "第11章｜対象人物と読解の入口",
+      "body": "詐術と扇動を主題とする章。公的な言葉とその発信者の責任を考える入口として整理する。具体的な人物の同定や事件の細部は確認できていないため記述しない。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "reis",
+      "heading": "アルヴェス・レイス： 貨幣制度と信用",
+      "stance": "第12章｜対象人物と読解の入口",
+      "body": "ポルトガルの貨幣をめぐる事件を取り上げる章。貨幣が単なる物ではなく制度と信用に支えられることを考える入口となる。犯罪の実行手順は扱わず、詳細な事件経過と種村の論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "synthesis",
+      "heading": "悪ふざけ、舞台の演出、犯罪は同じではない",
+      "stance": "全体｜比較",
+      "body": "ヴェア・コール、ロベール＝ウーダン、レイスを並べると、権威を揶揄する悪ふざけ、観客が楽しむ奇術、貨幣制度を害する犯罪という異なる関係が見える。制度への批評と被害を伴う行為への評価は分けて考えるべきである。本書の各章がどのような論証でこれらを結びつけるかは未確認であり、ここではガイド独自の比較を示す。",
+      "refs": [
+        "toc",
+        "cole",
+        "magic"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "authority",
+      "name": "権威",
+      "label": "社会制度",
+      "explanation": "地位や制度が人々に与える公的な信用。",
+      "example": "軍隊の格式を問い直す。",
+      "sectionIds": [
+        "intro",
+        "cole",
+        "beaumarchais"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "trust",
+      "name": "信用",
+      "label": "社会的関係",
+      "explanation": "人物や制度を信頼する条件。",
+      "example": "貨幣制度と人物への評価。",
+      "sectionIds": [
+        "manolescu",
+        "reis"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "image",
+      "name": "人物像",
+      "label": "表象",
+      "explanation": "行為の事実と社会が作るイメージを区別する。",
+      "example": "疑いを受けた芸術家。",
+      "sectionIds": [
+        "petersen",
+        "apollinaire",
+        "eon"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "performance",
+      "name": "演出",
+      "label": "芸術と社会",
+      "explanation": "舞台の演出と他者を害する欺瞞を区別する。",
+      "example": "奇術。",
+      "sectionIds": [
+        "houdin",
+        "synthesis"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "proof",
+      "name": "証拠",
+      "label": "検証",
+      "explanation": "期待と検証可能な事実を区別する。",
+      "example": "心霊研究や治癒の主張。",
+      "sectionIds": [
+        "schrenck",
+        "groening"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "institution",
+      "name": "制度の硬直性",
+      "label": "中心的な問い",
+      "explanation": "制度や役割が当然視されることを問う。",
+      "example": "格式や信用を支える社会の仕組み。",
+      "sectionIds": [
+        "intro",
+        "synthesis"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "responsibility",
+      "name": "責任",
+      "label": "倫理",
+      "explanation": "面白い逸話と実際の被害・責任は別に評価する。",
+      "example": "犯罪者の英雄化を考える。",
+      "sectionIds": [
+        "petersen",
+        "faceless",
+        "reis"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "role",
+      "name": "社会的役割",
+      "label": "人物論",
+      "explanation": "職業や地位と、個人の多面的な経歴。",
+      "example": "外交官や芸術家をめぐる評価。",
+      "sectionIds": [
+        "casanova",
+        "eon",
+        "beaumarchais"
+      ],
+      "refs": [
+        "toc"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "institution",
+      "to": "authority",
+      "label": "公的な格式",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "institution",
+      "to": "trust",
+      "label": "信用の仕組み",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "institution",
+      "to": "image",
+      "label": "人物への社会的評価",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "institution",
+      "to": "performance",
+      "label": "社会的役割と演出",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "institution",
+      "to": "proof",
+      "label": "主張を検証する条件",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "trust",
+      "to": "responsibility",
+      "label": "信用と責任",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "image",
+      "to": "role",
+      "label": "人物像と役割",
+      "refs": [
+        "toc"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "authority",
+      "title": "権威と人物像",
+      "summary": "軍、社交、芸術家、社会的役割。",
+      "sectionIds": [
+        "intro",
+        "cole",
+        "petersen",
+        "manolescu",
+        "apollinaire",
+        "casanova",
+        "eon"
+      ],
+      "refs": [
+        "toc",
+        "art",
+        "eon"
+      ]
+    },
+    {
+      "id": "performance",
+      "title": "政治・技術・神秘",
+      "summary": "職業、奇術、オカルトを考える。",
+      "sectionIds": [
+        "beaumarchais",
+        "houdin",
+        "schrenck",
+        "groening"
+      ],
+      "refs": [
+        "toc",
+        "magic"
+      ]
+    },
+    {
+      "id": "trust",
+      "title": "信用と責任",
+      "summary": "扇動・貨幣制度、行為の違い。",
+      "sectionIds": [
+        "faceless",
+        "reis",
+        "synthesis"
+      ],
+      "refs": [
+        "toc"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "institution",
+      "title": "社会制度を見る五つの視点",
+      "center": "institution",
+      "members": [
+        "authority",
+        "trust",
+        "image",
+        "performance",
+        "proof"
+      ],
+      "note": "目次を横断するガイド独自の整理。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "人物から社会制度へ",
+      "steps": [
+        {
+          "label": "人物",
+          "text": "各章の対象人物と出来事の背景を確認する。",
+          "refs": [
+            "toc"
+          ]
+        },
+        {
+          "label": "社会",
+          "text": "軍隊、貴族社会、芸術、政治、貨幣の信用に目を向ける。",
+          "refs": [
+            "toc"
+          ]
+        },
+        {
+          "label": "評価",
+          "text": "制度批評と個々の行為の倫理的評価を区別する。",
+          "refs": [
+            "toc",
+            "magic"
+          ]
+        }
+      ],
+      "limit": "公開概要と目次からの整理で、本文全体の論証ではない。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "performance",
+      "title": "奇術と貨幣をめぐる犯罪",
+      "context": "第8章と第12章を対比するガイド独自の問い。",
+      "sides": [
+        {
+          "label": "ロベール＝ウーダン",
+          "support": "観客が演出を楽しむ舞台の奇術。",
+          "limit": "種村の個別の論証は未確認。",
+          "refs": [
+            "toc",
+            "magic"
+          ]
+        },
+        {
+          "label": "アルヴェス・レイス",
+          "support": "貨幣制度と社会的信用が問題となる事件。",
+          "limit": "事件の実行手順や経過は扱わない。",
+          "refs": [
+            "toc"
+          ]
+        }
+      ],
+      "synthesis": "見せ方に関わる行為でも、目的、合意、被害の有無によって意味が異なる。",
+      "sectionIds": [
+        "houdin",
+        "reis",
+        "synthesis"
+      ],
+      "refs": [
+        "toc",
+        "magic"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "本書の中心となる社会批評は何か。",
+      "a": "制度の硬直性と、権威・信用の関係を問うこと。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "q": "アポリネールはモナ・リザを盗んだ実行犯か。",
+      "a": "違う。実行犯はペルッジャ。章題と史実を区別する。",
+      "refs": [
+        "art"
+      ]
+    },
+    {
+      "q": "奇術と犯罪は同じものか。",
+      "a": "観客の合意や被害の有無などが異なる。",
+      "refs": [
+        "magic",
+        "toc"
+      ]
+    },
+    {
+      "q": "各章の本文を確認済みか。",
+      "a": "全12章の目次と一部の人物史を確認したが、本文全編は未取得。",
+      "refs": [
+        "toc"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "全12章",
+      "question": "対象人物と章の主題。",
+      "state": "目次・公開概要",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "label": "歴史資料",
+      "question": "コール、デオン、アポリネール、ウーダン。",
+      "state": "人物史資料による補足",
+      "refs": [
+        "cole",
+        "eon",
+        "art",
+        "magic"
+      ]
+    },
+    {
+      "label": "全体の比較",
+      "question": "権威・信用・制度。",
+      "state": "ガイド独自の論点整理",
+      "refs": [
+        "toc"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1章",
+      "title": "ヴェア・コール（軍隊と権威）",
+      "sectionIds": [
+        "cole"
+      ],
+      "state": "partial",
+      "note": "目次の対象人物を確認。本文・正確な章題の全文・個別論証は未確認。",
+      "refs": [
+        "toc",
+        "cole"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "アドルフ・ペーターセン（犯罪と英雄像）",
+      "sectionIds": [
+        "petersen"
+      ],
+      "state": "partial",
+      "note": "目次の対象人物を確認。本文・正確な章題の全文・個別論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "ゲオルク・マノレスコ（貴族社会と信用）",
+      "sectionIds": [
+        "manolescu"
+      ],
+      "state": "partial",
+      "note": "目次の対象人物を確認。本文・正確な章題の全文・個別論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "第4章",
+      "title": "アポリネール（芸術家と犯罪報道）",
+      "sectionIds": [
+        "apollinaire"
+      ],
+      "state": "partial",
+      "note": "目次の対象人物を確認。本文・正確な章題の全文・個別論証は未確認。",
+      "refs": [
+        "toc",
+        "art"
+      ]
+    },
+    {
+      "part": "第5章",
+      "title": "カザノヴァ（秘密結社と自己像）",
+      "sectionIds": [
+        "casanova"
+      ],
+      "state": "partial",
+      "note": "目次の対象人物を確認。本文・正確な章題の全文・個別論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "第6章",
+      "title": "デオン・ド・ボーモン（社会的役割と人物像）",
+      "sectionIds": [
+        "eon"
+      ],
+      "state": "partial",
+      "note": "目次の対象人物を確認。本文・正確な章題の全文・個別論証は未確認。",
+      "refs": [
+        "toc",
+        "eon"
+      ]
+    },
+    {
+      "part": "第7章",
+      "title": "ボーマルシェ（政治と職業）",
+      "sectionIds": [
+        "beaumarchais"
+      ],
+      "state": "partial",
+      "note": "目次の対象人物を確認。本文・正確な章題の全文・個別論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "第8章",
+      "title": "ロベール＝ウーダン（奇術と技術）",
+      "sectionIds": [
+        "houdin"
+      ],
+      "state": "partial",
+      "note": "目次の対象人物を確認。本文・正確な章題の全文・個別論証は未確認。",
+      "refs": [
+        "toc",
+        "magic"
+      ]
+    },
+    {
+      "part": "第9章",
+      "title": "シュレンク＝ノッチング（オカルトと科学的権威）",
+      "sectionIds": [
+        "schrenck"
+      ],
+      "state": "partial",
+      "note": "目次の対象人物を確認。本文・正確な章題の全文・個別論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "第10章",
+      "title": "ブルーノ・グレーニング（奇跡と信用）",
+      "sectionIds": [
+        "groening"
+      ],
+      "state": "partial",
+      "note": "目次の対象人物を確認。本文・正確な章題の全文・個別論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "第11章",
+      "title": "顔のない男（扇動と人物像）",
+      "sectionIds": [
+        "faceless"
+      ],
+      "state": "partial",
+      "note": "目次の対象人物を確認。本文・正確な章題の全文・個別論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "第12章",
+      "title": "アルヴェス・レイス（貨幣制度と信用）",
+      "sectionIds": [
+        "reis"
+      ],
+      "state": "partial",
+      "note": "目次の対象人物を確認。本文・正確な章題の全文・個別論証は未確認。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "part": "全体",
+      "title": "導入と横断比較",
+      "sectionIds": [
+        "intro",
+        "synthesis"
+      ],
+      "state": "partial",
+      "note": "ガイド独自の主題整理。",
+      "refs": [
+        "toc"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "intro",
+      "sectionId": "intro",
+      "claim": "公開概要は社会制度の硬直性と詐欺師を関連づける。",
+      "locator": "CiNii 749–765行。人物史の追加情報は各資料の概要。読解の問いはガイド独自。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "cole",
+      "sectionId": "cole",
+      "claim": "ヴェア・コールを扱う章がある。",
+      "locator": "CiNii 749–765行。人物史の追加情報は各資料の概要。読解の問いはガイド独自。",
+      "refs": [
+        "toc",
+        "cole"
+      ]
+    },
+    {
+      "id": "petersen",
+      "sectionId": "petersen",
+      "claim": "アドルフ・ペーターセンを扱う章がある。",
+      "locator": "CiNii 749–765行。人物史の追加情報は各資料の概要。読解の問いはガイド独自。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "manolescu",
+      "sectionId": "manolescu",
+      "claim": "ゲオルク・マノレスコを扱う章がある。",
+      "locator": "CiNii 749–765行。人物史の追加情報は各資料の概要。読解の問いはガイド独自。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "apollinaire",
+      "sectionId": "apollinaire",
+      "claim": "アポリネールを扱う章がある。",
+      "locator": "CiNii 749–765行。人物史の追加情報は各資料の概要。読解の問いはガイド独自。",
+      "refs": [
+        "toc",
+        "art"
+      ]
+    },
+    {
+      "id": "casanova",
+      "sectionId": "casanova",
+      "claim": "カザノヴァを扱う章がある。",
+      "locator": "CiNii 749–765行。人物史の追加情報は各資料の概要。読解の問いはガイド独自。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "eon",
+      "sectionId": "eon",
+      "claim": "デオン・ド・ボーモンを扱う章がある。",
+      "locator": "CiNii 749–765行。人物史の追加情報は各資料の概要。読解の問いはガイド独自。",
+      "refs": [
+        "toc",
+        "eon"
+      ]
+    },
+    {
+      "id": "beaumarchais",
+      "sectionId": "beaumarchais",
+      "claim": "ボーマルシェを扱う章がある。",
+      "locator": "CiNii 749–765行。人物史の追加情報は各資料の概要。読解の問いはガイド独自。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "houdin",
+      "sectionId": "houdin",
+      "claim": "ロベール＝ウーダンを扱う章がある。",
+      "locator": "CiNii 749–765行。人物史の追加情報は各資料の概要。読解の問いはガイド独自。",
+      "refs": [
+        "toc",
+        "magic"
+      ]
+    },
+    {
+      "id": "schrenck",
+      "sectionId": "schrenck",
+      "claim": "シュレンク＝ノッチングを扱う章がある。",
+      "locator": "CiNii 749–765行。人物史の追加情報は各資料の概要。読解の問いはガイド独自。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "groening",
+      "sectionId": "groening",
+      "claim": "ブルーノ・グレーニングを扱う章がある。",
+      "locator": "CiNii 749–765行。人物史の追加情報は各資料の概要。読解の問いはガイド独自。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "faceless",
+      "sectionId": "faceless",
+      "claim": "顔のない男を扱う章がある。",
+      "locator": "CiNii 749–765行。人物史の追加情報は各資料の概要。読解の問いはガイド独自。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "reis",
+      "sectionId": "reis",
+      "claim": "アルヴェス・レイスを扱う章がある。",
+      "locator": "CiNii 749–765行。人物史の追加情報は各資料の概要。読解の問いはガイド独自。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "synthesis",
+      "sectionId": "synthesis",
+      "claim": "全章の題材から権威・信用・演出を比較できる。",
+      "locator": "CiNii 749–765行。人物史の追加情報は各資料の概要。読解の問いはガイド独自。",
+      "refs": [
+        "toc",
+        "cole",
+        "magic"
+      ]
+    }
+  ],
+  "gaps": [
+    "対象版本文全編、各章の論証・具体的逸話と頁位置は未取得。",
+    "第11章の人物同定は未確認。",
+    "歴史上の人物の性別表現を欺瞞と同一視しない。"
+  ],
+  "seo": {
+    "title": "種村季弘『詐欺師の楽園』要約・解説｜全12章の人物と社会制度",
+    "description": "種村季弘『詐欺師の楽園』の要旨と全12章の対象人物を整理。ヴェア・コール、アポリネール、ロベール＝ウーダン、レイスなどを通じ、権威、制度、信用の関係を考えます。",
+    "primaryKeyword": "詐欺師の楽園",
+    "intro": "詐欺師や奇人の人物論から、彼らを取り巻く社会制度を考える本。全12章の対象と読解の入口を整理します。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語",
+    "suggestSource": "Google候補8/8成功1件、別著者の同名作品のため対象外",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。",
+    "keywords": [
+      {
+        "keyword": "詐欺師の楽園",
+        "normalized": "詐欺 師 の 楽園",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "書名検索。同名他作品を区別する。"
+      },
+      {
+        "keyword": "詐欺師の楽園 種村季弘",
+        "normalized": "詐欺 師 の 楽園 種村 季 弘",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "詐欺師の楽園 要約",
+        "normalized": "詐欺 師 の 楽園 要約",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "詐欺師の楽園 解説",
+        "normalized": "詐欺 師 の 楽園 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "詐欺師の楽園 書評",
+        "normalized": "詐欺 師 の 楽園 書評",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "詐欺師の楽園 感想",
+        "normalized": "詐欺 師 の 楽園 感想",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "種村季弘 詐欺師",
+        "normalized": "種村 季 弘 詐欺 師",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "詐欺師の楽園 トリックスター",
+        "normalized": "詐欺 師 の 楽園 トリックスター",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "詐欺師の楽園",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "詐欺師の楽園",
+        "intent": "概念",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "詐欺師の楽園",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "詐欺師の楽園",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "詐欺師の楽園",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "詐欺師の楽園",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "詐欺師の楽園",
+        "intent": "章構成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "詐欺師の楽園",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "詐欺師の楽園",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "詐欺師の楽園",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-intro",
+        "keyword": "詐欺師の楽園",
+        "intent": "詐欺師を通じて、社会の側を読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-cole",
+        "keyword": "詐欺師の楽園",
+        "intent": "ヴェア・コール： 軍隊と権威",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-petersen",
+        "keyword": "詐欺師の楽園",
+        "intent": "アドルフ・ペーターセン： 犯罪と英雄像",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-manolescu",
+        "keyword": "詐欺師の楽園",
+        "intent": "ゲオルク・マノレスコ： 貴族社会と信用",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-apollinaire",
+        "keyword": "詐欺師の楽園",
+        "intent": "アポリネール： 芸術家と犯罪報道",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-casanova",
+        "keyword": "詐欺師の楽園",
+        "intent": "カザノヴァ： 秘密結社と自己像",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-eon",
+        "keyword": "詐欺師の楽園",
+        "intent": "デオン・ド・ボーモン： 社会的役割と人物像",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-beaumarchais",
+        "keyword": "詐欺師の楽園",
+        "intent": "ボーマルシェ： 政治と職業",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-houdin",
+        "keyword": "詐欺師の楽園",
+        "intent": "ロベール＝ウーダン： 奇術と技術",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-schrenck",
+        "keyword": "詐欺師の楽園",
+        "intent": "シュレンク＝ノッチング： オカルトと科学的権威",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-groening",
+        "keyword": "詐欺師の楽園",
+        "intent": "ブルーノ・グレーニング： 奇跡と信用",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-faceless",
+        "keyword": "詐欺師の楽園",
+        "intent": "顔のない男： 扇動と人物像",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-reis",
+        "keyword": "詐欺師の楽園",
+        "intent": "アルヴェス・レイス： 貨幣制度と信用",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-synthesis",
+        "keyword": "詐欺師の楽園",
+        "intent": "悪ふざけ、舞台の演出、犯罪は同じではない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-authority",
+        "keyword": "詐欺師の楽園",
+        "intent": "権威",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-trust",
+        "keyword": "詐欺師の楽園",
+        "intent": "信用",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-image",
+        "keyword": "詐欺師の楽園",
+        "intent": "人物像",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-performance",
+        "keyword": "詐欺師の楽園",
+        "intent": "演出",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-proof",
+        "keyword": "詐欺師の楽園",
+        "intent": "証拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-institution",
+        "keyword": "詐欺師の楽園",
+        "intent": "制度の硬直性",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-responsibility",
+        "keyword": "詐欺師の楽園",
+        "intent": "責任",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-role",
+        "keyword": "詐欺師の楽園",
+        "intent": "社会的役割",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-authority",
+        "keyword": "詐欺師の楽園",
+        "intent": "権威と人物像",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-performance",
+        "keyword": "詐欺師の楽園",
+        "intent": "政治・技術・神秘",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-trust",
+        "keyword": "詐欺師の楽園",
+        "intent": "信用と責任",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://ci.nii.ac.jp/ncid/BA60457981",
+        "note": "書誌・書籍紹介。検索順位未確認。"
+      },
+      {
+        "url": "https://books.rakuten.co.jp/rb/1520829/",
+        "note": "書誌・書籍紹介。検索順位未確認。"
+      },
+      {
+        "url": "https://www.kawade.co.jp/np/isbn/9784309402796/",
+        "note": "書誌・書籍紹介。検索順位未確認。"
+      }
+    ],
+    "angle": "対象人物と社会制度の関係を整理し、史実と章題を区別する。"
+  }
+}

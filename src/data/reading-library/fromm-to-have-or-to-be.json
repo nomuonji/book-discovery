@@ -1,0 +1,1004 @@
+{
+  "slug": "fromm-to-have-or-to-be",
+  "title": "生きるということ",
+  "author": "エーリッヒ・フロム",
+  "isbn": "9784314011761",
+  "edition": "紀伊國屋書店・佐野哲郎訳（新装版）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "全3部9章と序の構成、および英語版版元の概要に基づく入門。対象日本語訳・原著の全編本文は未取得。各章の逐語的解釈ではなく構成と中心概念を整理した。日常例は本ガイド独自の応用。",
+  "question": "物や肩書を手に入れることと、自分の力を使って生きることは、なぜ区別する必要があるのか。",
+  "thesis": "フロムは持つ様式とある様式という二つの関わり方を対比し、所有を自己価値の中心にする生き方から、人間の活動や関係を重視する生き方への転換を問う。個人の変化だけでなく社会的条件も問題にする。",
+  "thesisRefs": [
+    "toc",
+    "english"
+  ],
+  "sources": [
+    {
+      "id": "toc",
+      "title": "生きるということ 新装版",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BC02150126",
+      "type": "書誌・目次",
+      "evidenceClass": "書誌情報",
+      "accessNote": "ISBN・全3部9章・序の構成。本文は未取得。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "english",
+      "title": "To Have or To Be?",
+      "publisher": "Bloomsbury",
+      "url": "https://www.bloomsbury.com/uk/to-have-or-to-be-9781780936802/",
+      "type": "版元紹介・目次",
+      "evidenceClass": "英語版資料",
+      "accessNote": "所有と存在の対比、社会変革、章構成の確認。本文全編は未取得。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "sections": [
+    {
+      "id": "problem",
+      "heading": "豊かになっても満たされないのはなぜか",
+      "stance": "序・第1章｜問いの出発点",
+      "body": "生活に必要な物を手に入れることと、それを増やし続けることを人生の中心に置くことは違う。フロムは近代社会が豊かさを約束してきた一方で、人の生き方そのものが所有に偏る問題を論じる。物を持っているかどうかだけではなく、何を基準に自分の価値を判断するかが、本書を読む入口になる。",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "id": "daily",
+      "heading": "同じ本を読んでも、何を得ようとするかが違う",
+      "stance": "第2章｜日常経験",
+      "body": "読み終えた本の冊数や覚えた知識を増やすことに満足する読み方もあれば、本の問いを自分で考え、以前と違う見方ができるようになる読み方もある。両者は排他的ではないが、前者の記録が後者の経験に取って代わると、読書は取得物の管理に近づく。このガイド独自の例で、持つ様式とある様式の違いを考える。",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "id": "tradition",
+      "heading": "所有への批判は現代だけのものではない",
+      "stance": "第3章｜思想的背景",
+      "body": "本書は旧約・新約聖書とマイスター・エックハルトを取り上げ、所有に偏った生活とは別の生き方を考える。宗教への改宗をすすめる本としてではなく、人間と世界の関係について長く積み重ねられてきた思想を使う議論として位置づけられる。各箇所の詳細な解釈や宗教史上の妥当性は、今回の資料では確認していない。",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "id": "having",
+      "heading": "持ち物を失うと、自分まで失った気になる",
+      "stance": "第4章｜持つ様式",
+      "body": "肩書や持ち物は社会生活に役立つ。しかし自分の価値がそれらを所有することだけで決まると思えば、失う不安が生活を支配しやすい。フロムのいう持つ様式はこうした関係のあり方を考えるための概念であって、貯金や住居の確保がそれ自体で悪いという判定ではない。物の量と心理的な関わり方は分けて読む必要がある。",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "id": "being",
+      "heading": "所有しなくても、自分の力を使って関われる",
+      "stance": "第5章｜ある様式",
+      "body": "ある様式を理解するために、上手な演奏を聞いた後で録音を集めることと、自分で楽器を練習することを比べてみる。録音を持つことは練習を助ける。重要なのは、手元の物が目的なのか、力を使って何かを経験することが目的なのかという違いだ。ある様式を単なる無所有、怠惰、快楽の追求と取り違えない。",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "id": "contrast",
+      "heading": "持つこととあることは、物の有無だけでは決まらない",
+      "stance": "第6章｜両様式の比較",
+      "body": "友人の所有物を羨んで同じものを買う場合でも、実際に使いたい理由があるならその行為だけから生き方を断定できない。反対に、物を持たないことを自分の優越性の証明に使う場合もある。本書の対比を現代に適用するなら、所有の形式だけでなく、安心や評価を何に求めるかを見る。これは本ガイドの応用例であり、人物診断の尺度ではない。",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "id": "society",
+      "heading": "個人が変わるだけで、社会も変わるのか",
+      "stance": "第7〜9章｜人間と社会",
+      "body": "本書の後半は個人の習慣だけでなく、社会の制度や価値観が生き方を形づくる問題へ移る。たとえば生活が不安定なら、蓄えを重視することには十分な理由がある。フロムの構想を読むときは、所有への依存を変える個人の努力と、その努力を可能にする社会的条件の両方が問題になる。具体的制度案の詳細は今回の公開資料では確認していない。",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "所有を減らすだけでは、この本を実践したことにならない",
+      "stance": "全体｜現代に引き寄せる限界",
+      "body": "必要な物を確保しながら、それを使って何をしたいかを考える。こう読むと単なる節約や断捨離と区別できる。一方、どの社会制度なら望ましい関わり方が育つか、ある様式が幸福を高めるかという問いには別の実証が必要だ。本書の思想的提案と、現代の政策・心理学の検証を混同しない。",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "having",
+      "name": "持つ様式",
+      "label": "所有を価値の中心にする",
+      "explanation": "手に入れたものや地位を自己の価値と強く結びつける関わり方。",
+      "example": "肩書を失ったら自分には何もないと感じる。",
+      "refs": [
+        "toc",
+        "english"
+      ],
+      "sectionIds": [
+        "having",
+        "contrast"
+      ]
+    },
+    {
+      "id": "being",
+      "name": "ある様式",
+      "label": "力を使って関わる",
+      "explanation": "経験や活動、他者との関わりを重視する生き方。",
+      "example": "本を手がかりに自分で考える。",
+      "refs": [
+        "toc",
+        "english"
+      ],
+      "sectionIds": [
+        "being",
+        "daily"
+      ]
+    },
+    {
+      "id": "needs",
+      "name": "生活に必要な所有",
+      "label": "暮らしを支える手段",
+      "explanation": "住居、衣服、蓄えなど生活の必要を満たす所有と、所有を人生の目的にすることを区別する。",
+      "example": "仕事の道具を買って使う。",
+      "refs": [
+        "toc",
+        "english"
+      ],
+      "sectionIds": [
+        "problem",
+        "having"
+      ]
+    },
+    {
+      "id": "identity",
+      "name": "自己の価値",
+      "label": "何によって自分を認めるか",
+      "explanation": "所有物や肩書と自分の価値を同一視する問題。",
+      "example": "実績を失っても能力や経験は残る。",
+      "refs": [
+        "toc",
+        "english"
+      ],
+      "sectionIds": [
+        "having"
+      ]
+    },
+    {
+      "id": "activity",
+      "name": "活動",
+      "label": "自分の力を働かせる",
+      "explanation": "何かを取得することだけでなく、考える、作る、関わることに意味を見いだす。",
+      "example": "知識を使って文章を書く。",
+      "refs": [
+        "toc",
+        "english"
+      ],
+      "sectionIds": [
+        "being",
+        "daily"
+      ]
+    },
+    {
+      "id": "tradition",
+      "name": "宗教・思想の背景",
+      "label": "歴史にある別の生き方",
+      "explanation": "聖書やエックハルトを用いて所有中心の考え方を問う。",
+      "example": "物を集めること以外の価値を考える。",
+      "refs": [
+        "toc",
+        "english"
+      ],
+      "sectionIds": [
+        "tradition"
+      ]
+    },
+    {
+      "id": "social",
+      "name": "社会的条件",
+      "label": "生き方を促す環境",
+      "explanation": "社会制度や評価の仕組みが、個人の行動に影響を与える。",
+      "example": "不安定な雇用では貯蓄を優先する。",
+      "refs": [
+        "toc",
+        "english"
+      ],
+      "sectionIds": [
+        "society"
+      ]
+    },
+    {
+      "id": "change",
+      "name": "人間と社会の変革",
+      "label": "習慣と環境を変える",
+      "explanation": "個人の変化と社会のあり方を切り離さずに考える構想。",
+      "example": "所有量だけで成功を測らない環境を考える。",
+      "refs": [
+        "toc",
+        "english"
+      ],
+      "sectionIds": [
+        "society",
+        "limits"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "having",
+      "to": "identity",
+      "label": "所有と自己価値を結ぶ",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "from": "having",
+      "to": "needs",
+      "label": "必要を満たす所有と区別",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "from": "having",
+      "to": "being",
+      "label": "関わり方を対比",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "from": "being",
+      "to": "activity",
+      "label": "力を使う",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "from": "being",
+      "to": "tradition",
+      "label": "思想的背景",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "from": "social",
+      "to": "having",
+      "label": "評価や不安が影響",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "from": "social",
+      "to": "change",
+      "label": "制度も問う",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "from": "change",
+      "to": "being",
+      "label": "目指す生き方を支える",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "experience",
+      "title": "何を求めて生活するか",
+      "summary": "豊かさの約束と日常経験から二つの様式を理解する。",
+      "sectionIds": [
+        "problem",
+        "daily",
+        "tradition"
+      ],
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "id": "modes",
+      "title": "持つ様式とある様式",
+      "summary": "所有物の量ではなく、自己価値や活動との関係を比べる。",
+      "sectionIds": [
+        "having",
+        "being",
+        "contrast"
+      ],
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "id": "society",
+      "title": "社会と実践の限界",
+      "summary": "個人の努力だけでなく環境を問う。",
+      "sectionIds": [
+        "society",
+        "limits"
+      ],
+      "refs": [
+        "toc",
+        "english"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "modes",
+      "title": "所有・自己価値・必要の区別",
+      "center": "having",
+      "members": [
+        "identity",
+        "needs",
+        "being"
+      ],
+      "note": "生活に必要な所有と、所有を自己価値の中心にすることは同じではない。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "sequence",
+      "title": "豊かさと生き方をどうつなげるか",
+      "steps": [
+        {
+          "label": "問題",
+          "text": "所有が増えることと充実は同じではない。",
+          "refs": [
+            "toc",
+            "english"
+          ]
+        },
+        {
+          "label": "比較",
+          "text": "持つ様式とある様式の関わり方を区別する。",
+          "refs": [
+            "toc",
+            "english"
+          ]
+        },
+        {
+          "label": "社会",
+          "text": "生き方を促す制度や評価の仕組みにも目を向ける。",
+          "refs": [
+            "toc",
+            "english"
+          ]
+        },
+        {
+          "label": "構想",
+          "text": "人間と社会の変化をともに考える。",
+          "refs": [
+            "toc",
+            "english"
+          ]
+        }
+      ],
+      "limit": "版元紹介と章構成から整理した論旨の概略であり、各章の論証を逐語的に再現したものではない。",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "reading",
+      "title": "同じ読書でも何を目的にするか",
+      "context": "架空の二人が同じ本を読む場面。",
+      "sides": [
+        {
+          "label": "取得を主にする",
+          "support": "冊数や知識を増やして実績を積む。",
+          "limit": "記録や知識の蓄積は学習を助ける場合もある。",
+          "refs": [
+            "toc",
+            "english"
+          ]
+        },
+        {
+          "label": "活動を主にする",
+          "support": "内容を考え、議論し、生活の見方を変える。",
+          "limit": "本を所有することとも両立する。",
+          "refs": [
+            "toc",
+            "english"
+          ]
+        }
+      ],
+      "synthesis": "本を持つことが悪いのではなく、何のために読むのかが違う。",
+      "sectionIds": [
+        "daily",
+        "contrast"
+      ],
+      "refs": [
+        "toc",
+        "english"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "本書の持つ様式は、物を所有する人全員を批判する概念か。",
+      "a": "違う。物の所有と、所有を自己価値の中心にする関わり方を分ける。",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "q": "ある様式を読書に当てはめるとどうなるか。",
+      "a": "冊数だけでなく、本を使って考えたり議論したりする経験を重視する。",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "q": "個人の努力だけで社会の問題は解消できるか。",
+      "a": "本書は社会の条件と人間の変化をともに問う。",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "q": "この解説からある様式の幸福への効果を実証できるか。",
+      "a": "できない。思想的提案と実証研究は別である。",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "第1部",
+      "question": "持つこととあることの違いとは。",
+      "state": "版元紹介・目次による概略",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "label": "第2部",
+      "question": "二つの様式の性質とは。",
+      "state": "版元紹介・目次による概略",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "label": "第3部",
+      "question": "人間と社会はどう変わるべきか。",
+      "state": "版元紹介・目次による概略",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "序",
+      "title": "大いなる約束とその挫折",
+      "sectionIds": [
+        "problem"
+      ],
+      "note": "章題は内容を示す説明用表記。書誌・英語版目次と概要による位置づけ。章本文は未確認。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "part": "第1章",
+      "title": "持つこととあることの違い",
+      "sectionIds": [
+        "problem"
+      ],
+      "note": "章題は内容を示す説明用表記。書誌・英語版目次と概要による位置づけ。章本文は未確認。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "日常経験における違い",
+      "sectionIds": [
+        "daily"
+      ],
+      "note": "章題は内容を示す説明用表記。書誌・英語版目次と概要による位置づけ。章本文は未確認。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "聖書とエックハルト",
+      "sectionIds": [
+        "tradition"
+      ],
+      "note": "章題は内容を示す説明用表記。書誌・英語版目次と概要による位置づけ。章本文は未確認。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "part": "第4章",
+      "title": "持つ様式とは何か",
+      "sectionIds": [
+        "having"
+      ],
+      "note": "章題は内容を示す説明用表記。書誌・英語版目次と概要による位置づけ。章本文は未確認。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "part": "第5章",
+      "title": "ある様式とは何か",
+      "sectionIds": [
+        "being"
+      ],
+      "note": "章題は内容を示す説明用表記。書誌・英語版目次と概要による位置づけ。章本文は未確認。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "part": "第6章",
+      "title": "両様式のさらなる側面",
+      "sectionIds": [
+        "contrast"
+      ],
+      "note": "章題は内容を示す説明用表記。書誌・英語版目次と概要による位置づけ。章本文は未確認。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "part": "第7章",
+      "title": "宗教・性格・社会",
+      "sectionIds": [
+        "society"
+      ],
+      "note": "章題は内容を示す説明用表記。書誌・英語版目次と概要による位置づけ。章本文は未確認。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "part": "第8章",
+      "title": "人間の変革の条件と新しい人間",
+      "sectionIds": [
+        "society"
+      ],
+      "note": "章題は内容を示す説明用表記。書誌・英語版目次と概要による位置づけ。章本文は未確認。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "part": "第9章",
+      "title": "新しい社会の特徴",
+      "sectionIds": [
+        "society",
+        "limits"
+      ],
+      "note": "章題は内容を示す説明用表記。書誌・英語版目次と概要による位置づけ。章本文は未確認。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "problem",
+      "sectionId": "problem",
+      "claim": "本書は所有と存在を対比し、社会の変化を問う。",
+      "locator": "Bloomsburyの作品紹介と目次。",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "id": "daily",
+      "sectionId": "daily",
+      "claim": "日常経験における持つこととあることの違いを扱う。",
+      "locator": "英語版目次第2章。読書例は独自の応用。",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "id": "tradition",
+      "sectionId": "tradition",
+      "claim": "聖書とエックハルトを扱う章がある。",
+      "locator": "英語版目次第3章。個別解釈は未確認。",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "id": "having",
+      "sectionId": "having",
+      "claim": "持つ様式が独立した論点である。",
+      "locator": "英語版目次第4章と作品紹介。",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "id": "being",
+      "sectionId": "being",
+      "claim": "ある様式が独立した論点である。",
+      "locator": "英語版目次第5章と作品紹介。",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "id": "contrast",
+      "sectionId": "contrast",
+      "claim": "両様式の比較を続ける章がある。",
+      "locator": "英語版目次第6章。例は説明用。",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "id": "society",
+      "sectionId": "society",
+      "claim": "後半は人間と社会の変化を扱う。",
+      "locator": "英語版目次第7〜9章。",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    },
+    {
+      "id": "limits",
+      "sectionId": "limits",
+      "claim": "本解説は思想的提案と実証を区別する。",
+      "locator": "版元紹介の主題に対する編集上の留保。",
+      "refs": [
+        "toc",
+        "english"
+      ]
+    }
+  ],
+  "gaps": [
+    "原著全編・日本語訳全編は未取得。書誌と版元資料から確認できる範囲に限定した。",
+    "宗教解釈、具体的な制度案、心理学的効果は未検証。正式な全編精読・採点とは区別する。"
+  ],
+  "seo": {
+    "title": "フロム『生きるということ』要約・解説｜持つこととあること",
+    "description": "フロム『生きるということ』の全3部9章の構成と、持つ様式・ある様式の違いを短時間で理解。読書や仕事の具体例から、所有と自己価値、社会の条件を考えます。",
+    "primaryKeyword": "生きるということ フロム",
+    "intro": "物を手に入れることと、それを使って自分の力を働かせることは違う。フロムの二つの生き方を日常の例から整理します。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語照合。",
+    "suggestSource": "Google検索候補8リクエスト成功、22候補。",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。近似語は合算しない。",
+    "keywords": [
+      {
+        "keyword": "生きるということ フロム",
+        "normalized": "生きる という こと フロム",
+        "monthlySearches": 210,
+        "adsCompetitionIndex": 19,
+        "suggestHits": 2,
+        "role": "primary",
+        "reason": "著者を特定し同名の詩などと区別"
+      },
+      {
+        "keyword": "生きるということ",
+        "normalized": "生きる という こと",
+        "monthlySearches": 880,
+        "adsCompetitionIndex": 13,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "同名作品・一般的な問いも含む"
+      },
+      {
+        "keyword": "生きるということ 要約",
+        "normalized": "生きる という こと 要約",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "secondary",
+        "reason": "全体像を理解"
+      },
+      {
+        "keyword": "フロム 生きるということ",
+        "normalized": "フロム 生きる という こと",
+        "monthlySearches": 210,
+        "adsCompetitionIndex": 19,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "近似語で合算しない"
+      },
+      {
+        "keyword": "生きるということ 解説",
+        "normalized": "生きる という こと 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "フロム 持つこと あること",
+        "normalized": "フロム 持つ こと ある こと",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "中心概念、月別系列なし"
+      },
+      {
+        "keyword": "フロム to have to be",
+        "normalized": "フロム to have to be",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "原題関連、月別系列なし"
+      },
+      {
+        "keyword": "生きるということ 感想",
+        "normalized": "生きる という こと 感想",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "生きるということ 要約",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "フロム 持つこと あること",
+        "intent": "中心概念",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "map",
+        "keyword": "生きるということ フロム",
+        "intent": "概念相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "生きるということ フロム",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "生きるということ フロム",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "生きるということ フロム",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "生きるということ フロム",
+        "intent": "章構成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "生きるということ フロム",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "生きるということ フロム",
+        "intent": "事例比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "生きるということ フロム",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-problem",
+        "keyword": "生きるということ フロム",
+        "intent": "豊かになっても満たされないのはなぜか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-daily",
+        "keyword": "生きるということ フロム",
+        "intent": "同じ本を読んでも、何を得ようとするかが違う",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-tradition",
+        "keyword": "生きるということ フロム",
+        "intent": "所有への批判は現代だけのものではない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-having",
+        "keyword": "フロム 持つこと あること",
+        "intent": "持ち物を失うと、自分まで失った気になる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-being",
+        "keyword": "フロム 持つこと あること",
+        "intent": "所有しなくても、自分の力を使って関われる",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-contrast",
+        "keyword": "生きるということ フロム",
+        "intent": "持つこととあることは、物の有無だけでは決まらない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-society",
+        "keyword": "生きるということ フロム",
+        "intent": "個人が変わるだけで、社会も変わるのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-limits",
+        "keyword": "生きるということ フロム",
+        "intent": "所有を減らすだけでは、この本を実践したことにならない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-having",
+        "keyword": "フロム 持つこと あること",
+        "intent": "持つ様式",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-being",
+        "keyword": "フロム 持つこと あること",
+        "intent": "ある様式",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-needs",
+        "keyword": "生きるということ フロム",
+        "intent": "生活に必要な所有",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-identity",
+        "keyword": "生きるということ フロム",
+        "intent": "自己の価値",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-activity",
+        "keyword": "生きるということ フロム",
+        "intent": "活動",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-tradition",
+        "keyword": "生きるということ フロム",
+        "intent": "宗教・思想の背景",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-social",
+        "keyword": "生きるということ フロム",
+        "intent": "社会的条件",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-change",
+        "keyword": "生きるということ フロム",
+        "intent": "人間と社会の変革",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-experience",
+        "keyword": "生きるということ フロム",
+        "intent": "何を求めて生活するか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-modes",
+        "keyword": "生きるということ フロム",
+        "intent": "持つ様式とある様式",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-society",
+        "keyword": "生きるということ フロム",
+        "intent": "社会と実践の限界",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://ci.nii.ac.jp/ncid/BC02150126",
+        "note": "書誌・版元資料。検索順位は未確認。"
+      },
+      {
+        "url": "https://www.bloomsbury.com/uk/to-have-or-to-be-9781780936802/",
+        "note": "書誌・版元資料。検索順位は未確認。"
+      }
+    ],
+    "angle": "所有の量ではなく自己価値と活動の関係を考え、断捨離や節約と区別。個人と社会の変化を分けて理解する。"
+  }
+}

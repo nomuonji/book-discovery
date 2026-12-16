@@ -1,0 +1,1230 @@
+{
+  "slug": "natsume-sanshiro",
+  "title": "三四郎",
+  "author": "夏目漱石",
+  "isbn": "9784101010205",
+  "edition": "新潮文庫（現行版）",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "全13章の章境界・主要箇所を青空文庫の角川文庫底本で確認。新潮文庫旧ISBN9784101010045との版の異同および全編逐語照合は未実施。結末のネタバレあり。『それから』『門』は関連する別作品。",
+  "question": "故郷から東京へ出た三四郎は、学問と恋愛と社会の間で何を見いだすのか。",
+  "thesis": "新しい価値観に出会う青年の戸惑いを、学問・社交・恋愛と故郷の対照から描く。三四郎の迷いは結末でも完全には解消されない。",
+  "thesisRefs": [
+    "text",
+    "pub"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "三四郎",
+      "publisher": "新潮社",
+      "url": "https://www.shinchosha.co.jp/book/101020/",
+      "type": "版元書誌",
+      "evidenceClass": "現行版・概要",
+      "accessNote": "384頁、ISBN9784101010205。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "text",
+      "title": "三四郎",
+      "publisher": "青空文庫",
+      "url": "https://www.aozora.gr.jp/cards/000148/files/794_14946.html",
+      "type": "公開原文",
+      "evidenceClass": "全13章・主要場面",
+      "accessNote": "角川文庫底本。章境界と主要箇所を参照。1908年9月1日〜12月29日初出。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "one",
+      "heading": "九州から東京へ",
+      "stance": "第1章",
+      "body": "旅の途中で三四郎は見知らぬ女性や、後に広田先生とわかる男性に会う。故郷で身につけた判断の基準が、初めて出会う人々によって揺らぎ始める。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "two",
+      "heading": "変貌する東京と池の女性",
+      "stance": "第2章",
+      "body": "東京の規模や建設の勢いに驚いた三四郎は、学問で得た自信が揺らぐのを感じる。野々宮との交流や池のほとりで目にした女性が、新しい生活の入口になる。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "three",
+      "heading": "大学生活と新しい知人",
+      "stance": "第3章",
+      "body": "大学の授業が始まり、与次郎らとの交流を通じて、講義の外にもさまざまな考え方があることを知る。都会の人間関係が三四郎の関心を引きつける。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "four",
+      "heading": "三つの世界と美禰子",
+      "stance": "第4章",
+      "body": "三四郎は故郷、学問、華やかな都会の社交という三つの世界を意識する。広田先生の新居で美禰子と掃除をし、雲について話す場面では二人の物の見方の違いが表れる。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "five",
+      "heading": "よし子と団子坂",
+      "stance": "第5章",
+      "body": "野々宮の妹よし子らとの外出では、迷子を気にかけても誰も自分から助けない群衆が描かれる。広田先生たちは責任と都会の環境を話題にする。恋愛だけでなく都市生活の観察も作品の一部である。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "six",
+      "heading": "迷羊という言葉",
+      "stance": "第6章",
+      "body": "三四郎は講義のノートに迷羊を意味する英語を書きつけている。美禰子との会話や運動会の場面には、彼女の考えを理解しきれない戸惑いが現れる。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "seven",
+      "heading": "広田先生と画家の計画",
+      "stance": "第7章",
+      "body": "広田先生の周囲で、画家の原口が美禰子の肖像を描こうとする話が出る。三四郎は以前池で見た姿とのつながりに心を動かされる。肖像は終章につながる。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "eight",
+      "heading": "与次郎への貸金と美禰子",
+      "stance": "第8章",
+      "body": "与次郎の金銭問題に三四郎が関わり、美禰子とのやり取りにも金銭が入り込む。親しさと借りを作ることは同じではなく、関係をどう理解するかという難しさが生まれる。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "nine",
+      "heading": "よし子の縁談",
+      "stance": "第9章",
+      "body": "野々宮がよし子の縁談について本人の考えを確かめようとする。三四郎は兄妹の会話にも接する。恋愛や結婚が、本人だけでなく家族との関係の中で進むことが描かれる。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "ten",
+      "heading": "学問と暮らしの距離",
+      "stance": "第10章",
+      "body": "広田先生を訪ねた三四郎は、職を失った中学教師の生活の話を聞く。広田は新聞が人の悲劇を事実として処理する時代の傾向を論じる。学生生活の外にある現実が意識される。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "eleven",
+      "heading": "演芸会をめぐる人々",
+      "stance": "第11章",
+      "body": "与次郎は文芸協会の演芸会に熱中し、周囲の人々を巻き込む。学問の場とは異なる文化活動や人間関係が展開する。三四郎の身近な世界が重なり合う。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "twelve",
+      "heading": "美禰子との別れ",
+      "stance": "第12章",
+      "body": "三四郎は教会から出てきた美禰子に借金を返し、結婚することを知っていたと伝える。彼女は聖書の言葉を口にする。言葉の意味や彼女の内面を三四郎が完全に理解できたわけではない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "thirteen",
+      "heading": "肖像画と最後の迷羊",
+      "stance": "第13章",
+      "body": "美禰子は結婚し、原口の描いた肖像が展覧会に出る。三四郎は絵の題に異議を示しながら、迷羊という言葉を繰り返す。明快な成長や恋愛の解決ではなく、戸惑いを残して小説は終わる。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "worlds",
+      "heading": "三つの世界はどう違うか",
+      "stance": "横断解説",
+      "body": "第一は母がいる故郷、第二は広田や野々宮の学問、第三は美禰子に象徴される社交と恋愛。三四郎はすべてを一つの生活にまとめたいと考えるが、現実の人間関係はその希望どおりには進まない。三つの世界は三四郎自身の見方であって、他の人物を固定した役割に閉じ込める分類ではない。",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "sanshiro",
+      "name": "小川三四郎",
+      "label": "主人公",
+      "explanation": "九州から上京した学生。",
+      "example": "三つの世界の間で戸惑う。",
+      "sectionIds": [
+        "one",
+        "four",
+        "thirteen",
+        "worlds"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "mineko",
+      "name": "里見美禰子",
+      "label": "人物",
+      "explanation": "三四郎が惹かれる女性。",
+      "example": "結婚前の別れと肖像画。",
+      "sectionIds": [
+        "four",
+        "six",
+        "twelve",
+        "thirteen"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "hiro",
+      "name": "広田先生",
+      "label": "学問・批評",
+      "explanation": "三四郎が知る学者。",
+      "example": "都会や社会への批評。",
+      "sectionIds": [
+        "one",
+        "five",
+        "ten"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "nono",
+      "name": "野々宮",
+      "label": "研究者",
+      "explanation": "三四郎が交流する研究者。",
+      "example": "よし子の兄。",
+      "sectionIds": [
+        "two",
+        "nine"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "yoji",
+      "name": "与次郎",
+      "label": "友人",
+      "explanation": "活動的な大学の友人。",
+      "example": "貸金や演芸会。",
+      "sectionIds": [
+        "three",
+        "eight",
+        "eleven"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "yoshi",
+      "name": "よし子",
+      "label": "人物",
+      "explanation": "野々宮の妹。",
+      "example": "縁談と兄妹の会話。",
+      "sectionIds": [
+        "five",
+        "nine"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "hara",
+      "name": "原口",
+      "label": "画家",
+      "explanation": "美禰子の肖像を描く。",
+      "example": "最後の展覧会。",
+      "sectionIds": [
+        "seven",
+        "thirteen"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "worlds",
+      "name": "三つの世界",
+      "label": "主題",
+      "explanation": "故郷・学問・社交の間での自己理解。",
+      "example": "三四郎が三つをまとめたいと考える。",
+      "sectionIds": [
+        "four",
+        "worlds"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "sheep",
+      "name": "迷羊",
+      "label": "反復される言葉",
+      "explanation": "迷いを表す言葉として繰り返される。",
+      "example": "ノートと最後の肖像画。",
+      "sectionIds": [
+        "six",
+        "twelve",
+        "thirteen"
+      ],
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "sanshiro",
+      "to": "mineko",
+      "label": "恋愛と戸惑い",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "sanshiro",
+      "to": "hiro",
+      "label": "学問と社会への問い",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "sanshiro",
+      "to": "nono",
+      "label": "研究者との交流",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "sanshiro",
+      "to": "yoji",
+      "label": "大学の友人",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "sanshiro",
+      "to": "yoshi",
+      "label": "知人",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "sanshiro",
+      "to": "worlds",
+      "label": "自己理解",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "sanshiro",
+      "to": "sheep",
+      "label": "迷い",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "nono",
+      "to": "yoshi",
+      "label": "兄妹",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "hara",
+      "to": "mineko",
+      "label": "肖像画",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "from": "mineko",
+      "to": "sheep",
+      "label": "言葉の記憶",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "arrival",
+      "title": "上京と新しい世界",
+      "summary": "故郷から東京へ、大学と新しい知人。",
+      "sectionIds": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "worlds"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "social",
+      "title": "社交・学問・恋愛",
+      "summary": "会話、運動会、肖像画、金銭、家族。",
+      "sectionIds": [
+        "five",
+        "six",
+        "seven",
+        "eight",
+        "nine",
+        "ten",
+        "eleven"
+      ],
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "end",
+      "title": "別れと迷い",
+      "summary": "結婚を知り、肖像画を前にする。",
+      "sectionIds": [
+        "twelve",
+        "thirteen"
+      ],
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "travel",
+      "when": "上京",
+      "event": "九州から東京へ向かう。",
+      "meaning": "故郷から新しい環境への移動。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "study",
+      "when": "大学生活",
+      "event": "広田・野々宮・与次郎と交流する。",
+      "meaning": "学問と社交の世界を知る。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "love",
+      "when": "秋",
+      "event": "美禰子との交流が深まる。",
+      "meaning": "相手の考えが理解できない戸惑い。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "farewell",
+      "when": "終盤",
+      "event": "美禰子の結婚を知り別れる。",
+      "meaning": "恋愛の希望が実現しない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "painting",
+      "when": "結末",
+      "event": "肖像画の前で迷羊という言葉を反復する。",
+      "meaning": "迷いを残す結末。",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "people",
+      "title": "三四郎と周囲の人々",
+      "center": "sanshiro",
+      "members": [
+        "mineko",
+        "hiro",
+        "nono",
+        "yoji",
+        "yoshi"
+      ],
+      "note": "主人公から見た交流の関係。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "新しい世界と未解決の迷い",
+      "steps": [
+        {
+          "label": "出会い",
+          "text": "東京で故郷と異なる環境に出会う。",
+          "refs": [
+            "text"
+          ]
+        },
+        {
+          "label": "自己理解",
+          "text": "故郷・学問・社交を三つの世界として捉える。",
+          "refs": [
+            "text"
+          ]
+        },
+        {
+          "label": "結末",
+          "text": "恋愛の希望が実現せず、迷いが残る。",
+          "refs": [
+            "text"
+          ]
+        }
+      ],
+      "limit": "三四郎の見方と他の人物の内面を区別する。",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "worlds",
+      "title": "学問の世界と社交の世界",
+      "context": "第四章の三つの世界を比較。",
+      "sides": [
+        {
+          "label": "学問",
+          "support": "広田・野々宮らの生活。",
+          "limit": "生活全体を学問だけで説明できない。",
+          "refs": [
+            "text"
+          ]
+        },
+        {
+          "label": "社交・恋愛",
+          "support": "美禰子に惹かれる三四郎の期待。",
+          "limit": "他者の意思は三四郎の希望に従わない。",
+          "refs": [
+            "text"
+          ]
+        }
+      ],
+      "synthesis": "三四郎の期待と現実の違いが青春の戸惑いを作る。",
+      "sectionIds": [
+        "four",
+        "worlds",
+        "twelve"
+      ],
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "三四郎の三つの世界は何か。",
+      "a": "故郷、学問、都会の社交と恋愛。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "q": "美禰子の肖像を描いたのは誰か。",
+      "a": "原口。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "q": "美禰子との関係はどう終わるか。",
+      "a": "美禰子は別の男性と結婚する。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "q": "最後に三四郎が繰り返す言葉は何か。",
+      "a": "迷羊。",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "全13章",
+      "question": "章別主要場面と結末。",
+      "state": "公開原文の章境界・主要箇所参照",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "label": "版の確認",
+      "question": "新潮文庫の現行版と公開原文の底本。",
+      "state": "書誌確認・異同未照合",
+      "refs": [
+        "pub",
+        "text"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1章",
+      "title": "九州から東京へ",
+      "sectionIds": [
+        "one"
+      ],
+      "state": "partial",
+      "note": "原文の章境界と主要箇所を参照。全編逐語照合ではない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "変貌する東京と池の女性",
+      "sectionIds": [
+        "two"
+      ],
+      "state": "partial",
+      "note": "原文の章境界と主要箇所を参照。全編逐語照合ではない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "大学生活と新しい知人",
+      "sectionIds": [
+        "three"
+      ],
+      "state": "partial",
+      "note": "原文の章境界と主要箇所を参照。全編逐語照合ではない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "第4章",
+      "title": "三つの世界と美禰子",
+      "sectionIds": [
+        "four"
+      ],
+      "state": "partial",
+      "note": "原文の章境界と主要箇所を参照。全編逐語照合ではない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "第5章",
+      "title": "よし子と団子坂",
+      "sectionIds": [
+        "five"
+      ],
+      "state": "partial",
+      "note": "原文の章境界と主要箇所を参照。全編逐語照合ではない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "第6章",
+      "title": "迷羊という言葉",
+      "sectionIds": [
+        "six"
+      ],
+      "state": "partial",
+      "note": "原文の章境界と主要箇所を参照。全編逐語照合ではない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "第7章",
+      "title": "広田先生と画家の計画",
+      "sectionIds": [
+        "seven"
+      ],
+      "state": "partial",
+      "note": "原文の章境界と主要箇所を参照。全編逐語照合ではない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "第8章",
+      "title": "与次郎への貸金と美禰子",
+      "sectionIds": [
+        "eight"
+      ],
+      "state": "partial",
+      "note": "原文の章境界と主要箇所を参照。全編逐語照合ではない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "第9章",
+      "title": "よし子の縁談",
+      "sectionIds": [
+        "nine"
+      ],
+      "state": "partial",
+      "note": "原文の章境界と主要箇所を参照。全編逐語照合ではない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "第10章",
+      "title": "学問と暮らしの距離",
+      "sectionIds": [
+        "ten"
+      ],
+      "state": "partial",
+      "note": "原文の章境界と主要箇所を参照。全編逐語照合ではない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "第11章",
+      "title": "演芸会をめぐる人々",
+      "sectionIds": [
+        "eleven"
+      ],
+      "state": "partial",
+      "note": "原文の章境界と主要箇所を参照。全編逐語照合ではない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "第12章",
+      "title": "美禰子との別れ",
+      "sectionIds": [
+        "twelve"
+      ],
+      "state": "partial",
+      "note": "原文の章境界と主要箇所を参照。全編逐語照合ではない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "第13章",
+      "title": "肖像画と最後の迷羊",
+      "sectionIds": [
+        "thirteen"
+      ],
+      "state": "partial",
+      "note": "原文の章境界と主要箇所を参照。全編逐語照合ではない。",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "part": "横断",
+      "title": "三つの世界",
+      "sectionIds": [
+        "worlds"
+      ],
+      "state": "partial",
+      "note": "第四章を中心にした読解。",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "one",
+      "sectionId": "one",
+      "claim": "九州から東京へ",
+      "locator": "一：3–90行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "two",
+      "sectionId": "two",
+      "claim": "変貌する東京と池の女性",
+      "locator": "二：91–152行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "three",
+      "sectionId": "three",
+      "claim": "大学生活と新しい知人",
+      "locator": "三：153–305行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "four",
+      "sectionId": "four",
+      "claim": "三つの世界と美禰子",
+      "locator": "四：306–664行、特に426–430、488–525行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "five",
+      "sectionId": "five",
+      "claim": "よし子と団子坂",
+      "locator": "五：665–883行、776–786行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "six",
+      "sectionId": "six",
+      "claim": "迷羊という言葉",
+      "locator": "六：884–1125行、887–894、1080–1116行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "seven",
+      "sectionId": "seven",
+      "claim": "広田先生と画家の計画",
+      "locator": "七：1126–1226行、1205–1210行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "eight",
+      "sectionId": "eight",
+      "claim": "与次郎への貸金と美禰子",
+      "locator": "八：1227–1443行、1228–1231、1298–1308行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "nine",
+      "sectionId": "nine",
+      "claim": "よし子の縁談",
+      "locator": "九：1444–1611行、1550–1566行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "ten",
+      "sectionId": "ten",
+      "claim": "学問と暮らしの距離",
+      "locator": "一〇：1612–1750行、1623–1629行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "eleven",
+      "sectionId": "eleven",
+      "claim": "演芸会をめぐる人々",
+      "locator": "一一：1751–1899行、1760–1765行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "twelve",
+      "sectionId": "twelve",
+      "claim": "美禰子との別れ",
+      "locator": "一二：1900–2058行、2033–2058行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "thirteen",
+      "sectionId": "thirteen",
+      "claim": "肖像画と最後の迷羊",
+      "locator": "一三：2059–2085行",
+      "refs": [
+        "text"
+      ]
+    },
+    {
+      "id": "worlds",
+      "sectionId": "worlds",
+      "claim": "三四郎が三つの世界を比較する。",
+      "locator": "第四章426–430行",
+      "refs": [
+        "text"
+      ]
+    }
+  ],
+  "gaps": [
+    "青空文庫底本と新潮文庫の版の異同は未確認。",
+    "全13章の主要場面を扱い、全編逐語照合ではない。",
+    "関連する『それから』『門』は別作品として扱う。"
+  ],
+  "seo": {
+    "title": "夏目漱石『三四郎』あらすじ・解説｜全13章・美禰子・三つの世界",
+    "description": "夏目漱石『三四郎』の全13章の主要場面を青空文庫の原文から整理。三四郎、美禰子、広田先生、与次郎の関係と、三つの世界、迷羊という言葉、結末を解説します。",
+    "primaryKeyword": "三四郎 あらすじ",
+    "intro": "九州から上京した青年の学問、友情、恋愛の戸惑いを章別に整理します。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語",
+    "suggestSource": "Google候補8/8成功22件",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。",
+    "keywords": [
+      {
+        "keyword": "三四郎 夏目漱石",
+        "normalized": "三四郎 夏目 漱石",
+        "monthlySearches": 4400,
+        "adsCompetitionIndex": 5,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品理解の検索意図"
+      },
+      {
+        "keyword": "三四郎 あらすじ",
+        "normalized": "三四郎 あらすじ",
+        "monthlySearches": 590,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "作品理解の検索意図"
+      },
+      {
+        "keyword": "三四郎 夏目漱石 解説",
+        "normalized": "三四郎 夏目 漱石 解説",
+        "monthlySearches": 90,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品理解の検索意図"
+      },
+      {
+        "keyword": "三四郎 登場人物",
+        "normalized": "三四郎 登場 人物",
+        "monthlySearches": 90,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品理解の検索意図"
+      },
+      {
+        "keyword": "三四郎 美禰子",
+        "normalized": "三四郎 美禰子",
+        "monthlySearches": 210,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品理解の検索意図"
+      },
+      {
+        "keyword": "三四郎 結末",
+        "normalized": "三四郎 結末",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品理解の検索意図"
+      },
+      {
+        "keyword": "三四郎 夏目漱石 要約",
+        "normalized": "三四郎 夏目 漱石 要約",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "三四郎 三つの世界",
+        "normalized": "三四郎 三 つの 世界",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "三四郎 あらすじ",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "三四郎 登場人物",
+        "intent": "人物",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "三四郎 登場人物",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "三四郎 あらすじ",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "三四郎 あらすじ",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "三四郎 あらすじ",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "三四郎 あらすじ",
+        "intent": "章構成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "三四郎 あらすじ",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "三四郎 あらすじ",
+        "intent": "時系列",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "三四郎 あらすじ",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "三四郎 あらすじ",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-one",
+        "keyword": "三四郎 あらすじ",
+        "intent": "九州から東京へ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-two",
+        "keyword": "三四郎 あらすじ",
+        "intent": "変貌する東京と池の女性",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-three",
+        "keyword": "三四郎 あらすじ",
+        "intent": "大学生活と新しい知人",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-four",
+        "keyword": "三四郎 あらすじ",
+        "intent": "三つの世界と美禰子",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-five",
+        "keyword": "三四郎 あらすじ",
+        "intent": "よし子と団子坂",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-six",
+        "keyword": "三四郎 あらすじ",
+        "intent": "迷羊という言葉",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-seven",
+        "keyword": "三四郎 あらすじ",
+        "intent": "広田先生と画家の計画",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-eight",
+        "keyword": "三四郎 あらすじ",
+        "intent": "与次郎への貸金と美禰子",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-nine",
+        "keyword": "三四郎 あらすじ",
+        "intent": "よし子の縁談",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-ten",
+        "keyword": "三四郎 あらすじ",
+        "intent": "学問と暮らしの距離",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-eleven",
+        "keyword": "三四郎 あらすじ",
+        "intent": "演芸会をめぐる人々",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-twelve",
+        "keyword": "三四郎 あらすじ",
+        "intent": "美禰子との別れ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-thirteen",
+        "keyword": "三四郎 結末",
+        "intent": "肖像画と最後の迷羊",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-worlds",
+        "keyword": "三四郎 あらすじ",
+        "intent": "三つの世界はどう違うか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-sanshiro",
+        "keyword": "三四郎 あらすじ",
+        "intent": "小川三四郎",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-mineko",
+        "keyword": "三四郎 美禰子",
+        "intent": "里見美禰子",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-hiro",
+        "keyword": "三四郎 あらすじ",
+        "intent": "広田先生",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-nono",
+        "keyword": "三四郎 あらすじ",
+        "intent": "野々宮",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-yoji",
+        "keyword": "三四郎 あらすじ",
+        "intent": "与次郎",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-yoshi",
+        "keyword": "三四郎 あらすじ",
+        "intent": "よし子",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-hara",
+        "keyword": "三四郎 あらすじ",
+        "intent": "原口",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-worlds",
+        "keyword": "三四郎 あらすじ",
+        "intent": "三つの世界",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-sheep",
+        "keyword": "三四郎 あらすじ",
+        "intent": "迷羊",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-arrival",
+        "keyword": "三四郎 あらすじ",
+        "intent": "上京と新しい世界",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-social",
+        "keyword": "三四郎 あらすじ",
+        "intent": "社交・学問・恋愛",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-end",
+        "keyword": "三四郎 あらすじ",
+        "intent": "別れと迷い",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.shinchosha.co.jp/book/101020/",
+        "note": "版元・公開原文。検索順位未確認。"
+      },
+      {
+        "url": "https://www.aozora.gr.jp/cards/000148/files/794_14946.html",
+        "note": "版元・公開原文。検索順位未確認。"
+      }
+    ],
+    "angle": "三つの世界と迷羊を軸に、失恋だけではない青年の戸惑いを整理する。"
+  }
+}

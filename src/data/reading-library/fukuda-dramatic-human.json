@@ -1,0 +1,869 @@
+{
+  "slug": "fukuda-dramatic-human",
+  "title": "人間・この劇的なるもの",
+  "author": "福田恆存",
+  "isbn": "9784101216027",
+  "edition": "新潮文庫（2008年6刷改版の書誌を照合）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "版元紹介、対象版書誌、冒頭の公開原文抜粋、全集第3巻を参照する作品論から主題を整理する。対象版本文全編・正確な章区分は未取得。節はガイド独自の主題区分。引用を避けて要旨を説明し、評論家の評価、ガイドの例、福田の確認できた記述を区別する。",
+  "question": "自由に選択できることだけでは、人が生きている実感や幸福を説明できないのではないか。",
+  "thesis": "福田は意識の生活と必然性の経験を重視する。演戯、全体と部分、儀式をめぐる議論は、人間が自分の生活を意味あるものとして経験する条件を考える手がかりになる。",
+  "thesisRefs": [
+    "pub",
+    "hamasaki"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "人間・この劇的なるもの",
+      "publisher": "新潮社",
+      "url": "https://www.shinchosha.co.jp/book/121602/",
+      "type": "版元紹介",
+      "evidenceClass": "書誌・概要",
+      "accessNote": "43–80行。自由・個性・幸福、意識の生活。現行書誌176頁。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "ndl",
+      "title": "人間・この劇的なるもの 6刷改版",
+      "publisher": "国立国会図書館",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000009257781",
+      "type": "書誌",
+      "evidenceClass": "対象版確認",
+      "accessNote": "2008年改版174頁。版元表示との頁数差あり。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hamasaki",
+      "title": "福田恆存『人間・この劇的なるもの』",
+      "publisher": "浜崎洋介／文藝春秋PLUS",
+      "url": "https://bunshun.jp/bungeishunju/articles/h7580",
+      "type": "評論・原文抜粋",
+      "evidenceClass": "冒頭の原文・二次解釈",
+      "accessNote": "2024年1月9日。31–51行。必然性、演戯、全体、儀式。政治的評価は評者のもの。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "yoshino",
+      "title": "『人間・この劇的なるもの』他：作品論",
+      "publisher": "吉野櫻雲／福田恆存を讀む會",
+      "url": "https://tsuneariyomukai.dousetsu.com/ShowLetter.html",
+      "type": "研究会発表",
+      "evidenceClass": "二次解釈・全集版の限定抜粋",
+      "accessNote": "2003年5月25日。全集第3巻の参照箇所と別著作を含む。対象作の頁と評者の注を区別。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "consciousness",
+      "heading": "生きることと、生きていることを実感すること",
+      "stance": "生活と意識",
+      "body": "人は食事や仕事をして生活を維持するだけでなく、その生活が自分にとってどんな意味を持つかを感じ取ろうとする。版元紹介は現実の生活とは別の次元に意識の生活があることを強調する。たとえば同じ作業でも、単なる時間の消費と感じる場合と、自分の仕事の一部と感じる場合では経験が違う。この例はガイド独自の説明である。",
+      "refs": [
+        "pub",
+        "yoshino"
+      ]
+    },
+    {
+      "id": "necessity",
+      "heading": "自由に選べるだけでは、生きがいは得られないのか",
+      "stance": "冒頭の問い",
+      "body": "公開された冒頭の抜粋では、福田は自由そのものよりも、起きることに必然性を感じられることを重視する。選択肢の数が多いことと、ある行為を自分の人生の中で意味のあるものとして引き受けられることは異なる。例えば何でもできる休日と、長く取り組んできた演奏会を迎える日を比べると、後者にはそれまでの時間と今の行動がつながる感覚がありうる。これは自由の権利を不要とする説明ではない。",
+      "refs": [
+        "hamasaki",
+        "pub"
+      ]
+    },
+    {
+      "id": "role",
+      "heading": "演戯は単なる嘘や見栄ではない",
+      "stance": "演劇と人間",
+      "body": "浜崎の評論は、福田の演戯を、自分が全体の中で担う位置を探る営みとして説明する。たとえば合奏では、自分の音だけを大きくするより、他の演奏者との関係で自分の役割を果たすことが必要になる。日常の役割も、ただ本音を隠す仮面とみなすだけでは理解できない。ここでの合奏は説明用の例であり、福田自身の事例ではない。",
+      "refs": [
+        "hamasaki"
+      ]
+    },
+    {
+      "id": "individual",
+      "heading": "個性は、他者との関係から切り離せるか",
+      "stance": "自由・個性・孤独",
+      "body": "吉野の作品論には、自由を求める個人の孤独を扱う箇所が全集第3巻から紹介される。自分が何者であるかを考える際、他者との関係や生活の場をすべて取り去っても、個性の具体的な内容がそのまま残るのかが問題になる。一方、既存の役割を引き受けることと、不当な扱いに従うことは同じではない。この区別はガイドの批判的な補足である。",
+      "refs": [
+        "pub",
+        "yoshino"
+      ]
+    },
+    {
+      "id": "whole",
+      "heading": "自分の人生のすべてを自分だけで決めることはできない",
+      "stance": "全体と部分",
+      "body": "浜崎は福田の議論を、個人という部分が人生の全体を完全に支配できないという問題へつなげる。演劇の登場人物が他の人物や場面から独立して存在しないように、個人の行為にも自分だけでは決められない条件がある。人生における限界を認めることと、改善できる条件を放置することは区別したい。",
+      "refs": [
+        "hamasaki"
+      ]
+    },
+    {
+      "id": "ritual",
+      "heading": "儀式は日常の時間に区切りを与える",
+      "stance": "時間と型",
+      "body": "公開評論は、自然と祭日・儀式の型に関する福田の議論を紹介する。例えば卒業式は、昨日と今日の違いを共同で確かめる機会になる。日常の時間の中に意味のある節目を作る働きが、型や演戯の議論を理解する入口になる。すべての人が同じ儀式や伝統を受け入れるべきだという結論は、ガイドの説明からは導かれない。",
+      "refs": [
+        "hamasaki",
+        "yoshino"
+      ]
+    },
+    {
+      "id": "synthesis",
+      "heading": "人生を意味あるものとして経験するという問い",
+      "stance": "全体の整理",
+      "body": "意識の生活、必然性、演戯、全体と部分、儀式をつなぐと、福田が自由な選択だけでは説明できない生きがいの問題を考えていることが見えてくる。浜崎はこれを福田の保守思想と結び付けて評価するが、その政治的評価は評者の解釈として区別する。読者は人間観への理解と、そこから導く政治的な結論への賛否を別々に検討できる。",
+      "refs": [
+        "pub",
+        "hamasaki",
+        "yoshino"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "consciousness",
+      "name": "意識の生活",
+      "label": "現実の経験の意味",
+      "explanation": "生活を維持するだけでなく、その生活の意味を感じ取る次元。",
+      "example": "同じ仕事でも経験の意味が異なる。",
+      "sectionIds": [
+        "consciousness"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "necessity",
+      "name": "必然性",
+      "label": "冒頭の中心",
+      "explanation": "行為や出来事を、人生にとって意味のあるつながりとして感じること。",
+      "example": "準備してきた演奏会を迎える。",
+      "sectionIds": [
+        "necessity"
+      ],
+      "refs": [
+        "hamasaki"
+      ]
+    },
+    {
+      "id": "freedom",
+      "name": "自由",
+      "label": "比較の概念",
+      "explanation": "選択できることと生きがいがあることを区別する。",
+      "example": "予定のない休日と目標のある一日。",
+      "sectionIds": [
+        "necessity",
+        "individual"
+      ],
+      "refs": [
+        "hamasaki",
+        "yoshino"
+      ]
+    },
+    {
+      "id": "play",
+      "name": "演戯",
+      "label": "演劇と人間",
+      "explanation": "全体の中で自分の役割を形にする営みとして評論で説明される。",
+      "example": "合奏で自分の役割を果たす。",
+      "sectionIds": [
+        "role",
+        "whole"
+      ],
+      "refs": [
+        "hamasaki"
+      ]
+    },
+    {
+      "id": "individual",
+      "name": "個性",
+      "label": "関係と自己",
+      "explanation": "他者や場から切り離された個性をどう考えるか。",
+      "example": "一人で決められない役割がある。",
+      "sectionIds": [
+        "individual"
+      ],
+      "refs": [
+        "pub",
+        "yoshino"
+      ]
+    },
+    {
+      "id": "whole",
+      "name": "全体と部分",
+      "label": "人間の限界",
+      "explanation": "個人だけで自分を含む全体を支配できないという問い。",
+      "example": "合奏は一人の演奏だけでは成立しない。",
+      "sectionIds": [
+        "whole"
+      ],
+      "refs": [
+        "hamasaki"
+      ]
+    },
+    {
+      "id": "form",
+      "name": "型・儀式",
+      "label": "時間の節目",
+      "explanation": "自然や時間の秩序を経験する形式として論じられる。",
+      "example": "卒業式という説明例。",
+      "sectionIds": [
+        "ritual"
+      ],
+      "refs": [
+        "hamasaki",
+        "yoshino"
+      ]
+    },
+    {
+      "id": "meaning",
+      "name": "生きがい",
+      "label": "全体の問い",
+      "explanation": "必然性を感じる経験と関連づけられる。",
+      "example": "行為が過去と今を結びつける。",
+      "sectionIds": [
+        "necessity",
+        "synthesis"
+      ],
+      "refs": [
+        "hamasaki"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "necessity",
+      "to": "freedom",
+      "label": "選択と必然感の対比",
+      "refs": [
+        "hamasaki"
+      ]
+    },
+    {
+      "from": "necessity",
+      "to": "meaning",
+      "label": "生きがいとの関係",
+      "refs": [
+        "hamasaki"
+      ]
+    },
+    {
+      "from": "necessity",
+      "to": "play",
+      "label": "必然性を経験する営み",
+      "refs": [
+        "hamasaki"
+      ]
+    },
+    {
+      "from": "play",
+      "to": "whole",
+      "label": "全体における位置",
+      "refs": [
+        "hamasaki"
+      ]
+    },
+    {
+      "from": "play",
+      "to": "form",
+      "label": "型を通じた経験",
+      "refs": [
+        "hamasaki"
+      ]
+    },
+    {
+      "from": "freedom",
+      "to": "individual",
+      "label": "自由と孤独",
+      "refs": [
+        "yoshino"
+      ]
+    },
+    {
+      "from": "consciousness",
+      "to": "meaning",
+      "label": "生活の意味を問う",
+      "refs": [
+        "pub"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "life",
+      "title": "自由と生きがい",
+      "summary": "現実の生活と意味の経験。",
+      "sectionIds": [
+        "consciousness",
+        "necessity"
+      ],
+      "refs": [
+        "pub",
+        "hamasaki"
+      ]
+    },
+    {
+      "id": "relation",
+      "title": "演戯と個人の位置",
+      "summary": "個性、役割、全体と部分。",
+      "sectionIds": [
+        "role",
+        "individual",
+        "whole"
+      ],
+      "refs": [
+        "hamasaki",
+        "yoshino"
+      ]
+    },
+    {
+      "id": "time",
+      "title": "時間と型",
+      "summary": "儀式と生の意味を考える。",
+      "sectionIds": [
+        "ritual",
+        "synthesis"
+      ],
+      "refs": [
+        "hamasaki",
+        "yoshino"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "necessity",
+      "title": "自由と必然性",
+      "center": "necessity",
+      "members": [
+        "freedom",
+        "meaning",
+        "play"
+      ],
+      "note": "冒頭と公開評論からの整理。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "選択から意味の経験へ",
+      "steps": [
+        {
+          "label": "問い",
+          "text": "自由だけで生きがいを説明できるかを問う。",
+          "refs": [
+            "hamasaki"
+          ]
+        },
+        {
+          "label": "演戯",
+          "text": "全体の中の個人の位置を考える。",
+          "refs": [
+            "hamasaki"
+          ]
+        },
+        {
+          "label": "型",
+          "text": "生活の時間に意味を与える形式を考える。",
+          "refs": [
+            "hamasaki",
+            "yoshino"
+          ]
+        }
+      ],
+      "limit": "公開抜粋と二次解説の範囲。全編の論証は未確認。",
+      "refs": [
+        "hamasaki",
+        "yoshino"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "free",
+      "title": "選択肢の多さと意味のある行為",
+      "context": "予定のない休日と、準備を重ねた演奏会というガイド独自の例。",
+      "sides": [
+        {
+          "label": "自由な選択",
+          "support": "何をするかを選べる。",
+          "limit": "選択肢だけで意味や充実が生まれるとは限らない。",
+          "refs": [
+            "hamasaki"
+          ]
+        },
+        {
+          "label": "必然性の実感",
+          "support": "今の行為がそれまでの時間や関係につながると感じられる。",
+          "limit": "強制や不公正な条件を肯定する根拠ではない。",
+          "refs": [
+            "hamasaki",
+            "pub"
+          ]
+        }
+      ],
+      "synthesis": "自由の権利と生きがいの経験を別の問いとして考える。",
+      "sectionIds": [
+        "necessity",
+        "role"
+      ],
+      "refs": [
+        "hamasaki",
+        "pub"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "冒頭の抜粋では、生きがいは何と関連づけられるか。",
+      "a": "必然性を感じて生きる経験。",
+      "refs": [
+        "hamasaki"
+      ]
+    },
+    {
+      "q": "版元紹介が示す二つの生活の次元は何か。",
+      "a": "現実の生活と意識の生活。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "q": "演戯は単なる見栄と同じか。",
+      "a": "公開評論では全体の中で自分の位置を探る営みとして説明される。",
+      "refs": [
+        "hamasaki"
+      ]
+    },
+    {
+      "q": "福田の思想と浜崎の政治的評価は同じか。",
+      "a": "著者の記述と後代の評者による評価を区別する。",
+      "refs": [
+        "hamasaki"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "冒頭と問題設定",
+      "question": "自由と生きがい、意識の生活。",
+      "state": "版元・公開原文抜粋",
+      "refs": [
+        "pub",
+        "hamasaki"
+      ]
+    },
+    {
+      "label": "演戯・全体・儀式",
+      "question": "関係と意味のある時間。",
+      "state": "公開評論・全集参照の二次解説",
+      "refs": [
+        "hamasaki",
+        "yoshino"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "冒頭",
+      "title": "自由と必然性",
+      "sectionIds": [
+        "necessity",
+        "consciousness"
+      ],
+      "state": "partial",
+      "note": "冒頭の公開抜粋と版元概要。正確な章名は未取得。",
+      "refs": [
+        "hamasaki",
+        "pub"
+      ]
+    },
+    {
+      "part": "主題別整理 I",
+      "title": "演戯・個性・全体",
+      "sectionIds": [
+        "role",
+        "individual",
+        "whole"
+      ],
+      "state": "partial",
+      "note": "原著の章区分ではなく、公開評論からの主題整理。",
+      "refs": [
+        "hamasaki",
+        "yoshino"
+      ]
+    },
+    {
+      "part": "主題別整理 II",
+      "title": "型・儀式とまとめ",
+      "sectionIds": [
+        "ritual",
+        "synthesis"
+      ],
+      "state": "partial",
+      "note": "本文全編と章位置は未確認。",
+      "refs": [
+        "hamasaki",
+        "yoshino"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "consciousness",
+      "sectionId": "consciousness",
+      "claim": "版元紹介は現実の生活と意識の生活を区別する。",
+      "locator": "新潮社57行",
+      "refs": [
+        "pub",
+        "yoshino"
+      ]
+    },
+    {
+      "id": "necessity",
+      "sectionId": "necessity",
+      "claim": "冒頭では自由と必然性の実感が対比される。",
+      "locator": "文藝春秋PLUS41行",
+      "refs": [
+        "hamasaki",
+        "pub"
+      ]
+    },
+    {
+      "id": "role",
+      "sectionId": "role",
+      "claim": "浜崎は演戯と全体における個人の位置を関連づける。",
+      "locator": "同42行",
+      "refs": [
+        "hamasaki"
+      ]
+    },
+    {
+      "id": "individual",
+      "sectionId": "individual",
+      "claim": "吉野の作品論は自由と孤独の箇所を全集第3巻561頁から参照する。",
+      "locator": "吉野作品論48–51行",
+      "refs": [
+        "pub",
+        "yoshino"
+      ]
+    },
+    {
+      "id": "whole",
+      "sectionId": "whole",
+      "claim": "浜崎は個人と全体の関係を論じる。",
+      "locator": "文藝春秋PLUS44–46行",
+      "refs": [
+        "hamasaki"
+      ]
+    },
+    {
+      "id": "ritual",
+      "sectionId": "ritual",
+      "claim": "浜崎は祭日・儀式と必然感を関連づける。",
+      "locator": "同46行、吉野作品論287–320行",
+      "refs": [
+        "hamasaki",
+        "yoshino"
+      ]
+    },
+    {
+      "id": "synthesis",
+      "sectionId": "synthesis",
+      "claim": "浜崎は福田の人間観を保守思想と結びつけて評価する。",
+      "locator": "文藝春秋PLUS51行",
+      "refs": [
+        "pub",
+        "hamasaki",
+        "yoshino"
+      ]
+    }
+  ],
+  "gaps": [
+    "対象版全文、正確な章題と章区分、原文全体の論証は未取得。",
+    "版元176頁とNDL改版174頁は差があるため頁数を固定しない。",
+    "評論家の政治的評価と福田の人間論、ガイド独自の説明例を区別する。"
+  ],
+  "seo": {
+    "title": "福田恆存『人間・この劇的なるもの』要約・解説｜自由と必然性、演戯",
+    "description": "福田恆存『人間・この劇的なるもの』の要旨を公開原文抜粋と評論から整理。自由と必然性、意識の生活、演戯、個性、全体と部分、儀式の関係を具体例で解説します。",
+    "primaryKeyword": "人間 この劇的なるもの",
+    "intro": "自由に選べることと、生きている実感を得ることは同じなのか。福田の人間論を主題別に考えます。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語",
+    "suggestSource": "Google候補8/8成功4件、要約・解説各3ヒット",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。",
+    "keywords": [
+      {
+        "keyword": "人間 この劇的なるもの",
+        "normalized": "人間 この 劇 的 なる もの",
+        "monthlySearches": 480,
+        "adsCompetitionIndex": 20,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "書名・理解の検索意図"
+      },
+      {
+        "keyword": "福田恆存 人間 この劇的なるもの",
+        "normalized": "福田 恆存 人間 この 劇 的 なる もの",
+        "monthlySearches": 90,
+        "adsCompetitionIndex": 15,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "書名・理解の検索意図"
+      },
+      {
+        "keyword": "人間 この劇的なるもの 要約",
+        "normalized": "人間 この 劇 的 なる もの 要約",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 3,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "書名・理解の検索意図"
+      },
+      {
+        "keyword": "人間 この劇的なるもの 解説",
+        "normalized": "人間 この 劇 的 なる もの 解説",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 4,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "書名・理解の検索意図"
+      },
+      {
+        "keyword": "人間 この劇的なるもの 福田恆存",
+        "normalized": "人間 この 劇 的 なる もの 福田 恆存",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "人間 この劇的なるもの あらすじ",
+        "normalized": "人間 この 劇 的 なる もの あらすじ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "人間 この劇的なるもの 福田恒存",
+        "normalized": "人間 この 劇 的 なる もの 福田 恒 存",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "人間 この劇的なるもの 演技",
+        "normalized": "人間 この 劇 的 なる もの 演技",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "人間 この劇的なるもの 要約",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "概念",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "主題区分",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-consciousness",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "生きることと、生きていることを実感すること",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-necessity",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "自由に選べるだけでは、生きがいは得られないのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-role",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "演戯は単なる嘘や見栄ではない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-individual",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "個性は、他者との関係から切り離せるか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-whole",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "自分の人生のすべてを自分だけで決めることはできない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-ritual",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "儀式は日常の時間に区切りを与える",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-synthesis",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "人生を意味あるものとして経験するという問い",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-consciousness",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "意識の生活",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-necessity",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "必然性",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-freedom",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "自由",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-play",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "演戯",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-individual",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "個性",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-whole",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "全体と部分",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-form",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "型・儀式",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-meaning",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "生きがい",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-life",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "自由と生きがい",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-relation",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "演戯と個人の位置",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-time",
+        "keyword": "人間 この劇的なるもの",
+        "intent": "時間と型",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.shinchosha.co.jp/book/121602/",
+        "note": "版元・書誌・公開評論。検索順位未確認。"
+      },
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000009257781",
+        "note": "版元・書誌・公開評論。検索順位未確認。"
+      },
+      {
+        "url": "https://bunshun.jp/bungeishunju/articles/h7580",
+        "note": "版元・書誌・公開評論。検索順位未確認。"
+      },
+      {
+        "url": "https://tsuneariyomukai.dousetsu.com/ShowLetter.html",
+        "note": "版元・書誌・公開評論。検索順位未確認。"
+      }
+    ],
+    "angle": "冒頭の自由と必然性を出発点に、演戯と全体、型の関係を説明する。"
+  }
+}

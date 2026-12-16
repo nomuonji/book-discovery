@@ -1,0 +1,1092 @@
+{
+  "slug": "sakuraba-lollypop-or-a-bullet",
+  "title": "砂糖菓子の弾丸は撃ちぬけない",
+  "author": "桜庭一樹",
+  "isbn": "9784044281045",
+  "edition": "角川文庫（2009年）",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "2009年角川文庫版を対象に、版元紹介・書誌・公開書評を照合した全体のあらすじと解釈。本文全編、正確な章題・ページ位置は未取得。便宜上主要展開に区分する。虐待と子供の死に触れる。ネタバレあり。",
+  "question": "二人の少女が望む生き方はなぜ異なり、友情だけでは変えられないものは何か。",
+  "thesis": "なぎさが求める実際の自立手段と、藻屑の空想や言葉を対比し、子供が生きるために必要な安全と選択肢を問う。悲劇を先に示す構成が、二人の日常の読み方を変える。",
+  "thesisRefs": [
+    "ebook",
+    "review",
+    "plot"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "砂糖菓子の弾丸は撃ちぬけない A Lollypop or A Bullet",
+      "publisher": "KADOKAWA",
+      "url": "https://www.kadokawa.co.jp/product/200809000378/",
+      "type": "版元紹介",
+      "evidenceClass": "書誌・作品概要",
+      "accessNote": "角川文庫の作品紹介。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "first",
+      "title": "砂糖菓子の弾丸は撃ちぬけない",
+      "publisher": "KADOKAWA",
+      "url": "https://www.kadokawa.co.jp/product/200408000150/",
+      "type": "初版紹介",
+      "evidenceClass": "刊行情報・作品概要",
+      "accessNote": "富士見ミステリー文庫の初版紹介。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "ebook",
+      "title": "砂糖菓子の弾丸は撃ちぬけない",
+      "publisher": "KADOKAWA",
+      "url": "https://www.kadokawa.co.jp/product/201274000185/",
+      "type": "電子版紹介",
+      "evidenceClass": "作品概要",
+      "accessNote": "二人の少女、実弾と砂糖菓子の弾丸の対比。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "ndl",
+      "title": "砂糖菓子の弾丸は撃ちぬけない",
+      "publisher": "国立国会図書館",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000010057023",
+      "type": "書誌",
+      "evidenceClass": "版の確認",
+      "accessNote": "2009年角川文庫。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "review",
+      "title": "『砂糖菓子の弾丸は撃ちぬけない』の紹介",
+      "publisher": "ホンシェルジュ",
+      "url": "https://honcierge.jp/articles/shelf_story/12230",
+      "type": "書評",
+      "evidenceClass": "二次資料",
+      "accessNote": "主要人物・展開と題名の解釈。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "plot",
+      "title": "砂糖菓子の弾丸は撃ちぬけない",
+      "publisher": "よなよな書房",
+      "url": "https://hyakuhon.com/novel/lollypop/",
+      "type": "書評",
+      "evidenceClass": "二次資料",
+      "accessNote": "結末を含む主要展開。本文の逐語照合は未実施。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "opening",
+      "heading": "最初に悲劇を知らせる物語",
+      "stance": "導入｜結末を含む",
+      "body": "冒頭で少女の死が示され、物語はそこに至る経緯をたどる。中心人物の山田なぎさは、地方の町で暮らす中学生である。読者は結末の予告を知ったうえで、なぎさと転校生の海野藻屑が出会った日々を読むことになる。何が起きるのかだけでなく、なぜ防げなかったのかが重要な問いになる。",
+      "refs": [
+        "pub",
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "id": "nagisa",
+      "heading": "なぎさが欲しいのは、生活を変えられる力",
+      "stance": "前半｜経済的自立",
+      "body": "なぎさは空想よりも自分の生活を支えられる実際の力を求め、将来は自衛官になることを考えている。家庭には母と兄がいる。彼女の現実志向は、将来の選択肢を増やしたいという切実さと結びついている。軍事的な力そのものを勧める話としてではなく、自立のための手段を求める少女の視点として読む。",
+      "refs": [
+        "ebook",
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "id": "mokuzu",
+      "heading": "藻屑が人魚だと語る理由を考える",
+      "stance": "前半｜空想と現実",
+      "body": "転校生の海野藻屑は自分が人魚だと語り、なぎさに近づく。彼女の言葉と実際の生活には食い違いがある。最初は理解しがたい言動に見えても、家庭での苦しさが次第に見えてくる。人魚という語りは、現実を別の形で語り直す手段として解釈できるが、特定の心理状態を診断する根拠ではない。",
+      "refs": [
+        "pub",
+        "ebook",
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "id": "friendship",
+      "heading": "相手を理解することと、救えることの違い",
+      "stance": "中盤｜二人の関係",
+      "body": "なぎさは藻屑の言動に困惑しながらも、しだいに彼女に関わるようになる。藻屑が抱える家庭の問題は、友人一人の努力では解決しにくい。二人の距離が縮まることと、子供が置かれている危険から離れられることは別である。友情だけで問題が解決するという物語ではない。",
+      "refs": [
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "id": "ending",
+      "heading": "結末：二人の選択肢は同じではなかった",
+      "stance": "終盤｜ネタバレ",
+      "body": "藻屑は父親による虐待の末に命を奪われ、冒頭で示された悲劇へと物語がつながる。なぎさは生き残るが、藻屑が生き延びられなかった事実が残る。虐待の責任は加害者にあり、被害を受けた子供の性格や空想に原因を求めるべきではない。二人の違いを、生きるための資源や安全な選択肢の違いとして考えることができる。",
+      "refs": [
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "id": "title",
+      "heading": "実弾と砂糖菓子の弾丸は何を意味するか",
+      "stance": "全体｜題名の比喩",
+      "body": "なぎさが求める実弾は、自立や生活を支える現実の手段として読める。藻屑の砂糖菓子の弾丸は、空想や言葉を通じて自分の世界を守ろうとするものとして読める。ただし空想が無価値だという結論ではない。言葉が心を支えることと、危険を取り除くために必要な資源や保護があることは別だ、という対比が作品の核心になる。",
+      "refs": [
+        "ebook",
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "id": "structure",
+      "heading": "結末を先に知るからこそ、日常の意味が変わる",
+      "stance": "全体｜語りの構成",
+      "body": "悲劇を先に示す構成では、読者は二人の会話や関係を、結末を知らない登場人物とは違う位置から読む。何気ない言動にも後から意味を見いだすことがある。ただし、後知恵によって危険が最初から明白だったと考え、周囲の子供に責任を負わせてはならない。結末に至る事情を考えるための構成として理解する。",
+      "refs": [
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "子供の自由には、環境による制約がある",
+      "stance": "全体｜作品の問い",
+      "body": "二人の少女を対比すると、本人の意志だけでは生活の条件を決められないことが見えてくる。自立への希望、空想、友情にはそれぞれ意味があるが、安全な生活を保障するものとは限らない。これは本ガイドの解釈であり、作家本人の意図を確定したものではない。",
+      "refs": [
+        "pub",
+        "ebook",
+        "review"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "nagisa",
+      "name": "山田なぎさ",
+      "label": "語りの中心人物",
+      "explanation": "自立のための現実的な手段を求める中学生。",
+      "example": "将来の職業を考える。",
+      "sectionIds": [
+        "nagisa",
+        "friendship"
+      ],
+      "refs": [
+        "ebook",
+        "review"
+      ]
+    },
+    {
+      "id": "mokuzu",
+      "name": "海野藻屑",
+      "label": "転校生",
+      "explanation": "人魚だと語る少女。家庭での苦しさが次第に見えてくる。",
+      "example": "空想による現実の語り直し。",
+      "sectionIds": [
+        "mokuzu",
+        "ending"
+      ],
+      "refs": [
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "id": "brother",
+      "name": "なぎさの兄",
+      "label": "家族",
+      "explanation": "なぎさと同じ家庭に暮らす人物。",
+      "example": "少女の生活環境を理解する手がかり。",
+      "sectionIds": [
+        "nagisa"
+      ],
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "id": "father",
+      "name": "藻屑の父",
+      "label": "家庭内の加害者",
+      "explanation": "藻屑の安全を脅かす加害者。",
+      "example": "虐待の責任を子供に帰さない。",
+      "sectionIds": [
+        "ending"
+      ],
+      "refs": [
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "id": "real",
+      "name": "実弾",
+      "label": "題名の対照概念",
+      "explanation": "なぎさが求める自立や生活を支える手段として読める。",
+      "example": "将来の収入と選択肢。",
+      "sectionIds": [
+        "nagisa",
+        "title"
+      ],
+      "refs": [
+        "ebook",
+        "review"
+      ]
+    },
+    {
+      "id": "sugar",
+      "name": "砂糖菓子の弾丸",
+      "label": "題名の比喩",
+      "explanation": "藻屑の空想や言葉による自己防衛として読める。",
+      "example": "人魚という語り。",
+      "sectionIds": [
+        "mokuzu",
+        "title"
+      ],
+      "refs": [
+        "ebook",
+        "review"
+      ]
+    },
+    {
+      "id": "friend",
+      "name": "友情",
+      "label": "二人の関係",
+      "explanation": "相手に関わることと安全を保障することは違う。",
+      "example": "なぎさが藻屑を理解しようとする。",
+      "sectionIds": [
+        "friendship"
+      ],
+      "refs": [
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "id": "agency",
+      "name": "選択肢",
+      "label": "比較の概念",
+      "explanation": "生活環境によって実際に選べる行動が制約される。",
+      "example": "自立への希望と危険から離れる条件。",
+      "sectionIds": [
+        "ending",
+        "limits"
+      ],
+      "refs": [
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "id": "narration",
+      "name": "結末の先出し",
+      "label": "語りの構成",
+      "explanation": "悲劇を予告し、その経緯をたどる。",
+      "example": "結末を知る読者と登場人物の認識の違い。",
+      "sectionIds": [
+        "opening",
+        "structure"
+      ],
+      "refs": [
+        "plot",
+        "review"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "nagisa",
+      "to": "mokuzu",
+      "label": "二人の関係",
+      "refs": [
+        "review"
+      ]
+    },
+    {
+      "from": "nagisa",
+      "to": "brother",
+      "label": "家族",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "from": "mokuzu",
+      "to": "father",
+      "label": "家庭内の加害関係",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "from": "nagisa",
+      "to": "real",
+      "label": "自立の手段",
+      "refs": [
+        "ebook"
+      ]
+    },
+    {
+      "from": "mokuzu",
+      "to": "sugar",
+      "label": "空想と言葉",
+      "refs": [
+        "ebook"
+      ]
+    },
+    {
+      "from": "nagisa",
+      "to": "friend",
+      "label": "友情",
+      "refs": [
+        "review"
+      ]
+    },
+    {
+      "from": "mokuzu",
+      "to": "friend",
+      "label": "友情",
+      "refs": [
+        "review"
+      ]
+    },
+    {
+      "from": "real",
+      "to": "sugar",
+      "label": "題名の対照",
+      "refs": [
+        "ebook"
+      ]
+    },
+    {
+      "from": "nagisa",
+      "to": "agency",
+      "label": "自立への希望",
+      "refs": [
+        "review"
+      ]
+    },
+    {
+      "from": "mokuzu",
+      "to": "agency",
+      "label": "選択肢の制約",
+      "refs": [
+        "plot"
+      ]
+    },
+    {
+      "from": "narration",
+      "to": "mokuzu",
+      "label": "結末の予告",
+      "refs": [
+        "plot"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "characters",
+      "title": "二人の少女の違い",
+      "summary": "なぎさの現実志向と藻屑の空想。",
+      "sectionIds": [
+        "nagisa",
+        "mokuzu",
+        "title"
+      ],
+      "refs": [
+        "ebook",
+        "review"
+      ]
+    },
+    {
+      "id": "relationship",
+      "title": "友情と生活環境",
+      "summary": "理解と安全、子供の選択肢の制約。",
+      "sectionIds": [
+        "friendship",
+        "ending",
+        "limits"
+      ],
+      "refs": [
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "id": "narrative",
+      "title": "結末を先に示す物語",
+      "summary": "読者の認識と登場人物の時間。",
+      "sectionIds": [
+        "opening",
+        "structure"
+      ],
+      "refs": [
+        "review",
+        "plot"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "meet",
+      "when": "出会い",
+      "event": "なぎさの学校に藻屑が転校してくる。",
+      "meaning": "異なる生き方の少女が出会う。",
+      "refs": [
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "id": "talk",
+      "when": "交流",
+      "event": "藻屑は人魚だと語り、なぎさは困惑する。",
+      "meaning": "空想と現実の対比が示される。",
+      "refs": [
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "id": "close",
+      "when": "関係の変化",
+      "event": "なぎさは藻屑に関わり、家庭の問題が見えてくる。",
+      "meaning": "友情と環境の制約が重なる。",
+      "refs": [
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "id": "loss",
+      "when": "悲劇",
+      "event": "藻屑が虐待の末に亡くなる。",
+      "meaning": "冒頭の予告につながる。",
+      "refs": [
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "id": "after",
+      "when": "結末",
+      "event": "なぎさは生き残り、藻屑の死が残る。",
+      "meaning": "生きるための条件を問う。",
+      "refs": [
+        "review",
+        "plot"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "pair",
+      "title": "二人の少女と生きる手段",
+      "center": "mokuzu",
+      "members": [
+        "nagisa",
+        "sugar",
+        "friend",
+        "agency",
+        "father"
+      ],
+      "note": "友情・空想・家庭環境を区別する。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "題名から結末を理解する",
+      "steps": [
+        {
+          "label": "対照",
+          "text": "なぎさは自立の手段を求め、藻屑は空想を語る。",
+          "refs": [
+            "ebook",
+            "review"
+          ]
+        },
+        {
+          "label": "関係",
+          "text": "二人が関わることで家庭の問題が見えてくる。",
+          "refs": [
+            "review",
+            "plot"
+          ]
+        },
+        {
+          "label": "限界",
+          "text": "友情や言葉だけで危険な環境を変えられるとは限らない。",
+          "refs": [
+            "review",
+            "plot"
+          ]
+        }
+      ],
+      "limit": "公開資料からの読解であり、作家の意図を断定するものではない。",
+      "refs": [
+        "ebook",
+        "review",
+        "plot"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "girls",
+      "title": "なぎさと藻屑の対照",
+      "context": "二人が生きるために求めるものを比較する。",
+      "sides": [
+        {
+          "label": "なぎさ",
+          "support": "将来の仕事や自立のための現実的な手段を求める。",
+          "limit": "自分の選択で他人の安全を保障できるとは限らない。",
+          "refs": [
+            "ebook",
+            "review"
+          ]
+        },
+        {
+          "label": "藻屑",
+          "support": "人魚という空想を語り、現実との距離を作る。",
+          "limit": "空想や言葉だけで危険な環境から離れることは難しい。",
+          "refs": [
+            "ebook",
+            "plot"
+          ]
+        }
+      ],
+      "synthesis": "二人の生存の違いを性格の優劣ではなく、環境と利用できる選択肢から考える。",
+      "sectionIds": [
+        "nagisa",
+        "mokuzu",
+        "ending",
+        "title"
+      ],
+      "refs": [
+        "ebook",
+        "review",
+        "plot"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "中心となる二人の少女は誰か。",
+      "a": "山田なぎさと海野藻屑。",
+      "refs": [
+        "pub",
+        "review"
+      ]
+    },
+    {
+      "q": "実弾と砂糖菓子の弾丸の違いをどう読めるか。",
+      "a": "自立のための現実的な手段と、空想や言葉で自分を支える手段の対比。",
+      "refs": [
+        "ebook",
+        "review"
+      ]
+    },
+    {
+      "q": "結末を先に示すことにはどんな効果があるか。",
+      "a": "読者は悲劇を知ったうえで二人の日常とその経緯を読み直す。",
+      "refs": [
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "q": "藻屑の死の責任をどこに求めるべきか。",
+      "a": "虐待の責任は加害者にあり、被害を受けた子供に帰すべきではない。",
+      "refs": [
+        "plot",
+        "review"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "導入・前半",
+      "question": "二人の出会いと対比。",
+      "state": "版元・公開書評による概略",
+      "refs": [
+        "pub",
+        "ebook",
+        "review"
+      ]
+    },
+    {
+      "label": "中盤・終盤",
+      "question": "友情と家庭環境、悲劇。",
+      "state": "公開書評の主要展開",
+      "refs": [
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "label": "全体",
+      "question": "題名・語り・選択肢の意味。",
+      "state": "資料に基づくガイド独自の比較",
+      "refs": [
+        "ebook",
+        "review",
+        "plot"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "導入",
+      "title": "結末の予告",
+      "sectionIds": [
+        "opening",
+        "structure"
+      ],
+      "state": "partial",
+      "note": "本ガイドによる主要展開の区分。原著の章題・ページ位置ではない。",
+      "refs": [
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "part": "前半",
+      "title": "出会いと二人の対比",
+      "sectionIds": [
+        "nagisa",
+        "mokuzu",
+        "title"
+      ],
+      "state": "partial",
+      "note": "本ガイドによる主要展開の区分。原著の章題・ページ位置ではない。",
+      "refs": [
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "part": "中盤",
+      "title": "友情と家庭の問題",
+      "sectionIds": [
+        "friendship"
+      ],
+      "state": "partial",
+      "note": "本ガイドによる主要展開の区分。原著の章題・ページ位置ではない。",
+      "refs": [
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "part": "終盤",
+      "title": "悲劇と残された問い",
+      "sectionIds": [
+        "ending",
+        "limits"
+      ],
+      "state": "partial",
+      "note": "本ガイドによる主要展開の区分。原著の章題・ページ位置ではない。",
+      "refs": [
+        "review",
+        "plot"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "opening",
+      "sectionId": "opening",
+      "claim": "冒頭で悲劇が示され、そこに至る経緯を描く。",
+      "locator": "版元の内容紹介、公開書評の該当展開。本文逐語照合・章位置未確認。解釈はガイド独自。",
+      "refs": [
+        "pub",
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "id": "nagisa",
+      "sectionId": "nagisa",
+      "claim": "なぎさは将来自衛官になることを考える。",
+      "locator": "版元の内容紹介、公開書評の該当展開。本文逐語照合・章位置未確認。解釈はガイド独自。",
+      "refs": [
+        "ebook",
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "id": "mokuzu",
+      "sectionId": "mokuzu",
+      "claim": "藻屑は自分を人魚だと語る。",
+      "locator": "版元の内容紹介、公開書評の該当展開。本文逐語照合・章位置未確認。解釈はガイド独自。",
+      "refs": [
+        "pub",
+        "ebook",
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "id": "friendship",
+      "sectionId": "friendship",
+      "claim": "二人の関係と家庭の問題が展開する。",
+      "locator": "版元の内容紹介、公開書評の該当展開。本文逐語照合・章位置未確認。解釈はガイド独自。",
+      "refs": [
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "id": "ending",
+      "sectionId": "ending",
+      "claim": "藻屑が虐待の末に亡くなる。",
+      "locator": "版元の内容紹介、公開書評の該当展開。本文逐語照合・章位置未確認。解釈はガイド独自。",
+      "refs": [
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "id": "title",
+      "sectionId": "title",
+      "claim": "実弾と砂糖菓子の弾丸が対照をなす。",
+      "locator": "版元の内容紹介、公開書評の該当展開。本文逐語照合・章位置未確認。解釈はガイド独自。",
+      "refs": [
+        "ebook",
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "id": "structure",
+      "sectionId": "structure",
+      "claim": "結末の先出しによって日常の読み方が変わる。",
+      "locator": "版元の内容紹介、公開書評の該当展開。本文逐語照合・章位置未確認。解釈はガイド独自。",
+      "refs": [
+        "review",
+        "plot"
+      ]
+    },
+    {
+      "id": "limits",
+      "sectionId": "limits",
+      "claim": "子供の選択肢という観点で比較できる。",
+      "locator": "版元の内容紹介、公開書評の該当展開。本文逐語照合・章位置未確認。解釈はガイド独自。",
+      "refs": [
+        "pub",
+        "ebook",
+        "review"
+      ]
+    }
+  ],
+  "gaps": [
+    "対象版本文全編、章題、発言の逐語・ページ位置は未取得。",
+    "作家本人の意図や登場人物の医学的な状態は断定しない。"
+  ],
+  "seo": {
+    "title": "桜庭一樹『砂糖菓子の弾丸は撃ちぬけない』あらすじ・解説｜結末と題名の意味",
+    "description": "桜庭一樹『砂糖菓子の弾丸は撃ちぬけない』のあらすじと結末を整理。なぎさと藻屑の違い、実弾と砂糖菓子の比喩、友情と家庭環境、物語の構成を解説します。",
+    "primaryKeyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+    "intro": "自立を望むなぎさと、人魚だと語る藻屑。二人の出会いから結末までを整理し、題名の意味を考えます。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語照合",
+    "suggestSource": "Google候補8/8成功、13候補、解説5・あらすじ1ヒット",
+    "competitionNote": "広告競合は自然検索難易度ではない。表記違いの数値は合算しない。月別系列なしの0は未計測。",
+    "keywords": [
+      {
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "normalized": "砂糖 菓子 の 弾丸 は 撃ち ぬけ ない あらすじ",
+        "monthlySearches": 590,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 1,
+        "role": "primary",
+        "reason": "小説の筋を知る検索意図"
+      },
+      {
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない",
+        "normalized": "砂糖 菓子 の 弾丸 は 撃ち ぬけ ない",
+        "monthlySearches": 8100,
+        "adsCompetitionIndex": 6,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "書名・漫画版等も含む"
+      },
+      {
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない 解説",
+        "normalized": "砂糖 菓子 の 弾丸 は 撃ち ぬけ ない 解説",
+        "monthlySearches": 170,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 5,
+        "role": "secondary",
+        "reason": "作品の意味"
+      },
+      {
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない 考察",
+        "normalized": "砂糖 菓子 の 弾丸 は 撃ち ぬけ ない 考察",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "比較と解釈"
+      },
+      {
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない 結末",
+        "normalized": "砂糖 菓子 の 弾丸 は 撃ち ぬけ ない 結末",
+        "monthlySearches": 90,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "結末の理解"
+      },
+      {
+        "keyword": "砂糖菓子の弾丸は撃ち抜けない",
+        "normalized": "砂糖 菓子 の 弾丸 は 撃ち 抜け ない",
+        "monthlySearches": 480,
+        "adsCompetitionIndex": 5,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "表記違い・合算しない"
+      },
+      {
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない 意味",
+        "normalized": "砂糖 菓子 の 弾丸 は 撃ち ぬけ ない 意味",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない 桜庭一樹",
+        "normalized": "砂糖 菓子 の 弾丸 は 撃ち ぬけ ない 桜庭 一樹",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "人物と概念",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "主要展開",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "時系列",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない 解説",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-opening",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "最初に悲劇を知らせる物語",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-nagisa",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "なぎさが欲しいのは、生活を変えられる力",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-mokuzu",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "藻屑が人魚だと語る理由を考える",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-friendship",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "相手を理解することと、救えることの違い",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-ending",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない 結末",
+        "intent": "結末：二人の選択肢は同じではなかった",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-title",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない 解説",
+        "intent": "実弾と砂糖菓子の弾丸は何を意味するか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-structure",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "結末を先に知るからこそ、日常の意味が変わる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-limits",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "子供の自由には、環境による制約がある",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-nagisa",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "山田なぎさ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-mokuzu",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "海野藻屑",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-brother",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "なぎさの兄",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-father",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "藻屑の父",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-real",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "実弾",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-sugar",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "砂糖菓子の弾丸",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-friend",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "友情",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-agency",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "選択肢",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-narration",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "結末の先出し",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-characters",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "二人の少女の違い",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-relationship",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "友情と生活環境",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-narrative",
+        "keyword": "砂糖菓子の弾丸は撃ちぬけない あらすじ",
+        "intent": "結末を先に示す物語",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.kadokawa.co.jp/product/200809000378/",
+        "note": "版元・書誌・作品紹介。検索順位未確認。"
+      },
+      {
+        "url": "https://www.kadokawa.co.jp/product/200408000150/",
+        "note": "版元・書誌・作品紹介。検索順位未確認。"
+      },
+      {
+        "url": "https://www.kadokawa.co.jp/product/201274000185/",
+        "note": "版元・書誌・作品紹介。検索順位未確認。"
+      },
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000010057023",
+        "note": "版元・書誌・作品紹介。検索順位未確認。"
+      },
+      {
+        "url": "https://honcierge.jp/articles/shelf_story/12230",
+        "note": "版元・書誌・作品紹介。検索順位未確認。"
+      },
+      {
+        "url": "https://hyakuhon.com/novel/lollypop/",
+        "note": "版元・書誌・作品紹介。検索順位未確認。"
+      }
+    ],
+    "angle": "原作小説を対象に結末を含む短いあらすじ、少女二人の対比、子供の選択肢を分けて説明する。"
+  }
+}

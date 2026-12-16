@@ -1,0 +1,983 @@
+{
+  "slug": "kosaka-international-politics",
+  "title": "国際政治 恐怖と希望",
+  "author": "高坂正堯",
+  "isbn": "9784121801081",
+  "edition": "中公新書108・2017年改版",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "全五区分の目次、版元概要、佐藤優の書評に掲載された序章の原文抜粋を基にした入門。対象版の全編未取得。三体系と歴史例は抜粋で確認、各章の具体的な論証・政策提言は未確認。架空例は本ガイドの説明であり、現代の政策評価ではない。",
+  "question": "国際政治で対立と協力が同時に生じるのはなぜか。",
+  "thesis": "国家間の関係を力・利益・価値の三面から捉える。どれか一面だけで平和の条件を判断せず、軍備、経済交流、国際機構が関わる問題を考える。",
+  "thesisRefs": [
+    "sato",
+    "pub",
+    "toc"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "国際政治 改版 恐怖と希望",
+      "publisher": "中央公論新社",
+      "url": "https://www.chuko.co.jp/shinsho/2017/10/180108.html",
+      "type": "版元紹介",
+      "evidenceClass": "概要・書誌",
+      "accessNote": "検索表示で軍縮・経済交流・国際機構の扱いを確認。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "catalog",
+      "title": "国際政治 : 恐怖と希望",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BB24679852",
+      "type": "図書館書誌",
+      "evidenceClass": "書誌情報",
+      "accessNote": "2017年改版、中公新書108。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "toc",
+      "title": "国際政治―恐怖と希望 改版",
+      "publisher": "楽天ブックス",
+      "url": "https://books.rakuten.co.jp/rb/15179387/",
+      "type": "書籍目次",
+      "evidenceClass": "構成",
+      "accessNote": "序章・三章・終章の目次。本文未取得。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "sato",
+      "title": "複雑怪奇な国際政治を冷静に分析／『国際政治』高坂正堯",
+      "publisher": "文藝春秋PLUS／佐藤優",
+      "url": "https://bunshun.jp/bungeishunju/articles/h3833",
+      "type": "書評・原文抜粋",
+      "evidenceClass": "限定的な原文資料",
+      "accessNote": "33–41行。三体系の説明と1939年の独ソ不可侵条約についての本書の記述を確認。2022年の書評者の現状分析は本書の記述と区別。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "old",
+      "title": "国際政治 : 恐怖と希望",
+      "publisher": "版元ドットコム",
+      "url": "https://www.hanmoto.com/bd/isbn/9784121001085",
+      "type": "旧版書誌・目次",
+      "evidenceClass": "構成",
+      "accessNote": "1966年旧版の書誌・目次。改版の本文の同一性は未確認。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "levels",
+      "heading": "一つの国を三つの面から見る",
+      "stance": "序章｜問題への視角",
+      "body": "国家間の関係は、軍事などの力、経済などの利害、政治的理念や価値という異なる面を持つ。高坂はこれらが重なって平和の問題を複雑にすると考える。たとえば二国が同じ政治理念を共有していても、貿易交渉では対立することがある。友好国か敵対国かという一語だけでは、関係全体を説明できない。",
+      "refs": [
+        "sato",
+        "pub"
+      ]
+    },
+    {
+      "id": "case",
+      "heading": "理念が対立していても、外交上の合意はありうる",
+      "stance": "序章｜歴史的な例",
+      "body": "書評に掲載された本書の抜粋では、1939年の独ソ不可侵条約に対する日本政府の驚きが取り上げられる。反共産主義を掲げるドイツがソ連との協定を結んだことは、理念だけで外交を捉える見方の限界を示す。協定の成立を説明することと、両政権の行為を正当化することは別である。",
+      "refs": [
+        "sato"
+      ]
+    },
+    {
+      "id": "arms",
+      "heading": "軍備があるから平和になる、とも、なくせば平和になる、とも限らない",
+      "stance": "第1章｜軍備と平和",
+      "body": "目次では勢力均衡、軍備縮小、軍備規制が並ぶ。軍備は攻撃を思いとどまらせる手段にも、相手に不安を与える要因にもなる。例えば架空の二国がともに防御を理由に軍備を増やせば、相手は攻撃の準備と受け取るかもしれない。軍備の効果は相互の判断や制度にも関係する。これは章題から考えるための説明例であり、著者の個別政策提言を再現したものではない。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "trade",
+      "heading": "貿易で利益を得ることと、政治的な信頼は別",
+      "stance": "第2章｜経済交流と平和",
+      "body": "目次は経済と権力政治の結びつき、それらを分離する問題、自己利益と相互利益を扱う。架空の二国が互いに必要な品物を売買すれば、取引を続ける動機が生まれる。しかし取引への依存が一方に偏れば、圧力を受けることもある。経済交流が平和に寄与する条件を考えるための例で、交流の効果を常に肯定するものではない。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "organization",
+      "heading": "国際機構の存在と、決定を実行できることは違う",
+      "stance": "第3章｜国際機構と平和",
+      "body": "この章は強制力、世論、国際連合を扱う。国同士が合意する場があっても、合意を実行する能力や意思がなければ問題は残る。一方、強制力だけを見れば、交渉の場や情報共有が果たす役割を見落とす。国際機構を万能とも無意味とも決めつけず、何が可能なのかを具体的に考える入口となる。個々の国連制度に関する著者の論証は本文未取得のため未確認。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "domestic",
+      "heading": "国際社会と国内の制度を切り離さない",
+      "stance": "終章｜平和国家と国際秩序",
+      "body": "終章の目次には国内体制と国際社会の関係、現実への対処が含まれる。外交の選択には国内の制度、世論、経済的な負担も関わりうる。例えば国際合意を結べても国内の実施が難しければ、実際の効果は限られる。国内政治と外交を結び付けて考えるための説明であり、特定の政体に関する高坂の評価を断定しない。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "hope",
+      "heading": "現実を認識することと、現状を肯定することは別",
+      "stance": "全体｜恐怖と希望",
+      "body": "力が関わる現実を見ないまま平和を願っても、望む結果に至るとは限らない。他方で力だけに注目すれば、利益の調整や共有できる価値を使った協力の可能性を見落とす。本書の三体系を使えば、何を変えられず、何を調整できるのかを考える出発点が得られる。",
+      "refs": [
+        "sato",
+        "pub"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "冷戦期の入門書を現代に使うときの注意",
+      "stance": "全体｜読み方",
+      "body": "本書は1966年の著作であり、2017年の改版を対象とする。現在の国際関係には当時と異なる軍事技術、供給網、制度がある。三体系は問いを立てる枠組みとして使い、現在の国別の政策や数値は別途検証する必要がある。書評者による2022年の政策評価も高坂自身の記述とは区別する。",
+      "refs": [
+        "old",
+        "catalog",
+        "sato"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "power",
+      "name": "力の体系",
+      "label": "安全保障・影響力",
+      "explanation": "国家が互いに行動を制約しうる能力。",
+      "example": "同盟や軍備を考える。",
+      "sectionIds": [
+        "levels",
+        "arms"
+      ],
+      "refs": [
+        "sato",
+        "toc"
+      ]
+    },
+    {
+      "id": "interest",
+      "name": "利益の体系",
+      "label": "経済・利害",
+      "explanation": "国家間で一致も対立もする利害。",
+      "example": "貿易で利益を共有する。",
+      "sectionIds": [
+        "levels",
+        "trade"
+      ],
+      "refs": [
+        "sato",
+        "toc"
+      ]
+    },
+    {
+      "id": "value",
+      "name": "価値の体系",
+      "label": "理念・規範",
+      "explanation": "政治的理念や価値をめぐる関係。",
+      "example": "価値を共有しても経済上対立することがある。",
+      "sectionIds": [
+        "levels",
+        "case"
+      ],
+      "refs": [
+        "sato"
+      ]
+    },
+    {
+      "id": "balance",
+      "name": "勢力均衡",
+      "label": "軍備と安全保障",
+      "explanation": "力の関係から平和の条件を考える論点。",
+      "example": "二国の軍備が互いの判断に影響する。",
+      "sectionIds": [
+        "arms"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "restraint",
+      "name": "軍備規制・縮小",
+      "label": "相互の自制",
+      "explanation": "軍備の制限と安全を考える論点。",
+      "example": "制限の実行と相手への信頼を分ける。",
+      "sectionIds": [
+        "arms"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "trade",
+      "name": "経済交流",
+      "label": "相互利益と依存",
+      "explanation": "経済的利害と権力政治との関係。",
+      "example": "取引を続ける利益と依存による不安。",
+      "sectionIds": [
+        "trade"
+      ],
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "un",
+      "name": "国際機構",
+      "label": "合意・実行・世論",
+      "explanation": "国家間の協力を扱う制度。",
+      "example": "決定と実行を区別する。",
+      "sectionIds": [
+        "organization"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "domestic",
+      "name": "国内体制",
+      "label": "国際秩序との関係",
+      "explanation": "国内の制度と対外的な行動のつながり。",
+      "example": "合意を国内で実施する条件。",
+      "sectionIds": [
+        "domestic"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "order",
+      "name": "国際秩序",
+      "label": "三体系の相互作用",
+      "explanation": "力・利益・価値の関係から捉える。",
+      "example": "一面で協調し、別の面で対立する。",
+      "sectionIds": [
+        "levels",
+        "hope"
+      ],
+      "refs": [
+        "sato",
+        "pub"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "order",
+      "to": "power",
+      "label": "構成する面",
+      "refs": [
+        "sato"
+      ]
+    },
+    {
+      "from": "order",
+      "to": "interest",
+      "label": "構成する面",
+      "refs": [
+        "sato"
+      ]
+    },
+    {
+      "from": "order",
+      "to": "value",
+      "label": "構成する面",
+      "refs": [
+        "sato"
+      ]
+    },
+    {
+      "from": "power",
+      "to": "balance",
+      "label": "安全保障の論点",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "power",
+      "to": "restraint",
+      "label": "軍備の制限",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "interest",
+      "to": "trade",
+      "label": "経済交流の論点",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "order",
+      "to": "un",
+      "label": "制度的な協力",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "order",
+      "to": "domestic",
+      "label": "国内体制との関係",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "power",
+      "to": "interest",
+      "label": "権力政治と経済交流",
+      "refs": [
+        "toc"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "framework",
+      "title": "三体系で関係を捉える",
+      "summary": "単純な友敵関係では説明できない理由。",
+      "sectionIds": [
+        "levels",
+        "case"
+      ],
+      "refs": [
+        "sato"
+      ]
+    },
+    {
+      "id": "means",
+      "title": "平和を支える三つの手段",
+      "summary": "軍備、経済、国際機構の条件を区別する。",
+      "sectionIds": [
+        "arms",
+        "trade",
+        "organization"
+      ],
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "現実と平和の可能性",
+      "summary": "国内体制と冷戦期の著作を読む際の限界。",
+      "sectionIds": [
+        "domestic",
+        "hope",
+        "limits"
+      ],
+      "refs": [
+        "toc",
+        "sato",
+        "old"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "order",
+      "title": "国際秩序を構成する三体系",
+      "center": "order",
+      "members": [
+        "power",
+        "interest",
+        "value"
+      ],
+      "note": "互いに独立した箱ではなく、国家間の関係で重なり合う面。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "三体系から平和を考える",
+      "steps": [
+        {
+          "label": "分解",
+          "text": "力・利益・価値という異なる面を区別する。",
+          "refs": [
+            "sato"
+          ]
+        },
+        {
+          "label": "関係",
+          "text": "軍備、経済交流、国際機構をそれぞれの条件から考える。",
+          "refs": [
+            "toc",
+            "pub"
+          ]
+        },
+        {
+          "label": "統合",
+          "text": "一面での協力が他の面での対立を消すとは限らない。",
+          "refs": [
+            "sato"
+          ]
+        }
+      ],
+      "limit": "序章の抜粋と章構成を基にした整理であり、各章の論証全体の要約ではない。",
+      "refs": [
+        "sato",
+        "toc",
+        "pub"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "relations",
+      "title": "理念だけで捉える場合と、三体系から捉える場合",
+      "context": "架空の二国は政治理念を共有する一方、貿易交渉で対立している。",
+      "sides": [
+        {
+          "label": "価値だけを見る",
+          "support": "政治的な協調関係が分かる。",
+          "limit": "経済的な利害の不一致を説明しにくい。",
+          "refs": [
+            "sato"
+          ]
+        },
+        {
+          "label": "三体系を区別する",
+          "support": "理念、経済、軍事上の関係を分けて確認できる。",
+          "limit": "それだけでは各国の具体的な意図や将来の行動は確定しない。",
+          "refs": [
+            "sato",
+            "pub"
+          ]
+        }
+      ],
+      "synthesis": "一国を友か敵かだけで分類せず、争点別の関係を確認する。",
+      "sectionIds": [
+        "levels",
+        "case",
+        "trade"
+      ],
+      "refs": [
+        "sato",
+        "pub"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "高坂が区別した国際政治の三つの面は何か。",
+      "a": "力・利益・価値。",
+      "refs": [
+        "sato"
+      ]
+    },
+    {
+      "q": "価値を共有する国家同士なら経済上の対立もなくなるか。",
+      "a": "そうとは限らない。利害関係を別に確かめる必要がある。",
+      "refs": [
+        "sato",
+        "toc"
+      ]
+    },
+    {
+      "q": "第1〜3章はどのような手段を扱うか。",
+      "a": "軍備、経済交流、国際機構。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "q": "現代の政策を本書だけから判断できるか。",
+      "a": "枠組みは活用できるが、現在の情勢や制度を別途検証する必要がある。",
+      "refs": [
+        "old",
+        "sato"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "序章",
+      "question": "国際政治をどのように捉えるか。",
+      "state": "書評中の原文抜粋・目次",
+      "refs": [
+        "sato",
+        "toc"
+      ]
+    },
+    {
+      "label": "第1〜3章",
+      "question": "平和の条件をどのような手段から考えるか。",
+      "state": "目次・版元紹介に基づく論点整理",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "label": "終章",
+      "question": "国内体制と国際秩序の関係。",
+      "state": "目次による主題確認",
+      "refs": [
+        "toc"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "序章",
+      "title": "問題への視角",
+      "sectionIds": [
+        "levels",
+        "case"
+      ],
+      "note": "書評中の限定的な原文抜粋を照合。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "sato"
+      ]
+    },
+    {
+      "part": "第1章",
+      "title": "軍備と平和",
+      "sectionIds": [
+        "arms"
+      ],
+      "note": "目次に基づく論点整理。本文の論証は未確認。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "経済交流と平和",
+      "sectionIds": [
+        "trade"
+      ],
+      "note": "目次に基づく論点整理。本文の論証は未確認。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "国際機構と平和",
+      "sectionIds": [
+        "organization"
+      ],
+      "note": "目次に基づく論点整理。本文の論証は未確認。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "part": "終章",
+      "title": "平和国家と国際秩序",
+      "sectionIds": [
+        "domestic",
+        "hope",
+        "limits"
+      ],
+      "note": "目次に基づく論点整理。本文の論証は未確認。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "pub",
+        "sato"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "levels",
+      "sectionId": "levels",
+      "claim": "国家間の関係は力・利益・価値の三面が絡む。",
+      "locator": "佐藤優書評33–35行の本書抜粋",
+      "refs": [
+        "sato",
+        "pub"
+      ]
+    },
+    {
+      "id": "case",
+      "sectionId": "case",
+      "claim": "本書は1939年の独ソ不可侵条約と日本政府の反応を例示する。",
+      "locator": "同書評41行の本書抜粋",
+      "refs": [
+        "sato"
+      ]
+    },
+    {
+      "id": "arms",
+      "sectionId": "arms",
+      "claim": "第1章は勢力均衡・軍備縮小・軍備規制を扱う。",
+      "locator": "楽天ブックスの各章目次、具体例は本ガイド独自の説明。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "trade",
+      "sectionId": "trade",
+      "claim": "第2章は経済と権力政治、相互利益を扱う。",
+      "locator": "楽天ブックスの各章目次、具体例は本ガイド独自の説明。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "organization",
+      "sectionId": "organization",
+      "claim": "第3章は強制力・世論・国連を扱う。",
+      "locator": "楽天ブックスの各章目次、具体例は本ガイド独自の説明。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "domestic",
+      "sectionId": "domestic",
+      "claim": "終章は国内体制と国際社会、現実への対処を扱う。",
+      "locator": "楽天ブックスの各章目次、具体例は本ガイド独自の説明。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "hope",
+      "sectionId": "hope",
+      "claim": "三体系の一面だけでは平和の問題を捉えきれない。",
+      "locator": "同書評35行・版元紹介",
+      "refs": [
+        "sato",
+        "pub"
+      ]
+    },
+    {
+      "id": "limits",
+      "sectionId": "limits",
+      "claim": "1966年旧版と2017年改版の書誌を確認。",
+      "locator": "旧版書誌・CiNii改版書誌",
+      "refs": [
+        "old",
+        "catalog",
+        "sato"
+      ]
+    }
+  ],
+  "gaps": [
+    "対象版の全文未取得。章別の論証や具体的な政策判断を高坂の主張として確定していない。",
+    "冷戦期の著作と現代の国際関係を区別。架空例は著者の事例ではない。"
+  ],
+  "seo": {
+    "title": "高坂正堯『国際政治 恐怖と希望』要約・解説｜力・利益・価値",
+    "description": "高坂正堯『国際政治 恐怖と希望』の要旨と全章構成を解説。力・利益・価値の三体系から軍備、経済交流、国際機構を考え、冷戦期の著作を読む際の注意も整理します。",
+    "primaryKeyword": "国際政治 高坂正堯",
+    "intro": "理念を共有する国同士でも利害が対立することがある。高坂の三体系から、国際政治の複雑さを理解します。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語照合",
+    "suggestSource": "Google候補8/8成功、7候補。要約各3ヒット。",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測、逆順は合算しない。",
+    "keywords": [
+      {
+        "keyword": "国際政治 高坂正堯",
+        "normalized": "国際 政治 高坂 正 堯",
+        "monthlySearches": 260,
+        "adsCompetitionIndex": 30,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "著者と書名を特定"
+      },
+      {
+        "keyword": "高坂正堯 国際政治",
+        "normalized": "高坂 正 堯 国際 政治",
+        "monthlySearches": 260,
+        "adsCompetitionIndex": 30,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "逆順、合算しない"
+      },
+      {
+        "keyword": "国際政治 恐怖と希望",
+        "normalized": "国際 政治 恐怖 と 希望",
+        "monthlySearches": 170,
+        "adsCompetitionIndex": 31,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "副題で特定"
+      },
+      {
+        "keyword": "国際政治 高坂正堯 要約",
+        "normalized": "国際 政治 高坂 正 堯 要約",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "要約意図"
+      },
+      {
+        "keyword": "国際政治 恐怖と希望 要約",
+        "normalized": "国際 政治 恐怖 と 希望 要約",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "要約意図"
+      },
+      {
+        "keyword": "国際政治 恐怖と希望 感想",
+        "normalized": "国際 政治 恐怖 と 希望 感想",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "読書の補助"
+      },
+      {
+        "keyword": "高坂正堯 国際政治 解説",
+        "normalized": "高坂 正 堯 国際 政治 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "高坂正堯 国際政治 三つの体系",
+        "normalized": "高坂 正 堯 国際 政治 三 つの 体系",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "国際政治 高坂正堯 要約",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "用語",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "高坂正堯 国際政治 三つの体系",
+        "intent": "概念相関",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "国際政治 高坂正堯 要約",
+        "intent": "章構成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "事例比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-levels",
+        "keyword": "高坂正堯 国際政治 三つの体系",
+        "intent": "一つの国を三つの面から見る",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-case",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "理念が対立していても、外交上の合意はありうる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-arms",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "軍備があるから平和になる、とも、なくせば平和になる、とも限らない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-trade",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "貿易で利益を得ることと、政治的な信頼は別",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-organization",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "国際機構の存在と、決定を実行できることは違う",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-domestic",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "国際社会と国内の制度を切り離さない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-hope",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "現実を認識することと、現状を肯定することは別",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-limits",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "冷戦期の入門書を現代に使うときの注意",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-power",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "力の体系",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-interest",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "利益の体系",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-value",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "価値の体系",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-balance",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "勢力均衡",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-restraint",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "軍備規制・縮小",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-trade",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "経済交流",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-un",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "国際機構",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-domestic",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "国内体制",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-order",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "国際秩序",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-framework",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "三体系で関係を捉える",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-means",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "平和を支える三つの手段",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-practice",
+        "keyword": "国際政治 高坂正堯",
+        "intent": "現実と平和の可能性",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.chuko.co.jp/shinsho/2017/10/180108.html",
+        "note": "版元・書誌・目次・原文抜粋を含む書評。順位未確認。"
+      },
+      {
+        "url": "https://ci.nii.ac.jp/ncid/BB24679852",
+        "note": "版元・書誌・目次・原文抜粋を含む書評。順位未確認。"
+      },
+      {
+        "url": "https://books.rakuten.co.jp/rb/15179387/",
+        "note": "版元・書誌・目次・原文抜粋を含む書評。順位未確認。"
+      },
+      {
+        "url": "https://bunshun.jp/bungeishunju/articles/h3833",
+        "note": "版元・書誌・目次・原文抜粋を含む書評。順位未確認。"
+      }
+    ],
+    "angle": "三体系を架空の二国の関係で具体化し、章題と本文確認範囲を明確に分ける。"
+  }
+}

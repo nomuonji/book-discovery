@@ -229,6 +229,7 @@ function validate(b){
  for(const edge of b.relations){assert(nodes.has(edge.from)&&nodes.has(edge.to));assert(edge.label);}
  assert(b.coverage.length>0&&b.chapterCoverage.length>0,"Coverage must be declared");
  for(const ch of b.chapterCoverage){assert(["partial","verified","missing"].includes(ch.state));assert(ch.note&&ch.title);for(const id of ch.sectionIds)assert(sections.has(id),"Unknown chapter explanation "+id);if(ch.state!=="missing")assert(ch.sectionIds.length>0);}
+ if(b.timelineMode!==undefined)assert(b.kind==="fiction"&&b.timelineMode==="collection","Invalid timelineMode: "+b.slug);
  if(b.timelineSummary){assert(b.kind==="fiction");unique(b.timelineSummary,"part");for(const s of b.timelineSummary)assert(s.part&&s.text.trim(),"Missing narrative overview");if(b.slug==="cervantes-don-quixote")assert.deepEqual(b.timelineSummary.map(s=>s.part),["前篇","後篇"],"Whole-work overview incomplete");}
  if(b.kind==="fiction"){assert(Array.isArray(b.timeline)&&b.timeline.length>=3,"Fiction requires a narrative timeline");unique(b.timeline,"id");for(const event of b.timeline)assert(event.when&&event.event&&event.meaning);}
  for(const claim of b.claimEvidence??[]){assert(sections.has(claim.sectionId)&&claim.locator&&claim.claim,"Missing claim location");}

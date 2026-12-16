@@ -82,7 +82,8 @@ export type ReadingDossier = Omit<typeof karatani, "concepts" | "quiz"> & {
   frontMatterReading?: typeof quixote.frontMatterReading;
   themeGroups?: typeof quixote.themeGroups;
   timeline?: typeof rur.timeline;
-  timelineMode?: "collection";
+  // JSON imports widen literal values; verify-reading-library enforces the allowed mode.
+  timelineMode?: string;
   timelineSummary?: Array<{part:string;text:string;refs:string[]}>;
   comparisons?: Array<(typeof rur.comparisons)[number] & {sectionIds?: string[]}>;
   claimEvidence?: typeof rur.claimEvidence;

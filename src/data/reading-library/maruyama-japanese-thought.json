@@ -158,7 +158,8 @@
       "refs": [
         "pub",
         "review"
-      ]
+      ],
+      "example": "自由主義と社会主義の自由観の違いを比較する。"
     },
     {
       "id": "responsibility",
@@ -171,7 +172,8 @@
       "refs": [
         "pub",
         "review"
-      ]
+      ],
+      "example": "決裁権限と決定の説明責任が一致しているかを確かめる。"
     },
     {
       "id": "autonomy",
@@ -184,7 +186,8 @@
       "refs": [
         "pub",
         "review"
-      ]
+      ],
+      "example": "小説の文学的評価と政策上の評価を区別する。"
     },
     {
       "id": "image",
@@ -197,7 +200,8 @@
       "refs": [
         "pub",
         "review"
-      ]
+      ],
+      "example": "他部署への先入観を、実際の仕事の観察で修正する。"
     },
     {
       "id": "sasara",
@@ -210,7 +214,8 @@
       "refs": [
         "pub",
         "review"
-      ]
+      ],
+      "example": "専門が違っても顧客の課題を共有する。"
     },
     {
       "id": "tako",
@@ -223,7 +228,8 @@
       "refs": [
         "pub",
         "review"
-      ]
+      ],
+      "example": "部署間で用語も評価基準も通じない。"
     },
     {
       "id": "rights",
@@ -236,7 +242,8 @@
       "refs": [
         "rits",
         "pub"
-      ]
+      ],
+      "example": "制度があるだけでなく実際に権利を使えるか考える。"
     },
     {
       "id": "being",
@@ -249,7 +256,8 @@
       "refs": [
         "pub",
         "review"
-      ]
+      ],
+      "example": "肩書きや身分に注目する。"
     },
     {
       "id": "doing",
@@ -262,7 +270,8 @@
       "refs": [
         "pub",
         "review"
-      ]
+      ],
+      "example": "委員会の審議内容を確かめる。"
     }
   ],
   "relations": [

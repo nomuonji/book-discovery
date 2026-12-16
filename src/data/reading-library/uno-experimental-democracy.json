@@ -1,0 +1,979 @@
+{
+  "slug": "uno-experimental-democracy",
+  "title": "実験の民主主義 トクヴィルの思想からデジタル、ファンダムへ",
+  "author": "宇野重規",
+  "isbn": "9784121027733",
+  "edition": "中公新書2773（2023年、若林恵聞き手）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "版元概要・全七章の目次・書誌による論点整理。宇野重規の著作、若林恵が聞き手。対象版全文と対談動画は未確認。各章の具体的論証、事例、概念の厳密な定義は未取得。説明用の架空例と本ガイドの比較を区別する。",
+  "question": "民主主義を、選挙だけでなく日常の参加や共同の試行として考えると何が見えてくるか。",
+  "thesis": "トクヴィルの平等化・結社から現代の参加、行政、市民、共同の実践、感情、デジタルとファンダムへと問いを広げる。民主主義の制度と自発的な共同活動の共通点・違いを考える入口になる。",
+  "thesisRefs": [
+    "pub",
+    "toc"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "実験の民主主義 トクヴィルの思想からデジタル、ファンダムへ",
+      "publisher": "中央公論新社",
+      "url": "https://www.chuko.co.jp/shinsho/2023/10/102773.html",
+      "type": "版元紹介",
+      "evidenceClass": "概要・書誌",
+      "accessNote": "宇野重規著、若林恵聞き手。版元の公開紹介。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "toc",
+      "title": "実験の民主主義",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BD04436003",
+      "type": "書誌・目次",
+      "evidenceClass": "全7章の構成",
+      "accessNote": "2023年刊、中公新書2773、309頁。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "ndl",
+      "title": "実験の民主主義",
+      "publisher": "国立国会図書館",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033103157",
+      "type": "書誌",
+      "evidenceClass": "刊行情報",
+      "accessNote": "対象版の書誌。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "interviewer",
+      "title": "実験の民主主義",
+      "publisher": "blkswn publishers",
+      "url": "https://blkswn.tokyo/projects/1273/",
+      "type": "聞き手側の紹介",
+      "evidenceClass": "検索表示のみ",
+      "accessNote": "対談の刊行紹介。直接取得できなかったため本文の根拠には用いない。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "equality",
+      "heading": "平等化は、全員が同じ意見になることではない",
+      "stance": "第1章｜平等化",
+      "body": "トクヴィルを手がかりに民主主義を考える本書は、平等化から始まる。民主主義を選挙の仕組みだけでなく、人々が互いをどのような存在として扱うかという問題から見ることができる。例えば、地域の活動で職業や家柄にかかわらず意見を述べられることと、全員が同じ意見を持つことは違う。これは章の主題を理解するための例であり、著者の論証をそのまま再現したものではない。",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    },
+    {
+      "id": "association",
+      "heading": "自分一人ではできないことを、結社で行う",
+      "stance": "第2章｜ポストマンと結社",
+      "body": "結社は共通の関心を持つ人々が自発的に集まる活動を考える入口になる。例えば近所の公園の使い方を話し合う住民の集まりでは、個人の希望が共同の提案へ変わる。選挙以外の日常的な協力も民主主義との関係を考えられる。章題のポストマンの具体的な事例と論証は本文未確認のため断定しない。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "administration",
+      "heading": "投票した後にも、行政との関係は続く",
+      "stance": "第3章｜行政府の民主化",
+      "body": "行政は法律や政策を具体的に実施する。例えば住民が公共施設の不便を伝え、担当者が利用者の意見を聞いて改善するという過程は、選挙の結果だけでは説明できない。行政への参加と行政の専門性や公平性をどう両立させるかが、章の主題を考える入口になる。特定制度への著者の提言は未確認である。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "citizen",
+      "heading": "市民であることと、活動に参加できること",
+      "stance": "第4章｜市民とは誰か",
+      "body": "市民という言葉からは、法的な資格と、実際に公共的な活動へ関われる条件を区別する問いが生まれる。例えば地域の会議が平日の昼だけに開かれると、参加資格があっても仕事や介護のため参加できない人がいる。誰が意見を言えるか、どのように参加の条件を整えるかを考えるための例であり、本書の詳細な市民論は未確認である。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "pragmatism",
+      "heading": "分断を前提に、試行と修正を考える",
+      "stance": "第5章｜分断とプラグマティズム",
+      "body": "プラグマティズムを理解する入口として、意見の違いを一度の議論で解消しようとする代わりに、小さな試みを行い、その結果を確かめて改善する方法を考えられる。例えば図書館の開館時間について異なる希望があるなら、試験的な変更と利用状況の確認を組み合わせる。ただし結果だけで少数者の権利を判断してよいわけではない。著者の具体的な哲学的論証は未確認。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "hands",
+      "heading": "民主主義を言葉だけでなく、共同の実践から考える",
+      "stance": "第6章｜手の民主主義",
+      "body": "章題は「手の民主主義」を掲げる。共同で何かを作り、使い、改善する活動を通じて人々の関係が変わるという観点から読める。例えば地域の情報サイトを住民が共同で作ると、意見の交換だけでなく実際の作業や責任分担が必要になる。ここでの例は本ガイドによる説明で、章の概念の厳密な定義は本文未取得である。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "emotion",
+      "heading": "感情と時間も、参加の条件になる",
+      "stance": "第7章｜感情と時間の政治",
+      "body": "本書は最後に感情と時間の政治を扱う。例えば共同活動を始めるきっかけに愛着や不満があっても、活動を続けるためには時間、役割、参加の仕組みが必要になる。感情を理性の反対として退けるだけでは、なぜ人々が集まり活動を続けるのかを説明できないことがある。これは章題に基づく論点整理で、著者の感情論の詳細は未確認である。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "fandom",
+      "heading": "ファンダムは民主主義の何を考える材料になるか",
+      "stance": "全体｜デジタルと自発的参加",
+      "body": "副題はトクヴィルからデジタル、ファンダムへの展開を示す。ファンが共同で情報を整理したり作品を応援したりする活動は、自発的な協力を考える材料になる。一方、特定の対象への愛着を共有する集団と、異なる価値観を持つ人にも等しい権利を保障する政治制度は同じではない。自発的な参加の力と排除の可能性を区別することが大切である。これは本ガイドの比較であって、著者のファンダム論全体の再現ではない。",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "tocqueville",
+      "name": "トクヴィル",
+      "label": "思想的な出発点",
+      "explanation": "平等化と結社をめぐる民主主義の問いを考える思想家。",
+      "example": "選挙以外の共同活動を考える。",
+      "sectionIds": [
+        "equality",
+        "association"
+      ],
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    },
+    {
+      "id": "equality",
+      "name": "平等化",
+      "label": "第1章の主題",
+      "explanation": "人々が互いをどう位置づけるかという問い。",
+      "example": "意見を述べる機会と意見の一致を区別する。",
+      "sectionIds": [
+        "equality"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "association",
+      "name": "結社",
+      "label": "第2章の主題",
+      "explanation": "共通の目的を持つ人が自発的に協力する関係。",
+      "example": "地域の活動に参加する。",
+      "sectionIds": [
+        "association",
+        "fandom"
+      ],
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "government",
+      "name": "行政府",
+      "label": "第3章の主題",
+      "explanation": "政策を具体的に実施する機関と市民との関係。",
+      "example": "公共施設の改善提案。",
+      "sectionIds": [
+        "administration"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "citizen",
+      "name": "市民",
+      "label": "第4章の主題",
+      "explanation": "公共的な活動に関わる主体とその条件。",
+      "example": "参加資格と実際の参加可能性の違い。",
+      "sectionIds": [
+        "citizen"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "pragmatism",
+      "name": "プラグマティズム",
+      "label": "第5章の主題",
+      "explanation": "試行・結果・修正を通じて問題を考えるための視点。",
+      "example": "試験的な開館時間の変更。",
+      "sectionIds": [
+        "pragmatism"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "hands",
+      "name": "手の民主主義",
+      "label": "第6章の主題",
+      "explanation": "共同の実践を考える章題。厳密な定義は未確認。",
+      "example": "住民による情報サイト制作という説明例。",
+      "sectionIds": [
+        "hands"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "emotion",
+      "name": "感情と時間",
+      "label": "第7章の主題",
+      "explanation": "人々が活動に関わり続ける条件を考える。",
+      "example": "愛着をきっかけに参加し、役割を分担する。",
+      "sectionIds": [
+        "emotion"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "fandom",
+      "name": "ファンダム",
+      "label": "副題の論点",
+      "explanation": "共通の対象への愛着を持つ人々の活動。",
+      "example": "共同制作と制度的な平等を区別する。",
+      "sectionIds": [
+        "fandom",
+        "association"
+      ],
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "tocqueville",
+      "to": "equality",
+      "label": "平等化への着目",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "tocqueville",
+      "to": "association",
+      "label": "結社への着目",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "association",
+      "to": "fandom",
+      "label": "自発的な共同活動という比較",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "from": "association",
+      "to": "citizen",
+      "label": "参加の条件",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "citizen",
+      "to": "government",
+      "label": "行政への関係",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "association",
+      "to": "hands",
+      "label": "共同の実践という比較",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "association",
+      "to": "emotion",
+      "label": "参加の持続という比較",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "pragmatism",
+      "to": "hands",
+      "label": "試行と実践という比較",
+      "refs": [
+        "toc"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "foundations",
+      "title": "民主主義と参加",
+      "summary": "平等化、結社、市民と行政。",
+      "sectionIds": [
+        "equality",
+        "association",
+        "administration",
+        "citizen"
+      ],
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "experiment",
+      "title": "試行と共同の実践",
+      "summary": "分断、実践、感情と時間。",
+      "sectionIds": [
+        "pragmatism",
+        "hands",
+        "emotion"
+      ],
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "id": "digital",
+      "title": "ファンダムとの比較",
+      "summary": "自発的な協力と政治制度の違い。",
+      "sectionIds": [
+        "fandom"
+      ],
+      "refs": [
+        "pub"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "association",
+      "title": "結社から考える参加の条件",
+      "center": "association",
+      "members": [
+        "tocqueville",
+        "fandom",
+        "citizen",
+        "hands",
+        "emotion"
+      ],
+      "note": "章構成と副題から作った比較図。著者の厳密な概念体系ではない。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "民主主義を参加の過程から考える",
+      "steps": [
+        {
+          "label": "関係",
+          "text": "平等化と結社を出発点とする。",
+          "refs": [
+            "toc"
+          ]
+        },
+        {
+          "label": "制度",
+          "text": "行政と市民の問題へ広げる。",
+          "refs": [
+            "toc"
+          ]
+        },
+        {
+          "label": "実践",
+          "text": "分断、共同の実践、感情、ファンダムを考える。",
+          "refs": [
+            "toc",
+            "pub"
+          ]
+        }
+      ],
+      "limit": "目次による読解の順序であり、著者の論証全体は未確認。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "fandom",
+      "title": "ファンダムと政治制度の共通点・違い",
+      "context": "ファンの共同制作と公共の意思決定を比べる本ガイドの説明。",
+      "sides": [
+        {
+          "label": "ファンダム",
+          "support": "共通の関心によって自発的な参加を生みうる。",
+          "limit": "関心を共有しない人や少数意見の扱いは別途問われる。",
+          "refs": [
+            "pub"
+          ]
+        },
+        {
+          "label": "民主主義の制度",
+          "support": "異なる価値観を持つ人々も意思決定に関われる仕組みを考える。",
+          "limit": "制度の存在だけで実際の参加が保障されるわけではない。",
+          "refs": [
+            "toc",
+            "pub"
+          ]
+        }
+      ],
+      "synthesis": "自発的な参加の力と、異なる人々の権利を保障する条件を区別する。",
+      "sectionIds": [
+        "association",
+        "citizen",
+        "fandom"
+      ],
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "副題の出発点となる思想家は誰か。",
+      "a": "トクヴィル。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "q": "第3章と第4章の主題は何か。",
+      "a": "行政府の民主化と市民。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "q": "第5章から第7章の主題は何か。",
+      "a": "分断とプラグマティズム、手の民主主義、感情と時間の政治。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "q": "ファンダムと民主主義を同じものとみなしてよいか。",
+      "a": "自発的な協力という比較はできるが、政治制度の権利保障とは区別する。",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "第1〜4章",
+      "question": "平等化・結社・行政・市民。",
+      "state": "目次・版元概要",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    },
+    {
+      "label": "第5〜7章",
+      "question": "分断と共同の実践・感情。",
+      "state": "目次に基づく論点整理",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "label": "全体",
+      "question": "デジタルとファンダムとの関係。",
+      "state": "副題・版元概要・ガイド独自の比較",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1章",
+      "title": "平等化",
+      "sectionIds": [
+        "equality"
+      ],
+      "state": "partial",
+      "note": "目次による主題の整理。章本文・厳密な論証は未確認。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "ポストマンと結社",
+      "sectionIds": [
+        "association"
+      ],
+      "state": "partial",
+      "note": "目次による主題の整理。章本文・厳密な論証は未確認。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "行政府の民主化",
+      "sectionIds": [
+        "administration"
+      ],
+      "state": "partial",
+      "note": "目次による主題の整理。章本文・厳密な論証は未確認。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "part": "第4章",
+      "title": "市民とは誰か",
+      "sectionIds": [
+        "citizen"
+      ],
+      "state": "partial",
+      "note": "目次による主題の整理。章本文・厳密な論証は未確認。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "part": "第5章",
+      "title": "分断とプラグマティズム",
+      "sectionIds": [
+        "pragmatism"
+      ],
+      "state": "partial",
+      "note": "目次による主題の整理。章本文・厳密な論証は未確認。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "part": "第6章",
+      "title": "手の民主主義",
+      "sectionIds": [
+        "hands"
+      ],
+      "state": "partial",
+      "note": "目次による主題の整理。章本文・厳密な論証は未確認。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "part": "第7章",
+      "title": "感情と時間の政治",
+      "sectionIds": [
+        "emotion",
+        "fandom"
+      ],
+      "state": "partial",
+      "note": "目次による主題の整理。章本文・厳密な論証は未確認。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "equality",
+      "sectionId": "equality",
+      "claim": "第1章は平等化を扱う。",
+      "locator": "CiNiiの章構成。例は本ガイド独自。",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    },
+    {
+      "id": "association",
+      "sectionId": "association",
+      "claim": "第2章はポストマンと結社を扱う。",
+      "locator": "CiNiiの章構成。例は本ガイド独自。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "administration",
+      "sectionId": "administration",
+      "claim": "第3章は行政府の民主化を扱う。",
+      "locator": "CiNiiの章構成。例は本ガイド独自。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "citizen",
+      "sectionId": "citizen",
+      "claim": "第4章は市民を扱う。",
+      "locator": "CiNiiの章構成。例は本ガイド独自。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "pragmatism",
+      "sectionId": "pragmatism",
+      "claim": "第5章は分断とプラグマティズムを扱う。",
+      "locator": "CiNiiの章構成。例は本ガイド独自。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "hands",
+      "sectionId": "hands",
+      "claim": "第6章は手の民主主義を扱う。",
+      "locator": "CiNiiの章構成。例は本ガイド独自。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "emotion",
+      "sectionId": "emotion",
+      "claim": "第7章は感情と時間の政治を扱う。",
+      "locator": "CiNiiの章構成。例は本ガイド独自。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "fandom",
+      "sectionId": "fandom",
+      "claim": "副題はトクヴィルからデジタル、ファンダムへの展開を示す。",
+      "locator": "版元の書名・概要",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    }
+  ],
+  "gaps": [
+    "対象版全文と対談動画の内容は未確認。各章の具体的な論証、事例、概念定義を確定しない。",
+    "聞き手側の紹介は検索表示のみ確認し、本文の根拠に使わない。"
+  ],
+  "seo": {
+    "title": "宇野重規『実験の民主主義』要約・解説｜トクヴィルとファンダム",
+    "description": "宇野重規『実験の民主主義』の要旨と全七章の構成を整理。平等化、結社、行政府、市民、プラグマティズム、手の民主主義、感情と時間、ファンダムを考えます。",
+    "primaryKeyword": "実験の民主主義",
+    "intro": "民主主義とファンダムはどこが似ていて、どこが違うのか。全七章の主題から考えます。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語",
+    "suggestSource": "Google候補8/8成功、要約1候補3ヒット",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。",
+    "keywords": [
+      {
+        "keyword": "実験の民主主義",
+        "normalized": "実験 の 民主 主義",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 27,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "書名を特定"
+      },
+      {
+        "keyword": "実験の民主主義 宇野重規",
+        "normalized": "実験 の 民主 主義 宇野 重規",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "実験の民主主義 要約",
+        "normalized": "実験 の 民主 主義 要約",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "実験の民主主義 解説",
+        "normalized": "実験 の 民主 主義 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "実験の民主主義 書評",
+        "normalized": "実験 の 民主 主義 書評",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "実験の民主主義 ファンダム",
+        "normalized": "実験 の 民主 主義 ファン ダム",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "宇野重規 ファンダム",
+        "normalized": "宇野 重規 ファン ダム",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "実験の民主主義 トクヴィル",
+        "normalized": "実験 の 民主 主義 トクヴィル",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "実験の民主主義",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "実験の民主主義",
+        "intent": "概念",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "実験の民主主義",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "実験の民主主義",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "実験の民主主義",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "実験の民主主義",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "実験の民主主義",
+        "intent": "章構成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "実験の民主主義",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "実験の民主主義",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "実験の民主主義",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-equality",
+        "keyword": "実験の民主主義",
+        "intent": "平等化は、全員が同じ意見になることではない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-association",
+        "keyword": "実験の民主主義",
+        "intent": "自分一人ではできないことを、結社で行う",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-administration",
+        "keyword": "実験の民主主義",
+        "intent": "投票した後にも、行政との関係は続く",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-citizen",
+        "keyword": "実験の民主主義",
+        "intent": "市民であることと、活動に参加できること",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-pragmatism",
+        "keyword": "実験の民主主義",
+        "intent": "分断を前提に、試行と修正を考える",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-hands",
+        "keyword": "実験の民主主義",
+        "intent": "民主主義を言葉だけでなく、共同の実践から考える",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-emotion",
+        "keyword": "実験の民主主義",
+        "intent": "感情と時間も、参加の条件になる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-fandom",
+        "keyword": "実験の民主主義",
+        "intent": "ファンダムは民主主義の何を考える材料になるか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-tocqueville",
+        "keyword": "実験の民主主義",
+        "intent": "トクヴィル",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-equality",
+        "keyword": "実験の民主主義",
+        "intent": "平等化",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-association",
+        "keyword": "実験の民主主義",
+        "intent": "結社",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-government",
+        "keyword": "実験の民主主義",
+        "intent": "行政府",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-citizen",
+        "keyword": "実験の民主主義",
+        "intent": "市民",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-pragmatism",
+        "keyword": "実験の民主主義",
+        "intent": "プラグマティズム",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-hands",
+        "keyword": "実験の民主主義",
+        "intent": "手の民主主義",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-emotion",
+        "keyword": "実験の民主主義",
+        "intent": "感情と時間",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-fandom",
+        "keyword": "実験の民主主義",
+        "intent": "ファンダム",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-foundations",
+        "keyword": "実験の民主主義",
+        "intent": "民主主義と参加",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-experiment",
+        "keyword": "実験の民主主義",
+        "intent": "試行と共同の実践",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-digital",
+        "keyword": "実験の民主主義",
+        "intent": "ファンダムとの比較",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.chuko.co.jp/shinsho/2023/10/102773.html",
+        "note": "版元・書誌・目次。検索順位未確認。"
+      },
+      {
+        "url": "https://ci.nii.ac.jp/ncid/BD04436003",
+        "note": "版元・書誌・目次。検索順位未確認。"
+      },
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033103157",
+        "note": "版元・書誌・目次。検索順位未確認。"
+      }
+    ],
+    "angle": "全章の主題を日常の参加と共同作業の例から説明し、ファンダムと政治制度を区別する。"
+  }
+}

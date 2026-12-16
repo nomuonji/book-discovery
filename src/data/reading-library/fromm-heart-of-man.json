@@ -1,0 +1,988 @@
+{
+  "slug": "fromm-heart-of-man",
+  "title": "悪について",
+  "author": "エーリッヒ・フロム",
+  "isbn": "9784480098412",
+  "edition": "ちくま学芸文庫・渡会圭子訳（2018年）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "全6章の構成、版元の紹介、原著序文の公開検索表示に基づく入門。対象日本語訳・原著全編は未取得。章別の論証・個別事例は未確認。日常例は本ガイドの説明用であり、現代の臨床診断ではない。",
+  "question": "人間はなぜ、他者と共に成長することも、支配や破壊へ向かうこともあるのか。",
+  "thesis": "フロムは人間の善悪への可能性を、暴力の諸形態、生と死への志向、ナルシシズム、共生的固着、自由の問題から考える。衰退と成長の方向を区別し、人間を固定的に善悪へ分類しない読み方ができる。",
+  "thesisRefs": [
+    "pub",
+    "toc",
+    "preface"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "悪について",
+      "publisher": "筑摩書房",
+      "url": "https://www.chikumashobo.co.jp/product/9784480098412/",
+      "type": "版元紹介・目次",
+      "evidenceClass": "書誌・概要",
+      "accessNote": "全6章の構成、中心主題、ISBNを確認。本文未取得。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "ndl",
+      "title": "悪について",
+      "publisher": "国立国会図書館",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I028725593",
+      "type": "書誌",
+      "evidenceClass": "書誌情報",
+      "accessNote": "2018年ちくま学芸文庫、渡会圭子訳。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "toc",
+      "title": "悪について",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BB25297556?l=ja",
+      "type": "書誌・目次",
+      "evidenceClass": "書誌情報",
+      "accessNote": "章題と書誌を確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "preface",
+      "title": "The Heart of Man: Its Genius for Good and Evil",
+      "publisher": "Everand / Open Road Media",
+      "url": "https://www.everand.com/book/624251583/The-Heart-of-Man-Its-Genius-for-Good-and-Evil",
+      "type": "原著序文の公開検索表示",
+      "evidenceClass": "限定的な原著資料",
+      "accessNote": "序文に示される死への愛、ナルシシズム、共生的固着とその反対の志向の説明。全編は未取得。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "sections": [
+    {
+      "id": "question",
+      "heading": "人間は善か悪か、という二択では何を見落とすか",
+      "stance": "第1章｜問題設定",
+      "body": "人間には他人を助ける行動も、傷つける行動もある。そのどちらかだけを本性と決めると、なぜ同じ人が状況によって違う方向へ進むのかが見えにくくなる。フロムは善と悪への可能性を人間の生き方や関係の問題として考える。行動を説明することと、加害の責任を免除することは別である。",
+      "refs": [
+        "pub",
+        "toc",
+        "preface"
+      ]
+    },
+    {
+      "id": "violence",
+      "heading": "同じ暴力でも、目的や背景は同じではない",
+      "stance": "第2章｜暴力の諸形態",
+      "body": "危険から身を守ろうとする行動と、支配や破壊そのものを求める行動には違いがある。フロムは暴力を一つの性質としてだけ扱わず、異なる動機や形態を検討する。例えば強い言葉が使われたとしても、それだけで動機を判定することはできない。個々の事例では状況や実際の被害、行為者の責任を別に確かめる必要がある。",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    },
+    {
+      "id": "life",
+      "heading": "生きているものを育てることと、思いどおりに固定すること",
+      "stance": "第3章｜生と死への志向",
+      "body": "本書の死への愛（ネクロフィリア）は、単に死を恐れないことや特定の趣味の名称ではなく、人間の破壊性を考える理論上の概念である。対になる生への愛は、生きたものの成長に関心を向ける志向として読める。例えば人の成長を助けることと、期待した形に相手を押し込めることは違う。この例は本ガイド独自の説明で、精神医学上の診断ではない。",
+      "refs": [
+        "pub",
+        "preface"
+      ]
+    },
+    {
+      "id": "narcissism",
+      "heading": "集団を誇ることと、集団を批判できなくなること",
+      "stance": "第4章｜個人と集団のナルシシズム",
+      "body": "自分や所属集団を大切にすることと、その価値を守るために現実を認めなくなることは異なる。例えば応援する組織の失敗を認めることは、その組織への愛着を捨てることではない。フロムの議論は自己だけでなく集団への自己愛を問題にする。所属意識そのものを病的と決めるのではなく、他者への判断や事実認識との関係を問う。",
+      "refs": [
+        "pub",
+        "toc",
+        "preface"
+      ]
+    },
+    {
+      "id": "symbiosis",
+      "heading": "安心できる関係が、自立を妨げる場合",
+      "stance": "第5章｜共生的な固着",
+      "body": "他人を頼ることには生活上の必要もあり、頼る行為自体が悪いわけではない。フロムは人が特定の関係から離れられなくなり、自分の判断や独立が難しくなるあり方にも注目する。親密さを保ちながら違いを認められるかという問いは『愛するということ』『自由からの逃走』にもつながる。ただし本書の母への固着に関する詳細な論証は未確認である。",
+      "refs": [
+        "pub",
+        "toc",
+        "preface"
+      ]
+    },
+    {
+      "id": "patterns",
+      "heading": "三つの傾向が重なると何が問題になるか",
+      "stance": "全体｜衰退と成長",
+      "body": "公開序文では、死への愛、悪性のナルシシズム、共生的固着が結びつく衰退の組合せと、それに対する生への愛、他者への愛、独立の方向が示される。ここで重要なのは概念を個別の人物ラベルとして覚えることより、互いに強め合いうる志向として理解することだ。この枠組みで現代の人物を診断したり、危険性を予測したりすることはできない。",
+      "refs": [
+        "preface",
+        "pub"
+      ]
+    },
+    {
+      "id": "freedom",
+      "heading": "条件に影響されることは、選択の余地がないことと同じか",
+      "stance": "第6章｜自由と決定論",
+      "body": "人は育った環境やそれまでの選択から影響を受ける。だからといって、あらゆる行動が避けられなかったと直ちに結論づける必要はない。本書は善悪の議論を自由と決定論の問題へつなげる。自分の選択を変える条件と、それを妨げる条件を考えることが読解の入口になる。自由意志の有無を科学的に決着させる本と扱わない。",
+      "refs": [
+        "pub",
+        "toc",
+        "preface"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "悪い人間を見分けるためのチェックリストではない",
+      "stance": "全体｜読み方の限界",
+      "body": "フロムの概念は、なぜ破壊や支配に向かうあり方があるのかを考える思想的な枠組みだ。現実の暴力や差別には制度、状況、個人の行為など複数の条件がある。概念だけで個人や集団に悪の属性を貼り付ければ、かえって事実を見落とす。本書の思想と、現代の心理学や歴史研究が検証する事実を区別したい。",
+      "refs": [
+        "pub",
+        "preface"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "evil",
+      "name": "善悪への可能性",
+      "label": "人間を二種類に分けない",
+      "explanation": "善と悪への志向を人間の問題として考える。",
+      "example": "行動の原因と責任を区別する。",
+      "sectionIds": [
+        "question"
+      ],
+      "refs": [
+        "pub",
+        "preface"
+      ]
+    },
+    {
+      "id": "violence",
+      "name": "暴力の諸形態",
+      "label": "目的や背景を区別",
+      "explanation": "暴力を一種類の動機として説明しない。",
+      "example": "防衛と破壊のための行為を区別する。",
+      "sectionIds": [
+        "violence"
+      ],
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "id": "necrophilia",
+      "name": "死への愛",
+      "label": "破壊へ向かう志向",
+      "explanation": "フロムの理論で人間の破壊性に関わる概念。",
+      "example": "他者の成長より支配を優先するという説明例。",
+      "sectionIds": [
+        "life",
+        "patterns"
+      ],
+      "refs": [
+        "preface",
+        "pub"
+      ]
+    },
+    {
+      "id": "biophilia",
+      "name": "生への愛",
+      "label": "成長へ向かう志向",
+      "explanation": "生きたものの成長に関心を向ける方向。",
+      "example": "相手が自分で考えられるよう支える。",
+      "sectionIds": [
+        "life",
+        "patterns"
+      ],
+      "refs": [
+        "preface"
+      ]
+    },
+    {
+      "id": "narcissism",
+      "name": "ナルシシズム",
+      "label": "自己・集団の価値への固着",
+      "explanation": "自分や所属集団に関わる判断の問題。",
+      "example": "組織の失敗を認められなくなる。",
+      "sectionIds": [
+        "narcissism",
+        "patterns"
+      ],
+      "refs": [
+        "toc",
+        "preface"
+      ]
+    },
+    {
+      "id": "symbiosis",
+      "name": "共生的固着",
+      "label": "独立を難しくする依存",
+      "explanation": "関係への固着と自立の問題を考える概念。",
+      "example": "他人の判断に全面的に従う。",
+      "sectionIds": [
+        "symbiosis",
+        "patterns"
+      ],
+      "refs": [
+        "preface"
+      ]
+    },
+    {
+      "id": "decline",
+      "name": "衰退の組合せ",
+      "label": "三つの志向の結合",
+      "explanation": "死への愛、悪性のナルシシズム、共生的固着の結びつき。",
+      "example": "単一の行動だけから判定しない。",
+      "sectionIds": [
+        "patterns"
+      ],
+      "refs": [
+        "preface"
+      ]
+    },
+    {
+      "id": "growth",
+      "name": "成長の組合せ",
+      "label": "生・他者・独立",
+      "explanation": "衰退に対する生への愛、他者への愛、独立の方向。",
+      "example": "他者の成長と自分の判断を両立する。",
+      "sectionIds": [
+        "patterns"
+      ],
+      "refs": [
+        "preface"
+      ]
+    },
+    {
+      "id": "freedom",
+      "name": "自由と決定論",
+      "label": "選択と条件の関係",
+      "explanation": "人間の可能性とそれを制約する条件の問い。",
+      "example": "習慣を変える余地と環境を考える。",
+      "sectionIds": [
+        "freedom"
+      ],
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "evil",
+      "to": "violence",
+      "label": "行動の形態を区別",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "decline",
+      "to": "necrophilia",
+      "label": "構成する志向",
+      "refs": [
+        "preface"
+      ]
+    },
+    {
+      "from": "decline",
+      "to": "narcissism",
+      "label": "構成する志向",
+      "refs": [
+        "preface"
+      ]
+    },
+    {
+      "from": "decline",
+      "to": "symbiosis",
+      "label": "構成する志向",
+      "refs": [
+        "preface"
+      ]
+    },
+    {
+      "from": "growth",
+      "to": "biophilia",
+      "label": "成長へ向かう志向",
+      "refs": [
+        "preface"
+      ]
+    },
+    {
+      "from": "decline",
+      "to": "growth",
+      "label": "対比される組合せ",
+      "refs": [
+        "preface"
+      ]
+    },
+    {
+      "from": "necrophilia",
+      "to": "biophilia",
+      "label": "生と死の対比",
+      "refs": [
+        "preface"
+      ]
+    },
+    {
+      "from": "evil",
+      "to": "freedom",
+      "label": "善悪と選択の問い",
+      "refs": [
+        "toc"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "problem",
+      "title": "善悪と暴力の問い",
+      "summary": "人間の本性と暴力を一つの属性で片づけない。",
+      "sectionIds": [
+        "question",
+        "violence"
+      ],
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    },
+    {
+      "id": "orientations",
+      "title": "三つの志向とその組合せ",
+      "summary": "破壊性・自己愛・依存を生への愛と独立の方向から読む。",
+      "sectionIds": [
+        "life",
+        "narcissism",
+        "symbiosis",
+        "patterns"
+      ],
+      "refs": [
+        "preface",
+        "pub"
+      ]
+    },
+    {
+      "id": "choice",
+      "title": "自由と理論の限界",
+      "summary": "選択の条件と、現代への適用の限界を考える。",
+      "sectionIds": [
+        "freedom",
+        "limits"
+      ],
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "decline",
+      "title": "衰退の三つの志向",
+      "center": "decline",
+      "members": [
+        "necrophilia",
+        "narcissism",
+        "symbiosis"
+      ],
+      "note": "理論上の結合であり、現代の個人を診断する尺度ではない。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "悪を人間の可能性から考える",
+      "steps": [
+        {
+          "label": "問題",
+          "text": "人間を善か悪かだけで分類すると、行動の違いが見えにくい。",
+          "refs": [
+            "pub"
+          ]
+        },
+        {
+          "label": "区別",
+          "text": "暴力の形態と、人間が向かう志向を区別する。",
+          "refs": [
+            "toc",
+            "preface"
+          ]
+        },
+        {
+          "label": "組合せ",
+          "text": "衰退と成長の志向を対比する。",
+          "refs": [
+            "preface"
+          ]
+        },
+        {
+          "label": "自由",
+          "text": "どのような条件で選択が可能かという問いに進む。",
+          "refs": [
+            "toc"
+          ]
+        }
+      ],
+      "limit": "公開序文と章構成による概略。個々の章の全論証を再現したものではない。",
+      "refs": [
+        "pub",
+        "toc",
+        "preface"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "belonging",
+      "title": "集団への愛着と、判断を失うことの違い",
+      "context": "架空の組織の活動について話す二人を比較する。",
+      "sides": [
+        {
+          "label": "愛着を持ちながら考える",
+          "support": "所属先の成果を誇りながら失敗も認める。",
+          "limit": "批判すること自体が常に正しいとは限らない。",
+          "refs": [
+            "pub",
+            "preface"
+          ]
+        },
+        {
+          "label": "自己価値と組織を同一視する",
+          "support": "所属先への批判を自分への攻撃として受け取る。",
+          "limit": "一つの反応からナルシシズムを診断できない。",
+          "refs": [
+            "pub",
+            "preface"
+          ]
+        }
+      ],
+      "synthesis": "愛着の有無ではなく、他者や事実に対して判断を保てるかという違いに注目する。",
+      "sectionIds": [
+        "narcissism",
+        "limits"
+      ],
+      "refs": [
+        "pub",
+        "preface"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "暴力はすべて同じ動機で説明できるか。",
+      "a": "できない。行為の目的や背景、責任を区別する必要がある。",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    },
+    {
+      "q": "衰退の組合せを構成する三つの志向は何か。",
+      "a": "死への愛、悪性のナルシシズム、共生的固着。",
+      "refs": [
+        "preface"
+      ]
+    },
+    {
+      "q": "集団への愛着はそれ自体が悪なのか。",
+      "a": "そうではない。愛着と事実を認めなくなる固着を区別する。",
+      "refs": [
+        "pub",
+        "preface"
+      ]
+    },
+    {
+      "q": "本書の概念を現代の人の診断に使えるか。",
+      "a": "使えない。思想的な枠組みであり、現代の臨床診断や危険性の予測とは別である。",
+      "refs": [
+        "preface",
+        "pub"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "第1〜2章",
+      "question": "善悪と暴力をどう考えるか。",
+      "state": "版元紹介・目次による概略",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    },
+    {
+      "label": "第3〜5章",
+      "question": "三つの志向はどう関係するか。",
+      "state": "公開序文・目次で確認",
+      "refs": [
+        "preface",
+        "toc"
+      ]
+    },
+    {
+      "label": "第6章",
+      "question": "人間の自由と条件はどう関係するか。",
+      "state": "章題と問題設定のみ",
+      "refs": [
+        "toc",
+        "pub"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第1章",
+      "title": "人間は狼か羊か",
+      "sectionIds": [
+        "question"
+      ],
+      "note": "章題は説明用表記。目次・公開序文・版元紹介による概略。本文未取得。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "pub",
+        "preface"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "暴力の諸形態",
+      "sectionIds": [
+        "violence"
+      ],
+      "note": "章題は説明用表記。目次・公開序文・版元紹介による概略。本文未取得。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "pub",
+        "preface"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "死への愛と生への愛",
+      "sectionIds": [
+        "life",
+        "patterns"
+      ],
+      "note": "章題は説明用表記。目次・公開序文・版元紹介による概略。本文未取得。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "pub",
+        "preface"
+      ]
+    },
+    {
+      "part": "第4章",
+      "title": "個人と集団のナルシシズム",
+      "sectionIds": [
+        "narcissism"
+      ],
+      "note": "章題は説明用表記。目次・公開序文・版元紹介による概略。本文未取得。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "pub",
+        "preface"
+      ]
+    },
+    {
+      "part": "第5章",
+      "title": "共生的固着",
+      "sectionIds": [
+        "symbiosis",
+        "patterns"
+      ],
+      "note": "章題は説明用表記。目次・公開序文・版元紹介による概略。本文未取得。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "pub",
+        "preface"
+      ]
+    },
+    {
+      "part": "第6章",
+      "title": "自由と決定論",
+      "sectionIds": [
+        "freedom",
+        "limits"
+      ],
+      "note": "章題は説明用表記。目次・公開序文・版元紹介による概略。本文未取得。",
+      "state": "partial",
+      "refs": [
+        "toc",
+        "pub",
+        "preface"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "question",
+      "sectionId": "question",
+      "claim": "善悪への可能性が本書の問いである。",
+      "locator": "筑摩書房の紹介・目次とCiNiiの章構成。日常例と現代への留保は本ガイドの説明。",
+      "refs": [
+        "pub",
+        "toc",
+        "preface"
+      ]
+    },
+    {
+      "id": "violence",
+      "sectionId": "violence",
+      "claim": "暴力の諸形態を独立した章で扱う。",
+      "locator": "筑摩書房の紹介・目次とCiNiiの章構成。日常例と現代への留保は本ガイドの説明。",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    },
+    {
+      "id": "life",
+      "sectionId": "life",
+      "claim": "生と死への志向を対比する。",
+      "locator": "原著序文の公開検索表示。個別の論証は未取得。",
+      "refs": [
+        "pub",
+        "preface"
+      ]
+    },
+    {
+      "id": "narcissism",
+      "sectionId": "narcissism",
+      "claim": "個人と集団のナルシシズムを扱う。",
+      "locator": "筑摩書房の紹介・目次とCiNiiの章構成。日常例と現代への留保は本ガイドの説明。",
+      "refs": [
+        "pub",
+        "toc",
+        "preface"
+      ]
+    },
+    {
+      "id": "symbiosis",
+      "sectionId": "symbiosis",
+      "claim": "共生的固着を扱う。",
+      "locator": "筑摩書房の紹介・目次とCiNiiの章構成。日常例と現代への留保は本ガイドの説明。",
+      "refs": [
+        "pub",
+        "toc",
+        "preface"
+      ]
+    },
+    {
+      "id": "patterns",
+      "sectionId": "patterns",
+      "claim": "序文で衰退と成長の志向の組合せを示す。",
+      "locator": "原著序文の公開検索表示。個別の論証は未取得。",
+      "refs": [
+        "preface",
+        "pub"
+      ]
+    },
+    {
+      "id": "freedom",
+      "sectionId": "freedom",
+      "claim": "自由と決定論が最終章の主題である。",
+      "locator": "筑摩書房の紹介・目次とCiNiiの章構成。日常例と現代への留保は本ガイドの説明。",
+      "refs": [
+        "pub",
+        "toc",
+        "preface"
+      ]
+    },
+    {
+      "id": "limits",
+      "sectionId": "limits",
+      "claim": "思想的枠組みと現代の診断を区別する。",
+      "locator": "筑摩書房の紹介・目次とCiNiiの章構成。日常例と現代への留保は本ガイドの説明。",
+      "refs": [
+        "pub",
+        "preface"
+      ]
+    }
+  ],
+  "gaps": [
+    "原著・対象日本語訳の本文全編は未取得。序文の公開検索表示と目次・版元紹介を超える逐語的解釈は行っていない。",
+    "個々の暴力類型、母への固着の理論、自由意志の詳細な論証は未確認。現代の診断基準とは区別する。"
+  ],
+  "seo": {
+    "title": "フロム『悪について』要約・解説｜生への愛と死への愛",
+    "description": "フロム『悪について』の全6章の構成と要旨を短時間で理解。暴力、死への愛、集団ナルシシズム、共生的固着、自由と決定論を具体例から整理します。",
+    "primaryKeyword": "悪について フロム",
+    "intro": "人間は善か悪かという二択では捉えきれない。フロムが論じる衰退と成長の方向を、概念の関係から読み解きます。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8入力、正規化後7語。",
+    "suggestSource": "Google候補8/8成功、4候補。",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測、近似語は合算しない。",
+    "keywords": [
+      {
+        "keyword": "悪について フロム",
+        "normalized": "悪 について フロム",
+        "monthlySearches": 110,
+        "adsCompetitionIndex": 17,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "書名と著者を特定"
+      },
+      {
+        "keyword": "フロム 悪について",
+        "normalized": "フロム 悪 について",
+        "monthlySearches": 110,
+        "adsCompetitionIndex": 17,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "近似語、合算しない"
+      },
+      {
+        "keyword": "悪について フロム 要約",
+        "normalized": "悪 について フロム 要約",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "support",
+        "reason": "候補取得、月別系列なし"
+      },
+      {
+        "keyword": "悪について フロム 解説",
+        "normalized": "悪 について フロム 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "フロム 悪について 感想",
+        "normalized": "フロム 悪 について 感想",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "フロム 悪 ナルシシズム",
+        "normalized": "フロム 悪 ナルシシズム",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "中心概念、月別系列なし"
+      },
+      {
+        "keyword": "フロム 悪 ネクロフィリア",
+        "normalized": "フロム 悪 ネクロフィリア",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "中心概念、月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "悪について フロム 要約",
+        "intent": "要旨",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "悪について フロム",
+        "intent": "中心概念",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "悪について フロム",
+        "intent": "概念相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "悪について フロム",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "悪について フロム",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "悪について フロム",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "悪について フロム",
+        "intent": "章構成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "悪について フロム",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "悪について フロム",
+        "intent": "事例比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "悪について フロム",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-question",
+        "keyword": "悪について フロム",
+        "intent": "人間は善か悪か、という二択では何を見落とすか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-violence",
+        "keyword": "悪について フロム",
+        "intent": "同じ暴力でも、目的や背景は同じではない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-life",
+        "keyword": "フロム 悪 ネクロフィリア",
+        "intent": "生きているものを育てることと、思いどおりに固定すること",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-narcissism",
+        "keyword": "フロム 悪 ナルシシズム",
+        "intent": "集団を誇ることと、集団を批判できなくなること",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "section-symbiosis",
+        "keyword": "悪について フロム",
+        "intent": "安心できる関係が、自立を妨げる場合",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-patterns",
+        "keyword": "悪について フロム",
+        "intent": "三つの傾向が重なると何が問題になるか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-freedom",
+        "keyword": "悪について フロム",
+        "intent": "条件に影響されることは、選択の余地がないことと同じか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-limits",
+        "keyword": "悪について フロム",
+        "intent": "悪い人間を見分けるためのチェックリストではない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-evil",
+        "keyword": "悪について フロム",
+        "intent": "善悪への可能性",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-violence",
+        "keyword": "悪について フロム",
+        "intent": "暴力の諸形態",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-necrophilia",
+        "keyword": "フロム 悪 ネクロフィリア",
+        "intent": "死への愛",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-biophilia",
+        "keyword": "悪について フロム",
+        "intent": "生への愛",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-narcissism",
+        "keyword": "フロム 悪 ナルシシズム",
+        "intent": "ナルシシズム",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concept-symbiosis",
+        "keyword": "悪について フロム",
+        "intent": "共生的固着",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-decline",
+        "keyword": "悪について フロム",
+        "intent": "衰退の組合せ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-growth",
+        "keyword": "悪について フロム",
+        "intent": "成長の組合せ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-freedom",
+        "keyword": "悪について フロム",
+        "intent": "自由と決定論",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-problem",
+        "keyword": "悪について フロム",
+        "intent": "善悪と暴力の問い",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-orientations",
+        "keyword": "悪について フロム",
+        "intent": "三つの志向とその組合せ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-choice",
+        "keyword": "悪について フロム",
+        "intent": "自由と理論の限界",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.chikumashobo.co.jp/product/9784480098412/",
+        "note": "版元・書誌資料。検索順位未確認。"
+      },
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I028725593",
+        "note": "版元・書誌資料。検索順位未確認。"
+      },
+      {
+        "url": "https://ci.nii.ac.jp/ncid/BB25297556?l=ja",
+        "note": "版元・書誌資料。検索順位未確認。"
+      }
+    ],
+    "angle": "悪い人の判定ではなく、衰退と成長の志向を比較。集団への愛着と事実認識、自由と条件の区別を日常例で説明する。"
+  }
+}

@@ -1,0 +1,1051 @@
+{
+  "slug": "dick-do-androids-dream-of-electric-sheep",
+  "title": "アンドロイドは電気羊の夢を見るか？",
+  "author": "フィリップ・K・ディック",
+  "isbn": "9784150102296",
+  "edition": "ハヤカワ文庫SF229・浅倉久志訳",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "1968年刊行の原作小説の主要場面と結末を対象とする入門。早川書房、図書館書誌、EBSCO、LitCharts、SparkNotesの概要を照合。原著・対象訳の本文全編は未取得。三区分は編集上の整理で原書の章立てではない。映画版は対象外。ネタバレあり。",
+  "question": "人間とアンドロイドを識別できても、相手にどう接するべきかまで決まるのか。",
+  "thesis": "共感を人間の特徴とする社会で、デッカードは追跡対象にも共感を覚える。動物の本物らしさ、マーサー教の真偽、人工ヒキガエルの世話を通じ、正体の判定と思いやりの違いを問う。",
+  "thesisRefs": [
+    "pub",
+    "ebsco",
+    "lit",
+    "spark"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "アンドロイドは電気羊の夢を見るか？",
+      "publisher": "早川書房",
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0000010229/",
+      "type": "版元紹介",
+      "evidenceClass": "書誌・概要",
+      "accessNote": "作品紹介、浅倉久志訳の書誌。本文未取得。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "catalog",
+      "title": "アンドロイドは電気羊の夢を見るか？",
+      "publisher": "東京都立図書館",
+      "url": "https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail.do?bibid=1152150028&lang=ja",
+      "type": "図書館書誌",
+      "evidenceClass": "書誌情報",
+      "accessNote": "版の確認用。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "ebsco",
+      "title": "Do Androids Dream of Electric Sheep? by Philip K. Dick",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://www.ebsco.com/research-starters/literature-and-writing/do-androids-dream-electric-sheep-philip-k-dick/",
+      "type": "作品解説",
+      "evidenceClass": "二次資料",
+      "accessNote": "原作の背景・人物・主題の概略。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "lit",
+      "title": "Do Androids Dream of Electric Sheep? Summary",
+      "publisher": "LitCharts",
+      "url": "https://www.litcharts.com/lit/do-androids-dream-of-electric-sheep/summary",
+      "type": "作品概要",
+      "evidenceClass": "二次資料",
+      "accessNote": "物語の経過と結末、主要な出来事。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "spark",
+      "title": "Do Androids Dream of Electric Sheep? Full Book Summary",
+      "publisher": "SparkNotes",
+      "url": "https://www.sparknotes.com/lit/do-androids-dream-of-electric-sheep/summary/",
+      "type": "作品概要",
+      "evidenceClass": "二次資料",
+      "accessNote": "主要場面と結末の照合。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "world",
+      "heading": "本物の動物を飼うことが、なぜ重要なのか",
+      "stance": "戦争後の地球",
+      "body": "放射性の塵に覆われた地球では、多くの動物が絶滅し、生きた動物を飼うことが社会的な価値を持つ。賞金稼ぎリック・デッカードは本物の羊を失い、電気羊を飼っている。動物への思いやりと、高価な本物を所有できることへの誇りは重なるが、同じではない。この区別が最後の場面まで残る。",
+      "refs": [
+        "pub",
+        "ebsco",
+        "lit"
+      ]
+    },
+    {
+      "id": "test",
+      "heading": "共感を測れば人間とアンドロイドを区別できるのか",
+      "stance": "任務と共感検査",
+      "body": "デッカードは火星から逃亡したアンドロイドを追う。人間と見分けにくい相手を識別するため、動物への残酷な行為などを想定した問いに対する反応を調べる。物語の社会は共感を人間の特徴として扱うが、検査があることと、相手に道徳的配慮が不要だという結論は別である。",
+      "refs": [
+        "pub",
+        "lit",
+        "spark"
+      ]
+    },
+    {
+      "id": "rachel",
+      "heading": "識別できることと、相手を傷つけてよいことは別",
+      "stance": "レイチェルとの関係",
+      "body": "ローゼン協会のレイチェルは人間とアンドロイドの境界をめぐるデッカードの判断を揺さぶる。デッカードは彼女と親密な関係を持つが、その経験は残りの任務を単純な機械の処分として扱うことを難しくする。相手の正体を知ること、相手の意図を理解すること、相手にどう接するかという判断はそれぞれ異なる。",
+      "refs": [
+        "lit",
+        "spark"
+      ]
+    },
+    {
+      "id": "luba",
+      "heading": "人間に似た行動をする相手に共感する",
+      "stance": "ルーバ・ラフトと賞金稼ぎ",
+      "body": "オペラ歌手ルーバ・ラフトの一件で、デッカードは追う相手にも文化を楽しみ、才能を発揮する存在がいることを意識する。別の賞金稼ぎフィル・レッシュの冷淡さと対照的に、デッカード自身の共感がアンドロイドへ向かう。共感の有無だけで人間の価値を決めるという社会の考え方が、主人公の経験によって複雑になる。",
+      "refs": [
+        "lit",
+        "spark"
+      ]
+    },
+    {
+      "id": "isidore",
+      "heading": "人間社会で差別される人は、誰を受け入れるのか",
+      "stance": "イジドアの側から見る",
+      "body": "ジョン・イジドアは放射能の影響で社会から差別され、ほとんど人のいない建物で暮らしている。彼は逃亡したアンドロイドたちと出会い、受け入れようとする。一方、彼らがクモを傷つける場面は、イジドアとの共感の違いを示す。アンドロイドを一律に無害な被害者と捉えるだけでも、作品の葛藤は説明できない。",
+      "refs": [
+        "ebsco",
+        "lit",
+        "spark"
+      ]
+    },
+    {
+      "id": "mercer",
+      "heading": "マーサー教の映像が作り物なら、共感も作り物なのか",
+      "stance": "共有される苦痛",
+      "body": "マーサー教の共感ボックスを使う人々は、ウィルバー・マーサーの苦痛を共有する体験をする。テレビ番組によって映像の制作上の仕掛けが暴かれるが、イジドアやデッカードにとって体験の意味がそれだけで消えるわけではない。映像の由来についての事実と、それを通じて経験する痛みや連帯の意味を区別する場面である。",
+      "refs": [
+        "ebsco",
+        "lit",
+        "spark"
+      ]
+    },
+    {
+      "id": "end",
+      "heading": "最後のヒキガエルは、なぜ本物でなくても大切なのか",
+      "stance": "結末｜ネタバレ",
+      "body": "任務を終えたデッカードは、買った本物のヤギを失っている。荒れ地でヒキガエルを見つけ、生きた貴重な動物だと思って帰宅するが、妻イーランはそれが人工物だと気づく。それでも人工のヒキガエルの世話は続く。本物かどうかを確かめることと、目の前の存在を大切にすることの違いが、冒頭の電気羊と響き合う。",
+      "refs": [
+        "lit",
+        "spark"
+      ]
+    },
+    {
+      "id": "meaning",
+      "heading": "人間らしさは、分類ではなく行為に表れるのか",
+      "stance": "全体｜二つの問い",
+      "body": "原作では共感が人間とアンドロイドを分ける基準として用いられる。しかし人間が冷淡に振る舞うことも、人工物に対して人間が思いやりを持つこともある。作品は人間と機械に違いがないと証明するのではなく、分類した相手をどう扱うかという問いを残す。現代のAIの意識や法的地位についての実証的結論とは区別したい。",
+      "refs": [
+        "pub",
+        "ebsco",
+        "lit"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "deckard",
+      "name": "リック・デッカード",
+      "label": "賞金稼ぎ",
+      "explanation": "アンドロイドを追う任務と、相手に向ける共感の間で揺れる。",
+      "example": "本物の動物を求める一方、最後に人工動物と出会う。",
+      "sectionIds": [
+        "test",
+        "end"
+      ],
+      "refs": [
+        "pub",
+        "lit"
+      ]
+    },
+    {
+      "id": "iran",
+      "name": "イーラン",
+      "label": "デッカードの妻",
+      "explanation": "人工のヒキガエルであることを確認し、その世話に関わる。",
+      "example": "本物かどうかと世話することを分ける。",
+      "sectionIds": [
+        "end"
+      ],
+      "refs": [
+        "lit",
+        "spark"
+      ]
+    },
+    {
+      "id": "rachel",
+      "name": "レイチェル・ローゼン",
+      "label": "ローゼン協会のアンドロイド",
+      "explanation": "デッカードの任務と個人的な判断を揺さぶる。",
+      "example": "正体を知っても関係は単純にならない。",
+      "sectionIds": [
+        "rachel"
+      ],
+      "refs": [
+        "lit",
+        "spark"
+      ]
+    },
+    {
+      "id": "luba",
+      "name": "ルーバ・ラフト",
+      "label": "オペラ歌手のアンドロイド",
+      "explanation": "芸術に関わる存在として、追跡者の共感を引き出す。",
+      "example": "分類上の違いと個別の能力。",
+      "sectionIds": [
+        "luba"
+      ],
+      "refs": [
+        "lit"
+      ]
+    },
+    {
+      "id": "resch",
+      "name": "フィル・レッシュ",
+      "label": "別の賞金稼ぎ",
+      "explanation": "デッカードが自分の共感を問い直す対照的な人物。",
+      "example": "人間であることが思いやりを保証しない。",
+      "sectionIds": [
+        "luba"
+      ],
+      "refs": [
+        "lit",
+        "spark"
+      ]
+    },
+    {
+      "id": "isidore",
+      "name": "ジョン・イジドア",
+      "label": "社会から差別される人間",
+      "explanation": "逃亡者たちを受け入れようとし、クモへの行為に苦痛を覚える。",
+      "example": "社会的評価と他者への共感を区別する。",
+      "sectionIds": [
+        "isidore"
+      ],
+      "refs": [
+        "ebsco",
+        "lit"
+      ]
+    },
+    {
+      "id": "empathy",
+      "name": "共感検査",
+      "label": "人間とアンドロイドの識別",
+      "explanation": "人間の特徴とされる反応を調べるが、道徳的価値の判定とは異なる。",
+      "example": "検査結果と相手への接し方を分ける。",
+      "sectionIds": [
+        "test",
+        "meaning"
+      ],
+      "refs": [
+        "pub",
+        "lit"
+      ]
+    },
+    {
+      "id": "mercer",
+      "name": "マーサー教",
+      "label": "苦痛を共有する体験",
+      "explanation": "映像の仕掛けが暴かれた後も共有体験の意味が問われる。",
+      "example": "由来の真偽と体験の意味。",
+      "sectionIds": [
+        "mercer"
+      ],
+      "refs": [
+        "ebsco",
+        "lit"
+      ]
+    },
+    {
+      "id": "animal",
+      "name": "本物と人工の動物",
+      "label": "所有・世話・共感",
+      "explanation": "電気羊と人工のヒキガエルが物語の始めと終わりをつなぐ。",
+      "example": "本物でなくても世話をする。",
+      "sectionIds": [
+        "world",
+        "end"
+      ],
+      "refs": [
+        "lit",
+        "spark"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "deckard",
+      "to": "iran",
+      "label": "夫婦・人工動物の世話",
+      "refs": [
+        "lit"
+      ]
+    },
+    {
+      "from": "deckard",
+      "to": "rachel",
+      "label": "任務と親密な関係",
+      "refs": [
+        "lit"
+      ]
+    },
+    {
+      "from": "deckard",
+      "to": "luba",
+      "label": "追跡と共感",
+      "refs": [
+        "lit"
+      ]
+    },
+    {
+      "from": "deckard",
+      "to": "resch",
+      "label": "賞金稼ぎ同士の対照",
+      "refs": [
+        "spark"
+      ]
+    },
+    {
+      "from": "deckard",
+      "to": "empathy",
+      "label": "識別の手段と葛藤",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "from": "deckard",
+      "to": "animal",
+      "label": "本物を求める",
+      "refs": [
+        "lit"
+      ]
+    },
+    {
+      "from": "isidore",
+      "to": "mercer",
+      "label": "苦痛の共有",
+      "refs": [
+        "lit"
+      ]
+    },
+    {
+      "from": "isidore",
+      "to": "empathy",
+      "label": "他者への共感",
+      "refs": [
+        "ebsco"
+      ]
+    },
+    {
+      "from": "mercer",
+      "to": "empathy",
+      "label": "共有体験",
+      "refs": [
+        "ebsco"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "system",
+      "title": "世界の仕組みと識別",
+      "summary": "動物の希少性と人間の定義。",
+      "sectionIds": [
+        "world",
+        "test"
+      ],
+      "refs": [
+        "pub",
+        "ebsco"
+      ]
+    },
+    {
+      "id": "people",
+      "title": "個々の出会いと共感",
+      "summary": "レイチェル、ルーバ、レッシュ、イジドアの違い。",
+      "sectionIds": [
+        "rachel",
+        "luba",
+        "isidore"
+      ],
+      "refs": [
+        "lit",
+        "spark"
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "作り物と世話する行為",
+      "summary": "マーサー教、結末、共感の意味。",
+      "sectionIds": [
+        "mercer",
+        "end",
+        "meaning"
+      ],
+      "refs": [
+        "ebsco",
+        "lit",
+        "spark"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "sheep",
+      "when": "序盤",
+      "event": "デッカードは電気羊を飼い、本物の動物を望む。",
+      "meaning": "所有と共感の問題を提示。",
+      "refs": [
+        "lit"
+      ]
+    },
+    {
+      "id": "mission",
+      "when": "序盤",
+      "event": "逃亡アンドロイドを追う任務を引き受ける。",
+      "meaning": "識別の基準を問う。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "luba",
+      "when": "中盤",
+      "event": "ルーバ・ラフトとレッシュをめぐる経験をする。",
+      "meaning": "自分の共感が向かう先に気づく。",
+      "refs": [
+        "lit"
+      ]
+    },
+    {
+      "id": "isidore",
+      "when": "中盤〜終盤",
+      "event": "イジドアは逃亡者たちと暮らす。",
+      "meaning": "人間社会から排除された側の視点。",
+      "refs": [
+        "spark"
+      ]
+    },
+    {
+      "id": "mercer",
+      "when": "終盤",
+      "event": "マーサー教の映像の仕掛けが暴かれる。",
+      "meaning": "体験と真偽の問題。",
+      "refs": [
+        "lit"
+      ]
+    },
+    {
+      "id": "toad",
+      "when": "結末",
+      "event": "デッカードはヒキガエルを持ち帰り、人工物だと判明する。",
+      "meaning": "冒頭の電気羊と対になる。",
+      "refs": [
+        "spark"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "deckard",
+      "title": "デッカードの任務と生活",
+      "center": "deckard",
+      "members": [
+        "iran",
+        "rachel",
+        "luba",
+        "resch",
+        "empathy",
+        "animal"
+      ],
+      "note": "識別と共感、所有と世話の関係を区別して読む。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "識別から世話へ",
+      "steps": [
+        {
+          "label": "基準",
+          "text": "共感反応を手がかりに人間とアンドロイドを区別する。",
+          "refs": [
+            "pub",
+            "lit"
+          ]
+        },
+        {
+          "label": "葛藤",
+          "text": "デッカードは追う相手にも共感する。",
+          "refs": [
+            "lit"
+          ]
+        },
+        {
+          "label": "真偽",
+          "text": "マーサー教の映像の由来が問題になる。",
+          "refs": [
+            "ebsco",
+            "lit"
+          ]
+        },
+        {
+          "label": "結末",
+          "text": "人工のヒキガエルを世話するという行為が残る。",
+          "refs": [
+            "spark",
+            "lit"
+          ]
+        }
+      ],
+      "limit": "二次資料による概略と本ガイドの解釈。作者の意図やAIの意識についての科学的結論を確定しない。",
+      "refs": [
+        "pub",
+        "ebsco",
+        "lit",
+        "spark"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "animals",
+      "title": "動物を所有することと世話すること",
+      "context": "冒頭の電気羊と最後の人工ヒキガエルを比較する。",
+      "sides": [
+        {
+          "label": "本物を所有したい",
+          "support": "希少な動物を飼うことが価値を持つ世界で、デッカードは本物を望む。",
+          "limit": "所有の価値には社会的評価も関わる。",
+          "refs": [
+            "lit",
+            "ebsco"
+          ]
+        },
+        {
+          "label": "人工物でも世話をする",
+          "support": "ヒキガエルが人工物と判明しても世話をすることはできる。",
+          "limit": "人工物が生きた動物と同じ意識を持つという証明ではない。",
+          "refs": [
+            "lit",
+            "spark"
+          ]
+        }
+      ],
+      "synthesis": "相手の正体を知ることと、相手に向ける態度は区別できる。",
+      "sectionIds": [
+        "world",
+        "end",
+        "meaning"
+      ],
+      "refs": [
+        "lit",
+        "spark"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "電気羊を飼う主人公はなぜ本物を欲しがるか。",
+      "a": "動物が希少で、所有に社会的価値があり、本物の動物を求める気持ちもあるため。",
+      "refs": [
+        "lit",
+        "ebsco"
+      ]
+    },
+    {
+      "q": "共感検査で相手の道徳的価値も決まるか。",
+      "a": "識別のための検査と、相手をどう扱うべきかは別の判断である。",
+      "refs": [
+        "pub",
+        "lit"
+      ]
+    },
+    {
+      "q": "マーサー教の映像が作り物だという発見は何を問うか。",
+      "a": "映像の由来の真偽と、人が共有する体験の意味の違い。",
+      "refs": [
+        "ebsco",
+        "lit"
+      ]
+    },
+    {
+      "q": "最後のヒキガエルは何を示すか。",
+      "a": "人工物だと分かっても世話することができ、冒頭の電気羊と対比できる。",
+      "refs": [
+        "lit",
+        "spark"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "序盤",
+      "question": "動物の価値と共感検査。",
+      "state": "版元・二次資料の概要",
+      "refs": [
+        "pub",
+        "ebsco",
+        "lit"
+      ]
+    },
+    {
+      "label": "中盤",
+      "question": "追跡対象とイジドアへの共感。",
+      "state": "二次資料の概要",
+      "refs": [
+        "lit",
+        "spark"
+      ]
+    },
+    {
+      "label": "終盤",
+      "question": "マーサー教の真偽と人工ヒキガエル。",
+      "state": "二次資料の結末を照合",
+      "refs": [
+        "lit",
+        "spark",
+        "ebsco"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "編集区分1",
+      "title": "電気羊と任務",
+      "sectionIds": [
+        "world",
+        "test"
+      ],
+      "state": "partial",
+      "note": "原書の章題ではなく、主要場面を編集上区分したもの。本文全編未確認。",
+      "refs": [
+        "pub",
+        "lit"
+      ]
+    },
+    {
+      "part": "編集区分2",
+      "title": "追跡とイジドア",
+      "sectionIds": [
+        "rachel",
+        "luba",
+        "isidore"
+      ],
+      "state": "partial",
+      "note": "原書の章題ではなく、主要場面を編集上区分したもの。本文全編未確認。",
+      "refs": [
+        "lit",
+        "spark"
+      ]
+    },
+    {
+      "part": "編集区分3",
+      "title": "マーサー教・結末・意味",
+      "sectionIds": [
+        "mercer",
+        "end",
+        "meaning"
+      ],
+      "state": "partial",
+      "note": "原書の章題ではなく、主要場面を編集上区分したもの。本文全編未確認。",
+      "refs": [
+        "ebsco",
+        "lit",
+        "spark"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "world",
+      "sectionId": "world",
+      "claim": "デッカードは電気羊を飼い、本物を望む。",
+      "locator": "各出典の作品概要の該当場面。本文の逐語確認は未実施、解釈は本ガイドによる。",
+      "refs": [
+        "pub",
+        "ebsco",
+        "lit"
+      ]
+    },
+    {
+      "id": "test",
+      "sectionId": "test",
+      "claim": "共感反応を調べてアンドロイドを識別する。",
+      "locator": "各出典の作品概要の該当場面。本文の逐語確認は未実施、解釈は本ガイドによる。",
+      "refs": [
+        "pub",
+        "lit",
+        "spark"
+      ]
+    },
+    {
+      "id": "rachel",
+      "sectionId": "rachel",
+      "claim": "レイチェルとの関係が任務を複雑にする。",
+      "locator": "各出典の作品概要の該当場面。本文の逐語確認は未実施、解釈は本ガイドによる。",
+      "refs": [
+        "lit",
+        "spark"
+      ]
+    },
+    {
+      "id": "luba",
+      "sectionId": "luba",
+      "claim": "ルーバとレッシュをめぐりデッカードの共感が問われる。",
+      "locator": "各出典の作品概要の該当場面。本文の逐語確認は未実施、解釈は本ガイドによる。",
+      "refs": [
+        "lit",
+        "spark"
+      ]
+    },
+    {
+      "id": "isidore",
+      "sectionId": "isidore",
+      "claim": "イジドアは逃亡者を受け入れ、クモへの行為に苦しむ。",
+      "locator": "各出典の作品概要の該当場面。本文の逐語確認は未実施、解釈は本ガイドによる。",
+      "refs": [
+        "ebsco",
+        "lit",
+        "spark"
+      ]
+    },
+    {
+      "id": "mercer",
+      "sectionId": "mercer",
+      "claim": "マーサー教の映像の仕掛けが暴かれる。",
+      "locator": "各出典の作品概要の該当場面。本文の逐語確認は未実施、解釈は本ガイドによる。",
+      "refs": [
+        "ebsco",
+        "lit",
+        "spark"
+      ]
+    },
+    {
+      "id": "end",
+      "sectionId": "end",
+      "claim": "ヒキガエルは人工物と判明する。",
+      "locator": "各出典の作品概要の該当場面。本文の逐語確認は未実施、解釈は本ガイドによる。",
+      "refs": [
+        "lit",
+        "spark"
+      ]
+    },
+    {
+      "id": "meaning",
+      "sectionId": "meaning",
+      "claim": "識別と他者への態度を分けて考えられる。",
+      "locator": "各出典の作品概要の該当場面。本文の逐語確認は未実施、解釈は本ガイドによる。",
+      "refs": [
+        "pub",
+        "ebsco",
+        "lit"
+      ]
+    }
+  ],
+  "gaps": [
+    "原著・対象訳全編、原書の章立てと正確な訳語・発言は未確認。",
+    "映画版と小説版を混同しない。現代AIへの適用は別の問題。"
+  ],
+  "seo": {
+    "title": "ディック『アンドロイドは電気羊の夢を見るか？』あらすじ・解説",
+    "description": "フィリップ・K・ディック『アンドロイドは電気羊の夢を見るか？』の原作小説のあらすじ、人物相関と結末を整理。共感検査、マーサー教、人工ヒキガエルの意味を解説します。",
+    "primaryKeyword": "アンドロイドは電気羊の夢を見るか あらすじ",
+    "intro": "人間とアンドロイドを識別できることは、相手をどう扱ってよいかまで決めるのか。原作小説の主要場面を追います。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語照合（2026-12-17 JST）",
+    "suggestSource": "Google候補8/8成功、11候補。映画意図と原作を区別。",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。",
+    "keywords": [
+      {
+        "keyword": "アンドロイドは電気羊の夢を見るか あらすじ",
+        "normalized": "アンドロイド は 電気 羊 の 夢 を 見る か あらすじ",
+        "monthlySearches": 480,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "primary",
+        "reason": "原作の筋を理解"
+      },
+      {
+        "keyword": "アンドロイドは電気羊の夢を見るか",
+        "normalized": "アンドロイド は 電気 羊 の 夢 を 見る か",
+        "monthlySearches": 22200,
+        "adsCompetitionIndex": 6,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "書名、映画意図も混在"
+      },
+      {
+        "keyword": "アンドロイドは電気羊の夢を見るか 解説",
+        "normalized": "アンドロイド は 電気 羊 の 夢 を 見る か 解説",
+        "monthlySearches": 140,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "主題"
+      },
+      {
+        "keyword": "アンドロイドは電気羊の夢を見るか 登場人物",
+        "normalized": "アンドロイド は 電気 羊 の 夢 を 見る か 登場 人物",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "人物関係"
+      },
+      {
+        "keyword": "アンドロイドは電気羊の夢を見るか 考察",
+        "normalized": "アンドロイド は 電気 羊 の 夢 を 見る か 考察",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "解釈"
+      },
+      {
+        "keyword": "アンドロイドは電気羊の夢を見るか 結末",
+        "normalized": "アンドロイド は 電気 羊 の 夢 を 見る か 結末",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "最後の場面"
+      },
+      {
+        "keyword": "アンドロイドは電気羊の夢を見るか 共感",
+        "normalized": "アンドロイド は 電気 羊 の 夢 を 見る か 共感",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "アンドロイドは電気羊の夢を見るか 映画 違い",
+        "normalized": "アンドロイド は 電気 羊 の 夢 を 見る か 映画 違い",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし、映画は対象外"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "アンドロイドは電気羊の夢を見るか あらすじ",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "アンドロイドは電気羊の夢を見るか 登場人物",
+        "intent": "人物・概念",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "アンドロイドは電気羊の夢を見るか 登場人物",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "アンドロイドは電気羊の夢を見るか 解説",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "アンドロイドは電気羊の夢を見るか 解説",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "アンドロイドは電気羊の夢を見るか 解説",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "アンドロイドは電気羊の夢を見るか 解説",
+        "intent": "構成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "アンドロイドは電気羊の夢を見るか 解説",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "アンドロイドは電気羊の夢を見るか あらすじ",
+        "intent": "あらすじ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "アンドロイドは電気羊の夢を見るか 解説",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "アンドロイドは電気羊の夢を見るか 解説",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-world",
+        "keyword": "アンドロイドは電気羊の夢を見るか 解説",
+        "intent": "本物の動物を飼うことが、なぜ重要なのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-test",
+        "keyword": "アンドロイドは電気羊の夢を見るか 解説",
+        "intent": "共感を測れば人間とアンドロイドを区別できるのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-rachel",
+        "keyword": "アンドロイドは電気羊の夢を見るか 解説",
+        "intent": "識別できることと、相手を傷つけてよいことは別",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-luba",
+        "keyword": "アンドロイドは電気羊の夢を見るか 解説",
+        "intent": "人間に似た行動をする相手に共感する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-isidore",
+        "keyword": "アンドロイドは電気羊の夢を見るか 解説",
+        "intent": "人間社会で差別される人は、誰を受け入れるのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-mercer",
+        "keyword": "アンドロイドは電気羊の夢を見るか 解説",
+        "intent": "マーサー教の映像が作り物なら、共感も作り物なのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-end",
+        "keyword": "アンドロイドは電気羊の夢を見るか 結末",
+        "intent": "最後のヒキガエルは、なぜ本物でなくても大切なのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-meaning",
+        "keyword": "アンドロイドは電気羊の夢を見るか 解説",
+        "intent": "人間らしさは、分類ではなく行為に表れるのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-deckard",
+        "keyword": "アンドロイドは電気羊の夢を見るか 登場人物",
+        "intent": "リック・デッカード",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-iran",
+        "keyword": "アンドロイドは電気羊の夢を見るか 登場人物",
+        "intent": "イーラン",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-rachel",
+        "keyword": "アンドロイドは電気羊の夢を見るか 登場人物",
+        "intent": "レイチェル・ローゼン",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-luba",
+        "keyword": "アンドロイドは電気羊の夢を見るか 登場人物",
+        "intent": "ルーバ・ラフト",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-resch",
+        "keyword": "アンドロイドは電気羊の夢を見るか 登場人物",
+        "intent": "フィル・レッシュ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-isidore",
+        "keyword": "アンドロイドは電気羊の夢を見るか 登場人物",
+        "intent": "ジョン・イジドア",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-empathy",
+        "keyword": "アンドロイドは電気羊の夢を見るか 登場人物",
+        "intent": "共感検査",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-mercer",
+        "keyword": "アンドロイドは電気羊の夢を見るか 登場人物",
+        "intent": "マーサー教",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-animal",
+        "keyword": "アンドロイドは電気羊の夢を見るか 登場人物",
+        "intent": "本物と人工の動物",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-system",
+        "keyword": "アンドロイドは電気羊の夢を見るか 解説",
+        "intent": "世界の仕組みと識別",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-people",
+        "keyword": "アンドロイドは電気羊の夢を見るか 解説",
+        "intent": "個々の出会いと共感",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-conclusion",
+        "keyword": "アンドロイドは電気羊の夢を見るか 解説",
+        "intent": "作り物と世話する行為",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.hayakawa-online.co.jp/shop/g/g0000010229/",
+        "note": "版元・書誌・作品概要。検索順位未確認。"
+      },
+      {
+        "url": "https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail.do?bibid=1152150028&lang=ja",
+        "note": "版元・書誌・作品概要。検索順位未確認。"
+      },
+      {
+        "url": "https://www.ebsco.com/research-starters/literature-and-writing/do-androids-dream-electric-sheep-philip-k-dick/",
+        "note": "版元・書誌・作品概要。検索順位未確認。"
+      }
+    ],
+    "angle": "共感検査と実際の行為を分け、電気羊と人工ヒキガエルを比較する。"
+  }
+}

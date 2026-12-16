@@ -1,0 +1,1183 @@
+{
+  "slug": "kashima-femme-fatale",
+  "title": "悪女入門 ファム・ファタル恋愛論",
+  "author": "鹿島茂",
+  "isbn": "9784061496675",
+  "edition": "講談社現代新書1667（2003年）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "全11講の目次、版元紹介、公開書評中の導入部の抜粋を根拠とする読書案内。各対象作品の一般的な背景とガイド独自の問いを示す。鹿島の対象版本文全編・各講の論証、対象小説の全文は未取得。",
+  "question": "なぜフランス文学には恋する人を破滅に導くと語られる女性像が繰り返し登場するのか。",
+  "thesis": "11の文学作品からファム・ファタルという類型を考える。女性像だけでなく男性側の欲望、金銭、婚姻などの社会的条件を区別して読むことができる。",
+  "thesisRefs": [
+    "toc",
+    "review",
+    "pub"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "悪女入門 ファム・ファタル恋愛論",
+      "publisher": "講談社",
+      "url": "https://www.kodansha.co.jp/book/products/0000147127",
+      "type": "版元紹介",
+      "evidenceClass": "概要・目次",
+      "accessNote": "検索表示で書名と目次を確認。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "toc",
+      "title": "悪女入門 : ファム・ファタル恋愛論",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BA62535849?l=ja",
+      "type": "書誌・目次",
+      "evidenceClass": "書誌・全11講の構成",
+      "accessNote": "2003年6月、講談社現代新書1667。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "retail",
+      "title": "悪女入門 ファム・ファタル恋愛論",
+      "publisher": "楽天ブックス",
+      "url": "https://books.rakuten.co.jp/rb/1568158/",
+      "type": "書籍紹介",
+      "evidenceClass": "目次",
+      "accessNote": "全11講の対象作品・主題を再照合。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "review",
+      "title": "悪女入門 ファム・ファタル恋愛論 書評",
+      "publisher": "なおきのブログ",
+      "url": "https://naokis.doorblog.jp/archives/femme_fatale.html",
+      "type": "書評",
+      "evidenceClass": "限定的な本文引用と二次解説",
+      "accessNote": "30–77行。プロローグの定義・講義形式・婚姻制度に関する記述。書評者の見解とは区別。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "frame",
+      "heading": "ファム・ファタルは物語の中の関係を表す類型",
+      "stance": "プロローグ｜読解の出発点",
+      "body": "ファム・ファタルは、恋する男性に破滅をもたらすほどの魅力を持つ女性像を指す文学的な類型である。鹿島はフランス文学を講義形式で読み解く。女性自身の行動、男性側の欲望、恋愛を取り巻く金銭や制度を分けると、同じ類型でも作品ごとの違いが見えてくる。これは現実の女性を分類したり恋愛操作を勧めたりするための説明ではない。",
+      "refs": [
+        "pub",
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "id": "manon",
+      "heading": "マノン・レスコー： 健気さと魅力",
+      "stance": "第1講｜対象作品と読解の入口",
+      "body": "プレヴォーの小説ではデ・グリューとマノンの関係を通じて、恋愛と生活の欲求が衝突する。相手の魅力を語る人の視点と、本人の実際の動機は区別して考えたい。 ここでの読解の問いはガイド独自の整理であり、鹿島の講義本文の要約ではない。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "carmen",
+      "heading": "カルメン： 欲望と破滅",
+      "stance": "第2講｜対象作品と読解の入口",
+      "body": "メリメの作品ではドン・ホセがカルメンに惹かれ、破滅へ向かう。相手を所有したいという欲望と、相手の自由を認めることの違いが読解の問いになる。暴力の責任を女性の魅力に帰さない。 ここでの読解の問いはガイド独自の整理であり、鹿島の講義本文の要約ではない。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "frederic",
+      "heading": "フレデリックとベルヌレット： 女性像の変化",
+      "stance": "第3講｜対象作品と読解の入口",
+      "body": "第3講の題は若い女性像の変化に着目する。相手を以前と違う人物に見始めるとき、実際の変化だけでなく観察者の期待が変わった可能性もある。作品内の具体的な展開は未確認。 ここでの読解の問いはガイド独自の整理であり、鹿島の講義本文の要約ではない。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "bette",
+      "heading": "従妹ベッド： 恋愛と職業",
+      "stance": "第4講｜対象作品と読解の入口",
+      "body": "バルザックの小説を対象に、職業としての関係と恋愛の距離が章題となる。愛情と経済的な利害を区別することが入口になる。鹿島が取り上げる人物の具体的な論証は未確認。 ここでの読解の問いはガイド独自の整理であり、鹿島の講義本文の要約ではない。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "camellias",
+      "heading": "椿姫： 恋愛と金銭",
+      "stance": "第5講｜対象作品と読解の入口",
+      "body": "デュマ・フィスの小説ではマルグリットとアルマンの関係に、生活費や社会的な評価が関わる。愛情があっても経済的な条件を無視できないという問いを考えられる。 ここでの読解の問いはガイド独自の整理であり、鹿島の講義本文の要約ではない。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "salammbo",
+      "heading": "サランボー： 欲望の心理",
+      "stance": "第6講｜対象作品と読解の入口",
+      "body": "フローベールの小説を対象にした第6講は、ファム・ファタルの心理を主題とする。物語の人物の内面をどう解釈するかという問いであり、実在の女性の性格を診断する根拠にはならない。 ここでの読解の問いはガイド独自の整理であり、鹿島の講義本文の要約ではない。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "labas",
+      "heading": "彼方： 欲望の対象",
+      "stance": "第7講｜対象作品と読解の入口",
+      "body": "第7講はユイスマンスの作品を扱う。何に魅力を感じるか、日常的な価値観から離れた対象に欲望が向かうことを文学の主題として考える。章の詳しい論証は未確認。 ここでの読解の問いはガイド独自の整理であり、鹿島の講義本文の要約ではない。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "nana",
+      "heading": "ナナ： 恋愛・贅沢・資本主義",
+      "stance": "第8講｜対象作品と読解の入口",
+      "body": "ゾラの小説ではナナをめぐる欲望と金銭が社会の仕組みと結び付く。個人の魅力だけでなく、それを支える消費や階層の関係を考える章として読める。 ここでの読解の問いはガイド独自の整理であり、鹿島の講義本文の要約ではない。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "swann",
+      "heading": "スワンの恋： 嫉妬と時間",
+      "stance": "第9講｜対象作品と読解の入口",
+      "body": "プルーストの作品ではスワンのオデットへの恋が嫉妬や疑念を伴う。相手が過去にどう過ごしたかを知りたい欲望と、実際に知り得ることの限界を区別できる。 ここでの読解の問いはガイド独自の整理であり、鹿島の講義本文の要約ではない。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "nadja",
+      "heading": "ナジャ： シュルレアリスムと魅力",
+      "stance": "第10講｜対象作品と読解の入口",
+      "body": "ブルトンの作品を扱う第10講では、日常の秩序から外れる出会いと美の問題が主題となる。女性を男性の創造性のための象徴としてのみ扱う読み方にも注意する。 ここでの読解の問いはガイド独自の整理であり、鹿島の講義本文の要約ではない。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "edwarda",
+      "heading": "マダム・エドワルダ： 愛と救済",
+      "stance": "第11講｜対象作品と読解の入口",
+      "body": "バタイユの作品を扱う最終講は救済を主題とする。宗教的な語彙と人間の欲望がどう結び付けられるのかが問いになる。章の具体的な論証は未確認。 ここでの読解の問いはガイド独自の整理であり、鹿島の講義本文の要約ではない。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "synthesis",
+      "heading": "恋愛を性格だけで説明しない",
+      "stance": "全11講の比較",
+      "body": "『椿姫』と『ナナ』を並べると金銭や社会的な地位が関係にどう入り込むかを問える。『カルメン』と『スワンの恋』を並べると、恋する側の所有欲や嫉妬を検討できる。相手が魅力的であることと、その相手への行動に責任を負うことは別である。全講の厳密な論証は未確認だが、作品を比較するための入口として読める。",
+      "refs": [
+        "toc",
+        "retail",
+        "review"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "fatale",
+      "name": "ファム・ファタル",
+      "label": "文学的類型",
+      "explanation": "男性を破滅へ導くほど魅力的と語られる女性像。",
+      "example": "誰の視点から描かれるかを問う。",
+      "sectionIds": [
+        "frame",
+        "synthesis"
+      ],
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "id": "desire",
+      "name": "欲望",
+      "label": "関係の視点",
+      "explanation": "恋する人物が相手に何を求めるか。",
+      "example": "カルメンとドン・ホセ。",
+      "sectionIds": [
+        "carmen",
+        "swann"
+      ],
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "id": "money",
+      "name": "金銭",
+      "label": "生活と恋愛",
+      "explanation": "経済的な条件が恋愛に関係する。",
+      "example": "椿姫とナナ。",
+      "sectionIds": [
+        "camellias",
+        "nana",
+        "bette"
+      ],
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "id": "marriage",
+      "name": "婚姻制度",
+      "label": "社会の条件",
+      "explanation": "恋愛や生活を取り巻く制度。",
+      "example": "生活の選択肢を考える。",
+      "sectionIds": [
+        "frame",
+        "camellias"
+      ],
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "id": "jealousy",
+      "name": "嫉妬",
+      "label": "恋する側の認識",
+      "explanation": "相手の過去や他の関係への不安。",
+      "example": "スワンの恋。",
+      "sectionIds": [
+        "swann"
+      ],
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "id": "freedom",
+      "name": "相手の自由",
+      "label": "読解の視点",
+      "explanation": "相手の選択と所有したい欲望の区別。",
+      "example": "カルメン。",
+      "sectionIds": [
+        "carmen"
+      ],
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "id": "representation",
+      "name": "女性像",
+      "label": "物語の表現",
+      "explanation": "語り手の期待と人物自身を区別する。",
+      "example": "フレデリックとベルヌレット、ナジャ。",
+      "sectionIds": [
+        "frederic",
+        "nadja"
+      ],
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "id": "salvation",
+      "name": "救済",
+      "label": "最終講の主題",
+      "explanation": "宗教的語彙と欲望の関係を問う。",
+      "example": "マダム・エドワルダ。",
+      "sectionIds": [
+        "edwarda"
+      ],
+      "refs": [
+        "toc",
+        "review"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "fatale",
+      "to": "desire",
+      "label": "欲望の対象としての表象",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "from": "fatale",
+      "to": "money",
+      "label": "恋愛と金銭",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "from": "fatale",
+      "to": "marriage",
+      "label": "社会的な制約",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "from": "fatale",
+      "to": "representation",
+      "label": "物語上の女性像",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "from": "desire",
+      "to": "jealousy",
+      "label": "相手への疑念",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "from": "desire",
+      "to": "freedom",
+      "label": "所有と自由の対比",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "from": "fatale",
+      "to": "salvation",
+      "label": "最終講の主題",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "representation",
+      "title": "魅力と女性像",
+      "summary": "女性像と恋する側の欲望。",
+      "sectionIds": [
+        "frame",
+        "manon",
+        "carmen",
+        "frederic",
+        "salammbo",
+        "labas",
+        "nadja"
+      ],
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "恋愛と経済",
+      "summary": "職業・金銭・贅沢との関係。",
+      "sectionIds": [
+        "bette",
+        "camellias",
+        "nana"
+      ],
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "relation",
+      "title": "嫉妬・救済と比較",
+      "summary": "相手との関係をどう理解するか。",
+      "sectionIds": [
+        "swann",
+        "edwarda",
+        "synthesis"
+      ],
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "fatale",
+      "title": "女性像と関係の条件",
+      "center": "fatale",
+      "members": [
+        "desire",
+        "money",
+        "marriage",
+        "representation",
+        "salvation"
+      ],
+      "note": "目次を横断するガイド独自の比較枠組み。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "類型から作品ごとの違いへ",
+      "steps": [
+        {
+          "label": "定義",
+          "text": "ファム・ファタルという文学的類型を知る。",
+          "refs": [
+            "review"
+          ]
+        },
+        {
+          "label": "比較",
+          "text": "欲望、金銭、嫉妬など異なる主題を作品ごとに整理する。",
+          "refs": [
+            "toc",
+            "retail"
+          ]
+        },
+        {
+          "label": "区別",
+          "text": "語りの中の女性像と現実の人間関係を区別する。",
+          "refs": [
+            "toc",
+            "review"
+          ]
+        }
+      ],
+      "limit": "全講の論証ではなく目次と導入部からの整理。",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "economy",
+      "title": "椿姫とナナを金銭から比較する",
+      "context": "第5講と第8講の章題を手がかりにする。",
+      "sides": [
+        {
+          "label": "椿姫",
+          "support": "恋愛と金銭の関係を問う。",
+          "limit": "具体的なルールについての鹿島の説明は未確認。",
+          "refs": [
+            "toc"
+          ]
+        },
+        {
+          "label": "ナナ",
+          "support": "恋愛と贅沢・資本主義の結び付きを問う。",
+          "limit": "社会経済的な論証は本文未確認。",
+          "refs": [
+            "toc"
+          ]
+        }
+      ],
+      "synthesis": "恋愛を個人の魅力だけに還元せず、生活条件と社会の関係を考える。",
+      "sectionIds": [
+        "camellias",
+        "nana"
+      ],
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "ファム・ファタルとは何か。",
+      "a": "恋する男性を破滅へ導くほどの魅力を持つと描かれる文学的な女性像。",
+      "refs": [
+        "review"
+      ]
+    },
+    {
+      "q": "金銭や贅沢を主題とする対象作品は何か。",
+      "a": "椿姫、ナナなど。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "q": "第9講が扱う作品と主題は何か。",
+      "a": "スワンの恋と嫉妬。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "q": "現実の人の性格分類として使えるか。",
+      "a": "文学的な類型であり、実在の人を診断する根拠にはならない。",
+      "refs": [
+        "review",
+        "toc"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "導入",
+      "question": "ファム・ファタルの定義。",
+      "state": "公開書評中の限定的な引用",
+      "refs": [
+        "review"
+      ]
+    },
+    {
+      "label": "全11講",
+      "question": "対象作品と各講の主題。",
+      "state": "目次照合・独自の読解の入口",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "label": "横断比較",
+      "question": "欲望と経済・社会条件。",
+      "state": "ガイドによる比較",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "プロローグ",
+      "title": "ファム・ファタルの定義",
+      "sectionIds": [
+        "frame"
+      ],
+      "state": "partial",
+      "note": "書評中の定義の抜粋。",
+      "refs": [
+        "review"
+      ]
+    },
+    {
+      "part": "第1講",
+      "title": "マノン・レスコー",
+      "sectionIds": [
+        "manon"
+      ],
+      "state": "partial",
+      "note": "目次の主題を確認。講義本文は未取得。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "part": "第2講",
+      "title": "カルメン",
+      "sectionIds": [
+        "carmen"
+      ],
+      "state": "partial",
+      "note": "目次の主題を確認。講義本文は未取得。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "part": "第3講",
+      "title": "フレデリックとベルヌレット",
+      "sectionIds": [
+        "frederic"
+      ],
+      "state": "partial",
+      "note": "目次の主題を確認。講義本文は未取得。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "part": "第4講",
+      "title": "従妹ベッド",
+      "sectionIds": [
+        "bette"
+      ],
+      "state": "partial",
+      "note": "目次の主題を確認。講義本文は未取得。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "part": "第5講",
+      "title": "椿姫",
+      "sectionIds": [
+        "camellias"
+      ],
+      "state": "partial",
+      "note": "目次の主題を確認。講義本文は未取得。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "part": "第6講",
+      "title": "サランボー",
+      "sectionIds": [
+        "salammbo"
+      ],
+      "state": "partial",
+      "note": "目次の主題を確認。講義本文は未取得。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "part": "第7講",
+      "title": "彼方",
+      "sectionIds": [
+        "labas"
+      ],
+      "state": "partial",
+      "note": "目次の主題を確認。講義本文は未取得。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "part": "第8講",
+      "title": "ナナ",
+      "sectionIds": [
+        "nana"
+      ],
+      "state": "partial",
+      "note": "目次の主題を確認。講義本文は未取得。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "part": "第9講",
+      "title": "スワンの恋",
+      "sectionIds": [
+        "swann"
+      ],
+      "state": "partial",
+      "note": "目次の主題を確認。講義本文は未取得。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "part": "第10講",
+      "title": "ナジャ",
+      "sectionIds": [
+        "nadja"
+      ],
+      "state": "partial",
+      "note": "目次の主題を確認。講義本文は未取得。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "part": "第11講",
+      "title": "マダム・エドワルダ",
+      "sectionIds": [
+        "edwarda"
+      ],
+      "state": "partial",
+      "note": "目次の主題を確認。講義本文は未取得。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "part": "あとがき・テクスト一覧",
+      "title": "付録",
+      "sectionIds": [
+        "synthesis"
+      ],
+      "state": "partial",
+      "note": "収録を確認。本文未取得、対応節は独自の比較。",
+      "refs": [
+        "review"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "frame",
+      "sectionId": "frame",
+      "claim": "フランス文学のファム・ファタルを講義形式で扱う。",
+      "locator": "書評30–77行。",
+      "refs": [
+        "pub",
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "id": "manon",
+      "sectionId": "manon",
+      "claim": "マノン・レスコーを対象にした講がある。",
+      "locator": "CiNii・楽天ブックス目次。作品の背景と比較は独自の補助説明。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "carmen",
+      "sectionId": "carmen",
+      "claim": "カルメンを対象にした講がある。",
+      "locator": "CiNii・楽天ブックス目次。作品の背景と比較は独自の補助説明。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "frederic",
+      "sectionId": "frederic",
+      "claim": "フレデリックとベルヌレットを対象にした講がある。",
+      "locator": "CiNii・楽天ブックス目次。作品の背景と比較は独自の補助説明。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "bette",
+      "sectionId": "bette",
+      "claim": "従妹ベッドを対象にした講がある。",
+      "locator": "CiNii・楽天ブックス目次。作品の背景と比較は独自の補助説明。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "camellias",
+      "sectionId": "camellias",
+      "claim": "椿姫を対象にした講がある。",
+      "locator": "CiNii・楽天ブックス目次。作品の背景と比較は独自の補助説明。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "salammbo",
+      "sectionId": "salammbo",
+      "claim": "サランボーを対象にした講がある。",
+      "locator": "CiNii・楽天ブックス目次。作品の背景と比較は独自の補助説明。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "labas",
+      "sectionId": "labas",
+      "claim": "彼方を対象にした講がある。",
+      "locator": "CiNii・楽天ブックス目次。作品の背景と比較は独自の補助説明。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "nana",
+      "sectionId": "nana",
+      "claim": "ナナを対象にした講がある。",
+      "locator": "CiNii・楽天ブックス目次。作品の背景と比較は独自の補助説明。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "swann",
+      "sectionId": "swann",
+      "claim": "スワンの恋を対象にした講がある。",
+      "locator": "CiNii・楽天ブックス目次。作品の背景と比較は独自の補助説明。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "nadja",
+      "sectionId": "nadja",
+      "claim": "ナジャを対象にした講がある。",
+      "locator": "CiNii・楽天ブックス目次。作品の背景と比較は独自の補助説明。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "edwarda",
+      "sectionId": "edwarda",
+      "claim": "マダム・エドワルダを対象にした講がある。",
+      "locator": "CiNii・楽天ブックス目次。作品の背景と比較は独自の補助説明。",
+      "refs": [
+        "toc",
+        "retail"
+      ]
+    },
+    {
+      "id": "synthesis",
+      "sectionId": "synthesis",
+      "claim": "11講の主題には恋愛と金銭、嫉妬などが含まれる。",
+      "locator": "CiNii・楽天ブックス目次。作品の背景と比較は独自の補助説明。",
+      "refs": [
+        "toc",
+        "retail",
+        "review"
+      ]
+    }
+  ],
+  "gaps": [
+    "鹿島の全講の本文・論証および対象小説の全文は未取得。各講の見出しとガイド独自の読解を区別する。",
+    "実在女性を文学的類型で診断することはしない。"
+  ],
+  "seo": {
+    "title": "鹿島茂『悪女入門』要約・解説｜ファム・ファタル恋愛論の全11講",
+    "description": "鹿島茂『悪女入門 ファム・ファタル恋愛論』の要旨と全11講の対象作品を整理。マノン・レスコー、カルメン、椿姫、ナナなどを通して欲望、金銭、嫉妬を考えます。",
+    "primaryKeyword": "悪女入門",
+    "intro": "なぜフランス文学には恋する人を破滅へ導く女性像が登場するのか。全11講の対象作品と論点を整理します。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語",
+    "suggestSource": "Google候補8/8成功2件、鹿島茂 悪女入門4・悪女入門 感想2ヒット",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。",
+    "keywords": [
+      {
+        "keyword": "悪女入門",
+        "normalized": "悪女 入門",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 32,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "書名を特定"
+      },
+      {
+        "keyword": "悪女入門 鹿島茂",
+        "normalized": "悪女 入門 鹿島 茂",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "悪女入門 ファムファタル恋愛論",
+        "normalized": "悪女 入門 ファムファタル 恋愛 論",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "悪女入門 要約",
+        "normalized": "悪女 入門 要約",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "悪女入門 解説",
+        "normalized": "悪女 入門 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "悪女入門 書評",
+        "normalized": "悪女 入門 書評",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "ファムファタル 恋愛論",
+        "normalized": "ファムファタル 恋愛 論",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "鹿島茂 ファムファタル",
+        "normalized": "鹿島 茂 ファムファタル",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "悪女入門",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "悪女入門",
+        "intent": "概念",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "悪女入門",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "悪女入門",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "悪女入門",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "悪女入門",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "悪女入門",
+        "intent": "各講",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "悪女入門",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "悪女入門",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "悪女入門",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-frame",
+        "keyword": "悪女入門",
+        "intent": "ファム・ファタルは物語の中の関係を表す類型",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-manon",
+        "keyword": "悪女入門",
+        "intent": "マノン・レスコー： 健気さと魅力",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-carmen",
+        "keyword": "悪女入門",
+        "intent": "カルメン： 欲望と破滅",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-frederic",
+        "keyword": "悪女入門",
+        "intent": "フレデリックとベルヌレット： 女性像の変化",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-bette",
+        "keyword": "悪女入門",
+        "intent": "従妹ベッド： 恋愛と職業",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-camellias",
+        "keyword": "悪女入門",
+        "intent": "椿姫： 恋愛と金銭",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-salammbo",
+        "keyword": "悪女入門",
+        "intent": "サランボー： 欲望の心理",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-labas",
+        "keyword": "悪女入門",
+        "intent": "彼方： 欲望の対象",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-nana",
+        "keyword": "悪女入門",
+        "intent": "ナナ： 恋愛・贅沢・資本主義",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-swann",
+        "keyword": "悪女入門",
+        "intent": "スワンの恋： 嫉妬と時間",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-nadja",
+        "keyword": "悪女入門",
+        "intent": "ナジャ： シュルレアリスムと魅力",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-edwarda",
+        "keyword": "悪女入門",
+        "intent": "マダム・エドワルダ： 愛と救済",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-synthesis",
+        "keyword": "悪女入門",
+        "intent": "恋愛を性格だけで説明しない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-fatale",
+        "keyword": "悪女入門",
+        "intent": "ファム・ファタル",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-desire",
+        "keyword": "悪女入門",
+        "intent": "欲望",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-money",
+        "keyword": "悪女入門",
+        "intent": "金銭",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-marriage",
+        "keyword": "悪女入門",
+        "intent": "婚姻制度",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-jealousy",
+        "keyword": "悪女入門",
+        "intent": "嫉妬",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-freedom",
+        "keyword": "悪女入門",
+        "intent": "相手の自由",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-representation",
+        "keyword": "悪女入門",
+        "intent": "女性像",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-salvation",
+        "keyword": "悪女入門",
+        "intent": "救済",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-representation",
+        "keyword": "悪女入門",
+        "intent": "魅力と女性像",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-economy",
+        "keyword": "悪女入門",
+        "intent": "恋愛と経済",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-relation",
+        "keyword": "悪女入門",
+        "intent": "嫉妬・救済と比較",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.kodansha.co.jp/book/products/0000147127",
+        "note": "版元・書誌・目次。検索順位未確認。"
+      },
+      {
+        "url": "https://ci.nii.ac.jp/ncid/BA62535849?l=ja",
+        "note": "版元・書誌・目次。検索順位未確認。"
+      },
+      {
+        "url": "https://books.rakuten.co.jp/rb/1568158/",
+        "note": "版元・書誌・目次。検索順位未確認。"
+      }
+    ],
+    "angle": "11講を横断する作品案内。文学的類型、男性側の欲望、社会条件を区別する。"
+  }
+}

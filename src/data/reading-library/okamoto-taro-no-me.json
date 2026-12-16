@@ -1,0 +1,1055 @@
+{
+  "slug": "okamoto-taro-no-me",
+  "title": "岡本太郎の眼",
+  "author": "岡本太郎",
+  "isbn": "9784041095812",
+  "edition": "角川文庫（2020年12月、再編集版）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "版元の全4章・41項目の目次、平野暁臣のあとがき抜粋、書誌と美術館の関連資料に基づく読書案内。対象版本文全編・各エッセイの詳細な論証は未取得。章の内容確認と関連資料からの背景説明を区別する。第4章は岡本敏子、おわりには平野暁臣。",
+  "question": "芸術や伝統、日常生活を、既成の評価から離れてどのように考え直せるか。",
+  "thesis": "岡本太郎の芸術観を背景に、青春、遊び、祭、文化、子供の表現、社会をめぐる問いを整理する。本人の文章と岡本敏子・平野暁臣の視点を区別する。",
+  "thesisRefs": [
+    "pub",
+    "museum",
+    "jomon"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "岡本太郎の眼",
+      "publisher": "KADOKAWA",
+      "url": "https://www.kadokawa.co.jp/product/322002000934/",
+      "type": "版元紹介・目次",
+      "evidenceClass": "全4章・41項目・平野のあとがき抜粋",
+      "accessNote": "848–896行、2020年12月24日、256頁。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "toc",
+      "title": "岡本太郎の眼",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BC04761754",
+      "type": "書誌",
+      "evidenceClass": "版の確認",
+      "accessNote": "2011年刊『美しく怒れ』を改題・追補・再構成。253頁表記。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "museum",
+      "title": "岡本太郎とは",
+      "publisher": "岡本太郎記念館",
+      "url": "https://taro-okamoto.or.jp/taro-okamoto",
+      "type": "美術館資料",
+      "evidenceClass": "芸術観・経歴の関連資料",
+      "accessNote": "パリ時代、民族学、自由と尊厳、対極主義。対象書の本文とは別資料。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "jomon",
+      "title": "岡本太郎と縄文",
+      "publisher": "広島市現代美術館",
+      "url": "https://www.hiroshima-moca.jp/exhibition/2001_taro_okamoto_and_jomon",
+      "type": "展覧会資料",
+      "evidenceClass": "縄文論の背景・別著作抜粋",
+      "accessNote": "33–37行。1951年の縄文土器との出会いと1952年の論考。対象書の本文ではない。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "heading": "芸術家の技法ではなく、生きる姿勢を問う本",
+      "stance": "全体｜編集の背景",
+      "body": "2020年の文庫版は既刊書の再編集に未収録原稿を加えたもの。岡本太郎の文章を中心に、岡本敏子と平野暁臣の文章が付される。平野は太陽の塔が時代を越えて問いを投げかける理由を、人間と芸術の根本に関わることだと説明する。本ガイドはこの編集上の位置づけと目次、関連資料から読解の入口を整理する。",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    },
+    {
+      "id": "youth",
+      "heading": "青春は年齢だけで決まるのか",
+      "stance": "第1章｜青春と生命力",
+      "body": "第1章は年齢を重ねることと青春、生きがい、生命力をめぐる文章から始まる。年齢を重ねても新しいことに関心を向け、自分の行為に意味を見いだせるかという問いから読める。これは章題から立てた問いで、個々の本文の論証は未確認である。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "play",
+      "heading": "遊びを成果や報酬だけで測らない",
+      "stance": "第1章｜遊びと芸術",
+      "body": "第1章には遊びや職業、生きることを扱う文章がある。記念館の解説によれば、太郎の民族学の経験は芸術を売買の対象だけで捉えない考えにつながった。たとえば絵を描く時間には、完成品の評価や販売とは異なる価値がありうる。これはガイドの例であり、本書中の事例ではない。",
+      "refs": [
+        "pub",
+        "museum"
+      ]
+    },
+    {
+      "id": "challenge",
+      "heading": "強い言葉を文字どおりの危険行為に置き換えない",
+      "stance": "第1章｜挑戦と生命",
+      "body": "第1章には生命と挑戦をめぐる刺激的な題がある。既成の評価に従うだけでよいのかという問いを立てられるが、本文は未取得であり、危険な行為や身体を傷つける行為を推奨する解釈は採らない。自分で選んだ活動に取り組むことと安全を損なうことは別である。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "festival",
+      "heading": "祭から日常と文化を考える",
+      "stance": "第2章｜祭と共同体",
+      "body": "第2章の冒頭では祭を取り上げる。岡本太郎がパリで民族学を学んだことは記念館資料で確認できる。祭を鑑賞物としてだけでなく、人が共同で関わる文化として考える入口になる。祭についての本書独自の論証は未確認。",
+      "refs": [
+        "pub",
+        "museum"
+      ]
+    },
+    {
+      "id": "dignity",
+      "heading": "周囲の評価と、自分の選択を分ける",
+      "stance": "第2章｜誇りと反発",
+      "body": "第2章には怒り、反逆、敗北、親と子の関係などが並ぶ。記念館は自由・誇り・尊厳を岡本芸術の重要な美意識として位置づける。誰かに勝つことと自分の選択を保つことは同じではない、という問いを考えられる。これは関連資料と目次をつなぐガイドの読みである。",
+      "refs": [
+        "pub",
+        "museum"
+      ]
+    },
+    {
+      "id": "jomon",
+      "heading": "縄文から日本の伝統を見直す",
+      "stance": "第2章｜縄文と日本",
+      "body": "広島市現代美術館によれば、岡本太郎は1951年に縄文土器を見て、翌年に土器の強い造形的な印象を論じた。伝統を一つの美的基準に限定せず、異なる造形を見直す姿勢がわかる。これは本書の縄文を扱う項目の背景となる別著作・展覧会資料であり、該当エッセイの要約ではない。",
+      "refs": [
+        "pub",
+        "jomon"
+      ]
+    },
+    {
+      "id": "children",
+      "heading": "子供の表現を大人の基準だけで評価しない",
+      "stance": "第3章｜子供と教育",
+      "body": "第3章の冒頭には子供の絵や大人の態度をめぐる文章がある。絵の完成度を採点することと、子供が何を感じて描いたかを知ることは異なる。目次から立てる読解の問いであり、岡本太郎の教育論の具体的な記述は未確認。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "everyday",
+      "heading": "生きがいを肩書きや外部評価だけで決めるのか",
+      "stance": "第3章｜日常と人間",
+      "body": "第3章には人の姿、生きがい、庭の生き物、人間と動物の関係を扱う項目がある。日常の中で人が何を価値あるものとみなしているかという問いにつながる。個々の文章の事例や結論は未確認である。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "society",
+      "heading": "戦争・国家・文化をめぐる問い",
+      "stance": "第3章｜社会と政治",
+      "body": "第3章後半では争い、女性と文化、国への愛着、変節、制作と再生に関わる主題が並ぶ。個人の生き方だけに閉じず社会との関係を考える構成である。戦争や性別役割、国家に関する個々の立場は本文未確認のため断定しない。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "toshiko",
+      "heading": "岡本敏子の視点から人物像を読む",
+      "stance": "第4章｜別の著者",
+      "body": "第4章は岡本敏子の文章で、太郎の怒り、青春、子供らしさ、人間としての姿を扱う。岡本太郎自身の主張と、近くで活動を見てきた敏子による人物評を区別することが大切になる。各文章の具体的な逸話は未確認。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "hirano",
+      "heading": "太陽の塔から人間と芸術を考え直す",
+      "stance": "おわりに｜平野暁臣",
+      "body": "版元に掲載された平野暁臣のあとがき抜粋は、太陽の塔の持続的な意義を、人間と芸術に関する根本的な問いに結び付ける。作品を未来予測の成功として評価するのとは異なる見方である。平野の評価と岡本太郎自身の発言は区別する。",
+      "refs": [
+        "pub",
+        "museum"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "life",
+      "name": "生命力",
+      "label": "生き方",
+      "explanation": "年齢や評価だけでなく生きることの意味を問う。",
+      "example": "新しい活動に取り組む。",
+      "sectionIds": [
+        "youth",
+        "challenge"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "play",
+      "name": "遊び",
+      "label": "成果以外の価値",
+      "explanation": "行為そのものに意味があるという問い。",
+      "example": "販売を目的としない制作。",
+      "sectionIds": [
+        "play"
+      ],
+      "refs": [
+        "pub",
+        "museum"
+      ]
+    },
+    {
+      "id": "dignity",
+      "name": "自由・誇り・尊厳",
+      "label": "芸術観",
+      "explanation": "記念館が岡本芸術の美意識として示す。",
+      "example": "自分の選択を保つという問い。",
+      "sectionIds": [
+        "dignity"
+      ],
+      "refs": [
+        "museum"
+      ]
+    },
+    {
+      "id": "festival",
+      "name": "祭",
+      "label": "文化",
+      "explanation": "共同で関わる文化を考える入口。",
+      "example": "祭の主題と民族学の背景。",
+      "sectionIds": [
+        "festival"
+      ],
+      "refs": [
+        "pub",
+        "museum"
+      ]
+    },
+    {
+      "id": "jomon",
+      "name": "縄文",
+      "label": "伝統の再検討",
+      "explanation": "土器の造形から日本文化を見直す。",
+      "example": "1951年の土器との出会い。",
+      "sectionIds": [
+        "jomon"
+      ],
+      "refs": [
+        "jomon"
+      ]
+    },
+    {
+      "id": "children",
+      "name": "子供の表現",
+      "label": "教育",
+      "explanation": "大人の評価と子供の表現を区別する問い。",
+      "example": "絵の出来と表現したいこと。",
+      "sectionIds": [
+        "children"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "society",
+      "name": "社会と人間",
+      "label": "文化・政治",
+      "explanation": "生き方を社会との関係で考える。",
+      "example": "戦争、国家、文化の主題。",
+      "sectionIds": [
+        "society",
+        "everyday"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "perspective",
+      "name": "他者の視点",
+      "label": "編集上の区別",
+      "explanation": "敏子と平野の評価を太郎本人の文章と区別する。",
+      "example": "第4章とあとがき。",
+      "sectionIds": [
+        "toshiko",
+        "hirano"
+      ],
+      "refs": [
+        "pub"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "life",
+      "to": "play",
+      "label": "行為そのものの意味",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "from": "life",
+      "to": "dignity",
+      "label": "生き方と自分の選択",
+      "refs": [
+        "museum"
+      ]
+    },
+    {
+      "from": "life",
+      "to": "children",
+      "label": "表現と生き方",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "from": "dignity",
+      "to": "society",
+      "label": "社会との関係",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "from": "festival",
+      "to": "jomon",
+      "label": "文化と伝統への問い",
+      "refs": [
+        "jomon"
+      ]
+    },
+    {
+      "from": "dignity",
+      "to": "perspective",
+      "label": "芸術家の人物評",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "from": "life",
+      "to": "festival",
+      "label": "生活と文化",
+      "refs": [
+        "pub"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "life",
+      "title": "生きることと表現",
+      "summary": "青春・遊び・挑戦。",
+      "sectionIds": [
+        "intro",
+        "youth",
+        "play",
+        "challenge"
+      ],
+      "refs": [
+        "pub",
+        "museum"
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "文化と自分の姿勢",
+      "summary": "祭、誇り、縄文。",
+      "sectionIds": [
+        "festival",
+        "dignity",
+        "jomon"
+      ],
+      "refs": [
+        "pub",
+        "museum",
+        "jomon"
+      ]
+    },
+    {
+      "id": "social",
+      "title": "日常と社会",
+      "summary": "子供、日常、国家と社会。",
+      "sectionIds": [
+        "children",
+        "everyday",
+        "society"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "voices",
+      "title": "岡本敏子と平野暁臣",
+      "summary": "別の著者による視点。",
+      "sectionIds": [
+        "toshiko",
+        "hirano"
+      ],
+      "refs": [
+        "pub"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "life",
+      "title": "生きることをめぐる問い",
+      "center": "life",
+      "members": [
+        "play",
+        "dignity",
+        "children",
+        "festival"
+      ],
+      "note": "目次と関連資料を横断したガイド独自の整理。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "生き方から文化と社会へ",
+      "steps": [
+        {
+          "label": "生き方",
+          "text": "青春、遊び、生命力をめぐる主題から始める。",
+          "refs": [
+            "pub"
+          ]
+        },
+        {
+          "label": "文化",
+          "text": "祭と縄文を扱う目次を、民族学や美術館資料と区別しながら読む。",
+          "refs": [
+            "pub",
+            "museum",
+            "jomon"
+          ]
+        },
+        {
+          "label": "社会",
+          "text": "子供、国家、文化を扱う項目へ視野を広げる。",
+          "refs": [
+            "pub"
+          ]
+        }
+      ],
+      "limit": "目次と関連資料による読解の入口。全項目の本文は未確認。",
+      "refs": [
+        "pub",
+        "museum",
+        "jomon"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "voices",
+      "title": "岡本太郎の文章と、他者から見た岡本太郎",
+      "context": "第1〜3章と第4章・あとがきの著者を区別する。",
+      "sides": [
+        {
+          "label": "岡本太郎本人",
+          "support": "青春、文化、教育、社会などをめぐる文章。",
+          "limit": "本文全編未取得。",
+          "refs": [
+            "pub"
+          ]
+        },
+        {
+          "label": "岡本敏子・平野暁臣",
+          "support": "太郎の人物像や芸術の意義を別の視点から考える。",
+          "limit": "敏子の本文は未取得。平野のあとがきは抜粋のみ。",
+          "refs": [
+            "pub"
+          ]
+        }
+      ],
+      "synthesis": "別の著者による評価を本人の直接の発言として扱わない。",
+      "sectionIds": [
+        "intro",
+        "toshiko",
+        "hirano"
+      ],
+      "refs": [
+        "pub"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "第4章の著者は誰か。",
+      "a": "岡本敏子。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "q": "縄文土器との出会いはいつか。",
+      "a": "1951年。翌年に縄文土器論を発表したと美術館資料にある。",
+      "refs": [
+        "jomon"
+      ]
+    },
+    {
+      "q": "平野暁臣は太陽の塔の意義を何に関連づけるか。",
+      "a": "人間と芸術に関する根本的な問い。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "q": "41項目すべての本文を確認したか。",
+      "a": "目次は確認したが、本文全編は未取得。",
+      "refs": [
+        "pub"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "全4章・41項目",
+      "question": "章と小見出しの構成。",
+      "state": "版元目次・書誌",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    },
+    {
+      "label": "岡本太郎の芸術観・縄文",
+      "question": "関連資料から背景を確認。",
+      "state": "美術館資料・別著作抜粋",
+      "refs": [
+        "museum",
+        "jomon"
+      ]
+    },
+    {
+      "label": "おわりに",
+      "question": "平野暁臣の評価。",
+      "state": "版元掲載抜粋",
+      "refs": [
+        "pub"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "はじめに",
+      "title": "編集と全体像",
+      "sectionIds": [
+        "intro"
+      ],
+      "state": "partial",
+      "note": "版元目次・書誌。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "part": "第1章",
+      "title": "青春・生命・遊び（8項目）",
+      "sectionIds": [
+        "youth",
+        "play",
+        "challenge"
+      ],
+      "state": "partial",
+      "note": "目次確認。本文未取得。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "精神の姿勢と文化（15項目）",
+      "sectionIds": [
+        "festival",
+        "dignity",
+        "jomon"
+      ],
+      "state": "partial",
+      "note": "目次確認。関連資料で背景を補足。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "子供・日常・社会（12項目）",
+      "sectionIds": [
+        "children",
+        "everyday",
+        "society"
+      ],
+      "state": "partial",
+      "note": "目次確認。本文未取得。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "part": "第4章",
+      "title": "岡本敏子による人物論（6項目）",
+      "sectionIds": [
+        "toshiko"
+      ],
+      "state": "partial",
+      "note": "目次確認。本文未取得。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "part": "おわりに",
+      "title": "平野暁臣による評価",
+      "sectionIds": [
+        "hirano"
+      ],
+      "state": "partial",
+      "note": "版元掲載の抜粋のみ確認。",
+      "refs": [
+        "pub"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "intro",
+      "sectionId": "intro",
+      "claim": "2020年版は未収録原稿を加えて再編集。",
+      "locator": "版元848–896行、書誌。",
+      "refs": [
+        "pub",
+        "toc"
+      ]
+    },
+    {
+      "id": "youth",
+      "sectionId": "youth",
+      "claim": "第1章は青春や生きがいを扱う。",
+      "locator": "版元848–896行、書誌。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "play",
+      "sectionId": "play",
+      "claim": "記念館は民族学の経験と芸術観を関係づける。",
+      "locator": "岡本太郎記念館77–88行、版元目次。",
+      "refs": [
+        "pub",
+        "museum"
+      ]
+    },
+    {
+      "id": "challenge",
+      "sectionId": "challenge",
+      "claim": "第1章には生命と挑戦をめぐる題がある。",
+      "locator": "版元848–896行、書誌。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "festival",
+      "sectionId": "festival",
+      "claim": "第2章には祭を扱う項目がある。",
+      "locator": "版元848–896行、書誌。",
+      "refs": [
+        "pub",
+        "museum"
+      ]
+    },
+    {
+      "id": "dignity",
+      "sectionId": "dignity",
+      "claim": "記念館は自由・誇り・尊厳を美意識に挙げる。",
+      "locator": "岡本太郎記念館77–88行、版元目次。",
+      "refs": [
+        "pub",
+        "museum"
+      ]
+    },
+    {
+      "id": "jomon",
+      "sectionId": "jomon",
+      "claim": "1951年の縄文土器との出会いと翌年の論考。",
+      "locator": "広島市現代美術館33–37行。",
+      "refs": [
+        "pub",
+        "jomon"
+      ]
+    },
+    {
+      "id": "children",
+      "sectionId": "children",
+      "claim": "第3章は子供の絵を扱う項目から始まる。",
+      "locator": "版元848–896行、書誌。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "everyday",
+      "sectionId": "everyday",
+      "claim": "第3章には生きがい・動物の主題がある。",
+      "locator": "版元848–896行、書誌。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "society",
+      "sectionId": "society",
+      "claim": "第3章には国家・文化・争いの主題がある。",
+      "locator": "版元848–896行、書誌。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "toshiko",
+      "sectionId": "toshiko",
+      "claim": "第4章は岡本敏子の文章。",
+      "locator": "版元848–896行、書誌。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "hirano",
+      "sectionId": "hirano",
+      "claim": "版元のあとがき抜粋は太陽の塔を人間と芸術の問いに結び付ける。",
+      "locator": "版元832–834行。",
+      "refs": [
+        "pub",
+        "museum"
+      ]
+    }
+  ],
+  "gaps": [
+    "対象版全編と各エッセイの論証は未取得。全41項目の個別要約ではない。",
+    "版元の256頁とCiNiiの253頁には表記差があり、本文の頁番号を推定しない。",
+    "関連する縄文論と本書の本文を混同しない。"
+  ],
+  "seo": {
+    "title": "岡本太郎『岡本太郎の眼』要約・解説｜青春、遊び、縄文と芸術",
+    "description": "岡本太郎『岡本太郎の眼』2020年版の全4章を整理。青春、遊び、祭、縄文、子供の表現を美術館資料と目次から考え、岡本敏子と平野暁臣の視点も区別して解説します。",
+    "primaryKeyword": "岡本太郎の眼",
+    "intro": "岡本太郎の生き方と芸術観を、全4章の主題と美術館の関連資料から考えます。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語",
+    "suggestSource": "Google候補8/8成功1件、別の美術作品のため対象外",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。",
+    "keywords": [
+      {
+        "keyword": "岡本太郎の眼",
+        "normalized": "岡本 太郎 の 眼",
+        "monthlySearches": 40,
+        "adsCompetitionIndex": 19,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "書名検索"
+      },
+      {
+        "keyword": "岡本太郎の眼 要約",
+        "normalized": "岡本 太郎 の 眼 要約",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "岡本太郎の眼 解説",
+        "normalized": "岡本 太郎 の 眼 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "岡本太郎の眼 書評",
+        "normalized": "岡本 太郎 の 眼 書評",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "岡本太郎の眼 感想",
+        "normalized": "岡本 太郎 の 眼 感想",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "岡本太郎の眼 内容",
+        "normalized": "岡本 太郎 の 眼 内容",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "岡本太郎の眼 青春",
+        "normalized": "岡本 太郎 の 眼 青春",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "岡本太郎の眼 縄文",
+        "normalized": "岡本 太郎 の 眼 縄文",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "岡本太郎の眼",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "岡本太郎の眼",
+        "intent": "概念",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "岡本太郎の眼",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "岡本太郎の眼",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "岡本太郎の眼",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "岡本太郎の眼",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "岡本太郎の眼",
+        "intent": "章構成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "岡本太郎の眼",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "岡本太郎の眼",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "岡本太郎の眼",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-intro",
+        "keyword": "岡本太郎の眼",
+        "intent": "芸術家の技法ではなく、生きる姿勢を問う本",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-youth",
+        "keyword": "岡本太郎の眼",
+        "intent": "青春は年齢だけで決まるのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-play",
+        "keyword": "岡本太郎の眼",
+        "intent": "遊びを成果や報酬だけで測らない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-challenge",
+        "keyword": "岡本太郎の眼",
+        "intent": "強い言葉を文字どおりの危険行為に置き換えない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-festival",
+        "keyword": "岡本太郎の眼",
+        "intent": "祭から日常と文化を考える",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-dignity",
+        "keyword": "岡本太郎の眼",
+        "intent": "周囲の評価と、自分の選択を分ける",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-jomon",
+        "keyword": "岡本太郎の眼",
+        "intent": "縄文から日本の伝統を見直す",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-children",
+        "keyword": "岡本太郎の眼",
+        "intent": "子供の表現を大人の基準だけで評価しない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-everyday",
+        "keyword": "岡本太郎の眼",
+        "intent": "生きがいを肩書きや外部評価だけで決めるのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-society",
+        "keyword": "岡本太郎の眼",
+        "intent": "戦争・国家・文化をめぐる問い",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-toshiko",
+        "keyword": "岡本太郎の眼",
+        "intent": "岡本敏子の視点から人物像を読む",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-hirano",
+        "keyword": "岡本太郎の眼",
+        "intent": "太陽の塔から人間と芸術を考え直す",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-life",
+        "keyword": "岡本太郎の眼",
+        "intent": "生命力",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-play",
+        "keyword": "岡本太郎の眼",
+        "intent": "遊び",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-dignity",
+        "keyword": "岡本太郎の眼",
+        "intent": "自由・誇り・尊厳",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-festival",
+        "keyword": "岡本太郎の眼",
+        "intent": "祭",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-jomon",
+        "keyword": "岡本太郎の眼",
+        "intent": "縄文",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-children",
+        "keyword": "岡本太郎の眼",
+        "intent": "子供の表現",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-society",
+        "keyword": "岡本太郎の眼",
+        "intent": "社会と人間",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-perspective",
+        "keyword": "岡本太郎の眼",
+        "intent": "他者の視点",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-life",
+        "keyword": "岡本太郎の眼",
+        "intent": "生きることと表現",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-culture",
+        "keyword": "岡本太郎の眼",
+        "intent": "文化と自分の姿勢",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-social",
+        "keyword": "岡本太郎の眼",
+        "intent": "日常と社会",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-voices",
+        "keyword": "岡本太郎の眼",
+        "intent": "岡本敏子と平野暁臣",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.kadokawa.co.jp/product/322002000934/",
+        "note": "版元・書誌・美術館資料。検索順位未確認。"
+      },
+      {
+        "url": "https://ci.nii.ac.jp/ncid/BC04761754",
+        "note": "版元・書誌・美術館資料。検索順位未確認。"
+      },
+      {
+        "url": "https://taro-okamoto.or.jp/taro-okamoto",
+        "note": "版元・書誌・美術館資料。検索順位未確認。"
+      },
+      {
+        "url": "https://www.hiroshima-moca.jp/exhibition/2001_taro_okamoto_and_jomon",
+        "note": "版元・書誌・美術館資料。検索順位未確認。"
+      }
+    ],
+    "angle": "章ごとの読解の入口と関連美術史を整理し、本人と他の著者を区別する。"
+  }
+}

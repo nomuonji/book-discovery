@@ -1,0 +1,1109 @@
+{
+  "slug": "mishima-madame-de-sade-my-friend-hitler",
+  "title": "サド侯爵夫人・わが友ヒットラー",
+  "author": "三島由紀夫",
+  "isbn": "9784101050508",
+  "edition": "新潮文庫 新装版（2020年）",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "収録二戯曲の主要な筋・人物と比較を扱う入門。版元、劇場・上演資料、研究要旨を照合。対象版本文・自作解題・平野啓一郎の解説は未取得。後者は全三幕の構成を確認したが幕別の詳細は未確認。史実と劇中創作を分ける。ネタバレあり。",
+  "question": "長年の忠誠や友情は、相手の存在や政治的な状況が変わっても同じ意味を保つのか。",
+  "thesis": "二戯曲は会話を通じて他者への信頼とその破綻を描く。ルネの離別と独裁政権の粛清は行為の性質が異なり、その違いも含めて比較する。",
+  "thesisRefs": [
+    "pub",
+    "pia",
+    "stage",
+    "study"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "サド侯爵夫人・わが友ヒットラー",
+      "publisher": "新潮社",
+      "url": "https://www.shinchosha.co.jp/book/105050/",
+      "type": "版元・書誌",
+      "evidenceClass": "書誌・概要",
+      "accessNote": "256頁、2020年新装版、二戯曲、自作解題・解説の収録。本文未確認。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "pia",
+      "title": "『サド侯爵夫人』ストーリー",
+      "publisher": "ぴあ",
+      "url": "https://lp.p.pia.jp/article/news/438359/index.html?detail=true",
+      "type": "上演紹介",
+      "evidenceClass": "三幕の概要",
+      "accessNote": "38–67行。上演紹介のあらすじ。戯曲本文ではない。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nntt",
+      "title": "サド侯爵夫人",
+      "publisher": "新国立劇場",
+      "url": "https://www.nntt.jac.go.jp/season/s189/s189.html",
+      "type": "劇場資料",
+      "evidenceClass": "人物と構成",
+      "accessNote": "六人の女性の対立を解説。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "stage",
+      "title": "『わが友ヒットラー』演出家インタビュー",
+      "publisher": "シアターテイメントNEWS",
+      "url": "https://theatertainment.jp/japanese-play/99010/",
+      "type": "上演資料",
+      "evidenceClass": "概要・構成",
+      "accessNote": "13–15行、三幕と四人の登場人物、友情と政治の対立。",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "study",
+      "title": "柴田勝二「芸術家」としての統治者",
+      "publisher": "梅光学院大学論集55",
+      "url": "https://ypir.lib.yamaguchi-u.ac.jp/bg/2269",
+      "type": "論文要旨",
+      "evidenceClass": "研究概要",
+      "accessNote": "19行の要旨。史実に基づく創作と同時代批評の解釈。本文未確認。",
+      "checked": "2026-12-16"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sade1",
+      "heading": "夫を守るはずの母が、なぜ敵になるのか",
+      "stance": "『サド侯爵夫人』第一幕",
+      "body": "1772年、ルネの母モントルイユ夫人は当局に追われる娘婿を救おうとする。ところが娘アンヌと娘婿の関係を知ると、救出への協力を取り消し、投獄を求める側へ回る。家族を守るという同じ名目でも、何を恥と考えるかで行動は変わる。ルネは離婚を拒み、母娘の対立が始まる。",
+      "refs": [
+        "pia",
+        "nntt"
+      ]
+    },
+    {
+      "id": "sade2",
+      "heading": "貞淑な妻という言葉が、母と娘で違う意味になる",
+      "stance": "『サド侯爵夫人』第二幕",
+      "body": "1778年、釈放への期待が母の働きかけによって裏切られ、ルネは母と衝突する。母が望むのは社会的に認められる結婚生活であり、ルネは夫との結びつきをそこから切り離して考える。母の教えた貞淑が母の望まない形で実践される点が逆説だ。これは夫による加害を正当化することとは区別して読む。",
+      "refs": [
+        "pia",
+        "nntt"
+      ]
+    },
+    {
+      "id": "sade3",
+      "heading": "十八年待った妻が、会えるようになった途端に去る",
+      "stance": "『サド侯爵夫人』第三幕",
+      "body": "1790年、革命で貴族の立場が不安定になり、母はかつて排除した娘婿の釈放を歓迎する。一方、ルネは夫の小説『ジュスティーヌ』を読み、夫の思想と自分の関係を見直す。修道院に入ることを決め、訪ねてきた夫との面会を拒む。何を信じて夫を待っていたのか。結末の意外さは、長年の忠誠の意味そのものを問い直す。",
+      "refs": [
+        "pub",
+        "pia"
+      ]
+    },
+    {
+      "id": "absent",
+      "heading": "サド本人は一度も舞台に現れない",
+      "stance": "『サド侯爵夫人』の形式",
+      "body": "舞台上には妻、母、妹、二人の貴婦人、家政婦がいる。サドという中心人物のことを、それぞれ異なる立場から語る。観客はその姿を直接確認するのでなく、女性たちの言葉から異なる人物像を組み立てる。本人の不在が、ルネの信じている夫とは何なのかという問いを際立たせる。",
+      "refs": [
+        "nntt",
+        "pia"
+      ]
+    },
+    {
+      "id": "friend",
+      "heading": "友情と政治的な利害が同じ方向を向くとは限らない",
+      "stance": "『わが友ヒットラー』の中心",
+      "body": "1934年のナチス政権内部を題材にした会話劇。登場人物はヒットラー、レーム、シュトラッサー、資本家クルップの四人。レームとの友情を軸に、個人的な関係と独裁政権の権力闘争が衝突する。本作は史実の忠実な再現ではなく、実在人物を用いた戯曲である。",
+      "refs": [
+        "stage",
+        "study"
+      ]
+    },
+    {
+      "id": "power",
+      "heading": "政治的な調整という説明と、暴力による排除を分ける",
+      "stance": "『わが友ヒットラー』の対立",
+      "body": "劇では対立する勢力の排除が問題となる。政治上の均衡を装う言葉と、独裁体制の暴力が同じものではないことに注意したい。個人的な友情も、権力が集中した体制ではその人を守る保証にならない。ナチスの粛清を正当な政治手法として扱うのではなく、言葉と行為の隔たりとして読む。",
+      "refs": [
+        "stage",
+        "study"
+      ]
+    },
+    {
+      "id": "friendend",
+      "heading": "友情の言葉は、結末によって読み直される",
+      "stance": "『わが友ヒットラー』の帰結",
+      "body": "劇の題材となる粛清ではレームとシュトラッサーが排除される。四人の対話を通じて、友情への信頼とその政治的な限界が示される。史実に由来する結末を知っていても、観客の関心は対話の意味が変わっていく過程に向かう。ただし各幕の細かな場面配分と最終台詞は本文未取得のため断定しない。",
+      "refs": [
+        "study",
+        "stage"
+      ]
+    },
+    {
+      "id": "pair",
+      "heading": "中心人物が不在の劇と、中心人物が登場する劇",
+      "stance": "二作品の比較",
+      "body": "前者はサドを取り巻く六人の女性、後者は実在の男性四人を登場させる。どちらも会話の中で、信頼する相手や権力との関係が変わる。しかしルネの自発的な離別と独裁体制による排除を同じ行為として理解してはいけない。対になる作品として、言葉によって成り立つ関係がどのように破綻するかを比較できる。",
+      "refs": [
+        "pub",
+        "nntt",
+        "stage",
+        "study"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "rene",
+      "name": "ルネ",
+      "label": "妻・自分の忠誠を問い直す",
+      "explanation": "長く夫を待つが、解放が近づくと離別を選ぶ。",
+      "example": "夫への忠誠と本人との面会を区別する。",
+      "sectionIds": [
+        "sade2",
+        "sade3"
+      ],
+      "refs": [
+        "pub",
+        "pia"
+      ]
+    },
+    {
+      "id": "mother",
+      "name": "モントルイユ夫人",
+      "label": "母・家名と社会的立場",
+      "explanation": "娘婿をめぐる判断を変える。",
+      "example": "革命の前後で態度が逆転する。",
+      "sectionIds": [
+        "sade1",
+        "sade3"
+      ],
+      "refs": [
+        "pia"
+      ]
+    },
+    {
+      "id": "sade",
+      "name": "サド侯爵",
+      "label": "不在の中心人物",
+      "explanation": "六人の会話によって姿が立ち上がる。",
+      "example": "本人は舞台に現れない。",
+      "sectionIds": [
+        "absent",
+        "sade3"
+      ],
+      "refs": [
+        "nntt",
+        "pia"
+      ]
+    },
+    {
+      "id": "anne",
+      "name": "アンヌ",
+      "label": "ルネの妹",
+      "explanation": "母の判断を変える情報をもたらす。",
+      "example": "第一幕の告白。",
+      "sectionIds": [
+        "sade1"
+      ],
+      "refs": [
+        "pia"
+      ]
+    },
+    {
+      "id": "simiane",
+      "name": "シミアーヌ男爵夫人",
+      "label": "信仰",
+      "explanation": "宗教的立場を示す人物。",
+      "example": "ルネの修道院への道と関わる。",
+      "sectionIds": [
+        "absent",
+        "sade3"
+      ],
+      "refs": [
+        "nntt",
+        "pia"
+      ]
+    },
+    {
+      "id": "saint",
+      "name": "サン・フォン伯爵夫人",
+      "label": "道徳への対抗",
+      "explanation": "社会的な道徳に対する別の立場。",
+      "example": "母の行動をルネに伝える。",
+      "sectionIds": [
+        "sade2",
+        "absent"
+      ],
+      "refs": [
+        "pia",
+        "nntt"
+      ]
+    },
+    {
+      "id": "charlotte",
+      "name": "シャルロット",
+      "label": "家政婦",
+      "explanation": "貴族とは異なる立場から会話に関わる。",
+      "example": "母の手紙を託される。",
+      "sectionIds": [
+        "sade1",
+        "absent"
+      ],
+      "refs": [
+        "pia",
+        "nntt"
+      ]
+    },
+    {
+      "id": "hitler",
+      "name": "ヒットラー（劇中人物）",
+      "label": "独裁政権の中心",
+      "explanation": "権力と政治的利害をめぐる劇中の中心。",
+      "example": "史実と台詞を混同しない。",
+      "sectionIds": [
+        "friend",
+        "power"
+      ],
+      "refs": [
+        "stage",
+        "study"
+      ]
+    },
+    {
+      "id": "roehm",
+      "name": "レーム（劇中人物）",
+      "label": "友情を信じる人物",
+      "explanation": "ヒットラーとの関係が政治との対立を示す。",
+      "example": "友情が安全を保証しない。",
+      "sectionIds": [
+        "friend",
+        "friendend"
+      ],
+      "refs": [
+        "stage",
+        "study"
+      ]
+    },
+    {
+      "id": "strasser",
+      "name": "シュトラッサー（劇中人物）",
+      "label": "政権内の対立者",
+      "explanation": "粛清の題材となる人物の一人。",
+      "example": "劇中の対話は創作を含む。",
+      "sectionIds": [
+        "power",
+        "friendend"
+      ],
+      "refs": [
+        "study"
+      ]
+    },
+    {
+      "id": "krupp",
+      "name": "クルップ（劇中人物）",
+      "label": "資本家",
+      "explanation": "政治と経済の関係を舞台に持ち込む人物。",
+      "example": "四人の対話の一角。",
+      "sectionIds": [
+        "friend",
+        "power"
+      ],
+      "refs": [
+        "stage",
+        "study"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "rene",
+      "to": "sade",
+      "label": "夫婦・忠誠の変化",
+      "refs": [
+        "pia"
+      ]
+    },
+    {
+      "from": "rene",
+      "to": "mother",
+      "label": "母娘の対立",
+      "refs": [
+        "pia"
+      ]
+    },
+    {
+      "from": "rene",
+      "to": "anne",
+      "label": "姉妹",
+      "refs": [
+        "pia"
+      ]
+    },
+    {
+      "from": "rene",
+      "to": "simiane",
+      "label": "信仰との関係",
+      "refs": [
+        "nntt"
+      ]
+    },
+    {
+      "from": "rene",
+      "to": "saint",
+      "label": "異なる道徳観",
+      "refs": [
+        "nntt"
+      ]
+    },
+    {
+      "from": "mother",
+      "to": "charlotte",
+      "label": "手紙を託す",
+      "refs": [
+        "pia"
+      ]
+    },
+    {
+      "from": "hitler",
+      "to": "roehm",
+      "label": "友情と権力の対立",
+      "refs": [
+        "stage"
+      ]
+    },
+    {
+      "from": "hitler",
+      "to": "strasser",
+      "label": "政権内部の対立",
+      "refs": [
+        "study"
+      ]
+    },
+    {
+      "from": "hitler",
+      "to": "krupp",
+      "label": "政治と資本",
+      "refs": [
+        "stage"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "sade",
+      "title": "サド侯爵夫人",
+      "summary": "三幕の判断の変化と不在の中心人物。",
+      "sectionIds": [
+        "sade1",
+        "sade2",
+        "sade3",
+        "absent"
+      ],
+      "refs": [
+        "pub",
+        "pia",
+        "nntt"
+      ]
+    },
+    {
+      "id": "friend",
+      "title": "わが友ヒットラー",
+      "summary": "友情と権力、戯曲と史実の区別。",
+      "sectionIds": [
+        "friend",
+        "power",
+        "friendend"
+      ],
+      "refs": [
+        "stage",
+        "study"
+      ]
+    },
+    {
+      "id": "pair",
+      "title": "二戯曲を比較する",
+      "summary": "似た構造と異なる行為の責任を分けて読む。",
+      "sectionIds": [
+        "pair"
+      ],
+      "refs": [
+        "pub",
+        "stage",
+        "nntt"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "sade-one",
+      "when": "サド侯爵夫人 第一幕（1772年）",
+      "event": "母は娘婿への協力から投獄を求める側に変わる。",
+      "meaning": "家名と忠誠の衝突。",
+      "refs": [
+        "pia"
+      ]
+    },
+    {
+      "id": "sade-two",
+      "when": "サド侯爵夫人 第二幕（1778年）",
+      "event": "ルネと母の対立が深まる。",
+      "meaning": "同じ貞淑という言葉の異なる意味。",
+      "refs": [
+        "pia"
+      ]
+    },
+    {
+      "id": "sade-three",
+      "when": "サド侯爵夫人 第三幕（1790年）",
+      "event": "ルネは夫の釈放を前に修道院入りを選ぶ。",
+      "meaning": "忠誠の意味が問い直される。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "friend-start",
+      "when": "わが友ヒットラー（1934年を題材）",
+      "event": "四人の対話で友情と政治的利害が対立する。",
+      "meaning": "個人の関係と権力の問題。",
+      "refs": [
+        "stage"
+      ]
+    },
+    {
+      "id": "friend-end",
+      "when": "わが友ヒットラー 結末の題材",
+      "event": "粛清によって対立者が排除される。",
+      "meaning": "独裁体制の暴力と友情の限界。",
+      "refs": [
+        "study"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "sade-family",
+      "title": "ルネを取り巻く関係",
+      "center": "rene",
+      "members": [
+        "sade",
+        "mother",
+        "anne",
+        "simiane",
+        "saint"
+      ],
+      "note": "中心人物のサドは舞台に現れず、女性たちが語る。家政婦は母との関係に配置。"
+    },
+    {
+      "id": "friend-circle",
+      "title": "四人の対話",
+      "center": "hitler",
+      "members": [
+        "roehm",
+        "strasser",
+        "krupp"
+      ],
+      "note": "実在人物を素材とした劇中関係で、史実の完全な再現ではない。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "sade-arc",
+      "title": "ルネの選択をどう理解するか",
+      "steps": [
+        {
+          "label": "第一幕",
+          "text": "母の判断が反転し、ルネは夫への忠誠を保つ。",
+          "refs": [
+            "pia"
+          ]
+        },
+        {
+          "label": "第二幕",
+          "text": "母と娘が貞淑の意味をめぐり対立する。",
+          "refs": [
+            "pia"
+          ]
+        },
+        {
+          "label": "第三幕",
+          "text": "夫の著作を読んだルネは面会を拒み、修道院へ向かう。",
+          "refs": [
+            "pub",
+            "pia"
+          ]
+        }
+      ],
+      "limit": "筋の概略から再構成した読み方。ルネの心理を一つの説明に固定しない。",
+      "refs": [
+        "pub",
+        "pia"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "pair",
+      "title": "忠誠と友情が崩れる二つの形",
+      "context": "二戯曲の形式と結末を比較。",
+      "sides": [
+        {
+          "label": "サド侯爵夫人",
+          "support": "不在の夫を六人が語り、妻が自分の関係を問い直す。",
+          "limit": "離別は政治的暴力とは異なる。",
+          "refs": [
+            "pub",
+            "nntt"
+          ]
+        },
+        {
+          "label": "わが友ヒットラー",
+          "support": "中心人物が舞台に現れ、友情と権力が対立する。",
+          "limit": "史実の事件を素材とするが、対話は創作を含む。",
+          "refs": [
+            "stage",
+            "study"
+          ]
+        }
+      ],
+      "synthesis": "信頼が崩れるという共通点はあっても、自ら去ることと権力によって排除されることは異なる。",
+      "sectionIds": [
+        "sade3",
+        "friendend",
+        "pair"
+      ],
+      "refs": [
+        "pub",
+        "stage",
+        "study"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "母の判断はなぜ一貫しないのか。",
+      "a": "家名や家族の立場を守るという目的が、状況によって異なる行動につながる。",
+      "refs": [
+        "pia"
+      ]
+    },
+    {
+      "q": "サド本人が登場しないことにはどんな効果があるか。",
+      "a": "他者の言葉を通じて人物像が構成されるため、信頼される相手の意味が問われる。",
+      "refs": [
+        "nntt",
+        "pia"
+      ]
+    },
+    {
+      "q": "二作品を同じ道徳的な行為として扱えるか。",
+      "a": "扱えない。ルネの離別と独裁体制による排除の性質が異なる。",
+      "refs": [
+        "pub",
+        "study"
+      ]
+    },
+    {
+      "q": "後者を歴史の教科書として読めるか。",
+      "a": "史実を題材にするが作者の創作を含む。史実と区別が必要。",
+      "refs": [
+        "study"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "サド侯爵夫人",
+      "question": "なぜ妻は待ち続け、最後には去るのか。",
+      "state": "三幕の上演資料・版元概要",
+      "refs": [
+        "pub",
+        "pia",
+        "nntt"
+      ]
+    },
+    {
+      "label": "わが友ヒットラー",
+      "question": "友情と政治的利害はどう対立するか。",
+      "state": "全三幕の構成・四人物・結末の題材を確認。幕別詳細は未取得",
+      "refs": [
+        "stage",
+        "study"
+      ]
+    },
+    {
+      "label": "自作解題・解説",
+      "question": "作者・解説者は二作品をどう読むか。",
+      "state": "収録確認のみ、本文未取得",
+      "refs": [
+        "pub"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "サド 第一幕",
+      "title": "母の判断の反転",
+      "sectionIds": [
+        "sade1"
+      ],
+      "state": "partial",
+      "note": "公開資料による概略。本文未確認。",
+      "refs": [
+        "pia"
+      ]
+    },
+    {
+      "part": "サド 第二幕",
+      "title": "母と娘の対立",
+      "sectionIds": [
+        "sade2"
+      ],
+      "state": "partial",
+      "note": "公開資料による概略。本文未確認。",
+      "refs": [
+        "pia"
+      ]
+    },
+    {
+      "part": "サド 第三幕",
+      "title": "釈放と離別",
+      "sectionIds": [
+        "sade3"
+      ],
+      "state": "partial",
+      "note": "公開資料による概略。本文未確認。",
+      "refs": [
+        "pub",
+        "pia"
+      ]
+    },
+    {
+      "part": "わが友 第一〜三幕",
+      "title": "三幕全体の中心主題・帰結（幕別の配分未確認）",
+      "sectionIds": [
+        "friend",
+        "power",
+        "friendend"
+      ],
+      "state": "partial",
+      "note": "公開資料による概略。本文未確認。",
+      "refs": [
+        "stage",
+        "study"
+      ]
+    },
+    {
+      "part": "自作解題",
+      "title": "収録のみ確認",
+      "sectionIds": [],
+      "state": "missing",
+      "note": "本文未取得。内容は要約していない。",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "part": "解説",
+      "title": "収録のみ確認",
+      "sectionIds": [],
+      "state": "missing",
+      "note": "本文未取得。内容は要約していない。",
+      "refs": [
+        "pub"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "sade1",
+      "sectionId": "sade1",
+      "claim": "母は娘婿に対する態度を変える。",
+      "locator": "ぴあの三幕ストーリー該当箇所",
+      "refs": [
+        "pia",
+        "nntt"
+      ]
+    },
+    {
+      "id": "sade2",
+      "sectionId": "sade2",
+      "claim": "母娘の対立が強まる。",
+      "locator": "ぴあの三幕ストーリー該当箇所",
+      "refs": [
+        "pia",
+        "nntt"
+      ]
+    },
+    {
+      "id": "sade3",
+      "sectionId": "sade3",
+      "claim": "ルネは釈放後の面会を拒む。",
+      "locator": "ぴあの三幕ストーリー該当箇所",
+      "refs": [
+        "pub",
+        "pia"
+      ]
+    },
+    {
+      "id": "absent",
+      "sectionId": "absent",
+      "claim": "六人の女性の会話劇。",
+      "locator": "新国立劇場の人物紹介",
+      "refs": [
+        "nntt",
+        "pia"
+      ]
+    },
+    {
+      "id": "friend",
+      "sectionId": "friend",
+      "claim": "四人の男性の会話劇。",
+      "locator": "演出家インタビュー13–15行と大学論文要旨19行。",
+      "refs": [
+        "stage",
+        "study"
+      ]
+    },
+    {
+      "id": "power",
+      "sectionId": "power",
+      "claim": "友情と権力の対立を描く。",
+      "locator": "演出家インタビュー13–15行と大学論文要旨19行。",
+      "refs": [
+        "stage",
+        "study"
+      ]
+    },
+    {
+      "id": "friendend",
+      "sectionId": "friendend",
+      "claim": "粛清を題材とする。",
+      "locator": "演出家インタビュー13–15行と大学論文要旨19行。",
+      "refs": [
+        "study",
+        "stage"
+      ]
+    },
+    {
+      "id": "pair",
+      "sectionId": "pair",
+      "claim": "版元は二作品を対として紹介する。",
+      "locator": "版元紹介58行、形式は劇場・上演資料",
+      "refs": [
+        "pub",
+        "nntt",
+        "stage",
+        "study"
+      ]
+    }
+  ],
+  "gaps": [
+    "対象版の二戯曲全文、自作解題・解説は未取得。後者の幕別詳細は未確認。",
+    "劇中の描写を歴史的事実とせず、作者や登場人物の思想への賛同とも区別する。"
+  ],
+  "seo": {
+    "title": "三島由紀夫『サド侯爵夫人・わが友ヒットラー』あらすじ・解説",
+    "description": "三島由紀夫の二戯曲『サド侯爵夫人』『わが友ヒットラー』のあらすじ、人物関係、結末を整理。忠誠と友情の変化、舞台上の中心人物の違いを比較し、史実と創作を区別して解説します。",
+    "primaryKeyword": "サド侯爵夫人 あらすじ",
+    "intro": "長く夫を待った妻が去る劇と、友情が権力の前で崩れる劇。二作品をそれぞれ理解したうえで対比します。",
+    "checkedAt": "2026-12-16",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語照合",
+    "suggestSource": "Google候補8/8成功、23候補",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。上演検索は解説意図と区別。",
+    "keywords": [
+      {
+        "keyword": "サド侯爵夫人 あらすじ",
+        "normalized": "サド 侯爵 夫人 あらすじ",
+        "monthlySearches": 1300,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "作品の筋を理解したい検索"
+      },
+      {
+        "keyword": "サド侯爵夫人",
+        "normalized": "サド 侯爵 夫人",
+        "monthlySearches": 6600,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "上演情報などの混在に注意"
+      },
+      {
+        "keyword": "三島由紀夫 サド侯爵夫人",
+        "normalized": "三島 由紀夫 サド 侯爵 夫人",
+        "monthlySearches": 320,
+        "adsCompetitionIndex": 8,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "著者を特定"
+      },
+      {
+        "keyword": "サド侯爵夫人 解説",
+        "normalized": "サド 侯爵 夫人 解説",
+        "monthlySearches": 70,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "作品解釈"
+      },
+      {
+        "keyword": "わが友ヒットラー",
+        "normalized": "わが 友 ヒットラー",
+        "monthlySearches": 590,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "同冊のもう一作品"
+      },
+      {
+        "keyword": "わが友ヒットラー あらすじ",
+        "normalized": "わが 友 ヒットラー あらすじ",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "後者の筋"
+      },
+      {
+        "keyword": "わが友ヒットラー 解説",
+        "normalized": "わが 友 ヒットラー 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "サド侯爵夫人 わが友ヒットラー",
+        "normalized": "サド 侯爵 夫人 わが 友 ヒットラー",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 2,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "合冊の比較意図"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "サド侯爵夫人 あらすじ",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "サド侯爵夫人 あらすじ",
+        "intent": "人物",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "サド侯爵夫人 あらすじ",
+        "intent": "人物相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "サド侯爵夫人 あらすじ",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "サド侯爵夫人 あらすじ",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "サド侯爵夫人 あらすじ",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "サド侯爵夫人 あらすじ",
+        "intent": "構成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "サド侯爵夫人 あらすじ",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "サド侯爵夫人 あらすじ",
+        "intent": "時系列",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "サド侯爵夫人 わが友ヒットラー",
+        "intent": "二作品の比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "サド侯爵夫人 あらすじ",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-sade1",
+        "keyword": "サド侯爵夫人 あらすじ",
+        "intent": "夫を守るはずの母が、なぜ敵になるのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-sade2",
+        "keyword": "サド侯爵夫人 あらすじ",
+        "intent": "貞淑な妻という言葉が、母と娘で違う意味になる",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-sade3",
+        "keyword": "サド侯爵夫人 あらすじ",
+        "intent": "十八年待った妻が、会えるようになった途端に去る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-absent",
+        "keyword": "サド侯爵夫人 あらすじ",
+        "intent": "サド本人は一度も舞台に現れない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-friend",
+        "keyword": "わが友ヒットラー あらすじ",
+        "intent": "友情と政治的な利害が同じ方向を向くとは限らない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-power",
+        "keyword": "わが友ヒットラー あらすじ",
+        "intent": "政治的な調整という説明と、暴力による排除を分ける",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-friendend",
+        "keyword": "わが友ヒットラー あらすじ",
+        "intent": "友情の言葉は、結末によって読み直される",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-pair",
+        "keyword": "サド侯爵夫人 わが友ヒットラー",
+        "intent": "中心人物が不在の劇と、中心人物が登場する劇",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-rene",
+        "keyword": "サド侯爵夫人 あらすじ",
+        "intent": "ルネ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-mother",
+        "keyword": "サド侯爵夫人 あらすじ",
+        "intent": "モントルイユ夫人",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-sade",
+        "keyword": "サド侯爵夫人 あらすじ",
+        "intent": "サド侯爵",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-anne",
+        "keyword": "サド侯爵夫人 あらすじ",
+        "intent": "アンヌ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-simiane",
+        "keyword": "サド侯爵夫人 あらすじ",
+        "intent": "シミアーヌ男爵夫人",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-saint",
+        "keyword": "サド侯爵夫人 あらすじ",
+        "intent": "サン・フォン伯爵夫人",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-charlotte",
+        "keyword": "サド侯爵夫人 あらすじ",
+        "intent": "シャルロット",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-hitler",
+        "keyword": "わが友ヒットラー あらすじ",
+        "intent": "ヒットラー（劇中人物）",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-roehm",
+        "keyword": "わが友ヒットラー あらすじ",
+        "intent": "レーム（劇中人物）",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-strasser",
+        "keyword": "わが友ヒットラー あらすじ",
+        "intent": "シュトラッサー（劇中人物）",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-krupp",
+        "keyword": "わが友ヒットラー あらすじ",
+        "intent": "クルップ（劇中人物）",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-sade",
+        "keyword": "サド侯爵夫人 あらすじ",
+        "intent": "サド侯爵夫人",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-friend",
+        "keyword": "わが友ヒットラー あらすじ",
+        "intent": "わが友ヒットラー",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-pair",
+        "keyword": "サド侯爵夫人 わが友ヒットラー",
+        "intent": "二戯曲を比較する",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.shinchosha.co.jp/book/105050/",
+        "note": "版元・上演資料。検索順位未確認。"
+      },
+      {
+        "url": "https://lp.p.pia.jp/article/news/438359/index.html?detail=true",
+        "note": "版元・上演資料。検索順位未確認。"
+      },
+      {
+        "url": "https://www.nntt.jac.go.jp/season/s189/s189.html",
+        "note": "版元・上演資料。検索順位未確認。"
+      },
+      {
+        "url": "https://theatertainment.jp/japanese-play/99010/",
+        "note": "版元・上演資料。検索順位未確認。"
+      }
+    ],
+    "angle": "二戯曲を別々に説明し、不在の中心人物と舞台上の中心人物、忠誠と友情、離別と政治的暴力を比較する。"
+  }
+}

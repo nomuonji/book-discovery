@@ -1,0 +1,904 @@
+{
+  "slug": "nakae-ichinen-yuhan",
+  "title": "一年有半",
+  "author": "中江兆民",
+  "isbn": "9784334753306",
+  "edition": "光文社古典新訳文庫・鶴ヶ谷真一訳（2016年）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "1901年刊行版の目次、1917年刊行版の冒頭の公開転記と幸徳秋水の引、版元・研究機関の紹介に基づく読書案内。対象版全編・第二第三の本文は未取得。別著作『続一年有半』は対象外。",
+  "question": "死までの時間が限られていると知ったとき、政治や芸術、社会をどう考えるか。",
+  "thesis": "兆民は余命の宣告を契機に、残された生をどう使うかを考え、政局、経済、思想、芸術へと視野を広げる。随想集なので単一の論証に還元せず、実際の冒頭と目次から関心のつながりを整理する。",
+  "thesisRefs": [
+    "original",
+    "catalog",
+    "pub"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "一年有半",
+      "publisher": "光文社古典新訳文庫",
+      "url": "https://www.kotensinyaku.jp/books/book228/",
+      "type": "版元紹介",
+      "evidenceClass": "対象版の書誌・紹介",
+      "accessNote": "鶴ヶ谷真一訳、2016年4月、ISBNと作品紹介を確認。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "catalog",
+      "title": "一年有半",
+      "publisher": "昭和館デジタルアーカイブ",
+      "url": "https://search.showakan.go.jp/search/book/detail.php?material_cord=080000759",
+      "type": "書誌・目次",
+      "evidenceClass": "1901年刊行版の目次",
+      "accessNote": "第一・第二・第三・附録の目次を確認。各節本文は未収録。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "original",
+      "title": "正続一年有半の一部紹介",
+      "publisher": "森金石関連資料・書籍紹介",
+      "url": "https://www.morikinseki.com/midoricho/shoseki-86/contents.htm",
+      "type": "原文転記",
+      "evidenceClass": "1917年刊行版の冒頭と幸徳秋水の引",
+      "accessNote": "引・第一冒頭を公開転記で確認。句読点の編集あり。画像底本との逐字照合は未実施。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "kyoto",
+      "title": "思想家紹介 中江兆民",
+      "publisher": "京都大学大学院文学研究科・文学部",
+      "url": "https://ceschi.bun.kyoto-u.ac.jp/archive/bun_archive/japanese_philosophy/jp-chomin_guidance/index.htm",
+      "type": "研究機関の解説",
+      "evidenceClass": "思想史的背景",
+      "accessNote": "自由民権、哲学批判、著作の区別を確認。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "cinii",
+      "title": "一年有半",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BB21003675",
+      "type": "書誌",
+      "evidenceClass": "対象版本文の底本情報",
+      "accessNote": "対象版の底本が中江兆民全集第10巻所収の一年有半であることを確認。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "time",
+      "heading": "余命一年半をどう受け取ったか",
+      "stance": "第一｜冒頭",
+      "body": "兆民は医師に残された時間を尋ね、予想していた数か月より長い答えを得る。書名はこの経験に由来する。有限の生を無限の死後と比較すれば、百年であっても短い。それなら残りの時間に行うことや楽しむことを考えたい、という発想が冒頭に現れる。",
+      "refs": [
+        "original",
+        "pub"
+      ]
+    },
+    {
+      "id": "newspapers",
+      "heading": "病床からも政治との関係を断たない",
+      "stance": "第一｜新聞と政局",
+      "body": "冒頭では新聞を読むことが世界と関わり続ける手段になる。伊藤内閣から桂内閣への交代に対し、民間の政治家が利益や権勢を求めることを批判する。病気についてだけ書いた本ではなく、同時代の政治を考える本でもある。",
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "id": "economy",
+      "heading": "自由放任の経済政策を批判する",
+      "stance": "第一・第二｜経済",
+      "body": "兆民は冒頭で、交通や運輸の設備が増えても、それを利用する産業が十分に発展しないという問題を指摘する。第二の目次には製造・輸出・産業政策などが並ぶ。政治上の自由と経済上の自由を区別する主題も確認できるが、その節の詳しい論証は未取得である。",
+      "refs": [
+        "original",
+        "catalog"
+      ]
+    },
+    {
+      "id": "philosophy",
+      "heading": "日本に哲学がない、とはどういう問題か",
+      "stance": "第一｜思想",
+      "body": "京都大学の思想家紹介は、哲学がないという兆民の批判を、政治的な信念や理念の形成を重視する姿勢と結び付けて解説している。これは日本に思考の伝統が一切存在しないことを証明する事実命題としてではなく、兆民の問題提起として読む必要がある。",
+      "refs": [
+        "kyoto",
+        "catalog"
+      ]
+    },
+    {
+      "id": "art",
+      "heading": "政治批判の隣に人形浄瑠璃がある",
+      "stance": "第一・第三｜芸術",
+      "body": "初版の目次には太夫や三味線、人形、漢詩についての話題が繰り返し現れる。人生の残された時間を政治上の使命だけに限定していない点が重要である。芸術への愛着は版元紹介からも確認できる。個々の演奏への評価は本文未取得のため再現しない。",
+      "refs": [
+        "catalog",
+        "pub",
+        "original"
+      ]
+    },
+    {
+      "id": "society",
+      "heading": "制度・生活・言葉まで問いの対象にする",
+      "stance": "第二｜社会と文化",
+      "body": "第二には産業、服装、文章、翻訳、礼式、時間の約束などが並ぶ。個人の死を前にしながら社会の具体的な生活や習慣にも目を向けるという、随想集ならではの幅がある。個別の提案の賛否は目次からだけでは判断できない。",
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "id": "closing",
+      "heading": "第三の結びと、後世への言葉",
+      "stance": "第三｜晩年の視野",
+      "body": "第三は政治家や文人の人物評、外国への態度、愛国心、社会への批判を含む。最後には自分にとって十分であることや不遇ではないという趣旨の見出しが並ぶ。これは目次から確認できる結びの方向であり、末尾本文の詳しい解釈ではない。",
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "id": "appendix",
+      "heading": "幸徳秋水の引と附録を区別する",
+      "stance": "巻頭・附録｜編集経緯",
+      "body": "幸徳秋水の引によれば、兆民は没後の出版を託したが、秋水は生前の刊行を提案し許された。目次の各節見出しは秋水が付し、附録には兆民の既発表の論説を集めたという。本編と編集者による整理、別著作の続一年有半を混同しない。",
+      "refs": [
+        "original",
+        "catalog",
+        "cinii",
+        "kyoto"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "time",
+      "name": "有限の生",
+      "label": "余命の受け止め方",
+      "explanation": "残された時間を長さだけで評価しない。",
+      "sectionIds": [
+        "time"
+      ],
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "id": "world",
+      "name": "世界との交際",
+      "label": "新聞と社会",
+      "explanation": "病床からも社会の動きを読む。",
+      "sectionIds": [
+        "newspapers"
+      ],
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "id": "rights",
+      "name": "自由民権",
+      "label": "政治の理念",
+      "explanation": "権勢や利益だけに政治を還元しない問い。",
+      "sectionIds": [
+        "newspapers"
+      ],
+      "refs": [
+        "kyoto"
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "自由放任批判",
+      "label": "産業と政策",
+      "explanation": "交通設備と生産の関係を考える。",
+      "sectionIds": [
+        "economy"
+      ],
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "id": "philosophy",
+      "name": "哲学の欠如",
+      "label": "理念への批判",
+      "explanation": "兆民の政治と思想を結ぶ問題提起。",
+      "sectionIds": [
+        "philosophy"
+      ],
+      "refs": [
+        "kyoto"
+      ]
+    },
+    {
+      "id": "art",
+      "name": "人形浄瑠璃",
+      "label": "芸術への愛着",
+      "explanation": "政治とは異なる関心も随想に現れる。",
+      "sectionIds": [
+        "art"
+      ],
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "id": "life",
+      "name": "生活文化",
+      "label": "具体的な習慣",
+      "explanation": "文章、服装、礼式なども目次に並ぶ。",
+      "sectionIds": [
+        "society"
+      ],
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "id": "editor",
+      "name": "編集と附録",
+      "label": "本編と既発表論説",
+      "explanation": "幸徳秋水が編集の経緯を説明する。",
+      "sectionIds": [
+        "appendix"
+      ],
+      "refs": [
+        "original"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "time",
+      "to": "world",
+      "label": "残りの時間を社会との関係に使う",
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "from": "world",
+      "to": "rights",
+      "label": "政局への関心",
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "from": "rights",
+      "to": "philosophy",
+      "label": "政治の理念を問う",
+      "refs": [
+        "kyoto"
+      ]
+    },
+    {
+      "from": "world",
+      "to": "economy",
+      "label": "新聞から経済を論じる",
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "from": "time",
+      "to": "art",
+      "label": "生きる時間の楽しみ",
+      "refs": [
+        "pub"
+      ]
+    },
+    {
+      "from": "art",
+      "to": "life",
+      "label": "芸術と生活文化",
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "from": "editor",
+      "to": "time",
+      "label": "遺稿の刊行経緯",
+      "refs": [
+        "original"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "first",
+      "title": "余命と政治・思想",
+      "summary": "冒頭の原文から余命・政治・経済を読み、哲学の問いと芸術に接続する。",
+      "sectionIds": [
+        "time",
+        "newspapers",
+        "economy",
+        "philosophy",
+        "art"
+      ],
+      "refs": [
+        "catalog",
+        "original"
+      ]
+    },
+    {
+      "id": "second",
+      "title": "社会と生活文化",
+      "summary": "生活・制度・言葉への関心。",
+      "sectionIds": [
+        "society"
+      ],
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "id": "third",
+      "title": "後世への視野",
+      "summary": "人物評・外国への態度・結び。",
+      "sectionIds": [
+        "closing"
+      ],
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "id": "appendix",
+      "title": "本の成り立ち",
+      "summary": "幸徳秋水の引と附録の位置。",
+      "sectionIds": [
+        "appendix"
+      ],
+      "refs": [
+        "catalog",
+        "original"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "time",
+      "title": "余命から広がる問い",
+      "center": "time",
+      "members": [
+        "world",
+        "art",
+        "editor"
+      ],
+      "note": "本ガイドの整理。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "余命の宣告から社会へ",
+      "steps": [
+        {
+          "label": "時間",
+          "text": "残りの時間について医師に尋ねる。",
+          "refs": [
+            "original"
+          ]
+        },
+        {
+          "label": "社会",
+          "text": "新聞を通して世界との関係を保つ。",
+          "refs": [
+            "original"
+          ]
+        },
+        {
+          "label": "思想",
+          "text": "政治と経済への批判が現れる。",
+          "refs": [
+            "original"
+          ]
+        },
+        {
+          "label": "文化",
+          "text": "目次には芸術や生活の多様な話題が並ぶ。",
+          "refs": [
+            "catalog"
+          ]
+        }
+      ],
+      "limit": "随想集を理解するための導入。全節の論旨の再現ではない。",
+      "refs": [
+        "original",
+        "catalog"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "works",
+      "title": "『一年有半』と『続一年有半』",
+      "context": "同じ1901年の晩年の著作だが、対象版と続編を区別する。",
+      "sides": [
+        {
+          "label": "一年有半",
+          "support": "死生観から政治・経済・芸術までを扱う随想集。",
+          "limit": "対象版全編は未取得。",
+          "refs": [
+            "pub",
+            "catalog"
+          ]
+        },
+        {
+          "label": "続一年有半",
+          "support": "哲学の体系を述べる別著作で唯物論を扱う。",
+          "limit": "本ガイドの解説対象外。",
+          "refs": [
+            "kyoto",
+            "cinii"
+          ]
+        }
+      ],
+      "synthesis": "続編の主張を本編の各節にそのまま帰属させない。",
+      "sectionIds": [
+        "philosophy",
+        "appendix"
+      ],
+      "refs": [
+        "kyoto",
+        "cinii",
+        "pub"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "書名は何に由来するか。",
+      "a": "医師から聞いた余命の見通し。",
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "q": "新聞を読むことはどんな役割を持つか。",
+      "a": "社会との関係を保つ手段として冒頭で語られる。",
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "q": "続一年有半はこの対象版と同じ著作か。",
+      "a": "違う。続編は別著作で、対象版の底本は一年有半。",
+      "refs": [
+        "cinii",
+        "kyoto"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "余命と政治・思想",
+      "question": "冒頭の原文から余命・政治・経済を読み、哲学の問いと芸術に接続する。",
+      "state": "部分確認",
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "label": "社会と生活文化",
+      "question": "生活・制度・言葉への関心。",
+      "state": "部分確認",
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "label": "後世への視野",
+      "question": "人物評・外国への態度・結び。",
+      "state": "部分確認",
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "label": "本の成り立ち",
+      "question": "幸徳秋水の引と附録の位置。",
+      "state": "部分確認",
+      "refs": [
+        "catalog"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "第一",
+      "title": "余命と政治・思想",
+      "note": "冒頭の公開原文転記・全体目次を確認。残る各節本文は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "time",
+        "newspapers",
+        "economy",
+        "philosophy",
+        "art"
+      ],
+      "refs": [
+        "catalog",
+        "original"
+      ]
+    },
+    {
+      "part": "第二",
+      "title": "社会と生活文化",
+      "note": "目次による主題確認。本文未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "society"
+      ],
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "part": "第三",
+      "title": "後世への視野",
+      "note": "目次による主題確認。本文未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "closing"
+      ],
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "part": "附録・巻頭",
+      "title": "本の成り立ち",
+      "note": "幸徳秋水の引を確認。附録の個別論説本文は未取得。",
+      "state": "partial",
+      "sectionIds": [
+        "appendix"
+      ],
+      "refs": [
+        "catalog",
+        "original"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "time",
+      "sectionId": "time",
+      "claim": "余命一年半をどう受け取ったか",
+      "locator": "公開原文転記43–46行",
+      "refs": [
+        "original",
+        "pub"
+      ]
+    },
+    {
+      "id": "newspapers",
+      "sectionId": "newspapers",
+      "claim": "病床からも政治との関係を断たない",
+      "locator": "公開原文転記47–50行と昭和館目次",
+      "refs": [
+        "original"
+      ]
+    },
+    {
+      "id": "economy",
+      "sectionId": "economy",
+      "claim": "自由放任の経済政策を批判する",
+      "locator": "公開原文転記47–50行と昭和館目次",
+      "refs": [
+        "original",
+        "catalog"
+      ]
+    },
+    {
+      "id": "philosophy",
+      "sectionId": "philosophy",
+      "claim": "日本に哲学がない、とはどういう問題か",
+      "locator": "京都大学思想家紹介19–21行と昭和館目次",
+      "refs": [
+        "kyoto",
+        "catalog"
+      ]
+    },
+    {
+      "id": "art",
+      "sectionId": "art",
+      "claim": "政治批判の隣に人形浄瑠璃がある",
+      "locator": "昭和館1901年版目次と版元紹介。本文未取得の節については主題のみ。",
+      "refs": [
+        "catalog",
+        "pub",
+        "original"
+      ]
+    },
+    {
+      "id": "society",
+      "sectionId": "society",
+      "claim": "制度・生活・言葉まで問いの対象にする",
+      "locator": "昭和館1901年版目次と版元紹介。本文未取得の節については主題のみ。",
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "id": "closing",
+      "sectionId": "closing",
+      "claim": "第三の結びと、後世への言葉",
+      "locator": "昭和館1901年版目次と版元紹介。本文未取得の節については主題のみ。",
+      "refs": [
+        "catalog"
+      ]
+    },
+    {
+      "id": "appendix",
+      "sectionId": "appendix",
+      "claim": "幸徳秋水の引と附録を区別する",
+      "locator": "幸徳秋水の引30–35行とCiNii底本情報",
+      "refs": [
+        "original",
+        "catalog",
+        "cinii",
+        "kyoto"
+      ]
+    }
+  ],
+  "gaps": [
+    "対象版全編と原著画像の逐字照合は未実施。1917年刊行版の原文転記は冒頭のみ確認。",
+    "第二・第三・附録の各節の結論は目次から推定しない。続一年有半は対象外。"
+  ],
+  "seo": {
+    "title": "中江兆民『一年有半』要約・解説｜余命と政治・哲学・芸術",
+    "description": "中江兆民『一年有半』の冒頭原文と全三部・附録の目次をもとに、余命の受け止め方、政治・経済批判、哲学、芸術への関心を短時間で理解する読書案内です。",
+    "primaryKeyword": "一年有半",
+    "intro": "死を前にした中江兆民は何を考え、何を楽しんだのか。冒頭と目次から、随想集の全体像を整理します。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 2025-12〜2026-11。",
+    "suggestSource": "Google候補4/4成功・6候補。",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なし・未測定の0は検索ゼロを意味しない。",
+    "keywords": [
+      {
+        "keyword": "一年有半",
+        "normalized": "一 年 有 半",
+        "monthlySearches": 140,
+        "adsCompetitionIndex": 4,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "書名の検索需要"
+      },
+      {
+        "keyword": "一年有半 中江兆民",
+        "normalized": "一 年 有 半 中江 兆民",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 21,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "著者を特定"
+      },
+      {
+        "keyword": "一年有半 要約",
+        "normalized": "一 年 有 半 要約",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "一年有半 内容",
+        "normalized": "一年有半 内容",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "support",
+        "reason": "検索候補あり・需要未測定"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "一年有半 要約",
+        "intent": "reasoning",
+        "evidence": "editorial_candidate"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "一年有半",
+        "intent": "concepts",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "一年有半",
+        "intent": "map",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "一年有半",
+        "intent": "arguments",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "一年有半",
+        "intent": "quiz",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "一年有半",
+        "intent": "coverage",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "一年有半",
+        "intent": "chapters",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "一年有半",
+        "intent": "sources",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "一年有半",
+        "intent": "comparisons",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "一年有半",
+        "intent": "claim-evidence",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-time",
+        "keyword": "一年有半",
+        "intent": "余命一年半をどう受け取ったか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-newspapers",
+        "keyword": "一年有半",
+        "intent": "病床からも政治との関係を断たない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-economy",
+        "keyword": "一年有半",
+        "intent": "自由放任の経済政策を批判する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-philosophy",
+        "keyword": "一年有半",
+        "intent": "日本に哲学がない、とはどういう問題か",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-art",
+        "keyword": "一年有半",
+        "intent": "政治批判の隣に人形浄瑠璃がある",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-society",
+        "keyword": "一年有半",
+        "intent": "制度・生活・言葉まで問いの対象にする",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-closing",
+        "keyword": "一年有半",
+        "intent": "第三の結びと、後世への言葉",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-appendix",
+        "keyword": "一年有半",
+        "intent": "幸徳秋水の引と附録を区別する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-time",
+        "keyword": "一年有半",
+        "intent": "有限の生",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-world",
+        "keyword": "一年有半",
+        "intent": "世界との交際",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-rights",
+        "keyword": "一年有半",
+        "intent": "自由民権",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-economy",
+        "keyword": "一年有半",
+        "intent": "自由放任批判",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-philosophy",
+        "keyword": "一年有半",
+        "intent": "哲学の欠如",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-art",
+        "keyword": "一年有半",
+        "intent": "人形浄瑠璃",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-life",
+        "keyword": "一年有半",
+        "intent": "生活文化",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-editor",
+        "keyword": "一年有半",
+        "intent": "編集と附録",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-first",
+        "keyword": "一年有半",
+        "intent": "余命と政治・思想",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-second",
+        "keyword": "一年有半",
+        "intent": "社会と生活文化",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-third",
+        "keyword": "一年有半",
+        "intent": "後世への視野",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-appendix",
+        "keyword": "一年有半",
+        "intent": "本の成り立ち",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.kotensinyaku.jp/books/book228/",
+        "note": "資料の参照先。検索順位未確認。"
+      },
+      {
+        "url": "https://search.showakan.go.jp/search/book/detail.php?material_cord=080000759",
+        "note": "資料の参照先。検索順位未確認。"
+      },
+      {
+        "url": "https://www.morikinseki.com/midoricho/shoseki-86/contents.htm",
+        "note": "資料の参照先。検索順位未確認。"
+      },
+      {
+        "url": "https://ceschi.bun.kyoto-u.ac.jp/archive/bun_archive/japanese_philosophy/jp-chomin_guidance/index.htm",
+        "note": "資料の参照先。検索順位未確認。"
+      },
+      {
+        "url": "https://ci.nii.ac.jp/ncid/BB21003675",
+        "note": "資料の参照先。検索順位未確認。"
+      }
+    ],
+    "angle": "公開原文冒頭と目次を区別し、随想集の政治・思想・芸術の幅を示す。"
+  }
+}

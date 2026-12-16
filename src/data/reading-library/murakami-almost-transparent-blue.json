@@ -1,0 +1,966 @@
+{
+  "slug": "murakami-almost-transparent-blue",
+  "title": "限りなく透明に近いブルー",
+  "author": "村上龍",
+  "isbn": "9784062763479",
+  "edition": "講談社文庫 新装版（2009年）",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "1976年の小説を対象に、新装版の書誌、版元紹介、公開研究資料と論文要旨から全体の展開と二つの読みを整理する。対象版本文全編、正確な章区分とページ位置は未取得。ガイドの区分は便宜上のもの。結末のネタバレ、薬物・性・暴力への言及あり。映画版は対象外。",
+  "question": "目的の見えない日常を描く語りが、終盤にどのように変わり、最後の青は何を意味しうるのか。",
+  "thesis": "基地周辺の生活を描くリュウの語りは、終盤の黒い鳥をめぐる場面で自己認識へ向かうという読みがある。最後の青には、新たな生の可能性と作者の出発を重ねる別の読みがある。",
+  "thesisRefs": [
+    "nagao",
+    "kokubu"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "新装版 限りなく透明に近いブルー",
+      "publisher": "講談社",
+      "url": "https://www.kodansha.co.jp/book/products/0000205060",
+      "type": "版元紹介",
+      "evidenceClass": "概要・書誌",
+      "accessNote": "検索表示で新装版とISBNを確認。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "first",
+      "title": "限りなく透明に近いブルー",
+      "publisher": "講談社",
+      "url": "https://www.kodansha.co.jp/book/products/0000125835",
+      "type": "版元紹介",
+      "evidenceClass": "初版・文学的評価",
+      "accessNote": "1976年刊行作品の紹介。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "catalog",
+      "title": "限りなく透明に近いブルー",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BA89885670.amp",
+      "type": "書誌",
+      "evidenceClass": "版の確認",
+      "accessNote": "2009年4月新装版、講談社文庫。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "nagao",
+      "title": "村上龍『限りなく透明に近いブルー』論――語りの変化から見えるもの――",
+      "publisher": "長尾拓也／弘前大学",
+      "url": "https://human.hirosaki-u.ac.jp/wp-content/uploads/site/researcr01/02.pdf",
+      "type": "大学ゼミナール研究資料",
+      "evidenceClass": "二次研究・限定的な原文参照",
+      "accessNote": "全3頁。語り、黒い鳥、リリー、手紙。2頁の画像も照合。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "kokubu",
+      "title": "村上龍『限りなく透明に近いブルー』論：ガラスの破片に映し出された色と風景",
+      "publisher": "國分美幸／文芸学研究19号",
+      "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/70072/ssla19_123_Summary.pdf",
+      "type": "論文の英文要旨",
+      "evidenceClass": "二次研究・要旨のみ",
+      "accessNote": "2015年論文（101–118頁）の公開英文要旨122–123頁。本文全体は未取得。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "setting",
+      "heading": "米軍基地の街で繰り返される日々",
+      "stance": "序盤｜舞台と生活",
+      "body": "福生の米軍基地周辺で、リュウと仲間たちは飲酒や薬物、性的な関係を繰り返す。安定した目標に向かって進む筋というより、同じような生活が続く。基地の近くという場所は単なる背景ではなく、人物の経験を考える重要な手がかりとなる。",
+      "refs": [
+        "nagao",
+        "kokubu"
+      ]
+    },
+    {
+      "id": "voice",
+      "heading": "リュウは何を見て、何を語らないか",
+      "stance": "前半｜語りの特徴",
+      "body": "物語はリュウの視点で進み、物の色や音、身体の感覚などに焦点を当てる。人物の行為について説明や道徳的な判断を長く加える代わりに、目に入るものを追う。長尾拓也の研究資料は、この語り方が後半で変わる点に注目する。",
+      "refs": [
+        "first",
+        "nagao"
+      ]
+    },
+    {
+      "id": "lily",
+      "heading": "リリーはリュウに自分を見つめる機会を与える",
+      "stance": "中盤から終盤｜人物関係",
+      "body": "長尾は、リリーが仲間たちの集まりとは別の、リュウと二人でいる場面に登場することに注目する。彼女はリュウのあり方を言葉にできる人物として読まれる。長尾の解釈では、リリーはリュウの自己認識を助ける鏡のような存在であり、後半の変化に伴って二人の関係にもずれが生じる。",
+      "refs": [
+        "nagao"
+      ]
+    },
+    {
+      "id": "bird",
+      "heading": "黒い鳥の出現と語りの変化",
+      "stance": "終盤｜象徴と自己認識",
+      "body": "終盤、リュウは脅威を感じさせる黒い鳥を認識する。長尾は、その後のリュウが自分自身や望むことについて語り始める点を重視する。この鳥を基地のある街や社会の圧力に結び付ける読みは、長尾による文学的解釈であり、現実の日米関係に関する事実認定とは区別する。",
+      "refs": [
+        "nagao"
+      ]
+    },
+    {
+      "id": "blue",
+      "heading": "結末の青：ガラス片に映る朝の空",
+      "stance": "結末｜題名の意味",
+      "body": "最後には、ガラスの破片に明け方の空の青が映る。國分美幸の論文要旨は、この色をリュウの破壊的な生活からの離脱の可能性と読む。また、作者の故郷の風景や作家としての出発と関連づける。ただし作品がその後の人生の成功を描いているわけではなく、新しい方向を示す象徴としての解釈である。",
+      "refs": [
+        "kokubu",
+        "catalog"
+      ]
+    },
+    {
+      "id": "letter",
+      "heading": "リリーへの手紙とフィクションの境界",
+      "stance": "あとがき｜語り手と作者",
+      "body": "長尾は、あとがきがリュウからリリーへの手紙として書かれている点も取り上げる。主人公の名前と作者の名前が重なり、実体験を想起させても、小説の語りをそのまま作者の自伝として扱うことはできない。作品内部の話者と、現実に作品を書いた人物を区別することが必要になる。",
+      "refs": [
+        "nagao",
+        "kokubu"
+      ]
+    },
+    {
+      "id": "contrast",
+      "heading": "二つの研究が示す、終盤の読み方",
+      "stance": "全体｜解釈比較",
+      "body": "長尾の読みは、周囲を描写する語り手が自分の存在や願望を語るようになる変化に注目する。國分の読みは、最後の青い色彩と作者の場所をめぐる経験に注目する。どちらも前半と後半の違いを手がかりとするが、前者は社会との関係、後者は色彩と新しい生の可能性に重点を置く。",
+      "refs": [
+        "nagao",
+        "kokubu"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "ryu",
+      "name": "リュウ",
+      "label": "主人公・語り手",
+      "explanation": "基地周辺で暮らし、見聞きしたものを語る。",
+      "example": "終盤には自分の望みを言葉にする。",
+      "sectionIds": [
+        "setting",
+        "voice",
+        "bird"
+      ],
+      "refs": [
+        "nagao"
+      ]
+    },
+    {
+      "id": "lily",
+      "name": "リリー",
+      "label": "主人公と関わる人物",
+      "explanation": "長尾は主人公の自己認識を助ける存在と読む。",
+      "example": "二人でいる場面に注目する。",
+      "sectionIds": [
+        "lily",
+        "letter"
+      ],
+      "refs": [
+        "nagao"
+      ]
+    },
+    {
+      "id": "base",
+      "name": "米軍基地・福生",
+      "label": "舞台",
+      "explanation": "若者の生活の環境。",
+      "example": "音や街の描写との関連。",
+      "sectionIds": [
+        "setting",
+        "bird"
+      ],
+      "refs": [
+        "nagao"
+      ]
+    },
+    {
+      "id": "voice",
+      "name": "語りの変化",
+      "label": "作品の構造",
+      "explanation": "外界を描写する語りから自己への言及へ。",
+      "example": "黒い鳥の場面を境に比較する。",
+      "sectionIds": [
+        "voice",
+        "bird"
+      ],
+      "refs": [
+        "nagao"
+      ]
+    },
+    {
+      "id": "bird",
+      "name": "黒い鳥",
+      "label": "終盤の象徴",
+      "explanation": "長尾は社会的な圧力との関係で読む。",
+      "example": "社会の構造を示すという解釈。",
+      "sectionIds": [
+        "bird",
+        "contrast"
+      ],
+      "refs": [
+        "nagao"
+      ]
+    },
+    {
+      "id": "glass",
+      "name": "ガラス片",
+      "label": "結末のモチーフ",
+      "explanation": "朝の空を映す物。",
+      "example": "最後の色彩を考える手がかり。",
+      "sectionIds": [
+        "blue"
+      ],
+      "refs": [
+        "kokubu"
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "透明に近い青",
+      "label": "題名の色彩",
+      "explanation": "國分は新たな生への方向を象徴すると解釈する。",
+      "example": "終盤と前半の対照。",
+      "sectionIds": [
+        "blue",
+        "contrast"
+      ],
+      "refs": [
+        "kokubu"
+      ]
+    },
+    {
+      "id": "fiction",
+      "name": "小説と作者",
+      "label": "読解上の区別",
+      "explanation": "フィクションと自伝的要素を同一視しない。",
+      "example": "あとがきの手紙。",
+      "sectionIds": [
+        "letter"
+      ],
+      "refs": [
+        "nagao",
+        "kokubu"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "ryu",
+      "to": "lily",
+      "label": "自己認識をめぐる関係",
+      "refs": [
+        "nagao"
+      ]
+    },
+    {
+      "from": "ryu",
+      "to": "base",
+      "label": "生活する環境",
+      "refs": [
+        "nagao"
+      ]
+    },
+    {
+      "from": "ryu",
+      "to": "voice",
+      "label": "語り手の変化",
+      "refs": [
+        "nagao"
+      ]
+    },
+    {
+      "from": "ryu",
+      "to": "bird",
+      "label": "終盤の認識",
+      "refs": [
+        "nagao"
+      ]
+    },
+    {
+      "from": "ryu",
+      "to": "blue",
+      "label": "最後に見いだす色",
+      "refs": [
+        "kokubu"
+      ]
+    },
+    {
+      "from": "bird",
+      "to": "base",
+      "label": "社会的背景の象徴という解釈",
+      "refs": [
+        "nagao"
+      ]
+    },
+    {
+      "from": "glass",
+      "to": "blue",
+      "label": "朝の空の反映",
+      "refs": [
+        "kokubu"
+      ]
+    },
+    {
+      "from": "lily",
+      "to": "fiction",
+      "label": "手紙の宛先",
+      "refs": [
+        "nagao"
+      ]
+    },
+    {
+      "from": "blue",
+      "to": "fiction",
+      "label": "作者の経験との比較",
+      "refs": [
+        "kokubu"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "life",
+      "title": "基地の街と語り",
+      "summary": "若者の生活、リュウの視点とリリー。",
+      "sectionIds": [
+        "setting",
+        "voice",
+        "lily"
+      ],
+      "refs": [
+        "nagao",
+        "kokubu"
+      ]
+    },
+    {
+      "id": "symbols",
+      "title": "黒い鳥と青",
+      "summary": "終盤の変化と二つの研究の解釈。",
+      "sectionIds": [
+        "bird",
+        "blue",
+        "contrast"
+      ],
+      "refs": [
+        "nagao",
+        "kokubu"
+      ]
+    },
+    {
+      "id": "fiction",
+      "title": "作品と作者",
+      "summary": "あとがきの手紙とフィクション。",
+      "sectionIds": [
+        "letter"
+      ],
+      "refs": [
+        "nagao",
+        "kokubu"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "days",
+      "when": "前半",
+      "event": "リュウと仲間たちが基地周辺で繰り返し日々を送る。",
+      "meaning": "生活の反復と舞台。",
+      "refs": [
+        "nagao",
+        "kokubu"
+      ]
+    },
+    {
+      "id": "lily",
+      "when": "物語中盤まで",
+      "event": "リュウとリリーの二人の場面が描かれる。",
+      "meaning": "自己認識と人物関係。",
+      "refs": [
+        "nagao"
+      ]
+    },
+    {
+      "id": "bird",
+      "when": "終盤",
+      "event": "リュウが黒い鳥を認識し、語り方に変化が現れる。",
+      "meaning": "長尾の解釈の中心。",
+      "refs": [
+        "nagao"
+      ]
+    },
+    {
+      "id": "blue",
+      "when": "結末",
+      "event": "ガラス片に明け方の空が映る。",
+      "meaning": "國分は新たな生への方向として読む。",
+      "refs": [
+        "kokubu"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "ryu",
+      "title": "リュウを取り巻く人物と象徴",
+      "center": "ryu",
+      "members": [
+        "lily",
+        "base",
+        "voice",
+        "bird",
+        "blue"
+      ],
+      "note": "二つの研究の着目点をまとめた比較図。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "前半と終盤を比べる",
+      "steps": [
+        {
+          "label": "前半",
+          "text": "若者の生活と外界の描写に焦点がある。",
+          "refs": [
+            "nagao",
+            "kokubu"
+          ]
+        },
+        {
+          "label": "転換",
+          "text": "長尾は黒い鳥の場面を自己への言及の変化として読む。",
+          "refs": [
+            "nagao"
+          ]
+        },
+        {
+          "label": "結末",
+          "text": "國分は朝の空の色に新たな生の方向を見いだす。",
+          "refs": [
+            "kokubu"
+          ]
+        }
+      ],
+      "limit": "二次資料からの比較。本文全体の検証や作者の意図の確定ではない。",
+      "refs": [
+        "nagao",
+        "kokubu"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "readings",
+      "title": "黒い鳥の読みと青の読み",
+      "context": "長尾の研究資料と國分の論文要旨を比較する。",
+      "sides": [
+        {
+          "label": "長尾拓也",
+          "support": "語りの変化と社会への自己認識に焦点を当てる。",
+          "limit": "社会の描写と現実の政治的評価は別の問い。",
+          "refs": [
+            "nagao"
+          ]
+        },
+        {
+          "label": "國分美幸",
+          "support": "色彩と故郷、作家としての出発の関係に焦点を当てる。",
+          "limit": "公開英文要旨のみ確認。",
+          "refs": [
+            "kokubu"
+          ]
+        }
+      ],
+      "synthesis": "転換の意味を語りと色彩の両面から考える。二つの読みを著者の意図として断定しない。",
+      "sectionIds": [
+        "bird",
+        "blue",
+        "contrast"
+      ],
+      "refs": [
+        "nagao",
+        "kokubu"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "作品の舞台はどこか。",
+      "a": "福生の米軍基地周辺。",
+      "refs": [
+        "nagao"
+      ]
+    },
+    {
+      "q": "長尾の研究は何の変化に注目するか。",
+      "a": "リュウの語り方と自己への言及。",
+      "refs": [
+        "nagao"
+      ]
+    },
+    {
+      "q": "結末の青は何に映るか。",
+      "a": "ガラス片。明け方の空の色が映る。",
+      "refs": [
+        "kokubu"
+      ]
+    },
+    {
+      "q": "國分の読みでは最後の青は何を示すか。",
+      "a": "破壊的な生活からの離脱の可能性と、新たな生の方向。",
+      "refs": [
+        "kokubu"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "前半",
+      "question": "舞台と語りの特徴。",
+      "state": "版元紹介・研究資料",
+      "refs": [
+        "first",
+        "nagao",
+        "kokubu"
+      ]
+    },
+    {
+      "label": "終盤・結末",
+      "question": "黒い鳥と青の意味。",
+      "state": "研究資料・論文要旨",
+      "refs": [
+        "nagao",
+        "kokubu"
+      ]
+    },
+    {
+      "label": "あとがき",
+      "question": "リリーへの手紙と語り。",
+      "state": "研究資料による確認",
+      "refs": [
+        "nagao"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "前半",
+      "title": "基地周辺の生活と語り",
+      "sectionIds": [
+        "setting",
+        "voice"
+      ],
+      "state": "partial",
+      "note": "主要展開・研究上の主題による便宜的な区分。対象版の章題・ページは未確認。",
+      "refs": [
+        "nagao",
+        "kokubu"
+      ]
+    },
+    {
+      "part": "中盤",
+      "title": "リリーとの関係",
+      "sectionIds": [
+        "lily"
+      ],
+      "state": "partial",
+      "note": "主要展開・研究上の主題による便宜的な区分。対象版の章題・ページは未確認。",
+      "refs": [
+        "nagao",
+        "kokubu"
+      ]
+    },
+    {
+      "part": "終盤",
+      "title": "黒い鳥と青",
+      "sectionIds": [
+        "bird",
+        "blue",
+        "contrast"
+      ],
+      "state": "partial",
+      "note": "主要展開・研究上の主題による便宜的な区分。対象版の章題・ページは未確認。",
+      "refs": [
+        "nagao",
+        "kokubu"
+      ]
+    },
+    {
+      "part": "あとがき",
+      "title": "リリーへの手紙",
+      "sectionIds": [
+        "letter"
+      ],
+      "state": "partial",
+      "note": "主要展開・研究上の主題による便宜的な区分。対象版の章題・ページは未確認。",
+      "refs": [
+        "nagao"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "setting",
+      "sectionId": "setting",
+      "claim": "リュウの生活の舞台は福生の米軍基地周辺。",
+      "locator": "長尾1頁、國分122頁",
+      "refs": [
+        "nagao",
+        "kokubu"
+      ]
+    },
+    {
+      "id": "voice",
+      "sectionId": "voice",
+      "claim": "長尾は前半と終盤の語りの違いを論じる。",
+      "locator": "長尾1–2頁",
+      "refs": [
+        "first",
+        "nagao"
+      ]
+    },
+    {
+      "id": "lily",
+      "sectionId": "lily",
+      "claim": "長尾はリリーを自己認識に関わる人物として論じる。",
+      "locator": "長尾2–3頁",
+      "refs": [
+        "nagao"
+      ]
+    },
+    {
+      "id": "bird",
+      "sectionId": "bird",
+      "claim": "長尾は黒い鳥を認識する場面と語りの変化を関連づける。",
+      "locator": "長尾2頁",
+      "refs": [
+        "nagao"
+      ]
+    },
+    {
+      "id": "blue",
+      "sectionId": "blue",
+      "claim": "國分の英文要旨ではガラス片の青と新たな生が関連づけられる。",
+      "locator": "國分122–123頁",
+      "refs": [
+        "kokubu",
+        "catalog"
+      ]
+    },
+    {
+      "id": "letter",
+      "sectionId": "letter",
+      "claim": "長尾はあとがきの手紙形式を論じる。",
+      "locator": "長尾3頁",
+      "refs": [
+        "nagao",
+        "kokubu"
+      ]
+    },
+    {
+      "id": "contrast",
+      "sectionId": "contrast",
+      "claim": "二つの研究はそれぞれ語りと色彩を重視する。",
+      "locator": "長尾1–3頁、國分122–123頁",
+      "refs": [
+        "nagao",
+        "kokubu"
+      ]
+    }
+  ],
+  "gaps": [
+    "原著・対象版本文全編、正確な章構成、各場面のページ位置は未取得。",
+    "國分論文は公開英文要旨のみ。長尾の資料はゼミナール研究資料であり、査読論文と同等には扱わない。",
+    "作者の実体験と作中の出来事は同一視しない。"
+  ],
+  "seo": {
+    "title": "村上龍『限りなく透明に近いブルー』あらすじ・解説｜結末と題名の意味",
+    "description": "村上龍『限りなく透明に近いブルー』の主要展開と結末を整理。福生の米軍基地周辺、リュウとリリー、黒い鳥、ガラス片に映る青を二つの研究資料から解説します。",
+    "primaryKeyword": "限りなく透明に近いブルー あらすじ",
+    "intro": "なぜ最後に透明に近い青が現れるのか。語りの変化と色彩の二つの読みから考えます。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語",
+    "suggestSource": "Google候補8/8成功22件、あらすじ3・解説3ヒット",
+    "competitionNote": "広告競合は自然検索難易度ではない。映画版の検索意図と区別する。",
+    "keywords": [
+      {
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "normalized": "限り なく 透明 に 近い ブルー あらすじ",
+        "monthlySearches": 4400,
+        "adsCompetitionIndex": 1,
+        "suggestHits": 3,
+        "role": "primary",
+        "reason": "原作小説の理解に関わる検索意図"
+      },
+      {
+        "keyword": "限りなく透明に近いブルー",
+        "normalized": "限り なく 透明 に 近い ブルー",
+        "monthlySearches": 18100,
+        "adsCompetitionIndex": 11,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "原作小説の理解に関わる検索意図"
+      },
+      {
+        "keyword": "限りなく透明に近いブルー 村上龍",
+        "normalized": "限り なく 透明 に 近い ブルー 村上 龍",
+        "monthlySearches": 880,
+        "adsCompetitionIndex": 14,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "原作小説の理解に関わる検索意図"
+      },
+      {
+        "keyword": "限りなく透明に近いブルー 解説",
+        "normalized": "限り なく 透明 に 近い ブルー 解説",
+        "monthlySearches": 210,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "secondary",
+        "reason": "原作小説の理解に関わる検索意図"
+      },
+      {
+        "keyword": "限りなく透明に近いブルー 意味",
+        "normalized": "限り なく 透明 に 近い ブルー 意味",
+        "monthlySearches": 50,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "原作小説の理解に関わる検索意図"
+      },
+      {
+        "keyword": "限りなく透明に近いブルー 感想",
+        "normalized": "限り なく 透明 に 近い ブルー 感想",
+        "monthlySearches": 30,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "原作小説の理解に関わる検索意図"
+      },
+      {
+        "keyword": "限りなく透明に近いブルー 結末",
+        "normalized": "限り なく 透明 に 近い ブルー 結末",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "原作小説の理解に関わる検索意図"
+      },
+      {
+        "keyword": "限りなく透明に近いブルー 考察",
+        "normalized": "限り なく 透明 に 近い ブルー 考察",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "原作小説の理解に関わる検索意図"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "概念",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "主要展開",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "時系列",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "限りなく透明に近いブルー 解説",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-setting",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "米軍基地の街で繰り返される日々",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-voice",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "リュウは何を見て、何を語らないか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-lily",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "リリーはリュウに自分を見つめる機会を与える",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-bird",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "黒い鳥の出現と語りの変化",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-blue",
+        "keyword": "限りなく透明に近いブルー 結末",
+        "intent": "結末の青：ガラス片に映る朝の空",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-letter",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "リリーへの手紙とフィクションの境界",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-contrast",
+        "keyword": "限りなく透明に近いブルー 解説",
+        "intent": "二つの研究が示す、終盤の読み方",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-ryu",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "リュウ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-lily",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "リリー",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-base",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "米軍基地・福生",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-voice",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "語りの変化",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-bird",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "黒い鳥",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-glass",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "ガラス片",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-blue",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "透明に近い青",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-fiction",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "小説と作者",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-life",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "基地の街と語り",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-symbols",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "黒い鳥と青",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-fiction",
+        "keyword": "限りなく透明に近いブルー あらすじ",
+        "intent": "作品と作者",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.kodansha.co.jp/book/products/0000205060",
+        "note": "版元・書誌・研究資料。検索順位未確認。"
+      },
+      {
+        "url": "https://www.kodansha.co.jp/book/products/0000125835",
+        "note": "版元・書誌・研究資料。検索順位未確認。"
+      },
+      {
+        "url": "https://ci.nii.ac.jp/ncid/BA89885670.amp",
+        "note": "版元・書誌・研究資料。検索順位未確認。"
+      },
+      {
+        "url": "https://human.hirosaki-u.ac.jp/wp-content/uploads/site/researcr01/02.pdf",
+        "note": "版元・書誌・研究資料。検索順位未確認。"
+      },
+      {
+        "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/70072/ssla19_123_Summary.pdf",
+        "note": "版元・書誌・研究資料。検索順位未確認。"
+      }
+    ],
+    "angle": "短いあらすじ、語りの転換、終盤の象徴を研究上の読みの違いから説明する。"
+  }
+}

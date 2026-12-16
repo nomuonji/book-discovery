@@ -1,0 +1,989 @@
+{
+  "slug": "tanemura-cagliostro",
+  "title": "山師カリオストロの大冒険",
+  "author": "種村季弘",
+  "isbn": "9784006020675",
+  "edition": "岩波現代文庫 文芸67（2003年）",
+  "kind": "nonfiction",
+  "status": "published",
+  "scope": "全6章の目次、澁澤龍彦の書評とそこに掲載された本書末尾の抜粋、歴史辞典・宮殿公式資料から主題を整理する。本文全編と個別の論証は未取得。歴史的背景、書評家の評価、ガイドの解釈を区別する。",
+  "question": "なぜ合理性を重んじる革命前夜のヨーロッパで、カリオストロのような人物が注目されたのか。",
+  "thesis": "人物の生涯を思想と政治の背景に置き、啓蒙主義と神秘主義が併存した社会を考える評伝。最後には個人の死と社会に残る影響の違いが問われる。",
+  "thesisRefs": [
+    "toc",
+    "review"
+  ],
+  "sources": [
+    {
+      "id": "toc",
+      "title": "山師カリオストロの大冒険",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BA61447382",
+      "type": "書誌・目次",
+      "evidenceClass": "全6章・内容説明",
+      "accessNote": "814–856行。岩波現代文庫67、年譜301–305頁。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "review",
+      "title": "澁澤龍彦による『山師カリオストロの大冒険』書評",
+      "publisher": "ALL REVIEWS",
+      "url": "https://allreviews.jp/review/281",
+      "type": "書評・原文抜粋",
+      "evidenceClass": "本書の特徴と結末の限定的な原文",
+      "accessNote": "38–56行。思想状況、政治、首飾り事件、結末の著者の問い。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "versailles",
+      "title": "The affair of the diamond necklace, 1784–1785",
+      "publisher": "ヴェルサイユ宮殿",
+      "url": "https://en.chateauversailles.fr/discover/history/key-dates/affair-diamond-necklace-1784-1785",
+      "type": "歴史資料",
+      "evidenceClass": "事件の背景",
+      "accessNote": "王妃の不関与と事件の影響。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "bio",
+      "title": "BALSAMO, Giuseppe, alias Alessandro Cagliostro",
+      "publisher": "Carlo Francovich／Treccani",
+      "url": "https://www.treccani.it/enciclopedia/balsamo-giuseppe-alias-alessandro-cagliostro_(Dizionario-Biografico)/",
+      "type": "歴史辞典",
+      "evidenceClass": "人物史・史料批判",
+      "accessNote": "1963年。28–49行、81–118行。裁判資料と自己申告の偏りを区別。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "history",
+      "title": "Cagliostro, Alessandro conte di",
+      "publisher": "Treccani Dizionario di Storia",
+      "url": "https://www.treccani.it/enciclopedia/alessandro-conte-di-cagliostro_(Dizionario-di-Storia)/",
+      "type": "歴史辞典",
+      "evidenceClass": "生涯と裁判",
+      "accessNote": "2010年。27行。1743–1795年、死刑から終身刑への減刑。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "heading": "一人の山師を通して、革命前夜のヨーロッパを見る",
+      "stance": "全体",
+      "body": "本書はカリオストロの評伝である。澁澤龍彦の書評は、人物の活動だけでなく、当時の思想や政治の状況を描くことを特徴として挙げる。合理的な知識の発展と神秘的な世界への関心が同時に存在した時代を知る入口になる。",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "id": "goethe",
+      "heading": "ゲーテはなぜカリオストロに関心を持ったのか",
+      "stance": "第1章",
+      "body": "公開概要はゲーテがこの人物に強く惹かれたことを示す。理性を重んじる時代の知識人が、神秘や冒険をめぐる人物像にも関心を寄せたという問題が浮かぶ。ゲーテの具体的な作品や種村の詳細な文学論は本文未確認。",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "id": "traveler",
+      "heading": "高貴な旅人という人物像と、確認できる経歴",
+      "stance": "第2章",
+      "body": "人物史ではカリオストロの本名をジュゼッペ・バルサモとし、シチリア出身とする。ただし若い時期の記録は乏しく、本人が語った来歴と裁判関係者の記録には偏りがある。評伝の題材となる謎と、歴史的に確認できる事実を分けて読む。",
+      "refs": [
+        "toc",
+        "bio"
+      ]
+    },
+    {
+      "id": "north",
+      "heading": "北方への旅と神秘思想",
+      "stance": "第3章",
+      "body": "カリオストロは各地を巡り、神秘的な思想を掲げるフリーメーソンの活動にも関わった。18世紀には宗教的寛容や知的自由を重視する潮流と、秘教的な関心を持つ潮流が存在した。両者を一括して理解するのではなく、その多様性に注目する。治療の効能は認定しない。",
+      "refs": [
+        "toc",
+        "bio",
+        "history"
+      ]
+    },
+    {
+      "id": "poet",
+      "heading": "詩人と悪漢：人物像は誰が作るのか",
+      "stance": "第4章",
+      "body": "澁澤の書評はゲーテやカザノヴァが登場することを紹介する。本人による自己像だけでなく、文学者、批評家、裁判関係者が作る人物像を比較するという読解の問いが立つ。第4章の具体的な逸話と論証は未取得。",
+      "refs": [
+        "toc",
+        "review",
+        "bio"
+      ]
+    },
+    {
+      "id": "necklace",
+      "heading": "首飾り事件では、疑惑と有罪を区別する",
+      "stance": "第5章",
+      "body": "1785年前後の首飾り事件は王室の評判を損なった。王妃マリー・アントワネットは事件に関与しておらず、カリオストロも事件で拘束されたが有罪とはならなかった。事件に名前が出ることと犯罪が認定されることを分けて理解する。",
+      "refs": [
+        "review",
+        "versailles",
+        "bio"
+      ]
+    },
+    {
+      "id": "trial",
+      "heading": "異端審問と終身刑",
+      "stance": "第6章",
+      "body": "後年ローマで異端審問にかけられ、1791年に死刑判決を受けたが終身刑に減刑された。サンタンジェロ城での拘禁を経てサン・レオに移され、1795年に獄中で死んだ。首飾り事件の裁判とは別の事件である。",
+      "refs": [
+        "review",
+        "bio",
+        "history"
+      ]
+    },
+    {
+      "id": "legacy",
+      "heading": "人物の死と、人物像の消滅は同じではない",
+      "stance": "第6章｜結末の問い",
+      "body": "澁澤の書評が紹介する本書末尾の原文では、カリオストロを排除した社会の存続と、死後も残る彼の精神的な影響が問い直される。個人を取り除いても、その人物が象徴した社会的な問題まで消えるのかという問いとして読める。これは限定的な抜粋に基づく解釈である。",
+      "refs": [
+        "review"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "cagliostro",
+      "name": "カリオストロ",
+      "label": "評伝の対象",
+      "explanation": "18世紀の冒険家。実際の経歴と語られた人物像を区別する。",
+      "example": "自己申告と裁判資料の相違。",
+      "sectionIds": [
+        "traveler",
+        "legacy"
+      ],
+      "refs": [
+        "bio",
+        "review"
+      ]
+    },
+    {
+      "id": "goethe",
+      "name": "ゲーテ",
+      "label": "文学者",
+      "explanation": "本書でカリオストロとの関係が扱われる。",
+      "example": "第1章の問い。",
+      "sectionIds": [
+        "goethe",
+        "poet"
+      ],
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "id": "enlightenment",
+      "name": "啓蒙主義",
+      "label": "時代背景",
+      "explanation": "理性や知的自由を重視する思想の潮流。",
+      "example": "神秘思想との併存。",
+      "sectionIds": [
+        "intro",
+        "north"
+      ],
+      "refs": [
+        "toc",
+        "bio"
+      ]
+    },
+    {
+      "id": "mysticism",
+      "name": "神秘主義",
+      "label": "時代背景",
+      "explanation": "秘教的な知識や精神世界への関心。",
+      "example": "フリーメーソン内部にも異なる潮流があった。",
+      "sectionIds": [
+        "north"
+      ],
+      "refs": [
+        "bio"
+      ]
+    },
+    {
+      "id": "reputation",
+      "name": "人物像と評判",
+      "label": "社会的主題",
+      "explanation": "本人、周囲、制度が作る評価を区別する。",
+      "example": "首飾り事件の疑惑。",
+      "sectionIds": [
+        "poet",
+        "necklace"
+      ],
+      "refs": [
+        "review",
+        "bio"
+      ]
+    },
+    {
+      "id": "necklace",
+      "name": "首飾り事件",
+      "label": "歴史事件",
+      "explanation": "王室の信用を損なった事件。",
+      "example": "王妃は無関与。",
+      "sectionIds": [
+        "necklace"
+      ],
+      "refs": [
+        "versailles",
+        "bio"
+      ]
+    },
+    {
+      "id": "inquisition",
+      "name": "異端審問",
+      "label": "歴史事件",
+      "explanation": "首飾り事件と別の後年の裁判。",
+      "example": "1791年の判決。",
+      "sectionIds": [
+        "trial"
+      ],
+      "refs": [
+        "bio",
+        "history"
+      ]
+    },
+    {
+      "id": "legacy",
+      "name": "死後の人物像",
+      "label": "結末の問い",
+      "explanation": "個人の死と社会的・文化的な影響の消失を区別する。",
+      "example": "本書末尾の問い。",
+      "sectionIds": [
+        "legacy"
+      ],
+      "refs": [
+        "review"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "cagliostro",
+      "to": "goethe",
+      "label": "文学者の関心",
+      "refs": [
+        "review"
+      ]
+    },
+    {
+      "from": "cagliostro",
+      "to": "mysticism",
+      "label": "時代と活動",
+      "refs": [
+        "bio"
+      ]
+    },
+    {
+      "from": "cagliostro",
+      "to": "reputation",
+      "label": "人物像の形成",
+      "refs": [
+        "bio"
+      ]
+    },
+    {
+      "from": "cagliostro",
+      "to": "necklace",
+      "label": "事件との関係",
+      "refs": [
+        "bio"
+      ]
+    },
+    {
+      "from": "cagliostro",
+      "to": "inquisition",
+      "label": "後年の裁判",
+      "refs": [
+        "history"
+      ]
+    },
+    {
+      "from": "cagliostro",
+      "to": "legacy",
+      "label": "死後の影響への問い",
+      "refs": [
+        "review"
+      ]
+    },
+    {
+      "from": "enlightenment",
+      "to": "mysticism",
+      "label": "同時代の異なる潮流",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "from": "necklace",
+      "to": "reputation",
+      "label": "王室と評判",
+      "refs": [
+        "versailles"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "ideas",
+      "title": "思想と人物像",
+      "summary": "啓蒙主義、神秘主義、ゲーテの関心。",
+      "sectionIds": [
+        "intro",
+        "goethe",
+        "north",
+        "poet"
+      ],
+      "refs": [
+        "toc",
+        "review",
+        "bio"
+      ]
+    },
+    {
+      "id": "history",
+      "title": "生涯と事件",
+      "summary": "経歴、首飾り事件、異端審問。",
+      "sectionIds": [
+        "traveler",
+        "necklace",
+        "trial"
+      ],
+      "refs": [
+        "bio",
+        "versailles",
+        "history"
+      ]
+    },
+    {
+      "id": "legacy",
+      "title": "死後の問い",
+      "summary": "人物を排除した社会と残る人物像。",
+      "sectionIds": [
+        "legacy"
+      ],
+      "refs": [
+        "review"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "person",
+      "title": "カリオストロを取り巻く関係",
+      "center": "cagliostro",
+      "members": [
+        "goethe",
+        "mysticism",
+        "reputation",
+        "necklace",
+        "inquisition",
+        "legacy"
+      ],
+      "note": "人物・事件・思想の関係を示す読解図。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "人物から社会へ",
+      "steps": [
+        {
+          "label": "人物像",
+          "text": "自己申告と史料を区別する。",
+          "refs": [
+            "bio"
+          ]
+        },
+        {
+          "label": "背景",
+          "text": "思想と政治の状況の中で関心を集めた人物として考える。",
+          "refs": [
+            "toc",
+            "review"
+          ]
+        },
+        {
+          "label": "帰結",
+          "text": "裁判と死後の人物像を比較する。",
+          "refs": [
+            "review",
+            "history"
+          ]
+        }
+      ],
+      "limit": "公開概要・限定抜粋・歴史資料による整理。",
+      "refs": [
+        "toc",
+        "review",
+        "bio"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "trials",
+      "title": "首飾り事件と異端審問",
+      "context": "異なる二つの裁判を混同しない。",
+      "sides": [
+        {
+          "label": "首飾り事件",
+          "support": "1785年前後の事件で拘束されたが、有罪とはならなかった。",
+          "limit": "王妃の関与も認定されない。",
+          "refs": [
+            "bio",
+            "versailles"
+          ]
+        },
+        {
+          "label": "異端審問",
+          "support": "ローマでの裁判では1791年に死刑判決、のち終身刑。",
+          "limit": "首飾り事件での有罪判決ではない。",
+          "refs": [
+            "bio",
+            "history"
+          ]
+        }
+      ],
+      "synthesis": "同じ人物に対する疑惑と裁判の結果は、事件ごとに区別する。",
+      "sectionIds": [
+        "necklace",
+        "trial"
+      ],
+      "refs": [
+        "bio",
+        "versailles",
+        "history"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "本書が扱う時代の思想的な特徴は何か。",
+      "a": "啓蒙主義と神秘主義の併存。",
+      "refs": [
+        "toc"
+      ]
+    },
+    {
+      "q": "首飾り事件で王妃は実際に関与していたか。",
+      "a": "関与していなかった。",
+      "refs": [
+        "versailles"
+      ]
+    },
+    {
+      "q": "カリオストロの終身刑はどの事件に由来するか。",
+      "a": "後年の異端審問。",
+      "refs": [
+        "history"
+      ]
+    },
+    {
+      "q": "本書の末尾で問われることは何か。",
+      "a": "人物が死んだ後も、その精神的な影響が残るのか。",
+      "refs": [
+        "review"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "全6章",
+      "question": "人物、思想、事件、結末の構成。",
+      "state": "目次・公開概要・書評",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "label": "歴史的背景",
+      "question": "生涯、事件、裁判の区別。",
+      "state": "歴史辞典・宮殿公式資料",
+      "refs": [
+        "bio",
+        "history",
+        "versailles"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "導入",
+      "title": "全体の問い",
+      "sectionIds": [
+        "intro"
+      ],
+      "state": "partial",
+      "note": "目次による主題区分。章の詳細な論証・頁位置は未確認。第6章末尾は書評の原文抜粋を参照。",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "part": "第1章",
+      "title": "ゲーテとカリオストロ",
+      "sectionIds": [
+        "goethe"
+      ],
+      "state": "partial",
+      "note": "目次による主題区分。章の詳細な論証・頁位置は未確認。第6章末尾は書評の原文抜粋を参照。",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "part": "第2章",
+      "title": "高貴な旅人の人物像",
+      "sectionIds": [
+        "traveler"
+      ],
+      "state": "partial",
+      "note": "目次による主題区分。章の詳細な論証・頁位置は未確認。第6章末尾は書評の原文抜粋を参照。",
+      "refs": [
+        "toc",
+        "bio"
+      ]
+    },
+    {
+      "part": "第3章",
+      "title": "北方への旅と思想",
+      "sectionIds": [
+        "north"
+      ],
+      "state": "partial",
+      "note": "目次による主題区分。章の詳細な論証・頁位置は未確認。第6章末尾は書評の原文抜粋を参照。",
+      "refs": [
+        "toc",
+        "bio"
+      ]
+    },
+    {
+      "part": "第4章",
+      "title": "詩人と悪漢",
+      "sectionIds": [
+        "poet"
+      ],
+      "state": "partial",
+      "note": "目次による主題区分。章の詳細な論証・頁位置は未確認。第6章末尾は書評の原文抜粋を参照。",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "part": "第5章",
+      "title": "王妃の首飾り事件",
+      "sectionIds": [
+        "necklace"
+      ],
+      "state": "partial",
+      "note": "目次による主題区分。章の詳細な論証・頁位置は未確認。第6章末尾は書評の原文抜粋を参照。",
+      "refs": [
+        "toc",
+        "versailles",
+        "bio"
+      ]
+    },
+    {
+      "part": "第6章",
+      "title": "終身囚と死後の問い",
+      "sectionIds": [
+        "trial",
+        "legacy"
+      ],
+      "state": "partial",
+      "note": "目次による主題区分。章の詳細な論証・頁位置は未確認。第6章末尾は書評の原文抜粋を参照。",
+      "refs": [
+        "toc",
+        "review",
+        "history"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "intro",
+      "sectionId": "intro",
+      "claim": "澁澤は思想状況・政治情勢の描写を本書の特徴とする。",
+      "locator": "澁澤書評53行。",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "id": "goethe",
+      "sectionId": "goethe",
+      "claim": "公開概要にゲーテの関心が示される。",
+      "locator": "CiNii826行。",
+      "refs": [
+        "toc",
+        "review"
+      ]
+    },
+    {
+      "id": "traveler",
+      "sectionId": "traveler",
+      "claim": "歴史辞典は初期の史料の偏りと不足を指摘する。",
+      "locator": "Treccani人物辞典28–43行。",
+      "refs": [
+        "toc",
+        "bio"
+      ]
+    },
+    {
+      "id": "north",
+      "sectionId": "north",
+      "claim": "歴史辞典は神秘的な潮流と知的自由を重視する潮流を区別する。",
+      "locator": "同44–49行。",
+      "refs": [
+        "toc",
+        "bio",
+        "history"
+      ]
+    },
+    {
+      "id": "poet",
+      "sectionId": "poet",
+      "claim": "書評はゲーテとカザノヴァの登場を述べる。",
+      "locator": "澁澤書評53行。CiNii833行。",
+      "refs": [
+        "toc",
+        "review",
+        "bio"
+      ]
+    },
+    {
+      "id": "necklace",
+      "sectionId": "necklace",
+      "claim": "首飾り事件で王妃は無関与。カリオストロも有罪とはならない。",
+      "locator": "ヴェルサイユ宮殿公式事件解説、Treccani人物辞典のパリ裁判部分。",
+      "refs": [
+        "review",
+        "versailles",
+        "bio"
+      ]
+    },
+    {
+      "id": "trial",
+      "sectionId": "trial",
+      "claim": "1791年に死刑判決、終身刑に減刑。1795年死去。",
+      "locator": "Treccani歴史辞典27行、人物辞典94–118行。",
+      "refs": [
+        "review",
+        "bio",
+        "history"
+      ]
+    },
+    {
+      "id": "legacy",
+      "sectionId": "legacy",
+      "claim": "書評掲載の本書末尾は死後の影響を問う。",
+      "locator": "澁澤書評56行。",
+      "refs": [
+        "review"
+      ]
+    }
+  ],
+  "gaps": [
+    "対象版本文全編・各章の論証、年譜と参考文献の内容は未取得。",
+    "書評掲載の限定的な原文抜粋と歴史辞典を使用し、著者の詳細な評価は断定しない。"
+  ],
+  "seo": {
+    "title": "種村季弘『山師カリオストロの大冒険』要約・解説｜伯爵と首飾り事件",
+    "description": "種村季弘『山師カリオストロの大冒険』の全6章の主題を整理。ゲーテ、啓蒙主義と神秘主義、首飾り事件と異端審問、死後の人物像を公開書評と歴史資料から解説します。",
+    "primaryKeyword": "山師カリオストロの大冒険",
+    "intro": "カリオストロの人物像と革命前夜のヨーロッパを、評伝の目次・書評・歴史資料から考えます。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語",
+    "suggestSource": "Google候補8/8成功0件",
+    "competitionNote": "広告競合は自然検索難易度ではない。人物名検索には別作品等の意図も含まれる。月別系列なしの0は未計測。",
+    "keywords": [
+      {
+        "keyword": "山師カリオストロの大冒険",
+        "normalized": "山師 カリオストロ の 大 冒険",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 13,
+        "suggestHits": 0,
+        "role": "primary",
+        "reason": "書名・実在人物・事件の検索意図。映画と区別。"
+      },
+      {
+        "keyword": "カリオストロ 伯爵",
+        "normalized": "カリオストロ 伯爵",
+        "monthlySearches": 1600,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "書名・実在人物・事件の検索意図。映画と区別。"
+      },
+      {
+        "keyword": "カリオストロ 首飾り事件",
+        "normalized": "カリオストロ 首飾り 事件",
+        "monthlySearches": 10,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "書名・実在人物・事件の検索意図。映画と区別。"
+      },
+      {
+        "keyword": "山師カリオストロの大冒険 要約",
+        "normalized": "山師 カリオストロ の 大 冒険 要約",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "山師カリオストロの大冒険 解説",
+        "normalized": "山師 カリオストロ の 大 冒険 解説",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "山師カリオストロの大冒険 書評",
+        "normalized": "山師 カリオストロ の 大 冒険 書評",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "山師カリオストロの大冒険 種村季弘",
+        "normalized": "山師 カリオストロ の 大 冒険 種村 季 弘",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "山師カリオストロの大冒険 感想",
+        "normalized": "山師 カリオストロ の 大 冒険 感想",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "概念",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "章構成",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-intro",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "一人の山師を通して、革命前夜のヨーロッパを見る",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-goethe",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "ゲーテはなぜカリオストロに関心を持ったのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-traveler",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "高貴な旅人という人物像と、確認できる経歴",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-north",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "北方への旅と神秘思想",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-poet",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "詩人と悪漢：人物像は誰が作るのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-necklace",
+        "keyword": "カリオストロ 首飾り事件",
+        "intent": "首飾り事件では、疑惑と有罪を区別する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-trial",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "異端審問と終身刑",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-legacy",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "人物の死と、人物像の消滅は同じではない",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-cagliostro",
+        "keyword": "カリオストロ 伯爵",
+        "intent": "カリオストロ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-goethe",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "ゲーテ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-enlightenment",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "啓蒙主義",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-mysticism",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "神秘主義",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-reputation",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "人物像と評判",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-necklace",
+        "keyword": "カリオストロ 首飾り事件",
+        "intent": "首飾り事件",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-inquisition",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "異端審問",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-legacy",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "死後の人物像",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-ideas",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "思想と人物像",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-history",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "生涯と事件",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-legacy",
+        "keyword": "山師カリオストロの大冒険",
+        "intent": "死後の問い",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://ci.nii.ac.jp/ncid/BA61447382",
+        "note": "書誌・書評・歴史資料。検索順位未確認。"
+      },
+      {
+        "url": "https://allreviews.jp/review/281",
+        "note": "書誌・書評・歴史資料。検索順位未確認。"
+      },
+      {
+        "url": "https://en.chateauversailles.fr/discover/history/key-dates/affair-diamond-necklace-1784-1785",
+        "note": "書誌・書評・歴史資料。検索順位未確認。"
+      },
+      {
+        "url": "https://www.treccani.it/enciclopedia/balsamo-giuseppe-alias-alessandro-cagliostro_(Dizionario-Biografico)/",
+        "note": "書誌・書評・歴史資料。検索順位未確認。"
+      },
+      {
+        "url": "https://www.treccani.it/enciclopedia/alessandro-conte-di-cagliostro_(Dizionario-di-Storia)/",
+        "note": "書誌・書評・歴史資料。検索順位未確認。"
+      }
+    ],
+    "angle": "評伝の主題と歴史上の人物を区別し、事件への関与と有罪を混同しない。"
+  }
+}

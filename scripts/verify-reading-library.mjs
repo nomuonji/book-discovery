@@ -169,7 +169,7 @@ checkAcceptancePolicy();
 
 function validate(b){
  assert.match(b.slug,/^[a-z0-9-]+$/);assert.notEqual(b.slug,"unpublished-library","Reserved slug"); assert(!seen.has(b.slug));seen.add(b.slug);
- assert.match(b.isbn,/^\d{13}$/);assert(!isbns.has(b.isbn));isbns.add(b.isbn);
+ assert.match(b.isbn,/^\d{13}$/);assert(!isbns.has(b.isbn),"Duplicate ISBN "+b.isbn+" (dossier: "+b.slug+")");isbns.add(b.isbn);
  assert.equal([...b.isbn].reduce((sum,d,i)=>sum+Number(d)*(i%2?3:1),0)%10,0,"Invalid ISBN checksum");
  assert(["draft","published","accepted"].includes(b.status));assert(b.scope&&b.question&&b.thesis);
  const sources=unique(b.sources,"id"),nodes=unique(b.concepts,"id"),sections=unique(b.sections,"id");

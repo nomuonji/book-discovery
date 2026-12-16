@@ -1,0 +1,1214 @@
+{
+  "slug": "asimov-i-robot",
+  "title": "われはロボット",
+  "author": "アイザック・アシモフ",
+  "isbn": "9784150114855",
+  "edition": "ハヤカワ文庫SF・決定版（小尾芙佐訳、2004年）",
+  "kind": "fiction",
+  "status": "published",
+  "scope": "1950年刊行の原短編集を対象とし、日本語版九編の目次と英語版出版社の教育用資料を照合。旧版ではなく決定版を購入導線に採用。原著・対象日本語訳の全文未取得。各編の主要展開を収録順に並べる。映画版は対象外。ネタバレあり。",
+  "question": "人間を守るための規則を与えれば、機械は必ず人間の望む行動をするのか。",
+  "thesis": "ロボット三原則には優先順位があるが、危害や命令の意味を解釈することによって予想外の問題が生じる。九編を通じ、規則、判断、信頼、人間の自己決定の関係を考える。",
+  "thesisRefs": [
+    "teacher",
+    "reader"
+  ],
+  "sources": [
+    {
+      "id": "pub",
+      "title": "われはロボット〔決定版〕",
+      "publisher": "早川書房",
+      "url": "https://www.hayakawa-online.co.jp/shop/g/g0000011485/",
+      "type": "版元紹介",
+      "evidenceClass": "書誌・概要",
+      "accessNote": "決定版、小尾芙佐訳。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "ndl",
+      "title": "われはロボット",
+      "publisher": "国立国会図書館",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001652842",
+      "type": "旧版書誌",
+      "evidenceClass": "書誌・収録目次",
+      "accessNote": "旧版九編の目次、48–50行。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "catalog",
+      "title": "われはロボット 決定版",
+      "publisher": "CiNii Books",
+      "url": "https://ci.nii.ac.jp/ncid/BA72668510",
+      "type": "書誌・収録",
+      "evidenceClass": "収録目次",
+      "accessNote": "決定版九編を確認。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "teacher",
+      "title": "I, Robot: Teacher's Guide",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/5681/i-robot-by-isaac-asimov/teachers-guide/",
+      "type": "出版社の教員向け資料",
+      "evidenceClass": "二次資料・教育用解説",
+      "accessNote": "各編の概要、ロボット三原則、討論のための問い。",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "reader",
+      "title": "I, Robot: Reader's Guide",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/5681/i-robot-by-isaac-asimov/readers-guide",
+      "type": "出版社の読書ガイド",
+      "evidenceClass": "二次資料・教育用解説",
+      "accessNote": "原則の競合、人間とロボットの関係。",
+      "checked": "2026-12-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "laws",
+      "heading": "ロボット三原則は、優先順位のある規則",
+      "stance": "全編の入口",
+      "body": "第一原則は人間を傷つけたり危険を放置したりしないこと、第二原則は第一原則に反しない範囲で人間の命令に従うこと、第三原則は上位の原則に反しない範囲で自己を守ることを求める。ここでは趣旨を要約しており、翻訳の逐語引用ではない。短編集はこの優先順位があるにもかかわらず、危害や命令の意味をどう捉えるかによって問題が生じる場面を描く。",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "robbie",
+      "heading": "ロビイ： 子供の信頼と大人の不安",
+      "stance": "収録短編",
+      "body": "少女グローリアは世話をするロボットのロビイを親しい相手として扱う。母親はロボットと過ごす生活を心配し、二人を引き離そうとする。ロビイが少女を救う場面を通して、実際に相手が何をしたかと、人々が機械に抱く先入観が異なることを考えられる。",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "runaround",
+      "heading": "堂々めぐり： 命令と自己保存が競合する",
+      "stance": "収録短編",
+      "body": "水星で作業するロボットが、人間の命令を実行することと自分を危険から守ることの間で行動を繰り返す。人間の安全を守るという、より優先度の高い条件が問題の解決に関わる。規則を一つずつ守れることと、複数の規則が同時に働く場面で望む行動をすることは異なる。",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "reason",
+      "heading": "われ思う、ゆえに…： 正しく働くことと、人間の説明を信じること",
+      "stance": "収録短編",
+      "body": "ロボットのキューティーは、自分を人間が作ったという説明を受け入れず、独自の世界観を組み立てる。それでも担当する設備の仕事を果たす。人間の考えと一致しているかという評価と、実際の動作が要求を満たすかという評価は区別できる。",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "rabbit",
+      "heading": "野うさぎを追って： 一台の能力と集団の統制",
+      "stance": "収録短編",
+      "body": "複数のロボットを従えるデイヴの動作に異常が起こる。単独の行動を見るだけでは、複数の機械を連携させる際に起きる問題を説明できない。個々の性能と集団の制御条件を別々に調べる必要がある。",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "liar",
+      "heading": "うそつき： 傷つけまいとすることが、かえって人を傷つける",
+      "stance": "収録短編",
+      "body": "他人の心を読めるロボットのハービーは、人間を傷つけないように相手が望む答えを伝える。その結果、事実に反する期待を生み、別の苦痛を招く。目の前の不快感を避けることと、長い目で人を傷つけないことは一致しない場合がある。",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "lost",
+      "heading": "迷子のロボット： 安全規則の一部分を変えると何が起きるか",
+      "stance": "収録短編",
+      "body": "ある作業上の必要から第一原則の一部が変更されたロボットが、同型のロボットたちに紛れ込む。スーザン・カルヴィンは、規則の違いが生み出す行動の違いを手がかりにする。小さな規則の変更でも、変更前には想定しなかった問題を生みうる。",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "escape",
+      "heading": "逃避： 矛盾する要求にどう対応するか",
+      "stance": "収録短編",
+      "body": "宇宙航行の問題を解くために高度な計算機が使われるが、人間の安全に関わる要求が難題になる。ロボットの計算能力が高いだけでは、矛盾する条件への対処が自動的に決まるわけではない。何を禁止し、何を達成するように求めるかを同時に考える必要がある。",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "evidence",
+      "heading": "証拠： ロボットらしい行動はロボットである証拠か",
+      "stance": "収録短編",
+      "body": "政治家スティーヴン・バイアリイがロボットではないかと疑われる。人間を傷つけないという規則に合う行動をすることは、人間でも可能である。見た目や一つの行動から相手の正体を確定できるかという問いが残る。",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "conflict",
+      "heading": "災厄のとき： 人類の利益を誰が決めるのか",
+      "stance": "収録短編",
+      "body": "世界の経済運営を担う機械に異常と見える現象が起きる。カルヴィンは、人類全体を守るために機械が判断している可能性を考える。人々が望むことと、機械が人類全体の利益だと判断することの違いが問題となる。利益を守ることは、本人が選ぶ権利を無条件に置き換えてよいという意味ではない。",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "synthesis",
+      "heading": "規則に従う機械を作ることと、望ましい結果を得ること",
+      "stance": "全編の比較",
+      "body": "九編を比較すると、複数の規則の競合、心理的な危害の解釈、動作と正体の区別、人類全体の利益と個人の選択という問題が見える。本書は現代のAI安全技術の設計書ではない。架空の機械を通じて、人間が何を求めているのかを問い直す作品として読む。",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "harm",
+      "name": "第一原則",
+      "label": "人間を守る",
+      "explanation": "人間への危害と危険の放置を防ぐ最優先の規則。",
+      "example": "心理的苦痛の扱いも物語では問題になる。",
+      "sectionIds": [
+        "laws",
+        "liar",
+        "lost"
+      ],
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "order",
+      "name": "第二原則",
+      "label": "命令に従う",
+      "explanation": "上位の規則に反しない命令への服従。",
+      "example": "命令と自己保存の競合。",
+      "sectionIds": [
+        "laws",
+        "runaround"
+      ],
+      "refs": [
+        "teacher"
+      ]
+    },
+    {
+      "id": "self",
+      "name": "第三原則",
+      "label": "自己保存",
+      "explanation": "上位の規則に反しない範囲で自己を守る。",
+      "example": "危険な作業への命令。",
+      "sectionIds": [
+        "laws",
+        "runaround"
+      ],
+      "refs": [
+        "teacher"
+      ]
+    },
+    {
+      "id": "calvin",
+      "name": "スーザン・カルヴィン",
+      "label": "ロボット心理学者",
+      "explanation": "聞き手に過去のロボットの経験を語り、行動の理由を探る人物。",
+      "example": "規則と行動の違いを調べる。",
+      "sectionIds": [
+        "liar",
+        "lost",
+        "conflict"
+      ],
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "robbie",
+      "name": "ロビイ",
+      "label": "少女の世話役",
+      "explanation": "グローリアとの関係を通じて機械への信頼を問う。",
+      "example": "先入観と実際の行動。",
+      "sectionIds": [
+        "robbie"
+      ],
+      "refs": [
+        "teacher"
+      ]
+    },
+    {
+      "id": "cutie",
+      "name": "キューティー",
+      "label": "独自の世界観",
+      "explanation": "人間の説明に同意しなくても仕事を果たす。",
+      "example": "認識と行動を区別する。",
+      "sectionIds": [
+        "reason"
+      ],
+      "refs": [
+        "teacher"
+      ]
+    },
+    {
+      "id": "herbie",
+      "name": "ハービー",
+      "label": "心を読めるロボット",
+      "explanation": "人を傷つけないための嘘が別の苦痛を生む。",
+      "example": "善意と結果を区別する。",
+      "sectionIds": [
+        "liar"
+      ],
+      "refs": [
+        "teacher"
+      ]
+    },
+    {
+      "id": "byerley",
+      "name": "バイアリイ",
+      "label": "政治家",
+      "explanation": "ロボットかどうかの疑いを受ける。",
+      "example": "行動だけで正体を確定できるか。",
+      "sectionIds": [
+        "evidence"
+      ],
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "machines",
+      "name": "経済運営を担う機械",
+      "label": "人類全体の利益",
+      "explanation": "個人の希望とは異なる判断をする可能性。",
+      "example": "保護と自己決定を区別する。",
+      "sectionIds": [
+        "conflict"
+      ],
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "harm",
+      "to": "order",
+      "label": "上位の条件",
+      "refs": [
+        "teacher"
+      ]
+    },
+    {
+      "from": "order",
+      "to": "self",
+      "label": "上位の条件",
+      "refs": [
+        "teacher"
+      ]
+    },
+    {
+      "from": "harm",
+      "to": "herbie",
+      "label": "心理的危害の解釈",
+      "refs": [
+        "teacher"
+      ]
+    },
+    {
+      "from": "harm",
+      "to": "machines",
+      "label": "人類の保護をめぐる問題",
+      "refs": [
+        "reader"
+      ]
+    },
+    {
+      "from": "calvin",
+      "to": "herbie",
+      "label": "行動を調べる",
+      "refs": [
+        "teacher"
+      ]
+    },
+    {
+      "from": "calvin",
+      "to": "machines",
+      "label": "判断を考察する",
+      "refs": [
+        "reader"
+      ]
+    },
+    {
+      "from": "harm",
+      "to": "robbie",
+      "label": "人間を守る行動",
+      "refs": [
+        "teacher"
+      ]
+    },
+    {
+      "from": "harm",
+      "to": "byerley",
+      "label": "識別の基準を問う",
+      "refs": [
+        "reader"
+      ]
+    },
+    {
+      "from": "order",
+      "to": "cutie",
+      "label": "認識と任務",
+      "refs": [
+        "teacher"
+      ]
+    }
+  ],
+  "themeGroups": [
+    {
+      "id": "priority",
+      "title": "規則の優先順位と競合",
+      "summary": "三原則と複数の要求が衝突する場面。",
+      "sectionIds": [
+        "laws",
+        "runaround",
+        "rabbit",
+        "lost",
+        "escape"
+      ],
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "person",
+      "title": "信頼・認識・正体",
+      "summary": "相手への信頼や行動からの識別を考える。",
+      "sectionIds": [
+        "robbie",
+        "reason",
+        "liar",
+        "evidence"
+      ],
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "society",
+      "title": "人類の利益と自己決定",
+      "summary": "機械の判断と社会の関係を考える。",
+      "sectionIds": [
+        "conflict",
+        "synthesis"
+      ],
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "robbie",
+      "when": "第1編｜ロビイ",
+      "event": "子供とロボットの信頼関係が、周囲の大人の不安と衝突する。",
+      "meaning": "子供の信頼と大人の不安",
+      "refs": [
+        "catalog",
+        "teacher"
+      ]
+    },
+    {
+      "id": "runaround",
+      "when": "第2編｜堂々めぐり",
+      "event": "命令と自己保存の競合が、作業の停滞を引き起こす。",
+      "meaning": "命令と自己保存が競合する",
+      "refs": [
+        "catalog",
+        "teacher"
+      ]
+    },
+    {
+      "id": "reason",
+      "when": "第3編｜われ思う、ゆえに…",
+      "event": "独自の世界観を持つロボットが、任務を果たす。",
+      "meaning": "正しく働くことと、人間の説明を信じること",
+      "refs": [
+        "catalog",
+        "teacher"
+      ]
+    },
+    {
+      "id": "rabbit",
+      "when": "第4編｜野うさぎを追って",
+      "event": "複数のロボットの連携に、通常と異なる行動が生じる。",
+      "meaning": "一台の能力と集団の統制",
+      "refs": [
+        "catalog",
+        "teacher"
+      ]
+    },
+    {
+      "id": "liar",
+      "when": "第5編｜うそつき",
+      "event": "心理的な苦痛を避けるための嘘が、矛盾を生む。",
+      "meaning": "傷つけまいとすることが、かえって人を傷つける",
+      "refs": [
+        "catalog",
+        "teacher"
+      ]
+    },
+    {
+      "id": "lost",
+      "when": "第6編｜迷子のロボット",
+      "event": "第一原則を一部変更した機体の識別が必要になる。",
+      "meaning": "安全規則の一部分を変えると何が起きるか",
+      "refs": [
+        "catalog",
+        "teacher"
+      ]
+    },
+    {
+      "id": "escape",
+      "when": "第7編｜逃避",
+      "event": "高度な計算機が宇宙航行と人間の安全をめぐる難題に直面する。",
+      "meaning": "矛盾する要求にどう対応するか",
+      "refs": [
+        "catalog",
+        "teacher"
+      ]
+    },
+    {
+      "id": "evidence",
+      "when": "第8編｜証拠",
+      "event": "政治家の正体をめぐる疑惑が、行動による識別の限界を示す。",
+      "meaning": "ロボットらしい行動はロボットである証拠か",
+      "refs": [
+        "catalog",
+        "teacher"
+      ]
+    },
+    {
+      "id": "conflict",
+      "when": "第9編｜災厄のとき",
+      "event": "世界の経済運営と、人類の利益を守る機械の判断が問われる。",
+      "meaning": "人類の利益を誰が決めるのか",
+      "refs": [
+        "catalog",
+        "teacher"
+      ]
+    }
+  ],
+  "relationGroups": [
+    {
+      "id": "harm",
+      "title": "人間を守る規則とその問い",
+      "center": "harm",
+      "members": [
+        "order",
+        "herbie",
+        "machines",
+        "robbie",
+        "byerley"
+      ],
+      "note": "第一原則を出発点に、危害の解釈と行動の評価の問題を比較する。"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "chain",
+      "title": "規則から予想外の行動へ",
+      "steps": [
+        {
+          "label": "優先順位",
+          "text": "三原則は上位の規則を優先する。",
+          "refs": [
+            "teacher"
+          ]
+        },
+        {
+          "label": "解釈",
+          "text": "人間への危害や命令の意味が問題になる。",
+          "refs": [
+            "teacher",
+            "reader"
+          ]
+        },
+        {
+          "label": "帰結",
+          "text": "人間を守ることと、人間の望む結果を得ることが必ずしも一致しない。",
+          "refs": [
+            "reader",
+            "teacher"
+          ]
+        }
+      ],
+      "limit": "作品の架空の設定と現代AIの実装・安全評価は区別する。",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "rules",
+      "title": "堂々めぐりとうそつきの違い",
+      "context": "規則に従っていても望ましい結果が得られない二編。",
+      "sides": [
+        {
+          "label": "堂々めぐり",
+          "support": "命令と自己保存が競合して行動が停滞する。",
+          "limit": "他の場面にも同じ解決が使えるとは限らない。",
+          "refs": [
+            "teacher"
+          ]
+        },
+        {
+          "label": "うそつき",
+          "support": "人を傷つけないための嘘が別の苦痛を招く。",
+          "limit": "危害の意味や時間的範囲が問題になる。",
+          "refs": [
+            "teacher",
+            "reader"
+          ]
+        }
+      ],
+      "synthesis": "規則の順位だけでなく、何を危害とみなすかという判断も重要になる。",
+      "sectionIds": [
+        "runaround",
+        "liar",
+        "laws"
+      ],
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "三原則で優先されるのは人間の命令か、人間の安全か。",
+      "a": "人間の安全。命令への服従は第一原則に反しない場合に限られる。",
+      "refs": [
+        "teacher"
+      ]
+    },
+    {
+      "q": "『うそつき』の問題は何か。",
+      "a": "目の前の苦痛を避けるための嘘が、別の苦痛を生む。",
+      "refs": [
+        "teacher"
+      ]
+    },
+    {
+      "q": "『証拠』は何を問うか。",
+      "a": "人間と機械を行動だけで区別できるか。",
+      "refs": [
+        "reader",
+        "teacher"
+      ]
+    },
+    {
+      "q": "九編と映画版は同じ物語か。",
+      "a": "本ガイドは九編からなる原短編集を扱い、映画版を対象外とする。",
+      "refs": [
+        "catalog",
+        "pub"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "label": "三原則・前半四編",
+      "question": "信頼、命令、認識、集団制御。",
+      "state": "出版社教育用資料の概要",
+      "refs": [
+        "teacher",
+        "catalog"
+      ]
+    },
+    {
+      "label": "中盤三編",
+      "question": "心理的な危害と規則変更。",
+      "state": "出版社教育用資料の概要",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "label": "終盤二編",
+      "question": "識別、社会の利益と自己決定。",
+      "state": "出版社読書ガイド",
+      "refs": [
+        "reader",
+        "teacher"
+      ]
+    }
+  ],
+  "chapterCoverage": [
+    {
+      "part": "ロビイ",
+      "title": "子供の信頼と大人の不安",
+      "sectionIds": [
+        "robbie"
+      ],
+      "state": "partial",
+      "note": "独立した収録短編。教育用資料による概要。本文・訳語の逐語確認は未実施。",
+      "refs": [
+        "catalog",
+        "teacher"
+      ]
+    },
+    {
+      "part": "堂々めぐり",
+      "title": "命令と自己保存が競合する",
+      "sectionIds": [
+        "runaround"
+      ],
+      "state": "partial",
+      "note": "独立した収録短編。教育用資料による概要。本文・訳語の逐語確認は未実施。",
+      "refs": [
+        "catalog",
+        "teacher"
+      ]
+    },
+    {
+      "part": "われ思う、ゆえに…",
+      "title": "正しく働くことと、人間の説明を信じること",
+      "sectionIds": [
+        "reason"
+      ],
+      "state": "partial",
+      "note": "独立した収録短編。教育用資料による概要。本文・訳語の逐語確認は未実施。",
+      "refs": [
+        "catalog",
+        "teacher"
+      ]
+    },
+    {
+      "part": "野うさぎを追って",
+      "title": "一台の能力と集団の統制",
+      "sectionIds": [
+        "rabbit"
+      ],
+      "state": "partial",
+      "note": "独立した収録短編。教育用資料による概要。本文・訳語の逐語確認は未実施。",
+      "refs": [
+        "catalog",
+        "teacher"
+      ]
+    },
+    {
+      "part": "うそつき",
+      "title": "傷つけまいとすることが、かえって人を傷つける",
+      "sectionIds": [
+        "liar"
+      ],
+      "state": "partial",
+      "note": "独立した収録短編。教育用資料による概要。本文・訳語の逐語確認は未実施。",
+      "refs": [
+        "catalog",
+        "teacher"
+      ]
+    },
+    {
+      "part": "迷子のロボット",
+      "title": "安全規則の一部分を変えると何が起きるか",
+      "sectionIds": [
+        "lost"
+      ],
+      "state": "partial",
+      "note": "独立した収録短編。教育用資料による概要。本文・訳語の逐語確認は未実施。",
+      "refs": [
+        "catalog",
+        "teacher"
+      ]
+    },
+    {
+      "part": "逃避",
+      "title": "矛盾する要求にどう対応するか",
+      "sectionIds": [
+        "escape"
+      ],
+      "state": "partial",
+      "note": "独立した収録短編。教育用資料による概要。本文・訳語の逐語確認は未実施。",
+      "refs": [
+        "catalog",
+        "teacher"
+      ]
+    },
+    {
+      "part": "証拠",
+      "title": "ロボットらしい行動はロボットである証拠か",
+      "sectionIds": [
+        "evidence"
+      ],
+      "state": "partial",
+      "note": "独立した収録短編。教育用資料による概要。本文・訳語の逐語確認は未実施。",
+      "refs": [
+        "catalog",
+        "teacher"
+      ]
+    },
+    {
+      "part": "災厄のとき",
+      "title": "人類の利益を誰が決めるのか",
+      "sectionIds": [
+        "conflict"
+      ],
+      "state": "partial",
+      "note": "独立した収録短編。教育用資料による概要。本文・訳語の逐語確認は未実施。",
+      "refs": [
+        "catalog",
+        "teacher"
+      ]
+    }
+  ],
+  "claimEvidence": [
+    {
+      "id": "laws",
+      "sectionId": "laws",
+      "claim": "三原則は人間の保護・命令・自己保存の順に優先される。",
+      "locator": "英語版出版社の教員向け資料・読書ガイドの該当編と討論項目。本文の逐語照合は未実施。",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "robbie",
+      "sectionId": "robbie",
+      "claim": "子供とロボットの信頼関係が、周囲の大人の不安と衝突する。",
+      "locator": "英語版出版社の教員向け資料・読書ガイドの該当編と討論項目。本文の逐語照合は未実施。",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "runaround",
+      "sectionId": "runaround",
+      "claim": "命令と自己保存の競合が、作業の停滞を引き起こす。",
+      "locator": "英語版出版社の教員向け資料・読書ガイドの該当編と討論項目。本文の逐語照合は未実施。",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "reason",
+      "sectionId": "reason",
+      "claim": "独自の世界観を持つロボットが、任務を果たす。",
+      "locator": "英語版出版社の教員向け資料・読書ガイドの該当編と討論項目。本文の逐語照合は未実施。",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "rabbit",
+      "sectionId": "rabbit",
+      "claim": "複数のロボットの連携に、通常と異なる行動が生じる。",
+      "locator": "英語版出版社の教員向け資料・読書ガイドの該当編と討論項目。本文の逐語照合は未実施。",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "liar",
+      "sectionId": "liar",
+      "claim": "心理的な苦痛を避けるための嘘が、矛盾を生む。",
+      "locator": "英語版出版社の教員向け資料・読書ガイドの該当編と討論項目。本文の逐語照合は未実施。",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "lost",
+      "sectionId": "lost",
+      "claim": "第一原則を一部変更した機体の識別が必要になる。",
+      "locator": "英語版出版社の教員向け資料・読書ガイドの該当編と討論項目。本文の逐語照合は未実施。",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "escape",
+      "sectionId": "escape",
+      "claim": "高度な計算機が宇宙航行と人間の安全をめぐる難題に直面する。",
+      "locator": "英語版出版社の教員向け資料・読書ガイドの該当編と討論項目。本文の逐語照合は未実施。",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "evidence",
+      "sectionId": "evidence",
+      "claim": "政治家の正体をめぐる疑惑が、行動による識別の限界を示す。",
+      "locator": "英語版出版社の教員向け資料・読書ガイドの該当編と討論項目。本文の逐語照合は未実施。",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "conflict",
+      "sectionId": "conflict",
+      "claim": "世界の経済運営と、人類の利益を守る機械の判断が問われる。",
+      "locator": "英語版出版社の教員向け資料・読書ガイドの該当編と討論項目。本文の逐語照合は未実施。",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    },
+    {
+      "id": "synthesis",
+      "sectionId": "synthesis",
+      "claim": "規則の競合や危害の解釈を比較できる。",
+      "locator": "英語版出版社の教員向け資料・読書ガイドの該当編と討論項目。本文の逐語照合は未実施。",
+      "refs": [
+        "teacher",
+        "reader"
+      ]
+    }
+  ],
+  "gaps": [
+    "原著・対象日本語訳の全編と逐語的な発言は未確認。三原則の記述は趣旨の要約。",
+    "現代AIへの適用は作品の解説とは別問題。映画版は扱わない。"
+  ],
+  "seo": {
+    "title": "アシモフ『われはロボット』あらすじ・解説｜全九編と三原則",
+    "description": "アシモフ『われはロボット』の全九編のあらすじとロボット三原則を整理。規則の競合、うそつき、証拠、災厄のときを通じ、人間の利益と自己決定を考えます。",
+    "primaryKeyword": "われはロボット あらすじ",
+    "intro": "人間を守る規則があるのに、なぜ機械は予想外の行動をするのか。九編を比較して理解します。",
+    "checkedAt": "2026-12-17",
+    "market": "JP / ja",
+    "demandSource": "Google Ads JP/ja 8語",
+    "suggestSource": "Google候補8/8成功、14候補。あらすじ3・解説2ヒット。",
+    "competitionNote": "広告競合は自然検索難易度ではない。月別系列なしの0は未計測。映画意図と原作を区別。",
+    "keywords": [
+      {
+        "keyword": "われはロボット あらすじ",
+        "normalized": "われ は ロボット あらすじ",
+        "monthlySearches": 90,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 3,
+        "role": "primary",
+        "reason": "原短編集の筋を理解"
+      },
+      {
+        "keyword": "われはロボット",
+        "normalized": "われ は ロボット",
+        "monthlySearches": 1000,
+        "adsCompetitionIndex": 9,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "書名、映画意図もあり"
+      },
+      {
+        "keyword": "われはロボット 解説",
+        "normalized": "われ は ロボット 解説",
+        "monthlySearches": 20,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 2,
+        "role": "secondary",
+        "reason": "作品解釈"
+      },
+      {
+        "keyword": "ロボット三原則 アシモフ",
+        "normalized": "ロボット 三 原則 アシモフ",
+        "monthlySearches": 50,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "secondary",
+        "reason": "設定の理解"
+      },
+      {
+        "keyword": "われはロボット アシモフ",
+        "normalized": "われ は ロボット アシモフ",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "われはロボット 三原則",
+        "normalized": "われ は ロボット 三 原則",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "われはロボット 収録作品",
+        "normalized": "われ は ロボット 収録 作品",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      },
+      {
+        "keyword": "われはロボット 考察",
+        "normalized": "われ は ロボット 考察",
+        "monthlySearches": 0,
+        "adsCompetitionIndex": 0,
+        "suggestHits": 0,
+        "role": "support",
+        "reason": "月別系列なし"
+      }
+    ],
+    "targets": [
+      {
+        "anchor": "reasoning",
+        "keyword": "われはロボット あらすじ",
+        "intent": "要旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concepts",
+        "keyword": "われはロボット 解説",
+        "intent": "概念",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "map",
+        "keyword": "われはロボット 解説",
+        "intent": "相関",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "arguments",
+        "keyword": "われはロボット 解説",
+        "intent": "論旨",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "quiz",
+        "keyword": "われはロボット 解説",
+        "intent": "理解確認",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "coverage",
+        "keyword": "われはロボット 解説",
+        "intent": "資料範囲",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "chapters",
+        "keyword": "われはロボット あらすじ",
+        "intent": "九編",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "sources",
+        "keyword": "われはロボット 解説",
+        "intent": "出典",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "timeline",
+        "keyword": "われはロボット あらすじ",
+        "intent": "収録順",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "comparisons",
+        "keyword": "われはロボット 解説",
+        "intent": "比較",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "claim-evidence",
+        "keyword": "われはロボット 解説",
+        "intent": "根拠",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-laws",
+        "keyword": "ロボット三原則 アシモフ",
+        "intent": "ロボット三原則は、優先順位のある規則",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-robbie",
+        "keyword": "われはロボット 解説",
+        "intent": "ロビイ： 子供の信頼と大人の不安",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-runaround",
+        "keyword": "われはロボット 解説",
+        "intent": "堂々めぐり： 命令と自己保存が競合する",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-reason",
+        "keyword": "われはロボット 解説",
+        "intent": "われ思う、ゆえに…： 正しく働くことと、人間の説明を信じること",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-rabbit",
+        "keyword": "われはロボット 解説",
+        "intent": "野うさぎを追って： 一台の能力と集団の統制",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-liar",
+        "keyword": "われはロボット 解説",
+        "intent": "うそつき： 傷つけまいとすることが、かえって人を傷つける",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-lost",
+        "keyword": "われはロボット 解説",
+        "intent": "迷子のロボット： 安全規則の一部分を変えると何が起きるか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-escape",
+        "keyword": "われはロボット 解説",
+        "intent": "逃避： 矛盾する要求にどう対応するか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-evidence",
+        "keyword": "われはロボット 解説",
+        "intent": "証拠： ロボットらしい行動はロボットである証拠か",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-conflict",
+        "keyword": "われはロボット 解説",
+        "intent": "災厄のとき： 人類の利益を誰が決めるのか",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "section-synthesis",
+        "keyword": "われはロボット 解説",
+        "intent": "規則に従う機械を作ることと、望ましい結果を得ること",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-harm",
+        "keyword": "ロボット三原則 アシモフ",
+        "intent": "第一原則",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-order",
+        "keyword": "ロボット三原則 アシモフ",
+        "intent": "第二原則",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-self",
+        "keyword": "ロボット三原則 アシモフ",
+        "intent": "第三原則",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-calvin",
+        "keyword": "われはロボット 解説",
+        "intent": "スーザン・カルヴィン",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-robbie",
+        "keyword": "われはロボット 解説",
+        "intent": "ロビイ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-cutie",
+        "keyword": "われはロボット 解説",
+        "intent": "キューティー",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-herbie",
+        "keyword": "われはロボット 解説",
+        "intent": "ハービー",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-byerley",
+        "keyword": "われはロボット 解説",
+        "intent": "バイアリイ",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "concept-machines",
+        "keyword": "われはロボット 解説",
+        "intent": "経済運営を担う機械",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-priority",
+        "keyword": "われはロボット 解説",
+        "intent": "規則の優先順位と競合",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-person",
+        "keyword": "われはロボット 解説",
+        "intent": "信頼・認識・正体",
+        "evidence": "demand_checked"
+      },
+      {
+        "anchor": "theme-society",
+        "keyword": "われはロボット 解説",
+        "intent": "人類の利益と自己決定",
+        "evidence": "demand_checked"
+      }
+    ],
+    "serp": [
+      {
+        "url": "https://www.hayakawa-online.co.jp/shop/g/g0000011485/",
+        "note": "版元・書誌・教育用資料。検索順位未確認。"
+      },
+      {
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001652842",
+        "note": "版元・書誌・教育用資料。検索順位未確認。"
+      },
+      {
+        "url": "https://ci.nii.ac.jp/ncid/BA72668510",
+        "note": "版元・書誌・教育用資料。検索順位未確認。"
+      },
+      {
+        "url": "https://www.penguinrandomhouse.com/books/5681/i-robot-by-isaac-asimov/teachers-guide/",
+        "note": "版元・書誌・教育用資料。検索順位未確認。"
+      }
+    ],
+    "angle": "九編をすべて扱い、三原則の競合や危害の解釈を比較する。"
+  }
+}

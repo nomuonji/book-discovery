@@ -1580,7 +1580,7 @@
     {
       "slug": "the-the-three-body-crisis",
       "title": "The Dark Forest",
-      "titleJa": "暗黒の森",
+      "titleJa": "三体Ⅱ 黒暗森林",
       "author": "Cixin Liu",
       "authorJa": "劉慈欣",
       "country": "中国",
@@ -1589,8 +1589,8 @@
         "小説",
         "SF"
       ],
-      "descriptionJa": "『三体』の続編。宇宙文明の「暗黒の森の法則」——宇宙は無数の狩人が、互いを殺し合う暗黒の森である。宇宙社会学という、劉慈欣が打ち立てた独創的なSF世界の頂点。",
-      "whyReadJa": "「宇宙の暗黒の森」という概念。三体シリーズの核心にして、現代SFの最高峰。",
+      "descriptionJa": "『三体』三部作の第2作。異星文明の艦隊が地球に着くまでは数百年あるが、準備はすでに監視されている。相手に読めないのは人の思考だけ。そこに対抗策を置く「面壁計画」が始まる。早川書房の邦訳は『三体Ⅱ 黒暗森林』上・下の2冊で第2作を収める。",
+      "whyReadJa": "第1作で異星文明の存在を知ったあと、この巻で問われるのは、計画を味方にも明かせない状態で何を選ぶか。まず『三体』、次に『黒暗森林』の上・下の順で読む。",
       "tags": [
         "SF",
         "宇宙",
@@ -1598,10 +1598,24 @@
         "宇宙社会学"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/10526598-L.jpg",
-      "selectionReasonJa": "「暗黒の森の法則」を打ち立てた、『三体』の核心。",
+      "selectionReasonJa": "どんな技術を持っているかだけでなく、相手にどこまで考えを知られるかで、力関係が変わる続編。",
       "titleEn": "The Dark Forest",
-      "descriptionEn": "The sequel to The Three-Body Problem. Facing an alien invasion four centuries away, humanity discovers the Dark Forest theory of the universe: a cosmos in which countless hunters must destroy each other on sight. It is the summit of Liu Cixin's invention of \"cosmic sociology\"—a chilling, awe-inspiring expansion of science fiction's horizons.",
-      "whyReadEn": "The Dark Forest—the concept at the heart of the Three-Body trilogy, and one of modern SF's highest peaks. Read it for the ideas alone."
+      "descriptionEn": "The second novel in Cixin Liu’s Three-Body trilogy. An alien fleet is centuries away, yet Earth is already under surveillance. The Wallfacer Project asks what can still be planned when the one thing the enemy cannot see is an unspoken thought. Hayakawa’s Japanese edition is divided into two volumes.",
+      "whyReadEn": "Read it after The Three-Body Problem for the shift from first contact to a problem of secrecy: how can people work together when sharing a plan can expose it?",
+      "sources": [
+        {
+          "label": "早川書房｜ハヤカワ文庫SF 上巻（ISBN 9784150124427）",
+          "url": "https://www.hayakawa-online.co.jp/shop/g/g0000012442/"
+        },
+        {
+          "label": "早川書房｜ハヤカワ文庫SF 下巻（ISBN 9784150124434）",
+          "url": "https://www.hayakawa-online.co.jp/shop/g/g0000012443/"
+        },
+        {
+          "label": "Tor Books｜英語版の紹介と冒頭試し読み",
+          "url": "https://us.macmillan.com/books/9780765386694/thedarkforest/"
+        }
+      ]
     },
     {
       "slug": "the-the-deaths-end",

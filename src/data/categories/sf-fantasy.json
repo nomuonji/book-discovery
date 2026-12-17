@@ -1620,7 +1620,7 @@
     {
       "slug": "the-the-deaths-end",
       "title": "Death's End",
-      "titleJa": "死神の永訣",
+      "titleJa": "三体Ⅲ 死神永生",
       "author": "Cixin Liu",
       "authorJa": "劉慈欣",
       "country": "中国",
@@ -1629,8 +1629,8 @@
         "小説",
         "SF"
       ],
-      "descriptionJa": "『三体』三部作の最終章。宇宙の滅亡と人類の選択、そして「宇宙の再誕」の可能性。劉慈欣の壮大な宇宙観が、完結に向けて疾走する。",
-      "whyReadJa": "「三体」シリーズの集大成。宇宙の行く末を描く、スケールの頂点。",
+      "descriptionJa": "『三体』三部作の最終作。航空宇宙技術者の程心（チェン・シン）が長い冬眠から目を覚ますと、地球と三体世界は張りつめた均衡の中にいる。前の時代に託された選択を、事情の変わった未来でどう引き受けるか。早川書房の邦訳は『三体Ⅲ 死神永生』上・下の2冊で完結する。",
+      "whyReadJa": "前作で地球がつくった均衡は、次の世代にとっても最善なのか。程心を追うと、遠い未来の問題にも、目の前の一人をどう扱うかが食い込んでくる。『三体Ⅱ 黒暗森林』の上・下を読んだあとに。",
       "tags": [
         "SF",
         "宇宙",
@@ -1638,10 +1638,24 @@
         "三部作"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/7893958-L.jpg",
-      "selectionReasonJa": "『三体』三部作の集大成。宇宙の行く末を描くスケールの頂点。",
+      "selectionReasonJa": "一度の決断が、本人より長く残る話として読む三部作の完結篇。",
       "titleEn": "Death's End",
-      "descriptionEn": "The final volume of the Three-Body trilogy. As civilizations wage war across the cosmos, humanity faces its most terrible choice—and the possibility of cosmic rebirth. Liu Cixin's vision accelerates toward a conclusion of staggering scale, taking in love, despair, and the fate of the universe itself. The capstone of a landmark trilogy.",
-      "whyReadEn": "The culmination of the Three-Body trilogy, and the scale reaches its peak. A novel about the fate of the universe that will leave you breathless. A monumental ending."
+      "descriptionEn": "The final novel in Cixin Liu’s Three-Body trilogy. Aerospace engineer Cheng Xin wakes from hibernation to find Earth and Trisolaris in a tense equilibrium. Her return gives readers a way into what comes after the previous book: choices made in one era have to be lived with in another. Hayakawa’s Japanese edition is divided into two volumes.",
+      "whyReadEn": "Read it after The Dark Forest. Follow Cheng Xin into a future that inherits decisions she and others made in a very different world.",
+      "sources": [
+        {
+          "label": "早川書房｜ハヤカワ文庫SF 上巻（ISBN 9784150124496）",
+          "url": "https://www.hayakawa-online.co.jp/shop/g/g0000012449/"
+        },
+        {
+          "label": "早川書房｜ハヤカワ文庫SF 下巻（ISBN 9784150124502）",
+          "url": "https://www.hayakawa-online.co.jp/shop/g/g0000012450/"
+        },
+        {
+          "label": "Tor Books｜英語版・シリーズ第3作の案内",
+          "url": "https://us.macmillan.com/books/9780765377104/deathsend/"
+        }
+      ]
     },
     {
       "slug": "the-the-brave-new-world-of-dystopia",

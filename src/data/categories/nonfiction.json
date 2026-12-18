@@ -524,7 +524,7 @@
     {
       "slug": "stumbling-on-happiness",
       "title": "Stumbling on Happiness",
-      "titleJa": "幸福の計算",
+      "titleJa": "明日の幸せを科学する",
       "author": "Daniel Gilbert",
       "authorJa": "ダニエル・ギルバート",
       "country": "アメリカ",
@@ -533,8 +533,8 @@
         "ノンフィクション",
         "科学"
       ],
-      "descriptionJa": "人間は「将来何が自分を幸せにするか」を想像するのが極端に下手。ハーバードの心理学者ギルバートが、認知科学の研究から「幸福の予測の失敗」を痛快に解説する。幸福感についての科学的入門の決定版。",
-      "whyReadJa": "『ファスト&スロー』の幸福編。自分の「幸せの勘違い」に気づかされる、知的で楽しい一冊。",
+      "descriptionJa": "心理学者ダニエル・ギルバートが扱うのは、将来の出来事を思い浮かべたときの気持ちと、その出来事を実際に経験したときの気持ちがなぜずれるか。たとえば、新しい町に移る日を想像するとき、期待している景色は浮かんでも、その後の通勤や買い物までは思い浮かべない。これは本の問いを理解するための作例。",
+      "whyReadJa": "何を選べば必ず幸せになるかではなく、選択の前に自分が何を予測しているかを調べる本。早川書房の文庫『明日の幸せを科学する』は、同じ熊谷淳子訳の単行本『幸せはいつもちょっと先にある』を改題したもの。",
       "tags": [
         "心理学",
         "幸福",
@@ -542,10 +542,24 @@
         "科学"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/6803663-L.jpg",
-      "selectionReasonJa": "「幸福の予測の失敗」を科学で解く、幸福研究の決定版。",
+      "selectionReasonJa": "未来の感情の予測と、実際の経験のずれを考える一冊。",
       "titleEn": "Stumbling on Happiness",
-      "descriptionEn": "Humans are strikingly bad at imagining what will make us happy in the future. Harvard psychologist Daniel Gilbert draws on cognitive science to explain, with wit, the failure of our happiness predictions. The definitive scientific introduction to the feeling of happiness.",
-      "whyReadEn": "The happiness chapter of Thinking, Fast and Slow. An intelligent, enjoyable book that reveals your own 'happiness misconceptions.'"
+      "descriptionEn": "Gilbert asks why the feelings we predict about a future event often differ from what we feel when we live through it. As a made-up example, we might imagine the view from a new home and fail to imagine the daily commute.",
+      "whyReadEn": "Read it to examine your forecasts, not to find a guaranteed choice for happiness. Hayakawa's paperback and its earlier hardcover are different Japanese titles for the same translation.",
+      "sources": [
+        {
+          "label": "早川書房：熊谷淳子訳の現文庫",
+          "url": "https://www.hayakawa-online.co.jp/shop/g/g0000090399/"
+        },
+        {
+          "label": "国立国会図書館：単行本からの改題",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I025031543"
+        },
+        {
+          "label": "Harvard University：著者と感情予測の研究",
+          "url": "https://psychology.fas.harvard.edu/people/daniel-gilbert"
+        }
+      ]
     },
     {
       "slug": "the-power-of-habit",
@@ -746,7 +760,7 @@
     {
       "slug": "caste",
       "title": "Caste: The Origins of Our Discontents",
-      "titleJa": "カースト——身分差別の起源と原理",
+      "titleJa": "カースト アメリカに渦巻く不満の根源",
       "author": "Isabel Wilkerson",
       "authorJa": "イザベル・ウィルカーソン",
       "country": "アメリカ",
@@ -755,8 +769,8 @@
         "ノンフィクション",
         "社会"
       ],
-      "descriptionJa": "アメリカの人種差別は「人種」ではなく「カースト（身分制度）」として理解すべきだ——インドのカースト、ナチスの人種政策と比較しながら、アメリカ社会の隠れた階層システムを暴く。現代社会論の必読書。",
-      "whyReadJa": "「差別はなぜなくならないのか」を構造として理解する。日本社会の身分意識を考える鏡にもなる。",
+      "descriptionJa": "ウィルカーソンは、アメリカの人種差別の背景に、ある集団を別の集団より上に位置づける仕組みがあると考える。インドやナチ期ドイツの階層秩序を引き合いに出すのも、社会が人の順位を固定していく方法を比較するため。人種差別が存在しない、あるいは三つの社会が同一だったという主張ではない。",
+      "whyReadJa": "個人の偏見だけでは説明しきれない不利益について、出生や所属がどのように扱われるかを考えたい人へ。比較の枠組みは著者の提案として読み、歴史や制度まで同じだと扱わない。秋元由紀訳は岩波書店。",
       "tags": [
         "人種",
         "社会",
@@ -764,10 +778,20 @@
         "アメリカ"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/10201429-L.jpg",
-      "selectionReasonJa": "人種差別をカーストとして構造化する、現代社会論の必読書。",
+      "selectionReasonJa": "人種差別を否定せず、その背後の序列がどのように保たれるかを比較する。",
       "titleEn": "Caste: The Origins of Our Discontents",
-      "descriptionEn": "American racism should be understood not as 'race' but as 'caste' — an entrenched hierarchy. Comparing it with India's caste system and Nazi racial policy, Wilkerson exposes the hidden stratification of American society. An essential book of contemporary social thought.",
-      "whyReadEn": "Understanding, as structure, why discrimination never disappears. It also serves as a mirror for thinking about status consciousness in Japanese society."
+      "descriptionEn": "Wilkerson argues that a hierarchy of rank helps explain how racial discrimination persists in the United States. She compares mechanisms of ranking in the United States, India, and Nazi-era Germany without claiming the three histories are identical or that race no longer matters.",
+      "whyReadEn": "Read the comparisons as the author’s framework for asking how a rank can survive changes in individual attitudes. Keep the mechanisms she compares distinct from the full histories of the societies.",
+      "sources": [
+        {
+          "label": "Penguin Random House：著者の公開抜粋",
+          "url": "https://www.penguinrandomhouse.com/articles/caste-excerpt"
+        },
+        {
+          "label": "CiNii Books：秋元由紀訳、岩波書店",
+          "url": "https://ci.nii.ac.jp/ncid/BC1671678X"
+        }
+      ]
     },
     {
       "slug": "evicted",
@@ -1356,7 +1380,7 @@
     {
       "slug": "the-enlightenment-now",
       "title": "Enlightenment Now",
-      "titleJa": "啓蒙の現在",
+      "titleJa": "21世紀の啓蒙",
       "author": "Steven Pinker",
       "authorJa": "スティーヴン・ピンカー",
       "country": "アメリカ",
@@ -1365,8 +1389,8 @@
         "ノンフィクション",
         "社会科学"
       ],
-      "descriptionJa": "理性、科学、ヒューマニズム、進歩——ピンカーはデータから「人類は過去半世紀で劇的に改善した」と論じ、反啓蒙的な悲観論に挑む。現代思想の最前線をめぐる白熱の議論。",
-      "whyReadJa": "「進歩」を信じるか。データで語る近代への擁護と批判を読み比べたい人に。",
+      "descriptionJa": "ピンカーは、ある日の見出しだけでは捉えられない長期の変化を、健康、豊かさ、教育などのグラフで示す。そうした変化を理性、科学、人道主義の価値と結びつけて説明する。この本で著者が示すのは、指標ごとに異なる期間の傾向。あらゆる場所の暮らしが、同じ半世紀に一様によくなったという話ではない。",
+      "whyReadJa": "グラフを一枚選んで、誰についての値か、いつからいつまでか、平均に隠れる違いは何かを確かめると、著者のデータの読み方と、その背後の主張を分けて考えられる。草思社の日本語版は上・下巻。",
       "tags": [
         "社会科学",
         "啓蒙",
@@ -1374,10 +1398,24 @@
         "理性"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/8147013-L.jpg",
-      "selectionReasonJa": "理性と進歩をデータで擁護する、現代思想の白熱の議論。",
+      "selectionReasonJa": "改善が見える指標と、その変化をどう説明するかを読み分ける本。",
       "titleEn": "Enlightenment Now",
-      "descriptionEn": "Reason, science, humanism, progress — Pinker argues from the data that humanity has improved dramatically over the past half-century, and takes on anti-Enlightenment pessimism. A fierce debate at the front line of contemporary thought.",
-      "whyReadEn": "Do you believe in progress? For readers who want to weigh the case for and against modernity, argued with data."
+      "descriptionEn": "Pinker uses long-term series on health, prosperity, knowledge and other outcomes to argue for the ideals of reason, science, and humanism. The trends are shown for different periods and measures, not as a claim that every place improved alike in the same half-century.",
+      "whyReadEn": "Pick one graph, check its population, date range and measure, then separate the trend it shows from the explanation offered for it. The Japanese translation from Soshisha is in two volumes.",
+      "sources": [
+        {
+          "label": "Penguin Random House：原著の構成と公開抜粋",
+          "url": "https://www.penguinrandomhouse.com/books/317051/enlightenment-now-by-steven-pinker/9780698177888/"
+        },
+        {
+          "label": "草思社：21世紀の啓蒙（上）",
+          "url": "https://www.soshisha.com/book_search/detail/1_2630.html"
+        },
+        {
+          "label": "草思社：21世紀の啓蒙（下）",
+          "url": "https://www.soshisha.com/book_search/detail/1_2631.html"
+        }
+      ]
     },
     {
       "slug": "the-power-of-myth",
@@ -1527,7 +1565,7 @@
     {
       "slug": "the-geography-of-thought",
       "title": "The Geography of Thought",
-      "titleJa": "思考の地理学",
+      "titleJa": "木を見る西洋人 森を見る東洋人",
       "author": "Richard E. Nisbett",
       "authorJa": "リチャード・E・ニスベット",
       "country": "アメリカ",
@@ -1536,8 +1574,8 @@
         "ノンフィクション",
         "心理学"
       ],
-      "descriptionJa": "東洋人は「文脈」で、西洋人は「対象」で世界を見る——認知心理学者が、文化が思考様式をどう形作るかを実証的に明らかにする。文化心理学の古典。",
-      "whyReadJa": "「考え方の文化差」を知れば、日本人の思考の特徴も見えてくる。",
+      "descriptionJa": "ニスベットは、対象そのものに注意を向ける見方と、まわりの状況や関係もいっしょに捉える見方を、文化心理学の実験から比べる。ここで扱うのは、文化や条件が異なる参加者の課題への反応であって、どの国の人も必ず同じように考える、という分類ではない。",
+      "whyReadJa": "同じ場面を見ても、対象を先に覚えるのか、背景との組み合わせを覚えるのか。結果を読むなら、参加者の集め方とどんな課題に答えたかに注目したい。村本由紀子訳の邦題は『木を見る西洋人 森を見る東洋人』。",
       "tags": [
         "心理学",
         "文化",
@@ -1545,10 +1583,20 @@
         "比較文化"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/910322-L.jpg",
-      "selectionReasonJa": "文化が思考様式をどう形作るかを実証する、文化心理学の古典。",
+      "selectionReasonJa": "人を国籍で分類する本ではなく、注意の向け方と文化の関係を実験から考える本。",
       "titleEn": "The Geography of Thought",
-      "descriptionEn": "Easterners see the world through context, Westerners through objects — a cognitive psychologist demonstrates empirically how culture shapes styles of thought. A classic of cultural psychology.",
-      "whyReadEn": "Know the cultural differences in thinking and the distinctive features of Japanese thought come into view."
+      "descriptionEn": "Nisbett compares attention to a focal object with attention to a scene and its relationships, drawing on experiments in cultural psychology. These are responses from particular participants under particular conditions, not fixed types that can be assigned to everyone by nationality.",
+      "whyReadEn": "When reading an example, notice what the task asked participants to remember or judge and who the participants were. That limits what a group contrast can tell you about an individual.",
+      "sources": [
+        {
+          "label": "ダイヤモンド社：村本由紀子訳",
+          "url": "https://www.diamond.co.jp/book/9784478910184.html"
+        },
+        {
+          "label": "Simon & Schuster：英語版と研究の概要",
+          "url": "https://www.simonandschuster.com/books/The-Geography-of-Thought/Richard-Nisbett/9780743255356"
+        }
+      ]
     },
     {
       "slug": "the-blink",
@@ -1646,7 +1694,7 @@
     {
       "slug": "the-righteous-mind",
       "title": "The Righteous Mind",
-      "titleJa": "正義の脳",
+      "titleJa": "社会はなぜ左と右にわかれるのか",
       "author": "Jonathan Haidt",
       "authorJa": "ジョナサン・ハイト",
       "country": "アメリカ",
@@ -1655,8 +1703,8 @@
         "ノンフィクション",
         "心理学"
       ],
-      "descriptionJa": "なぜ人々は政治や道徳で対立するのか。人間の道徳的直感は、六つの「味蕾」から成り立つ——道徳心理学が政治的分断を解き明かす、現代の重要書。",
-      "whyReadJa": "「なぜあの人は考えが違うのか」を理解する鍵。現代の分断を考える。",
+      "descriptionJa": "社会心理学者ジョナサン・ハイトは、道徳的な結論が直感として出て、そのあと理由を探すことがあると考える。判断を支える関心を、配慮、公平、忠誠などの「味蕾」にたとえるのは、何を重く見るかが人によって違うと説明するため。舌や脳に共通の六つの器官があるという話ではない。",
+      "whyReadJa": "同じ出来事について一方が不公平を、もう一方が仲間への義理を問題にするのなら、証拠を足すだけでは噛み合わない。相手が何を問題にしているかを考えるための一つのモデルとして読むと役に立つ。高橋洋訳の邦題は『社会はなぜ左と右にわかれるのか』。",
       "tags": [
         "心理学",
         "道徳",
@@ -1664,15 +1712,25 @@
         "社会"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/7256782-L.jpg",
-      "selectionReasonJa": "道徳的分断を六つの「味蕾」で解く、現代の重要書。",
+      "selectionReasonJa": "意見の前に、何を道徳上の問題だと感じるかが違うと考える本。",
       "titleEn": "The Righteous Mind",
-      "descriptionEn": "Why do people clash over politics and morality? Human moral intuitions are built from six 'taste buds' — moral psychology lays bare the political divides of our time in this important contemporary book.",
-      "whyReadEn": "The key to understanding why other people think differently. Essential for thinking about today's divisions."
+      "descriptionEn": "Haidt proposes that moral judgments can begin as intuitions, with reasoning following to justify them. He compares concerns such as care, fairness and loyalty to tastes. The taste metaphor is a way to explain differences in what matters to people, not a claim about six literal organs.",
+      "whyReadEn": "For a disagreement, ask what each person treats as morally at stake. The model can help explain why citing more evidence might not resolve an argument framed around different concerns.",
+      "sources": [
+        {
+          "label": "紀伊國屋書店出版部：高橋洋訳",
+          "url": "https://www.kinokuniya.co.jp/c/label/20140418151347.html"
+        },
+        {
+          "label": "Penguin Random House：原著案内",
+          "url": "https://www.penguinrandomhouse.com/books/73535/the-righteous-mind-by-jonathan-haidt/9780307455772/"
+        }
+      ]
     },
     {
       "slug": "the-fooled-by-randomness",
       "title": "Fooled by Randomness",
-      "titleJa": "ランダムウォークの嘘",
+      "titleJa": "まぐれ",
       "author": "Nassim Nicholas Taleb",
       "authorJa": "ナシーム・ニコラス・タレブ",
       "country": "レバノン/アメリカ",
@@ -1681,8 +1739,8 @@
         "ノンフィクション",
         "経済学"
       ],
-      "descriptionJa": "成功したトレーダーは、才能なのか偶然なのか。運と実力の区別を問い、成功の物語に潜む偶然性を暴く。タレブ「不確実性」四部作の第一作。",
-      "whyReadJa": "「運と実力」を見分ける眼を養う。自己啓発の常識を疑う知的冒険。",
+      "descriptionJa": "成績のよかった人を見てから過去を調べると、その人の行動はすべて成功の理由に見えやすい。しかし、似た判断をして失敗した人が表に出ないと、成功した結果だけから技量を見分けることは難しい。タレブは市場の経験や作例から、結果と意思決定を切り分ける。",
+      "whyReadJa": "成功談を読むときは、同じことをして失敗した例が見えているか、結果がわかる前にも同じ評価ができたかを考える。投資先を選ぶ本ではなく、運が説明から消える仕組みを読む本。ダイヤモンド社の邦訳は望月衛訳。",
       "tags": [
         "経済学",
         "偶然",
@@ -1690,10 +1748,20 @@
         "成功"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/855791-L.jpg",
-      "selectionReasonJa": "運と実力を区別する、タレブ「不確実性」四部作の第一作。",
+      "selectionReasonJa": "残った成功者だけを見て、運を技量と取り違えていないかを問う。",
       "titleEn": "Fooled by Randomness",
-      "descriptionEn": "Are successful traders skilled, or just lucky? Taleb questions the distinction between luck and ability, exposing the role of chance lurking inside stories of success. The first book in his 'uncertainty' quartet.",
-      "whyReadEn": "Sharpen your eye for telling luck from skill. An intellectual adventure that questions the commonplaces of self-help."
+      "descriptionEn": "Taleb uses experience and examples from markets to separate a good outcome from a good decision. A winner’s past can look like a chain of good calls if people who made similar calls and lost have dropped out of view.",
+      "whyReadEn": "When reading a success story, ask which failures the story does not count and what could have been known before the outcome. This is about uncertainty, not a book of investments to buy.",
+      "sources": [
+        {
+          "label": "ダイヤモンド社：望月衛訳『まぐれ』",
+          "url": "https://www.diamond.co.jp/book/9784478001226.html"
+        },
+        {
+          "label": "Penguin Random House：原著とIncerto内での位置づけ",
+          "url": "https://www.penguinrandomhouse.com/books/176225/fooled-by-randomness-by-nassim-nicholas-taleb/9781400067930/"
+        }
+      ]
     },
     {
       "slug": "the-anti-fragile",
@@ -1927,7 +1995,7 @@
     {
       "slug": "the-pale-blue-dot",
       "title": "Pale Blue Dot",
-      "titleJa": "ペール・ブルー・ドット",
+      "titleJa": "惑星へ",
       "author": "Carl Sagan",
       "authorJa": "カール・セーガン",
       "country": "アメリカ",
@@ -1936,8 +2004,8 @@
         "ノンフィクション",
         "科学"
       ],
-      "descriptionJa": "「私たちの惑星は、広大な宇宙のほこりの中の、かすかな青い点にすぎない」。宇宙科学の父セーガンが、地球と人類の位置を壮大に語る。科学と人間性の融合した名著。",
-      "whyReadJa": "宇宙から地球を見つめ直す、科学の最高の感動体験。",
+      "descriptionJa": "1990年、ボイジャー1号が遠くから地球を撮影した。写真のかすかな点が、カール・セーガンの原題 Pale Blue Dot の由来。写真から考え始めるが、地球を遠くから眺める感想だけの本ではない。探査機が何を明らかにしたかをたどり、次に人間が宇宙で何を目指すのかまで考える。",
+      "whyReadJa": "写真の話を読みたいならNASAの解説から、本の議論を読みたいなら、太陽系探査の記録と将来についての提案を分けて読むとよい。日本語では原題の音写ではなく、森暁雄監訳の『惑星へ』を探すとよい。",
       "tags": [
         "宇宙",
         "科学",
@@ -1945,10 +2013,24 @@
         "セーガン"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/14417175-L.jpg",
-      "selectionReasonJa": "宇宙から地球を見つめ直す、セーガンの感動の名著。",
+      "selectionReasonJa": "ボイジャーの写真を入口に、人類が次にどこを目指すかを考える科学読み物。",
       "titleEn": "Pale Blue Dot",
-      "descriptionEn": "'Our planet is a lonely speck in the great enveloping cosmic dark.' Carl Sagan, the father of space science, speaks majestically about the place of Earth and humanity in the universe. A classic fusing science and humanity.",
-      "whyReadEn": "Seeing Earth anew from space — the greatest emotional experience science can offer."
+      "descriptionEn": "The title comes from a 1990 Voyager 1 image of Earth. The photograph gives Sagan a starting point, but the book goes further: it looks back at what space missions revealed and asks what people should try next.",
+      "whyReadEn": "Use NASA's image note for the photograph, and the book for the argument about exploration. Separate the history of missions from Sagan’s proposals about the future.",
+      "sources": [
+        {
+          "label": "NASA：ボイジャー1号の撮影記録と書名",
+          "url": "https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot/"
+        },
+        {
+          "label": "Penguin Random House：原著の案内",
+          "url": "https://www.penguinrandomhouse.com/books/159735/pale-blue-dot-by-carl-sagan/"
+        },
+        {
+          "label": "CiNii Books：邦訳『惑星へ』",
+          "url": "https://ci.nii.ac.jp/ncid/BN13965628"
+        }
+      ]
     },
     {
       "slug": "the-cosmos",

@@ -559,8 +559,8 @@
         "ノンフィクション",
         "科学"
       ],
-      "descriptionJa": "キュー（きっかけ）、ルーティン（行動）、リワード（報酬）——習慣は脳の中で「ループ」として作動する。ニューヨーク・タイムズ記者が、企業や個人の習慣の科学的な仕組みを、豊富な事例で解き明かす。",
-      "whyReadJa": "「やめられない」を科学で理解したい人に。自己啓発と科学の良いとこ取りをした、実用的な一冊。",
+      "descriptionJa": "デュヒッグは習慣を、きっかけ、繰り返す行動、行動のあとに得る報酬に分けて考える。たとえば自分の机を離れてコーヒーを買うとき、欲しかったのは飲み物なのか、人と話す休憩なのか。これは読み方の作例で、観察する点が違えば、置き換える行動も違ってくる。",
+      "whyReadJa": "習慣を意志の強さだけで説明するのでなく、何が行動を呼び、繰り返す理由は何かを考えたい人に。著者が個人・組織・社会の例を扱う一般向けの本で、三つの要素だけですべての行動を説明する研究書ではない。",
       "tags": [
         "心理学",
         "習慣",
@@ -568,10 +568,20 @@
         "科学"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/9078085-L.jpg",
-      "selectionReasonJa": "習慣の科学的メカニズムを解く、実用的な一冊。",
+      "selectionReasonJa": "反復を三つに分ける。変えたい行動と、そこから得ているものは別かもしれない。",
       "titleEn": "The Power of Habit",
-      "descriptionEn": "Cue, routine, reward — habits operate in the brain as a 'loop.' A New York Times reporter unpacks the scientific machinery of habits in companies and individuals alike, with a wealth of vivid examples.",
-      "whyReadEn": "For anyone who wants to understand 'can't stop' scientifically. A practical book that takes the best of self-help and science."
+      "descriptionEn": "Duhigg looks at habits through three components: a cue, a routine and a reward. For a made-up example, when you leave your desk to buy coffee, is the reward the drink or the chance to talk? Identifying the reward changes what kind of replacement might make sense.",
+      "whyReadEn": "The book is a useful lens for asking what sets off a repeated action and what keeps it going. Its model does not explain every behaviour, and the book is not a clinical manual.",
+      "sources": [
+        {
+          "label": "Penguin Random House：著者インタビューと習慣のモデル",
+          "url": "https://www.penguinrandomhouse.com/authors/116728/charles-duhigg/"
+        },
+        {
+          "label": "早川書房：渡会圭子訳『習慣の力〔新版〕』",
+          "url": "https://www.hayakawa-online.co.jp/shop/g/g0000090542/"
+        }
+      ]
     },
     {
       "slug": "the-checklist-manifesto",
@@ -1208,8 +1218,8 @@
         "ノンフィクション",
         "医療"
       ],
-      "descriptionJa": "死を医療で延命することが、必ずしも「良き生」ではない。外科医ガワンデが、高齢化と終末期医療の現実を描き、「どう生き、どう死ぬか」を問う。現代の必読書。",
-      "whyReadJa": "「老い」と「死」を医療の現場から考える、感動的で示唆的な一冊。",
+      "descriptionJa": "外科医アトゥール・ガワンデが、老いや治らない病気と暮らす人を訪ねる。病院で何を治療できるかだけでなく、残された時間に何を続けたいのかを本人に聞く。その問いを立ててみると、延命、介護施設の安全、自分で毎日を決める自由は、同じ基準では比べられないとわかる。",
+      "whyReadJa": "老いと医療の話を「延命か、何もしないか」の二択で読みたくない人へ。本人にとって手放したくない日常を起点に、家族と医療者が何を聞き取れるかを考えるノンフィクション。治療や制度を選ぶための手引きではない。",
       "tags": [
         "医療",
         "老い",
@@ -1217,11 +1227,25 @@
         "生命"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/8477368-L.jpg",
-      "selectionReasonJa": "高齢化と終末期医療を描く、現代の必読書。",
+      "selectionReasonJa": "何が治せるかという医療の問いと、何を続けたいかという本人の問いを分ける。",
       "titleEn": "Being Mortal",
-      "descriptionEn": "Extending life with medicine is not necessarily a good life. Surgeon Atul Gawande portrays the realities of aging and end-of-life care, and asks how we should live and how we should die. An essential modern book.",
-      "whyReadEn": "A moving, thought-provoking book that confronts aging and death from inside medicine.",
-      "asin": "B0GX2Q4SW1"
+      "descriptionEn": "Surgeon Atul Gawande follows people living with frailty and terminal illness. Alongside medical options, he asks what someone wants to keep doing in the time they have. The book tests how treatment, safety, and control over everyday life can conflict.",
+      "whyReadEn": "Read it if you want to think beyond the choice between prolonging life and doing nothing. It is a reported book about listening to people's priorities, not a guide to individual medical decisions.",
+      "asin": "B0GX2Q4SW1",
+      "sources": [
+        {
+          "label": "みすず書房：『死すべき定め　死にゆく人に何ができるか』",
+          "url": "https://www.msz.co.jp/book/detail/07982/"
+        },
+        {
+          "label": "Macmillan：英語版紹介と著者の試し読み",
+          "url": "https://us.macmillan.com/books/9780805095159/beingmortal/"
+        },
+        {
+          "label": "Atul Gawande：著者公式",
+          "url": "https://atulgawande.com/book/being-mortal/"
+        }
+      ]
     },
     {
       "slug": "the-complications",
@@ -1385,7 +1409,7 @@
     {
       "slug": "the-hero-with-a-thousand-faces",
       "title": "The Hero with a Thousand Faces",
-      "titleJa": "千の顔を持つ英雄",
+      "titleJa": "千の顔をもつ英雄",
       "author": "Joseph Campbell",
       "authorJa": "ジョゼフ・キャンベル",
       "country": "アメリカ",
@@ -1394,8 +1418,8 @@
         "ノンフィクション",
         "神話"
       ],
-      "descriptionJa": "世界中の神話には、同じ「英雄の旅」のパターンが繰り返し現れる。神話学の金字塔として、あらゆる物語論・脚本術の基礎となった古典。",
-      "whyReadJa": "「物語の型」を知るための最重要書。創作者なら必読。",
+      "descriptionJa": "ジョーゼフ・キャンベルが複数の神話を、主人公が日常から離れ、試練をくぐり、得たものを持ち帰るという三つの動きで比較する。出立・イニシエーション・帰還は大枠で、すべての物語が同じ順番・同じ数の段階を必ず踏むという法則ではない。",
+      "whyReadJa": "映画や小説にあてはめるなら、何段階あるかを数えるより、なぜ出発し、何を持ち帰り、帰還が拒まれることはあるかを見ると比べやすい。日本語版を探すなら、早川書房の『千の顔をもつ英雄〔新訳版〕』は上下巻。",
       "tags": [
         "神話",
         "英雄",
@@ -1403,10 +1427,24 @@
         "原型"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/443668-L.jpg",
-      "selectionReasonJa": "「英雄の旅」の理論。すべての物語論の基礎となった古典。",
+      "selectionReasonJa": "神話の出立・試練・帰還を比べる一つの見取り図。全作品共通の脚本テンプレートではない。",
       "titleEn": "The Hero with a Thousand Faces",
-      "descriptionEn": "The myths of the world keep repeating the same pattern: the 'hero's journey.' A towering work of mythology that became the basis of every theory of narrative and screenwriting that followed.",
-      "whyReadEn": "The most important book for knowing the patterns of story. Required reading for any creator."
+      "descriptionEn": "Campbell compares myths through three broad movements: separation, initiation, and return. The scheme is a way to read across stories, not a claim that every story must follow the same number of steps in the same order.",
+      "whyReadEn": "Instead of checking off stages, ask who gets to leave, what changes, and what the person brings back. The new Japanese translation is issued by Hayakawa in two volumes.",
+      "sources": [
+        {
+          "label": "Joseph Campbell Foundation：三つの動きと段階の扱い",
+          "url": "https://www.jcf.org/learn/joseph-campbell-heros-journey"
+        },
+        {
+          "label": "早川書房：千の顔をもつ英雄〔新訳版〕 上",
+          "url": "https://www.hayakawa-online.co.jp/shop/g/g0000090452/"
+        },
+        {
+          "label": "早川書房：千の顔をもつ英雄〔新訳版〕 下",
+          "url": "https://www.hayakawa-online.co.jp/shop/g/g0000090453/"
+        }
+      ]
     },
     {
       "slug": "the-courage-to-be",
@@ -1568,7 +1606,7 @@
     {
       "slug": "the-four-tendencies",
       "title": "The Happiness Hypothesis",
-      "titleJa": "幸福仮説",
+      "titleJa": "しあわせ仮説",
       "author": "Jonathan Haidt",
       "authorJa": "ジョナサン・ハイト",
       "country": "アメリカ",
@@ -1577,8 +1615,8 @@
         "ノンフィクション",
         "心理学"
       ],
-      "descriptionJa": "「象と象使い」——感情は巨大な象、理性は象使い。幸福の科学と古代の知恵を統合し、人生の意味を探る。ポジティブ心理学の最良の入門。",
-      "whyReadJa": "「幸せになる方法」を科学と哲学から考える。幸福研究の名著。",
+      "descriptionJa": "古くからの幸福についての考えを、心理学の研究と照らし合わせる本。冒頭の「象と乗り手」で、象は感情だけでなく、考えてから始めるのではない自動的な働き全般を指す。乗り手は、注意を向け直したり先を考えたりする、意識して行う側の働き。",
+      "whyReadJa": "頭では大事だとわかっていても行動が変わらない理由を考えたい人へ。象を悪者にするのではなく、意識で変えられる条件と、場所や習慣に支えられて変わる条件を読み分けると使いやすい。邦訳は藤澤隆史・藤澤玲子訳『しあわせ仮説』。",
       "tags": [
         "心理学",
         "幸福",
@@ -1586,10 +1624,24 @@
         "哲学"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/298622-L.jpg",
-      "selectionReasonJa": "幸福の科学と古代の知恵を統合する、ポジティブ心理学の名著。",
+      "selectionReasonJa": "感情と理性を勝ち負けで説明せず、自動的な反応と意識的な働きの関係から幸福を考える。",
       "titleEn": "The Happiness Hypothesis",
-      "descriptionEn": "'The elephant and the rider' — emotion is a huge elephant, reason the rider. Integrating the science of happiness with ancient wisdom, this book searches for the meaning of a well-lived life. The best introduction to positive psychology.",
-      "whyReadEn": "Considering how to be happy, through science and philosophy. A classic of happiness research."
+      "descriptionEn": "Haidt compares older ideas about happiness with psychological research. In the elephant-and-rider analogy, the elephant is not emotion alone: it stands for automatic processes more broadly. The rider stands for the deliberate, controlled side.",
+      "whyReadEn": "Read it to ask why knowing what matters does not always change what you do, not as a promise of one route to happiness. The Japanese translation is titled しあわせ仮説.",
+      "sources": [
+        {
+          "label": "Jonathan Haidt：第1章の公開抜粋",
+          "url": "https://www.happinesshypothesis.com/happiness-hypothesis-ch1.pdf"
+        },
+        {
+          "label": "Hachette／Basic Books：英語版",
+          "url": "https://www.hachettebookgroup.com/titles/jonathan-haidt/the-happiness-hypothesis/9781541609471/"
+        },
+        {
+          "label": "国立国会図書館：藤澤隆史・藤澤玲子訳『しあわせ仮説』",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000011223636"
+        }
+      ]
     },
     {
       "slug": "the-righteous-mind",
@@ -1765,8 +1817,8 @@
         "ノンフィクション",
         "科学"
       ],
-      "descriptionJa": "人工知能が人類の知能を超える「シンギュラリティ」。発明家カーツワイルが、技術的特異点と人類の未来を大胆に予測する。AI時代を論じるすべての議論の出発点。",
-      "whyReadJa": "AI時代の「予言の書」。技術と人間の未来を考えるための基本文献。",
+      "descriptionJa": "レイ・カーツワイルの2005年の著作。機械の知能が人間を上回ることだけでなく、人と機械の働きが結びつき、技術の変化の速さや生き方そのものが変わる、という予測を組み立てる。2045年は著者が技術的特異点の目安とした年で、起こることが確定した期限ではない。",
+      "whyReadJa": "AIが一つの試験で人間を上回ることと、社会や人間の能力そのものが変わるという予測は別だと押さえて読むと、著者の主張を評価しやすい。NHK出版の電子版と、紙のエッセンス版は同じ分量ではない。原著全体を追うなら旧邦題『ポスト・ヒューマン誕生』か、改題された電子版を確認したい。",
       "tags": [
         "AI",
         "未来",
@@ -1774,10 +1826,24 @@
         "シンギュラリティ"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/400518-L.jpg",
-      "selectionReasonJa": "AI時代の「予言の書」。技術的特異点を論じた基本文献。",
+      "selectionReasonJa": "2005年に組み立てられた未来予測。AIの能力と、人間と機械が結びついた社会の変化を分けて読む。",
       "titleEn": "The Singularity Is Near",
-      "descriptionEn": "The 'Singularity' — the moment artificial intelligence surpasses human intelligence. Inventor Ray Kurzweil makes bold predictions about the technological singularity and the future of humanity. The starting point of every debate about the AI era.",
-      "whyReadEn": "The 'book of prophecy' for the AI age. Foundational reading for thinking about the future of technology and humanity."
+      "descriptionEn": "Kurzweil's 2005 book forecasts more than machines outperforming humans on tasks. It argues that human and machine capabilities will combine as technological change accelerates. The year 2045 is his proposed date for the singularity, not a verified deadline.",
+      "whyReadEn": "Compare the premises of a forecast, not only its date. For the Japanese edition, the re-titled ebook is based on the earlier full translation; the Essence edition condenses it.",
+      "sources": [
+        {
+          "label": "米版元 Penguin：原著2005年版の紹介",
+          "url": "https://www.penguinrandomhouse.com/books/291221/the-singularity-is-near-by-ray-kurzweil/9781101218884/"
+        },
+        {
+          "label": "NHK出版：翻訳の電子版と旧邦題",
+          "url": "https://www.nhk-book.co.jp/detail/000243004510000.html"
+        },
+        {
+          "label": "NHK出版：エッセンス版の刊行説明",
+          "url": "https://www.nhk-book.co.jp/detail/000000816972016.html"
+        }
+      ]
     },
     {
       "slug": "the-prison-industrial-complex",

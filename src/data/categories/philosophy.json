@@ -159,18 +159,32 @@
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/78169-L.jpg",
       "asin": "4309467792",
-      "descriptionJa": "「人は女に生まれない、女になるのだ」——この有名な言葉で始まる、フェミニズム理論の金字塔。生物学・精神分析・歴史・神話・文学を横断しながら、女性が「他者」として構築されてきた過程を徹底的に解剖する。刊行から70年以上、その射程はいまだ色あせない。",
-      "whyReadJa": "フェミニズムの原点にして、いまなお最も深い射程を持つ古典。現代のジェンダー論を理解するための必須の教養。サルトルの伴侶として実存主義の影響も色濃い。",
+      "descriptionJa": "ボーヴォワールは、誰が人間の標準として扱われ、誰がその標準から外れた存在とされるのかを問う。1949年の原著は二巻。第Ⅰ巻「事実と神話」は生物学や歴史、文学などの説明を問い直し、第Ⅱ巻「体験」は育ち方や生活の中で何が身につけられるかをたどる。女性がどう作られるかを述べた有名な一文は、第Ⅱ巻の「幼年時代」の冒頭にある。",
+      "whyReadJa": "どこから読むかは、社会が女性を語る言葉に関心があるか、本人の暮らしや育ちを追いたいかで決められる。河出文庫の決定版は原著の第Ⅱ巻を上・下に分けているため、巻数と内容範囲を区別したい。",
       "tags": [
         "フェミニズム",
         "フランス哲学",
         "実存主義",
         "ジェンダー"
       ],
-      "selectionReasonJa": "フェミニズム理論の金字塔。ボーヴォワールの代表作。",
+      "selectionReasonJa": "原著の二巻を分けて読む。女性について語られる説明と、女性が生きる体験は同じではない。",
       "titleEn": "The Second Sex",
-      "descriptionEn": "One is not born, but rather becomes, a woman. With this famous opening, the foundational text of feminist theory begins. Ranging across biology, psychoanalysis, history, myth, and literature, Beauvoir dissects the process by which woman has been constructed as the Other throughout the ages, showing how the feminine has been defined against the masculine. More than seventy years after publication, its scope and force have not faded in the slightest.",
-      "whyReadEn": "The origin of feminism and still one of its deepest-reaching classics. It is essential background for understanding contemporary gender theory, and it is deeply marked by existentialism through Beauvoir's lifelong partnership with Sartre. Read it before any other feminist classic."
+      "descriptionEn": "Beauvoir asks whose experience is treated as the human norm and whose is treated as other. The 1949 French work has two volumes: the first tests accounts drawn from biology, history and myth; the second looks at lived experience. The well-known sentence about becoming a woman opens the chapter on childhood in the second volume, not the entire book.",
+      "whyReadEn": "Choose an entry point: inherited explanations of femininity in volume one, or the experience of growing up and living under those expectations in volume two.",
+      "sources": [
+        {
+          "label": "フランス国立図書館の共同目録：1949年版二巻",
+          "url": "https://ccfr.bnf.fr/portailccfr/ark%3A/16871/0014834418"
+        },
+        {
+          "label": "河出書房新社：第Ⅰ巻『事実と神話』と第Ⅱ巻",
+          "url": "https://www.kawade.co.jp/np/isbn/9784309467795/"
+        },
+        {
+          "label": "Le Livre Scolaire：Gallimard版、第Ⅱ巻の原文抜粋",
+          "url": "https://www.lelivrescolaire.fr/page/6095403?presentation=1"
+        }
+      ]
     },
     {
       "slug": "gender-trouble",
@@ -2330,12 +2344,26 @@
         "啓蒙思想"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/6581958-L.jpg",
-      "descriptionJa": "「人間は生まれながらにして自由であるが、至る所で鎖につながれている」——この有名な書き出しで始まる、自由と社会をめぐる近代思想の絶対的な古典。人民主権と一般意志の思想を打ち立て、フランス革命から民主主義の現実まで、あらゆる革命思想の源泉となった。",
-      "whyReadJa": "民主主義の原典。一般意志と人民主権の思想は、現代の自由と統治を考えるうえで欠かせない。",
-      "selectionReasonJa": "近代民主主義の理念を確立した古典。フランス革命に思想的火を点けた、革命思想の源泉。",
-      "descriptionEn": "'Man is born free, and everywhere he is in chains.' This famous opening line begins the absolute classic of modern thought on freedom and society. Rousseau established the ideas of popular sovereignty and the general will, becoming the wellspring of revolutionary thought from the French Revolution to the realities of democracy today. No other book has inspired so many revolutions with so few pages. It remains the clearest statement of the puzzle: how can we be both free and governed?",
-      "whyReadEn": "The original text of democracy. The ideas of the general will and popular sovereignty are indispensable to thinking about freedom, government, and the legitimacy of power today. A short book, yet the seed of the modern democratic age.",
-      "titleEn": "The Social Contract"
+      "descriptionJa": "支配する力があることと、支配の正当な根拠があることは違う。ルソーは、人々が共同体の一員として法律を作るとき、皆に関わる利益をどう考えるかを問う。第二編第三章の区別が入口だ。それぞれが自分の都合で望むことを足した「全体意志」と、共同の利益に向かう「一般意志」は同じではない。",
+      "whyReadJa": "投票の数だけで議論が終わる話と、どんなルールが共同体の利益にかなうかを考える話を分けてみたい人に。原文の第二編第三章と第四編第二章を続けて読むと、利益の区別と投票の扱いがそれぞれどこで論じられるかわかる。",
+      "selectionReasonJa": "多くの人が望むことと、共同の利益にかなうことは同じか。ルソーの答えを原文から確かめる。",
+      "descriptionEn": "Rousseau distinguishes the power to rule from a legitimate basis for rule. In Book II, chapter 3, he distinguishes common interests, to which the general will is directed, from the sum of individual interests. Counting votes alone does not tell a reader what kind of interest is at stake.",
+      "whyReadEn": "Start with that distinction in Book II, then read Book IV’s discussion of voting. It helps to separate the question of how votes are taken from the question of what counts as a shared interest.",
+      "titleEn": "The Social Contract",
+      "sources": [
+        {
+          "label": "仏語1762年版：第二編第三章（一般意志と全体意志）",
+          "url": "https://fr.wikisource.org/wiki/Du_contrat_social/%C3%89dition_1762/Livre_II/Chapitre_3"
+        },
+        {
+          "label": "仏語1762年版：第四編第二章（投票）",
+          "url": "https://fr.wikisource.org/wiki/Du_contrat_social/%C3%89dition_1762/Livre_IV/Chapitre_2"
+        },
+        {
+          "label": "光文社：ジュネーヴ草稿併録の翻訳",
+          "url": "https://www.kotensinyaku.jp/books/book66/"
+        }
+      ]
     },
     {
       "slug": "the-phenomenology-of-spirit",

@@ -988,17 +988,17 @@
     {
       "slug": "the-new-york-times-street-smart",
       "title": "Comedy at the Edge",
-      "titleJa": "コメディの果て",
+      "titleJa": "Comedy at the Edge",
       "author": "Richard Zoglin",
       "authorJa": "リチャード・ゾグリン",
       "country": "アメリカ",
-      "year": 2009,
+      "year": 2008,
       "genre": [
         "ノンフィクション",
         "歴史"
       ],
-      "descriptionJa": "「戦後のアメリカの笑い」はどこから生まれたのか。レニー・ブルース、ジョージ・カーリンから、スタンダップ・コメディの歴史を丹念にたどる。社会のタブーを笑いで突破した人々の物語。",
-      "whyReadJa": "「笑い」を文化史として読む面白さ。アメリカの社会風刺の深さを、背景知識とともに味わえる。",
+      "descriptionJa": "リチャード・ゾグリンが取材した中心は、戦後全体ではなく、スタンダップが大きく変わった1970年代のアメリカ。先行するレニー・ブルースと、ジョージ・カーリンやリチャード・プライヤーらの時代をつなぎ、舞台で自分の経験や社会の話をするスタイルが広がる過程を追う。原著は2008年刊。",
+      "whyReadJa": "笑いの歴史を通史として読むより、70年代に同じクラブへ集まった演者が、どんな材料を舞台に持ち込めるようになったかを見ると輪郭がつかめる。英題の副題は How Stand-up in the 1970s Changed America。",
       "tags": [
         "コメディ",
         "アメリカ",
@@ -1006,15 +1006,21 @@
         "笑い"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/2936447-L.jpg",
-      "selectionReasonJa": "スタンダップコメディの歴史を描く、アメリカ社会風刺の文化史。",
+      "selectionReasonJa": "アメリカのスタンダップが変わった1970年代に絞った取材記。",
       "titleEn": "Comedy at the Edge",
-      "descriptionEn": "Where did post-war American comedy come from? This history traces stand-up comedy meticulously from Lenny Bruce and George Carlin onward. The story of the people who broke society's taboos through laughter.",
-      "whyReadEn": "The pleasure of reading 'laughter' as cultural history. Savor the depth of American social satire, with all the background context."
+      "descriptionEn": "Zoglin concentrates on American stand-up in the 1970s rather than attempting a complete history of postwar comedy. With Lenny Bruce as a precursor, he follows performers including George Carlin and Richard Pryor as personal experience and social subjects came to the stage in new ways. The original appeared in 2008.",
+      "whyReadEn": "Read it for a focused period in which club performance and the material comedians could bring to it were changing, not for a survey of every decade.",
+      "sources": [
+        {
+          "label": "Richard Zoglin：著者による初版情報と対象の説明",
+          "url": "https://richardzoglin.com/comedy-at-the-edge/"
+        }
+      ]
     },
     {
       "slug": "the-years-of-lyndon-johnson",
       "title": "Master of the Senate",
-      "titleJa": "上院の支配者",
+      "titleJa": "Master of the Senate（上院の支配者）",
       "author": "Robert A. Caro",
       "authorJa": "ロバート・A・キャロ",
       "country": "アメリカ",
@@ -1023,8 +1029,8 @@
         "ノンフィクション",
         "歴史"
       ],
-      "descriptionJa": "リンドン・ジョンソンはどうやって「史上最強の上院議員」になったのか。権力の構造と人間の野望を、比類なき取材で描き切ったキャロの『LBJ伝』第三巻。政治ノンフィクションの最高峰と称される。",
-      "whyReadJa": "権力のリアリズムを最も深く描いた一冊。政治に興味がある人なら、必ず影響を受ける。",
+      "descriptionJa": "ロバート・A・キャロのリンドン・ジョンソン伝『The Years of Lyndon Johnson』の第3巻。大統領時代ではなく、1949年から1960年までの上院議員時代を扱う。議員の先任順位や委員会の規則をどう使うかから、多数派院内総務への上昇と公民権法をめぐる交渉をたどる。",
+      "whyReadJa": "一人の強い政治家の性格で説明せず、規則がある場で同僚の協力をどう取りつけるかを追う本。シリーズ全体ではなく第3巻を探しているなら、原題 Master of the Senate で区別できる。",
       "tags": [
         "政治",
         "アメリカ",
@@ -1032,15 +1038,25 @@
         "歴史"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/12869915-L.jpg",
-      "selectionReasonJa": "権力のリアリズムを最も深く描く、政治ノンフィクションの最高峰。",
+      "selectionReasonJa": "LBJ伝第3巻。上院の規則と人のつながりが、法案を通す力に変わる過程。",
       "titleEn": "Master of the Senate",
-      "descriptionEn": "How did Lyndon Johnson become 'the greatest Senate majority leader in history'? This third volume of Robert Caro's LBJ biography captures power's machinery and human ambition through incomparable reporting. Hailed as the pinnacle of political nonfiction.",
-      "whyReadEn": "The deepest portrait of the realism of power ever written. Anyone interested in politics will be shaped by it."
+      "descriptionEn": "Book three of Robert Caro’s The Years of Lyndon Johnson follows Johnson in the Senate from 1949 to 1960, not as president. Caro traces the rules and relations through which Johnson became majority leader and moved civil-rights legislation.",
+      "whyReadEn": "Read it for how power works through institutions, not only for the portrait of a powerful figure. If you want this volume, look for Master of the Senate rather than the series title alone.",
+      "sources": [
+        {
+          "label": "Penguin Random House：2002年の刊行版とシリーズ巻次",
+          "url": "https://prhinternationalsales.com/book/?isbn=9780394528366"
+        },
+        {
+          "label": "Penguin Random House：現行英語版",
+          "url": "https://www.penguinrandomhouse.com/books/24307/master-of-the-senate-pulitzer-prize-winner-by-robert-a-caro/"
+        }
+      ]
     },
     {
       "slug": "the-soul-of-a-new-machine",
       "title": "The Soul of a New Machine",
-      "titleJa": "魂の新しい機械",
+      "titleJa": "超マシン誕生",
       "author": "Tracy Kidder",
       "authorYa": "トレイシー・キダー",
       "authorJa": "トレイシー・キダー",
@@ -1050,8 +1066,8 @@
         "ノンフィクション",
         "技術"
       ],
-      "descriptionJa": "1970年代末、データゼネラル社の若き技術者チームが、次世代ミニコンピュータ「イーグル」をわずか12ヶ月で開発する。ピューリッツァー賞受賞。シリコンバレーの神話が生まれる前の、エンジニアたちの情熱を描く古典。",
-      "whyReadJa": "「作り手の熱狂」を描いたノンフィクションの傑作。エンジニアという仕事の本質を今に伝える。",
+      "descriptionJa": "トレイシー・キダーが、米データゼネラル社で新しいコンピュータを開発する技術者たちを追った取材記。何を設計するかだけでなく、限られた時間にどこまで確かめ、失敗や判断をチーム内でどう伝えるかも見えてくる。機械の仕様書ではなく、開発の現場を描く1981年の本。",
+      "whyReadJa": "製品の完成を最初から決まっていた結末として読むより、試作品に不具合がある場面で、誰が原因を見つけ、誰と共有するのかに注目したい。日本語の初版は『超マシン誕生：コンピュータ野郎たちの540日』、日経BP社に糸川洋訳の新訳・新装版がある。",
       "tags": [
         "技術",
         "エンジニア",
@@ -1059,15 +1075,29 @@
         "ピューリッツァー賞"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/5290886-L.jpg",
-      "selectionReasonJa": "エンジニアたちの情熱を描く、ピューリッツァー賞受賞の古典。",
+      "selectionReasonJa": "開発に成功した製品より、技術者たちが不確かな試作品に向き合う過程を描く。",
       "titleEn": "The Soul of a New Machine",
-      "descriptionEn": "In the late 1970s, a young team of engineers at Data General raced to build a next-generation minicomputer called 'Eagle' in just twelve months. Winner of the Pulitzer Prize. A classic about the passion of engineers, written before the myth of Silicon Valley was born.",
-      "whyReadEn": "A masterpiece of nonfiction about the fervor of makers. It transmits, to this day, the essence of what it means to be an engineer."
+      "descriptionEn": "Kidder reports from inside a Data General team building a new computer. The subject is not only the design but how people communicate uncertainty, test their work, and make choices under time pressure. This is a reported narrative, not a specification.",
+      "whyReadEn": "Watch what happens when something in the prototype does not work. Who finds the problem, who is told, and what is done next are as revealing as the eventual machine.",
+      "sources": [
+        {
+          "label": "Little, Brown：英語版の取材範囲",
+          "url": "https://www.hachettebookgroup.com/titles/tracy-kidder/the-soul-of-a-new-machine/9780316204552/"
+        },
+        {
+          "label": "国立国会図書館：旧邦訳の書誌",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001585872"
+        },
+        {
+          "label": "国立国会図書館：糸川洋訳の新訳・新装版",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000010917707"
+        }
+      ]
     },
     {
       "slug": "the-battle-of-the-labyrinth",
       "title": "1491",
-      "titleJa": "1491——コロンブス以前のアメリカ大陸",
+      "titleJa": "1491 先コロンブス期アメリカ大陸をめぐる新発見",
       "author": "Charles C. Mann",
       "authorJa": "チャールズ・C・マン",
       "country": "アメリカ",
@@ -1076,8 +1106,8 @@
         "ノンフィクション",
         "歴史"
       ],
-      "descriptionJa": "コロンブス以前のアメリカ大陸は、人口過疎の「新世界」だったのか？ 近年の考古学・人類学は、先住民の高度な文明と繁栄を明らかにした。西洋中心史観を揺さぶる、歴史ノンフィクションの金字塔。",
-      "whyReadJa": "「教科書の世界史」がひっくり返る。環境と文明を考えるための重要書。",
+      "descriptionJa": "コロンブス到達以前の南北アメリカを、人がほとんどいない自然のままの土地とみなす見方を問い直す。人口の推計、作物の栽培、南北で異なる土地利用を、マンが考古学者などの研究に沿ってたどる。本の題は1491年だが、各地がその年にどう見えたかを一つの人口値で再現する本ではない。",
+      "whyReadJa": "人口の数字を確定値として読むより、どんな痕跡が都市や農地の存在を示すのか、地域により証拠がどう違うのかに注目したい。邦訳の布施由紀子訳はNHK出版。続編の『1493』とは、到達以前とその後で扱う時期が違う。",
       "tags": [
         "歴史",
         "先住民",
@@ -1085,10 +1115,20 @@
         "アメリカ"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/803118-L.jpg",
-      "selectionReasonJa": "コロンブス以前のアメリカ大陸の高度文明を描く、歴史ノンフィクションの金字塔。",
+      "selectionReasonJa": "コロンブス以前の都市・農地・人口を、地域ごとに違う証拠から考える。",
       "titleEn": "1491",
-      "descriptionEn": "Was the Americas before Columbus really a sparsely populated 'New World'? Recent archaeology and anthropology have revealed the advanced civilizations and prosperity of indigenous peoples. A monumental work of historical nonfiction that unsettles the Eurocentric view of history.",
-      "whyReadEn": "Turns the textbook version of world history upside down. An essential book for thinking about environment and civilization."
+      "descriptionEn": "Mann revisits the Americas before Columbus by following research on population, crops, and land use. The year in the title is a vantage point: the book is not a single settled census for two continents.",
+      "whyReadEn": "Ask what evidence supports each claim about a settlement or landscape and where it was gathered. The Japanese edition is from NHK Publishing. This is not Mann's sequel, 1493.",
+      "sources": [
+        {
+          "label": "NHK出版：布施由紀子訳『1491』",
+          "url": "https://www.nhk-book.co.jp/detail/000000812502007.html"
+        },
+        {
+          "label": "Penguin Random House：英語改訂版",
+          "url": "https://www.penguinrandomhouse.com/books/107178/1491-second-edition-by-charles-c-mann/"
+        }
+      ]
     },
     {
       "slug": "the-glass-universe",
@@ -1548,8 +1588,8 @@
         "ノンフィクション",
         "社会科学"
       ],
-      "descriptionJa": "共有の牧草地で、誰もが自分の家畜を増やせば、草は枯れ尽きる。個人の利益が全体を破壊する「共有地の悲劇」の概念を提示し、環境問題と人口問題の古典となったエッセイ。",
-      "whyReadJa": "「コモンズ」問題の出発点。環境・資源問題の理論的基礎。",
+      "descriptionJa": "ガレット・ハーディンが1968年に『Science』で発表した論文。誰でも利用できる牧草地で一人が家畜を増やすと、その利益は本人のものだが、草が減る負担は利用者に広がる。この前提では、各人が得をしようとする選択を重ねるだけで、資源を使いすぎる方向に傾く。",
+      "whyReadJa": "資源をみんなで使うことと、利用者の取り決めが効かないことは別だ。共有資源にどんな取り決めがあり、誰が守るかを考えたいなら、利用者がルールを作る場合も扱うエリノア・オストロムの講演と読み比べたい。論文の例をあらゆる共有地の運命と取り違えない。",
       "tags": [
         "環境",
         "社会科学",
@@ -1557,10 +1597,24 @@
         "コモンズ"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/1646253-L.jpg",
-      "selectionReasonJa": "「共有地の悲劇」の概念を提示した、環境論の古典。",
+      "selectionReasonJa": "利用する利益は一人に、利用しすぎた負担は全体に広がる条件を考える論文。",
       "titleEn": "The Tragedy of the Commons",
-      "descriptionEn": "If everyone on a shared pasture adds to their herds, the grass will be exhausted. This essay presents the concept of 'the tragedy of the commons' — where individual interest destroys the whole — and became a classic of environmental and population issues.",
-      "whyReadEn": "The starting point of the commons problem. The theoretical foundation of environmental and resource issues."
+      "descriptionEn": "Hardin’s 1968 Science article imagines a pasture open to any herder. Each extra animal yields a private benefit, while the cost of using more grass is shared. Under those assumptions the individual incentive points toward overuse.",
+      "whyReadEn": "Shared access and the absence of workable rules are different conditions. Compare Ostrom’s lecture for cases in which people governing a shared resource can make and enforce rules.",
+      "sources": [
+        {
+          "label": "Science論文の識別子と誌面情報：PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5699198/"
+        },
+        {
+          "label": "Hardin Society：論文本文",
+          "url": "https://www.garretthardinsociety.org/articles/art_tragedy_of_the_commons.html"
+        },
+        {
+          "label": "Nobel Prize：エリノア・オストロムの講演",
+          "url": "https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf"
+        }
+      ]
     },
     {
       "slug": "the-geography-of-thought",
@@ -1951,8 +2005,8 @@
         "ノンフィクション",
         "哲学"
       ],
-      "descriptionJa": "「受精卵は人か」「身代金は払うべきか」。ハーバード大学の大人気講義を書籍化した、哲学入門の金字塔。正義をめぐる対話を通して、考える力を鍛える。",
-      "whyReadJa": "「哲学入門」として最も売れた本。正義と倫理を自分の問題として考える。",
+      "descriptionJa": "サンデルは、災害のあと生活必需品の価格が跳ね上がった例から始める。価格が上がれば物資が集まりやすくなるという見方と、切羽詰まった人には買うかどうかを自由に選べないという見方では、同じ出来事に違う判断が出る。このずれを手がかりに、社会全体の利益、自由、望ましいふるまいのうち何に重みを置くかを考える。",
+      "whyReadJa": "結論を暗記するより、自分が同じ事件に別の理由で賛成・反対できるかを試しながら読むと、哲学者たちの議論が何を説明するのか見えやすい。ハーバードの授業と著者の本は内容を共有するが、ここで紹介した入口は本の第1章。",
       "tags": [
         "哲学",
         "正義",
@@ -1960,11 +2014,25 @@
         "入門"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/1129014-L.jpg",
-      "selectionReasonJa": "ハーバード大人気講義を書籍化。正義を考える哲学入門の金字塔。",
+      "selectionReasonJa": "災害後の値上がりをどう見るか。判断の違いを手がかりに、正義を考える本。",
       "titleEn": "Justice",
-      "descriptionEn": "'Is a fertilized egg a person?' 'Should we pay the ransom?' Based on the wildly popular Harvard lecture course, this is the landmark introduction to philosophy. Through dialogue about justice, it trains the muscles of thinking.",
-      "whyReadEn": "The bestselling introduction to philosophy. Make justice and ethics your own questions.",
-      "asin": "B0H9DLHRWK"
+      "descriptionEn": "Sandel opens the book with prices after a disaster. One argument focuses on whether higher prices draw needed supplies; another asks how freely people can choose when they urgently need those supplies. The case introduces disagreements about welfare, freedom, and the kind of behaviour a community should value.",
+      "whyReadEn": "Try giving two different reasons for your instinct about the same case before choosing a position. The book grows out of a Harvard course, but the example here is the opening chapter of the book.",
+      "asin": "B0H9DLHRWK",
+      "sources": [
+        {
+          "label": "Macmillan：本の紹介",
+          "url": "https://us.macmillan.com/books/9781429952682/justice/"
+        },
+        {
+          "label": "Macmillan：読者向け案内",
+          "url": "https://images.macmillan.com/folio-assets/rgg-guides/9780374532505RGG.pdf"
+        },
+        {
+          "label": "Harvard：著者の講義案内",
+          "url": "https://sandel.scholars.harvard.edu/justice"
+        }
+      ]
     },
     {
       "slug": "the-tyranny-of-merit",
@@ -2194,7 +2262,7 @@
       "slug": "the-sheep-and-the-rain",
       "title": "Wild Swans",
       "titleEn": "Wild Swans",
-      "titleJa": "野生の白鳥",
+      "titleJa": "ワイルド・スワン",
       "author": "Jung Chang",
       "authorJa": "チョン・チャン",
       "country": "中国/イギリス",
@@ -2203,9 +2271,9 @@
         "ノンフィクション",
         "自伝"
       ],
-      "descriptionJa": "祖母、母、そして自分——中国の三世代の女性の人生を通して、毛沢東時代から改革開放までの中国現代史を描く。世界中で1000万部以上売れた、中国をめぐる最高のノンフィクション。",
-      "whyReadJa": "中国現代史を、三人の女性の人生として読む。中国社会を理解するための必読書。",
-      "selectionReasonJa": "中国現代史を三世代の女性から描き、世界で最も読まれた中国ノンフィクション。",
+      "descriptionJa": "著者ユン・チアンは、軍閥の時代に生きた祖母、革命に加わった母、それぞれの選択の影響を受けて育った自分の人生をたどる。時代の変化は制度や政治家だけでなく、世代ごとに家族が何を伝え、何を語れなくなるかから見えてくる。中国の歴史の概説というより、三世代の家族を通じた回想。",
+      "whyReadJa": "毛沢東時代だけを扱う本ではない。祖母と母と娘の場面を比べ、同じ家族でも、世代によって選択の幅がどう違ったかを見ると読みやすい。邦訳『ワイルド・スワン』は土屋京子訳。",
+      "selectionReasonJa": "祖母・母・娘の三世代を通して、20世紀中国の変化を家族の内側から振り返る。",
       "tags": [
         "中国",
         "歴史",
@@ -2213,8 +2281,18 @@
         "自伝"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/6809006-L.jpg",
-      "descriptionEn": "Through the lives of three generations of women in one Chinese family — grandmother, mother, and the author herself — Jung Chang tells the modern history of China from the Mao era to the reforms. The finest nonfiction on China, with over ten million copies sold worldwide.",
-      "whyReadEn": "Chinese modern history read as the lives of three women. Essential reading for understanding Chinese society."
+      "descriptionEn": "Jung Chang follows her grandmother in the warlord era, her mother through the revolution, and her own upbringing. The changing options open to each woman make this a family memoir as well as a view of twentieth-century China.",
+      "whyReadEn": "Read it as the history one family lived through, not a survey of all Chinese experiences. Notice what was newly possible for each generation and what remained difficult to say.",
+      "sources": [
+        {
+          "label": "HarperCollins：英語版・三世代の範囲",
+          "url": "https://www.harperreach.com/products/wild-swans-three-daughters-of-china-jung-chang-9780007463404/"
+        },
+        {
+          "label": "CiNii Books：講談社の土屋京子訳",
+          "url": "https://ci.nii.ac.jp/ncid/BN08705388"
+        }
+      ]
     }
   ]
 }

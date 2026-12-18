@@ -970,8 +970,8 @@
       "genre": [
         "小説"
       ],
-      "descriptionJa": "永遠の美を願った青年ドリアン・グレイ。彼の肖像画が代わりに老い、彼は罪の美しさに溺れていく。耽美と道徳、美と堕落をめぐる、ワイルド唯一の長編小説。鋭い警句の連続で読ませる。",
-      "whyReadJa": "「美」と「善」の分裂を、ゴシックの形で描いた傑作。ポップカルチャーのあらゆる「美の堕落」物語の原型。",
+      "descriptionJa": "青年ドリアンの外見は若いままなのに、人目から隠した肖像には変化が積み重なる。人を見るときに私たちが何を手がかりにするのか、外見からわからない行いを誰が引き受けるのかを考えさせる。1890年の雑誌掲載版と、ワイルドが章を加えて改稿した1891年の単行本版がある。",
+      "whyReadJa": "物語の仕掛けを追うならどちらの版でも始められる。台詞や登場人物の関係を詳しく比べたいなら、訳本がどちらを底本にしているかを先に確かめると、記憶の違いを誤訳と取り違えずにすむ。",
       "tags": [
         "イギリス文学",
         "ゴシック",
@@ -979,11 +979,21 @@
         "19世紀"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/14314858-L.jpg",
-      "selectionReasonJa": "美と堕落をめぐる、ワイルド唯一の長編。耽美文学の頂点。",
+      "selectionReasonJa": "本人の見た目と肖像に残るものが別々に変わる。読む版の違いにも注目したい小説。",
       "titleEn": "The Picture of Dorian Gray",
-      "descriptionEn": "Young Dorian Gray wishes for eternal beauty. His portrait ages in his place, and he drowns in the beauty of sin. Wilde's only novel, on aestheticism and morality, beauty and corruption—and one that keeps you turning pages with its razor-sharp epigrams.",
-      "whyReadEn": "A masterpiece that renders the split between 'beauty' and 'goodness' in gothic form. The prototype of every 'fall through beauty' story in pop culture.",
-      "asin": "B0H6C74NNZ"
+      "descriptionEn": "Dorian's appearance stays young while his hidden portrait accumulates changes. The story asks what appearances let others miss, and who bears the consequences. Wilde's 1890 magazine text and the revised, expanded 1891 book version are not the same text.",
+      "whyReadEn": "Either version gives you the central premise. Before comparing speeches or relationships between characters, check which version your edition or translation uses.",
+      "asin": "B0H6C74NNZ",
+      "sources": [
+        {
+          "label": "英国図書館：1890年掲載と1891年改稿の来歴",
+          "url": "https://www.britishlibrary.cn/en/works/picture-of-dorian-gray/"
+        },
+        {
+          "label": "Morgan Library：物語の原稿と複数の版",
+          "url": "https://www.themorgan.org/collection/oscar-wilde/the-picture-of-dorian-gray?page=1"
+        }
+      ]
     },
     {
       "slug": "the-wardrobe",
@@ -1014,7 +1024,7 @@
     {
       "slug": "the-bell-jar",
       "title": "The Bell Jar",
-      "titleJa": "鐘の壺",
+      "titleJa": "ベル・ジャー",
       "author": "Sylvia Plath",
       "authorJa": "シルヴィア・プラス",
       "country": "アメリカ",
@@ -1022,8 +1032,8 @@
       "genre": [
         "小説"
       ],
-      "descriptionJa": "天才詩人プラスが自伝的に描く、少女の精神の瓦解。才能ある女性が、社会の「ガラスの壺」に押し込められ、息ができなくなる。フェミニズム文学の古典にして、最も痛切な語りの一つ。",
-      "whyReadJa": "「女性であること」と「生きること」の葛藤を、半自伝として描いた古典。",
+      "descriptionJa": "作家を志すエスターは、1950年代のニューヨークで雑誌社の実習に参加する。将来への期待と、周囲が女性に求める生き方が噛み合わず、心の不調に直面する。プラス自身の経験が素材でも、語り手の体験をそのまま作者の伝記にはできない。1963年の初版はヴィクトリア・ルーカスの筆名で出た。",
+      "whyReadJa": "後の詩集『エアリアル』と混同せず、エスターの語りが期待される人生をどんなふうに見直すかを追いたい。邦訳は青柳祐美子訳『ベル・ジャー』。個別の症状を知るための資料ではなく小説。",
       "tags": [
         "フェミニズム",
         "精神",
@@ -1031,10 +1041,24 @@
         "自伝"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/8477115-L.jpg",
-      "selectionReasonJa": "フェミニズム文学の古典。天才詩人プラスが描く、女性の精神の瓦解。",
+      "selectionReasonJa": "雑誌社で働き始めたエスターの目から、選べるはずの将来が狭くなる感覚を描く。",
       "titleEn": "The Bell Jar",
-      "descriptionEn": "The autobiographical account, by a genius poet, of a young woman's mental collapse. A talented woman, pressed under society's 'glass bell jar,' finds she cannot breathe. A classic of feminist literature and one of its most piercing narratives.",
-      "whyReadEn": "A half-autobiographical classic of the conflict between 'being a woman' and 'living.'"
+      "descriptionEn": "Esther Greenwood hopes to become a writer and wins a magazine placement in 1950s New York. The future she imagined begins to conflict with what others expect of her, and she faces mental distress. The novel draws on life but is not a literal biography. The 1963 first edition used the name Victoria Lucas.",
+      "whyReadEn": "Read Esther’s voice separately from Plath’s biography and later poetry. The book is a novel about experience and expectation, not a clinical reference.",
+      "sources": [
+        {
+          "label": "Faber：作品紹介・1963年の筆名",
+          "url": "https://www.faber.co.uk/product/9780571308408-the-bell-jar-hardback-edition/"
+        },
+        {
+          "label": "河出書房新社：青柳祐美子訳『ベル・ジャー』",
+          "url": "https://www.kawade.co.jp/np/isbn/9784309204017/"
+        },
+        {
+          "label": "スコットランド国立図書館：筆名と主人公の区別",
+          "url": "https://blog.nls.uk/sylvia-plaths-the-bell-jar-was-originally-published-under-a-pen-name/"
+        }
+      ]
     },
     {
       "slug": "the-collected-poems-of-sylvia-plath",
@@ -1386,8 +1410,8 @@
       "genre": [
         "小説"
       ],
-      "descriptionJa": "二人の写本屋が、相続した田舎で知識のすべてに挑戦するが、すべて失敗する。人間の知性へのあくなき不信を、ユーモアと皮肉で描く、フローベール晩年の狂気の傑作。",
-      "whyReadJa": "「知識」と「人間の愚かさ」をめぐる、空前のコメディ。",
+      "descriptionJa": "パリで書類を写す仕事をしていた二人が、相続を機に田舎へ移る。農業や化学を本で学んでは試し、著者同士が違うことを言うたび、次の分野へ移っていく。完成した物語が二人を断罪するのではない。フローベールの死で小説は未完に終わり、1881年に刊行された。",
+      "whyReadJa": "何を学んだかだけでなく、知識を試すときに条件を調べたか、うまくいかないと別の本に飛びつかないかを見ると面白い。版に入る草稿や関連資料を、完成済みの小説の続きと取り違えないようにしたい。",
       "tags": [
         "フランス文学",
         "ユーモア",
@@ -1395,11 +1419,21 @@
         "19世紀"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/10735314-L.jpg",
-      "selectionReasonJa": "「知識」と「人間の愚かさ」をめぐる、フローベール晩年の空前のコメディ。",
+      "selectionReasonJa": "知識を集めることと、それを使えることのずれ。1881年に死後刊行された未完小説。",
       "titleEn": "Bouvard and Pécuchet",
-      "descriptionEn": "Two copy clerks, having inherited a country estate, try their hand at every branch of knowledge—and fail at all of them. With humor and irony, Flaubert's late mad masterpiece renders an unrelenting distrust of human intelligence.",
-      "whyReadEn": "An unprecedented comedy about 'knowledge' and 'human folly.'",
-      "asin": "B0H7CP82K5"
+      "descriptionEn": "Two Parisian copy clerks move to the country and try what they read in books about farming, chemistry and other fields. They run into contradictory advice and keep turning to a new subject. Flaubert left the novel incomplete; it was published after his death in 1881.",
+      "whyReadEn": "Notice what the men do when books disagree and their efforts go wrong. If an edition includes notes or plans, distinguish those materials from the written novel.",
+      "asin": "B0H7CP82K5",
+      "sources": [
+        {
+          "label": "フランス国立図書館：1881年版の書誌",
+          "url": "https://catalogue.bnf.fr/ark%3A/12148/cb32110099x"
+        },
+        {
+          "label": "ルーアン大学：残稿と生前・死後刊行の区別",
+          "url": "https://publis-shs.univ-rouen.fr/ceredi/867.html"
+        }
+      ]
     },
     {
       "slug": "the-moby-dick",

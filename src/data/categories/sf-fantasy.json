@@ -1975,7 +1975,7 @@
       "slug": "folding-beijing",
       "title": "北京折叠",
       "titleEn": "Folding Beijing",
-      "titleJa": "北京折りたたみ",
+      "titleJa": "折りたたみ北京",
       "author": "Hao Jingfang",
       "authorJa": "郝景芳",
       "country": "中国",
@@ -1984,9 +1984,9 @@
         "小説",
         "SF"
       ],
-      "descriptionJa": "未来の北京。都市は三つの空間に折りたたまれ、24時間ごとに交代する。富裕層の住む第一空間、中産階級の第二空間、労働者の第三空間。ヒューゴー賞受賞の、格差を描く中国SF。",
-      "whyReadJa": "アジア人女性初のヒューゴー賞受賞。SFで現代中国の格差を問う、注目の中国SF。",
-      "selectionReasonJa": "ヒューゴー賞受賞。中国の格差をSFで描き、世界のSFシーンを変えた。",
+      "descriptionJa": "未来の北京では、三つの地区が同じ土地を交代で使う。48時間のうち第一空間は24時間、第二空間は16時間、第三空間は夜の8時間。人口が最も多い地区に、いちばん短い時間が割り当てられる。第三空間でごみの選別をする老刀（ラオ・ダオ）は、育てている娘の幼稚園代を稼ぐため、別の空間に手紙を届ける仕事を引き受ける。",
+      "whyReadJa": "家賃や給料だけでなく、いつ街を使えるかにも格差があったらどうなるか。手紙を運ぶ老刀の目を通して、同じ都市でも住民の一日がどれほど違うのかが見えてくる。日本語では大谷真弓訳が早川書房の同名アンソロジー（ISBN 9784153350366）に入っている。",
+      "selectionReasonJa": "郝景芳の中短編。ケン・リュウ訳の英語版が2016年ヒューゴー賞中短編部門（Best Novelette）を受賞。時間そのものを分けて使う都市の発想が、格差の見え方を変える。",
       "tags": [
         "SF",
         "中国",
@@ -1994,8 +1994,26 @@
         "ヒューゴー賞"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/10856414-L.jpg",
-      "descriptionEn": "In a future Beijing, the city folds into three layers that rotate every twenty-four hours: First Space for the wealthy, Second Space for the middle class, and Third Space, where the workers live underground. When a Third Space dweller crosses the boundary to save his daughter, the machinery of inequality is exposed. Hugo Award-winning Chinese science fiction about class and division.",
-      "whyReadEn": "The first Hugo Award won by an Asian woman. Science fiction confronting inequality in contemporary China—a sharp, moving, and essential read. A novella that speaks to every divided city."
+      "descriptionEn": "In a future Beijing, three districts take turns occupying the same ground. In each 48-hour cycle, First Space gets 24 hours, Second Space 16, and Third Space just eight, all at night. The most populous district gets the least time. Lao Dao sorts waste in Third Space. To pay for his daughter’s kindergarten, he takes a job carrying a letter across the boundaries.",
+      "whyReadEn": "What if a city distributed time as unequally as money or housing? Lao Dao’s errand lets the reader compare what a day affords in each district. Ken Liu’s published English translation won the 2016 Hugo Award for Best Novelette; Mayumi Otani’s Japanese translation is in Hayakawa’s anthology of the same title.",
+      "sources": [
+        {
+          "label": "Uncanny Magazine：ケン・リュウ訳の全文",
+          "url": "https://www.uncannymagazine.com/article/folding-beijing-2/"
+        },
+        {
+          "label": "Hugo Awards公式：2016年 Best Novelette",
+          "url": "https://www.thehugoawards.org/2016/"
+        },
+        {
+          "label": "早川書房：日本語版の収録先（ISBN 9784153350366）",
+          "url": "https://www.hayakawa-online.co.jp/shop/g/g0000235036/"
+        },
+        {
+          "label": "CiNii Books：収録目次と翻訳者・大谷真弓",
+          "url": "https://ge.nii.ac.jp/ncid/BB25572366"
+        }
+      ]
     },
     {
       "slug": "the-girl-who-leapt-through-time",

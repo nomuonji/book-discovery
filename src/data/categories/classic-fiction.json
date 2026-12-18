@@ -645,7 +645,7 @@
     {
       "slug": "wide-sargasso-sea",
       "title": "Wide Sargasso Sea",
-      "titleJa": "藻の海の広いサルガッソー海",
+      "titleJa": "サルガッソーの広い海",
       "author": "Jean Rhys",
       "authorJa": "ジーン・リース",
       "country": "イギリス",
@@ -653,8 +653,8 @@
       "genre": [
         "小説"
       ],
-      "descriptionJa": "『ジェイン・エア』の屋根裏の狂女アントワネット——彼女は本当は誰だったのか。19世紀のカリブ海、クレオールの女性が愛と植民地の暴力のなかで壊れていく過程を描く。植民地文学の視点を文学史に刻んだ記念碑的転覆作。",
-      "whyReadJa": "「語られなかった側の物語」を書くとはどういうことか。ポストコロニアル文学の先駆けとして必読。",
+      "descriptionJa": "『ジェイン・エア』で他人の言葉を通して知らされるロチェスターの最初の妻。その人物を出発点に、ジーン・リースは19世紀のカリブ海から物語を書き直す。主人公は白人クレオールのアントワネット・コズウェイ。イギリスから来た男との結婚を機に、自分が何者かを他人に決められていく。",
+      "whyReadJa": "『ジェイン・エア』を読んでいなくても、アントワネットの側から読み始められる。読み比べるなら、同じ妻の立場に置かれた女性について、誰が話すのか、誰の名前で呼ばれるのかを追うと違いが見えやすい。日本語版は小沢瑞穂訳、みすず書房。",
       "tags": [
         "ポストコロニアル",
         "イギリス文学",
@@ -662,10 +662,20 @@
         "カリブ"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/9269373-L.jpg",
-      "selectionReasonJa": "『ジェイン・エア』の屋根裏の妻を主人公にした、ポストコロニアル文学の先駆け。",
+      "selectionReasonJa": "『ジェイン・エア』で語られなかった女性の側から、結婚・名前・植民地での帰属を描く小説。",
       "titleEn": "Wide Sargasso Sea",
-      "descriptionEn": "Antoinette, the madwoman in the attic of Jane Eyre—who was she really? In the 19th-century Caribbean, a Creole woman breaks apart amid love and the violence of colonialism. A monumental act of subversion that inscribed the colonized perspective into literary history.",
-      "whyReadEn": "What does it mean to write 'the story of the side that was never told'? Essential reading as a pioneer of postcolonial literature."
+      "descriptionEn": "Jean Rhys reimagines the first Mrs Rochester of Jane Eyre as Antoinette Cosway, a white Creole woman in the nineteenth-century Caribbean. Her marriage to an Englishman exposes how precarious her place is and how much power other people have over the way she is named and understood.",
+      "whyReadEn": "You can start with Antoinette without having read Jane Eyre. If you read both, notice who gets to tell the first wife's story and what name she is given.",
+      "sources": [
+        {
+          "label": "Penguin Classics：作品紹介",
+          "url": "https://www.penguin.co.uk/books/57281/wide-sargasso-sea-by-jean-rhys-edited-with-an-introduction-and-notes-by-angela-smith/9780141182858"
+        },
+        {
+          "label": "CiNii Books：小沢瑞穂訳『サルガッソーの広い海』",
+          "url": "https://ci.nii.ac.jp/ncid/BA38670826"
+        }
+      ]
     },
     {
       "slug": "the-golden-notebook",
@@ -1029,7 +1039,7 @@
     {
       "slug": "the-collected-poems-of-sylvia-plath",
       "title": "Ariel",
-      "titleJa": "アリエル",
+      "titleJa": "エアリアル",
       "author": "Sylvia Plath",
       "authorJa": "シルヴィア・プラス",
       "country": "アメリカ",
@@ -1037,8 +1047,8 @@
       "genre": [
         "詩"
       ],
-      "descriptionJa": "死後に発表されたプラスの詩集。激しい情熱と鋭い痛みが、独特の韻律で炸裂する。20世紀英語詩の最高到達点の一つとして、詩の歴史を変えた。",
-      "whyReadJa": "英語詩の金字塔。プラスの世界を、詩の形で直接体験したい人に。",
+      "descriptionJa": "シルヴィア・プラスの死後、1965年に刊行された詩集。初版を編集したテッド・ヒューズは、プラスが残した原稿から収録作と配列を変えた。2004年の復元版は、娘のフリーダ・ヒューズが序文を寄せ、作者自身の選び方と順序を戻した。同じ題名でも、どの版を開くかで詩の並びは違う。",
+      "whyReadJa": "詩集を一冊として読むなら、最初と最後にどの詩が置かれるかも読みどころ。1965年版と原稿順を戻した復元版を区別すると、個々の詩だけでなく章立てのような「配列」の働きが見えてくる。日本語には徳永暢三訳『エアリアル』がある。",
       "tags": [
         "詩",
         "アメリカ文学",
@@ -1046,10 +1056,24 @@
         "20世紀"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/33279-L.jpg",
-      "selectionReasonJa": "20世紀英語詩の最高到達点。プラスの死後発表の詩集で、詩の歴史を変えた。",
+      "selectionReasonJa": "1965年の刊行版と2004年の復元版で、収録と配列の違いを読める詩集。",
       "titleEn": "Ariel",
-      "descriptionEn": "Plath's poetry collection published after her death. Fierce passion and sharp pain detonate in a distinctive rhythm. One of the highest achievements of 20th-century English-language poetry, it changed the history of poetry.",
-      "whyReadEn": "A landmark of English poetry. For those who want to experience Plath's world directly in poetic form."
+      "descriptionEn": "Plath’s posthumous 1965 collection was edited by Ted Hughes, who changed the selection and order of her manuscript. The 2004 restored edition, introduced by Frieda Hughes, reinstates Plath’s arrangement. Ariel is a distinct collection, not the later Collected Poems.",
+      "whyReadEn": "For a first reading, note which edition you have. Comparing the poems chosen to open and close the collection shows what an editor's arrangement can change without altering a single poem.",
+      "sources": [
+        {
+          "label": "Faber：1965年刊の詩集と復元版",
+          "url": "https://www.faber.co.uk/author/sylvia-plath/"
+        },
+        {
+          "label": "Smith College：著者原稿と1965年版・2004年復元版",
+          "url": "https://new.smith.edu/news-events/news/girl-train"
+        },
+        {
+          "label": "国立国会図書館：徳永暢三訳『エアリアル』",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001273879"
+        }
+      ]
     },
     {
       "slug": "the-awakening",
@@ -1281,7 +1305,7 @@
     {
       "slug": "the-bel-ami",
       "title": "Bel-Ami",
-      "titleJa": "女の一生",
+      "titleJa": "ベラミ",
       "author": "Guy de Maupassant",
       "authorJa": "ギ・ド・モーパッサン",
       "country": "フランス",
@@ -1289,8 +1313,8 @@
       "genre": [
         "小説"
       ],
-      "descriptionJa": "貧しい元軍人デュロワは、女性たちを踏み台にしてパリ社交界をのし上がる。野心と美と権力——モーパッサンの、シニカルで痛快な出世物語。",
-      "whyReadJa": "「成り上がり」を描く風刺小説の名作。権力のリアリズム。",
+      "descriptionJa": "パリで金に困っていた元軍人ジョルジュ・デュロワは、旧友のつてで新聞社に入る。執筆の助けや社交界とのつながりを得て、取材と人脈を出世の足場にする。『ベラミ』はその上昇を描く1885年の小説で、ジャンヌの結婚生活を描く同じ作者の『女の一生』（Une vie）とは別作品。",
+      "whyReadJa": "デュロワの機転だけでなく、彼の記事を誰が手伝い、誰が社交の場に通すのかを追いたい。本人に帰される成功と、それを支える他人の仕事のずれが、新聞社と上流社会を読む手がかりになる。",
       "tags": [
         "フランス文学",
         "出世",
@@ -1298,10 +1322,32 @@
         "19世紀"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/997432-L.jpg",
-      "selectionReasonJa": "成り上がりを描く風刺小説の名作。権力のリアリズム。",
+      "selectionReasonJa": "パリの新聞社を足場に出世する男の物語。『女の一生』とは別作品。",
       "titleEn": "Bel-Ami",
-      "descriptionEn": "Duroy, a poor former soldier, climbs the ranks of Parisian high society by using women as stepping stones. Ambition, beauty, and power—Maupassant's cynical, exhilarating tale of social ascent.",
-      "whyReadEn": "A famous satire of 'social climbing.' The realism of power."
+      "descriptionEn": "Broke and living in Paris, former soldier Georges Duroy enters journalism through an old acquaintance. As he moves up, his writing and new connections depend on people whose help is less visible than his success. Bel-Ami (1885) is not Maupassant’s Une vie, which follows Jeanne’s marriage and family life.",
+      "whyReadEn": "Look at who helps Duroy write and who gives him access to new circles. His rise reveals how journalism and social power feed each other.",
+      "sources": [
+        {
+          "label": "KADOKAWA：邦訳『ベラミ』",
+          "url": "https://www.kadokawa.co.jp/product/201002000122/"
+        },
+        {
+          "label": "Gallica：1885年の連載原文と解説",
+          "url": "https://gallica.bnf.fr/selections/fr/html/bel-ami-en-feuilleton"
+        },
+        {
+          "label": "新潮社：別作品『女の一生』",
+          "url": "https://www.shinchosha.co.jp/book/201401/"
+        },
+        {
+          "label": "CiNii Books：『女の一生』の原題 Une vie",
+          "url": "https://ci.nii.ac.jp/ncid/BB10193874"
+        },
+        {
+          "label": "Project Gutenberg：仏語原文『Bel-Ami』",
+          "url": "https://www.gutenberg.org/ebooks/57430"
+        }
+      ]
     },
     {
       "slug": "the-stendhal-red-and-black",

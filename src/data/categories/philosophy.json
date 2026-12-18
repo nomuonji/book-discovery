@@ -1666,7 +1666,7 @@
     {
       "slug": "the-essential-political",
       "title": "The Essential Political",
-      "titleJa": "政治的なものの本質",
+      "titleJa": "政治的なものの概念",
       "author": "Carl Schmitt",
       "authorJa": "カール・シュミット",
       "country": "ドイツ",
@@ -1675,8 +1675,8 @@
         "哲学",
         "政治思想"
       ],
-      "descriptionJa": "「政治的なものの基準は味方と敵の区別にある」。主権とは例外状態を決定する者であるという「友敵理論」は、政治思想史上最も刺激的で議論を呼んだテーゼ。アガンベンやムフが参照する現代政治理論の源泉。",
-      "whyReadJa": "リベラルな政治観の対極にある、現実主義的な政治理論。『ホモ・サケル』のアガンベンが強く影響を受けた書。",
+      "descriptionJa": "シュミットは、善と悪や個人的な好き嫌いではなく、集団が互いを味方と敵として区別する可能性に「政治的なもの」の基準を置く。これは政治の捉え方を示す論争的な議論だ。例外状態を誰が決定するかという主権の定式は、別著『政治神学』の議論として読み分けたい。",
+      "whyReadJa": "用語が似ていても、対立が何を政治的にするかという問いと、例外時の決定権がどこにあるかという問いは同じではない。岩波文庫の権左武志訳は1932年版と1933年版の両方を収め、版による議論の変化を追える。",
       "tags": [
         "政治哲学",
         "主権",
@@ -1684,10 +1684,24 @@
         "ドイツ"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/1148661-L.jpg",
-      "selectionReasonJa": "「友敵理論」で政治の本質を問う、シュミットの刺激的な主著。",
+      "selectionReasonJa": "友と敵の区別を政治の基準とする議論。例外状態の主権論とは別著。",
       "titleEn": "The Concept of the Political",
-      "descriptionEn": "The specific political distinction is that between friend and enemy. Schmitt's friend-enemy theory, and his claim that sovereignty is decided by the one who decides the exception, are among the most provocative and debated theses in the history of political thought. The source that Agamben, Mouffe, and countless others draw on, it remains essential for understanding the darker currents of twentieth and twenty-first century politics.",
-      "whyReadEn": "A realistic political theory at the opposite pole from liberal views of politics, and the book that most strongly influenced Agamben of Homo Sacer. Disturbing and clear-sighted in equal measure. Essential for anyone who wants to take politics seriously."
+      "descriptionEn": "Schmitt proposes a controversial criterion for the political: the possibility of groups distinguishing friend from enemy, not ordinary personal dislike or a division between good and evil. His formulation of sovereignty in terms of deciding on the exception belongs to the separate work Political Theology.",
+      "whyReadEn": "Separate what makes a conflict political from who can decide an exception. The Iwanami Japanese edition makes comparison possible by presenting the 1932 and 1933 versions.",
+      "sources": [
+        {
+          "label": "岩波文庫の版・目次：国立国会図書館",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I032285267"
+        },
+        {
+          "label": "University of Chicago Press：The Concept of the Political",
+          "url": "https://press.uchicago.edu/ucp/books/book/chicago/C/bo5458073.html"
+        },
+        {
+          "label": "University of Chicago Press：別著 Political Theology の第1章",
+          "url": "https://press.uchicago.edu/ucp/books/book/chicago/P/bo3649910.html"
+        }
+      ]
     },
     {
       "slug": "the-origins-of-social",

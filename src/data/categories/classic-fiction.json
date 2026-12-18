@@ -1582,7 +1582,7 @@
     {
       "slug": "the-red-badge-of-courage",
       "title": "The Red Badge of Courage",
-      "titleJa": "赤い勇敢章",
+      "titleJa": "赤い武功章",
       "author": "Stephen Crane",
       "authorJa": "スティーヴン・クレイン",
       "country": "アメリカ",
@@ -1591,8 +1591,8 @@
         "小説",
         "戦争"
       ],
-      "descriptionJa": "南北戦争に出征した若者ヘンリーの、恐怖と臆病、そして勇気への目覚め。戦場の心理をリアルに描いた、戦争文学の先駆け。",
-      "whyReadJa": "「戦場の心理」を描いた、戦争文学の原点。",
+      "descriptionJa": "米国の南北戦争を舞台に、若い兵士ヘンリー・フレミングの目を通して、思い描いていた勇気と実際に感じる恐怖のずれを描く。傷のある兵士を見て、自分にも勇気の証がほしいと思うヘンリー。題名の「赤い武功章」は、その傷を勲章のように見てしまう彼の言葉だ。",
+      "whyReadJa": "戦争全体の歴史より、人が自分の臆病さにどう説明をつけ、仲間にどう見られたがるかを追う小説。ヘンリーの言い分と、その前後に実際に起きたことを読み分けると、勇気だけの物語にはならない。",
       "tags": [
         "アメリカ文学",
         "戦争",
@@ -1600,10 +1600,20 @@
         "19世紀"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/8236915-L.jpg",
-      "selectionReasonJa": "戦場の心理を描いた、戦争文学の原点。",
+      "selectionReasonJa": "勇気を証明したい若い兵士と、実際の恐怖のずれを描く小説。",
       "titleEn": "The Red Badge of Courage",
-      "descriptionEn": "Henry, a young man who enlists in the Civil War, awakens to fear, cowardice, and courage. A forerunner of war literature that realistically renders the psychology of the battlefield.",
-      "whyReadEn": "The origin of war literature, depicting 'battlefield psychology.'"
+      "descriptionEn": "Stephen Crane follows a young soldier, Henry Fleming, through the gap between the courage he imagines and the fear he actually feels. When Henry looks at wounded men, he treats a wound as a kind of badge. The title captures his desire for visible proof of courage.",
+      "whyReadEn": "This is a novel about how a person accounts for his own fear and wants others to see him, not an account of the whole Civil War. Compare Henry’s explanations with what the narrative shows.",
+      "sources": [
+        {
+          "label": "Project Gutenberg：クレインの英語原文",
+          "url": "https://www.gutenberg.org/ebooks/73"
+        },
+        {
+          "label": "国立国会図書館：西田実訳『赤い武功章』",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000001273517"
+        }
+      ]
     },
     {
       "slug": "the-last-of-the-mohicans",
@@ -1955,9 +1965,9 @@
         "哲学",
         "ノンフィクション"
       ],
-      "descriptionJa": "「考える」とは何か。アーレントが未完のまま遺した、精神の三部作（思考・意志・判断）。全体主義の経験を踏まえ、人間の精神活動を根源から問う、晩年の金字塔。",
-      "whyReadJa": "『全体主義の起源』『人間の条件』と並ぶ、アーレント思想の集大成。哲学と政治の交点。",
-      "selectionReasonJa": "アーレントの晩年の主著。20世紀政治哲学の金字塔として、非英語圏の女性思想家を代表する。",
+      "descriptionJa": "ハンナ・アーレントは、何が起きているかを認識することと、起きたことの意味を考えることの違いから、精神の働きを論じる。「思考」「意志」「判断」の三部を構想したが、まとまった草稿が残るのは「思考」と「意志」の二部。「判断」は題扉が残るだけで、完成した第三部が読めるわけではない。",
+      "whyReadJa": "三部が書かれたと考えると、別に刊行されている講義資料と混同しやすい。「思考」から読むなら、知識を得る作業と、その意味を問い続ける作業を区別すると議論を追いやすい。",
+      "selectionReasonJa": "構想は三部、残った本文は二部。思考と意志を論じるアーレント晩年の著作。",
       "tags": [
         "哲学",
         "政治哲学",
@@ -1965,9 +1975,15 @@
         "精神"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/116286-L.jpg",
-      "descriptionEn": "What does it mean to 'think'? Arendt's uncompleted trilogy on the life of the mind—thinking, willing, and judging. Drawing on the experience of totalitarianism, it questions the fundamental activities of the human mind. The masterwork of her later years.",
-      "whyReadEn": "Alongside The Origins of Totalitarianism and The Human Condition, the synthesis of Arendt's thought. The intersection of philosophy and politics.",
-      "asin": "B0GDY1H5Z4"
+      "descriptionEn": "Arendt distinguishes knowing facts from asking what they mean. She planned three parts for The Life of the Mind. She left complete drafts of Thinking and Willing, but only the title page of Judging, not the text of a third part.",
+      "whyReadEn": "Do not mistake separate lectures on judgment for a completed third part. A starting point for Thinking is the difference between acquiring knowledge and asking what an experience means.",
+      "asin": "B0GDY1H5Z4",
+      "sources": [
+        {
+          "label": "Wallstein：残存タイプ原稿を収める批判校訂版",
+          "url": "https://www.wallstein-verlag.de/9783835330276-the-life-of-the-mind.html"
+        }
+      ]
     },
     {
       "slug": "julys-people",

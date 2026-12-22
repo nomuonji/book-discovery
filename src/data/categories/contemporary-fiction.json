@@ -150,7 +150,7 @@
         "歴史"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/8081171-L.jpg",
-      "descriptionJa": "18世紀ガーナ——奴隷貿易でアメリカに売られた姉と、奴隷商人と結婚した妹。その子孫たちの300年にわたる物語を、一世代一章で紡ぐ壮大なデビュー作。アフリカとアメリカ、自由と束縛、記憶と忘却が交錯する。全米図書賞候補、26歳の新星が書いたアフリカン・ディアスポラの叙事詩。",
+      "descriptionJa": "18世紀のガーナで生まれた異母姉妹エフィアとエシは、奴隷貿易によって別々の人生を歩む。エフィアはイギリス人と結婚し、エシは奴隷として売られてアメリカへ送られる。二人の子孫をたどり、ガーナとアメリカにまたがる三百年を描く。著者ヤア・ジャシは、2016年にNational Book Foundationの「5 Under 35」に選ばれた。",
       "whyReadJa": "『崩れゆく絆』（アチェベ）と『世界と僕のあいだで』（コーツ）を繋ぐ、アフリカからアメリカへの300年の架け橋。歴史が個人にどう刻まれるかを物語る力作。",
       "tags": [
         "アフリカ文学",
@@ -160,8 +160,18 @@
       ],
       "selectionReasonJa": "300年の奴隷制の遺産を一族の物語で描く、ジャシのデビュー作。",
       "titleEn": "Homegoing",
-      "descriptionEn": "Eighteenth-century Ghana: an elder sister is sold into the American slave trade, while her younger sister marries a white slaver. From this fork in the road, the novel traces their descendants across three hundred years, one generation per chapter, from the dungeons of Cape Coast to the coal mines of the American South and beyond. A National Book Award finalist, this epic of the African diaspora was written by a rising star of twenty-six.",
-      "whyReadEn": "A three-hundred-year bridge from Africa to America, connecting Achebe's Things Fall Apart to Coates's Between the World and Me. A powerful work that shows precisely how history is inscribed on individual lives, one generation after another, and how the past never really lets anyone go."
+      "descriptionEn": "Half-sisters Effia and Esi, born in eighteenth-century Ghana, are separated by the slave trade. Effia is married to an Englishman; Esi is sold into slavery and shipped to America. The novel follows their descendants across three hundred years and two continents. Yaa Gyasi was named a 2016 National Book Foundation 5 Under 35 honoree.",
+      "whyReadEn": "A three-hundred-year bridge from Africa to America, connecting Achebe's Things Fall Apart to Coates's Between the World and Me. A powerful work that shows precisely how history is inscribed on individual lives, one generation after another, and how the past never really lets anyone go.",
+      "sources": [
+        {
+          "label": "National Book Foundation: Homegoing — 5 Under 35 2016 honoree and book description",
+          "url": "https://www.nationalbook.org/books/homegoing/"
+        },
+        {
+          "label": "National Book Foundation: 5 Under 35 2016",
+          "url": "https://www.nationalbook.org/awards-prizes/5-under-35-2016/"
+        }
+      ]
     },
     {
       "slug": "the-underground-railroad",
@@ -248,8 +258,8 @@
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/7909378-L.jpg",
       "asin": "430920743X",
-      "descriptionJa": "リンカーン大統領の11歳の息子が病死し、父親は墓に何度も足を運んで遺体を抱きしめた——この史実を元に、墓地に閉じ込められた霊魂たちの声だけで構成された異形の小説。ブッカー賞受賞。生者と死者の対話から浮かび上がる、喪失と愛の物語。前代未聞の語りが生み出す感動。",
-      "whyReadJa": "現代アメリカ文学の最高の実験。語りがこんなに自由でいいのかと驚く。ジョーン・ディディオン『悲しみにある者は』と対になる、もう一つの「喪の文学」。",
+      "descriptionJa": "1862年、リンカーンの息子ウィリーが亡くなり、墓地に葬られる。父が悲しみに沈むその夜、物語は生者と死者の境にある世界へ移る。史実を土台にしつつ、語りは霊魂だけでなく複数の声が交錯する。2017年ブッカー賞受賞作。",
+      "whyReadJa": "物語を一人の主人公の視点で追う小説とは違う読み心地を試したい人へ。ジョーン・ディディオン『悲しみにある者は』と並べると、喪失を回想録と実験小説がどう描き分けるか比べられる。",
       "tags": [
         "実験小説",
         "ブッカー賞",
@@ -258,8 +268,14 @@
       ],
       "selectionReasonJa": "霊魂たちの声だけで構成された、ブッカー賞受賞の実験文学。",
       "titleEn": "Lincoln in the Bardo",
-      "descriptionEn": "When Abraham Lincoln's eleven-year-old son Willie dies in 1862, the president repeatedly visits the crypt to embrace the body. From this historical fact, Saunders constructs an unorthodox novel narrated entirely by the ghosts trapped in the Georgetown cemetery, whose chattering, overlapping voices form a strange chorus. A Booker Prize winner. From the dialogue between the living and the dead emerges a moving story of loss, grief, and love, created through a narrative mode never seen before.",
-      "whyReadEn": "The finest experiment in contemporary American literature. You will marvel that narration can be this free, this inventive, and this moving. Read together with Joan Didion's The Year of Magical Thinking, it forms a second literature of mourning—one that finds grace inside the chaos of grief."
+      "descriptionEn": "In February 1862, eleven-year-old Willie Lincoln is buried in a Georgetown cemetery. That night, his grieving father walks the graveyard. Building on this historical event, Saunders moves between the living and the dead; the narration is a chorus of voices, not ghosts alone. The novel won the 2017 Booker Prize.",
+      "whyReadEn": "For readers open to a story told by a chorus rather than a single point of view. Read alongside Joan Didion's The Year of Magical Thinking to compare how a memoir and an experimental novel approach grief.",
+      "sources": [
+        {
+          "label": "The Booker Prizes: Lincoln in the Bardo — synopsis and 2017 prize",
+          "url": "https://thebookerprizes.com/the-booker-library/books/lincoln-in-the-bardo"
+        }
+      ]
     },
     {
       "slug": "outline",

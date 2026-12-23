@@ -202,7 +202,7 @@
     {
       "slug": "my-struggle-book-one",
       "title": "Min kamp. Første bok",
-      "titleJa": "わが闘争 第一巻",
+      "titleJa": "わが闘争　父の死",
       "author": "Karl Ove Knausgård",
       "authorJa": "カール・オーヴェ・クナウスゴール",
       "country": "ノルウェー",
@@ -213,18 +213,28 @@
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/9159180-L.jpg",
       "asin": "B015SSE0V8",
-      "descriptionJa": "自分の人生をすべて書く——それ以外のルールはない。父親の死を描いた第一巻が世界を震撼させた6巻本の自伝的小説。日常の細部をこれでもかと描くことで、逆説的に「生きること」そのものを浮かび上がらせる。好き嫌いが分かれるが、ハマると他が読めなくなる。",
-      "whyReadJa": "「自伝」と「小説」の境界を破壊した現代文学の事件。エルノー『歳月』の男性版・超拡大版として読める。中毒性注意。",
+      "descriptionJa": "日本語で第一巻を探すなら、早川書房の書名は『わが闘争　父の死』。岡本健志・安藤佳子訳。父の訃報へ向かって幼少期から順番に話が進むのではない。書き手はすでに父を失っている。そこへ、父にはまだ逆らえなかった頃の記憶が戻ってくる。",
+      "whyReadJa": "米国版の冒頭で、テレビに映った海に顔が見えた少年は、その夜のニュースを待つ。彼はもう顔を見た。知りたいのは、父の目にもそれが映るかどうかだ。気軽に「一緒に見て」と頼めない二人だったことが、時計を気にする彼の姿から伝わる。父を亡くした作家の回想が読みたいならこの巻でいい。『恋する作家』は続く第二巻だ。",
       "tags": [
         "自伝",
         "ノルウェー文学",
         "現代文学",
         "実験小説"
       ],
-      "selectionReasonJa": "自伝と小説の境界を破壊した、現代文学の事件。",
+      "selectionReasonJa": "図書館では副題「父の死」で探せる。長いシリーズの入口で、まだ生きている父を少年がどんなふうに見ていたかが分かる巻。",
       "titleEn": "My Struggle: Book One",
-      "descriptionEn": "Write everything about your life—there is no other rule. The first volume of Karl Ove Knausgård's six-book autobiographical novel, centered on his father's death, stunned readers around the world. By cataloguing the minutiae of everyday life with obsessive, relentless precision, he paradoxically brings into focus the act of living itself. Opinions divide sharply on this book, yet those who fall under its spell find it hard to read anything else afterward.",
-      "whyReadEn": "The literary event that demolished the boundary between autobiography and fiction—a work that can be read as the male, supersized counterpart to Annie Ernaux's The Years. Beware: it is highly addictive."
+      "descriptionEn": "The Japanese translation of Book One is published by Hayakawa as Waga Tōsō: Chichi no Shi. The father’s death is not simply the destination of a chronological childhood story: the writer has already lost his father when memories of being a frightened boy return.",
+      "whyReadEn": "In the American edition’s opening, a boy who saw a face in television footage of the sea waits for the late news. He wants to know whether his father can see what he saw. Notice how hard it is to ask his father to watch beside him. This is the volume to choose for the son's recollections of his father; the Japanese volume titled Koisuru Sakka comes next.",
+      "sources": [
+        {
+          "label": "早川書房：『わが闘争　父の死』と続巻",
+          "url": "https://www.hayakawa-online.co.jp/shop/g/g0000611543/"
+        },
+        {
+          "label": "米国版出版社：冒頭を読む",
+          "url": "https://us.macmillan.com/books/9780374711122/mystrugglebook1/"
+        }
+      ]
     },
     {
       "slug": "things-fall-apart",
@@ -782,8 +792,8 @@
         "小説",
         "歴史"
       ],
-      "descriptionJa": "1991年、コロンビアの政治家が暗殺された。その事件の「陰謀」を追う男に魅せられた語り手は、コロンビアの隠された歴史の層を掘り下げていく。事実と陰謀論の境界で揺れる、政治的記憶の探求の物語。",
-      "whyReadJa": "真実の探求が次第に狂気へ変わる過程が秀逸。ラテンアメリカ政治史を文学として体験したい人に。",
+      "descriptionJa": "1914年にウリベ・ウリベ、1948年にガイタンが暗殺された。ここまではコロンビアの史実だ。そこから小説が作る場面へ移る。2014年、カルロス・カルバージョという男が博物館にあるガイタンのスーツを持ち去ろうとする。彼を追う語り手の名は、作家本人と同じバスケス。実在の作家の名前で語られても、カルバージョの主張が歴史の授業の正解になるわけではない。",
+      "whyReadJa": "初めて読むなら、ガイタンの服が誰にとって何であるかを追うといい。博物館が所蔵する遺品であり、カルバージョにとっては過去を説明してくれるはずの証拠だ。その説明自体にも裏付けがあるのか。二人の政治家の名前を覚えるより、「物がある」と「だからこの説は正しい」の間で語り手がどこまで相手に付き合うかを見るほうが、この小説の入口になる。",
       "tags": [
         "コロンビア",
         "政治",
@@ -791,10 +801,20 @@
         "記憶"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/8803842-L.jpg",
-      "selectionReasonJa": "真実の探求が狂気へ変わる、コロンビア政治史の文学。",
+      "selectionReasonJa": "二件の政治暗殺を扱う歴史小説。著者と同名の語り手が出てくるが、史実と、登場人物が史実について信じたことは分けて読める。",
       "titleEn": "The Shape of the Ruins",
-      "descriptionEn": "In 1991, a Colombian politician is assassinated. The narrator, fascinated by a man who devotes his life to pursuing the \"conspiracy\" behind the killing, digs down through the hidden layers of Colombia's history—its forgotten crimes and buried traumas. A story of political memory that sways perpetually on the boundary between fact and conspiracy theory.",
-      "whyReadEn": "The process by which the pursuit of truth slides, degree by degree, into obsession is rendered masterfully. For anyone who wants to experience Latin American political history as literature—this is a doorway."
+      "descriptionEn": "The assassinations of Rafael Uribe Uribe in 1914 and Jorge Eliécer Gaitán in 1948 are Colombian history. The novel makes a scene of its own from that history: in 2014 Carlos Carballo tries to take Gaitán's suit from a museum. The narrator who comes to know him bears the author's name. That does not make Carballo's conclusions historical fact.",
+      "whyReadEn": "Follow the suit. As a museum object it is a surviving possession; to Carballo it is evidence that should explain the past. What would be needed to get from one claim to the other? Tracking that gap is a more useful way into the novel than trying to memorize every name.",
+      "sources": [
+        {
+          "label": "スペイン語版出版社：カルバージョと二つの事件",
+          "url": "https://www.penguinrandomhouse.com/books/578171/la-forma-de-las-ruinas--the-shape-of-the-ruins-by-juan-gabriel-vasquez/"
+        },
+        {
+          "label": "ブッカー賞：歴史とフィクションを交ぜる構成",
+          "url": "https://thebookerprizes.com/the-booker-library/books/the-shape-of-the-ruins"
+        }
+      ]
     },
     {
       "slug": "the-namesake",

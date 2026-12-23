@@ -731,8 +731,8 @@
       "genre": [
         "小説"
       ],
-      "descriptionJa": "マンハッタンに暮らすナイジェリア系精神科医ジュリアス。彼は仕事の合間に、ニューヨークの街を延々と歩き続ける。その散歩の中で見る人々、記憶、歴史の断片が、都市と自己を織り上げる。セバルド的「歩行の文学」の現代版。",
-      "whyReadJa": "街を歩くことで見えてくる世界。ゼーバルトの影響を受けた、叙情と知性を併せ持つ新しい都市小説。",
+      "descriptionJa": "仕事を終えた精神科の研修医ジュリアスは、マンハッタンをあてもなく歩く。恋人と別れたばかりで、人通りの多い道に出ても孤独は消えない。彼の足取りだけ追うと、ニューヨークの話からいつの間にか遠くまで来ている。ブリュッセルに渡るのは旅だが、ナイジェリアの少年時代へは記憶が連れていく。",
+      "whyReadJa": "ブリュッセルの通信店で、客のジュリアスは店員のファルークが読んでいる本に関心を持つ。ここで散歩をいったん止め、二人のどちらが話しているかに耳を澄ませたい。同じアフリカ出身でも、一人は旅先で話を聞いたあと立ち去れる。もう一人は自分が暮らす土地での扱われ方を話している。二人が言葉を交わせたことと、互いを理解できたことは同じではない。",
       "tags": [
         "アメリカ文学",
         "都市",
@@ -740,10 +740,20 @@
         "散歩"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/6680908-L.jpg",
-      "selectionReasonJa": "街を歩くことで見える世界。セバルド的「歩行の文学」の現代版。",
+      "selectionReasonJa": "街の歴史を知る案内役として彼を信じて歩き始めていい。その彼が人について何か言い切ったときだけ、相手の言葉に戻ってみるといい。",
       "titleEn": "Open City",
-      "descriptionEn": "Julius, a Nigerian-born psychiatrist living in Manhattan, walks the streets of New York endlessly in his free hours. Over the course of the novel, his walking becomes a form of thinking: the people he meets, the memories they stir, the historical layers of the city he uncovers along the way. The city becomes a map of the self, and the self a map of history. A modern counterpart to Sebaldian literature of walking, and a quiet meditation on identity, migration, and the past that we carry with us.",
-      "whyReadEn": "The world that comes into view when you slow down and walk a city, block by block. A new urban novel, shaped by Sebald, that unites lyricism and intellect, stillness and restless inquiry. Perfect for readers who like their fiction to think as much as it tells."
+      "descriptionEn": "After work, Julius, a psychiatry resident in Manhattan, walks without a destination. He has recently split up with his girlfriend; a crowded pavement does little to relieve his isolation. Not every change of scene is a journey. Brussels is somewhere he visits; the Nigeria of his childhood returns in memory.",
+      "whyReadEn": "In a Brussels communications shop, Julius takes an interest in the book Farouq is reading behind the counter. Listen for where Farouq's account ends and the visitor's interpretation begins. One man can finish the conversation and move on; for the other, what it means to live in this city is hardly a passing question. Their talk offers a way to read the novel without treating its narrator as the last word on everyone he meets.",
+      "sources": [
+        {
+          "label": "著者テジュ・コールによる作品紹介",
+          "url": "https://www.tejucole.com/open-city"
+        },
+        {
+          "label": "英語版出版社：作品と版情報",
+          "url": "https://www.penguinrandomhouse.com/books/29908/open-city-by-teju-cole/"
+        }
+      ]
     },
     {
       "slug": "the-novelist",

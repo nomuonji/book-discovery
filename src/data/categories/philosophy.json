@@ -2197,9 +2197,9 @@
       "genre": [
         "哲学"
       ],
-      "descriptionJa": "「純粋経験」から出発し、善と美、宗教を一元論的に論じる。西洋哲学を土台にしながら、東洋の体験を哲学として結晶させた、日本哲学の出発点。",
-      "whyReadJa": "日本発の哲学。西洋思想を輸入するだけでなく、日本から哲学を生み出した記念碑。",
-      "selectionReasonJa": "日本哲学の出発点。西洋哲学と東洋思想を統合した、アジア思想の金字塔。",
+      "descriptionJa": "『善の研究』という題なのに、最初のページに出てくるのは音や色だ。戸口で音がして、あとから「あれは雨だ」と気づく。西田がまず問題にするのは、音に名前をつける前と後の違いである。そこから、経験する私と経験される世界を、初めから別々のものとしてよいのかと問い直す。",
+      "whyReadJa": "善悪について読みたいのに第一編で足が止まったら、そこを読み切る必要はない。初版の序で西田自身が、初読では第一編を略してよいと書いている。議論の土台を知りたい人は第二編「実在」から。自分の関心が倫理にあるなら、独立した倫理学としても読めると著者がいう第三編「善」へ進める。",
+      "selectionReasonJa": "青空文庫でまず序を開くと、自分が読みたいのは「世界をどう知るか」なのか「どう生きるか」なのかで入口を選べる。",
       "tags": [
         "日本哲学",
         "純粋経験",
@@ -2207,8 +2207,14 @@
         "近代哲学"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/159760-L.jpg",
-      "descriptionEn": "Starting from pure experience, Nishida argues monistically about good, beauty, and religion, developing a philosophy that builds on Western thought while crystallizing Eastern experience, particularly Zen, into systematic philosophy. An Inquiry into the Good is the founding work of the Kyoto School and of Japanese philosophy as a whole, and it remains the clearest and most moving statement of a philosophy born in Japan rather than imported.",
-      "whyReadEn": "Philosophy born in Japan: a landmark that did not merely import Western thought but produced a new philosophy from Japanese experience itself. The founding text of the Kyoto School. Challenging, but the starting point of an entire national tradition."
+      "descriptionEn": "Why does a book about goodness begin with sounds and colours? Think of hearing a patter before recognising it as rain. For Nishida, experiencing the sound is not the same thing as judging what produced it. He asks whether a listener and a world outside the listener are really the starting point, rather than distinctions we make within experience.",
+      "whyReadEn": "Nishida gives a frustrated reader permission to skip Part One on a first reading. In his original preface he calls Part Two, on reality, the core of the argument. If it was the title that brought you here, Part Three can also be read as an inquiry into ethics in its own right.",
+      "sources": [
+        {
+          "label": "青空文庫：西田自身の「序」と本文",
+          "url": "https://www.aozora.gr.jp/cards/000182/files/946_74853.html"
+        }
+      ]
     },
     {
       "slug": "the-republic",

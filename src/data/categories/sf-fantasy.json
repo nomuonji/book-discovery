@@ -455,8 +455,8 @@
         "小説",
         "SF"
       ],
-      "descriptionJa": "知性を持った海に覆われた惑星ソラリス。研究員クリスが、かつて亡くした妻の「複製」と再会する。理解しえないものとの遭遇を描き、SFと哲学を融合させたレムの最高傑作。",
-      "whyReadJa": "「宇宙人は理解できるか」——接触SFの最高峰。難解だが、そこに文学的な深みがある。",
+      "descriptionJa": "心理学者ケルヴィンが向かうのは、海に覆われた惑星を観測するステーションだ。着いても研究員たちの様子がおかしい。そのうち、死んだはずの恋人ハリーが彼の前にいる。ケルヴィンは海を調べに来たのに、彼の過去のほうが調べられているように見えてくる。",
+      "whyReadJa": "ハリーとわかることは、海の意図がわかることだろうか。ケルヴィンには親しかった人の顔や声を思い出す理由がいくらでもある。けれど、その記憶から、海が誰かを慰めに来たとまでは言えない。この食い違いを追うと、人の姿をした訪問者との会話と、海との対話とは別だとわかる。",
       "tags": [
         "SF",
         "宇宙",
@@ -464,10 +464,20 @@
         "ポーランド"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/12313764-L.jpg",
-      "selectionReasonJa": "理解しえないものとの遭遇を描く、接触SFの最高峰。",
+      "selectionReasonJa": "映画を見て原作も読みたい人には、ポーランド語から直接訳した沼野充義訳がある。国書刊行会版でもハヤカワ文庫SF版でも訳者名で探せる。",
       "titleEn": "Solaris",
-      "descriptionEn": "Solaris is a planet covered by a vast, intelligent ocean. When researcher Kris arrives, he is confronted with a duplicate of his dead wife, recreated by the alien sea. A meditation on the impossibility of truly understanding the other, Lem's masterpiece fuses science fiction with philosophy in a way no one else has.",
-      "whyReadEn": "Can we ever understand an alien mind? The pinnacle of first-contact science fiction—difficult, but rich with literary depth and unsettling questions. A book that haunts you long after you finish it."
+      "descriptionEn": "Psychologist Kris Kelvin arrives at a research station above a planet covered by an ocean. The scientists he has come to join are acting strangely. Then a woman he loved, who is dead, appears before him. Kelvin came to observe an unfamiliar world. Now the part of the world under examination seems to be his own past.",
+      "whyReadEn": "Recognising a person is not the same as understanding a message. Kelvin has every reason to recognise the woman before him; none of those reasons tells him what the ocean wants, or whether it wants to communicate at all. Watch how easily a reader, too, can take the first recognition as proof of the second.",
+      "sources": [
+        {
+          "label": "国書刊行会：ケルビンとハリー、原典からの新訳",
+          "url": "https://www.kokusho.co.jp/np/isbn/9784336045010/"
+        },
+        {
+          "label": "早川書房：ハヤカワ文庫SF版と訳者",
+          "url": "https://www.hayakawa-online.co.jp/shop/g/g0000012000/"
+        }
+      ]
     },
     {
       "slug": "roadside-picnic",

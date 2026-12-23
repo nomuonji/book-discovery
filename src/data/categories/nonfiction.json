@@ -189,18 +189,28 @@
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/9310554-L.jpg",
       "asin": "B094PHFF3H",
-      "descriptionJa": "チェルノブイリ原発事故の被災者500人以上にインタビューし、その声だけで構成された衝撃のノンフィクション。消防士の妻、科学者、元ソ連官僚、そして自殺した人々の遺書——複数の声が重なり合い、「技術の黙示録」の全貌を浮かび上がらせる。2015年ノーベル文学賞受賞。",
-      "whyReadJa": "福島を経験した日本人だからこそ読むべき本。ノンフィクションが文学としてここまでの力を持ちうることを証明した傑作。アレクシエーヴィチの手法は『歳月』のエルノーとも呼応する。",
+      "descriptionJa": "消防士の妻が語るのは、原子炉で何が起きたかではなく、出動した夫とその後どう過ごしたかだ。プリピャチから火事を見ていた人の記憶には、美しく見えた光景が残っている。同じ事故の記録に、なぜそんなに違うものが残るのか。アレクシエーヴィチは、出来事の順に並べ直すかわりに、ひとりが語る時間をつくった。",
+      "whyReadJa": "原子炉の仕組みや事故原因を知りたいなら、この本から始めると遠回りになる。当時の人に何が見え、何がまだわからなかったかを知りたいなら、岩波の完全版で、消防士の妻の声から次の「自分自身へのインタビュー」へ続けて読むといい。話し手が妻から聞き手だった作家へ替わる。同じ事故について何を問うかは、二人で違う。",
       "tags": [
         "ノーベル賞",
         "ノンフィクション",
         "原発",
         "ロシア"
       ],
-      "selectionReasonJa": "ノーベル賞受賞。チェルノブイリの証言で科学技術の闇を描く。",
+      "selectionReasonJa": "日本語版を探すときは松本妙子訳。完全版の目次にはひとりで語る章と兵士や子どもたちの「合唱」があり、すべてが一人ずつのインタビューではない。",
       "titleEn": "Voices from Chernobyl",
-      "descriptionEn": "A stunning work of nonfiction built entirely from interviews with more than five hundred survivors of the Chernobyl nuclear disaster. The firefighter's wife, a scientist, a former Soviet bureaucrat, and the suicide notes of the dead — these overlapping voices bring the full picture of a 'technological apocalypse' into view. Nobel Prize in Literature, 2015.",
-      "whyReadEn": "A book the Japanese, who lived through Fukushima, must read. Proof that nonfiction can wield the power of literature. Alexievich's method also echoes Ernaux in The Years."
+      "descriptionEn": "A firefighter’s wife remembers the man who went out to the fire. For some residents watching from Pripyat, what stayed with them was how beautiful the sight had seemed. One memory does not correct the other. Alexievich gives each time to unfold rather than making witnesses supply separate pieces of a single official account.",
+      "whyReadEn": "For a sequence of reactor failures, look elsewhere. For a sense of what the people present could and could not yet know, try reading the firefighter’s wife alongside the writer’s self-interview in the complete Japanese edition. The subject remains Chernobyl but the question changes when the listener becomes the speaker. The edition also sets individual voices against choruses of soldiers and children.",
+      "sources": [
+        {
+          "label": "岩波書店・編集部：この本で聞き取られたこと",
+          "url": "https://www.iwanami.co.jp/book/b256474.html"
+        },
+        {
+          "label": "岩波書店提供：完全版の目次と訳者",
+          "url": "https://www.hanmoto.com/bd/isbn/9784000614528"
+        }
+      ]
     },
     {
       "slug": "seven-brief-lessons-on-physics",

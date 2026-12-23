@@ -1678,8 +1678,8 @@
       "genre": [
         "小説"
       ],
-      "descriptionJa": "白夜のペテルブルク。孤独な夢想家が、一晩だけ出会った少女に恋をする。ドストエフスキー初期の抒情小説。切なく、純粋で、誰の心にも残る名作。",
-      "whyReadJa": "「一期一会の恋」を描く、最も美しい短編。ドストエフスキーの入り口にも。",
+      "descriptionJa": "ペテルブルクで八年暮らしながら、まともに話せる知人のいない青年が、夜の運河沿いで泣いているナースチェンカと出会う。もう一度会う約束には条件がある。友だちにはなれるけれど、自分に恋をしないでほしい。彼女には帰りを待つ人がいる。この約束から始まるのは、一晩だけの恋ではない。語り手が思い返す四つの夜と、その翌朝の物語だ。",
+      "whyReadJa": "第一夜の終わりでいったん本を閉じてみてほしい。明日また会えることを、彼は特別な始まりだと思い、彼女は安心して話を聞いてもらえる約束だと思っている。両方の受け取り方が分かるなら、この短編の会話はもう読み始められている。",
       "tags": [
         "ロシア文学",
         "恋愛",
@@ -1687,11 +1687,17 @@
         "19世紀"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/3293338-L.jpg",
-      "selectionReasonJa": "一夜の恋を描く、最も美しいドストエフスキー短編。",
+      "selectionReasonJa": "片思いの相手に、別の人を待つ手伝いを頼まれたら。彼女が期待した友情と、彼の期待した恋を、四晩の会話で読み分ける短編。",
       "titleEn": "White Nights",
-      "descriptionEn": "In Petersburg, where summer nights never darken, a lonely young dreamer wanders the streets and, by chance, meets a girl on the canal bank. For four white nights they walk and talk together; he falls in love, and she, still faithful to a lover who has promised to return, lets him. An early lyric masterpiece of Dostoevsky, it is sweet, pure, and achingly sad—a meditation on love, loneliness, and the terrible distance between dreams and reality. A story that has stayed in the hearts of readers for over a century and a half.",
-      "whyReadEn": "The most beautiful short work ever written about a one-night, once-in-a-lifetime love, and a perfect entry point to Dostoevsky—short, luminous, and full of feeling. It contains, in miniature, all the themes he would spend a lifetime turning over.",
-      "asin": "B0H4Z6N3GX"
+      "descriptionEn": "A young man in St Petersburg meets Nastenka by the canal. She wants someone to talk to; he promises not to fall in love with her. Their meetings extend across four nights. An account of the following morning closes the story.",
+      "whyReadEn": "At the end of the first night, ask what each has actually promised. When he later helps her await another man, friendship means something different to each of them.",
+      "asin": "B0H4Z6N3GX",
+      "sources": [
+        {
+          "label": "英訳本文（コンスタンス・ガーネット訳）：表題作「WHITE NIGHTS」の第一夜から朝まで",
+          "url": "https://www.gutenberg.org/cache/epub/36034/pg36034-images.html"
+        }
+      ]
     },
     {
       "slug": "the-time-machine-matters",
@@ -1885,8 +1891,8 @@
       "genre": [
         "小説"
       ],
-      "descriptionJa": "野生のオオカミと犬の混血「白い牙」が、残酷な人間に飼い慣らされ、最後は愛を知る。『野性の呼び声』とは逆方向の「文明化」の物語。",
-      "whyReadJa": "『野性の呼び声』と対になる、動物文学の双璧。",
+      "descriptionJa": "雪の中で犬ぞりの犬が一頭ずついなくなる。冒頭の主人公は、まだ「白い牙」ではない。狼の群れを恐れる人間の側から始まり、第二部で、生き延びた母狼が洞穴で育てる灰色の仔に視点が移る。この仔が白い牙だ。母キチーから犬の血を四分の一受け継いでいるが、人間のもとで育った犬ではない。",
+      "whyReadJa": "動物に人間のせりふを与えず、動物の側から世界を書くとはどういうことか。第二部第三章を試してほしい。洞穴にいる仔には出口が光る壁に見える。ほかの壁には鼻がぶつかるのに、父親はその壁に入ると消える。読者には当たり前の「外」が、この仔にはまだ発見されていない。",
       "tags": [
         "アメリカ文学",
         "犬",
@@ -1894,10 +1900,16 @@
         "冒険"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/8236920-L.jpg",
-      "selectionReasonJa": "「文明化」を描く、『野性の呼び声』と対になる動物文学の双璧。",
+      "selectionReasonJa": "動物がはじめて人間と暮らす話を読みたいなら『白い牙』。飼い犬が北方で野生を覚えていく『野性の呼び声』とは、出発点が反対だ。",
       "titleEn": "White Fang",
-      "descriptionEn": "White Fang is born in the wild, half dog and half wolf, and learns the law of the pack: eat or be eaten. Sold into the hands of brutal men, he is trained to fight other dogs and becomes a cold, vicious, unbeatable killer. But when a kindly prospector finally wins his trust, the hardened wolf-dog must learn a new law—the law of love. The reverse journey of The Call of the Wild, in which the animal is not turned wild but tamed into civilization, it is Jack London's great companion piece to his most famous novel.",
-      "whyReadEn": "The counterpart to The Call of the Wild—the twin summit of animal literature. Where one book turns a dog wild, this one tames a wolf into a dog, and the transformation is equally thrilling. A moving story about cruelty, trust, and the possibility of redemption."
+      "descriptionEn": "Before the cub is born, the book follows two men and their sled dogs being stalked by wolves. Part II moves to a den. The grey cub, later named White Fang, inherits a quarter of his ancestry from dogs through his mother Kiche; the rest is wolf. The opening danger now looks different from the side of a creature trying to find food.",
+      "whyReadEn": "In Part II, chapter III, the cub has never been outside. Light at the mouth of the cave seems to form a wall. His father can disappear into it, though the other walls stop his nose. This is a good place to test whether London’s animal point of view is what you want to read.",
+      "sources": [
+        {
+          "label": "ジャック・ロンドン『White Fang』英語本文：第二部「The Grey Cub」と血筋の記述",
+          "url": "https://www.gutenberg.org/cache/epub/910/pg910-images.html"
+        }
+      ]
     },
     {
       "slug": "kim-jiyoung-born-1982",

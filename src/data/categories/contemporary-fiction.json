@@ -783,8 +783,8 @@
         "小説",
         "実験小説"
       ],
-      "descriptionJa": "1920年代の金融界の帝王ベンジャミン・ラスクとその妻。彼らの富と愛の「真実」をめぐって、小説、回想録、日記、草稿という四つの異なるテクストが次々と提出される。ピューリッツァー賞受賞。真実は語り手の数だけある。",
-      "whyReadJa": "同じ出来事を四つの視点から見る構造の妙。読者は自分で「真実」を組み立てることになる、知的興奮の傑作。",
+      "descriptionJa": "最初に名前を覚えておきたいのは、ベンジャミンとヘレン・ラスクだ。ただし二人が登場するのは『トラスト』の中に収められた小説『Bonds』。1920年代ニューヨークの大富豪夫婦について読んでいたつもりが、章を越えると、誰かが書いて世に出した夫婦像を読んでいたことに気づく。",
+      "whyReadJa": "二つ目の文書に移ったとき、名前の違う人物をあわてて一対一対応させなくていい。一つ目は完成した小説だが、次は未完の原稿だ。どこまで書き上げたのか、どこを誰かに書いてもらうつもりなのか。文章の継ぎ目を見るだけで、富について物語ることまで誰が買えるのか、という別の問いが立つ。金融の知識より、書いた人を疑うのが好きな人向け。",
       "tags": [
         "実験小説",
         "ピューリッツァー賞",
@@ -792,10 +792,20 @@
         "金融"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/12742248-L.jpg",
-      "selectionReasonJa": "同じ出来事を四つの視点から見る、ピューリッツァー賞受賞の知的興奮。",
+      "selectionReasonJa": "小説、未完の原稿、回想録、日記。富豪夫婦を扱う文章の形式が変わるたび、前の文書で信じたことを読み返せる。",
       "titleEn": "Trust",
-      "descriptionEn": "Benjamin Rask, a legendary financial titan of the 1920s, and his wife Mildred, the heiress of a vast fortune—their wealth, their marriage, and the truth of their love. Around this one story, four different texts are submitted in turn: a novel, a memoir, a diary, and a draft manuscript, each contradicting and complicating the others. A Pulitzer Prize winner. The truth exists as many times over as there are narrators, and only the reader can assemble it—or decide that it cannot be assembled at all.",
-      "whyReadEn": "The intellectual delight of a structure that views the same events from four angles, each of which distorts them differently. An intellectually thrilling masterpiece in which the reader becomes the detective, forced to weigh every account and ask who profits from each version of the truth."
+      "descriptionEn": "Meet Benjamin and Helen Rask as characters in Bonds, a novel contained inside Trust. Their wealth makes them notorious in 1920s New York. The first document offers a polished portrait; the unfinished manuscript that follows asks you to reconsider not only what you have read but who had the means to tell it.",
+      "whyReadEn": "At the first break, do not rush to match names across the two books. Compare the confident sentences of a finished novel with the gaps in an unfinished manuscript. What can a financier pay someone else to write about his fortune? This is a puzzle about authorship before it is one about markets.",
+      "sources": [
+        {
+          "label": "Riverhead版読書ガイド：ラスク夫妻と四つの文書（PDF、10頁）",
+          "url": "https://penguinrandomhouselibrary.com/wp-content/uploads/2023/06/Book_Club_Brochure_V24_vF2.pdf#page=10"
+        },
+        {
+          "label": "ブッカー賞・著者インタビュー：四人の文体をどう書き分けたか",
+          "url": "https://thebookerprizes.com/the-booker-library/features/hernan-diaz-interview-trust"
+        }
+      ]
     },
     {
       "slug": "the-overstory",
@@ -961,8 +971,8 @@
       "genre": [
         "小説"
       ],
-      "descriptionJa": "カナダの小さな町ソレース。家出を続ける少女クララ、姉を待ち続ける大人の女性、そして事情を抱えて町に流れ着いた男。三人の孤独が静かに交差する、ブッカー賞候補の感動作。",
-      "whyReadJa": "「静かな小説」の力。大きな事件は起きないが、三人の心の動きが丁寧に描かれ、読後が温かい。",
+      "descriptionJa": "いなくなったのは、クララではなく姉のローズだ。七歳のクララは、入院した隣人オーチャード夫人に代わって猫のモーゼスを世話している。ところが夫人が帰らないうちに、見知らぬリアムがその家に住み始める。クララから見れば、猫の家によその人がいる。それがリアムからも同じように見えるとは限らない。",
+      "whyReadJa": "家出した姉を追う話を期待すると、次の章で戸惑うかもしれない。語りが移るのは、待つ妹クララ、入院中のエリザベス・オーチャード、そして隣家に来たリアムの三人のあいだだ。家の鍵を持つ人と、猫を預かる約束をした子のどちらにとって、そこは自分の居場所なのか。小さな約束の重さから読む小説だ。",
       "tags": [
         "カナダ文学",
         "家族",
@@ -970,10 +980,16 @@
         "現代文学"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/11206920-L.jpg",
-      "selectionReasonJa": "三人の孤独が静かに交差する、ブッカー賞候補の感動作。",
+      "selectionReasonJa": "姿を消した姉ではなく、残された妹の側から始まる。隣家にひとり引っ越すだけで景色がどう変わるかを、三人の目で見る。",
       "titleEn": "A Town Called Solace",
-      "descriptionEn": "In the small Canadian town of Solace, three people are waiting, in their own ways, for something: Clara, an eight-year-old girl who keeps running away from home in a desperate bid to be noticed; Elizabeth, a grown woman who never stops waiting for her runaway sister to return; and Liam, a man who has just bought a house in town, carrying a tragedy of his own. Their three solitudes quietly converge in this Booker Prize finalist, a novel of understated tenderness and deep human warmth.",
-      "whyReadEn": "The power of the quiet novel. Nothing dramatic happens, yet the inner movements of three hearts are drawn with such care and precision that the afterglow is genuinely warm. A gentle, moving book that restores your faith in people."
+      "descriptionEn": "Rose is missing; her seven-year-old sister Clara is the one who stays. Clara looks after Moses, the cat next door, while his owner, Mrs Orchard, is in hospital. When a stranger named Liam moves into that house before Mrs Orchard returns, Clara sees an intruder. That is one child's view of his arrival, not the book's verdict.",
+      "whyReadEn": "Do not expect to follow Rose on the road. The three viewpoints belong to Clara, Elizabeth Orchard and Liam. Notice who has the keys, who made a promise about a cat, and why those two claims to a house feel so different.",
+      "sources": [
+        {
+          "label": "カナダ版出版社：ローズとクララ、三人の視点",
+          "url": "https://www.penguinrandomhouse.com/books/653826/a-town-called-solace-by-mary-lawson/"
+        }
+      ]
     },
     {
       "slug": "the-pledge",

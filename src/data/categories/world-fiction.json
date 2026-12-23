@@ -126,18 +126,24 @@
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/1054459-L.jpg",
       "asin": "B07DXP2ZQ2",
-      "descriptionJa": "16世紀オスマン帝国の細密画師たちの世界で起きた殺人。死体、金貨、犬、そして「赤」という色までもが語り手となる多声的ミステリ。東洋と西洋の美術の衝突、伝統と革新の葛藤を描いて、ノーベル文学賞に輝いたパムクの代表作。読むこと自体がイスタンブールを旅する体験。",
-      "whyReadJa": "トルコ文学の最高峰。イスラム文化とヨーロッパの交差点に立つトルコは、日本が「西洋化」を考える上での鏡像でもある。知的スリラーとしても最高。",
+      "descriptionJa": "井戸の底から語るのは、殺された細密画師だ。彼は自分に何が起きたかを語れるのに、地上の家族には自分の居場所さえ知らせられない。舞台は16世紀末のイスタンブール。宮廷のために秘密の本を作る仕事をめぐって、章が替わるたびに別の声が割り込む。最初の語り手は、謎を解いてくれる探偵ではない。",
+      "whyReadJa": "第一章だけ読んで、死者が読者に何をしてほしがっているかを拾ってみる。次の声にも同じ問いを向けると、証言の食い違いが手がかりになる。名探偵ひとりについて行く話より、語り手まで疑うミステリが好きな人に向く。",
       "tags": [
         "ノーベル賞",
         "トルコ文学",
         "歴史",
         "美術"
       ],
-      "selectionReasonJa": "東洋と西洋の衝突を描く、ノーベル賞作家パムクの代表作。",
+      "selectionReasonJa": "死者を黙った証拠にせず、最初の語り手に据える。捜査役ではなく、聞き手として謎に加わる小説。",
       "titleEn": "My Name Is Red",
-      "descriptionEn": "A murder among the miniature painters of sixteenth-century Ottoman Istanbul. Its narrators include a corpse, a gold coin, a dog—and the color red itself. As East and West collide in the art of the miniature, this polyphonic mystery—from the Nobel laureate Orhan Pamuk—becomes a meditation on tradition, innovation, and seeing. Reading it is itself a journey through Istanbul.",
-      "whyReadEn": "The summit of Turkish literature. Turkey, at the crossroads of Islam and Europe, is a mirror for Japan's own reckoning with Westernization. Also a superb intellectual thriller."
+      "descriptionEn": "A murdered illuminator speaks from the bottom of a well. He can tell us what happened to him, but cannot tell his family where to find him. In late-sixteenth-century Istanbul, artists are working on a secret book for the Sultan. The dead man's voice is only the first in a succession of speakers; he is not a detective who will solve the case for us.",
+      "whyReadEn": "Read chapter one for what the victim wants from you. Ask the same question of the next speaker and disagreement becomes a clue. Choose this if you enjoy weighing testimony more than following a single detective.",
+      "sources": [
+        {
+          "label": "英語版出版社：作品紹介と第一章の試し読み",
+          "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780375706851"
+        }
+      ]
     },
     {
       "slug": "too-loud-a-solitude",
@@ -1725,9 +1731,9 @@
         "小説",
         "日本文学"
       ],
-      "descriptionJa": "「人間として失格」した男・大庭葉蔵の自叙。道化を演じ続け、酒と女に堕ちていく生涯を、太宰治自身の半生と重ねて描く。日本で最も読まれ、世界に翻訳された近代日本文学の金字塔。",
-      "whyReadJa": "「生きづらさ」をこれほど率直に描いた文学は稀。世界の現代作家（イシグロなど）にも影響を与えた、普遍的な自意識の物語。",
-      "selectionReasonJa": "太宰治の代表作。日本で最も読まれ、海外翻訳も多い近代日本文学の古典。",
+      "descriptionJa": "『人間失格』の最初の「私」は大庭葉蔵ではない。三枚の写真を見る人物が、幼い葉蔵の笑顔を不気味に感じる。続く第一の手記では、今度は笑っていた本人が、人に腹の内を悟られないよう道化を演じてきたと打ち明ける。同じ笑顔を外から見るのと、内側から語るのとで、意味が変わる。",
+      "whyReadJa": "読むか迷ったら、はしがきと第一の手記を続けて読んでみてほしい。写真を見た人の印象は、葉蔵の説明で消えるだろうか。それとも両方とも少し残るだろうか。太宰の伝記を知らなくても、この食い違いから入れる。",
+      "selectionReasonJa": "一人称の告白を読むつもりで開くと、先に他人の目に出会う。その距離を味わう一冊。",
       "tags": [
         "日本文学",
         "自己",
@@ -1735,8 +1741,14 @@
         "太宰治"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/14611513-L.jpg",
-      "descriptionEn": "The self-narration of Ōba Yōzō, a man \"disqualified as human.\" From childhood he plays the clown to survive, hiding his true self behind a mask of cheerfulness, then sinks into drink, women, and dependence. Dazai overlays the story with his own half-life. The most widely read and most translated monument of modern Japanese literature.",
-      "whyReadEn": "Literature rarely depicts \"the pain of living\" so candidly. A story of universal self-consciousness that influenced writers worldwide, including Kazuo Ishiguro—and one that speaks directly to every reader who has felt out of step with being human."
+      "descriptionEn": "The first speaker in No Longer Human is not Yōzō. A stranger looking at three photographs finds a child's smile unsettling. Only in the first notebook does Yōzō get to speak about the clowning he used to keep people from seeing what he felt.",
+      "whyReadEn": "Try the preface and the first notebook together. Does Yōzō’s account dispel the stranger’s impression, or can both readings of the smile survive? You do not need Dazai’s biography to feel the difference.",
+      "sources": [
+        {
+          "label": "青空文庫『人間失格』はしがき・第一の手記",
+          "url": "https://www.aozora.gr.jp/cards/000035/files/301_14912.html"
+        }
+      ]
     },
     {
       "slug": "the-woman-in-the-dunes",

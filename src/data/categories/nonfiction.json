@@ -72,18 +72,28 @@
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/13290711-L.jpg",
       "asin": "B0716S2Z29",
-      "descriptionJa": "ノーベル経済学賞を受賞した心理学者による、人間の意思決定の科学。直感的で素早い「システム1」と、論理的で遅い「システム2」——この二つの思考モードが、認知バイアスをどう生み出すかを実験的なエピソード満載で解き明かす。あなたの「直感」がいかに当てにならないかのカタログ。",
-      "whyReadJa": "自分の思考のクセを知ることで、広告に騙されず、投資で失敗しにくくなり、人間関係も改善する。実用性と知的興奮を両立した稀有な一冊。",
+      "descriptionJa": "すぐに出た答えだから間違い、時間をかけたから正解、とは限らない。『ファスト＆スロー』では、考えなくても顔つきから怒りを読み取るときと、頭の中で掛け算をするときの違いから話が始まる。前者をシステム１、注意と努力が要る後者をシステム２と呼ぶ。二人の人間が頭の中にいるわけではない。同じ自分が、苦もなくできることと、注意しないとできないことの違いにつけた名前だ。",
+      "whyReadJa": "人の見立てを採用するか迷うなら、文庫下巻の第22章から読める。直感を採点する物差しは、本人の自信の強さではない。状況と結末の間に何度も現れる手がかりがあるか。その人が結果を知って、見立ての当たり外れを学べたか。たとえば毎日同じオーブンでパンを焼く人には、切り分けるたび、焼き色と中の火の通り方を見比べる機会がある。結果を一度も聞かない面接官に、経験の回数だけを尋ねても、見立ての質は分からない。この二人を区別できるようになるのが、この章を読む利点だ。",
       "tags": [
         "心理学",
         "行動経済学",
         "ノーベル賞",
         "科学"
       ],
-      "selectionReasonJa": "ノーベル経済学賞受賞。人間の認知バイアスを科学する決定版。",
+      "selectionReasonJa": "ベテランの「勘です」を信じていいのか。カーネマンが、直感を研究した別の心理学者と意見を突き合わせた章がある。",
       "titleEn": "Thinking, Fast and Slow",
-      "descriptionEn": "A Nobel Prize-winning psychologist's account of the science of human decision-making. Fast, intuitive System 1 and slow, logical System 2 — Kahneman shows, with a wealth of experimental episodes, how these two modes of thought generate our cognitive biases. A catalogue of how unreliable your 'gut feelings' really are.",
-      "whyReadEn": "Understanding your own mental habits helps you resist advertising, make fewer investment mistakes, and improve your relationships. A rare book that is both practical and intellectually thrilling."
+      "descriptionEn": "A fast answer is not necessarily an error, and effort does not guarantee a correct one. Kahneman begins with the difference between recognising anger on a face and multiplying numbers in your head. System 1 and System 2 are names for those contrasting kinds of work, not two people in the brain.",
+      "whyReadEn": "When someone offers a gut judgement, how could you tell whether it is a skill? Chapter 22 asks whether the setting supplies recurring cues and whether the person has had a chance to learn from the outcome. A baker can cut open the loaf and compare it with the colour of its crust. An interviewer who never hears what happened to the people interviewed cannot learn from the same kind of feedback. Confidence alone does not settle the matter.",
+      "sources": [
+        {
+          "label": "カーネマンとクラインによる直感・熟達の共同研究（抄録）",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19739881/"
+        },
+        {
+          "label": "相模原市立図書館：ハヤカワ文庫下巻の目次",
+          "url": "https://www.lib.sagamihara.kanagawa.jp/TOSHOW/asp/WwShousaiKen.aspx?FCode=1802425"
+        }
+      ]
     },
     {
       "slug": "the-lonely-city",

@@ -571,8 +571,8 @@
       "genre": [
         "哲学"
       ],
-      "descriptionJa": "サルトルは意識を固定した物のような存在と区別し、人間が自分の現状や過去に尽きない可能性をもつことから、自由と無を論じる。自己欺瞞（マウヴェ・フォワ）、他者のまなざし、身体、具体的な他者との関係を通じて、自由がどのような状況で経験されるかを分析する。",
-      "whyReadJa": "『嘔吐』や『実存主義とは何か』から進むなら、自己欺瞞と他者のまなざしを扱う箇所を手がかりにする。自由を何でも実現できる能力と混同せず、自分に与えられた条件と、それに対して取る態度の違いを考えたい読者に向く。",
+      "descriptionJa": "喫茶店に友人のピエールを探しに行く。テーブルやほかの客がいるのに、ひときわ気になるのはピエールがいないことだ。来るとは思っていなかった別の人がいないことは、普段は気にならない。この区別からサルトルは、人間が世界にあるものだけを受け取るのではなく、そこにまだない可能性や、期待したのにないものも経験することを考える。1943年の『存在と無』が問う無は、単に何もない空間ではない。",
+      "whyReadJa": "数日前に閉店した店の前を通るとき、初めてそこを歩く人にはただの空き店舗でも、昔通った人には店がなくなった場所に見えることがある。これは読解のための作例である。ピエールの不在と同じく、目に見えるものが同じでも何を探していたかで経験が変わる。まずこの区別を押さえてから読むと、自由や自己欺瞞が唐突に出てくるように見える難しさを減らせる。",
       "tags": [
         "実存主義",
         "フランス哲学",
@@ -580,10 +580,10 @@
         "現象学"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/10847649-L.jpg",
-      "selectionReasonJa": "自由、自己欺瞞、他者との関係を現象学的に分析するサルトルの主著。",
+      "selectionReasonJa": "待ち合わせの相手が来ていないと、店にはたくさんの人がいても、相手の不在が目について仕方がない。このありふれた経験が、サルトルのいう無を読む手がかりになる。",
       "titleEn": "Being and Nothingness",
-      "descriptionEn": "Sartre distinguishes consciousness from the fixed being of things and investigates nothingness and freedom through the possibilities that exceed a person's present circumstances. His analyses of bad faith, the look of the other, the body and concrete relations ask how freedom is lived within situations.",
-      "whyReadEn": "If you have read Nausea or Existentialism Is a Humanism, the discussions of bad faith and the look offer a useful entry into the longer argument. Read it to examine the difference between the conditions you inherit and the stance you take toward them, rather than treating freedom as unlimited practical power.",
+      "descriptionEn": "A café may be full of tables and people while what matters to someone arriving for an appointment is that Pierre is not there. Sartre's description of absence offers an entry into his account of nothingness, before the discussions of bad faith and the Look.",
+      "whyReadEn": "Start with the distinction between the absence of someone you expected and someone you never expected. The reading question becomes how the world, and later one's own role or appearance to other people, is given in experience.",
       "sources": [
         {
           "label": "Stanford Encyclopedia of Philosophy: Jean-Paul Sartre",
@@ -592,23 +592,27 @@
         {
           "label": "Stanford Encyclopedia of Philosophy: Existentialism",
           "url": "https://plato.stanford.edu/entries/existentialism/"
+        },
+        {
+          "label": "Stanford Encyclopedia of Philosophy：Sartre §4.1/4.2/4.3（不在・自己欺瞞・まなざし）",
+          "url": "https://plato.stanford.edu/entries/sartre/index.html"
         }
       ],
       "readingGuideJa": {
-        "intro": "抽象的な存在論と具体的な経験の分析がどう結びつくかを意識して読む。以下の場面は公式の本文引用ではなく、論点を整理するための編集上の例。",
-        "spoilerScope": "自己欺瞞・他者・自由をめぐる中心概念に触れる。",
+        "intro": "読む順の提案：①第一部の否定・無の議論、②自己欺瞞、③他者のまなざし。三つを別の難解な用語と覚えるより、期待や役割、他人の視点で、一つの場所がどう違って見えるかを見たい。",
+        "spoilerScope": "学術解説が論じる三例に絞る。本文を引用せず、読解用作例は明示する。",
         "sections": [
           {
-            "heading": "自己欺瞞：役割と選択を分ける",
-            "body": "職場の役割を果たす人が、自分は役割そのものだから何も選べないと考える場面を想像する。逆に、現実の責任や制約を無視して自分は何者にでもなれると言い張る場合も考える。与えられた条件（事実性）と可能性（超越）のどちらか一方だけで自己を説明する問題を追う。"
+            "heading": "待ち合わせの例：探す人が来ていないこと",
+            "body": "SEPの研究者による解説では、ピエールの不在と、待ち合わせていない人の不在の違いが挙げられる。前者では席を見渡す行動そのものが特定の期待と結びついている。そこで初めて無が何を指すか考える。誰がいなかったかという事実を数えるだけではない。"
           },
           {
-            "heading": "他者のまなざし：自分が対象になる経験",
-            "body": "一人でしていた行為を誰かに見られ、急にその行為がどう評価されるか気になる場面を思い浮かべる。単なる他人の意見ではなく、自分が他者にとっての対象として経験されることが何を変えるかを考えながら読む。"
+            "heading": "喫茶店の給仕という役割に移る",
+            "body": "自分の職業を否定するという話ではない。ある役割を果たすことと、それが自分の全部だとみなすことの違いを考える例として読む。給仕のケースは、サルトルの自己欺瞞についての学術解説で詳しく論じられる。"
           },
           {
-            "heading": "自由は万能という意味ではない",
-            "body": "貧困や身体の状態などの条件を消す力が自由なのではない。条件のもとでどのような可能性を意識し、態度を取るのかという問題と区別して読む。サルトルの後年の社会的・歴史的な条件への関心も、別の著作へ進むときの比較点になる。"
+            "heading": "後ろから足音がしたら",
+            "body": "鍵穴の向こうを気にしていた人が足音に気づく場面では、それまでの関心が自分を他者がどう見るかへ変わる。待ち合わせの例では世界の見え方、ここでは自分の見え方が変わる。人間を固定した物と同じようには扱えないという本書の議論との関係を確認する。"
           }
         ]
       }
@@ -1952,8 +1956,8 @@
         "哲学",
         "歴史"
       ],
-      "descriptionJa": "1963年刊の歴史的・哲学的研究。フランス革命前後の臨床医学の成立を、病気の観察、医学の言葉、医療制度の変化を通じて分析する。病気をどのような対象として見ることが可能になったかが中心的な問いである。",
-      "whyReadJa": "医学の知識が成立する条件を問う本として読む。医療を科学ではなく権力だと断定する本として扱わず、歴史上の知識の変化と制度的条件の関係を考える。",
+      "descriptionJa": "1963年のフーコーの著作。十八世紀末から十九世紀初めのフランスで、病院で患者を観察し、そこで得た知識を教える仕組みが組み替えられていく。本書が扱うのは治療法の勝ち負けだけではない。たとえば、患者の訴え、医師の観察、死後に調べられた臓器の所見が、どのように一つの医学的記述として結びつくのかという問題がある。病気の分類と個々の身体についての知識がどう接続されたかを追う研究だ。",
+      "whyReadJa": "医学的まなざしという言葉が、人を冷たく見る医師の視線という意味に思えたら、病院と死亡した身体について扱う章を一緒に読んでみたい。単独の医師の態度ではなく、誰がどこで記録を集め、次の医師がどう利用できるようになったかが見えてくる。現在の医療の善悪を一律に決める本ではない。",
       "tags": [
         "フランス現代思想",
         "医学",
@@ -1961,10 +1965,10 @@
         "歴史"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/4622256-L.jpg",
-      "selectionReasonJa": "臨床医学が成立した時代の観察・言語・制度の変化を読む、フーコーの初期研究。",
+      "selectionReasonJa": "病院で患者を治すことと、その患者の記録をほかの医師が読んで知識を更新できることは同じではない。生前の経過と死後の観察が結びつくまでを、医学史として考える本。",
       "titleEn": "The Birth of the Clinic",
-      "descriptionEn": "Foucault's 1963 historical study examines the emergence of clinical medicine around the French Revolution, considering changes in observation, medical discourse and institutions. Its central question concerns the conditions under which illness becomes an object of medical knowledge.",
-      "whyReadEn": "For readers interested in how medical knowledge becomes possible historically. Distinguish an analysis of knowledge and institutions from a blanket rejection of medicine as science.",
+      "descriptionEn": "Foucault studies how medicine came to connect observation, writing and teaching in hospitals across the turn of the nineteenth century. The question is not simply which treatment worked, but how a case became part of publicly discussable medical knowledge.",
+      "whyReadEn": "Start with the chapters on hospitals, signs and cases, and anatomical investigation. Read later medical ethics commentary separately from Foucault's historical study.",
       "asin": "B0FHJPJWCD",
       "sources": [
         {
@@ -1974,23 +1978,39 @@
         {
           "label": "Internet Encyclopedia of Philosophy：臨床医学の誕生",
           "url": "https://iep.utm.edu/foucault/"
+        },
+        {
+          "label": "Routledge：英訳版の作品紹介と章構成",
+          "url": "https://www.routledge.com/link/link/p/book/9781138457676"
+        },
+        {
+          "label": "BNFA：PUF仏語版の公開書誌・目次",
+          "url": "https://www.bnfa.fr/livre?biblionumber=29124"
+        },
+        {
+          "label": "Suijker 2023：Foucault and medicine, Medicine, Health Care and Philosophy",
+          "url": "https://link.springer.com/article/10.1007/s11019-023-10170-y"
+        },
+        {
+          "label": "The power of medicine, the power of ethics（1987年論文の要旨）",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3325600/"
         }
       ],
       "readingGuideJa": {
-        "intro": "医学の知識が成立する条件を問う。何が観察され、どう記述され、それを可能にする制度は何かを分けて読む。",
-        "spoilerScope": "歴史的な問題設定と研究方法。",
+        "intro": "原出版社の英訳版目次で第五章（病院）、第六章（徴候と症例）、第八章（死体解剖）を確認する。この三つを並べると、病気を知ることと、知識を共有できる仕組みを作ることの関係が追いやすい。",
+        "spoilerScope": "歴史的問題設定と章の位置を案内する。診断・治療の説明はしない。",
         "sections": [
           {
-            "heading": "何が医学的に見えるようになったのか",
-            "body": "医学的なまなざしという概念を、単なる医師の視線や患者への態度に還元しない。観察したことがどのような医学的記述になるのか、病気の捉え方がどう変わるのかを追う。"
+            "heading": "第五章：病院をどういう場所として見るか",
+            "body": "病人が集まる場所と、症例を繰り返し観察して学生に教える場所では役割が違う。フーコーを現代医療倫理から再検討したSuijkerの論文（2023年）も、病院が教育の役割を持つようになることを本書の重要な論点としている。誰の経験が他人の医学的知識になるのかという問いから入る。"
           },
           {
-            "heading": "知識と制度を別々に検討する",
-            "body": "フランス革命前後の制度変化と医学の観察・言語の変化を区別する。ある制度が存在したことと、その制度がすべての医学的知識を決めたという主張は同じではない。歴史的な記述と著者の批判を分けて読む。"
+            "heading": "第六・八章：訴えと身体の所見を結びつける",
+            "body": "例えばある患者が苦しさを訴えたという記録と、後の病理学的な観察記録を医師が突き合わせる場面を考える。これは本書の症例の引用ではなく、読解用の架空例。医学史上の説明方法の変化については、1987年の論文も病理解剖の役割を論じている。その説明が単に進歩の年代記なのか、それとも知識の組織の変化なのかを確かめながら読みたい。"
           },
           {
-            "heading": "後年の著作を先回りさせない",
-            "body": "『知の考古学』は1969年、『監獄の誕生』は1975年。初期の本を読むときは後年の方法や権力論をそのまま当てはめず、1963年の著作が実際に扱う問いを確認する。現在の診療の妥当性をこの本だけで判断しない。"
+            "heading": "現代医療の批評と混同しない",
+            "body": "英訳版の刊行年と区別して、原著は1963年刊の研究である。2023年の学術論文は、患者を対象として観察することと、患者との対話が必ずしも矛盾しない立場を検討している。フーコー本人の歴史記述と、後代の現代医療への応用・批判の区別を保つと読みやすい。"
           }
         ]
       }

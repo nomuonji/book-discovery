@@ -791,8 +791,8 @@
       "genre": [
         "小説"
       ],
-      "descriptionJa": "1864年発表。人付き合いから退いた名前のない元官吏が、読者に向かって自分の考えを語りかける作品。前半は理性的に行動する人間という考え方への反発と自己弁護、後半は過去の将校との確執、昔の知人たちとの会食、リーザとの出会いへ進む。筋を追うだけでは掴みにくいのは、語り手自身が発言を覆し、他人にも自分にも意地悪な説明を重ねるからだ。",
-      "whyReadJa": "「わかっているのに、わざと損な選択をしてしまう人間」を読みたい人に向く。第一部の抽象的な独白を読み切るより、第二部で主人公が他人にどう接するかを照らし合わせると、理屈と行動の食い違いが見えてくる。一方、好感を持てる主人公やテンポのよい事件中心の物語を求める人には、最初の一冊としては負荷が高い。",
+      "descriptionJa": "1864年発表。名前のない元官吏の独白と若いころの回想からなる二部構成。第一部第四章では、歯が痛い人が、ただ苦しんでいるだけでなく、周囲の人を眠らせないようにわざと嫌なうめき声を出す例が語られる。痛みをなくすのではなく、痛みとそれを聞く人の関係に一つの満足を探している。第二部では語り手自身が、路上ですれ違う将校に道を譲らないことに執着する。",
+      "whyReadJa": "第一部の歯痛のうめき声を、第二部の将校の場面と合わせて読むのがおすすめ。語り手は道を譲らずに通ることを社会的に対等になることと捉えるが、相手は振り向きもしない。それでも相手は自分を意識していたはずだと語り手は確信する。ここで、その人が実際に何をしたかと、語り手が何をされたと解釈したかを分けると、ドストエフスキーの一人称小説がぐっと読みやすくなる。",
       "tags": [
         "ロシア文学",
         "実存主義",
@@ -800,33 +800,25 @@
         "19世紀"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/10445973-L.jpg",
-      "selectionReasonJa": "長編へ進む前に、ドストエフスキーの「自分を正当化する言葉と、他者を傷つける行動」を短い二部構成で読む入口。実存主義という後世のラベルだけでなく、語り手の矛盾を具体的な場面で確かめられる。",
+      "selectionReasonJa": "人に見下されたくない語り手が、誰にも気づかれない勝負のために何日も準備する。第一部の歯痛と第二部の将校の場面を比べると、なぜ自由が自分を苦しめる行動になるのか見えてくる。",
       "titleEn": "Notes from Underground",
-      "descriptionEn": "First published in 1864, this two-part novella gives a voice to an unnamed, withdrawn former civil servant. His first section argues against tidy accounts of rational self-interest; his second recalls encounters with an officer, former schoolmates, and Liza. His claims about himself repeatedly clash with his actions. Read the narrator critically rather than treating him as Dostoevsky's spokesman.",
-      "whyReadEn": "For readers interested in self-deception and the gap between stated beliefs and behavior. The abstract first part becomes clearer when tested against the social encounters of part two. If you need a sympathetic lead or plot-first pacing, this is a demanding starting point.",
+      "descriptionEn": "The narrator's example in Part I, chapter IV is not merely a person in pain but a person who takes satisfaction in making others hear his moans. In Part II, chapter I, his prolonged attempt not to yield the pavement to an officer supplies a concrete test of these claims.",
+      "whyReadEn": "Read the toothache episode and the encounter with the officer together. Distinguish what the officer actually does from what the narrator insists the officer must have thought. His voice, rather than a simple philosophical doctrine, is central to the novel.",
       "readingGuideJa": {
-        "intro": "結論から言うと、これは「孤独な男の暗い日記」ではなく、自分の知性を盾にして人との関係を壊していく人間を、読者が観察する小説。哲学の入門書のつもりで思想だけを抜き出すより、第二部に描かれる行動と第一部の理屈を突き合わせる読み方が適している。",
-        "spoilerScope": "ここでは二部構成と主要な人物・場面までは紹介する。リーザとの場面がどう決着するかなど、終盤の展開は書かない。",
+        "intro": "主人公の意見を著者の意見と同じものだと思って読むと難しい。まず声の向けられた相手は実際には何をしていたかを拾う。二部を通じて語り手が自分にどんな役を与えているかを調べる読み方ができる。",
+        "spoilerScope": "第一部第四章の例と第二部第一章の一事件、リーザとの関係の入口まで。終盤の結末には触れない。",
         "sections": [
           {
-            "heading": "何が書かれている？――二つの部を別の仕事として読む",
-            "body": "第一部「地下室」では、語り手が自分の病や悪意、行動できなさをめぐって、想像上の聞き手に反論を重ねる。第二部「べた雪にまつわる話」では、その語り手が若いころの出来事を振り返る。抽象的な主張から具体的な回想へ切り替わることが、この作品の仕掛けだ。第一部で同意できなくても、そこで語られた理屈が第二部でどのように破綻するかを見ればよい。"
+            "heading": "第一部第四章：苦しみが他人を動かす手段に変わる",
+            "body": "歯の痛みに対して自然法則そのものを罰することはできない。語り手の示す患者は、嫌なうめき声で周囲を巻き込むことに喜びを求める。これは病気や歯痛の実際の説明ではなく、人が合理的に利益を最大化するという見方に対して語り手が提出する例である。"
           },
           {
-            "heading": "なぜわざと不合理なことをするのか",
-            "body": "彼が反発するのは、人間の行動を利益計算だけで説明できる、という見通しだ。ところが彼自身は、その批判を他人への軽蔑や、自分の屈辱を正当化する道具にもしている。「自由でいたい」という言葉は、自分を傷つける自由まで守るのか。読者は、主張の正しさと語り手の振る舞いを分けて考える必要がある。これは本文に基づく読解上の問いであり、語り手の意見がそのまま著者の結論という意味ではない。"
+            "heading": "第二部第一章：誰に対して勝ったのか",
+            "body": "語り手は身なりまで整えて将校の進路を譲らないための準備をする。何度もためらった末に肩をぶつけて通り過ぎ、満足する。将校の視点は本人からは語られない。自分の行動は変えられても、相手が自分についてどう考えるかは決められない。この差を押さえて、後に知人との会食やリーザとの出会いへ進む。"
           },
           {
-            "heading": "第二部で観察したい三つの場面",
-            "body": "将校に無視されたと感じて長く執着すること、昔の知人たちとの会食で居場所を失いながら対抗心を募らせること、リーザを相手に自分の言葉の力を試してしまうこと。三つを並べると、「被害者としての自己像」と「相手を傷つける側の行動」の往復が見えてくる。嫌な人物だと切り捨てる前に、彼がなぜその瞬間に別の行動を選べなかったのかを考えると読書が進む。"
-          },
-          {
-            "heading": "向いている人・ほかの作品を先に読んだほうがよい人",
-            "body": "内省的で矛盾の多い一人称の語りや、自由意志をめぐる問いに興味があれば向いている。対して、事件が連続する長編を読みたいなら『罪と罰』から入る選択もある。ただし『罪と罰』も心理描写に時間を使う小説であり、単純に読みやすいという比較ではない。『地下室の手記』を途中で止めたくなったら、先に第二部の具体的な回想を読んで第一部へ戻るという読書順も試せる。"
-          },
-          {
-            "heading": "どの日本語訳を選ぶ？",
-            "body": "新潮文庫の江川卓訳『地下室の手記』、光文社古典新訳文庫の安岡治子訳『地下室の手記』、集英社の亀山郁夫訳『新訳 地下室の記録』という選択肢がある。題名に「記録」と付く版も同じ原作。版ごとの読みやすさや訳の優劣は、ここでは実際の訳文を比較していないので断定しない。まず図書館や試し読みで第一部冒頭の文体を比べ、自分が語り手の息苦しい声を追える訳を選ぶのが確実だ。"
+            "heading": "訳書を探すなら",
+            "body": "新潮文庫の江川卓訳、光文社古典新訳文庫の安岡治子訳、集英社の亀山郁夫訳『新訳 地下室の記録』がある。二部の表題は訳書によって異なることがあるので、歯痛と将校の場面を目印にする。訳文の比較をしていないため、翻訳の優劣は断定しない。"
           }
         ]
       },

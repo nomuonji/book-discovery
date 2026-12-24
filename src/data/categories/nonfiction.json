@@ -629,8 +629,8 @@
         "ノンフィクション",
         "科学"
       ],
-      "descriptionJa": "外科医ガワンデが、知識の不足とは別に、複雑な作業を確実に実施する難しさを扱う。医療、航空、建設の事例から、確認事項を絞ることと、チームが情報を共有する仕組みの役割を考える。",
-      "whyReadJa": "知識はあるのに引継ぎや確認で失敗する仕事に向く。長い手順書を作る本ではなく、どの場面で誰が何を確認するかを考える本。",
+      "descriptionJa": "外科医ガワンデの本。複雑な作業では、専門知識のある人でも必要な確認が抜けたり、別の担当者が済ませたと思い込んだりする。第6章では、作業と同時に手順を読む方式と、慣れた作業後に照合する方式の違いが出てくる。後者なら工程を細部まで説明する必要はない。どの場面で立ち止まり、誰と何を確かめるかを先に決める。",
+      "whyReadJa": "例えば月末に提出する報告資料が毎月遅れるとする。初めての担当者が作成方法を知らないなら操作の順番を示す手順書がいる。作成が終わっているのに送付先や添付ファイルの版を誤るなら、提出直前の確認欄が役立つ。二つを一枚に詰め込むと、知っている手順を毎月読み返すことになる。どちらで困っているかを考えながら本書を読みたい。",
       "tags": [
         "医療",
         "科学",
@@ -638,14 +638,18 @@
         "仕事"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/8231866-L.jpg",
-      "selectionReasonJa": "知識の習得と、必要な手順を確実に実行することの違いを考えるノンフィクション。",
+      "selectionReasonJa": "仕事を順番どおりに覚えるための手順書と、慣れた仕事で肝心な一点を落とさないためのチェックリストは別。どちらを作るべきか、判断したいときに読む。",
       "titleEn": "The Checklist Manifesto",
-      "descriptionEn": "Gawande examines why complex work can fail even when the necessary knowledge is available. Examples from medicine, aviation and construction explore how concise checks and communication support execution.",
-      "whyReadEn": "For readers struggling with missed steps or handoffs rather than a lack of knowledge. The focus is designing checks around critical moments, not accumulating longer instructions.",
+      "descriptionEn": "Distinguish an unfamiliar process that needs instructions from a familiar task that needs a checkpoint. Chapter six discusses doing the task while reading a list and pausing after work to confirm critical items. Start with the error you are trying to prevent.",
+      "whyReadEn": "Useful when someone knows how to do a job but repeatedly misses a handoff detail. Decide whether the problem is missing knowledge or a missing confirmation, and try a checkpoint rather than a longer instruction manual.",
       "sources": [
         {
-          "label": "Macmillan：書籍紹介・著者本文抜粋",
-          "url": "https://academic.macmillan.com/academictrade/9780805091748/thechecklistmanifesto/"
+          "label": "Macmillan：書籍紹介と冒頭本文",
+          "url": "https://us.macmillan.com/books/9780805091748/thechecklistmanifesto/"
+        },
+        {
+          "label": "CDC Stacks収録書評：第6章の方式と確認のタイミング",
+          "url": "https://stacks.cdc.gov/view/cdc/191871/cdc_191871_DS1.pdf"
         },
         {
           "label": "NEJM：2009年手術安全チェックリスト研究",
@@ -653,20 +657,20 @@
         }
       ],
       "readingGuideJa": {
-        "intro": "チェックリストの効果を無条件に一般化せず、確認する内容とタイミングに注目する。",
-        "spoilerScope": "事例の論点と読後の応用例。",
+        "intro": "読後に自分の仕事を一つ選び、工程の途中でよく起きる失敗と、完了の直前に見落とす失敗を分けてみる。確認の目的は同じでも、リストを使う瞬間は違う。",
+        "spoilerScope": "第6章の方式、医療研究の位置づけと応用の架空例。",
         "sections": [
           {
-            "heading": "チェック項目を増やす前に",
-            "body": "出版社の冒頭抜粋から、複雑な医療では知識が正しくても多くの作業を適切に実行するのが難しいという問題提起を読む。自分の仕事でも知識不足と確認忘れを分けると読書の目的が定まる。"
+            "heading": "作業しながら読むか、作業後に照合するか",
+            "body": "第6章で扱う二方式は、READ-DOとDO-CONFIRM。例えば未経験者が機材の準備をするなら前者を検討する。慣れた業務で引渡し前の添付忘れが問題なら後者を検討する。ここでの例は編集上の作例であり、書籍に登場する医療手順ではない。"
           },
           {
-            "heading": "医療の研究と一般化を分ける",
-            "body": "著者も参加した2009年の研究は19項目の手術安全チェックリスト導入プログラムを検討した。特定の医療環境の介入研究であり、あらゆる職場で同じ効果が出る保証ではない。"
+            "heading": "止まる瞬間を決められるか",
+            "body": "誰かが暇なときに確認するのではなく、次の担当へ渡す直前など、確認のための区切りを一つ決める。提出資料なら、作成者が版を読み上げ、受取側が添付を確認する形も考えられる。確認したという印だけを得るのではなく、誰の未確認が残ったかが分かるリストにする。"
           },
           {
-            "heading": "読後に試す：一つの引継ぎ",
-            "body": "社内資料の提出で版・添付・提出先の確認漏れがあるなら、この三点を提出直前に確認する試行を考える。手順書全体を作り直す前に結果を振り返る。これは読書を仕事に応用する編集上の例で、書籍中の実験ではない。"
+            "heading": "医療の成果を別の職種へ数字ごと移さない",
+            "body": "2009年の手術安全チェックリストに関する研究では、介入導入の前後が比較された。対象は特定の医療環境で、他の職場でも同じ成績を出せるという根拠ではない。本書を仕事へ応用するときは、元の仕事の確認漏れが実際に減ったかをそれぞれ調べる。"
           }
         ]
       }
@@ -1849,8 +1853,8 @@
         "ノンフィクション",
         "哲学"
       ],
-      "descriptionJa": "2012年刊のIncertoシリーズの一冊。タレブは、変動によって損なわれるもの、変動に耐えるもの、変動から利益を得るものを区別し、不確実性のもとでの意思決定を論じる。変動を無条件に歓迎するという主張ではなく、対象とその反応の関係を考えるための概念として読む。",
-      "whyReadJa": "『ブラック・スワン』で扱われた予測の限界に関心がある人へ。何に対して、どの範囲で反脆弱なのかを具体的に考える。単独でも読めるが、実践上の安全性や収益を保証する本ではない。",
+      "descriptionJa": "第一章でタレブは、運搬中に衝撃を受ける荷物を考える。壊れ物は衝撃が少ないほどうれしい。頑丈な品は運び方で価値が変わらない。反脆弱と呼ぶ第三の品は、ある範囲の衝撃がかえって役に立つ。ここで重要なのは、同じ不規則さでも受ける対象によって結果が違うこと。予測を当てるより、外れても致命傷を避け、当たりから利益を得られる構造を考える。",
+      "whyReadJa": "例えば試作品Aを失敗させたら予算が尽きる設計と、試作品を一つずつ作って不採用にした理由が次の設計に残る場合は違う。後者でも、試行が積み重なって損失ばかり増えるなら改善したことにはならない。何が増え、何を失い、失敗をどこまで許せるのか。この問いで読むと、本書の議論を精神論と区別できる。",
       "tags": [
         "哲学",
         "不確実性",
@@ -1858,10 +1862,10 @@
         "思考法"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/9180157-L.jpg",
-      "selectionReasonJa": "脆弱・頑健・反脆弱の区別から、不確実性への反応を考える一冊。",
+      "selectionReasonJa": "失敗しない仕組みと、失敗から何が残るかを考えた仕組みは違う。タレブが第一章で扱う三種類の荷物の違いから、試行錯誤の価値を考える本。",
       "titleEn": "Antifragile",
-      "descriptionEn": "Taleb's 2012 book in the Incerto series distinguishes things harmed by variability, things that withstand it, and things that benefit from it. It explores decision-making under uncertainty rather than providing a guarantee that every kind of stress improves every system.",
-      "whyReadEn": "For readers interested in the limits of prediction and in responses to uncertainty. Ask what is antifragile to which disturbance and within what bounds; the book is not a guarantee of safe or profitable decisions.",
+      "descriptionEn": "In its opening chapter the book distinguishes a parcel that breaks, a parcel that survives unchanged, and a hypothetical parcel that benefits from a disturbance. Ask what gains or loses when an experiment fails, and at what scale. The response to uncertainty is distinct from the uncertainty itself.",
+      "whyReadEn": "For readers who want to design beneficial learning from bounded mistakes rather than merely predicting or resisting shocks. Ask whether the people who bear the loss are the same as the people who gain.",
       "sources": [
         {
           "label": "Penguin Random House：書籍紹介・刊行情報",
@@ -1877,20 +1881,20 @@
         }
       ],
       "readingGuideJa": {
-        "intro": "何に対して、どの範囲で反脆弱なのか。変動そのものではなく、変動を受ける対象の反応に注目する。",
-        "spoilerScope": "概念の区別と読書用の架空例。",
+        "intro": "頑丈さと反脆弱性を同一視しないために、はじめは第一章の荷物の比喩と、試行の結果を評価する対象の違いだけ押さえる。",
+        "spoilerScope": "第一章の比喩と、理解のための独自の架空例を扱う。",
         "sections": [
           {
-            "heading": "三つの反応を同じ条件で比べる",
-            "body": "公式抜粋では荷物の扱いを例に、壊れることと壊れずに保たれること、変動で改善することを区別する。架空例として、試験用プログラムに同じ軽微な入力ミスを与えるとき、停止する、元の動作を保つ、検査規則が改善される、という三つの反応を考える。単に復旧しただけなら改善とは別である。"
+            "heading": "損をしないだけでは第三の荷物にならない",
+            "body": "例えば商品ページを改善する編集チームに、同じ10件の読者からの指摘が来ると考える。指摘でページを消してしまう、直したあと以前と同じ水準へ戻る、以後のページで同じ誤りを防ぐ検査項目を得る、では残るものが違う。これは著者の実験ではなく、読者が三つの反応を見分けるための作例。"
           },
           {
-            "heading": "損失の範囲を先に問う",
-            "body": "上の例で本番データが消えるような失敗まで許す必要はない。どの対象が改善するのか、失敗から学ぶ仕組みがあるのか、回復できない損失がないかを区別する。これは概念を考えるための編集部の例であり、著者の事例や実証結果ではない。"
+            "heading": "誰にとっての改善なのか",
+            "body": "検査項目を得たチームが得をしても、誤情報で困った読者が得をしたわけではない。全体として改善したという説明を読んだら、損失を負担した単位と利益が残る単位が同じか確かめたい。回復できない損害を許す理由にはならない。"
           },
           {
-            "heading": "リスク分析への応用と限界",
-            "body": "Avenの論文要旨はリスク分析との関係を検討し、時間を通じた改善と変動の役割を論じる。著者の概念、別の研究者の評価、個別の実証を混同しない。健康や資産などの具体的な判断に、抽象的な概念だけを適用しない。"
+            "heading": "『ブラック・スワン』との読み分け",
+            "body": "先に予測できない出来事や予測すること自体の難しさを知りたいなら『ブラック・スワン』、予想外の変動を受けた対象がどう反応するか考えたいなら本書から入る。資産運用や健康の安全性を保証する実務手順としてではなく、著者の比喩と主張の範囲を問い返す読み方が適している。"
           }
         ]
       }

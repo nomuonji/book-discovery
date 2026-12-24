@@ -1184,8 +1184,8 @@
       "genre": [
         "小説"
       ],
-      "descriptionJa": "忘却と記憶、笑いと笑いの暴力。チェコの共産主義体制下の歴史を断片として織り込みながら、七つの物語が交錯する。クンデラの手法が最も冴える傑作。",
-      "whyReadJa": "「記憶」をテーマにした文学の到達点。ゼーバルトやエルノーにも通じる。",
+      "descriptionJa": "ひとりの主人公を七編にわたって追う本ではない。第一部のミレクは警察の監視を受けながら、かつての恋人ズデナに会いに行く。取り戻したいのは、自分が彼女に送った手紙だ。第四部のタミナは故国の外で暮らしている。夫との日々を記したノートは、プラハの義母の家に置いたまま。欲しいものはどちらも昔の筆跡なのに、ミレクはそこに書いた自分を消したくて、タミナはそこに書かれた生活を残したい。",
+      "whyReadJa": "ミレクが国家に望むことと、ズデナに望むことを並べてみる。権力に自分の歴史を消されるのは拒むのに、恋人の手元に残った自分の歴史なら消したい。では、恋文は書いた人だけの過去なのか。抽象的な「記憶の大切さ」が、手紙を返すかどうかという二人の問題に変わる。第四部で、今度はノートを取り戻せない側に立つと、この問いがもう一度違って見える。",
       "tags": [
         "チェコ",
         "記憶",
@@ -1193,11 +1193,47 @@
         "断章"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/4357869-L.jpg",
-      "selectionReasonJa": "記憶と忘却を断片で描く、クンデラの手法が冴える傑作。",
+      "selectionReasonJa": "恋文を返してほしい人が二人いる。ひとりは、昔の自分を覚えていたくない。もうひとりは、昔の自分を忘れたくない。同じ頼みごとが正反対の意味になるところから読める一冊。",
       "titleEn": "The Book of Laughter and Forgetting",
-      "descriptionEn": "Forgetting and memory, laughter and the violence of laughter. Seven interlocking stories weave in fragments of Czech history under the communist regime—erasures, purges, and the way power seizes the past. It is Kundera's most brilliant performance as a novelist, and one of the essential works of the Cold War canon.",
-      "whyReadEn": "A summit of literature devoted to \"memory\"—how nations and individuals forget, and what that forgetting costs. It connects directly to the great memory-writers Sebald and Ernaux, and is as urgent now as ever.",
-      "asin": "4087606775"
+      "descriptionEn": "Mirek visits his former lover to recover letters he wrote to her. In a later part Tamina, living in exile, wants notebooks she left at her mother-in-law's in Prague. Both want their own writing back: one to erase an old love, the other to keep her time with her husband from disappearing. The book's seven parts vary a question rather than continuing a single plot.",
+      "whyReadEn": "Whose past does a love letter belong to: the person who wrote it or the person who kept it? Read Parts One and Four, both called Lost Letters, with that question in mind. The official photograph at the opening offers a third possibility: a trace can stay in view even when the person who left it has been erased.",
+      "asin": "4087606775",
+      "readingGuideJa": {
+        "intro": "七つの話の共通人物を探すと、第二部に入ったところで迷う。代わりに目次で第一部と第四部を見てほしい。どちらの表題も「失われた手紙」。先へ進むほど、最初に読んだ話の意味が変わる仕掛けになっている。",
+        "spoilerScope": "第一部と第四部で誰が何を取り戻したいかまでを紹介する。手紙やノートが本人に戻るかどうかは書かない。",
+        "sections": [
+          {
+            "heading": "冒頭の帽子を覚えておく",
+            "body": "この小説が冒頭で語る写真では、粛清された人物の姿が消される。ところが彼が隣の人物に貸した帽子は、そちらの頭に載ったままだ。写真を初めて見た人には、ただ帽子をかぶった人がいるだけ。消された人を知っている読者には、いないはずの人の持ち物が見える。作中の写真を実際の歴史写真の鑑定結果と取り違えず、同じ一枚の見え方が変わる場面として読みたい。"
+          },
+          {
+            "heading": "タミナのノートは、夫との暮らしを照合する相手",
+            "body": "亡命先では、思い出した場面を夫と突き合わせて、この出来事はあの年だったと確かめることができない。だからタミナにとっては、日記の中のささいな記述に、第三者が読む伝記以上の値打ちがある。第一部のミレクなら燃やしたくなる昔の筆跡を、第四部のタミナはもう一度読みたい。この違いを覚えていれば、七編を一続きの事件に組み直す必要はない。"
+          },
+          {
+            "heading": "図書館で読む版を探すには",
+            "body": "西永良成訳は1992年刊のものと、集英社文庫の2013年版がある。国立国会図書館の文庫版書誌には、旧版の改訂決定訳とある。目次から二組の変奏をたどるなら、文庫の第一部・第四部に続き、第三部・第六部に繰り返される「天使たち」も目印になる。"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "label": "集英社：文庫版の訳者・刊行年と作品紹介",
+          "url": "https://www.shueisha.co.jp/books/items/contents.html?isbn=978-4-08-760677-5"
+        },
+        {
+          "label": "集英社：電子版の紹介（写真に残る帽子、亡命した女性）",
+          "url": "https://www.shueisha.co.jp/books/items/contents_amp.html?jdcn=08760677951077000000"
+        },
+        {
+          "label": "HarperCollins：原書読書ガイド（ミレクの恋文とタミナのノート）",
+          "url": "https://b0f646cfbd7462424f7a-f9758a43fb7c33cc8adda0fd36101899.ssl.cf2.rackcdn.com/reading-guides/RG-9780060932145.pdf"
+        },
+        {
+          "label": "国立国会図書館：集英社文庫版の目次と改訂に関する書誌注記",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I024970656"
+        }
+      ]
     },
     {
       "slug": "the-white-goddess",

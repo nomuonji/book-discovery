@@ -1231,8 +1231,8 @@
         "哲学",
         "倫理学"
       ],
-      "descriptionJa": "「汝の意志の格率が、いつでも同時に普遍的立法の原理として妥当しうるように行為せよ」。道徳の根拠を理性に求めた、近代倫理学の最重要テクスト。自由と道徳法則の関係を問う。",
-      "whyReadJa": "「べき」の哲学がここにある。現代の規範倫理学を学ぶ出発点として、カント倫理の全体像を知れる。",
+      "descriptionJa": "1788年の第二批判。第一部第一編第一章の定理IIの注では、預り物を返さないという例が出てくる。証明できないときは否認してよい、という規則を全員に認めたら、そもそも安心して物を預けることができなくなる。自分に都合のよい行動方針を、誰でも採用できる法則にできるか。行動する理由を吟味するのが、本書の前半の仕事だ。",
+      "whyReadJa": "良い結果のために正しいことをする場合と、それが正しいからする場合は違うのか、という疑問に向く。『純粋理性批判』が認識の限界を問うのに対し、こちらは何によって意志が決められるのかが出発点。倫理学の具体例から入るなら第一章だけを先に読める。",
       "tags": [
         "倫理学",
         "ドイツ哲学",
@@ -1240,11 +1240,35 @@
         "近代哲学"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/662409-L.jpg",
-      "selectionReasonJa": "道徳の根拠を理性に求めた、近代倫理学の最重要テクスト。",
+      "selectionReasonJa": "預けられた金の持ち主が亡くなり、預けた証拠もない。自分だけなら着服できる場面を、誰にでも通用する規則にできるか、とカントは問う。この一問から、自由と道徳のつながりに入れる。",
       "titleEn": "Critique of Practical Reason",
-      "descriptionEn": "Act only according to that maxim whereby you can at the same time will that it should become a universal law. This is the categorical imperative at the heart of Kant's second critique, the most important text of modern ethics. Grounding morality in reason rather than in happiness, inclination, or divine command, it asks about the relation between freedom and the moral law, and sets the terms for all subsequent debates in ethics.",
-      "whyReadEn": "Here lies the philosophy of ought. As the starting point for studying normative ethics, it gives you the whole picture of Kantian ethics in a more concentrated form than the first Critique. Hard going, but foundational.",
-      "asin": "B0GDN88ST7"
+      "descriptionEn": "Kant considers a deposit whose deceased owner left no proof. If everyone may deny holding a deposit whenever no written evidence exists, what becomes of the practice of making deposits? This is an entry point to the distinction between a private maxim and a universal practical law.",
+      "whyReadEn": "Start with the deposit example and the later case of false testimony in Book I, Chapter I. The question is not how to arrange desirable outcomes but how an action's guiding principle can count as law for all.",
+      "asin": "B0GDN88ST7",
+      "readingGuideJa": {
+        "intro": "格率という語が難所になる。たとえば「誰にも知られないなら約束を破ってよい」は、自分が選ぶ行動方針の一つ。この方針を他人にも認められるかを考えながら読んでみる。",
+        "spoilerScope": "哲学書のため結末のネタバレなし。第一章の論証と例を扱う。",
+        "sections": [
+          {
+            "heading": "預り物の例：利益と法則を分ける",
+            "body": "原書の定理IIの注にある例を簡単に描き直すと、受取人の利益になる否認は、誰もが実行すれば預けるという制度を成り立たなくさせる。問題は罰に遭う確率ではない。自分が望む制度をそのまま認めながら、自分だけ例外になれるとする矛盾を見ている。"
+          },
+          {
+            "heading": "自由は好きに振る舞うことか",
+            "body": "続く課題IIの注では、生命を失うと脅されて無実の人について偽証を命じられる場面が出る。カントの論点は全員が勇敢に拒むという予測ではなく、拒むべきだと自覚できれば、拒む可能性も認められるというところ。欲望との比較だけで道徳法則を決めない。"
+          },
+          {
+            "heading": "どこを探せばよいか",
+            "body": "英訳原典では第一部第一編第一章（BOOK I, CHAPTER I）の Theorem II の注と Problem II の注、Fundamental Law of the Pure Practical Reason に当たる箇所を探す。節番号や訳語の異なる版もあるので、目次の表記と照らしたい。"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "label": "Project Gutenberg：T. K. Abbott英訳『実践理性批判』第一章、定理IIの注・課題IIの注・根本法則",
+          "url": "https://www.gutenberg.org/files/5683/5683-h/5683-h.htm"
+        }
+      ]
     },
     {
       "slug": "the-visible-and-the-invisible",

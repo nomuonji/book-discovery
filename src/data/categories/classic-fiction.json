@@ -1472,8 +1472,8 @@
       "genre": [
         "小説"
       ],
-      "descriptionJa": "無垢な水夫ビリー・バッド。上官の陰謀と、善と悪の境界をめぐる、メルヴィルの遺作。英国海軍を舞台にした、寓意的な傑作。",
-      "whyReadJa": "「善と悪」の純粋な対立を描く、メルヴィル晩年の小品。",
+      "descriptionJa": "18世紀末の英国海軍。ビリーは商船から軍艦ベリポテント号に移され、そこでジョン・クラッガートに反乱を企てていると訴えられる。艦長ヴィアの前で相手の言葉を否定したいのに、肝心なときに言葉が出ない。ビリーの普段の人柄を知っているだけでは、このあとの行動をどう判断すべきかは決まらない。",
+      "whyReadJa": "善人と悪人の話として始めても、後半で三人目のヴィアが難問を引き受ける。個人の事情を知っている艦長としての顔と、軍艦の規律を維持しなければならない顔を分けて読みたい。『白鯨』のような長大な航海を描く作品はまだ難しいという人にも、短い一事件を集中的に追う入口になる。",
       "tags": [
         "アメリカ文学",
         "海軍",
@@ -1481,10 +1481,46 @@
         "19世紀"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/9223569-L.jpg",
-      "selectionReasonJa": "善と悪を純粋に描く、メルヴィル晩年の寓話。",
+      "selectionReasonJa": "一人の水兵を信じることと、船を預かる立場で判断することは同じか。ビリーが嘘の訴えを受けるところで、読者もこの違いを考えることになる。",
       "titleEn": "Billy Budd",
-      "descriptionEn": "The innocent sailor Billy Budd. Against an officer's conspiracy and the question of the boundary between good and evil—Melville's posthumous work. An allegorical masterpiece set in the British Navy.",
-      "whyReadEn": "A late miniature from Melville depicting the pure conflict of 'good and evil.'"
+      "descriptionEn": "A young merchant sailor is transferred against his wishes to a British warship. John Claggart accuses him of mutiny; when Billy tries to answer in Captain Vere's presence, he cannot get the words out. The reader must distinguish character, intention, observable action and the captain's duty.",
+      "whyReadEn": "Focus on the three positions: the accused sailor, the officer who accuses him, and the captain asked to decide. The book's conflict cannot be reduced to a simple victory of goodness or evil.",
+      "readingGuideJa": {
+        "intro": "裁きの結末を先に知るより、告発をどの人物がどう聞いたかに注目すると読める。ビリー、告発者クラッガート、艦長ヴィアの三人の立場だけ押さえて始めたい。",
+        "spoilerScope": "強制徴用と告発、言葉が出なくなる場面まで。打撃の結果と裁判の結末は書かない。",
+        "sections": [
+          {
+            "heading": "三人の立場を分けて読む",
+            "body": "ビリーはもともと自分で海軍への転属を希望したわけではない。クラッガートは船の規律を担う立場から彼を告発し、ヴィアにはその訴えをどう扱うかという責任がある。読者の好悪と、船内の誰が何を知っているかを混ぜずに追うと、一つの事件が複数の判断に分かれる。"
+          },
+          {
+            "heading": "言葉で抗弁できない場面",
+            "body": "ビリーは嘘の訴えに対し、吃音のためにその場で説明できなくなる。ここから先は、本人の意図と外から観察できる行動が同じではないことを考えたい。ヴィアは本人の人柄を理由に判断できるのか。それとも制度上の基準によって別の結論を選ばなければならないのか。これは作中の問いの読み方であり、現代の法的助言ではない。"
+          },
+          {
+            "heading": "訳によって船名が違うことがある",
+            "body": "光文社古典新訳文庫の2012年刊、飯野友幸訳では軍艦をベリポテント号と表記する。岩波文庫の書誌では軍神号と表記されている。あらすじを別の資料で確認する際は、船名の違いだけで別作品と判断しない。1924年は作者の死後に初めて刊行された年であり、物語内の時代とは違う。"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "label": "光文社古典新訳文庫：訳者・刊行経緯・船名",
+          "url": "https://www.kotensinyaku.jp/books/book161/"
+        },
+        {
+          "label": "CiNii Books：岩波文庫版の船名と書誌",
+          "url": "https://ci.nii.ac.jp/ncid/BN00955836"
+        },
+        {
+          "label": "Broadview Press：軍艦内の告発と法・正義の論点",
+          "url": "https://broadviewpress.com/product/billy-budd/"
+        },
+        {
+          "label": "Simon & Schuster：ビリーの吃音と告発",
+          "url": "https://www.simonandschuster.com/books/Billy-Budd-Sailor/Herman-Melville/9798880902583"
+        }
+      ]
     },
     {
       "slug": "the-huckleberry-finn",

@@ -2284,11 +2284,11 @@
         "古代ギリシア哲学"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/12593945-L.jpg",
-      "descriptionJa": "古代ギリシアのアリストテレスによる倫理学の著作。人間にとっての善を問い、幸福（エウダイモニア）を徳に即した活動との関係で論じる。全十巻で徳、選択、正義、実践知、友愛、快楽などを検討し、最終巻で幸福と観想的な生活の問題に戻る。",
-      "whyReadJa": "幸福を一時的な気分ではなく活動として考える哲学に関心がある人へ。現代の幸福度調査や万能な意思決定の公式ではない。古代の社会的前提と、議論の構造を区別して読む。",
-      "selectionReasonJa": "幸福・徳・実践知・友愛の結びつきを十巻の構成に沿って考える倫理学。",
-      "descriptionEn": "Aristotle's Nicomachean Ethics asks what constitutes the human good and develops an account of eudaimonia in relation to activity in accordance with virtue. Across ten books it examines character, choice, justice, practical wisdom, friendship and pleasure, returning to happiness and contemplation in Book X.",
-      "whyReadEn": "For readers interested in the structure of a good life rather than a measure of momentary satisfaction. Read the arguments in their ancient context, not as a universal decision algorithm.",
+      "descriptionJa": "全十巻の倫理学。第二巻第六章では、2と10の真ん中にある6という数が話題になる。しかし、ある運動選手にとって多すぎる食事の量と、少なすぎる量がわかったからといって、その平均がどの選手にも適量だとはいえない。食べる量の例から、恐怖や怒りなどの感情、それに基づく行為にも、状況に即した適切さがあるという議論へ進む。第一巻では、人がどう生きるとよいかを幸福と活動の関係から問う。",
+      "whyReadJa": "「怒らないほうが立派だ」という考え方に違和感がある人には、第二巻第六・七章が読みやすい。怒りすぎることだけでなく、怒るべきときに怒らないことも問題になりうる。何に対して、いつ、どのように怒るのか。中庸を無難な性格と混同しないところから、場面に即した判断の問題へ入れる。",
+      "selectionReasonJa": "中庸を何でも半分にすることだと思っているなら、第二巻第六章のミロンと初心者の食事の例を先に読んでみたい。平均値と、本人の状況にふさわしい選択の差がわかる。",
+      "descriptionEn": "Book II, chapter six distinguishes an arithmetic midpoint from a mean relative to the person. An amount of food that suits a trained athlete might be too much for a beginner; no simple average determines what is appropriate. The example leads into virtue in feeling and action.",
+      "whyReadEn": "If moderation sounds like always choosing the middle option, begin with Book II chapters six and seven. Anger can be excessive or deficient, and not every action has a virtuous middle. Return to Book I's question about living well.",
       "titleEn": "Nicomachean Ethics",
       "asin": "4000073478",
       "sources": [
@@ -2299,23 +2299,27 @@
         {
           "label": "Stanford Encyclopedia of Philosophy：アリストテレスの倫理学",
           "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
+        },
+        {
+          "label": "MIT Internet Classics Archive：第二巻第六・七章（平均・選手・怒りの例）",
+          "url": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html"
         }
       ],
       "readingGuideJa": {
-        "intro": "幸福を一時的な気分ではなく活動として考える。第一巻の問いを起点に、徳・実践知・友愛と最終巻を結びつける。",
-        "spoilerScope": "巻ごとの論点と概念。",
+        "intro": "最初の一冊として難しければ、第一巻第七章と第二巻第六章を続けて読み、よく生きることとよく判断することがどう関係するか考える。",
+        "spoilerScope": "巻および章の位置と、そこにある論証の例を紹介する。",
         "sections": [
           {
-            "heading": "第一巻：何を最終的な善とするのか",
-            "body": "第一巻第七章の人間の働きについての議論を読む。何かを持っていることと、持っている能力をよく働かせることを区別する。また第一巻では外的な財や運も幸福の条件として問題になる。"
+            "heading": "第二巻第六章：中庸は適量を測る計算機ではない",
+            "body": "ミロンは著名な競技者として登場し、競技を始めたばかりの人と対照される。同じ食事量が一方には少なく、他方には多すぎるかもしれない。これを感情と行為の議論へ移す。ただし同章の終わりでは、盗みのように行為そのものが悪いとされる場合には、ほどよく行えば徳になるわけではないとも区別している。食事の例を現在の摂取量の指針にしてはいけない。"
           },
           {
-            "heading": "第二・六巻：中庸と実践知",
-            "body": "中庸は二つの選択肢の機械的な平均ではない。第二巻の習慣と性格の徳、第六巻の実践知を照合し、一般的な規則を覚えることと個別の場面で判断することの違いを読む。"
+            "heading": "第一巻から第六巻へ：活動・習慣・実践知",
+            "body": "第一巻では、人間にとっての善を単に持っている能力と、その能力を実際に働かせることの違いから考える。第二巻では日頃の行為が性格を形づくる。第六巻で、一般的な規則を覚えるだけでは解けない具体的な状況の判断へ進む。"
           },
           {
-            "heading": "第八・九・十巻：他者と生きること",
-            "body": "第八・九巻の友愛と、第十巻の快楽・幸福・観想を読み比べる。友愛を単に個人の幸福を増やす手段と理解してよいか、第一巻の人間の善についての問いに戻って考える。"
+            "heading": "友愛から第十巻へ",
+            "body": "第八・九巻では、役に立つから関係を続けることと、相手の人柄そのものを大切にすることを比べたい。第十巻では幸福と観想の議論に戻る。徳、実践知、友愛、観想は別々に並べた自己啓発の項目ではない。第一巻の人間の善という問いへ戻って位置を確かめる。"
           }
         ]
       }

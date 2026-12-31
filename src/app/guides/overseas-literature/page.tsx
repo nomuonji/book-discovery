@@ -74,7 +74,7 @@ export default function OverseasLiteratureGuidePage() {
   })).filter((item) => item.route !== null);
 
   return (
-    <main className="reading-interior reading-literary-guide max-w-5xl mx-auto px-4 py-10 sm:py-14">
+    <article className="reading-interior reading-literary-guide max-w-5xl mx-auto px-4 py-10 sm:py-14">
       <JsonLd
         data={[
           webPageNode({
@@ -102,6 +102,16 @@ export default function OverseasLiteratureGuidePage() {
           <strong className="text-[var(--fg)]">次の一冊</strong>までつなぎます。
         </p>
       </header>
+
+      <section className="rounded-xl border border-[var(--border)] bg-[var(--card)] p-5 mb-10" aria-labelledby="reading-form">
+        <h2 id="reading-form" className="text-xl font-bold mb-3">読み切る時間と、読書中に追いたいものを分けて選ぶ</h2>
+        <p className="leading-relaxed">まず一冊読み切りたいなら、物語の長さを比べます。国際的に評価されているかどうかと、今の自分が読み続けられるかは別です。</p>
+        <ul className="list-disc pl-5 mt-3 space-y-2 leading-relaxed">
+          <li><a href="#route-1" className="underline">『異邦人』</a>は新潮文庫の2014年改版で179ページ。主人公の言動そのものと、周囲がそれをどう評価しているかを分けて読むと、思想の用語を先に覚えなくても入口を見つけやすい。<a href="https://ndlsearch.ndl.go.jp/books/R100000002-I025522636" target="_blank" rel="noopener noreferrer" className="underline">国立国会図書館の書誌</a>。</li>
+          <li><a href="#route-4" className="underline">『百年の孤独』</a>は2024年の新潮文庫で661ページ。一族の複数世代を追うので、似た名前の人物を世代と関係で書き留める読み方もできます。家系を把握しながら長い物語に浸りたい日に向く。<a href="https://ndlsearch.ndl.go.jp/books/R100000002-I033512699" target="_blank" rel="noopener noreferrer" className="underline">国立国会図書館の書誌</a>。</li>
+        </ul>
+        <p className="text-sm mt-3 text-[var(--muted)]">仮に1日20ページで進めると、前者は約9日、後者は約34日分です。これは版に含まれるページ数で割った計画例で、実際の速さや難しさを保証するものではありません。短い本のあとで長い本に挑戦する順番でも構いません。</p>
+      </section>
 
       <nav className="rounded-xl border border-[var(--border)] bg-[var(--card)] p-5 mb-10" aria-label="海外文学の選び方">
         <p className="text-sm font-semibold mb-3">いま近いものを選ぶ</p>
@@ -195,6 +205,6 @@ export default function OverseasLiteratureGuidePage() {
           </Link>
         </div>
       </section>
-    </main>
+    </article>
   );
 }

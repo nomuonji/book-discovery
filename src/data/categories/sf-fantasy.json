@@ -542,8 +542,8 @@
         "小説",
         "SF"
       ],
-      "descriptionJa": "火星に取り残された宇宙飛行士マーク・ワトニー。仲間からは死亡と思われ、食料は限られる。しかし彼は植物学者であり、全人類が持つ道具「科学」と「ユーモア」で生き延びようとする。科学で一歩ずつ問題を解決する、感動の生存譚。",
-      "whyReadJa": "「科学で世界を攻略する」面白さ。SF初心者にも読める、ポジティブで痛快な一冊。",
+      "descriptionJa": "火星での事故で仲間に死亡したと思われ、ひとり残された宇宙飛行士マーク・ワトニー。物語は、いつ誰に読まれるかもわからない彼の日誌から始まる。限られた物資で生きるために科学の知識を使う一方、地球側を描く三人称の語りが加わり、現地と救助側の情報の差が緊張感を生む。",
+      "whyReadJa": "専門用語が苦手でも、日誌ごとに何が足りないか、何を試すか、結果はどう変わったかを追えば物語を楽しめる。難しい設定を覚えるためではなく、制約の中で判断を積み重ねる面白さを味わいたい人に向く。",
       "tags": [
         "SF",
         "火星",
@@ -551,11 +551,39 @@
         "生存"
       ],
       "coverUrl": "https://covers.openlibrary.org/b/id/11447888-L.jpg",
-      "selectionReasonJa": "科学で火星で生き延びる、ポジティブで痛快なSF。",
+      "selectionReasonJa": "火星の日誌と地球側の視点を読み分け、同じ危機を異なる立場から理解できるSFの入口として。",
       "titleEn": "The Martian",
-      "descriptionEn": "Astronaut Mark Watney is stranded alone on Mars, presumed dead by his crew, with limited supplies. Fortunately he is a botanist—and he intends to survive using the tools all of humanity possesses: science and humor. A gripping and uplifting survival story in which each problem is solved step by step, with logic and a laugh.",
-      "whyReadEn": "The joy of conquering problems with science. Accessible even to SF beginners, and wonderfully positive and exhilarating—a book you'll devour in one sitting. Funny, smart, and full of hope.",
-      "asin": "B0G5JMV65P"
+      "descriptionEn": "Astronaut Mark Watney survives an accident on Mars, but his crew believes he is dead and leaves him behind. His private log opens the novel: he cannot know who will eventually read it. As another perspective on Earth enters the story, differences in what the characters know create suspense alongside the practical struggle to survive.",
+      "whyReadEn": "Even if the technical vocabulary feels daunting, follow each problem, the resources available, the attempted solution, and its consequences. The pleasure lies in watching decisions accumulate under severe constraints, while changes in perspective give the reader a broader view.",
+      "asin": "B0G5JMV65P",
+      "sources": [
+        {
+          "label": "Penguin Random House Canada：原著第1章の公式抜粋",
+          "url": "https://www.penguinrandomhouse.ca/books/234102/the-martian-by-andy-weir/9780553418026/excerpt"
+        },
+        {
+          "label": "Penguin Random House：公式読書ガイド",
+          "url": "https://www.penguinrandomhouse.com/books/234102/the-martian-by-andy-weir/9780804139021/readers-guide/"
+        }
+      ],
+      "readingGuideJa": {
+        "intro": "火星で生き残る技術だけでなく、情報が誰に届いているのかを意識すると読みやすい。日誌と地球側の語りの違いに注目する。",
+        "spoilerScope": "冒頭の状況設定と語りの形式。結末は扱わない。",
+        "sections": [
+          {
+            "heading": "最初の日誌は誰に向けて書かれる？",
+            "body": "ワトニーは、いずれ誰かが記録を発見するかもしれないと考えている。通信が成立しているわけではない。書き手の観察、推測、次の判断を分けて読むと、ユーモアが危機を軽く扱うためではなく、孤独の中で考えを保つ語りとしても働くことが見えてくる。"
+          },
+          {
+            "heading": "視点が地球側に切り替わったら",
+            "body": "公式読書ガイドも、日誌から地球側の三人称の語りに移る場面に注目する。現地の本人、地球の救助側、仲間がそれぞれ何を知っているかを分けると、読者だけが事情を知っている場面の緊張感を楽しめる。"
+          },
+          {
+            "heading": "科学用語を追いきれないとき",
+            "body": "まず、何が問題で、何に制約され、どんな結果になったかを順に押さえる。気になる技術用語はその後で確かめればよい。問題解決の過程を読者として追うことと、記述された技術が現実に成立するかを検証することは別である。"
+          }
+        ]
+      }
     },
     {
       "slug": "project-hail-mary",
